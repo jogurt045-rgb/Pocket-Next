@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">Magdagdag ng 3D na bagay</string>
+    <string name="three_object">3D na bagay</string>
+    <string name="three_remove_all">Alisin ang lahat ng 3D na bagay</string>
+    <string name="three_forward">Sumulong</string>
+    <string name="three_turn">Iikot</string>
+    <string name="three_play_animation">I-play ang animation</string>
+    <string name="three_stop_animation">Ihinto ang animation</string>
+    <string name="three_jump">Tumalon</string>
+    <string name="three_height">taas</string>
+    <string name="three_distance">layo</string>
+    <string name="three_camera">3D camera</string>
+    <string name="three_camera_follows">Sinusundan ng 3D camera ang</string>
+    <string name="three_follow_behind">mula sa likod</string>
+    <string name="three_follow_same_side">laging mula sa parehong panig</string>
+    <string name="three_follow_eyes">sa mga mata nito</string>
+    <string name="three_view_angle">anggulo ng tingin</string>
+    <string name="three_world">3D na mundo</string>
+    <string name="three_reset">I-reset ang 3D na mundo</string>
+    <string name="three_sky">kulay ng langit</string>
+    <string name="three_light_direction">direksyon ng ilaw</string>
+    <string name="three_shadows">mga anino</string>
+    <string name="three_gravity">grabidad</string>
+    <string name="three_cube">cube</string>
+    <string name="three_sphere">bola</string>
+    <string name="three_cylinder">silindro</string>
+    <string name="three_cone">kono</string>
+    <string name="three_ground">lupa</string>
+    <string name="three_behavior">Kilos</string>
+    <string name="three_behavior_solid">solido</string>
+    <string name="three_behavior_falling">nahuhulog</string>
+    <string name="three_behavior_none">dumaraan dito ang iba</string>
+    <string name="three_function_x">x ng 3D na bagay</string>
+    <string name="three_function_y">y ng 3D na bagay</string>
+    <string name="three_function_z">z ng 3D na bagay</string>
+    <string name="three_function_direction">direksyon ng 3D na bagay</string>
+    <string name="three_function_distance">layo sa pagitan ng mga 3D na bagay</string>
+    <string name="three_function_touches">nagkakadikit ang mga 3D na bagay</string>
+    <string name="three_function_on_ground">nakatayo sa isang bagay ang 3D na bagay</string>
+    <string name="three_function_touched_by_finger">hinahawakan ng daliri ang 3D na bagay</string>
+    <string name="three_editor">3D editor</string>
+    <string name="three_position">Posisyon</string>
+    <string name="three_animation">Animation</string>
+    <string name="three_no_animation">walang animation</string>
+    <string name="three_grid">Ihanay sa grid</string>
+    <string name="three_drop">Ilagay sa lupa</string>
+    <string name="three_use_view">Magsimula sa view na ito</string>
+    <string name="three_show_all">Ipakita ang panimulang view</string>
+    <string name="three_hint">I-tap ang + para magdagdag ng 3D na bagay. Iniikot ng isang daliri ang view, inililipat ito ng dalawa.</string>
+    <string name="three_error_missing">Walang 3D file na may ID na “%1$s”. Idagdag ito sa mga file ng proyekto.</string>
+    <string name="three_error_part">Kailangan ng 3D model ang file na “%1$s”. Idagdag din ito sa mga file ng proyekto.</string>
+    <string name="three_error_unreadable">Hindi mabuksan ang 3D file na “%1$s”.</string>
+    <string name="three_error_images">May kulang na larawan ang 3D model: %1$s</string>
+</resources>

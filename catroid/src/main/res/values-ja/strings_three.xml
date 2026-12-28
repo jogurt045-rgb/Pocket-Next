@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">3Dオブジェクトを追加</string>
+    <string name="three_object">3Dオブジェクト</string>
+    <string name="three_remove_all">すべての3Dオブジェクトを削除</string>
+    <string name="three_forward">前に進む</string>
+    <string name="three_turn">回す</string>
+    <string name="three_play_animation">アニメーションを再生</string>
+    <string name="three_stop_animation">アニメーションを停止</string>
+    <string name="three_jump">ジャンプ</string>
+    <string name="three_height">高さ</string>
+    <string name="three_distance">距離</string>
+    <string name="three_camera">3Dカメラ</string>
+    <string name="three_camera_follows">3Dカメラが追いかける</string>
+    <string name="three_follow_behind">後ろから</string>
+    <string name="three_follow_same_side">いつも同じ側から</string>
+    <string name="three_follow_eyes">その目を通して</string>
+    <string name="three_view_angle">視野角</string>
+    <string name="three_world">3Dワールド</string>
+    <string name="three_reset">3Dワールドをリセット</string>
+    <string name="three_sky">空の色</string>
+    <string name="three_light_direction">光の向き</string>
+    <string name="three_shadows">影</string>
+    <string name="three_gravity">重力</string>
+    <string name="three_cube">立方体</string>
+    <string name="three_sphere">球</string>
+    <string name="three_cylinder">円柱</string>
+    <string name="three_cone">円すい</string>
+    <string name="three_ground">地面</string>
+    <string name="three_behavior">動作</string>
+    <string name="three_behavior_solid">固い</string>
+    <string name="three_behavior_falling">落ちる</string>
+    <string name="three_behavior_none">ほかの物が通り抜ける</string>
+    <string name="three_function_x">3Dオブジェクトのx</string>
+    <string name="three_function_y">3Dオブジェクトのy</string>
+    <string name="three_function_z">3Dオブジェクトのz</string>
+    <string name="three_function_direction">3Dオブジェクトの向き</string>
+    <string name="three_function_distance">3Dオブジェクト間の距離</string>
+    <string name="three_function_touches">3Dオブジェクトが触れ合う</string>
+    <string name="three_function_on_ground">3Dオブジェクトが何かの上に立っている</string>
+    <string name="three_function_touched_by_finger">指が3Dオブジェクトに触れている</string>
+    <string name="three_editor">3Dエディター</string>
+    <string name="three_position">位置</string>
+    <string name="three_animation">アニメーション</string>
+    <string name="three_no_animation">アニメーションなし</string>
+    <string name="three_grid">グリッドに合わせる</string>
+    <string name="three_drop">地面に置く</string>
+    <string name="three_use_view">この視点で始める</string>
+    <string name="three_show_all">開始時の視点を表示</string>
+    <string name="three_hint">+ をタップして3Dオブジェクトを追加します。1本指で視点を回し、2本指で動かします。</string>
+    <string name="three_error_missing">IDが“%1$s”の3Dファイルがありません。プロジェクトファイルに追加してください。</string>
+    <string name="three_error_part">3Dモデルにはファイル“%1$s”が必要です。これもプロジェクトファイルに追加してください。</string>
+    <string name="three_error_unreadable">3Dファイル“%1$s”を開けませんでした。</string>
+    <string name="three_error_images">3Dモデルの画像がありません: %1$s</string>
+</resources>

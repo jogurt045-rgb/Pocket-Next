@@ -32,6 +32,7 @@ import org.catrobat.catroid.formulaeditor.gamepadStickSensors
 import org.catrobat.catroid.formulaeditor.sensorNameResId
 import org.catrobat.catroid.gamepad.GamepadButton
 import org.catrobat.catroid.stage.joystick.usesOnScreenJoystick
+import org.catrobat.catroid.stage.three.World3DFunctions
 import org.catrobat.catroid.ui.recyclerview.adapter.CategoryListRVAdapter
 import org.catrobat.catroid.ui.settingsfragments.RaspberryPiSettingsFragment
 import org.catrobat.catroid.ui.settingsfragments.SettingsFragment
@@ -100,6 +101,7 @@ class CategoryListItems {
         addAll(getDeviceSensorItems(activity))
         addAll(getPhysicalGamepadSensorItems(activity))
         addAll(getTouchDetectionSensorItems(activity))
+        addAll(getWorldItems(activity))
         addAll(getDateTimeSensorItems(activity))
     }
 
@@ -306,6 +308,16 @@ class CategoryListItems {
         return addHeader(
             toCategoryListItems(activity, SENSORS_TOUCH, SENSORS_TOUCH_PARAMS),
             activity.getString(R.string.formula_editor_device_touch_detection)
+        )
+    }
+
+    private fun getWorldItems(activity: Activity): List<CategoryListRVAdapter.CategoryListItem> {
+        val functions = World3DFunctions.RESOURCES
+        return addHeader(
+            toCategoryListItems(
+                activity, functions.values.toList(), functions.keys.map(World3DFunctions::parametersOf)
+            ),
+            activity.getString(R.string.three_world)
         )
     }
 

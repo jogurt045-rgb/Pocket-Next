@@ -26,6 +26,7 @@ import org.catrobat.catroid.R;
 
 import java.util.LinkedList;
 import java.util.List;
+import org.catrobat.catroid.stage.three.World3DFunctions;
 
 import static org.catrobat.catroid.formulaeditor.InternTokenType.BRACKET_CLOSE;
 import static org.catrobat.catroid.formulaeditor.InternTokenType.BRACKET_OPEN;
@@ -42,6 +43,7 @@ import static org.catrobat.catroid.formulaeditor.InternTokenType.STRING;
 import static org.catrobat.catroid.formulaeditor.InternTokenType.USER_DEFINED_BRICK_INPUT;
 import static org.catrobat.catroid.formulaeditor.InternTokenType.USER_LIST;
 import static org.catrobat.catroid.formulaeditor.InternTokenType.USER_VARIABLE;
+import static org.catrobat.catroid.stage.three.ModelLibraryKt.DEFAULT_OBJECT_3D_ID;
 
 public class InternFormulaKeyboardAdapter {
 
@@ -81,6 +83,13 @@ public class InternFormulaKeyboardAdapter {
 			return buildSensor(gamepadStickSensor);
 		}
 		// Resource IDs are not constants with non-final R classes: new entries are checked before the switch.
+		Functions worldFunction = World3DFunctions.find(resource);
+		if (worldFunction != null) {
+			return World3DFunctions.hasTwoObjects(worldFunction)
+					? buildDoubleParameterFunction(worldFunction, STRING, DEFAULT_OBJECT_3D_ID, STRING,
+							DEFAULT_OBJECT_3D_ID + " 2")
+					: buildSingleParameterFunction(worldFunction, STRING, DEFAULT_OBJECT_3D_ID);
+		}
 		if (resource == R.string.formula_editor_sensor_camera_distance_at_x_y) {
 			return buildDoubleParameterFunction(Functions.CAMERA_DISTANCE_AT_XY, NUMBER, "0", NUMBER, "0");
 		}

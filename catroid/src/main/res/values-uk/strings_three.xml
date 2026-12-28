@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">Додати 3D-об\'єкт</string>
+    <string name="three_object">3D-об\'єкт</string>
+    <string name="three_remove_all">Видалити всі 3D-об\'єкти</string>
+    <string name="three_forward">Рухатися вперед</string>
+    <string name="three_turn">Повернути</string>
+    <string name="three_play_animation">Увімкнути анімацію</string>
+    <string name="three_stop_animation">Зупинити анімацію</string>
+    <string name="three_jump">Стрибнути</string>
+    <string name="three_height">висота</string>
+    <string name="three_distance">відстань</string>
+    <string name="three_camera">3D-камера</string>
+    <string name="three_camera_follows">3D-камера стежить за</string>
+    <string name="three_follow_behind">ззаду</string>
+    <string name="three_follow_same_side">завжди з одного боку</string>
+    <string name="three_follow_eyes">його очима</string>
+    <string name="three_view_angle">кут огляду</string>
+    <string name="three_world">3D-світ</string>
+    <string name="three_reset">Скинути 3D-світ</string>
+    <string name="three_sky">колір неба</string>
+    <string name="three_light_direction">напрямок світла</string>
+    <string name="three_shadows">тіні</string>
+    <string name="three_gravity">гравітація</string>
+    <string name="three_cube">куб</string>
+    <string name="three_sphere">куля</string>
+    <string name="three_cylinder">циліндр</string>
+    <string name="three_cone">конус</string>
+    <string name="three_ground">земля</string>
+    <string name="three_behavior">Поведінка</string>
+    <string name="three_behavior_solid">твердий</string>
+    <string name="three_behavior_falling">падає</string>
+    <string name="three_behavior_none">інші проходять крізь нього</string>
+    <string name="three_function_x">x 3D-об\'єкта</string>
+    <string name="three_function_y">y 3D-об\'єкта</string>
+    <string name="three_function_z">z 3D-об\'єкта</string>
+    <string name="three_function_direction">напрямок 3D-об\'єкта</string>
+    <string name="three_function_distance">відстань між 3D-об\'єктами</string>
+    <string name="three_function_touches">3D-об\'єкти торкаються</string>
+    <string name="three_function_on_ground">3D-об\'єкт стоїть на чомусь</string>
+    <string name="three_function_touched_by_finger">палець торкається 3D-об\'єкта</string>
+    <string name="three_editor">3D-редактор</string>
+    <string name="three_position">Положення</string>
+    <string name="three_animation">Анімація</string>
+    <string name="three_no_animation">без анімації</string>
+    <string name="three_grid">Прив\'язка до сітки</string>
+    <string name="three_drop">Поставити на землю</string>
+    <string name="three_use_view">Починати з цього виду</string>
+    <string name="three_show_all">Показати початковий вид</string>
+    <string name="three_hint">Натисніть +, щоб додати 3D-об\'єкт. Один палець обертає вид, два пальці зсувають його.</string>
+    <string name="three_error_missing">Немає 3D-файлу з ID “%1$s”. Додайте його до файлів проєкту.</string>
+    <string name="three_error_part">3D-моделі потрібен файл “%1$s”. Додайте і його до файлів проєкту.</string>
+    <string name="three_error_unreadable">Не вдалося відкрити 3D-файл “%1$s”.</string>
+    <string name="three_error_images">Бракує зображень 3D-моделі: %1$s</string>
+</resources>

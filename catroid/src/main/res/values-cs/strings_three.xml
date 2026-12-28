@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">Přidat 3D objekt</string>
+    <string name="three_object">3D objekt</string>
+    <string name="three_remove_all">Odstranit všechny 3D objekty</string>
+    <string name="three_forward">Jít dopředu</string>
+    <string name="three_turn">Otočit</string>
+    <string name="three_play_animation">Přehrát animaci</string>
+    <string name="three_stop_animation">Zastavit animaci</string>
+    <string name="three_jump">Skočit</string>
+    <string name="three_height">výška</string>
+    <string name="three_distance">vzdálenost</string>
+    <string name="three_camera">3D kamera</string>
+    <string name="three_camera_follows">3D kamera sleduje</string>
+    <string name="three_follow_behind">zezadu</string>
+    <string name="three_follow_same_side">vždy ze stejné strany</string>
+    <string name="three_follow_eyes">jeho očima</string>
+    <string name="three_view_angle">zorný úhel</string>
+    <string name="three_world">3D svět</string>
+    <string name="three_reset">Obnovit 3D svět</string>
+    <string name="three_sky">barva oblohy</string>
+    <string name="three_light_direction">směr světla</string>
+    <string name="three_shadows">stíny</string>
+    <string name="three_gravity">gravitace</string>
+    <string name="three_cube">krychle</string>
+    <string name="three_sphere">koule</string>
+    <string name="three_cylinder">válec</string>
+    <string name="three_cone">kužel</string>
+    <string name="three_ground">zem</string>
+    <string name="three_behavior">Chování</string>
+    <string name="three_behavior_solid">pevný</string>
+    <string name="three_behavior_falling">padá</string>
+    <string name="three_behavior_none">ostatní jím procházejí</string>
+    <string name="three_function_x">x 3D objektu</string>
+    <string name="three_function_y">y 3D objektu</string>
+    <string name="three_function_z">z 3D objektu</string>
+    <string name="three_function_direction">směr 3D objektu</string>
+    <string name="three_function_distance">vzdálenost mezi 3D objekty</string>
+    <string name="three_function_touches">3D objekty se dotýkají</string>
+    <string name="three_function_on_ground">3D objekt na něčem stojí</string>
+    <string name="three_function_touched_by_finger">prst se dotýká 3D objektu</string>
+    <string name="three_editor">3D editor</string>
+    <string name="three_position">Poloha</string>
+    <string name="three_animation">Animace</string>
+    <string name="three_no_animation">bez animace</string>
+    <string name="three_grid">Přichytit k mřížce</string>
+    <string name="three_drop">Postavit na zem</string>
+    <string name="three_use_view">Začínat tímto pohledem</string>
+    <string name="three_show_all">Ukázat počáteční pohled</string>
+    <string name="three_hint">Klepnutím na + přidáte 3D objekt. Jeden prst otáčí pohledem, dva prsty ho posouvají.</string>
+    <string name="three_error_missing">3D soubor s ID “%1$s” neexistuje. Přidejte ho do souborů projektu.</string>
+    <string name="three_error_part">3D model potřebuje soubor “%1$s”. Přidejte ho také do souborů projektu.</string>
+    <string name="three_error_unreadable">3D soubor “%1$s” se nepodařilo otevřít.</string>
+    <string name="three_error_images">Chybí obrázky 3D modelu: %1$s</string>
+</resources>

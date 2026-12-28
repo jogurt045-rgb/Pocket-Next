@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">Voeg 3D-voorwerp by</string>
+    <string name="three_object">3D-voorwerp</string>
+    <string name="three_remove_all">Verwyder alle 3D-voorwerpe</string>
+    <string name="three_forward">Beweeg vorentoe</string>
+    <string name="three_turn">Draai</string>
+    <string name="three_play_animation">Speel animasie</string>
+    <string name="three_stop_animation">Stop animasie</string>
+    <string name="three_jump">Spring</string>
+    <string name="three_height">hoogte</string>
+    <string name="three_distance">afstand</string>
+    <string name="three_camera">3D-kamera</string>
+    <string name="three_camera_follows">3D-kamera volg</string>
+    <string name="three_follow_behind">van agter</string>
+    <string name="three_follow_same_side">altyd van dieselfde kant</string>
+    <string name="three_follow_eyes">deur sy oë</string>
+    <string name="three_view_angle">kykhoek</string>
+    <string name="three_world">3D-wêreld</string>
+    <string name="three_reset">Stel 3D-wêreld terug</string>
+    <string name="three_sky">kleur van die lug</string>
+    <string name="three_light_direction">rigting van die lig</string>
+    <string name="three_shadows">skaduwees</string>
+    <string name="three_gravity">swaartekrag</string>
+    <string name="three_cube">kubus</string>
+    <string name="three_sphere">bal</string>
+    <string name="three_cylinder">silinder</string>
+    <string name="three_cone">kegel</string>
+    <string name="three_ground">grond</string>
+    <string name="three_behavior">Gedrag</string>
+    <string name="three_behavior_solid">solied</string>
+    <string name="three_behavior_falling">val</string>
+    <string name="three_behavior_none">ander gaan daardeur</string>
+    <string name="three_function_x">x van 3D-voorwerp</string>
+    <string name="three_function_y">y van 3D-voorwerp</string>
+    <string name="three_function_z">z van 3D-voorwerp</string>
+    <string name="three_function_direction">rigting van 3D-voorwerp</string>
+    <string name="three_function_distance">afstand tussen 3D-voorwerpe</string>
+    <string name="three_function_touches">3D-voorwerpe raak mekaar</string>
+    <string name="three_function_on_ground">3D-voorwerp staan op iets</string>
+    <string name="three_function_touched_by_finger">vinger raak 3D-voorwerp</string>
+    <string name="three_editor">3D-redigeerder</string>
+    <string name="three_position">Posisie</string>
+    <string name="three_animation">Animasie</string>
+    <string name="three_no_animation">geen animasie</string>
+    <string name="three_grid">Heg aan rooster</string>
+    <string name="three_drop">Sit op die grond</string>
+    <string name="three_use_view">Begin met hierdie aansig</string>
+    <string name="three_show_all">Wys beginaansig</string>
+    <string name="three_hint">Tik + om \'n 3D-voorwerp by te voeg. Een vinger draai die aansig, twee vingers skuif dit.</string>
+    <string name="three_error_missing">Daar is geen 3D-lêer met die ID “%1$s” nie. Voeg dit by die projeklêers.</string>
+    <string name="three_error_part">Die 3D-model het die lêer “%1$s” nodig. Voeg dit ook by die projeklêers.</string>
+    <string name="three_error_unreadable">Die 3D-lêer “%1$s” kon nie oopgemaak word nie.</string>
+    <string name="three_error_images">Prente van die 3D-model ontbreek: %1$s</string>
+</resources>

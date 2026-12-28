@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">Fi ohun 3D kún un</string>
+    <string name="three_object">Ohun 3D</string>
+    <string name="three_remove_all">Yọ gbogbo ohun 3D kúrò</string>
+    <string name="three_forward">Lọ síwájú</string>
+    <string name="three_turn">Yí padà</string>
+    <string name="three_play_animation">Mú ìṣípòpadà ṣiṣẹ́</string>
+    <string name="three_stop_animation">Dá ìṣípòpadà dúró</string>
+    <string name="three_jump">Fò sókè</string>
+    <string name="three_height">gíga</string>
+    <string name="three_distance">jíjìnnà</string>
+    <string name="three_camera">Kámẹ́rà 3D</string>
+    <string name="three_camera_follows">Kámẹ́rà 3D ń tẹ̀lé</string>
+    <string name="three_follow_behind">láti ẹ̀yìn</string>
+    <string name="three_follow_same_side">láti ẹ̀gbẹ́ kan náà nígbà gbogbo</string>
+    <string name="three_follow_eyes">nípasẹ̀ ojú rẹ̀</string>
+    <string name="three_view_angle">igun ìwòye</string>
+    <string name="three_world">Ayé 3D</string>
+    <string name="three_reset">Tún ayé 3D tò</string>
+    <string name="three_sky">àwọ̀ ojú ọ̀run</string>
+    <string name="three_light_direction">ìtọ́sọ́nà ìmọ́lẹ̀</string>
+    <string name="three_shadows">òjìji</string>
+    <string name="three_gravity">agbára òòfà</string>
+    <string name="three_cube">kúùbù</string>
+    <string name="three_sphere">bọ́ọ̀lù</string>
+    <string name="three_cylinder">sílíńdà</string>
+    <string name="three_cone">kóònù</string>
+    <string name="three_ground">ilẹ̀</string>
+    <string name="three_behavior">Ìhùwàsí</string>
+    <string name="three_behavior_solid">líle</string>
+    <string name="three_behavior_falling">ń ṣubú</string>
+    <string name="three_behavior_none">àwọn mìíràn ń gba inú rẹ̀</string>
+    <string name="three_function_x">x ti ohun 3D</string>
+    <string name="three_function_y">y ti ohun 3D</string>
+    <string name="three_function_z">z ti ohun 3D</string>
+    <string name="three_function_direction">ìhà ti ohun 3D</string>
+    <string name="three_function_distance">jíjìnnà láàárín àwọn ohun 3D</string>
+    <string name="three_function_touches">àwọn ohun 3D fara kanra</string>
+    <string name="three_function_on_ground">ohun 3D dúró lórí nǹkan</string>
+    <string name="three_function_touched_by_finger">ìka fọwọ́ kan ohun 3D</string>
+    <string name="three_editor">Olóòtú 3D</string>
+    <string name="three_position">Ipò</string>
+    <string name="three_animation">Ìṣípòpadà</string>
+    <string name="three_no_animation">kò sí ìṣípòpadà</string>
+    <string name="three_grid">Bá àkójọ ìlà mu</string>
+    <string name="three_drop">Gbé sílẹ̀</string>
+    <string name="three_use_view">Bẹ̀rẹ̀ pẹ̀lú ìwòye yìí</string>
+    <string name="three_show_all">Fi ìwòye ìbẹ̀rẹ̀ hàn</string>
+    <string name="three_hint">Tẹ + láti fi ohun 3D kún un. Ìka kan ń yí ìwòye, ìka méjì ń gbé e.</string>
+    <string name="three_error_missing">Kò sí fáìlì 3D pẹ̀lú ID “%1$s”. Fi kún àwọn fáìlì iṣẹ́ náà.</string>
+    <string name="three_error_part">Àwòṣe 3D nílò fáìlì “%1$s”. Fi òun náà kún àwọn fáìlì iṣẹ́ náà.</string>
+    <string name="three_error_unreadable">Kò ṣeé ṣe láti ṣí fáìlì 3D “%1$s”.</string>
+    <string name="three_error_images">Àwọn àwòrán àwòṣe 3D kò sí: %1$s</string>
+</resources>

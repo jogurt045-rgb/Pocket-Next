@@ -31,6 +31,8 @@ import org.catrobat.catroid.content.Project;
 import org.catrobat.catroid.content.Script;
 import org.catrobat.catroid.content.Sprite;
 import org.catrobat.catroid.content.StartScript;
+import org.catrobat.catroid.content.bricks.Add3DFileBrick;
+import org.catrobat.catroid.content.bricks.Add3DShapeBrick;
 import org.catrobat.catroid.content.bricks.AddItemToUserListBrick;
 import org.catrobat.catroid.content.bricks.ArcBrick;
 import org.catrobat.catroid.content.bricks.ArduinoSendDigitalValueBrick;
@@ -44,6 +46,7 @@ import org.catrobat.catroid.content.bricks.BroadcastBrick;
 import org.catrobat.catroid.content.bricks.BroadcastReceiverBrick;
 import org.catrobat.catroid.content.bricks.BroadcastWaitBrick;
 import org.catrobat.catroid.content.bricks.CameraBrick;
+import org.catrobat.catroid.content.bricks.Change3DPositionBrick;
 import org.catrobat.catroid.content.bricks.ChangeBrightnessByNBrick;
 import org.catrobat.catroid.content.bricks.ChangeColorByNBrick;
 import org.catrobat.catroid.content.bricks.ChangeJoystickSpeedBrick;
@@ -60,6 +63,7 @@ import org.catrobat.catroid.content.bricks.ClearGraphicEffectBrick;
 import org.catrobat.catroid.content.bricks.ClearUserListBrick;
 import org.catrobat.catroid.content.bricks.CloneBrick;
 import org.catrobat.catroid.content.bricks.ComeToFrontBrick;
+import org.catrobat.catroid.content.bricks.Copy3DObjectBrick;
 import org.catrobat.catroid.content.bricks.CopyLookBrick;
 import org.catrobat.catroid.content.bricks.DeleteItemOfUserListBrick;
 import org.catrobat.catroid.content.bricks.DeleteLookBrick;
@@ -83,9 +87,11 @@ import org.catrobat.catroid.content.bricks.ExitStageBrick;
 import org.catrobat.catroid.content.bricks.FadeParticleEffectBrick;
 import org.catrobat.catroid.content.bricks.FinishStageBrick;
 import org.catrobat.catroid.content.bricks.FlashBrick;
+import org.catrobat.catroid.content.bricks.Follow3DObjectBrick;
 import org.catrobat.catroid.content.bricks.ForItemInUserListBrick;
 import org.catrobat.catroid.content.bricks.ForVariableFromToBrick;
 import org.catrobat.catroid.content.bricks.ForeverBrick;
+import org.catrobat.catroid.content.bricks.Glide3DObjectBrick;
 import org.catrobat.catroid.content.bricks.GlideToBrick;
 import org.catrobat.catroid.content.bricks.GlideWithJoystickBrick;
 import org.catrobat.catroid.content.bricks.GoNStepsBackBrick;
@@ -99,6 +105,7 @@ import org.catrobat.catroid.content.bricks.IfLogicBeginBrick;
 import org.catrobat.catroid.content.bricks.IfOnEdgeBounceBrick;
 import org.catrobat.catroid.content.bricks.IfThenLogicBeginBrick;
 import org.catrobat.catroid.content.bricks.InsertItemIntoUserListBrick;
+import org.catrobat.catroid.content.bricks.Jump3DObjectBrick;
 import org.catrobat.catroid.content.bricks.JumpInVideoBrick;
 import org.catrobat.catroid.content.bricks.JumpingSumoAnimationsBrick;
 import org.catrobat.catroid.content.bricks.JumpingSumoJumpHighBrick;
@@ -121,6 +128,8 @@ import org.catrobat.catroid.content.bricks.LegoNxtMotorStopBrick;
 import org.catrobat.catroid.content.bricks.LegoNxtMotorTurnAngleBrick;
 import org.catrobat.catroid.content.bricks.LegoNxtPlayToneBrick;
 import org.catrobat.catroid.content.bricks.LookRequestBrick;
+import org.catrobat.catroid.content.bricks.Move3DForwardBrick;
+import org.catrobat.catroid.content.bricks.Move3DWithJoystickBrick;
 import org.catrobat.catroid.content.bricks.MoveAlongAxisWithJoystickBrick;
 import org.catrobat.catroid.content.bricks.MoveJoystickKnobBrick;
 import org.catrobat.catroid.content.bricks.MoveNStepsBrick;
@@ -142,9 +151,12 @@ import org.catrobat.catroid.content.bricks.PhiroMotorMoveForwardBrick;
 import org.catrobat.catroid.content.bricks.PhiroMotorStopBrick;
 import org.catrobat.catroid.content.bricks.PhiroPlayToneBrick;
 import org.catrobat.catroid.content.bricks.PhiroRGBLightBrick;
+import org.catrobat.catroid.content.bricks.Place3DCameraBrick;
+import org.catrobat.catroid.content.bricks.Place3DObjectBrick;
 import org.catrobat.catroid.content.bricks.PlaceAtBrick;
 import org.catrobat.catroid.content.bricks.PlaceJoystickBrick;
 import org.catrobat.catroid.content.bricks.PlaceVideoBrick;
+import org.catrobat.catroid.content.bricks.Play3DAnimationBrick;
 import org.catrobat.catroid.content.bricks.PlayDrumForBeatsBrick;
 import org.catrobat.catroid.content.bricks.PlayNoteForBeatsBrick;
 import org.catrobat.catroid.content.bricks.PlaySoundAndWaitBrick;
@@ -152,6 +164,8 @@ import org.catrobat.catroid.content.bricks.PlaySoundAtBrick;
 import org.catrobat.catroid.content.bricks.PlaySoundBrick;
 import org.catrobat.catroid.content.bricks.PlayVideoAndWaitBrick;
 import org.catrobat.catroid.content.bricks.PlayVideoBrick;
+import org.catrobat.catroid.content.bricks.Point3DCameraBrick;
+import org.catrobat.catroid.content.bricks.Point3DObjectBrick;
 import org.catrobat.catroid.content.bricks.PointInDirectionBrick;
 import org.catrobat.catroid.content.bricks.PointToBrick;
 import org.catrobat.catroid.content.bricks.PointWithJoystickBrick;
@@ -162,9 +176,12 @@ import org.catrobat.catroid.content.bricks.RaspiSendDigitalValueBrick;
 import org.catrobat.catroid.content.bricks.ReadListFromDeviceBrick;
 import org.catrobat.catroid.content.bricks.ReadVariableFromDeviceBrick;
 import org.catrobat.catroid.content.bricks.ReadVariableFromFileBrick;
+import org.catrobat.catroid.content.bricks.Remove3DObjectBrick;
+import org.catrobat.catroid.content.bricks.RemoveAll3DObjectsBrick;
 import org.catrobat.catroid.content.bricks.RepeatBrick;
 import org.catrobat.catroid.content.bricks.RepeatUntilBrick;
 import org.catrobat.catroid.content.bricks.ReplaceItemInUserListBrick;
+import org.catrobat.catroid.content.bricks.Reset3DWorldBrick;
 import org.catrobat.catroid.content.bricks.ResetJoystickBrick;
 import org.catrobat.catroid.content.bricks.ResetTimerBrick;
 import org.catrobat.catroid.content.bricks.ResumeVideoBrick;
@@ -175,6 +192,18 @@ import org.catrobat.catroid.content.bricks.SayBubbleBrick;
 import org.catrobat.catroid.content.bricks.SayForBubbleBrick;
 import org.catrobat.catroid.content.bricks.SceneStartBrick;
 import org.catrobat.catroid.content.bricks.SceneTransitionBrick;
+import org.catrobat.catroid.content.bricks.Set3DBehaviorBrick;
+import org.catrobat.catroid.content.bricks.Set3DColorBrick;
+import org.catrobat.catroid.content.bricks.Set3DGravityBrick;
+import org.catrobat.catroid.content.bricks.Set3DLightBrick;
+import org.catrobat.catroid.content.bricks.Set3DRotationBrick;
+import org.catrobat.catroid.content.bricks.Set3DShadowsBrick;
+import org.catrobat.catroid.content.bricks.Set3DSizeBrick;
+import org.catrobat.catroid.content.bricks.Set3DSkyBrick;
+import org.catrobat.catroid.content.bricks.Set3DTransparencyBrick;
+import org.catrobat.catroid.content.bricks.Set3DVelocityBrick;
+import org.catrobat.catroid.content.bricks.Set3DViewAngleBrick;
+import org.catrobat.catroid.content.bricks.Set3DVisibleBrick;
 import org.catrobat.catroid.content.bricks.SetBackgroundAndWaitBrick;
 import org.catrobat.catroid.content.bricks.SetBackgroundBrick;
 import org.catrobat.catroid.content.bricks.SetBackgroundByIndexAndWaitBrick;
@@ -241,6 +270,7 @@ import org.catrobat.catroid.content.bricks.StartEngraveBrick;
 import org.catrobat.catroid.content.bricks.StartListeningBrick;
 import org.catrobat.catroid.content.bricks.StartPlotBrick;
 import org.catrobat.catroid.content.bricks.StitchBrick;
+import org.catrobat.catroid.content.bricks.Stop3DAnimationBrick;
 import org.catrobat.catroid.content.bricks.StopAllSoundsBrick;
 import org.catrobat.catroid.content.bricks.StopAllVideosBrick;
 import org.catrobat.catroid.content.bricks.StopCutBrick;
@@ -260,6 +290,7 @@ import org.catrobat.catroid.content.bricks.ThinkBubbleBrick;
 import org.catrobat.catroid.content.bricks.ThinkForBubbleBrick;
 import org.catrobat.catroid.content.bricks.TouchAndSlideBrick;
 import org.catrobat.catroid.content.bricks.TripleStitchBrick;
+import org.catrobat.catroid.content.bricks.Turn3DObjectBrick;
 import org.catrobat.catroid.content.bricks.TurnLeftBrick;
 import org.catrobat.catroid.content.bricks.TurnLeftSpeedBrick;
 import org.catrobat.catroid.content.bricks.TurnRightBrick;
@@ -504,6 +535,37 @@ public class BrickCategoryTest {
 						SetVideoRepeatBrick.class,
 						JumpInVideoBrick.class,
 						StoreVideoValueBrick.class)},
+				{"3D", Arrays.asList(Add3DFileBrick.class,
+						Add3DShapeBrick.class,
+						Copy3DObjectBrick.class,
+						Remove3DObjectBrick.class,
+						RemoveAll3DObjectsBrick.class,
+						Set3DVisibleBrick.class,
+						Place3DObjectBrick.class,
+						Change3DPositionBrick.class,
+						Glide3DObjectBrick.class,
+						Move3DForwardBrick.class,
+						Set3DRotationBrick.class,
+						Turn3DObjectBrick.class,
+						Point3DObjectBrick.class,
+						Set3DSizeBrick.class,
+						Set3DColorBrick.class,
+						Set3DTransparencyBrick.class,
+						Play3DAnimationBrick.class,
+						Stop3DAnimationBrick.class,
+						Set3DBehaviorBrick.class,
+						Jump3DObjectBrick.class,
+						Set3DVelocityBrick.class,
+						Move3DWithJoystickBrick.class,
+						Place3DCameraBrick.class,
+						Point3DCameraBrick.class,
+						Follow3DObjectBrick.class,
+						Set3DViewAngleBrick.class,
+						Set3DSkyBrick.class,
+						Set3DLightBrick.class,
+						Set3DShadowsBrick.class,
+						Set3DGravityBrick.class,
+						Reset3DWorldBrick.class)},
 				{"Sound", Arrays.asList(PlaySoundBrick.class,
 						PlaySoundAndWaitBrick.class,
 						PlaySoundAtBrick.class,

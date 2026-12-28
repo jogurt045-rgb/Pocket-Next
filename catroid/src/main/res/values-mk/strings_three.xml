@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">Додај 3D објект</string>
+    <string name="three_object">3D објект</string>
+    <string name="three_remove_all">Отстрани ги сите 3D објекти</string>
+    <string name="three_forward">Движи се напред</string>
+    <string name="three_turn">Сврти</string>
+    <string name="three_play_animation">Пушти анимација</string>
+    <string name="three_stop_animation">Запри анимација</string>
+    <string name="three_jump">Скокни</string>
+    <string name="three_height">висина</string>
+    <string name="three_distance">растојание</string>
+    <string name="three_camera">3D камера</string>
+    <string name="three_camera_follows">3D камерата следи</string>
+    <string name="three_follow_behind">одзади</string>
+    <string name="three_follow_same_side">секогаш од иста страна</string>
+    <string name="three_follow_eyes">низ неговите очи</string>
+    <string name="three_view_angle">агол на гледање</string>
+    <string name="three_world">3D свет</string>
+    <string name="three_reset">Ресетирај го 3D светот</string>
+    <string name="three_sky">боја на небото</string>
+    <string name="three_light_direction">насока на светлината</string>
+    <string name="three_shadows">сенки</string>
+    <string name="three_gravity">гравитација</string>
+    <string name="three_cube">коцка</string>
+    <string name="three_sphere">топка</string>
+    <string name="three_cylinder">цилиндар</string>
+    <string name="three_cone">конус</string>
+    <string name="three_ground">земја</string>
+    <string name="three_behavior">Однесување</string>
+    <string name="three_behavior_solid">цврст</string>
+    <string name="three_behavior_falling">паѓа</string>
+    <string name="three_behavior_none">другите минуваат низ него</string>
+    <string name="three_function_x">x на 3D објект</string>
+    <string name="three_function_y">y на 3D објект</string>
+    <string name="three_function_z">z на 3D објект</string>
+    <string name="three_function_direction">насока на 3D објект</string>
+    <string name="three_function_distance">растојание меѓу 3D објекти</string>
+    <string name="three_function_touches">3D објектите се допираат</string>
+    <string name="three_function_on_ground">3D објектот стои на нешто</string>
+    <string name="three_function_touched_by_finger">прст го допира 3D објектот</string>
+    <string name="three_editor">3D уредувач</string>
+    <string name="three_position">Позиција</string>
+    <string name="three_animation">Анимација</string>
+    <string name="three_no_animation">без анимација</string>
+    <string name="three_grid">Порамни со мрежата</string>
+    <string name="three_drop">Стави на земја</string>
+    <string name="three_use_view">Почни со овој приказ</string>
+    <string name="three_show_all">Прикажи почетен приказ</string>
+    <string name="three_hint">Допрете + за да додадете 3D објект. Еден прст го врти приказот, два прста го поместуваат.</string>
+    <string name="three_error_missing">Нема 3D-датотека со ID “%1$s”. Додајте ја во датотеките на проектот.</string>
+    <string name="three_error_part">На 3D моделот му треба датотеката “%1$s”. Додајте ја и неа во датотеките на проектот.</string>
+    <string name="three_error_unreadable">3D-датотеката “%1$s” не можеше да се отвори.</string>
+    <string name="three_error_images">Недостасуваат слики од 3D моделот: %1$s</string>
+</resources>

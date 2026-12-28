@@ -534,6 +534,68 @@ public class BricksHelpUrlTest {
 				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/StoreVideoValueBrick");
 		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.HideJoystickBrick",
 				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/HideJoystickBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Add3DFileBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Add3DFileBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Add3DShapeBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Add3DShapeBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Copy3DObjectBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Copy3DObjectBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Remove3DObjectBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Remove3DObjectBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.RemoveAll3DObjectsBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/RemoveAll3DObjectsBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Set3DVisibleBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Set3DVisibleBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Place3DObjectBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Place3DObjectBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Change3DPositionBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Change3DPositionBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Glide3DObjectBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Glide3DObjectBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Move3DForwardBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Move3DForwardBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Set3DRotationBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Set3DRotationBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Turn3DObjectBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Turn3DObjectBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Point3DObjectBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Point3DObjectBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Set3DSizeBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Set3DSizeBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Set3DColorBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Set3DColorBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Set3DTransparencyBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Set3DTransparencyBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Play3DAnimationBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Play3DAnimationBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Stop3DAnimationBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Stop3DAnimationBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Set3DBehaviorBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Set3DBehaviorBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Jump3DObjectBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Jump3DObjectBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Set3DVelocityBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Set3DVelocityBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Move3DWithJoystickBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Move3DWithJoystickBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Place3DCameraBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Place3DCameraBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Point3DCameraBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Point3DCameraBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Follow3DObjectBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Follow3DObjectBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Set3DViewAngleBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Set3DViewAngleBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Set3DSkyBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Set3DSkyBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Set3DLightBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Set3DLightBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Set3DShadowsBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Set3DShadowsBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Set3DGravityBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Set3DGravityBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Reset3DWorldBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Reset3DWorldBrick");
 		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.WhenStageExitedBrick",
 				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/WhenStageExitedBrick");
 		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.StartListeningBrick",

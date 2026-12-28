@@ -80,6 +80,7 @@ import org.catrobat.catroid.utils.setVisibleOrGone
 import org.catrobat.catroid.visualplacement.VisualPlacementActivity
 import org.koin.android.ext.android.inject
 import java.io.File
+import org.catrobat.catroid.ui.world.WorldEditorActivity
 
 class ProjectActivity : BaseCastActivity() {
 
@@ -171,6 +172,7 @@ class ProjectActivity : BaseCastActivity() {
         when (item.itemId) {
             R.id.new_scene -> handleAddSceneButton()
             R.id.project_files -> startActivity(Intent(this, ProjectFilesActivity::class.java))
+            R.id.three_editor -> startActivity(Intent(this, WorldEditorActivity::class.java))
             R.id.project_options -> supportFragmentManager.beginTransaction().replace(
                 R.id.fragment_container, ProjectOptionsFragment(), ProjectOptionsFragment.TAG
             ).addToBackStack(ProjectOptionsFragment.TAG).commit()

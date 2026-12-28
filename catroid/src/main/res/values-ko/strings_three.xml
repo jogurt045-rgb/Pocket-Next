@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">3D 물체 추가</string>
+    <string name="three_object">3D 물체</string>
+    <string name="three_remove_all">모든 3D 물체 제거</string>
+    <string name="three_forward">앞으로 이동</string>
+    <string name="three_turn">회전</string>
+    <string name="three_play_animation">애니메이션 재생</string>
+    <string name="three_stop_animation">애니메이션 정지</string>
+    <string name="three_jump">점프</string>
+    <string name="three_height">높이</string>
+    <string name="three_distance">거리</string>
+    <string name="three_camera">3D 카메라</string>
+    <string name="three_camera_follows">3D 카메라가 따라감</string>
+    <string name="three_follow_behind">뒤에서</string>
+    <string name="three_follow_same_side">항상 같은 쪽에서</string>
+    <string name="three_follow_eyes">물체의 눈으로</string>
+    <string name="three_view_angle">시야각</string>
+    <string name="three_world">3D 세계</string>
+    <string name="three_reset">3D 세계 초기화</string>
+    <string name="three_sky">하늘 색</string>
+    <string name="three_light_direction">빛의 방향</string>
+    <string name="three_shadows">그림자</string>
+    <string name="three_gravity">중력</string>
+    <string name="three_cube">정육면체</string>
+    <string name="three_sphere">공</string>
+    <string name="three_cylinder">원기둥</string>
+    <string name="three_cone">원뿔</string>
+    <string name="three_ground">땅</string>
+    <string name="three_behavior">동작</string>
+    <string name="three_behavior_solid">단단함</string>
+    <string name="three_behavior_falling">떨어짐</string>
+    <string name="three_behavior_none">다른 물체가 통과함</string>
+    <string name="three_function_x">3D 물체의 x</string>
+    <string name="three_function_y">3D 물체의 y</string>
+    <string name="three_function_z">3D 물체의 z</string>
+    <string name="three_function_direction">3D 물체의 방향</string>
+    <string name="three_function_distance">3D 물체 사이의 거리</string>
+    <string name="three_function_touches">3D 물체가 서로 닿음</string>
+    <string name="three_function_on_ground">3D 물체가 무언가 위에 서 있음</string>
+    <string name="three_function_touched_by_finger">손가락이 3D 물체에 닿음</string>
+    <string name="three_editor">3D 편집기</string>
+    <string name="three_position">위치</string>
+    <string name="three_animation">애니메이션</string>
+    <string name="three_no_animation">애니메이션 없음</string>
+    <string name="three_grid">격자에 맞추기</string>
+    <string name="three_drop">땅에 놓기</string>
+    <string name="three_use_view">이 시점으로 시작</string>
+    <string name="three_show_all">시작 시점 보기</string>
+    <string name="three_hint">+를 눌러 3D 물체를 추가하세요. 한 손가락으로 시점을 돌리고 두 손가락으로 옮깁니다.</string>
+    <string name="three_error_missing">ID가 “%1$s”인 3D 파일이 없습니다. 프로젝트 파일에 추가하세요.</string>
+    <string name="three_error_part">3D 모델에 “%1$s” 파일이 필요합니다. 이 파일도 프로젝트 파일에 추가하세요.</string>
+    <string name="three_error_unreadable">3D 파일 “%1$s”을(를) 열 수 없습니다.</string>
+    <string name="three_error_images">3D 모델의 이미지가 없습니다: %1$s</string>
+</resources>

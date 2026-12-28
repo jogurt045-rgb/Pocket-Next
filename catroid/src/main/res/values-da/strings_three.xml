@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">Tilføj 3D-objekt</string>
+    <string name="three_object">3D-objekt</string>
+    <string name="three_remove_all">Fjern alle 3D-objekter</string>
+    <string name="three_forward">Gå fremad</string>
+    <string name="three_turn">Drej</string>
+    <string name="three_play_animation">Afspil animation</string>
+    <string name="three_stop_animation">Stop animation</string>
+    <string name="three_jump">Hop</string>
+    <string name="three_height">højde</string>
+    <string name="three_distance">afstand</string>
+    <string name="three_camera">3D-kamera</string>
+    <string name="three_camera_follows">3D-kamera følger</string>
+    <string name="three_follow_behind">bagfra</string>
+    <string name="three_follow_same_side">altid fra samme side</string>
+    <string name="three_follow_eyes">gennem dets øjne</string>
+    <string name="three_view_angle">synsvinkel</string>
+    <string name="three_world">3D-verden</string>
+    <string name="three_reset">Nulstil 3D-verden</string>
+    <string name="three_sky">himlens farve</string>
+    <string name="three_light_direction">lysets retning</string>
+    <string name="three_shadows">skygger</string>
+    <string name="three_gravity">tyngdekraft</string>
+    <string name="three_cube">terning</string>
+    <string name="three_sphere">kugle</string>
+    <string name="three_cylinder">cylinder</string>
+    <string name="three_cone">kegle</string>
+    <string name="three_ground">jord</string>
+    <string name="three_behavior">Adfærd</string>
+    <string name="three_behavior_solid">fast</string>
+    <string name="three_behavior_falling">falder</string>
+    <string name="three_behavior_none">andre går igennem det</string>
+    <string name="three_function_x">x for 3D-objekt</string>
+    <string name="three_function_y">y for 3D-objekt</string>
+    <string name="three_function_z">z for 3D-objekt</string>
+    <string name="three_function_direction">retning for 3D-objekt</string>
+    <string name="three_function_distance">afstand mellem 3D-objekter</string>
+    <string name="three_function_touches">3D-objekter rører hinanden</string>
+    <string name="three_function_on_ground">3D-objekt står på noget</string>
+    <string name="three_function_touched_by_finger">finger rører 3D-objekt</string>
+    <string name="three_editor">3D-editor</string>
+    <string name="three_position">Position</string>
+    <string name="three_animation">Animation</string>
+    <string name="three_no_animation">ingen animation</string>
+    <string name="three_grid">Fastgør til gitter</string>
+    <string name="three_drop">Sæt på jorden</string>
+    <string name="three_use_view">Start med denne visning</string>
+    <string name="three_show_all">Vis startvisning</string>
+    <string name="three_hint">Tryk på + for at tilføje et 3D-objekt. Én finger drejer visningen, to fingre flytter den.</string>
+    <string name="three_error_missing">Der er ingen 3D-fil med ID\'et “%1$s”. Føj den til projektfilerne.</string>
+    <string name="three_error_part">3D-modellen skal bruge filen “%1$s”. Føj den også til projektfilerne.</string>
+    <string name="three_error_unreadable">3D-filen “%1$s” kunne ikke åbnes.</string>
+    <string name="three_error_images">Billeder til 3D-modellen mangler: %1$s</string>
+</resources>

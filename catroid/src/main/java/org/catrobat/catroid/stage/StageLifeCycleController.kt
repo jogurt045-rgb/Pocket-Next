@@ -52,6 +52,7 @@ import org.catrobat.catroid.formulaeditor.UserDataWrapper
 import org.catrobat.catroid.io.SoundManager
 import org.catrobat.catroid.io.StageAudioFocus
 import org.catrobat.catroid.pocketmusic.mididriver.MidiSoundManager
+import org.catrobat.catroid.stage.three.DepthBuffer
 import org.catrobat.catroid.ui.dialogs.StageDialog
 import org.catrobat.catroid.ui.runtimepermissions.RequiresPermissionTask
 import org.koin.java.KoinJavaComponent.get
@@ -103,6 +104,7 @@ object StageLifeCycleController {
             g = COLOR_CHANNEL_BITS
             b = COLOR_CHANNEL_BITS
             a = COLOR_CHANNEL_BITS
+            depth = DepthBuffer.bits
         }
         stageActivity.configuration = configuration
         if (project.isCastProject) {

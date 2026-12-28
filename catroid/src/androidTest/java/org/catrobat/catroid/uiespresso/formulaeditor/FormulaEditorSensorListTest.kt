@@ -231,6 +231,7 @@ class FormulaEditorSensorListTest(
             paramsData.addAll(listOfDevice)
             paramsData.addAll(listOfGamepad)
             paramsData.addAll(listOfTouch)
+            paramsData.addAll(listOfWorld)
             paramsData.addAll(listOfDateTime)
 
             paramsData.forEachIndexed { index, sensor ->
@@ -811,6 +812,41 @@ class FormulaEditorSensorListTest(
             listOf(
                 str(R.string.formula_editor_function_index_of_current_touch),
                 str(R.string.formula_editor_function_touch_parameter), ""
+            )
+        )
+
+        private val listOfWorld = listOf(
+            listOf(
+                str(R.string.three_function_x),
+                str(R.string.three_function_id), str(R.string.three_world)
+            ),
+            listOf(
+                str(R.string.three_function_y),
+                str(R.string.three_function_id), ""
+            ),
+            listOf(
+                str(R.string.three_function_z),
+                str(R.string.three_function_id), ""
+            ),
+            listOf(
+                str(R.string.three_function_direction),
+                str(R.string.three_function_id), ""
+            ),
+            listOf(
+                str(R.string.three_function_distance),
+                str(R.string.three_function_two_ids), ""
+            ),
+            listOf(
+                str(R.string.three_function_touches),
+                str(R.string.three_function_two_ids), ""
+            ),
+            listOf(
+                str(R.string.three_function_on_ground),
+                str(R.string.three_function_id), ""
+            ),
+            listOf(
+                str(R.string.three_function_touched_by_finger),
+                str(R.string.three_function_id), ""
             )
         )
 

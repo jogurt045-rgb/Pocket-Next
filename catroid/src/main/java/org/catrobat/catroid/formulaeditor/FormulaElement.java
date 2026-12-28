@@ -61,6 +61,7 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 import androidx.annotation.Nullable;
+import org.catrobat.catroid.stage.three.World3DFunctions;
 
 import static org.catrobat.catroid.formulaeditor.Functions.IF_THEN_ELSE;
 import static org.catrobat.catroid.formulaeditor.InternTokenType.BRACKET_CLOSE;
@@ -488,6 +489,15 @@ public class FormulaElement implements Serializable {
 						.tryInterpretFunctionColorTouchesColor(arguments.get(0), arguments.get(1)));
 			case CAMERA_DISTANCE_AT_XY:
 				return cameraDistanceAt(scope, arguments);
+			case THREE_X:
+			case THREE_Y:
+			case THREE_Z:
+			case THREE_DIRECTION:
+			case THREE_DISTANCE:
+			case THREE_TOUCHES:
+			case THREE_ON_GROUND:
+			case THREE_TOUCHED_BY_FINGER:
+				return World3DFunctions.interpret(function, arguments);
 			case COLOR_AT_XY:
 				return new ColorAtXYDetection(scope, StageActivity.stageListener)
 						.tryInterpretFunctionColorAtXY(arguments.get(0), arguments.get(1));

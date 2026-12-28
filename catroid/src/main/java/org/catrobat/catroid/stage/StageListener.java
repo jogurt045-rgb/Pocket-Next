@@ -111,6 +111,9 @@ import androidx.annotation.NonNull;
 import androidx.annotation.VisibleForTesting;
 import kotlin.Unit;
 import kotlinx.coroutines.GlobalScope;
+import org.catrobat.catroid.stage.three.StageWorlds;
+import org.catrobat.catroid.stage.three.WorldController;
+import org.catrobat.catroid.stage.three.WorldLayer;
 
 import static org.catrobat.catroid.common.Constants.SCREENSHOT_AUTOMATIC_FILE_NAME;
 import static org.catrobat.catroid.common.Constants.SCREENSHOT_MANUAL_FILE_NAME;
@@ -183,6 +186,7 @@ public class StageListener implements ApplicationListener {
 
 	private static final long JOYSTICK_VIBRATION_MILLISECONDS = 25;
 
+	private static final int Z_LAYER_WORLD = 1;
 	private static final int Z_LAYER_VIDEO = 1;
 	private static final int Z_LAYER_PEN_ACTOR = 1;
 	private static final int Z_LAYER_EMBROIDERY_ACTOR = 2;
@@ -204,6 +208,7 @@ public class StageListener implements ApplicationListener {
 	private final JoystickRenderer joystickRenderer = new JoystickRenderer();
 	private final VideoController videoController = StageVideos.createController();
 	private final VideoRenderer videoRenderer = new VideoRenderer(videoController);
+	private final WorldController worldController = StageWorlds.createController(joystickController, gamepadInput);
 	private final StageExitController stageExitController = new StageExitController(() -> project,
 			this::getGamepadUsage);
 
@@ -232,6 +237,7 @@ public class StageListener implements ApplicationListener {
 		}
 		joystickController.startScene(scene.getName(), virtualWidth, virtualHeight);
 		videoController.startScene(scene.getName());
+		worldController.startScene(scene, virtualWidth, virtualHeight);
 		initScreenMode();
 		initStageInputListener();
 		screenshotSaver = new ScreenshotSaver(Gdx.files, getScreenshotPath(), screenshotWidth,
@@ -337,6 +343,10 @@ public class StageListener implements ApplicationListener {
 		VideoLayer videoLayer = new VideoLayer(videoRenderer, virtualWidth, virtualHeight);
 		stage.addActor(videoLayer);
 		videoLayer.setZIndex(Z_LAYER_VIDEO);
+
+		WorldLayer worldLayer = new WorldLayer(worldController, viewPort, virtualWidth, virtualHeight);
+		stage.addActor(worldLayer);
+		worldLayer.setZIndex(Z_LAYER_WORLD);
 	}
 
 	public void cloneSpriteAndAddToStage(Sprite cloneMe) {
@@ -483,6 +493,7 @@ public class StageListener implements ApplicationListener {
 		} else {
 			joystickController.continueScene(scene.getName());
 			videoController.continueScene(scene.getName());
+			worldController.continueScene(scene);
 			resume();
 		}
 		initInputProcessor();
@@ -617,6 +628,8 @@ public class StageListener implements ApplicationListener {
 			gamepadInput.reset();
 			joystickController.reset();
 			videoController.reset();
+			worldController.reset();
+			worldController.startScene(scene, virtualWidth, virtualHeight);
 
 			physicsWorld = scene.resetPhysicsWorld();
 
@@ -660,6 +673,7 @@ public class StageListener implements ApplicationListener {
 			float deltaTime = Gdx.graphics.getDeltaTime();
 			joystickController.onFrame(deltaTime);
 			videoController.onFrame();
+			worldController.onFrame(deltaTime);
 
 			LookImages.advanceTime(deltaTime);
 			runActions(deltaTime);
@@ -809,6 +823,7 @@ public class StageListener implements ApplicationListener {
 		joystickRenderer.dispose();
 		videoController.reset();
 		videoRenderer.dispose();
+		worldController.dispose();
 
 		disposeTextures();
 		disposeClonedSprites();
@@ -967,6 +982,10 @@ public class StageListener implements ApplicationListener {
 	}
 
 	@NonNull
+	public WorldController getWorldController() {
+		return worldController;
+	}
+
 	public VideoController getVideoController() {
 		return videoController;
 	}

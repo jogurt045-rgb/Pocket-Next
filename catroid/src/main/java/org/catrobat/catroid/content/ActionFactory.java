@@ -69,6 +69,7 @@ import org.catrobat.catroid.content.actions.FinishStageAction;
 import org.catrobat.catroid.content.actions.FlashAction;
 import org.catrobat.catroid.content.actions.ForItemInUserListAction;
 import org.catrobat.catroid.content.actions.ForVariableFromToAction;
+import org.catrobat.catroid.content.actions.Glide3DAction;
 import org.catrobat.catroid.content.actions.GlideToPhysicsAction;
 import org.catrobat.catroid.content.actions.GoNStepsBackAction;
 import org.catrobat.catroid.content.actions.GoThroughAction;
@@ -199,6 +200,8 @@ import org.catrobat.catroid.content.actions.WaitTillIdleAction;
 import org.catrobat.catroid.content.actions.WaitUntilAction;
 import org.catrobat.catroid.content.actions.WaitUntilJoystickAction;
 import org.catrobat.catroid.content.actions.WebRequestAction;
+import org.catrobat.catroid.content.actions.WorldCommand;
+import org.catrobat.catroid.content.actions.WorldCommandAction;
 import org.catrobat.catroid.content.actions.WriteEmbroideryToFileAction;
 import org.catrobat.catroid.content.actions.WriteUserDataOnDeviceAction;
 import org.catrobat.catroid.content.actions.WriteVariableToFileAction;
@@ -1718,6 +1721,23 @@ public class ActionFactory extends Actions {
 		PlayVideoAndWaitAction action = action(PlayVideoAndWaitAction.class);
 		action.setScope(new Scope(ProjectManager.getInstance().getCurrentProject(), sprite, sequence));
 		action.setVideoId(videoId);
+		return action;
+	}
+
+	public Action createWorldCommandAction(Sprite sprite, SequenceAction sequence, WorldCommand command) {
+		WorldCommandAction action = action(WorldCommandAction.class);
+		action.setScope(new Scope(ProjectManager.getInstance().getCurrentProject(), sprite, sequence));
+		action.setCommand(command);
+		return action;
+	}
+
+	public Action createGlide3DAction(Sprite sprite, SequenceAction sequence, Formula id, Formula seconds,
+			List<Formula> target) {
+		Glide3DAction action = action(Glide3DAction.class);
+		action.setScope(new Scope(ProjectManager.getInstance().getCurrentProject(), sprite, sequence));
+		action.setId(id);
+		action.setSeconds(seconds);
+		action.setTarget(target);
 		return action;
 	}
 

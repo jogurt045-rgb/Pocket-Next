@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">Rnu taɣawsa 3D</string>
+    <string name="three_object">Taɣawsa 3D</string>
+    <string name="three_remove_all">Kkes akk tiɣawsiwin 3D</string>
+    <string name="three_forward">Ddu ɣer sdat</string>
+    <string name="three_turn">Zzi</string>
+    <string name="three_play_animation">Sekker anezwu</string>
+    <string name="three_stop_animation">Seḥbes anezwu</string>
+    <string name="three_jump">Neggez</string>
+    <string name="three_height">tehri</string>
+    <string name="three_distance">ameccaq</string>
+    <string name="three_camera">Takamirat 3D</string>
+    <string name="three_camera_follows">Takamirat 3D teṭṭafar</string>
+    <string name="three_follow_behind">seg deffir</string>
+    <string name="three_follow_same_side">yal tikkelt seg yiwet n tama</string>
+    <string name="three_follow_eyes">s wallen-is</string>
+    <string name="three_view_angle">tiɣmert n tmuɣli</string>
+    <string name="three_world">Amaḍal 3D</string>
+    <string name="three_reset">Wennez amaḍal 3D</string>
+    <string name="three_sky">ini n yigenni</string>
+    <string name="three_light_direction">tanila n tafat</string>
+    <string name="three_shadows">tili</string>
+    <string name="three_gravity">taẓayt</string>
+    <string name="three_cube">akub</string>
+    <string name="three_sphere">takurt</string>
+    <string name="three_cylinder">asṭwan</string>
+    <string name="three_cone">akunan</string>
+    <string name="three_ground">akal</string>
+    <string name="three_behavior">Tikli</string>
+    <string name="three_behavior_solid">d uṣliḍ</string>
+    <string name="three_behavior_falling">iɣelli</string>
+    <string name="three_behavior_none">wiyaḍ zerrin degs</string>
+    <string name="three_function_x">x n tɣawsa 3D</string>
+    <string name="three_function_y">y n tɣawsa 3D</string>
+    <string name="three_function_z">z n tɣawsa 3D</string>
+    <string name="three_function_direction">tanila n tɣawsa 3D</string>
+    <string name="three_function_distance">ameccaq gar tɣawsiwin 3D</string>
+    <string name="three_function_touches">tiɣawsiwin 3D ttemyennalent</string>
+    <string name="three_function_on_ground">taɣawsa 3D tbedd ɣef kra</string>
+    <string name="three_function_touched_by_finger">aḍad yennul taɣawsa 3D</string>
+    <string name="three_editor">Amaẓrag 3D</string>
+    <string name="three_position">Ideg</string>
+    <string name="three_animation">Anezwu</string>
+    <string name="three_no_animation">ulac anezwu</string>
+    <string name="three_grid">Seɣti ɣer uferrug</string>
+    <string name="three_drop">Sers ɣef wakal</string>
+    <string name="three_use_view">Bdu s tmuɣli-a</string>
+    <string name="three_show_all">Sken tamuɣli n tazwara</string>
+    <string name="three_hint">Sit ɣef + akken ad ternuḍ taɣawsa 3D. Yiwen uḍad yezzay tamuɣli, sin iḍudan smuttuyen-tt.</string>
+    <string name="three_error_missing">Ulac afaylu 3D s usulay “%1$s”. Rnu-t ɣer ifuyla n usenfar.</string>
+    <string name="three_error_part">Tamudemt 3D teḥwaǧ afaylu “%1$s”. Rnu-t daɣen ɣer ifuyla n usenfar.</string>
+    <string name="three_error_unreadable">Ur izmir ara ad yeldi ufaylu 3D “%1$s”.</string>
+    <string name="three_error_images">Xuṣṣent tugniwin n tmudemt 3D: %1$s</string>
+</resources>

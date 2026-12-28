@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">Tambah objek 3D</string>
+    <string name="three_object">Objek 3D</string>
+    <string name="three_remove_all">Hapus semua objek 3D</string>
+    <string name="three_forward">Maju</string>
+    <string name="three_turn">Putar</string>
+    <string name="three_play_animation">Putar animasi</string>
+    <string name="three_stop_animation">Hentikan animasi</string>
+    <string name="three_jump">Lompat</string>
+    <string name="three_height">tinggi</string>
+    <string name="three_distance">jarak</string>
+    <string name="three_camera">Kamera 3D</string>
+    <string name="three_camera_follows">Kamera 3D mengikuti</string>
+    <string name="three_follow_behind">dari belakang</string>
+    <string name="three_follow_same_side">selalu dari sisi yang sama</string>
+    <string name="three_follow_eyes">melalui matanya</string>
+    <string name="three_view_angle">sudut pandang</string>
+    <string name="three_world">Dunia 3D</string>
+    <string name="three_reset">Atur ulang dunia 3D</string>
+    <string name="three_sky">warna langit</string>
+    <string name="three_light_direction">arah cahaya</string>
+    <string name="three_shadows">bayangan</string>
+    <string name="three_gravity">gravitasi</string>
+    <string name="three_cube">kubus</string>
+    <string name="three_sphere">bola</string>
+    <string name="three_cylinder">tabung</string>
+    <string name="three_cone">kerucut</string>
+    <string name="three_ground">tanah</string>
+    <string name="three_behavior">Perilaku</string>
+    <string name="three_behavior_solid">padat</string>
+    <string name="three_behavior_falling">jatuh</string>
+    <string name="three_behavior_none">yang lain menembusnya</string>
+    <string name="three_function_x">x objek 3D</string>
+    <string name="three_function_y">y objek 3D</string>
+    <string name="three_function_z">z objek 3D</string>
+    <string name="three_function_direction">arah objek 3D</string>
+    <string name="three_function_distance">jarak antara objek 3D</string>
+    <string name="three_function_touches">objek 3D bersentuhan</string>
+    <string name="three_function_on_ground">objek 3D berdiri di atas sesuatu</string>
+    <string name="three_function_touched_by_finger">jari menyentuh objek 3D</string>
+    <string name="three_editor">Editor 3D</string>
+    <string name="three_position">Posisi</string>
+    <string name="three_animation">Animasi</string>
+    <string name="three_no_animation">tanpa animasi</string>
+    <string name="three_grid">Paskan ke kisi</string>
+    <string name="three_drop">Letakkan di tanah</string>
+    <string name="three_use_view">Mulai dengan tampilan ini</string>
+    <string name="three_show_all">Tampilkan tampilan awal</string>
+    <string name="three_hint">Ketuk + untuk menambah objek 3D. Satu jari memutar tampilan, dua jari menggesernya.</string>
+    <string name="three_error_missing">Tidak ada file 3D dengan ID “%1$s”. Tambahkan ke file proyek.</string>
+    <string name="three_error_part">Model 3D memerlukan file “%1$s”. Tambahkan juga ke file proyek.</string>
+    <string name="three_error_unreadable">File 3D “%1$s” tidak dapat dibuka.</string>
+    <string name="three_error_images">Gambar model 3D tidak ada: %1$s</string>
+</resources>

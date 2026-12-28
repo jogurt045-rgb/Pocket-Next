@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">Aggiungi oggetto 3D</string>
+    <string name="three_object">Oggetto 3D</string>
+    <string name="three_remove_all">Rimuovi tutti gli oggetti 3D</string>
+    <string name="three_forward">Muovi avanti</string>
+    <string name="three_turn">Ruota</string>
+    <string name="three_play_animation">Riproduci animazione</string>
+    <string name="three_stop_animation">Ferma animazione</string>
+    <string name="three_jump">Salta</string>
+    <string name="three_height">altezza</string>
+    <string name="three_distance">distanza</string>
+    <string name="three_camera">Telecamera 3D</string>
+    <string name="three_camera_follows">La telecamera 3D segue</string>
+    <string name="three_follow_behind">da dietro</string>
+    <string name="three_follow_same_side">sempre dallo stesso lato</string>
+    <string name="three_follow_eyes">attraverso i suoi occhi</string>
+    <string name="three_view_angle">angolo di visuale</string>
+    <string name="three_world">Mondo 3D</string>
+    <string name="three_reset">Reimposta mondo 3D</string>
+    <string name="three_sky">colore del cielo</string>
+    <string name="three_light_direction">direzione della luce</string>
+    <string name="three_shadows">ombre</string>
+    <string name="three_gravity">gravità</string>
+    <string name="three_cube">cubo</string>
+    <string name="three_sphere">sfera</string>
+    <string name="three_cylinder">cilindro</string>
+    <string name="three_cone">cono</string>
+    <string name="three_ground">terreno</string>
+    <string name="three_behavior">Comportamento</string>
+    <string name="three_behavior_solid">solido</string>
+    <string name="three_behavior_falling">cade</string>
+    <string name="three_behavior_none">gli altri lo attraversano</string>
+    <string name="three_function_x">x dell\'oggetto 3D</string>
+    <string name="three_function_y">y dell\'oggetto 3D</string>
+    <string name="three_function_z">z dell\'oggetto 3D</string>
+    <string name="three_function_direction">direzione dell\'oggetto 3D</string>
+    <string name="three_function_distance">distanza tra oggetti 3D</string>
+    <string name="three_function_touches">gli oggetti 3D si toccano</string>
+    <string name="three_function_on_ground">l\'oggetto 3D è appoggiato su qualcosa</string>
+    <string name="three_function_touched_by_finger">il dito tocca l\'oggetto 3D</string>
+    <string name="three_editor">Editor 3D</string>
+    <string name="three_position">Posizione</string>
+    <string name="three_animation">Animazione</string>
+    <string name="three_no_animation">nessuna animazione</string>
+    <string name="three_grid">Aggancia alla griglia</string>
+    <string name="three_drop">Metti a terra</string>
+    <string name="three_use_view">Inizia con questa vista</string>
+    <string name="three_show_all">Mostra vista iniziale</string>
+    <string name="three_hint">Tocca + per aggiungere un oggetto 3D. Un dito ruota la vista, due dita la spostano.</string>
+    <string name="three_error_missing">Non c\'è alcun file 3D con l\'ID “%1$s”. Aggiungilo ai file del progetto.</string>
+    <string name="three_error_part">Il modello 3D ha bisogno del file “%1$s”. Aggiungi anche questo ai file del progetto.</string>
+    <string name="three_error_unreadable">Impossibile aprire il file 3D “%1$s”.</string>
+    <string name="three_error_images">Mancano immagini del modello 3D: %1$s</string>
+</resources>

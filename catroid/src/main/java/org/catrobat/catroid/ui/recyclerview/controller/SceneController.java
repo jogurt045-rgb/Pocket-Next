@@ -40,6 +40,7 @@ import org.catrobat.catroid.utils.FileMetaDataExtractor;
 
 import java.io.File;
 import java.io.IOException;
+import org.catrobat.catroid.three.SceneFile;
 
 import static org.catrobat.catroid.common.Constants.IMAGE_DIRECTORY_NAME;
 import static org.catrobat.catroid.common.Constants.SCREENSHOT_AUTOMATIC_FILE_NAME;
@@ -112,8 +113,16 @@ public class SceneController {
 		}
 
 		copyScreenshot(sceneToCopy.getDirectory(), scene.getDirectory());
+		copy3DObjects(sceneToCopy.getDirectory(), scene.getDirectory());
 
 		return scene;
+	}
+
+	private void copy3DObjects(File sourceDirectory, File destinationDirectory) throws IOException {
+		File sceneFile = new File(sourceDirectory, SceneFile.NAME);
+		if (sceneFile.exists()) {
+			copyFileToDir(sceneFile, destinationDirectory);
+		}
 	}
 
 	private void copyScreenshot(File sourceDirectory, File destinationDirectory) {
@@ -154,6 +163,7 @@ public class SceneController {
 		}
 
 		copyScreenshot(sceneToPack.getDirectory(), scene.getDirectory());
+		copy3DObjects(sceneToPack.getDirectory(), scene.getDirectory());
 
 		return scene;
 	}

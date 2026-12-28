@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">Thêm vật thể 3D</string>
+    <string name="three_object">Vật thể 3D</string>
+    <string name="three_remove_all">Xóa mọi vật thể 3D</string>
+    <string name="three_forward">Tiến lên</string>
+    <string name="three_turn">Xoay</string>
+    <string name="three_play_animation">Phát hoạt ảnh</string>
+    <string name="three_stop_animation">Dừng hoạt ảnh</string>
+    <string name="three_jump">Nhảy</string>
+    <string name="three_height">độ cao</string>
+    <string name="three_distance">khoảng cách</string>
+    <string name="three_camera">Camera 3D</string>
+    <string name="three_camera_follows">Camera 3D đi theo</string>
+    <string name="three_follow_behind">từ phía sau</string>
+    <string name="three_follow_same_side">luôn từ cùng một phía</string>
+    <string name="three_follow_eyes">qua mắt của nó</string>
+    <string name="three_view_angle">góc nhìn</string>
+    <string name="three_world">Thế giới 3D</string>
+    <string name="three_reset">Đặt lại thế giới 3D</string>
+    <string name="three_sky">màu bầu trời</string>
+    <string name="three_light_direction">hướng ánh sáng</string>
+    <string name="three_shadows">bóng đổ</string>
+    <string name="three_gravity">trọng lực</string>
+    <string name="three_cube">khối lập phương</string>
+    <string name="three_sphere">quả cầu</string>
+    <string name="three_cylinder">hình trụ</string>
+    <string name="three_cone">hình nón</string>
+    <string name="three_ground">mặt đất</string>
+    <string name="three_behavior">Hành vi</string>
+    <string name="three_behavior_solid">rắn</string>
+    <string name="three_behavior_falling">rơi</string>
+    <string name="three_behavior_none">vật khác đi xuyên qua</string>
+    <string name="three_function_x">x của vật thể 3D</string>
+    <string name="three_function_y">y của vật thể 3D</string>
+    <string name="three_function_z">z của vật thể 3D</string>
+    <string name="three_function_direction">hướng của vật thể 3D</string>
+    <string name="three_function_distance">khoảng cách giữa các vật thể 3D</string>
+    <string name="three_function_touches">các vật thể 3D chạm nhau</string>
+    <string name="three_function_on_ground">vật thể 3D đứng trên thứ gì đó</string>
+    <string name="three_function_touched_by_finger">ngón tay chạm vật thể 3D</string>
+    <string name="three_editor">Trình sửa 3D</string>
+    <string name="three_position">Vị trí</string>
+    <string name="three_animation">Hoạt ảnh</string>
+    <string name="three_no_animation">không có hoạt ảnh</string>
+    <string name="three_grid">Bám vào lưới</string>
+    <string name="three_drop">Đặt xuống đất</string>
+    <string name="three_use_view">Bắt đầu với góc nhìn này</string>
+    <string name="three_show_all">Hiện góc nhìn ban đầu</string>
+    <string name="three_hint">Nhấn + để thêm vật thể 3D. Một ngón tay xoay góc nhìn, hai ngón tay di chuyển nó.</string>
+    <string name="three_error_missing">Không có tệp 3D nào với ID “%1$s”. Hãy thêm vào tệp dự án.</string>
+    <string name="three_error_part">Mô hình 3D cần tệp “%1$s”. Hãy thêm cả tệp đó vào tệp dự án.</string>
+    <string name="three_error_unreadable">Không thể mở tệp 3D “%1$s”.</string>
+    <string name="three_error_images">Thiếu hình ảnh của mô hình 3D: %1$s</string>
+</resources>

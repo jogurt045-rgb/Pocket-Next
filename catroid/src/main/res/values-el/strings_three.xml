@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">Προσθήκη αντικειμένου 3D</string>
+    <string name="three_object">Αντικείμενο 3D</string>
+    <string name="three_remove_all">Κατάργηση όλων των αντικειμένων 3D</string>
+    <string name="three_forward">Κίνηση μπροστά</string>
+    <string name="three_turn">Στροφή</string>
+    <string name="three_play_animation">Αναπαραγωγή κίνησης</string>
+    <string name="three_stop_animation">Διακοπή κίνησης</string>
+    <string name="three_jump">Άλμα</string>
+    <string name="three_height">ύψος</string>
+    <string name="three_distance">απόσταση</string>
+    <string name="three_camera">Κάμερα 3D</string>
+    <string name="three_camera_follows">Η κάμερα 3D ακολουθεί</string>
+    <string name="three_follow_behind">από πίσω</string>
+    <string name="three_follow_same_side">πάντα από την ίδια πλευρά</string>
+    <string name="three_follow_eyes">μέσα από τα μάτια του</string>
+    <string name="three_view_angle">γωνία θέασης</string>
+    <string name="three_world">Κόσμος 3D</string>
+    <string name="three_reset">Επαναφορά κόσμου 3D</string>
+    <string name="three_sky">χρώμα ουρανού</string>
+    <string name="three_light_direction">κατεύθυνση φωτός</string>
+    <string name="three_shadows">σκιές</string>
+    <string name="three_gravity">βαρύτητα</string>
+    <string name="three_cube">κύβος</string>
+    <string name="three_sphere">σφαίρα</string>
+    <string name="three_cylinder">κύλινδρος</string>
+    <string name="three_cone">κώνος</string>
+    <string name="three_ground">έδαφος</string>
+    <string name="three_behavior">Συμπεριφορά</string>
+    <string name="three_behavior_solid">συμπαγές</string>
+    <string name="three_behavior_falling">πέφτει</string>
+    <string name="three_behavior_none">τα άλλα περνούν μέσα του</string>
+    <string name="three_function_x">x αντικειμένου 3D</string>
+    <string name="three_function_y">y αντικειμένου 3D</string>
+    <string name="three_function_z">z αντικειμένου 3D</string>
+    <string name="three_function_direction">κατεύθυνση αντικειμένου 3D</string>
+    <string name="three_function_distance">απόσταση μεταξύ αντικειμένων 3D</string>
+    <string name="three_function_touches">τα αντικείμενα 3D αγγίζονται</string>
+    <string name="three_function_on_ground">το αντικείμενο 3D στέκεται πάνω σε κάτι</string>
+    <string name="three_function_touched_by_finger">δάχτυλο αγγίζει το αντικείμενο 3D</string>
+    <string name="three_editor">Επεξεργαστής 3D</string>
+    <string name="three_position">Θέση</string>
+    <string name="three_animation">Κίνηση</string>
+    <string name="three_no_animation">χωρίς κίνηση</string>
+    <string name="three_grid">Στοίχιση στο πλέγμα</string>
+    <string name="three_drop">Τοποθέτηση στο έδαφος</string>
+    <string name="three_use_view">Έναρξη με αυτήν την προβολή</string>
+    <string name="three_show_all">Εμφάνιση αρχικής προβολής</string>
+    <string name="three_hint">Πατήστε + για να προσθέσετε αντικείμενο 3D. Ένα δάχτυλο στρέφει την προβολή, δύο δάχτυλα τη μετακινούν.</string>
+    <string name="three_error_missing">Δεν υπάρχει αρχείο 3D με το ID “%1$s”. Προσθέστε το στα αρχεία του έργου.</string>
+    <string name="three_error_part">Το μοντέλο 3D χρειάζεται το αρχείο “%1$s”. Προσθέστε και αυτό στα αρχεία του έργου.</string>
+    <string name="three_error_unreadable">Δεν ήταν δυνατό το άνοιγμα του αρχείου 3D “%1$s”.</string>
+    <string name="three_error_images">Λείπουν εικόνες του μοντέλου 3D: %1$s</string>
+</resources>

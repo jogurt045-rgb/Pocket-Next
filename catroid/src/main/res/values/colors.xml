@@ -131,6 +131,7 @@
      <color name="brick_color_black">#323331</color>
      <color name="brick_color_winered">#910D06</color>
      <color name="brick_color_raspberry">#aa274e</color>
+     <color name="brick_color_indigo">#4C50C8</color>
      <color name="miui_warning_text">@color/md_on_surface_variant</color>
 
     <!-- Bar of the color pipette: system tone 40, so that its white icons stay readable -->

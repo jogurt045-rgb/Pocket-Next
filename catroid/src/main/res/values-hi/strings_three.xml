@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">3D वस्तु जोड़ें</string>
+    <string name="three_object">3D वस्तु</string>
+    <string name="three_remove_all">सभी 3D वस्तुएँ हटाएँ</string>
+    <string name="three_forward">आगे बढ़ें</string>
+    <string name="three_turn">घुमाएँ</string>
+    <string name="three_play_animation">एनिमेशन चलाएँ</string>
+    <string name="three_stop_animation">एनिमेशन रोकें</string>
+    <string name="three_jump">कूदें</string>
+    <string name="three_height">ऊँचाई</string>
+    <string name="three_distance">दूरी</string>
+    <string name="three_camera">3D कैमरा</string>
+    <string name="three_camera_follows">3D कैमरा पीछा करे</string>
+    <string name="three_follow_behind">पीछे से</string>
+    <string name="three_follow_same_side">हमेशा एक ही ओर से</string>
+    <string name="three_follow_eyes">उसकी आँखों से</string>
+    <string name="three_view_angle">देखने का कोण</string>
+    <string name="three_world">3D दुनिया</string>
+    <string name="three_reset">3D दुनिया रीसेट करें</string>
+    <string name="three_sky">आसमान का रंग</string>
+    <string name="three_light_direction">रोशनी की दिशा</string>
+    <string name="three_shadows">परछाइयाँ</string>
+    <string name="three_gravity">गुरुत्वाकर्षण</string>
+    <string name="three_cube">घन</string>
+    <string name="three_sphere">गेंद</string>
+    <string name="three_cylinder">बेलन</string>
+    <string name="three_cone">शंकु</string>
+    <string name="three_ground">ज़मीन</string>
+    <string name="three_behavior">व्यवहार</string>
+    <string name="three_behavior_solid">ठोस</string>
+    <string name="three_behavior_falling">गिरती है</string>
+    <string name="three_behavior_none">दूसरे इसके आर-पार जाते हैं</string>
+    <string name="three_function_x">3D वस्तु का x</string>
+    <string name="three_function_y">3D वस्तु का y</string>
+    <string name="three_function_z">3D वस्तु का z</string>
+    <string name="three_function_direction">3D वस्तु का दिशा</string>
+    <string name="three_function_distance">3D वस्तुओं के बीच की दूरी</string>
+    <string name="three_function_touches">3D वस्तुएँ छू रही हैं</string>
+    <string name="three_function_on_ground">3D वस्तु किसी चीज़ पर खड़ी है</string>
+    <string name="three_function_touched_by_finger">उँगली 3D वस्तु को छू रही है</string>
+    <string name="three_editor">3D संपादक</string>
+    <string name="three_position">स्थिति</string>
+    <string name="three_animation">एनिमेशन</string>
+    <string name="three_no_animation">कोई एनिमेशन नहीं</string>
+    <string name="three_grid">ग्रिड से मिलाएँ</string>
+    <string name="three_drop">ज़मीन पर रखें</string>
+    <string name="three_use_view">इसी दृश्य से शुरू करें</string>
+    <string name="three_show_all">शुरुआती दृश्य दिखाएँ</string>
+    <string name="three_hint">3D वस्तु जोड़ने के लिए + पर टैप करें। एक उँगली दृश्य घुमाती है, दो उँगलियाँ उसे खिसकाती हैं।</string>
+    <string name="three_error_missing">ID “%1$s” वाली कोई 3D फ़ाइल नहीं है। इसे प्रोजेक्ट फ़ाइलों में जोड़ें।</string>
+    <string name="three_error_part">3D मॉडल को फ़ाइल “%1$s” चाहिए। इसे भी प्रोजेक्ट फ़ाइलों में जोड़ें।</string>
+    <string name="three_error_unreadable">3D फ़ाइल “%1$s” नहीं खुल सकी।</string>
+    <string name="three_error_images">3D मॉडल की छवियाँ नहीं मिलीं: %1$s</string>
+</resources>

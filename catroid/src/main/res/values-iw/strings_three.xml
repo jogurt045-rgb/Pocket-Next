@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">הוספת עצם תלת־ממדי</string>
+    <string name="three_object">עצם תלת־ממדי</string>
+    <string name="three_remove_all">הסרת כל העצמים התלת־ממדיים</string>
+    <string name="three_forward">תנועה קדימה</string>
+    <string name="three_turn">סיבוב</string>
+    <string name="three_play_animation">הפעלת הנפשה</string>
+    <string name="three_stop_animation">עצירת הנפשה</string>
+    <string name="three_jump">קפיצה</string>
+    <string name="three_height">גובה</string>
+    <string name="three_distance">מרחק</string>
+    <string name="three_camera">מצלמה תלת־ממדית</string>
+    <string name="three_camera_follows">המצלמה עוקבת אחרי</string>
+    <string name="three_follow_behind">מאחור</string>
+    <string name="three_follow_same_side">תמיד מאותו צד</string>
+    <string name="three_follow_eyes">דרך עיניו</string>
+    <string name="three_view_angle">זווית ראייה</string>
+    <string name="three_world">עולם תלת־ממדי</string>
+    <string name="three_reset">איפוס העולם התלת־ממדי</string>
+    <string name="three_sky">צבע השמיים</string>
+    <string name="three_light_direction">כיוון האור</string>
+    <string name="three_shadows">צללים</string>
+    <string name="three_gravity">כוח משיכה</string>
+    <string name="three_cube">קובייה</string>
+    <string name="three_sphere">כדור</string>
+    <string name="three_cylinder">גליל</string>
+    <string name="three_cone">חרוט</string>
+    <string name="three_ground">קרקע</string>
+    <string name="three_behavior">התנהגות</string>
+    <string name="three_behavior_solid">מוצק</string>
+    <string name="three_behavior_falling">נופל</string>
+    <string name="three_behavior_none">אחרים עוברים דרכו</string>
+    <string name="three_function_x">x של עצם תלת־ממדי</string>
+    <string name="three_function_y">y של עצם תלת־ממדי</string>
+    <string name="three_function_z">z של עצם תלת־ממדי</string>
+    <string name="three_function_direction">כיוון של עצם תלת־ממדי</string>
+    <string name="three_function_distance">מרחק בין עצמים תלת־ממדיים</string>
+    <string name="three_function_touches">עצמים תלת־ממדיים נוגעים</string>
+    <string name="three_function_on_ground">העצם התלת־ממדי עומד על משהו</string>
+    <string name="three_function_touched_by_finger">אצבע נוגעת בעצם התלת־ממדי</string>
+    <string name="three_editor">עורך תלת־ממד</string>
+    <string name="three_position">מיקום</string>
+    <string name="three_animation">הנפשה</string>
+    <string name="three_no_animation">ללא הנפשה</string>
+    <string name="three_grid">הצמדה לרשת</string>
+    <string name="three_drop">הנחה על הקרקע</string>
+    <string name="three_use_view">התחלה בתצוגה הזו</string>
+    <string name="three_show_all">הצגת תצוגת ההתחלה</string>
+    <string name="three_hint">הקישו על + כדי להוסיף עצם תלת־ממדי. אצבע אחת מסובבת את התצוגה, שתי אצבעות מזיזות אותה.</string>
+    <string name="three_error_missing">אין קובץ תלת־ממד עם המזהה “%1$s”. הוסיפו אותו לקובצי הפרויקט.</string>
+    <string name="three_error_part">המודל התלת־ממדי צריך את הקובץ “%1$s”. הוסיפו גם אותו לקובצי הפרויקט.</string>
+    <string name="three_error_unreadable">לא ניתן לפתוח את קובץ התלת־ממד “%1$s”.</string>
+    <string name="three_error_images">חסרות תמונות של המודל התלת־ממדי: %1$s</string>
+</resources>

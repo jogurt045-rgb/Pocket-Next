@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">Tinye ihe 3D</string>
+    <string name="three_object">Ihe 3D</string>
+    <string name="three_remove_all">Wepụ ihe 3D niile</string>
+    <string name="three_forward">Gaa n\'ihu</string>
+    <string name="three_turn">Tụgharịa</string>
+    <string name="three_play_animation">Kpọọ ihe ngosi</string>
+    <string name="three_stop_animation">Kwụsị ihe ngosi</string>
+    <string name="three_jump">Wụlie elu</string>
+    <string name="three_height">ịdị elu</string>
+    <string name="three_distance">anya</string>
+    <string name="three_camera">Igwefoto 3D</string>
+    <string name="three_camera_follows">Igwefoto 3D na-eso</string>
+    <string name="three_follow_behind">site n\'azụ</string>
+    <string name="three_follow_same_side">mgbe niile n\'otu akụkụ</string>
+    <string name="three_follow_eyes">site n\'anya ya</string>
+    <string name="three_view_angle">akụkụ nlele</string>
+    <string name="three_world">Ụwa 3D</string>
+    <string name="three_reset">Tọgharịa ụwa 3D</string>
+    <string name="three_sky">agba eluigwe</string>
+    <string name="three_light_direction">ntụziaka ìhè</string>
+    <string name="three_shadows">onyinyo</string>
+    <string name="three_gravity">ike ndọda</string>
+    <string name="three_cube">cube</string>
+    <string name="three_sphere">bọọlụ</string>
+    <string name="three_cylinder">silinda</string>
+    <string name="three_cone">kọn</string>
+    <string name="three_ground">ala</string>
+    <string name="three_behavior">Omume</string>
+    <string name="three_behavior_solid">siri ike</string>
+    <string name="three_behavior_falling">na-ada</string>
+    <string name="three_behavior_none">ndị ọzọ na-agafe ya</string>
+    <string name="three_function_x">x nke ihe 3D</string>
+    <string name="three_function_y">y nke ihe 3D</string>
+    <string name="three_function_z">z nke ihe 3D</string>
+    <string name="three_function_direction">ụzọ nke ihe 3D</string>
+    <string name="three_function_distance">anya n\'etiti ihe 3D</string>
+    <string name="three_function_touches">ihe 3D na-emetụ ibe ha</string>
+    <string name="three_function_on_ground">ihe 3D guzo n\'elu ihe</string>
+    <string name="three_function_touched_by_finger">mkpịsị aka na-emetụ ihe 3D</string>
+    <string name="three_editor">Onye ndezi 3D</string>
+    <string name="three_position">Ọnọdụ</string>
+    <string name="three_animation">Ihe ngosi</string>
+    <string name="three_no_animation">enweghị ihe ngosi</string>
+    <string name="three_grid">Kwekọọ na grid</string>
+    <string name="three_drop">Dobe n\'ala</string>
+    <string name="three_use_view">Bido na nlele a</string>
+    <string name="three_show_all">Gosi nlele mbido</string>
+    <string name="three_hint">Pịa + iji tinye ihe 3D. Otu mkpịsị aka na-atụgharị nlele, abụọ na-ebugharị ya.</string>
+    <string name="three_error_missing">Enweghị faịlụ 3D nwere ID “%1$s”. Tinye ya na faịlụ ọrụ.</string>
+    <string name="three_error_part">Ụdị 3D chọrọ faịlụ “%1$s”. Tinyekwa ya na faịlụ ọrụ.</string>
+    <string name="three_error_unreadable">Enweghị ike imeghe faịlụ 3D “%1$s”.</string>
+    <string name="three_error_images">Foto nke ụdị 3D adịghị: %1$s</string>
+</resources>

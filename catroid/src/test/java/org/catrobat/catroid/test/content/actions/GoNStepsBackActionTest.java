@@ -55,14 +55,16 @@ public class GoNStepsBackActionTest {
 	private static final int STEPS = 13;
 	private static final String NOT_NUMERICAL_STRING = "NOT_NUMERICAL_STRING";
 	private final int backgroundLayer = 0;
-	private final int videoActorLayer = 1;
-	private final int plotActorLayer = 2;
-	private final int embroideryActorLayer = 3;
-	private final int penActorLayer = 4;
-	private final int realSpriteMinLayer = 5;
+	private final int worldActorLayer = 1;
+	private final int videoActorLayer = 2;
+	private final int plotActorLayer = 3;
+	private final int embroideryActorLayer = 4;
+	private final int penActorLayer = 5;
+	private final int realSpriteMinLayer = 6;
 	private final Formula steps = new Formula(STEPS);
 	private Project project;
 	private Sprite background;
+	private final Actor worldActor = new Actor();
 	private final Actor videoActor = new Actor();
 	private final Actor plotActor = new Actor();
 	private final Actor embroideryActor = new Actor();
@@ -84,11 +86,12 @@ public class GoNStepsBackActionTest {
 
 	/**
 	 * Puts the actors in the order in which StageListener.initActors() leaves them: the
-	 * background, the video, plot, embroidery and pen actors, then the objects.
+	 * background, the 3D world, the video, plot, embroidery and pen actors, then the objects.
 	 */
 	private Group addToStage(Sprite... sprites) {
 		Group stage = new Group();
 		stage.addActor(background.look);
+		stage.addActor(worldActor);
 		stage.addActor(videoActor);
 		stage.addActor(plotActor);
 		stage.addActor(embroideryActor);
@@ -109,6 +112,7 @@ public class GoNStepsBackActionTest {
 
 	private void assertBackgroundAndHelperActorsUnchanged() {
 		assertEquals(backgroundLayer, background.look.getZIndex());
+		assertEquals(worldActorLayer, worldActor.getZIndex());
 		assertEquals(videoActorLayer, videoActor.getZIndex());
 		assertEquals(plotActorLayer, plotActor.getZIndex());
 		assertEquals(embroideryActorLayer, embroideryActor.getZIndex());

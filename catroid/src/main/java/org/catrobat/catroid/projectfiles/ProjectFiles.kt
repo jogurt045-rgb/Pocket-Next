@@ -29,6 +29,7 @@ import com.google.gson.JsonParseException
 import com.google.gson.reflect.TypeToken
 import org.catrobat.catroid.ProjectManager
 import org.catrobat.catroid.common.Constants
+import org.catrobat.catroid.three.model.ModelFormats
 import java.io.File
 import java.io.IOException
 import java.io.InputStream
@@ -37,6 +38,9 @@ import java.io.InputStream
 data class ProjectFile(val id: String, val name: String, val file: File) {
     val isVideo: Boolean
         get() = file.extension.lowercase() in VIDEO_EXTENSIONS
+
+    val isModel: Boolean
+        get() = ModelFormats.isModel(file.name, file)
 
     private companion object {
         val VIDEO_EXTENSIONS = setOf("mp4", "m4v", "webm", "mkv", "3gp", "3g2", "mov", "ts")

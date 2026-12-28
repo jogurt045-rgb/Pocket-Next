@@ -73,6 +73,11 @@
         app:showAsAction="never"
         android:icon="@drawable/ic_folder"/>
     <item
+        android:id="@+id/three_editor"
+        android:title="@string/three_editor"
+        app:showAsAction="never"
+        android:icon="@drawable/ic_three_pos"/>
+    <item
         android:id="@+id/project_options"
         android:title="@string/project_options"
         app:showAsAction="never"

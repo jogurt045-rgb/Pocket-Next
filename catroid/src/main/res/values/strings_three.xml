@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_three" translatable="false">3D</string>
+    <string name="three_z" translatable="false">z:</string>
+    <string name="three_function_id" translatable="false">(\'object\')</string>
+    <string name="three_function_two_ids" translatable="false">(\'object\',\'object 2\')</string>
+    <string name="three_add">Add 3D object</string>
+    <string name="three_object">3D object</string>
+    <string name="three_remove_all">Remove all 3D objects</string>
+    <string name="three_forward">Move forward</string>
+    <string name="three_turn">Turn</string>
+    <string name="three_play_animation">Play animation</string>
+    <string name="three_stop_animation">Stop animation</string>
+    <string name="three_jump">Jump</string>
+    <string name="three_height">height</string>
+    <string name="three_distance">distance</string>
+    <string name="three_camera">3D camera</string>
+    <string name="three_camera_follows">3D camera follows</string>
+    <string name="three_follow_behind">from behind</string>
+    <string name="three_follow_same_side">always from the same side</string>
+    <string name="three_follow_eyes">through its eyes</string>
+    <string name="three_view_angle">angle of view</string>
+    <string name="three_world">3D world</string>
+    <string name="three_reset">Reset 3D world</string>
+    <string name="three_sky">sky color</string>
+    <string name="three_light_direction">direction of the light</string>
+    <string name="three_shadows">shadows</string>
+    <string name="three_gravity">gravity</string>
+    <string name="three_cube">cube</string>
+    <string name="three_sphere">ball</string>
+    <string name="three_cylinder">cylinder</string>
+    <string name="three_cone">cone</string>
+    <string name="three_ground">ground</string>
+    <string name="three_behavior">Behavior</string>
+    <string name="three_behavior_solid">solid</string>
+    <string name="three_behavior_falling">falls</string>
+    <string name="three_behavior_none">others go through it</string>
+    <string name="three_function_x">x of 3D object</string>
+    <string name="three_function_y">y of 3D object</string>
+    <string name="three_function_z">z of 3D object</string>
+    <string name="three_function_direction">direction of 3D object</string>
+    <string name="three_function_distance">distance between 3D objects</string>
+    <string name="three_function_touches">3D objects touch</string>
+    <string name="three_function_on_ground">3D object stands on something</string>
+    <string name="three_function_touched_by_finger">finger touches 3D object</string>
+    <string name="three_editor">3D editor</string>
+    <string name="three_position">Position</string>
+    <string name="three_animation">Animation</string>
+    <string name="three_no_animation">no animation</string>
+    <string name="three_grid">Snap to grid</string>
+    <string name="three_drop">Put on the ground</string>
+    <string name="three_use_view">Start with this view</string>
+    <string name="three_show_all">Show start view</string>
+    <string name="three_hint">Tap + to add a 3D object. One finger turns the view, two fingers move it.</string>
+    <string name="three_error_missing">There is no 3D file with the ID “%1$s”. Add it to the project files.</string>
+    <string name="three_error_part">The 3D model needs the file “%1$s”. Add it to the project files too.</string>
+    <string name="three_error_unreadable">The 3D file “%1$s” could not be opened.</string>
+    <string name="three_error_images">Images of the 3D model are missing: %1$s</string>
+</resources>

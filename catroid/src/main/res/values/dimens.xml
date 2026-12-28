@@ -93,4 +93,5 @@
     <dimen name="pocketmusic_fastscroller_handle_inset_bottom">3dp</dimen>
     <dimen name="pocketmusic_fastscroller_handle_clickable_width">50dp</dimen>
 
+    <dimen name="choice_icon_size">24dp</dimen>
 </resources>

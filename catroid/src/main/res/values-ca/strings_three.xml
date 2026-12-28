@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">Afegeix un objecte 3D</string>
+    <string name="three_object">Objecte 3D</string>
+    <string name="three_remove_all">Elimina tots els objectes 3D</string>
+    <string name="three_forward">Avança</string>
+    <string name="three_turn">Gira</string>
+    <string name="three_play_animation">Reprodueix l\'animació</string>
+    <string name="three_stop_animation">Atura l\'animació</string>
+    <string name="three_jump">Salta</string>
+    <string name="three_height">alçada</string>
+    <string name="three_distance">distància</string>
+    <string name="three_camera">Càmera 3D</string>
+    <string name="three_camera_follows">La càmera 3D segueix</string>
+    <string name="three_follow_behind">des de darrere</string>
+    <string name="three_follow_same_side">sempre des del mateix costat</string>
+    <string name="three_follow_eyes">a través dels seus ulls</string>
+    <string name="three_view_angle">angle de visió</string>
+    <string name="three_world">Món 3D</string>
+    <string name="three_reset">Restableix el món 3D</string>
+    <string name="three_sky">color del cel</string>
+    <string name="three_light_direction">direcció de la llum</string>
+    <string name="three_shadows">ombres</string>
+    <string name="three_gravity">gravetat</string>
+    <string name="three_cube">cub</string>
+    <string name="three_sphere">esfera</string>
+    <string name="three_cylinder">cilindre</string>
+    <string name="three_cone">con</string>
+    <string name="three_ground">terra</string>
+    <string name="three_behavior">Comportament</string>
+    <string name="three_behavior_solid">sòlid</string>
+    <string name="three_behavior_falling">cau</string>
+    <string name="three_behavior_none">els altres el travessen</string>
+    <string name="three_function_x">x de l\'objecte 3D</string>
+    <string name="three_function_y">y de l\'objecte 3D</string>
+    <string name="three_function_z">z de l\'objecte 3D</string>
+    <string name="three_function_direction">direcció de l\'objecte 3D</string>
+    <string name="three_function_distance">distància entre objectes 3D</string>
+    <string name="three_function_touches">els objectes 3D es toquen</string>
+    <string name="three_function_on_ground">l\'objecte 3D és sobre alguna cosa</string>
+    <string name="three_function_touched_by_finger">el dit toca l\'objecte 3D</string>
+    <string name="three_editor">Editor 3D</string>
+    <string name="three_position">Posició</string>
+    <string name="three_animation">Animació</string>
+    <string name="three_no_animation">sense animació</string>
+    <string name="three_grid">Ajusta a la graella</string>
+    <string name="three_drop">Posa a terra</string>
+    <string name="three_use_view">Comença amb aquesta vista</string>
+    <string name="three_show_all">Mostra la vista inicial</string>
+    <string name="three_hint">Toca + per afegir un objecte 3D. Un dit gira la vista, dos dits la mouen.</string>
+    <string name="three_error_missing">No hi ha cap fitxer 3D amb l\'ID “%1$s”. Afegeix-lo als fitxers del projecte.</string>
+    <string name="three_error_part">El model 3D necessita el fitxer “%1$s”. Afegeix-lo també als fitxers del projecte.</string>
+    <string name="three_error_unreadable">No s\'ha pogut obrir el fitxer 3D “%1$s”.</string>
+    <string name="three_error_images">Falten imatges del model 3D: %1$s</string>
+</resources>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">Fa 3D ade ka ho</string>
+    <string name="three_object">3D ade</string>
+    <string name="three_remove_all">Yi 3D nneɛma nyinaa fi hɔ</string>
+    <string name="three_forward">Kɔ w\'anim</string>
+    <string name="three_turn">Dane</string>
+    <string name="three_play_animation">Bɔ mmoawa mfonini</string>
+    <string name="three_stop_animation">Gyae mmoawa mfonini</string>
+    <string name="three_jump">Huruw</string>
+    <string name="three_height">ɔsorokɔ</string>
+    <string name="three_distance">kwan ware</string>
+    <string name="three_camera">3D kamera</string>
+    <string name="three_camera_follows">3D kamera di akyi</string>
+    <string name="three_follow_behind">fi akyi</string>
+    <string name="three_follow_same_side">bere nyinaa fi afã koro</string>
+    <string name="three_follow_eyes">fa n\'ani so</string>
+    <string name="three_view_angle">hwɛbea</string>
+    <string name="three_world">3D wiase</string>
+    <string name="three_reset">San hyehyɛ 3D wiase</string>
+    <string name="three_sky">wim kɔla</string>
+    <string name="three_light_direction">hann kwankyerɛ</string>
+    <string name="three_shadows">sunsuma</string>
+    <string name="three_gravity">asase tumi</string>
+    <string name="three_cube">cube</string>
+    <string name="three_sphere">bɔɔl</string>
+    <string name="three_cylinder">silinda</string>
+    <string name="three_cone">kon</string>
+    <string name="three_ground">fam</string>
+    <string name="three_behavior">Suban</string>
+    <string name="three_behavior_solid">den</string>
+    <string name="three_behavior_falling">ɛhwe ase</string>
+    <string name="three_behavior_none">afoforo fa mu</string>
+    <string name="three_function_x">3D ade x</string>
+    <string name="three_function_y">3D ade y</string>
+    <string name="three_function_z">3D ade z</string>
+    <string name="three_function_direction">3D ade kwankyerɛ</string>
+    <string name="three_function_distance">kwan a ɛda 3D nneɛma ntam</string>
+    <string name="three_function_touches">3D nneɛma ka wɔn ho</string>
+    <string name="three_function_on_ground">3D ade gyina biribi so</string>
+    <string name="three_function_touched_by_finger">nsateaa ka 3D ade</string>
+    <string name="three_editor">3D nsesaeɛ</string>
+    <string name="three_position">Gyinabea</string>
+    <string name="three_animation">Mmoawa mfonini</string>
+    <string name="three_no_animation">mmoawa mfonini biara nni hɔ</string>
+    <string name="three_grid">Fa hyɛ grid mu</string>
+    <string name="three_drop">Fa to fam</string>
+    <string name="three_use_view">Fa saa hwɛbea yi hyɛ ase</string>
+    <string name="three_show_all">Kyerɛ mfiase hwɛbea</string>
+    <string name="three_hint">Mia + na fa 3D ade ka ho. Nsateaa baako dane hwɛbea no, nsateaa abien pia no.</string>
+    <string name="three_error_missing">3D fael biara nni hɔ a ne ID yɛ “%1$s”. Fa ka adwuma no fael ho.</string>
+    <string name="three_error_part">3D nhwɛso no hia fael “%1$s”. Fa no nso ka adwuma no fael ho.</string>
+    <string name="three_error_unreadable">Antumi ammue 3D fael “%1$s”.</string>
+    <string name="three_error_images">3D nhwɛso no mfonini bi ayera: %1$s</string>
+</resources>

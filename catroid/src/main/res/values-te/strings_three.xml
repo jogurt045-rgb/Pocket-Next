@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">3D వస్తువును జోడించు</string>
+    <string name="three_object">3D వస్తువు</string>
+    <string name="three_remove_all">అన్ని 3D వస్తువులను తీసివేయి</string>
+    <string name="three_forward">ముందుకు కదులు</string>
+    <string name="three_turn">తిప్పు</string>
+    <string name="three_play_animation">యానిమేషన్ ప్లే చేయి</string>
+    <string name="three_stop_animation">యానిమేషన్ ఆపు</string>
+    <string name="three_jump">దూకు</string>
+    <string name="three_height">ఎత్తు</string>
+    <string name="three_distance">దూరం</string>
+    <string name="three_camera">3D కెమెరా</string>
+    <string name="three_camera_follows">3D కెమెరా అనుసరించేది</string>
+    <string name="three_follow_behind">వెనుక నుండి</string>
+    <string name="three_follow_same_side">ఎల్లప్పుడూ ఒకే వైపు నుండి</string>
+    <string name="three_follow_eyes">దాని కళ్ల ద్వారా</string>
+    <string name="three_view_angle">వీక్షణ కోణం</string>
+    <string name="three_world">3D ప్రపంచం</string>
+    <string name="three_reset">3D ప్రపంచాన్ని రీసెట్ చేయి</string>
+    <string name="three_sky">ఆకాశం రంగు</string>
+    <string name="three_light_direction">కాంతి దిశ</string>
+    <string name="three_shadows">నీడలు</string>
+    <string name="three_gravity">గురుత్వాకర్షణ</string>
+    <string name="three_cube">ఘనం</string>
+    <string name="three_sphere">బంతి</string>
+    <string name="three_cylinder">సిలిండర్</string>
+    <string name="three_cone">శంకువు</string>
+    <string name="three_ground">నేల</string>
+    <string name="three_behavior">ప్రవర్తన</string>
+    <string name="three_behavior_solid">ఘనమైనది</string>
+    <string name="three_behavior_falling">పడుతుంది</string>
+    <string name="three_behavior_none">ఇతరాలు దాని గుండా వెళ్తాయి</string>
+    <string name="three_function_x">3D వస్తువు యొక్క x</string>
+    <string name="three_function_y">3D వస్తువు యొక్క y</string>
+    <string name="three_function_z">3D వస్తువు యొక్క z</string>
+    <string name="three_function_direction">3D వస్తువు యొక్క దిశ</string>
+    <string name="three_function_distance">3D వస్తువుల మధ్య దూరం</string>
+    <string name="three_function_touches">3D వస్తువులు తాకుతున్నాయి</string>
+    <string name="three_function_on_ground">3D వస్తువు దేనిపైనో నిలబడింది</string>
+    <string name="three_function_touched_by_finger">వేలు 3D వస్తువును తాకుతోంది</string>
+    <string name="three_editor">3D ఎడిటర్</string>
+    <string name="three_position">స్థానం</string>
+    <string name="three_animation">యానిమేషన్</string>
+    <string name="three_no_animation">యానిమేషన్ లేదు</string>
+    <string name="three_grid">గ్రిడ్‌కు సరిచేయి</string>
+    <string name="three_drop">నేలపై ఉంచు</string>
+    <string name="three_use_view">ఈ వీక్షణతో ప్రారంభించు</string>
+    <string name="three_show_all">ప్రారంభ వీక్షణను చూపు</string>
+    <string name="three_hint">3D వస్తువును జోడించడానికి + నొక్కండి. ఒక వేలు వీక్షణను తిప్పుతుంది, రెండు వేళ్లు దాన్ని కదిలిస్తాయి.</string>
+    <string name="three_error_missing">“%1$s” ID తో 3D ఫైల్ లేదు. దాన్ని ప్రాజెక్ట్ ఫైల్‌లకు జోడించండి.</string>
+    <string name="three_error_part">3D మోడల్‌కు “%1$s” ఫైల్ అవసరం. దాన్ని కూడా ప్రాజెక్ట్ ఫైల్‌లకు జోడించండి.</string>
+    <string name="three_error_unreadable">3D ఫైల్ “%1$s” తెరవబడలేదు.</string>
+    <string name="three_error_images">3D మోడల్ చిత్రాలు లేవు: %1$s</string>
+</resources>

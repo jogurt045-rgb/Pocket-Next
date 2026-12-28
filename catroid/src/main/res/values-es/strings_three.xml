@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">Añadir objeto 3D</string>
+    <string name="three_object">Objeto 3D</string>
+    <string name="three_remove_all">Eliminar todos los objetos 3D</string>
+    <string name="three_forward">Avanzar</string>
+    <string name="three_turn">Girar</string>
+    <string name="three_play_animation">Reproducir animación</string>
+    <string name="three_stop_animation">Detener animación</string>
+    <string name="three_jump">Saltar</string>
+    <string name="three_height">altura</string>
+    <string name="three_distance">distancia</string>
+    <string name="three_camera">Cámara 3D</string>
+    <string name="three_camera_follows">La cámara 3D sigue a</string>
+    <string name="three_follow_behind">desde atrás</string>
+    <string name="three_follow_same_side">siempre desde el mismo lado</string>
+    <string name="three_follow_eyes">a través de sus ojos</string>
+    <string name="three_view_angle">ángulo de visión</string>
+    <string name="three_world">Mundo 3D</string>
+    <string name="three_reset">Restablecer mundo 3D</string>
+    <string name="three_sky">color del cielo</string>
+    <string name="three_light_direction">dirección de la luz</string>
+    <string name="three_shadows">sombras</string>
+    <string name="three_gravity">gravedad</string>
+    <string name="three_cube">cubo</string>
+    <string name="three_sphere">esfera</string>
+    <string name="three_cylinder">cilindro</string>
+    <string name="three_cone">cono</string>
+    <string name="three_ground">suelo</string>
+    <string name="three_behavior">Comportamiento</string>
+    <string name="three_behavior_solid">sólido</string>
+    <string name="three_behavior_falling">cae</string>
+    <string name="three_behavior_none">los demás lo atraviesan</string>
+    <string name="three_function_x">x del objeto 3D</string>
+    <string name="three_function_y">y del objeto 3D</string>
+    <string name="three_function_z">z del objeto 3D</string>
+    <string name="three_function_direction">dirección del objeto 3D</string>
+    <string name="three_function_distance">distancia entre objetos 3D</string>
+    <string name="three_function_touches">los objetos 3D se tocan</string>
+    <string name="three_function_on_ground">el objeto 3D está sobre algo</string>
+    <string name="three_function_touched_by_finger">el dedo toca el objeto 3D</string>
+    <string name="three_editor">Editor 3D</string>
+    <string name="three_position">Posición</string>
+    <string name="three_animation">Animación</string>
+    <string name="three_no_animation">sin animación</string>
+    <string name="three_grid">Ajustar a la cuadrícula</string>
+    <string name="three_drop">Poner en el suelo</string>
+    <string name="three_use_view">Empezar con esta vista</string>
+    <string name="three_show_all">Mostrar vista inicial</string>
+    <string name="three_hint">Toca + para añadir un objeto 3D. Un dedo gira la vista, dos dedos la mueven.</string>
+    <string name="three_error_missing">No hay ningún archivo 3D con el ID “%1$s”. Añádelo a los archivos del proyecto.</string>
+    <string name="three_error_part">El modelo 3D necesita el archivo “%1$s”. Añádelo también a los archivos del proyecto.</string>
+    <string name="three_error_unreadable">No se pudo abrir el archivo 3D “%1$s”.</string>
+    <string name="three_error_images">Faltan imágenes del modelo 3D: %1$s</string>
+</resources>

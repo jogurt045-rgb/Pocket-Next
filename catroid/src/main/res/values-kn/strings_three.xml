@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">3D ವಸ್ತು ಸೇರಿಸಿ</string>
+    <string name="three_object">3D ವಸ್ತು</string>
+    <string name="three_remove_all">ಎಲ್ಲಾ 3D ವಸ್ತುಗಳನ್ನು ತೆಗೆದುಹಾಕಿ</string>
+    <string name="three_forward">ಮುಂದೆ ಸಾಗಿ</string>
+    <string name="three_turn">ತಿರುಗಿಸಿ</string>
+    <string name="three_play_animation">ಅನಿಮೇಶನ್ ಪ್ಲೇ ಮಾಡಿ</string>
+    <string name="three_stop_animation">ಅನಿಮೇಶನ್ ನಿಲ್ಲಿಸಿ</string>
+    <string name="three_jump">ಜಿಗಿಯಿರಿ</string>
+    <string name="three_height">ಎತ್ತರ</string>
+    <string name="three_distance">ದೂರ</string>
+    <string name="three_camera">3D ಕ್ಯಾಮೆರಾ</string>
+    <string name="three_camera_follows">3D ಕ್ಯಾಮೆರಾ ಹಿಂಬಾಲಿಸುತ್ತದೆ</string>
+    <string name="three_follow_behind">ಹಿಂದಿನಿಂದ</string>
+    <string name="three_follow_same_side">ಯಾವಾಗಲೂ ಒಂದೇ ಬದಿಯಿಂದ</string>
+    <string name="three_follow_eyes">ಅದರ ಕಣ್ಣುಗಳ ಮೂಲಕ</string>
+    <string name="three_view_angle">ನೋಟದ ಕೋನ</string>
+    <string name="three_world">3D ಜಗತ್ತು</string>
+    <string name="three_reset">3D ಜಗತ್ತನ್ನು ಮರುಹೊಂದಿಸಿ</string>
+    <string name="three_sky">ಆಕಾಶದ ಬಣ್ಣ</string>
+    <string name="three_light_direction">ಬೆಳಕಿನ ದಿಕ್ಕು</string>
+    <string name="three_shadows">ನೆರಳುಗಳು</string>
+    <string name="three_gravity">ಗುರುತ್ವಾಕರ್ಷಣೆ</string>
+    <string name="three_cube">ಘನ</string>
+    <string name="three_sphere">ಚೆಂಡು</string>
+    <string name="three_cylinder">ಸಿಲಿಂಡರ್</string>
+    <string name="three_cone">ಶಂಕು</string>
+    <string name="three_ground">ನೆಲ</string>
+    <string name="three_behavior">ವರ್ತನೆ</string>
+    <string name="three_behavior_solid">ಘನವಾದ</string>
+    <string name="three_behavior_falling">ಬೀಳುತ್ತದೆ</string>
+    <string name="three_behavior_none">ಇತರವು ಅದರ ಮೂಲಕ ಹೋಗುತ್ತವೆ</string>
+    <string name="three_function_x">3D ವಸ್ತುವಿನ x</string>
+    <string name="three_function_y">3D ವಸ್ತುವಿನ y</string>
+    <string name="three_function_z">3D ವಸ್ತುವಿನ z</string>
+    <string name="three_function_direction">3D ವಸ್ತುವಿನ ದಿಕ್ಕು</string>
+    <string name="three_function_distance">3D ವಸ್ತುಗಳ ನಡುವಿನ ದೂರ</string>
+    <string name="three_function_touches">3D ವಸ್ತುಗಳು ಸ್ಪರ್ಶಿಸುತ್ತವೆ</string>
+    <string name="three_function_on_ground">3D ವಸ್ತು ಯಾವುದರದ್ದೋ ಮೇಲೆ ನಿಂತಿದೆ</string>
+    <string name="three_function_touched_by_finger">ಬೆರಳು 3D ವಸ್ತುವನ್ನು ಸ್ಪರ್ಶಿಸುತ್ತದೆ</string>
+    <string name="three_editor">3D ಸಂಪಾದಕ</string>
+    <string name="three_position">ಸ್ಥಾನ</string>
+    <string name="three_animation">ಅನಿಮೇಶನ್</string>
+    <string name="three_no_animation">ಅನಿಮೇಶನ್ ಇಲ್ಲ</string>
+    <string name="three_grid">ಗ್ರಿಡ್‌ಗೆ ಹೊಂದಿಸಿ</string>
+    <string name="three_drop">ನೆಲದ ಮೇಲೆ ಇರಿಸಿ</string>
+    <string name="three_use_view">ಈ ನೋಟದಿಂದ ಪ್ರಾರಂಭಿಸಿ</string>
+    <string name="three_show_all">ಆರಂಭದ ನೋಟ ತೋರಿಸಿ</string>
+    <string name="three_hint">3D ವಸ್ತು ಸೇರಿಸಲು + ಟ್ಯಾಪ್ ಮಾಡಿ. ಒಂದು ಬೆರಳು ನೋಟವನ್ನು ತಿರುಗಿಸುತ್ತದೆ, ಎರಡು ಬೆರಳುಗಳು ಸರಿಸುತ್ತವೆ.</string>
+    <string name="three_error_missing">ID “%1$s” ಇರುವ 3D ಫೈಲ್ ಇಲ್ಲ. ಅದನ್ನು ಪ್ರಾಜೆಕ್ಟ್ ಫೈಲ್‌ಗಳಿಗೆ ಸೇರಿಸಿ.</string>
+    <string name="three_error_part">3D ಮಾದರಿಗೆ “%1$s” ಫೈಲ್ ಬೇಕು. ಅದನ್ನೂ ಪ್ರಾಜೆಕ್ಟ್ ಫೈಲ್‌ಗಳಿಗೆ ಸೇರಿಸಿ.</string>
+    <string name="three_error_unreadable">3D ಫೈಲ್ “%1$s” ತೆರೆಯಲಾಗಲಿಲ್ಲ.</string>
+    <string name="three_error_images">3D ಮಾದರಿಯ ಚಿತ್ರಗಳು ಇಲ್ಲ: %1$s</string>
+</resources>

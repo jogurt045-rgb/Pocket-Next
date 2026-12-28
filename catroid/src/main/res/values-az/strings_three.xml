@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">3D obyekt əlavə et</string>
+    <string name="three_object">3D obyekt</string>
+    <string name="three_remove_all">Bütün 3D obyektləri sil</string>
+    <string name="three_forward">İrəli get</string>
+    <string name="three_turn">Döndər</string>
+    <string name="three_play_animation">Animasiyanı oynat</string>
+    <string name="three_stop_animation">Animasiyanı dayandır</string>
+    <string name="three_jump">Tullan</string>
+    <string name="three_height">hündürlük</string>
+    <string name="three_distance">məsafə</string>
+    <string name="three_camera">3D kamera</string>
+    <string name="three_camera_follows">3D kamera izləyir</string>
+    <string name="three_follow_behind">arxadan</string>
+    <string name="three_follow_same_side">həmişə eyni tərəfdən</string>
+    <string name="three_follow_eyes">onun gözləri ilə</string>
+    <string name="three_view_angle">baxış bucağı</string>
+    <string name="three_world">3D dünya</string>
+    <string name="three_reset">3D dünyanı sıfırla</string>
+    <string name="three_sky">səmanın rəngi</string>
+    <string name="three_light_direction">işığın istiqaməti</string>
+    <string name="three_shadows">kölgələr</string>
+    <string name="three_gravity">cazibə</string>
+    <string name="three_cube">kub</string>
+    <string name="three_sphere">kürə</string>
+    <string name="three_cylinder">silindr</string>
+    <string name="three_cone">konus</string>
+    <string name="three_ground">yer</string>
+    <string name="three_behavior">Davranış</string>
+    <string name="three_behavior_solid">bərk</string>
+    <string name="three_behavior_falling">düşür</string>
+    <string name="three_behavior_none">başqaları içindən keçir</string>
+    <string name="three_function_x">3D obyektin x</string>
+    <string name="three_function_y">3D obyektin y</string>
+    <string name="three_function_z">3D obyektin z</string>
+    <string name="three_function_direction">3D obyektin istiqamət</string>
+    <string name="three_function_distance">3D obyektlər arasındakı məsafə</string>
+    <string name="three_function_touches">3D obyektlər toxunur</string>
+    <string name="three_function_on_ground">3D obyekt nəyinsə üstündə durur</string>
+    <string name="three_function_touched_by_finger">barmaq 3D obyektə toxunur</string>
+    <string name="three_editor">3D redaktor</string>
+    <string name="three_position">Mövqe</string>
+    <string name="three_animation">Animasiya</string>
+    <string name="three_no_animation">animasiya yoxdur</string>
+    <string name="three_grid">Tora uyğunlaşdır</string>
+    <string name="three_drop">Yerə qoy</string>
+    <string name="three_use_view">Bu görünüşlə başla</string>
+    <string name="three_show_all">Başlanğıc görünüşü göstər</string>
+    <string name="three_hint">3D obyekt əlavə etmək üçün + toxunun. Bir barmaq görünüşü döndərir, iki barmaq sürüşdürür.</string>
+    <string name="three_error_missing">“%1$s” ID-li 3D fayl yoxdur. Onu layihə fayllarına əlavə edin.</string>
+    <string name="three_error_part">3D modelə “%1$s” faylı lazımdır. Onu da layihə fayllarına əlavə edin.</string>
+    <string name="three_error_unreadable">“%1$s” 3D faylını açmaq olmadı.</string>
+    <string name="three_error_images">3D modelin şəkilləri çatışmır: %1$s</string>
+</resources>

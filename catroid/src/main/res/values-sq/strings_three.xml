@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">Shto objekt 3D</string>
+    <string name="three_object">Objekt 3D</string>
+    <string name="three_remove_all">Hiq të gjitha objektet 3D</string>
+    <string name="three_forward">Lëviz përpara</string>
+    <string name="three_turn">Rrotullo</string>
+    <string name="three_play_animation">Luaj animacionin</string>
+    <string name="three_stop_animation">Ndalo animacionin</string>
+    <string name="three_jump">Kërce</string>
+    <string name="three_height">lartësia</string>
+    <string name="three_distance">largësia</string>
+    <string name="three_camera">Kamera 3D</string>
+    <string name="three_camera_follows">Kamera 3D ndjek</string>
+    <string name="three_follow_behind">nga prapa</string>
+    <string name="three_follow_same_side">gjithmonë nga e njëjta anë</string>
+    <string name="three_follow_eyes">përmes syve të tij</string>
+    <string name="three_view_angle">këndi i shikimit</string>
+    <string name="three_world">Bota 3D</string>
+    <string name="three_reset">Rivendos botën 3D</string>
+    <string name="three_sky">ngjyra e qiellit</string>
+    <string name="three_light_direction">drejtimi i dritës</string>
+    <string name="three_shadows">hijet</string>
+    <string name="three_gravity">graviteti</string>
+    <string name="three_cube">kub</string>
+    <string name="three_sphere">top</string>
+    <string name="three_cylinder">cilindër</string>
+    <string name="three_cone">kon</string>
+    <string name="three_ground">toka</string>
+    <string name="three_behavior">Sjellja</string>
+    <string name="three_behavior_solid">i ngurtë</string>
+    <string name="three_behavior_falling">bie</string>
+    <string name="three_behavior_none">të tjerët kalojnë nëpër të</string>
+    <string name="three_function_x">x e objektit 3D</string>
+    <string name="three_function_y">y e objektit 3D</string>
+    <string name="three_function_z">z e objektit 3D</string>
+    <string name="three_function_direction">drejtimi e objektit 3D</string>
+    <string name="three_function_distance">largësia mes objekteve 3D</string>
+    <string name="three_function_touches">objektet 3D preken</string>
+    <string name="three_function_on_ground">objekti 3D qëndron mbi diçka</string>
+    <string name="three_function_touched_by_finger">gishti prek objektin 3D</string>
+    <string name="three_editor">Redaktori 3D</string>
+    <string name="three_position">Pozicioni</string>
+    <string name="three_animation">Animacioni</string>
+    <string name="three_no_animation">pa animacion</string>
+    <string name="three_grid">Përshtat me rrjetën</string>
+    <string name="three_drop">Vendos në tokë</string>
+    <string name="three_use_view">Fillo me këtë pamje</string>
+    <string name="three_show_all">Shfaq pamjen fillestare</string>
+    <string name="three_hint">Trokit + për të shtuar një objekt 3D. Një gisht rrotullon pamjen, dy gishta e lëvizin.</string>
+    <string name="three_error_missing">Nuk ka skedar 3D me ID-në “%1$s”. Shtoje te skedarët e projektit.</string>
+    <string name="three_error_part">Modeli 3D ka nevojë për skedarin “%1$s”. Shtoje edhe atë te skedarët e projektit.</string>
+    <string name="three_error_unreadable">Skedari 3D “%1$s” nuk u hap dot.</string>
+    <string name="three_error_images">Mungojnë imazhe të modelit 3D: %1$s</string>
+</resources>

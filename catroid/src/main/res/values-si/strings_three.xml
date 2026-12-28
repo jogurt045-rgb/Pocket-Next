@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">3D වස්තුවක් එක් කරන්න</string>
+    <string name="three_object">3D වස්තුව</string>
+    <string name="three_remove_all">සියලු 3D වස්තු ඉවත් කරන්න</string>
+    <string name="three_forward">ඉදිරියට යන්න</string>
+    <string name="three_turn">හරවන්න</string>
+    <string name="three_play_animation">සජීවිකරණය ධාවනය කරන්න</string>
+    <string name="three_stop_animation">සජීවිකරණය නවත්වන්න</string>
+    <string name="three_jump">පනින්න</string>
+    <string name="three_height">උස</string>
+    <string name="three_distance">දුර</string>
+    <string name="three_camera">3D කැමරාව</string>
+    <string name="three_camera_follows">කැමරාව අනුගමනය</string>
+    <string name="three_follow_behind">පිටුපසින්</string>
+    <string name="three_follow_same_side">සැමවිට එකම පැත්තෙන්</string>
+    <string name="three_follow_eyes">එහි ඇස් තුළින්</string>
+    <string name="three_view_angle">දර්ශන කෝණය</string>
+    <string name="three_world">3D ලෝකය</string>
+    <string name="three_reset">3D ලෝකය යළි සකසන්න</string>
+    <string name="three_sky">අහසේ වර්ණය</string>
+    <string name="three_light_direction">ආලෝකයේ දිශාව</string>
+    <string name="three_shadows">සෙවණැලි</string>
+    <string name="three_gravity">ගුරුත්වය</string>
+    <string name="three_cube">ඝනකය</string>
+    <string name="three_sphere">බෝලය</string>
+    <string name="three_cylinder">සිලින්ඩරය</string>
+    <string name="three_cone">කේතුව</string>
+    <string name="three_ground">බිම</string>
+    <string name="three_behavior">හැසිරීම</string>
+    <string name="three_behavior_solid">ඝන</string>
+    <string name="three_behavior_falling">වැටේ</string>
+    <string name="three_behavior_none">අනෙක් ඒවා එය හරහා යයි</string>
+    <string name="three_function_x">3D වස්තුවේ x</string>
+    <string name="three_function_y">3D වස්තුවේ y</string>
+    <string name="three_function_z">3D වස්තුවේ z</string>
+    <string name="three_function_direction">3D වස්තුවේ දිශාව</string>
+    <string name="three_function_distance">3D වස්තු අතර දුර</string>
+    <string name="three_function_touches">3D වස්තු ස්පර්ශ වේ</string>
+    <string name="three_function_on_ground">3D වස්තුව යමක් මත සිටී</string>
+    <string name="three_function_touched_by_finger">ඇඟිල්ල 3D වස්තුව ස්පර්ශ කරයි</string>
+    <string name="three_editor">3D සංස්කාරකය</string>
+    <string name="three_position">ස්ථානය</string>
+    <string name="three_animation">සජීවිකරණය</string>
+    <string name="three_no_animation">සජීවිකරණයක් නැත</string>
+    <string name="three_grid">ජාලයට පෙළගස්වන්න</string>
+    <string name="three_drop">බිම තබන්න</string>
+    <string name="three_use_view">මෙම දසුනෙන් අරඹන්න</string>
+    <string name="three_show_all">ආරම්භක දසුන පෙන්වන්න</string>
+    <string name="three_hint">3D වස්තුවක් එක් කිරීමට + තට්ටු කරන්න. එක් ඇඟිල්ලක් දසුන හරවයි, ඇඟිලි දෙකක් එය ගෙන යයි.</string>
+    <string name="three_error_missing">“%1$s” හැඳුනුම සහිත 3D ගොනුවක් නැත. එය ව්‍යාපෘති ගොනුවලට එක් කරන්න.</string>
+    <string name="three_error_part">3D ආකෘතියට “%1$s” ගොනුව අවශ්‍යයි. එයද ව්‍යාපෘති ගොනුවලට එක් කරන්න.</string>
+    <string name="three_error_unreadable">3D ගොනුව “%1$s” විවෘත කළ නොහැකි විය.</string>
+    <string name="three_error_images">3D ආකෘතියේ රූප නැත: %1$s</string>
+</resources>

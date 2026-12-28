@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">3B nesne ekle</string>
+    <string name="three_object">3B nesne</string>
+    <string name="three_remove_all">Tüm 3B nesneleri kaldır</string>
+    <string name="three_forward">İleri git</string>
+    <string name="three_turn">Döndür</string>
+    <string name="three_play_animation">Animasyonu oynat</string>
+    <string name="three_stop_animation">Animasyonu durdur</string>
+    <string name="three_jump">Zıpla</string>
+    <string name="three_height">yükseklik</string>
+    <string name="three_distance">uzaklık</string>
+    <string name="three_camera">3B kamera</string>
+    <string name="three_camera_follows">3B kamera şunu izler:</string>
+    <string name="three_follow_behind">arkadan</string>
+    <string name="three_follow_same_side">hep aynı yönden</string>
+    <string name="three_follow_eyes">onun gözünden</string>
+    <string name="three_view_angle">görüş açısı</string>
+    <string name="three_world">3B dünya</string>
+    <string name="three_reset">3B dünyayı sıfırla</string>
+    <string name="three_sky">gökyüzü rengi</string>
+    <string name="three_light_direction">ışığın yönü</string>
+    <string name="three_shadows">gölgeler</string>
+    <string name="three_gravity">yer çekimi</string>
+    <string name="three_cube">küp</string>
+    <string name="three_sphere">küre</string>
+    <string name="three_cylinder">silindir</string>
+    <string name="three_cone">koni</string>
+    <string name="three_ground">zemin</string>
+    <string name="three_behavior">Davranış</string>
+    <string name="three_behavior_solid">katı</string>
+    <string name="three_behavior_falling">düşer</string>
+    <string name="three_behavior_none">diğerleri içinden geçer</string>
+    <string name="three_function_x">3B nesnenin x</string>
+    <string name="three_function_y">3B nesnenin y</string>
+    <string name="three_function_z">3B nesnenin z</string>
+    <string name="three_function_direction">3B nesnenin yön</string>
+    <string name="three_function_distance">3B nesneler arası uzaklık</string>
+    <string name="three_function_touches">3B nesneler birbirine değiyor</string>
+    <string name="three_function_on_ground">3B nesne bir şeyin üzerinde</string>
+    <string name="three_function_touched_by_finger">parmak 3B nesneye dokunuyor</string>
+    <string name="three_editor">3B düzenleyici</string>
+    <string name="three_position">Konum</string>
+    <string name="three_animation">Animasyon</string>
+    <string name="three_no_animation">animasyon yok</string>
+    <string name="three_grid">Izgaraya hizala</string>
+    <string name="three_drop">Zemine koy</string>
+    <string name="three_use_view">Bu görünümle başla</string>
+    <string name="three_show_all">Başlangıç görünümünü göster</string>
+    <string name="three_hint">3B nesne eklemek için + simgesine dokunun. Bir parmak görünümü döndürür, iki parmak kaydırır.</string>
+    <string name="three_error_missing">“%1$s” kimliğine sahip 3B dosya yok. Proje dosyalarına ekleyin.</string>
+    <string name="three_error_part">3B model “%1$s” dosyasına ihtiyaç duyuyor. Onu da proje dosyalarına ekleyin.</string>
+    <string name="three_error_unreadable">“%1$s” 3B dosyası açılamadı.</string>
+    <string name="three_error_images">3B modelin görselleri eksik: %1$s</string>
+</resources>

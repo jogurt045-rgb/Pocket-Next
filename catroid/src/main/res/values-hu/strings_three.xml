@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">3D-objektum hozzáadása</string>
+    <string name="three_object">3D-objektum</string>
+    <string name="three_remove_all">Minden 3D-objektum eltávolítása</string>
+    <string name="three_forward">Mozgás előre</string>
+    <string name="three_turn">Forgatás</string>
+    <string name="three_play_animation">Animáció lejátszása</string>
+    <string name="three_stop_animation">Animáció leállítása</string>
+    <string name="three_jump">Ugrás</string>
+    <string name="three_height">magasság</string>
+    <string name="three_distance">távolság</string>
+    <string name="three_camera">3D-kamera</string>
+    <string name="three_camera_follows">A 3D-kamera követi</string>
+    <string name="three_follow_behind">hátulról</string>
+    <string name="three_follow_same_side">mindig ugyanarról az oldalról</string>
+    <string name="three_follow_eyes">a szemén át</string>
+    <string name="three_view_angle">látószög</string>
+    <string name="three_world">3D-világ</string>
+    <string name="three_reset">3D-világ visszaállítása</string>
+    <string name="three_sky">az ég színe</string>
+    <string name="three_light_direction">a fény iránya</string>
+    <string name="three_shadows">árnyékok</string>
+    <string name="three_gravity">gravitáció</string>
+    <string name="three_cube">kocka</string>
+    <string name="three_sphere">gömb</string>
+    <string name="three_cylinder">henger</string>
+    <string name="three_cone">kúp</string>
+    <string name="three_ground">talaj</string>
+    <string name="three_behavior">Viselkedés</string>
+    <string name="three_behavior_solid">szilárd</string>
+    <string name="three_behavior_falling">leesik</string>
+    <string name="three_behavior_none">mások átmennek rajta</string>
+    <string name="three_function_x">3D-objektum: x</string>
+    <string name="three_function_y">3D-objektum: y</string>
+    <string name="three_function_z">3D-objektum: z</string>
+    <string name="three_function_direction">3D-objektum: irány</string>
+    <string name="three_function_distance">3D-objektumok távolsága</string>
+    <string name="three_function_touches">a 3D-objektumok összeérnek</string>
+    <string name="three_function_on_ground">a 3D-objektum áll valamin</string>
+    <string name="three_function_touched_by_finger">ujj érinti a 3D-objektumot</string>
+    <string name="three_editor">3D-szerkesztő</string>
+    <string name="three_position">Pozíció</string>
+    <string name="three_animation">Animáció</string>
+    <string name="three_no_animation">nincs animáció</string>
+    <string name="three_grid">Igazítás a rácshoz</string>
+    <string name="three_drop">Talajra helyezés</string>
+    <string name="three_use_view">Indulás ezzel a nézettel</string>
+    <string name="three_show_all">Kezdő nézet mutatása</string>
+    <string name="three_hint">Koppints a + gombra 3D-objektum hozzáadásához. Egy ujj forgatja, két ujj mozgatja a nézetet.</string>
+    <string name="three_error_missing">Nincs “%1$s” azonosítójú 3D-fájl. Add hozzá a projektfájlokhoz.</string>
+    <string name="three_error_part">A 3D-modellnek szüksége van a(z) “%1$s” fájlra. Add hozzá azt is a projektfájlokhoz.</string>
+    <string name="three_error_unreadable">A(z) “%1$s” 3D-fájl nem nyitható meg.</string>
+    <string name="three_error_images">Hiányoznak a 3D-modell képei: %1$s</string>
+</resources>

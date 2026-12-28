@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">Ƙara abu na 3D</string>
+    <string name="three_object">Abu na 3D</string>
+    <string name="three_remove_all">Cire duk abubuwan 3D</string>
+    <string name="three_forward">Yi gaba</string>
+    <string name="three_turn">Juya</string>
+    <string name="three_play_animation">Kunna motsi</string>
+    <string name="three_stop_animation">Tsayar da motsi</string>
+    <string name="three_jump">Yi tsalle</string>
+    <string name="three_height">tsawo</string>
+    <string name="three_distance">nisa</string>
+    <string name="three_camera">Kyamarar 3D</string>
+    <string name="three_camera_follows">Kyamarar 3D na bin</string>
+    <string name="three_follow_behind">daga baya</string>
+    <string name="three_follow_same_side">koyaushe daga gefe ɗaya</string>
+    <string name="three_follow_eyes">ta idanunsa</string>
+    <string name="three_view_angle">kusurwar gani</string>
+    <string name="three_world">Duniyar 3D</string>
+    <string name="three_reset">Sake saita duniyar 3D</string>
+    <string name="three_sky">launin sama</string>
+    <string name="three_light_direction">alkiblar haske</string>
+    <string name="three_shadows">inuwa</string>
+    <string name="three_gravity">nauyin ƙasa</string>
+    <string name="three_cube">kwibi</string>
+    <string name="three_sphere">ƙwallo</string>
+    <string name="three_cylinder">silinda</string>
+    <string name="three_cone">mazugi</string>
+    <string name="three_ground">ƙasa</string>
+    <string name="three_behavior">Hali</string>
+    <string name="three_behavior_solid">mai tauri</string>
+    <string name="three_behavior_falling">yana faɗuwa</string>
+    <string name="three_behavior_none">wasu na ratsa shi</string>
+    <string name="three_function_x">x na abin 3D</string>
+    <string name="three_function_y">y na abin 3D</string>
+    <string name="three_function_z">z na abin 3D</string>
+    <string name="three_function_direction">alkibla na abin 3D</string>
+    <string name="three_function_distance">nisa tsakanin abubuwan 3D</string>
+    <string name="three_function_touches">abubuwan 3D na taɓa juna</string>
+    <string name="three_function_on_ground">abin 3D yana tsaye a kan wani abu</string>
+    <string name="three_function_touched_by_finger">yatsa na taɓa abin 3D</string>
+    <string name="three_editor">Editan 3D</string>
+    <string name="three_position">Matsayi</string>
+    <string name="three_animation">Motsi</string>
+    <string name="three_no_animation">babu motsi</string>
+    <string name="three_grid">Daidaita da grid</string>
+    <string name="three_drop">Ajiye a ƙasa</string>
+    <string name="three_use_view">Fara da wannan kallon</string>
+    <string name="three_show_all">Nuna kallon farko</string>
+    <string name="three_hint">Taɓa + don ƙara abu na 3D. Yatsa ɗaya yana juya kallo, yatsu biyu suna motsa shi.</string>
+    <string name="three_error_missing">Babu fayil na 3D mai ID “%1$s”. Ƙara shi cikin fayilolin aikin.</string>
+    <string name="three_error_part">Samfurin 3D yana buƙatar fayil “%1$s”. Ƙara shi ma cikin fayilolin aikin.</string>
+    <string name="three_error_unreadable">Ba a iya buɗe fayil na 3D “%1$s” ba.</string>
+    <string name="three_error_images">Hotunan samfurin 3D sun ɓace: %1$s</string>
+</resources>

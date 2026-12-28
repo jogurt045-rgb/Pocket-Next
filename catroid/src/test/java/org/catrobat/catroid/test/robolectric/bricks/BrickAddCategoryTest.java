@@ -155,6 +155,7 @@ public class BrickAddCategoryTest {
 				R.string.category_sound,
 				R.string.category_looks,
 				R.string.category_video,
+				R.string.category_three,
 				R.string.category_pen,
 				R.string.category_data,
 				R.string.category_device,

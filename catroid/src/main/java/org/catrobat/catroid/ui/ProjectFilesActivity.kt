@@ -38,6 +38,7 @@ import android.widget.ImageView
 import android.widget.PopupMenu
 import android.widget.TextView
 import androidx.activity.result.contract.ActivityResultContracts.OpenDocument
+import androidx.activity.result.contract.ActivityResultContracts.OpenMultipleDocuments
 import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.RecyclerView
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
@@ -57,6 +58,7 @@ import org.catrobat.catroid.utils.setVisibleOrGone
 import org.koin.android.ext.android.inject
 import java.io.FileNotFoundException
 import java.io.IOException
+import org.catrobat.catroid.three.model.ModelFormats
 
 /** Shows the files of the open project and lets the user add files and choose their IDs. */
 class ProjectFilesActivity : BaseActivity() {
@@ -65,15 +67,23 @@ class ProjectFilesActivity : BaseActivity() {
     private lateinit var projectFiles: ProjectFiles
     private val adapter = FilesAdapter(::showMenu)
 
-    /** The ID of the file that the picked file replaces, or `null` to add a file. */
+    /** The ID of the file that the picked file replaces, if a file is replaced. */
     private var replacedId: String? = null
     private val picker = registerForActivityResult(OpenDocument()) { uri ->
         val id = replacedId
         replacedId = null
         when {
             uri == null || isFinishing -> Unit
-            id == null -> askForNewId(uri)
-            else -> store(uri, id, nameOf(uri))
+            else -> store(uri, id ?: return@registerForActivityResult, nameOf(uri))
+        }
+    }
+
+    /** A 3D model can have many files, so several can be added at once. */
+    private val newFilesPicker = registerForActivityResult(OpenMultipleDocuments()) { uris ->
+        when {
+            uris.isEmpty() || isFinishing -> Unit
+            uris.size == 1 -> askForNewId(uris.first())
+            else -> storeAll(uris)
         }
     }
 
@@ -91,7 +101,7 @@ class ProjectFilesActivity : BaseActivity() {
         supportActionBar?.setDisplayHomeAsUpEnabled(true)
         supportActionBar?.setTitle(R.string.project_files)
         binding.recyclerView.adapter = adapter
-        binding.addFile.setOnClickListener { pick(null) }
+        binding.addFile.setOnClickListener { newFilesPicker.launch(arrayOf(ANY_TYPE)) }
         showFiles()
     }
 
@@ -101,7 +111,7 @@ class ProjectFilesActivity : BaseActivity() {
         binding.projectFilesHint.setVisibleOrGone(files.isEmpty())
     }
 
-    private fun pick(idToReplace: String?) {
+    private fun pick(idToReplace: String) {
         replacedId = idToReplace
         picker.launch(arrayOf(ANY_TYPE))
     }
@@ -128,14 +138,21 @@ class ProjectFilesActivity : BaseActivity() {
             .show()
     }
 
-    private fun store(uri: Uri, id: String, name: String) {
+    private fun store(uri: Uri, id: String, name: String) = inBackground { tryToStore(uri, id, name) }
+
+    /** Models come first, so that their IDs are like their names. */
+    private fun storeAll(uris: List<Uri>) {
+        val files = uris.map { it to nameOf(it) }.sortedByDescending { (_, name) -> ModelFormats.isModelName(name) }
+        inBackground { files.map { (uri, name) -> tryToStore(uri, projectFiles.suggestId(name), name) }.all { it } }
+    }
+
+    private fun inBackground(store: () -> Boolean) {
         setBusy(true)
         lifecycleScope.launch {
-            val isStored = withContext(Dispatchers.IO) { tryToStore(uri, id, name) }
+            val isStored = withContext(Dispatchers.IO) { store() }
             setBusy(false)
-            if (isStored) {
-                onChanged()
-            } else {
+            onChanged()
+            if (!isStored) {
                 ToastUtil.showError(this@ProjectFilesActivity, R.string.project_files_error)
             }
         }
@@ -237,7 +254,13 @@ class ProjectFilesActivity : BaseActivity() {
 
         override fun onBindViewHolder(holder: FileHolder, position: Int) {
             val file = files[position]
-            holder.icon.setImageResource(if (file.isVideo) R.drawable.ic_video_pos else R.drawable.ic_file)
+            holder.icon.setImageResource(
+                when {
+                    file.isVideo -> R.drawable.ic_video_pos
+                    file.isModel -> R.drawable.ic_three_pos
+                    else -> R.drawable.ic_file
+                }
+            )
             holder.id.text = file.id
             val size = Formatter.formatShortFileSize(holder.itemView.context, file.file.length())
             holder.details.text = "${file.name} · $size"

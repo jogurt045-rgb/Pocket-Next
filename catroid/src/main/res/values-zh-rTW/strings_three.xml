@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">新增3D物件</string>
+    <string name="three_object">3D物件</string>
+    <string name="three_remove_all">移除所有3D物件</string>
+    <string name="three_forward">向前移動</string>
+    <string name="three_turn">轉動</string>
+    <string name="three_play_animation">播放動畫</string>
+    <string name="three_stop_animation">停止動畫</string>
+    <string name="three_jump">跳躍</string>
+    <string name="three_height">高度</string>
+    <string name="three_distance">距離</string>
+    <string name="three_camera">3D攝影機</string>
+    <string name="three_camera_follows">3D攝影機跟隨</string>
+    <string name="three_follow_behind">從後面</string>
+    <string name="three_follow_same_side">一律從同一側</string>
+    <string name="three_follow_eyes">透過它的眼睛</string>
+    <string name="three_view_angle">視角</string>
+    <string name="three_world">3D世界</string>
+    <string name="three_reset">重設3D世界</string>
+    <string name="three_sky">天空顏色</string>
+    <string name="three_light_direction">光線方向</string>
+    <string name="three_shadows">陰影</string>
+    <string name="three_gravity">重力</string>
+    <string name="three_cube">立方體</string>
+    <string name="three_sphere">球體</string>
+    <string name="three_cylinder">圓柱體</string>
+    <string name="three_cone">圓錐體</string>
+    <string name="three_ground">地面</string>
+    <string name="three_behavior">行為</string>
+    <string name="three_behavior_solid">堅固</string>
+    <string name="three_behavior_falling">會掉落</string>
+    <string name="three_behavior_none">其他物件可穿過</string>
+    <string name="three_function_x">3D物件的x</string>
+    <string name="three_function_y">3D物件的y</string>
+    <string name="three_function_z">3D物件的z</string>
+    <string name="three_function_direction">3D物件的方向</string>
+    <string name="three_function_distance">3D物件之間的距離</string>
+    <string name="three_function_touches">3D物件互相接觸</string>
+    <string name="three_function_on_ground">3D物件站在某物上</string>
+    <string name="three_function_touched_by_finger">手指觸碰3D物件</string>
+    <string name="three_editor">3D編輯器</string>
+    <string name="three_position">位置</string>
+    <string name="three_animation">動畫</string>
+    <string name="three_no_animation">無動畫</string>
+    <string name="three_grid">對齊格線</string>
+    <string name="three_drop">放到地面</string>
+    <string name="three_use_view">以此檢視開始</string>
+    <string name="three_show_all">顯示起始檢視</string>
+    <string name="three_hint">點選 + 新增3D物件。單指轉動檢視，雙指移動檢視。</string>
+    <string name="three_error_missing">沒有ID為“%1$s”的3D檔案。請將它加入專案檔案。</string>
+    <string name="three_error_part">3D模型需要檔案“%1$s”。請也將它加入專案檔案。</string>
+    <string name="three_error_unreadable">無法開啟3D檔案“%1$s”。</string>
+    <string name="three_error_images">缺少3D模型的圖片：%1$s</string>
+</resources>

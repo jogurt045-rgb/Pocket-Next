@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">3D বস্তু যোগ করুন</string>
+    <string name="three_object">3D বস্তু</string>
+    <string name="three_remove_all">সব 3D বস্তু সরান</string>
+    <string name="three_forward">সামনে এগোন</string>
+    <string name="three_turn">ঘোরান</string>
+    <string name="three_play_animation">অ্যানিমেশন চালান</string>
+    <string name="three_stop_animation">অ্যানিমেশন থামান</string>
+    <string name="three_jump">লাফ দিন</string>
+    <string name="three_height">উচ্চতা</string>
+    <string name="three_distance">দূরত্ব</string>
+    <string name="three_camera">3D ক্যামেরা</string>
+    <string name="three_camera_follows">3D ক্যামেরা অনুসরণ করে</string>
+    <string name="three_follow_behind">পেছন থেকে</string>
+    <string name="three_follow_same_side">সব সময় একই দিক থেকে</string>
+    <string name="three_follow_eyes">এর চোখ দিয়ে</string>
+    <string name="three_view_angle">দেখার কোণ</string>
+    <string name="three_world">3D জগৎ</string>
+    <string name="three_reset">3D জগৎ রিসেট করুন</string>
+    <string name="three_sky">আকাশের রং</string>
+    <string name="three_light_direction">আলোর দিক</string>
+    <string name="three_shadows">ছায়া</string>
+    <string name="three_gravity">মাধ্যাকর্ষণ</string>
+    <string name="three_cube">ঘনক</string>
+    <string name="three_sphere">বল</string>
+    <string name="three_cylinder">সিলিন্ডার</string>
+    <string name="three_cone">কোণক</string>
+    <string name="three_ground">মাটি</string>
+    <string name="three_behavior">আচরণ</string>
+    <string name="three_behavior_solid">শক্ত</string>
+    <string name="three_behavior_falling">পড়ে যায়</string>
+    <string name="three_behavior_none">অন্যেরা এর ভেতর দিয়ে যায়</string>
+    <string name="three_function_x">3D বস্তুর x</string>
+    <string name="three_function_y">3D বস্তুর y</string>
+    <string name="three_function_z">3D বস্তুর z</string>
+    <string name="three_function_direction">3D বস্তুর দিক</string>
+    <string name="three_function_distance">3D বস্তুর মধ্যে দূরত্ব</string>
+    <string name="three_function_touches">3D বস্তু পরস্পরকে ছোঁয়</string>
+    <string name="three_function_on_ground">3D বস্তু কিছুর উপর দাঁড়িয়ে আছে</string>
+    <string name="three_function_touched_by_finger">আঙুল 3D বস্তু ছুঁয়েছে</string>
+    <string name="three_editor">3D সম্পাদক</string>
+    <string name="three_position">অবস্থান</string>
+    <string name="three_animation">অ্যানিমেশন</string>
+    <string name="three_no_animation">অ্যানিমেশন নেই</string>
+    <string name="three_grid">গ্রিডে মেলান</string>
+    <string name="three_drop">মাটিতে রাখুন</string>
+    <string name="three_use_view">এই দৃশ্য দিয়ে শুরু করুন</string>
+    <string name="three_show_all">শুরুর দৃশ্য দেখান</string>
+    <string name="three_hint">3D বস্তু যোগ করতে + ট্যাপ করুন। এক আঙুলে দৃশ্য ঘোরে, দুই আঙুলে সরে।</string>
+    <string name="three_error_missing">“%1$s” আইডির কোনো 3D ফাইল নেই। এটি প্রকল্পের ফাইলে যোগ করুন।</string>
+    <string name="three_error_part">3D মডেলের “%1$s” ফাইলটি দরকার। এটিও প্রকল্পের ফাইলে যোগ করুন।</string>
+    <string name="three_error_unreadable">3D ফাইল “%1$s” খোলা যায়নি।</string>
+    <string name="three_error_images">3D মডেলের ছবি নেই: %1$s</string>
+</resources>

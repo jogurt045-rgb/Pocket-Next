@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">درې بُعدي شی زیات کړئ</string>
+    <string name="three_object">درې بُعدي شی</string>
+    <string name="three_remove_all">ټول درې بُعدي شیان لرې کړئ</string>
+    <string name="three_forward">مخ ته لاړ شئ</string>
+    <string name="three_turn">وګرځوئ</string>
+    <string name="three_play_animation">انیمیشن وغږوئ</string>
+    <string name="three_stop_animation">انیمیشن ودروئ</string>
+    <string name="three_jump">ټوپ ووهئ</string>
+    <string name="three_height">لوړوالی</string>
+    <string name="three_distance">واټن</string>
+    <string name="three_camera">درې بُعدي کامره</string>
+    <string name="three_camera_follows">درې بُعدي کامره تعقیبوي</string>
+    <string name="three_follow_behind">له شا څخه</string>
+    <string name="three_follow_same_side">تل له یوه لوري</string>
+    <string name="three_follow_eyes">د هغه له سترګو</string>
+    <string name="three_view_angle">د لید زاویه</string>
+    <string name="three_world">درې بُعدي نړۍ</string>
+    <string name="three_reset">درې بُعدي نړۍ بیا تنظیم کړئ</string>
+    <string name="three_sky">د اسمان رنګ</string>
+    <string name="three_light_direction">د رڼا لوری</string>
+    <string name="three_shadows">سیوري</string>
+    <string name="three_gravity">د ځمکې جاذبه</string>
+    <string name="three_cube">مکعب</string>
+    <string name="three_sphere">توپ</string>
+    <string name="three_cylinder">استوانه</string>
+    <string name="three_cone">مخروط</string>
+    <string name="three_ground">ځمکه</string>
+    <string name="three_behavior">چلند</string>
+    <string name="three_behavior_solid">کلک</string>
+    <string name="three_behavior_falling">لوېږي</string>
+    <string name="three_behavior_none">نور ترې تېرېږي</string>
+    <string name="three_function_x">د درې بُعدي شي x</string>
+    <string name="three_function_y">د درې بُعدي شي y</string>
+    <string name="three_function_z">د درې بُعدي شي z</string>
+    <string name="three_function_direction">د درې بُعدي شي لوری</string>
+    <string name="three_function_distance">د درې بُعدي شیانو ترمنځ واټن</string>
+    <string name="three_function_touches">درې بُعدي شیان سره لګېږي</string>
+    <string name="three_function_on_ground">درې بُعدي شی پر یو څه ولاړ دی</string>
+    <string name="three_function_touched_by_finger">ګوته درې بُعدي شی لمسوي</string>
+    <string name="three_editor">درې بُعدي سمونګر</string>
+    <string name="three_position">موقعیت</string>
+    <string name="three_animation">انیمیشن</string>
+    <string name="three_no_animation">بې انیمیشنه</string>
+    <string name="three_grid">له جال سره برابر کړئ</string>
+    <string name="three_drop">پر ځمکه کېږدئ</string>
+    <string name="three_use_view">له دې لید سره پیل کړئ</string>
+    <string name="three_show_all">د پیل لید وښایئ</string>
+    <string name="three_hint">د درې بُعدي شي د زیاتولو لپاره + ټک کړئ. یوه ګوته لید ګرځوي، دوې ګوتې یې خوځوي.</string>
+    <string name="three_error_missing">د “%1$s” پېژند سره درې بُعدي فایل نشته. د پروژې فایلونو ته یې زیات کړئ.</string>
+    <string name="three_error_part">درې بُعدي ماډل د “%1$s” فایل ته اړتیا لري. دا هم د پروژې فایلونو ته زیات کړئ.</string>
+    <string name="three_error_unreadable">درې بُعدي فایل “%1$s” پرانیستل نشو.</string>
+    <string name="three_error_images">د درې بُعدي ماډل انځورونه ورک دي: %1$s</string>
+</resources>

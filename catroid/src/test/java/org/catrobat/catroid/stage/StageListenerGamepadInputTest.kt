@@ -30,6 +30,7 @@ import com.badlogic.gdx.graphics.OrthographicCamera
 import com.badlogic.gdx.graphics.g2d.Batch
 import com.badlogic.gdx.graphics.glutils.ShapeRenderer
 import com.badlogic.gdx.scenes.scene2d.Stage
+import java.io.File
 import org.catrobat.catroid.content.EventWrapper
 import org.catrobat.catroid.content.Project
 import org.catrobat.catroid.content.Scene
@@ -60,6 +61,7 @@ import org.mockito.ArgumentCaptor
 import org.mockito.Mockito.atLeast
 import org.mockito.Mockito.doReturn
 import org.mockito.Mockito.mock
+import org.mockito.Mockito.`when`
 import org.mockito.Mockito.times
 import org.mockito.Mockito.verify
 import java.lang.ref.WeakReference
@@ -81,7 +83,10 @@ class StageListenerGamepadInputTest {
         Gdx.graphics = mock(Graphics::class.java)
 
         setField("project", project)
-        setField("scene", mock(Scene::class.java))
+        val scene = mock(Scene::class.java)
+        `when`(scene.name).thenReturn("Scene")
+        `when`(scene.directory).thenReturn(File("no such scene"))
+        setField("scene", scene)
         setField("stage", mock(Stage::class.java))
         setField("batch", mock(Batch::class.java))
         setField("camera", mock(OrthographicCamera::class.java))

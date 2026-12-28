@@ -335,6 +335,14 @@
         <item>@string/formula_editor_function_text_block_y</item>
         <item>@string/formula_editor_sensor_color_at_x_y</item>
         <item>@string/formula_editor_sensor_camera_distance_at_x_y</item>
+        <item>@string/three_function_x</item>
+        <item>@string/three_function_y</item>
+        <item>@string/three_function_z</item>
+        <item>@string/three_function_direction</item>
+        <item>@string/three_function_distance</item>
+        <item>@string/three_function_touches</item>
+        <item>@string/three_function_on_ground</item>
+        <item>@string/three_function_touched_by_finger</item>
     </string-array>
     <string-array name="formulas_without_params">
         <item>@string/formula_editor_function_collides_with_edge</item>

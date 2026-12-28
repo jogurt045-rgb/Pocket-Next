@@ -38,6 +38,7 @@ import org.catrobat.catroid.content.Project;
 import org.catrobat.catroid.content.Script;
 import org.catrobat.catroid.content.Sprite;
 import org.catrobat.catroid.content.StartScript;
+import org.catrobat.catroid.content.bricks.Add3DShapeBrick;
 import org.catrobat.catroid.content.bricks.AddItemToUserListBrick;
 import org.catrobat.catroid.content.bricks.AskBrick;
 import org.catrobat.catroid.content.bricks.AskSpeechBrick;
@@ -48,15 +49,18 @@ import org.catrobat.catroid.content.bricks.ChangeVariableBrick;
 import org.catrobat.catroid.content.bricks.CloneBrick;
 import org.catrobat.catroid.content.bricks.DeleteItemOfUserListBrick;
 import org.catrobat.catroid.content.bricks.DriveWithJoystickBrick;
+import org.catrobat.catroid.content.bricks.Follow3DObjectBrick;
 import org.catrobat.catroid.content.bricks.GlideWithJoystickBrick;
 import org.catrobat.catroid.content.bricks.HideJoystickBrick;
 import org.catrobat.catroid.content.bricks.HideTextBrick;
 import org.catrobat.catroid.content.bricks.InsertItemIntoUserListBrick;
+import org.catrobat.catroid.content.bricks.Move3DWithJoystickBrick;
 import org.catrobat.catroid.content.bricks.MoveAlongAxisWithJoystickBrick;
 import org.catrobat.catroid.content.bricks.MoveJoystickKnobBrick;
 import org.catrobat.catroid.content.bricks.MoveStepsWithJoystickBrick;
 import org.catrobat.catroid.content.bricks.MoveWithJoystickBrick;
 import org.catrobat.catroid.content.bricks.PlaceJoystickBrick;
+import org.catrobat.catroid.content.bricks.Play3DAnimationBrick;
 import org.catrobat.catroid.content.bricks.PlaySoundAndWaitBrick;
 import org.catrobat.catroid.content.bricks.PlaySoundBrick;
 import org.catrobat.catroid.content.bricks.PointWithJoystickBrick;
@@ -64,6 +68,9 @@ import org.catrobat.catroid.content.bricks.ReplaceItemInUserListBrick;
 import org.catrobat.catroid.content.bricks.ResetJoystickBrick;
 import org.catrobat.catroid.content.bricks.SceneStartBrick;
 import org.catrobat.catroid.content.bricks.SceneTransitionBrick;
+import org.catrobat.catroid.content.bricks.Set3DBehaviorBrick;
+import org.catrobat.catroid.content.bricks.Set3DShadowsBrick;
+import org.catrobat.catroid.content.bricks.Set3DVisibleBrick;
 import org.catrobat.catroid.content.bricks.SetBackgroundAndWaitBrick;
 import org.catrobat.catroid.content.bricks.SetBackgroundBrick;
 import org.catrobat.catroid.content.bricks.SetJoystickColorBrick;
@@ -198,6 +205,13 @@ public class BrickSpinnerDefaultValueTest {
 				{"SetVideoRepeatBrick - R.id.brick_set_video_repeat_spinner_state", "Video", SetVideoRepeatBrick.class, R.id.brick_set_video_repeat_spinner_state, "on"},
 				{"StoreVideoValueBrick - R.id.brick_store_video_value_spinner_value", "Video", StoreVideoValueBrick.class, R.id.brick_store_video_value_spinner_value, "position in seconds"},
 				{"StoreVideoValueBrick - R.id.brick_store_video_value_spinner_variable", "Video", StoreVideoValueBrick.class, R.id.brick_store_video_value_spinner_variable, "new…"},
+				{"Add3DShapeBrick - R.id.brick_add_three_shape_spinner_shape", "3D", Add3DShapeBrick.class, R.id.brick_add_three_shape_spinner_shape, "cube"},
+				{"Follow3DObjectBrick - R.id.brick_follow_three_object_spinner_mode", "3D", Follow3DObjectBrick.class, R.id.brick_follow_three_object_spinner_mode, "from behind"},
+				{"Move3DWithJoystickBrick - R.id.brick_move_three_with_joystick_spinner", "3D", Move3DWithJoystickBrick.class, R.id.brick_move_three_with_joystick_spinner, "Left"},
+				{"Play3DAnimationBrick - R.id.brick_play_three_animation_spinner_repeats", "3D", Play3DAnimationBrick.class, R.id.brick_play_three_animation_spinner_repeats, "Forever"},
+				{"Set3DBehaviorBrick - R.id.brick_set_three_behavior_spinner_behavior", "3D", Set3DBehaviorBrick.class, R.id.brick_set_three_behavior_spinner_behavior, "solid"},
+				{"Set3DShadowsBrick - R.id.brick_set_three_shadows_spinner_state", "3D", Set3DShadowsBrick.class, R.id.brick_set_three_shadows_spinner_state, "on"},
+				{"Set3DVisibleBrick - R.id.brick_set_three_visible_spinner_visibility", "3D", Set3DVisibleBrick.class, R.id.brick_set_three_visible_spinner_visibility, "Show"},
 				{"SimulateGamepadButtonBrick - R.id.brick_simulate_gamepad_button_spinner", "Testing", SimulateGamepadButtonBrick.class, R.id.brick_simulate_gamepad_button_spinner, "A"},
 				{"SimulateGamepadButtonBrick - R.id.brick_simulate_gamepad_button_state_spinner", "Testing", SimulateGamepadButtonBrick.class, R.id.brick_simulate_gamepad_button_state_spinner, "pressed"},
 		});

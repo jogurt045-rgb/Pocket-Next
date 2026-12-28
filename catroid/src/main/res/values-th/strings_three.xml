@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">เพิ่มวัตถุ 3 มิติ</string>
+    <string name="three_object">วัตถุ 3 มิติ</string>
+    <string name="three_remove_all">ลบวัตถุ 3 มิติทั้งหมด</string>
+    <string name="three_forward">เดินหน้า</string>
+    <string name="three_turn">หมุน</string>
+    <string name="three_play_animation">เล่นภาพเคลื่อนไหว</string>
+    <string name="three_stop_animation">หยุดภาพเคลื่อนไหว</string>
+    <string name="three_jump">กระโดด</string>
+    <string name="three_height">ความสูง</string>
+    <string name="three_distance">ระยะห่าง</string>
+    <string name="three_camera">กล้อง 3 มิติ</string>
+    <string name="three_camera_follows">กล้อง 3 มิติตาม</string>
+    <string name="three_follow_behind">จากด้านหลัง</string>
+    <string name="three_follow_same_side">จากด้านเดิมเสมอ</string>
+    <string name="three_follow_eyes">ผ่านสายตาของมัน</string>
+    <string name="three_view_angle">มุมมองภาพ</string>
+    <string name="three_world">โลก 3 มิติ</string>
+    <string name="three_reset">รีเซ็ตโลก 3 มิติ</string>
+    <string name="three_sky">สีท้องฟ้า</string>
+    <string name="three_light_direction">ทิศทางของแสง</string>
+    <string name="three_shadows">เงา</string>
+    <string name="three_gravity">แรงโน้มถ่วง</string>
+    <string name="three_cube">ลูกบาศก์</string>
+    <string name="three_sphere">ลูกบอล</string>
+    <string name="three_cylinder">ทรงกระบอก</string>
+    <string name="three_cone">กรวย</string>
+    <string name="three_ground">พื้น</string>
+    <string name="three_behavior">พฤติกรรม</string>
+    <string name="three_behavior_solid">แข็ง</string>
+    <string name="three_behavior_falling">ตกลงมา</string>
+    <string name="three_behavior_none">สิ่งอื่นผ่านทะลุได้</string>
+    <string name="three_function_x">xของวัตถุ 3 มิติ</string>
+    <string name="three_function_y">yของวัตถุ 3 มิติ</string>
+    <string name="three_function_z">zของวัตถุ 3 มิติ</string>
+    <string name="three_function_direction">ทิศทางของวัตถุ 3 มิติ</string>
+    <string name="three_function_distance">ระยะห่างระหว่างวัตถุ 3 มิติ</string>
+    <string name="three_function_touches">วัตถุ 3 มิติสัมผัสกัน</string>
+    <string name="three_function_on_ground">วัตถุ 3 มิติยืนอยู่บนบางสิ่ง</string>
+    <string name="three_function_touched_by_finger">นิ้วสัมผัสวัตถุ 3 มิติ</string>
+    <string name="three_editor">ตัวแก้ไข 3 มิติ</string>
+    <string name="three_position">ตำแหน่ง</string>
+    <string name="three_animation">ภาพเคลื่อนไหว</string>
+    <string name="three_no_animation">ไม่มีภาพเคลื่อนไหว</string>
+    <string name="three_grid">จัดให้ตรงกับตาราง</string>
+    <string name="three_drop">วางบนพื้น</string>
+    <string name="three_use_view">เริ่มด้วยมุมมองนี้</string>
+    <string name="three_show_all">แสดงมุมมองเริ่มต้น</string>
+    <string name="three_hint">แตะ + เพื่อเพิ่มวัตถุ 3 มิติ หนึ่งนิ้วหมุนมุมมอง สองนิ้วเลื่อนมุมมอง</string>
+    <string name="three_error_missing">ไม่มีไฟล์ 3 มิติที่มี ID “%1$s” โปรดเพิ่มลงในไฟล์โปรเจกต์</string>
+    <string name="three_error_part">โมเดล 3 มิติต้องใช้ไฟล์ “%1$s” โปรดเพิ่มลงในไฟล์โปรเจกต์ด้วย</string>
+    <string name="three_error_unreadable">เปิดไฟล์ 3 มิติ “%1$s” ไม่ได้</string>
+    <string name="three_error_images">ไม่มีรูปภาพของโมเดล 3 มิติ: %1$s</string>
+</resources>

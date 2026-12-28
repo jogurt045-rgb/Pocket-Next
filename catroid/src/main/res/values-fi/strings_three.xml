@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">Lisää 3D-kohde</string>
+    <string name="three_object">3D-kohde</string>
+    <string name="three_remove_all">Poista kaikki 3D-kohteet</string>
+    <string name="three_forward">Liiku eteenpäin</string>
+    <string name="three_turn">Käännä</string>
+    <string name="three_play_animation">Toista animaatio</string>
+    <string name="three_stop_animation">Pysäytä animaatio</string>
+    <string name="three_jump">Hyppää</string>
+    <string name="three_height">korkeus</string>
+    <string name="three_distance">etäisyys</string>
+    <string name="three_camera">3D-kamera</string>
+    <string name="three_camera_follows">3D-kamera seuraa</string>
+    <string name="three_follow_behind">takaa</string>
+    <string name="three_follow_same_side">aina samalta puolelta</string>
+    <string name="three_follow_eyes">sen silmin</string>
+    <string name="three_view_angle">kuvakulma</string>
+    <string name="three_world">3D-maailma</string>
+    <string name="three_reset">Palauta 3D-maailma</string>
+    <string name="three_sky">taivaan väri</string>
+    <string name="three_light_direction">valon suunta</string>
+    <string name="three_shadows">varjot</string>
+    <string name="three_gravity">painovoima</string>
+    <string name="three_cube">kuutio</string>
+    <string name="three_sphere">pallo</string>
+    <string name="three_cylinder">lieriö</string>
+    <string name="three_cone">kartio</string>
+    <string name="three_ground">maa</string>
+    <string name="three_behavior">Käyttäytyminen</string>
+    <string name="three_behavior_solid">kiinteä</string>
+    <string name="three_behavior_falling">putoaa</string>
+    <string name="three_behavior_none">muut menevät sen läpi</string>
+    <string name="three_function_x">3D-kohteen x</string>
+    <string name="three_function_y">3D-kohteen y</string>
+    <string name="three_function_z">3D-kohteen z</string>
+    <string name="three_function_direction">3D-kohteen suunta</string>
+    <string name="three_function_distance">3D-kohteiden välinen etäisyys</string>
+    <string name="three_function_touches">3D-kohteet koskettavat</string>
+    <string name="three_function_on_ground">3D-kohde seisoo jonkin päällä</string>
+    <string name="three_function_touched_by_finger">sormi koskettaa 3D-kohdetta</string>
+    <string name="three_editor">3D-muokkain</string>
+    <string name="three_position">Sijainti</string>
+    <string name="three_animation">Animaatio</string>
+    <string name="three_no_animation">ei animaatiota</string>
+    <string name="three_grid">Kohdista ruudukkoon</string>
+    <string name="three_drop">Aseta maahan</string>
+    <string name="three_use_view">Aloita tästä näkymästä</string>
+    <string name="three_show_all">Näytä aloitusnäkymä</string>
+    <string name="three_hint">Lisää 3D-kohde napauttamalla +. Yksi sormi kääntää näkymää, kaksi sormea siirtää sitä.</string>
+    <string name="three_error_missing">Tunnuksella “%1$s” ei ole 3D-tiedostoa. Lisää se projektin tiedostoihin.</string>
+    <string name="three_error_part">3D-malli tarvitsee tiedoston “%1$s”. Lisää sekin projektin tiedostoihin.</string>
+    <string name="three_error_unreadable">3D-tiedostoa “%1$s” ei voitu avata.</string>
+    <string name="three_error_images">3D-mallin kuvia puuttuu: %1$s</string>
+</resources>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">3D شيءِ شامل ڪريو</string>
+    <string name="three_object">3D شيءِ</string>
+    <string name="three_remove_all">سڀ 3D شيون هٽايو</string>
+    <string name="three_forward">اڳتي وڌو</string>
+    <string name="three_turn">ڦيرايو</string>
+    <string name="three_play_animation">اينيميشن هلايو</string>
+    <string name="three_stop_animation">اينيميشن روڪيو</string>
+    <string name="three_jump">ٽپو ڏيو</string>
+    <string name="three_height">اوچائي</string>
+    <string name="three_distance">فاصلو</string>
+    <string name="three_camera">3D ڪيمرا</string>
+    <string name="three_camera_follows">3D ڪيمرا پٺيان هلي ٿي</string>
+    <string name="three_follow_behind">پٺيان کان</string>
+    <string name="three_follow_same_side">هميشه ساڳئي پاسي کان</string>
+    <string name="three_follow_eyes">ان جي اکين سان</string>
+    <string name="three_view_angle">ڏسڻ جو زاويو</string>
+    <string name="three_world">3D دنيا</string>
+    <string name="three_reset">3D دنيا ٻيهر سيٽ ڪريو</string>
+    <string name="three_sky">آسمان جو رنگ</string>
+    <string name="three_light_direction">روشني جو رخ</string>
+    <string name="three_shadows">پاڇا</string>
+    <string name="three_gravity">ڪشش ثقل</string>
+    <string name="three_cube">ڪعب</string>
+    <string name="three_sphere">بال</string>
+    <string name="three_cylinder">سلنڊر</string>
+    <string name="three_cone">مخروط</string>
+    <string name="three_ground">زمين</string>
+    <string name="three_behavior">رويو</string>
+    <string name="three_behavior_solid">ٺوس</string>
+    <string name="three_behavior_falling">ڪري ٿو</string>
+    <string name="three_behavior_none">ٻيا ان مان گذرن ٿا</string>
+    <string name="three_function_x">3D شيءِ جو x</string>
+    <string name="three_function_y">3D شيءِ جو y</string>
+    <string name="three_function_z">3D شيءِ جو z</string>
+    <string name="three_function_direction">3D شيءِ جو طرف</string>
+    <string name="three_function_distance">3D شين جي وچ ۾ فاصلو</string>
+    <string name="three_function_touches">3D شيون ڇهن ٿيون</string>
+    <string name="three_function_on_ground">3D شيءِ ڪنهن شيءِ تي بيٺي آهي</string>
+    <string name="three_function_touched_by_finger">آڱر 3D شيءِ کي ڇهي ٿي</string>
+    <string name="three_editor">3D ايڊيٽر</string>
+    <string name="three_position">پوزيشن</string>
+    <string name="three_animation">اينيميشن</string>
+    <string name="three_no_animation">ڪا اينيميشن ناهي</string>
+    <string name="three_grid">گرڊ سان ملايو</string>
+    <string name="three_drop">زمين تي رکو</string>
+    <string name="three_use_view">هن نظاري سان شروع ڪريو</string>
+    <string name="three_show_all">شروعاتي نظارو ڏيکاريو</string>
+    <string name="three_hint">3D شيءِ شامل ڪرڻ لاءِ + دٻايو. هڪ آڱر نظارو ڦيرائي ٿي، ٻه آڱريون ان کي چورين ٿيون.</string>
+    <string name="three_error_missing">سڃاڻپ “%1$s” واري ڪا 3D فائل ناهي. ان کي پروجيڪٽ فائلن ۾ شامل ڪريو.</string>
+    <string name="three_error_part">3D ماڊل کي فائل “%1$s” گهرجي. ان کي به پروجيڪٽ فائلن ۾ شامل ڪريو.</string>
+    <string name="three_error_unreadable">3D فائل “%1$s” کلي نه سگهي.</string>
+    <string name="three_error_images">3D ماڊل جون تصويرون موجود ناهن: %1$s</string>
+</resources>

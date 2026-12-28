@@ -131,6 +131,7 @@
         <item name="icon_motion">@drawable/ic_motion_pos</item>
         <item name="icon_joystick">@drawable/ic_joystick_pos</item>
         <item name="icon_video">@drawable/ic_video_pos</item>
+        <item name="icon_three">@drawable/ic_three_pos</item>
         <item name="icon_sound">@drawable/ic_sound_pos</item>
         <item name="icon_arduino">@drawable/ic_arduino_pos</item>
         <item name="icon_event">@drawable/ic_event_pos</item>
@@ -387,6 +388,23 @@
     <style name="BrickContainer.Video.Big">
         <item name="android:minHeight">@dimen/brick_height_big</item>
         <item name="android:background">@drawable/brick_raspberry_3h</item>
+    </style>
+
+    <style name="BrickContainer.ThreeD" />
+
+    <style name="BrickContainer.ThreeD.Small">
+        <item name="android:minHeight">@dimen/brick_height_small</item>
+        <item name="android:background">@drawable/brick_indigo_1h</item>
+    </style>
+
+    <style name="BrickContainer.ThreeD.Medium">
+        <item name="android:minHeight">@dimen/brick_height_medium</item>
+        <item name="android:background">@drawable/brick_indigo_2h</item>
+    </style>
+
+    <style name="BrickContainer.ThreeD.Big">
+        <item name="android:minHeight">@dimen/brick_height_big</item>
+        <item name="android:background">@drawable/brick_indigo_3h</item>
     </style>
 
     <style name="BrickContainer.Embroidery" />
@@ -757,6 +775,10 @@
 
     <style name="BrickCategory.Video">
         <item name="android:background">@drawable/brick_categories_raspberry</item>
+    </style>
+
+    <style name="BrickCategory.ThreeD">
+        <item name="android:background">@drawable/brick_categories_indigo</item>
     </style>
 
     <style name="BrickCategory.Pen">

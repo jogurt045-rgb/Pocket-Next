@@ -33,6 +33,7 @@ import org.catrobat.catroid.utils.FormatNumberUtil;
 import java.util.HashMap;
 import java.util.LinkedList;
 import java.util.List;
+import org.catrobat.catroid.stage.three.World3DFunctions;
 
 public class InternToExternGenerator {
 	private static final String TAG = InternToExternGenerator.class.getSimpleName();
@@ -113,6 +114,8 @@ public class InternToExternGenerator {
 		INTERN_EXTERN_LANGUAGE_CONVERTER_MAP.put(Functions.INDEX_OF_ITEM.name(), R.string.formula_editor_function_index_of_item);
 		INTERN_EXTERN_LANGUAGE_CONVERTER_MAP.put(Functions.CAMERA_DISTANCE_AT_XY.name(),
 				R.string.formula_editor_sensor_camera_distance_at_x_y);
+		World3DFunctions.getRESOURCES().forEach((function, resource) ->
+				INTERN_EXTERN_LANGUAGE_CONVERTER_MAP.put(function.name(), resource));
 		INTERN_EXTERN_LANGUAGE_CONVERTER_MAP.put(Functions.COLOR_AT_XY.name(), R.string.formula_editor_sensor_color_at_x_y);
 		INTERN_EXTERN_LANGUAGE_CONVERTER_MAP.put(Functions.COLOR_EQUALS_COLOR.name(),
 				R.string.formula_editor_sensor_color_equals_color);

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">Gehitu 3D objektua</string>
+    <string name="three_object">3D objektua</string>
+    <string name="three_remove_all">Kendu 3D objektu guztiak</string>
+    <string name="three_forward">Mugitu aurrera</string>
+    <string name="three_turn">Biratu</string>
+    <string name="three_play_animation">Erreproduzitu animazioa</string>
+    <string name="three_stop_animation">Gelditu animazioa</string>
+    <string name="three_jump">Egin jauzi</string>
+    <string name="three_height">altuera</string>
+    <string name="three_distance">distantzia</string>
+    <string name="three_camera">3D kamera</string>
+    <string name="three_camera_follows">3D kamerak jarraitzen dio:</string>
+    <string name="three_follow_behind">atzetik</string>
+    <string name="three_follow_same_side">beti alde beretik</string>
+    <string name="three_follow_eyes">haren begietatik</string>
+    <string name="three_view_angle">ikuspegi-angelua</string>
+    <string name="three_world">3D mundua</string>
+    <string name="three_reset">Berrezarri 3D mundua</string>
+    <string name="three_sky">zeruaren kolorea</string>
+    <string name="three_light_direction">argiaren norabidea</string>
+    <string name="three_shadows">itzalak</string>
+    <string name="three_gravity">grabitatea</string>
+    <string name="three_cube">kuboa</string>
+    <string name="three_sphere">bola</string>
+    <string name="three_cylinder">zilindroa</string>
+    <string name="three_cone">konoa</string>
+    <string name="three_ground">lurra</string>
+    <string name="three_behavior">Portaera</string>
+    <string name="three_behavior_solid">solidoa</string>
+    <string name="three_behavior_falling">erortzen da</string>
+    <string name="three_behavior_none">besteek zeharkatzen dute</string>
+    <string name="three_function_x">3D objektuaren x</string>
+    <string name="three_function_y">3D objektuaren y</string>
+    <string name="three_function_z">3D objektuaren z</string>
+    <string name="three_function_direction">3D objektuaren norabidea</string>
+    <string name="three_function_distance">3D objektuen arteko distantzia</string>
+    <string name="three_function_touches">3D objektuek elkar ukitzen dute</string>
+    <string name="three_function_on_ground">3D objektua zerbaiten gainean dago</string>
+    <string name="three_function_touched_by_finger">hatzak 3D objektua ukitzen du</string>
+    <string name="three_editor">3D editorea</string>
+    <string name="three_position">Kokapena</string>
+    <string name="three_animation">Animazioa</string>
+    <string name="three_no_animation">animaziorik ez</string>
+    <string name="three_grid">Lerrokatu saretara</string>
+    <string name="three_drop">Jarri lurrean</string>
+    <string name="three_use_view">Hasi ikuspegi honekin</string>
+    <string name="three_show_all">Erakutsi hasierako ikuspegia</string>
+    <string name="three_hint">Sakatu + 3D objektu bat gehitzeko. Hatz batek ikuspegia biratzen du, bi hatzek mugitu.</string>
+    <string name="three_error_missing">Ez dago “%1$s” IDa duen 3D fitxategirik. Gehitu proiektuaren fitxategietara.</string>
+    <string name="three_error_part">3D ereduak “%1$s” fitxategia behar du. Gehitu hori ere proiektuaren fitxategietara.</string>
+    <string name="three_error_unreadable">Ezin izan da “%1$s” 3D fitxategia ireki.</string>
+    <string name="three_error_images">3D ereduaren irudiak falta dira: %1$s</string>
+</resources>

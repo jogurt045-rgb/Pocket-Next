@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">Ongeza kitu cha 3D</string>
+    <string name="three_object">Kitu cha 3D</string>
+    <string name="three_remove_all">Ondoa vitu vyote vya 3D</string>
+    <string name="three_forward">Songa mbele</string>
+    <string name="three_turn">Geuza</string>
+    <string name="three_play_animation">Cheza uhuishaji</string>
+    <string name="three_stop_animation">Simamisha uhuishaji</string>
+    <string name="three_jump">Ruka</string>
+    <string name="three_height">urefu</string>
+    <string name="three_distance">umbali</string>
+    <string name="three_camera">Kamera ya 3D</string>
+    <string name="three_camera_follows">Kamera ya 3D inafuata</string>
+    <string name="three_follow_behind">kutoka nyuma</string>
+    <string name="three_follow_same_side">daima kutoka upande uleule</string>
+    <string name="three_follow_eyes">kupitia macho yake</string>
+    <string name="three_view_angle">pembe ya kuona</string>
+    <string name="three_world">Ulimwengu wa 3D</string>
+    <string name="three_reset">Weka upya ulimwengu wa 3D</string>
+    <string name="three_sky">rangi ya anga</string>
+    <string name="three_light_direction">mwelekeo wa mwanga</string>
+    <string name="three_shadows">vivuli</string>
+    <string name="three_gravity">mvutano</string>
+    <string name="three_cube">mchemraba</string>
+    <string name="three_sphere">mpira</string>
+    <string name="three_cylinder">silinda</string>
+    <string name="three_cone">koni</string>
+    <string name="three_ground">ardhi</string>
+    <string name="three_behavior">Tabia</string>
+    <string name="three_behavior_solid">imara</string>
+    <string name="three_behavior_falling">inaanguka</string>
+    <string name="three_behavior_none">vingine vinapita ndani yake</string>
+    <string name="three_function_x">x ya kitu cha 3D</string>
+    <string name="three_function_y">y ya kitu cha 3D</string>
+    <string name="three_function_z">z ya kitu cha 3D</string>
+    <string name="three_function_direction">mwelekeo ya kitu cha 3D</string>
+    <string name="three_function_distance">umbali kati ya vitu vya 3D</string>
+    <string name="three_function_touches">vitu vya 3D vinagusana</string>
+    <string name="three_function_on_ground">kitu cha 3D kimesimama juu ya kitu</string>
+    <string name="three_function_touched_by_finger">kidole kinagusa kitu cha 3D</string>
+    <string name="three_editor">Kihariri cha 3D</string>
+    <string name="three_position">Nafasi</string>
+    <string name="three_animation">Uhuishaji</string>
+    <string name="three_no_animation">hakuna uhuishaji</string>
+    <string name="three_grid">Linganisha na gridi</string>
+    <string name="three_drop">Weka chini</string>
+    <string name="three_use_view">Anza na mwonekano huu</string>
+    <string name="three_show_all">Onyesha mwonekano wa mwanzo</string>
+    <string name="three_hint">Gusa + kuongeza kitu cha 3D. Kidole kimoja hugeuza mwonekano, viwili huusogeza.</string>
+    <string name="three_error_missing">Hakuna faili ya 3D yenye ID “%1$s”. Iongeze kwenye faili za mradi.</string>
+    <string name="three_error_part">Modeli ya 3D inahitaji faili “%1$s”. Iongeze pia kwenye faili za mradi.</string>
+    <string name="three_error_unreadable">Faili ya 3D “%1$s” haikuweza kufunguliwa.</string>
+    <string name="three_error_images">Picha za modeli ya 3D hazipo: %1$s</string>
+</resources>

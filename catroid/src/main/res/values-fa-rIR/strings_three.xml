@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="three_add">افزودن شیء سه‌بعدی</string>
+    <string name="three_object">شیء سه‌بعدی</string>
+    <string name="three_remove_all">حذف همهٔ اشیای سه‌بعدی</string>
+    <string name="three_forward">حرکت به جلو</string>
+    <string name="three_turn">چرخش</string>
+    <string name="three_play_animation">پخش پویانمایی</string>
+    <string name="three_stop_animation">توقف پویانمایی</string>
+    <string name="three_jump">پرش</string>
+    <string name="three_height">ارتفاع</string>
+    <string name="three_distance">فاصله</string>
+    <string name="three_camera">دوربین سه‌بعدی</string>
+    <string name="three_camera_follows">دوربین سه‌بعدی دنبال می‌کند</string>
+    <string name="three_follow_behind">از پشت</string>
+    <string name="three_follow_same_side">همیشه از یک سمت</string>
+    <string name="three_follow_eyes">از چشم آن</string>
+    <string name="three_view_angle">زاویهٔ دید</string>
+    <string name="three_world">جهان سه‌بعدی</string>
+    <string name="three_reset">بازنشانی جهان سه‌بعدی</string>
+    <string name="three_sky">رنگ آسمان</string>
+    <string name="three_light_direction">جهت نور</string>
+    <string name="three_shadows">سایه‌ها</string>
+    <string name="three_gravity">گرانش</string>
+    <string name="three_cube">مکعب</string>
+    <string name="three_sphere">توپ</string>
+    <string name="three_cylinder">استوانه</string>
+    <string name="three_cone">مخروط</string>
+    <string name="three_ground">زمین</string>
+    <string name="three_behavior">رفتار</string>
+    <string name="three_behavior_solid">جامد</string>
+    <string name="three_behavior_falling">می‌افتد</string>
+    <string name="three_behavior_none">دیگران از آن رد می‌شوند</string>
+    <string name="three_function_x">x شیء سه‌بعدی</string>
+    <string name="three_function_y">y شیء سه‌بعدی</string>
+    <string name="three_function_z">z شیء سه‌بعدی</string>
+    <string name="three_function_direction">جهت شیء سه‌بعدی</string>
+    <string name="three_function_distance">فاصلهٔ بین اشیای سه‌بعدی</string>
+    <string name="three_function_touches">اشیای سه‌بعدی یکدیگر را لمس می‌کنند</string>
+    <string name="three_function_on_ground">شیء سه‌بعدی روی چیزی ایستاده است</string>
+    <string name="three_function_touched_by_finger">انگشت شیء سه‌بعدی را لمس می‌کند</string>
+    <string name="three_editor">ویرایشگر سه‌بعدی</string>
+    <string name="three_position">موقعیت</string>
+    <string name="three_animation">پویانمایی</string>
+    <string name="three_no_animation">بدون پویانمایی</string>
+    <string name="three_grid">چسباندن به شبکه</string>
+    <string name="three_drop">گذاشتن روی زمین</string>
+    <string name="three_use_view">شروع با این نما</string>
+    <string name="three_show_all">نمایش نمای شروع</string>
+    <string name="three_hint">برای افزودن شیء سه‌بعدی روی + بزنید. یک انگشت نما را می‌چرخاند و دو انگشت آن را جابه‌جا می‌کند.</string>
+    <string name="three_error_missing">پروندهٔ سه‌بعدی با شناسهٔ “%1$s” وجود ندارد. آن را به پرونده‌های پروژه بیفزایید.</string>
+    <string name="three_error_part">مدل سه‌بعدی به پروندهٔ “%1$s” نیاز دارد. آن را هم به پرونده‌های پروژه بیفزایید.</string>
+    <string name="three_error_unreadable">پروندهٔ سه‌بعدی “%1$s” باز نشد.</string>
+    <string name="three_error_images">تصویرهای مدل سه‌بعدی موجود نیست: %1$s</string>
+</resources>

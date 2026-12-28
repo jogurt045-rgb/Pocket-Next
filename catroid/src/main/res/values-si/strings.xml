@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">පුස්තකාලය</string>
     <string formatted="false" name="add_look_draw_new_image">අඳින්න</string>
     <string formatted="false" name="add_look_choose_image">ගැලරිය</string>
-    <string formatted="false" name="add_look_media_library">පෙනුම්</string>
     <string formatted="false" name="add_look_from_local_project">උපාංගයේ ව්‍යාපෘති</string>
     <string name="add_look_empty_object">හිස් වස්තුව</string>
     <string name="add_look_actors_and_object">උපාංගයේ චරිත සහ වස්තු</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">ශබ්දය පටිගත කරන්න</string>
     <string formatted="false" name="add_sound_choose_file">ගොනුව තෝරන්න</string>
     <string formatted="false" name="add_sound_music">සංගීත රචකය</string>
-    <string formatted="false" name="add_sound_choose_sound">ශබ්ද</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">ස්වර තෝරනය</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">පෙරදසුන් රූපය සුරකින ලදී</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">ව්‍යාපෘතිය බාගැනීම/නැවත පරිවර්තනය අවලංගු කරන ලදී</string>
-    <string formatted="false" name="notification_download_finished">බාගැනීම සාර්ථකයි</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">මෙම යෙදුම නිසි ලෙස ක්‍රියා කිරීමට ඉල්ලූ අවසර අවශ්‍ය වේ. උදා: කැමරා ඛණ්ඩයට උපාංගයේ කැමරාවට ප්‍රවේශය අවශ්‍ය වේ, \"ස්ථානය\" සූත්‍ර මූලද්‍රව්‍යයට උපාංගයේ භූ ස්ථාන සංවේදකයට ප්‍රවේශය අවශ්‍ය වේ, සහ දේශීය මතකයෙන් ව්‍යාපෘති ආයාත සහ අපනයනය කිරීමට යෙදුමට එය කියවීමට සහ ලිවීමට ප්‍රවේශය අවශ්‍ය වේ. ඔබට ඕනෑම විටෙක ඔබේ උපාංගයේ සැකසීම් හරහා අවසර වෙනස් කළ හැක.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">එම්බ්‍රොයිඩරිය නොමැත.</string>
     <string formatted="false" name="error_plot_file_write">SVG ප්ලොට් ගොනුව ලිවීමේදී යමක් වැරදී ගියේය.</string>
     <string formatted="false" name="error_plot_data_not_found">ප්ලොට් එක නොමැත.</string>
-    <string formatted="false" name="error_unknown_error">යමක් වැරදී ගියේය.</string>
     <string formatted="false" name="error_gps_not_available">භූ ස්ථාන දත්ත ලබාගත නොහැක.</string>
     <string formatted="false" name="error_set_description">නව විස්තරය සුරැකීමේදී යමක් වැරදී ගියේය.</string>
     <string formatted="false" name="error_set_notes_and_credits">නව සටහන් සහ ස්තුති සුරැකීමේදී යමක් වැරදී ගියේය.</string>

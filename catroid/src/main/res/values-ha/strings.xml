@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Laburare</string>
     <string formatted="false" name="add_look_draw_new_image">Zana</string>
     <string formatted="false" name="add_look_choose_image">Gidan hotuna</string>
-    <string formatted="false" name="add_look_media_library">Kamanni</string>
     <string formatted="false" name="add_look_from_local_project">Shirye-shiryen da ke na\'ura</string>
     <string name="add_look_empty_object">Abu mara komai</string>
     <string name="add_look_actors_and_object">Ƴan wasa da abubuwan da ke na\'ura</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Naɗi sauti</string>
     <string formatted="false" name="add_sound_choose_file">Zaɓi fayil</string>
     <string formatted="false" name="add_sound_music">Mai tsara waƙa</string>
-    <string formatted="false" name="add_sound_choose_sound">Sautuka</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Mai zaɓar rubutun waƙa</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">An ajiye hoton samfoti</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">An soke saukewa/sake sauya shiri</string>
-    <string formatted="false" name="notification_download_finished">An sauke cikin nasara</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Wannan manhaja tana buƙatar izinin da aka nema don ta yi aiki yadda ya kamata. Misali, tubalin Kyamara yana buƙatar damar amfani da kyamarar na\'urar, sashen dabara na \"wuri\" yana buƙatar damar amfani da sensar wurin da na\'urar take, kuma don shigo da fitar da shirye-shirye daga ƙwaƙwalwar na\'ura da zuwa gare ta, manhajar tana buƙatar damar karantawa da rubutawa a cikinta. Kuna iya canza izini a kowane lokaci ta saitunan na\'urarku.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Babu ɗinkin ado.</string>
     <string formatted="false" name="error_plot_file_write">Wani abu ya faru ba daidai ba yayin rubuta fayil ɗin zane na svg.</string>
     <string formatted="false" name="error_plot_data_not_found">Babu zane.</string>
-    <string formatted="false" name="error_unknown_error">Wani abu ya faru ba daidai ba.</string>
     <string formatted="false" name="error_gps_not_available">Babu bayanan wurin da ake.</string>
     <string formatted="false" name="error_set_description">Wani abu ya faru ba daidai ba yayin ajiye sabon bayani.</string>
     <string formatted="false" name="error_set_notes_and_credits">Wani abu ya faru ba daidai ba yayin ajiye sababbin bayanai da godiya.</string>

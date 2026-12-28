@@ -56,6 +56,7 @@ public class ConditionScriptTrigger {
 	@TriggerStatus
 	private int status = TRIGGER_NOW;
 	private final Formula formula;
+	private Scope scope;
 
 	ConditionScriptTrigger(Formula formula) {
 		this.formula = formula;
@@ -63,7 +64,7 @@ public class ConditionScriptTrigger {
 
 	void evaluateAndTriggerActions(Sprite sprite) {
 		try {
-			Scope scope = new Scope(ProjectManager.getInstance().getCurrentProject(), sprite, null);
+			Scope scope = getScope(sprite);
 			boolean conditionValue = false;
 
 			if (sceneFirstStart || sceneRestarted) {
@@ -94,6 +95,15 @@ public class ConditionScriptTrigger {
 		} catch (InterpretationException e) {
 			Log.e(TAG, Log.getStackTraceString(e));
 		}
+	}
+
+	/** The condition is checked many times between two pictures of the stage, always with the same scope. */
+	private Scope getScope(Sprite sprite) {
+		Project project = ProjectManager.getInstance().getCurrentProject();
+		if (scope == null || scope.getSprite() != sprite || scope.getProject() != project) {
+			scope = new Scope(project, sprite, null);
+		}
+		return scope;
 	}
 
 	private void triggerScript(Sprite sprite) {

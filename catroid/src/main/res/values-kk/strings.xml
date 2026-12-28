@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Кітапхана</string>
     <string formatted="false" name="add_look_draw_new_image">Салу</string>
     <string formatted="false" name="add_look_choose_image">Галерея</string>
-    <string formatted="false" name="add_look_media_library">Суреттер</string>
     <string formatted="false" name="add_look_from_local_project">Жергілікті жобалар</string>
     <string name="add_look_empty_object">Бос объект</string>
     <string name="add_look_actors_and_object">Жергілікті актерлер мен объектілер</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Дыбыс жазу</string>
     <string formatted="false" name="add_sound_choose_file">Файл таңдау</string>
     <string formatted="false" name="add_sound_music">Музыка құрастырушы</string>
-    <string formatted="false" name="add_sound_choose_sound">Дыбыстар</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Нота таңдау</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Алдын ала қарау суреті сақталды</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Жобаны жүктеп алу/қайта түрлендіру тоқтатылды</string>
-    <string formatted="false" name="notification_download_finished">Жүктеп алу сәтті аяқталды</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Бұл қолданба дұрыс жұмыс істеуі үшін сұралған рұқсаттар қажет. Мысалы, «Камера» блогына құрылғы камерасына, \"орналасқан жер\" формула элементіне құрылғының геолокация сенсорына қол жеткізу керек, ал жобаларды жергілікті жадқа экспорттау және одан импорттау үшін қолданбаға осы жадты оқу және жазу рұқсаты қажет. Рұқсаттарды кез келген уақытта құрылғы баптаулары арқылы өзгертуге болады.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Кесте табылмады.</string>
     <string formatted="false" name="error_plot_file_write">SVG сызба файлын жазу кезінде бірдеңе дұрыс болмады.</string>
     <string formatted="false" name="error_plot_data_not_found">Сызба табылмады.</string>
-    <string formatted="false" name="error_unknown_error">Бірдеңе дұрыс болмады.</string>
     <string formatted="false" name="error_gps_not_available">Геолокация деректері қолжетімсіз.</string>
     <string formatted="false" name="error_set_description">Жаңа сипаттаманы сақтау кезінде бірдеңе дұрыс болмады.</string>
     <string formatted="false" name="error_set_notes_and_credits">Жаңа ескертпелер мен алғыстарды сақтау кезінде бірдеңе дұрыс болмады.</string>

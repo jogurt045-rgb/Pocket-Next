@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Kütüphane</string>
     <string formatted="false" name="add_look_draw_new_image">Çiz</string>
     <string formatted="false" name="add_look_choose_image">Galeri</string>
-    <string formatted="false" name="add_look_media_library">Görünümler</string>
     <string formatted="false" name="add_look_from_local_project">Yerel projeler</string>
     <string name="add_look_empty_object">Boş nesne</string>
     <string name="add_look_actors_and_object">Yerel karakterler ve nesneler</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Ses kaydet</string>
     <string formatted="false" name="add_sound_choose_file">Dosya seç</string>
     <string formatted="false" name="add_sound_music">Müzik bestecisi</string>
-    <string formatted="false" name="add_sound_choose_sound">Sesler</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Nota seçici</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Önizleme resmi kaydedildi</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Projenin indirilmesi/yeniden dönüştürülmesi iptal edildi</string>
-    <string formatted="false" name="notification_download_finished">İndirme başarılı</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Bu uygulamanın düzgün çalışması için istenen izinlere ihtiyacı vardır. Örneğin Kamera bloğunun cihazın kamerasına, \"konum\" formül öğesinin cihazın konum sensörüne erişmesi gerekir; projeleri yerel belleğe aktarmak ve oradan almak için de uygulamanın bu belleği okuma ve yazma iznine ihtiyacı vardır. İzinleri istediğiniz zaman cihazınızın ayarlarından değiştirebilirsiniz.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Nakış eksik.</string>
     <string formatted="false" name="error_plot_file_write">SVG çizim dosyası yazılırken bir sorun oluştu.</string>
     <string formatted="false" name="error_plot_data_not_found">Çizim eksik.</string>
-    <string formatted="false" name="error_unknown_error">Bir sorun oluştu.</string>
     <string formatted="false" name="error_gps_not_available">Konum verileri kullanılamıyor.</string>
     <string formatted="false" name="error_set_description">Yeni açıklama kaydedilirken bir sorun oluştu.</string>
     <string formatted="false" name="error_set_notes_and_credits">Yeni notlar ve emeği geçenler kaydedilirken bir sorun oluştu.</string>

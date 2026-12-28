@@ -24,12 +24,12 @@ package org.catrobat.catroid.sensing
 
 import androidx.annotation.VisibleForTesting
 import com.badlogic.gdx.graphics.OrthographicCamera
-import com.badlogic.gdx.graphics.g2d.SpriteBatch
 import com.badlogic.gdx.math.Matrix4
 import org.catrobat.catroid.content.Look
 import org.catrobat.catroid.content.Scope
 import org.catrobat.catroid.content.Sprite
 import org.catrobat.catroid.formulaeditor.common.Conversions.isValidHexColor
+import org.catrobat.catroid.stage.StageGraphics
 import org.catrobat.catroid.stage.StageListener
 import kotlin.math.sqrt
 
@@ -59,30 +59,23 @@ class ColorCollisionDetection(
 
     private fun interpretMatcherOnStage(matcher: ConditionMatcher): Boolean {
         val lookList: MutableList<Look> = getLooksOfRelevantSprites() ?: return false
-        val batch = SpriteBatch()
-        val spriteBatch = SpriteBatch()
+        val batch = StageGraphics.getDetectionBatch()
         val projectionMatrix = createProjectionMatrix()
         matcher.stagePixmap = createPicture(lookList, projectionMatrix, batch)
         val wasLookVisible = look.isLookVisible
         look.isLookVisible = true
-        matcher.spritePixmap = createPicture(listOf(look), projectionMatrix, spriteBatch)
+        matcher.spritePixmap = createPicture(listOf(look), projectionMatrix, batch)
         look.isLookVisible = wasLookVisible
 
-        return tryConditionMatcherRunnerMatch(matcher, batch, spriteBatch)
+        return tryConditionMatcherRunnerMatch(matcher)
     }
 
-    private fun tryConditionMatcherRunnerMatch(
-        matcher: ConditionMatcher,
-        batch: SpriteBatch,
-        spriteBatch: SpriteBatch
-    ): Boolean {
+    private fun tryConditionMatcherRunnerMatch(matcher: ConditionMatcher): Boolean {
         return try {
             ConditionMatcherRunner(matcher).match(bufferWidth, bufferHeight)
         } finally {
             matcher.stagePixmap?.dispose()
             matcher.spritePixmap?.dispose()
-            batch.dispose()
-            spriteBatch.dispose()
         }
     }
 

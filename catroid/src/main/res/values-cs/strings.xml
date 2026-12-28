@@ -586,7 +586,6 @@
     <string formatted="false" name="add_look_object_library">Knihovna</string>
     <string formatted="false" name="add_look_draw_new_image">Nakreslit</string>
     <string formatted="false" name="add_look_choose_image">Galerie</string>
-    <string formatted="false" name="add_look_media_library">Vzhledy</string>
     <string formatted="false" name="add_look_from_local_project">Projekty v zařízení</string>
     <string name="add_look_empty_object">Prázdný objekt</string>
     <string name="add_look_actors_and_object">Postavy a objekty v zařízení</string>
@@ -596,7 +595,6 @@
     <string formatted="false" name="add_sound_from_recorder">Záznam zvuku</string>
     <string formatted="false" name="add_sound_choose_file">Vybrat soubor</string>
     <string formatted="false" name="add_sound_music">Skladatel hudby</string>
-    <string formatted="false" name="add_sound_choose_sound">Zvuky</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Výběr noty</string>
     <!--  -->
@@ -1191,7 +1189,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Náhled byl uložen</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Stahování nebo nový převod projektu byl zrušen</string>
-    <string formatted="false" name="notification_download_finished">Stažení proběhlo úspěšně</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Aby aplikace správně fungovala, potřebuje požadovaná oprávnění. Například blok Fotoaparát potřebuje přístup k fotoaparátu zařízení, prvek vzorce „poloha“ potřebuje přístup k určování polohy zařízení a k importu a exportu projektů z místního úložiště a do něj potřebuje aplikace přístup pro čtení i zápis. Oprávnění můžeš kdykoli změnit v nastavení zařízení.</string>
@@ -1211,7 +1208,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Data vyšívání chybí.</string>
     <string formatted="false" name="error_plot_file_write">Při zápisu souboru SVG pro plotr se něco pokazilo.</string>
     <string formatted="false" name="error_plot_data_not_found">Kresba pro plotr chybí.</string>
-    <string formatted="false" name="error_unknown_error">Něco se pokazilo.</string>
     <string formatted="false" name="error_gps_not_available">Údaje o poloze nejsou k dispozici.</string>
     <string formatted="false" name="error_set_description">Při ukládání nového popisu se něco pokazilo.</string>
     <string formatted="false" name="error_set_notes_and_credits">Při ukládání nových poznámek a poděkování se něco pokazilo.</string>

@@ -484,7 +484,6 @@
     <string formatted="false" name="add_look_object_library">ライブラリ</string>
     <string formatted="false" name="add_look_draw_new_image">描く</string>
     <string formatted="false" name="add_look_choose_image">ギャラリー</string>
-    <string formatted="false" name="add_look_media_library">コスチューム</string>
     <string formatted="false" name="add_look_from_local_project">ローカルプロジェクト</string>
     <string name="add_look_empty_object">空のオブジェクト</string>
     <string name="add_look_actors_and_object">ローカルのオブジェクト</string>
@@ -494,7 +493,6 @@
     <string formatted="false" name="add_sound_from_recorder">音を録音</string>
     <string formatted="false" name="add_sound_choose_file">ファイルを選択</string>
     <string formatted="false" name="add_sound_music">作曲</string>
-    <string formatted="false" name="add_sound_choose_sound">音</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">音符の選択</string>
     <!--  -->
@@ -1068,7 +1066,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">プレビュー画像を保存しました</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">プロジェクトのダウンロード／再変換をキャンセルしました</string>
-    <string formatted="false" name="notification_download_finished">ダウンロードが完了しました</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">このアプリが正しく動作するには、求めている権限が必要です。たとえば、カメラのブロックにはデバイスのカメラへのアクセスが、数式の「位置」要素にはデバイスの位置情報センサーへのアクセスが必要です。また、ローカルのストレージとの間でプロジェクトをインポート・エクスポートするには、ストレージの読み取りと書き込みのアクセスが必要です。権限はデバイスの設定からいつでも変更できます。</string>
@@ -1088,7 +1085,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">刺繍がありません。</string>
     <string formatted="false" name="error_plot_file_write">SVG プロットファイルの書き込み中に問題が発生しました。</string>
     <string formatted="false" name="error_plot_data_not_found">プロットがありません。</string>
-    <string formatted="false" name="error_unknown_error">問題が発生しました。</string>
     <string formatted="false" name="error_gps_not_available">位置情報データを利用できません。</string>
     <string formatted="false" name="error_set_description">新しい説明の保存中に問題が発生しました。</string>
     <string formatted="false" name="error_set_notes_and_credits">新しいメモとクレジットの保存中に問題が発生しました。</string>

@@ -74,7 +74,7 @@ class ImportObjectIntoProjectFromContextMenuTest {
     @Before
     fun setUp() {
         try {
-            Constants.MEDIA_LIBRARY_CACHE_DIRECTORY.mkdirs()
+            Constants.CACHE_DIRECTORY.mkdirs()
         } catch (e: Exception) {
             Log.e(tag, Log.getStackTraceString(e))
         }
@@ -98,7 +98,7 @@ class ImportObjectIntoProjectFromContextMenuTest {
         XstreamSerializer.getInstance().saveProject(importedProject)
 
         val projectZip = File(
-            Constants.MEDIA_LIBRARY_CACHE_DIRECTORY,
+            Constants.CACHE_DIRECTORY,
             importedProject?.name + Constants.CATROBAT_EXTENSION
         )
 

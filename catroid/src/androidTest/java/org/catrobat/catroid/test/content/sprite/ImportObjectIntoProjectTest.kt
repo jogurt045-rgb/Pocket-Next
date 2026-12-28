@@ -38,7 +38,7 @@ import androidx.test.platform.app.InstrumentationRegistry
 import org.catrobat.catroid.ProjectManager
 import org.catrobat.catroid.R
 import org.catrobat.catroid.common.Constants
-import org.catrobat.catroid.common.Constants.MEDIA_LIBRARY_CACHE_DIRECTORY
+import org.catrobat.catroid.common.Constants.CACHE_DIRECTORY
 import org.catrobat.catroid.common.DefaultProjectHandler
 import org.catrobat.catroid.content.Project
 import org.catrobat.catroid.content.Script
@@ -82,7 +82,7 @@ class ImportObjectIntoProjectTest {
     @Before
     fun setUp() {
         try {
-            MEDIA_LIBRARY_CACHE_DIRECTORY.mkdirs()
+            CACHE_DIRECTORY.mkdirs()
         } catch (e: Exception) {
             Log.e(tag, Log.getStackTraceString(e))
         }
@@ -108,7 +108,7 @@ class ImportObjectIntoProjectTest {
         XstreamSerializer.getInstance().saveProject(importedProject)
 
         val projectZip = File(
-            MEDIA_LIBRARY_CACHE_DIRECTORY,
+            CACHE_DIRECTORY,
             importedProject.name + Constants.CATROBAT_EXTENSION
         )
 

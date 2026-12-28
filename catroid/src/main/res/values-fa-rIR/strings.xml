@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">کتابخانه</string>
     <string formatted="false" name="add_look_draw_new_image">نقاشی</string>
     <string formatted="false" name="add_look_choose_image">گالری</string>
-    <string formatted="false" name="add_look_media_library">ظاهرها</string>
     <string formatted="false" name="add_look_from_local_project">پروژه‌های روی دستگاه</string>
     <string name="add_look_empty_object">شیء خالی</string>
     <string name="add_look_actors_and_object">بازیگرها و اشیای همین پروژه</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">ضبط صدا</string>
     <string formatted="false" name="add_sound_choose_file">انتخاب فایل</string>
     <string formatted="false" name="add_sound_music">آهنگ‌ساز</string>
-    <string formatted="false" name="add_sound_choose_sound">صداها</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">انتخاب نت</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">تصویر پیش‌نمایش ذخیره شد</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">دانلود یا تبدیل دوبارهٔ پروژه لغو شد</string>
-    <string formatted="false" name="notification_download_finished">دانلود با موفقیت انجام شد</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">این برنامه برای کار درست به مجوزهای درخواست‌شده نیاز دارد. برای نمونه، بلوک دوربین به دوربین دستگاه دسترسی لازم دارد، جزء فرمول «موقعیت» به حسگر موقعیت جغرافیایی دستگاه دسترسی لازم دارد و برنامه برای وارد کردن پروژه‌ها از حافظهٔ دستگاه و صادر کردن آن‌ها به آن، به اجازهٔ خواندن و نوشتن نیاز دارد. همیشه می‌توانید مجوزها را در تنظیمات دستگاه خود تغییر دهید.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">طرح گلدوزی وجود ندارد.</string>
     <string formatted="false" name="error_plot_file_write">هنگام نوشتن فایل SVG پلاتر مشکلی پیش آمد.</string>
     <string formatted="false" name="error_plot_data_not_found">طرح پلاتر وجود ندارد.</string>
-    <string formatted="false" name="error_unknown_error">مشکلی پیش آمد.</string>
     <string formatted="false" name="error_gps_not_available">داده‌های موقعیت جغرافیایی در دسترس نیست.</string>
     <string formatted="false" name="error_set_description">هنگام ذخیرهٔ توضیحات جدید مشکلی پیش آمد.</string>
     <string formatted="false" name="error_set_notes_and_credits">هنگام ذخیرهٔ یادداشت‌ها و قدردانی‌های جدید مشکلی پیش آمد.</string>

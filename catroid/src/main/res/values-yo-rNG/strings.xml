@@ -484,7 +484,6 @@
     <string formatted="false" name="add_look_object_library">Ibi ìkówèésí</string>
     <string formatted="false" name="add_look_draw_new_image">Yàwòrán</string>
     <string formatted="false" name="add_look_choose_image">Ibi àwòrán</string>
-    <string formatted="false" name="add_look_media_library">Àwọn ìrísí</string>
     <string formatted="false" name="add_look_from_local_project">Àwọn iṣẹ́ àkànṣe lórí ẹ̀rọ</string>
     <string name="add_look_empty_object">Nǹkan òfo</string>
     <string name="add_look_actors_and_object">Àwọn òṣèré àti nǹkan lórí ẹ̀rọ</string>
@@ -494,7 +493,6 @@
     <string formatted="false" name="add_sound_from_recorder">Gba ìró sílẹ̀</string>
     <string formatted="false" name="add_sound_choose_file">Yan fáìlì</string>
     <string formatted="false" name="add_sound_music">Olùkọ orin</string>
-    <string formatted="false" name="add_sound_choose_sound">Àwọn ìró</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Ayan nóòtù orin</string>
     <!--  -->
@@ -1068,7 +1066,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">A ti fi àwòrán àwòtẹ́lẹ̀ pamọ́</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">A ti fagilé gbígbà sílẹ̀/àtúnyípadà iṣẹ́ àkànṣe</string>
-    <string formatted="false" name="notification_download_finished">Gbígbà sílẹ̀ ṣàṣeyọrí</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Áàpù yìí nílò àwọn àṣẹ tí ó béèrè kí ó lè ṣiṣẹ́ dáadáa. Fún àpẹẹrẹ, búlọ́ọ̀kù Kámẹ́rà nílò ìráyèsí sí kámẹ́rà ẹ̀rọ, ohun àgbekalẹ̀ \"ibùdó\" nílò ìráyèsí sí sẹ́ńsọ̀ ibùdó ẹ̀rọ, àti láti mú iṣẹ́ àkànṣe wọlé àti láti kó o jáde sí ibi ìpamọ́ ẹ̀rọ, áàpù nílò àṣẹ láti kà á àti láti kọ sí i. O lè yí àwọn àṣẹ padà nígbàkúùgbà nínú ètò ẹ̀rọ rẹ.</string>
@@ -1088,7 +1085,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Iṣẹ́ ọnà abẹ́rẹ́ kò sí.</string>
     <string formatted="false" name="error_plot_file_write">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń kọ fáìlì plot svg.</string>
     <string formatted="false" name="error_plot_data_not_found">Plot kò sí.</string>
-    <string formatted="false" name="error_unknown_error">Nǹkan kan ṣẹlẹ̀.</string>
     <string formatted="false" name="error_gps_not_available">Dátà ibùdó kò sí.</string>
     <string formatted="false" name="error_set_description">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń fi àpèjúwe tuntun pamọ́.</string>
     <string formatted="false" name="error_set_notes_and_credits">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń fi àkíyèsí àti ìdúpẹ́ tuntun pamọ́.</string>

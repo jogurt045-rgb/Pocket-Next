@@ -50,6 +50,7 @@ import org.catrobat.catroid.common.ProjectData
 import org.catrobat.catroid.common.ScreenModes
 import org.catrobat.catroid.content.Project
 import org.catrobat.catroid.databinding.FragmentProjectOptionsBinding
+import org.catrobat.catroid.game.BuildApkDialogFragment
 import org.catrobat.catroid.io.StorageOperations
 import org.catrobat.catroid.io.XstreamSerializer
 import org.catrobat.catroid.io.asynctask.ProjectExporter
@@ -96,6 +97,7 @@ class ProjectOptionsFragment : Fragment() {
         addTags()
         setupProjectAspectRatio()
         setupProjectSaveExternal()
+        setupProjectBuildApk()
         setupProjectMoreDetails()
         setupProjectOptionDelete()
 
@@ -155,6 +157,13 @@ class ProjectOptionsFragment : Fragment() {
     private fun setupProjectSaveExternal() {
         binding.projectOptionsSaveExternal.setOnClickListener {
             exportProject()
+        }
+    }
+
+    private fun setupProjectBuildApk() {
+        binding.projectOptionsBuildApk.setOnClickListener {
+            saveProject()
+            BuildApkDialogFragment().show(parentFragmentManager, BuildApkDialogFragment.TAG)
         }
     }
 

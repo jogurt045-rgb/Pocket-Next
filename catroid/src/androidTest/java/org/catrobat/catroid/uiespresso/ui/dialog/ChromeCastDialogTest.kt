@@ -29,7 +29,6 @@ import android.preference.PreferenceManager
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.espresso.Espresso
 import androidx.test.espresso.Espresso.onView
-import androidx.test.espresso.Espresso.pressBack
 import androidx.test.espresso.action.ViewActions.click
 import androidx.test.espresso.assertion.ViewAssertions.doesNotExist
 import androidx.test.espresso.intent.Intents
@@ -45,7 +44,6 @@ import org.catrobat.catroid.WaitForConditionAction.Companion.waitFor
 import org.catrobat.catroid.common.Constants
 import org.catrobat.catroid.common.defaultprojectcreators.ChromeCastProjectCreator
 import org.catrobat.catroid.ui.ProjectActivity
-import org.catrobat.catroid.ui.WebViewActivity
 import org.catrobat.catroid.ui.settingsfragments.SettingsFragment
 import org.catrobat.catroid.uiespresso.util.rules.FragmentActivityTestRule
 import org.hamcrest.Matcher
@@ -63,7 +61,7 @@ class ChromeCastDialogTest {
     private val projectName = javaClass.simpleName
     private val projectManager: ProjectManager by inject(ProjectManager::class.java)
     private lateinit var expectedIntent: Matcher<Intent>
-    private lateinit var expectedWebIntent: Matcher<Intent>
+    private lateinit var expectedGalleryIntent: Matcher<Intent>
     private val timeout = 5000L
 
     @get:Rule
@@ -91,9 +89,7 @@ class ChromeCastDialogTest {
             IntentMatchers.hasCategories(Matchers.hasItem(Matchers.equalTo("android.intent.category.LAUNCHER")))
         )
 
-        expectedWebIntent = AllOf.allOf(
-            IntentMatchers.hasComponent(WebViewActivity::class.java.name)
-        )
+        expectedGalleryIntent = IntentMatchers.hasAction(Intent.ACTION_CHOOSER)
 
         val resultData = Intent()
         val result = ActivityResult(Activity.RESULT_CANCELED, resultData)
@@ -101,6 +97,7 @@ class ChromeCastDialogTest {
         enableChromeCast(true)
 
         Intents.intending(expectedIntent).respondWith(result)
+        Intents.intending(expectedGalleryIntent).respondWith(result)
     }
 
     @After
@@ -134,13 +131,11 @@ class ChromeCastDialogTest {
     fun testNotShowDialogOnCancelledSelection() {
         onView(withId(R.id.button_add))
             .perform(click())
-        onView(withId(R.id.dialog_new_look_media_library))
+        onView(withId(R.id.dialog_new_look_gallery))
             .perform(click())
 
-        Intents.intended(expectedWebIntent)
+        Intents.intended(expectedGalleryIntent)
 
-        pressBack()
-        pressBack()
         Espresso.closeSoftKeyboard()
 
         onView(withText(R.string.cast_searching_for_cast_devices))

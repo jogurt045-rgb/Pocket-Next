@@ -484,7 +484,6 @@
     <string formatted="false" name="add_look_object_library">素材庫</string>
     <string formatted="false" name="add_look_draw_new_image">繪圖</string>
     <string formatted="false" name="add_look_choose_image">相簿</string>
-    <string formatted="false" name="add_look_media_library">造型</string>
     <string formatted="false" name="add_look_from_local_project">本機專案</string>
     <string name="add_look_empty_object">空白物件</string>
     <string name="add_look_actors_and_object">本機角色和物件</string>
@@ -494,7 +493,6 @@
     <string formatted="false" name="add_sound_from_recorder">錄製音效</string>
     <string formatted="false" name="add_sound_choose_file">選擇檔案</string>
     <string formatted="false" name="add_sound_music">作曲工具</string>
-    <string formatted="false" name="add_sound_choose_sound">音效</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">音符選擇器</string>
     <!--  -->
@@ -1068,7 +1066,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">已儲存預覽圖片</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">已取消下載／重新轉換專案</string>
-    <string formatted="false" name="notification_download_finished">下載成功</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">這個應用程式需要你授予要求的權限才能正常運作。例如，「相機」積木需要存取裝置的相機，「位置」公式元素需要存取裝置的地理位置感測器；而為了從本機儲存空間匯入專案或將專案匯出到本機儲存空間，應用程式需要讀取和寫入的權限。你隨時可以在裝置的設定中變更權限。</string>
@@ -1088,7 +1085,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">找不到刺繡資料。</string>
     <string formatted="false" name="error_plot_file_write">寫入 SVG 繪圖檔案時發生錯誤。</string>
     <string formatted="false" name="error_plot_data_not_found">找不到繪圖資料。</string>
-    <string formatted="false" name="error_unknown_error">發生錯誤。</string>
     <string formatted="false" name="error_gps_not_available">無法取得地理位置資料。</string>
     <string formatted="false" name="error_set_description">儲存新的說明時發生錯誤。</string>
     <string formatted="false" name="error_set_notes_and_credits">儲存新的附註與致謝時發生錯誤。</string>

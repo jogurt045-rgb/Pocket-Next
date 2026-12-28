@@ -36,6 +36,7 @@ import android.graphics.RectF
 import android.graphics.Shader
 import android.graphics.drawable.Drawable
 import android.util.AttributeSet
+import android.util.LruCache
 import androidx.annotation.ColorInt
 import androidx.core.graphics.ColorUtils
 import androidx.core.graphics.withClip
@@ -57,14 +58,21 @@ class BlockDrawable() : Drawable() {
         override fun getChangingConfigurations() = 0
     }
 
+    /**
+     * The paths of a block. Bubbles and rim are cut to the face here, because cutting them in every
+     * frame makes scrolling slow. Blocks of the same size share them.
+     */
+    private class Outline(val solid: Path, val face: Path, val bubbles: Path, val rim: Path)
+
+    private data class OutlineKey(val width: Int, val height: Int, val shape: BlockShape, val density: Float)
+
     private var state = State(Color.GRAY, BlockShape.BODY, 1f)
     private val fill = Paint(Paint.ANTI_ALIAS_FLAG)
     private val edge = Paint(Paint.ANTI_ALIAS_FLAG)
-    private val rim = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE }
+    private val rim = Paint(Paint.ANTI_ALIAS_FLAG)
     private val bubble = Paint(Paint.ANTI_ALIAS_FLAG)
     private val shinePaint = Paint(Paint.ANTI_ALIAS_FLAG)
-    private val solidPath = Path()
-    private val facePath = Path()
+    private var outline: Outline? = null
     private val paints = listOf(fill, edge, rim, bubble, shinePaint)
 
     /** Where the band of light is: 0 is left of the block and 1 is right of it. Both are invisible. */
@@ -101,25 +109,44 @@ class BlockDrawable() : Drawable() {
 
     override fun onBoundsChange(bounds: Rect) {
         super.onBoundsChange(bounds)
-        val width = bounds.width().toFloat()
-        val height = bounds.height().toFloat()
-        solidPath.reset()
-        facePath.reset()
-        if (width <= 0 || height <= 0) {
+        if (bounds.isEmpty) {
+            outline = null
             return
         }
+        val key = OutlineKey(bounds.width(), bounds.height(), state.shape, state.density)
+        outline = outlines[key] ?: createOutline(bounds.width().toFloat(), bounds.height().toFloat())
+            .also { outlines.put(key, it) }
+        setColors(bounds.width().toFloat(), bounds.height().toFloat())
+    }
+
+    private fun createOutline(width: Float, height: Float): Outline {
+        val solid = Path()
+        val face = Path()
         when (state.shape) {
             BlockShape.CATEGORY -> {
-                addCard(solidPath, width, height - dp(CARD_INSET_Y))
-                addCard(facePath, width, height - dp(CARD_INSET_Y + EDGE))
+                addCard(solid, width, height - dp(CARD_INSET_Y))
+                addCard(face, width, height - dp(CARD_INSET_Y + EDGE))
             }
             else -> {
-                addBlock(solidPath, width, height - dp(TAB))
-                addTab(solidPath, height - dp(TAB))
-                addBlock(facePath, width, height - dp(TAB + EDGE))
+                addBlock(solid, width, height - dp(TAB))
+                addTab(solid, height - dp(TAB))
+                addBlock(face, width, height - dp(TAB + EDGE))
             }
         }
-        setColors(width, height)
+        val bubbles = Path()
+        for ((x, y, radius) in listOf(Triple(dp(26f), dp(14f), dp(44f)), Triple(dp(78f), height, dp(34f)))) {
+            val circle = Path().apply { addCircle(width - x, y, radius, Path.Direction.CW) }
+            circle.op(face, Path.Op.INTERSECT)
+            bubbles.addPath(circle)
+        }
+        val rimPath = Path()
+        val stroke = Paint().apply {
+            style = Paint.Style.STROKE
+            strokeWidth = dp(2f)
+        }
+        stroke.getFillPath(face, rimPath)
+        rimPath.op(face, Path.Op.INTERSECT)
+        return Outline(solid, face, bubbles, rimPath)
     }
 
     private fun setColors(width: Float, height: Float) {
@@ -131,7 +158,6 @@ class BlockDrawable() : Drawable() {
             Shader.TileMode.CLAMP
         )
         edge.color = ColorUtils.blendARGB(color, Color.BLACK, if (isLight) EDGE_DARK_LIGHT else EDGE_DARK)
-        rim.strokeWidth = dp(2f)
         rim.shader = LinearGradient(
             0f, 0f, 0f, height * RIM_LENGTH, white(RIM_ALPHA), white(0f), Shader.TileMode.CLAMP
         )
@@ -195,20 +221,17 @@ class BlockDrawable() : Drawable() {
     }
 
     override fun draw(canvas: Canvas) {
-        val width = bounds.width().toFloat()
-        val height = bounds.height().toFloat()
-        if (facePath.isEmpty) {
-            return
-        }
+        val paths = outline ?: return
         canvas.withTranslation(bounds.left.toFloat(), bounds.top.toFloat()) {
-            drawPath(solidPath, edge)
-            drawPath(facePath, fill)
-            withClip(facePath) {
-                drawCircle(width - dp(26f), dp(14f), dp(44f), bubble)
-                drawCircle(width - dp(78f), height, dp(34f), bubble)
-                drawPath(facePath, rim)
-                if (shine > 0f && shine < 1f) {
-                    drawShine(this, width, height)
+            drawPath(paths.solid, edge)
+            drawPath(paths.face, fill)
+            if (bubble.color != Color.TRANSPARENT) {
+                drawPath(paths.bubbles, bubble)
+            }
+            drawPath(paths.rim, rim)
+            if (shine > 0f && shine < 1f) {
+                withClip(paths.face) {
+                    drawShine(this, bounds.width().toFloat(), bounds.height().toFloat())
                 }
             }
         }
@@ -237,6 +260,8 @@ class BlockDrawable() : Drawable() {
     override fun getOpacity() = PixelFormat.TRANSLUCENT
 
     private companion object {
+        val outlines = LruCache<OutlineKey, Outline>(96)
+
         const val RADIUS = 20f
         const val TAB = 6f
         const val TAB_LEFT = 24f

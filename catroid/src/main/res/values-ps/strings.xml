@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">کتابتون</string>
     <string formatted="false" name="add_look_draw_new_image">رسم</string>
     <string formatted="false" name="add_look_choose_image">ګالري</string>
-    <string formatted="false" name="add_look_media_library">بڼې</string>
     <string formatted="false" name="add_look_from_local_project">محلي پروژې</string>
     <string name="add_look_empty_object">تش شی</string>
     <string name="add_look_actors_and_object">محلي لوبغاړي او شیان</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">غږ ثبت کړئ</string>
     <string formatted="false" name="add_sound_choose_file">فایل وټاکئ</string>
     <string formatted="false" name="add_sound_music">د موسیقۍ جوړوونکی</string>
-    <string formatted="false" name="add_sound_choose_sound">غږونه</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">د نوټ ټاکونکی</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">د مخکتنې انځور خوندي شو</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">د پروژې ډاونلوډ/بیا بدلول لغوه شول</string>
-    <string formatted="false" name="notification_download_finished">ډاونلوډ بریالی شو</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">دا اپلیکیشن د سم کار لپاره غوښتل شویو اجازو ته اړتیا لري. د بېلګې په توګه، د کمرې بلاک د وسیلې کمرې ته لاسرسي ته اړتیا لري، د \"ځای\" فورمول عنصر د وسیلې د جغرافیایي ځای سینسر ته لاسرسي ته اړتیا لري، او د پروژو په محلي حافظه کې د راوړلو او صادرولو لپاره اپلیکیشن هغې ته د لوستلو او لیکلو لاسرسي ته اړتیا لري. تاسو تل کولی شئ اجازې د خپلې وسیلې له ترتیباتو بدلې کړئ.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">د ګنډلو معلومات نشته.</string>
     <string formatted="false" name="error_plot_file_write">د SVG رسم فایل د لیکلو پر مهال یوه ستونزه پېښه شوه.</string>
     <string formatted="false" name="error_plot_data_not_found">رسم نشته.</string>
-    <string formatted="false" name="error_unknown_error">یوه ستونزه پېښه شوه.</string>
     <string formatted="false" name="error_gps_not_available">د جغرافیایي ځای معلومات نشته.</string>
     <string formatted="false" name="error_set_description">د نوې تشریح د خوندي کولو پر مهال یوه ستونزه پېښه شوه.</string>
     <string formatted="false" name="error_set_notes_and_credits">د نویو یادښتونو او منندویو د خوندي کولو پر مهال یوه ستونزه پېښه شوه.</string>

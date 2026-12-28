@@ -100,6 +100,30 @@ public class FormulaElement implements Serializable {
 
 	private static final long serialVersionUID = 1L;
 
+	/** Up to this size, calculations with whole numbers have the exact result without decimal numbers. */
+	private static final double LARGEST_FAST_INTEGER = 1e9;
+
+	private static final TextBlockFunctionProvider TEXT_BLOCK_FUNCTIONS = new TextBlockFunctionProvider();
+	private static final Map<Functions, FormulaFunction> FORMULA_FUNCTIONS = createFunctionMap();
+
+	private static Map<Functions, FormulaFunction> createFunctionMap() {
+		List<FunctionProvider> functionProviders = Arrays.asList(
+				new ArduinoFunctionProvider(),
+				new RaspiFunctionProvider(),
+				new MathFunctionProvider(),
+				new TouchFunctionProvider(),
+				TEXT_BLOCK_FUNCTIONS,
+				new ObjectDetectorFunctionProvider(),
+				new FaceNameFunctionProvider()
+		);
+		Map<Functions, FormulaFunction> functions = new EnumMap<>(Functions.class);
+		for (FunctionProvider functionProvider : functionProviders) {
+			functionProvider.addFunctionsToMap(functions);
+		}
+		functions.put(Functions.IF_THEN_ELSE, new TernaryFunction(FormulaElement::interpretFunctionIfThenElse));
+		return functions;
+	}
+
 	public enum ElementType {
 		OPERATOR, FUNCTION, NUMBER, SENSOR, USER_VARIABLE, USER_LIST, USER_DEFINED_BRICK_INPUT, BRACKET, STRING, COLLISION_FORMULA
 	}
@@ -110,23 +134,10 @@ public class FormulaElement implements Serializable {
 	private FormulaElement rightChild = null;
 	public List<FormulaElement> additionalChildren;
 	private transient FormulaElement parent;
-	private transient Map<Functions, FormulaFunction> formulaFunctions;
-	private transient TextBlockFunctionProvider textBlockFunctionProvider;
+	private transient String parsedValue;
+	private transient double parsedNumber;
 
 	protected FormulaElement() {
-		textBlockFunctionProvider = new TextBlockFunctionProvider();
-		List<FunctionProvider> functionProviders = Arrays.asList(
-				new ArduinoFunctionProvider(),
-				new RaspiFunctionProvider(),
-				new MathFunctionProvider(),
-				new TouchFunctionProvider(),
-				textBlockFunctionProvider,
-				new ObjectDetectorFunctionProvider(),
-				new FaceNameFunctionProvider()
-		);
-
-		formulaFunctions = new EnumMap<>(Functions.class);
-		initFunctionMap(functionProviders, formulaFunctions);
 		additionalChildren = new ArrayList<>();
 	}
 
@@ -157,15 +168,6 @@ public class FormulaElement implements Serializable {
 		for (FormulaElement child : additionalChildren) {
 			addAdditionalChild(child);
 		}
-	}
-
-	private void initFunctionMap(List<FunctionProvider> functionProviders, Map<Functions, FormulaFunction> formulaFunctions) {
-		for (FunctionProvider functionProvider : functionProviders) {
-			functionProvider.addFunctionsToMap(formulaFunctions);
-		}
-
-		formulaFunctions.put(Functions.RAND, new BinaryFunction(this::interpretFunctionRand));
-		formulaFunctions.put(Functions.IF_THEN_ELSE, new TernaryFunction(this::interpretFunctionIfThenElse));
 	}
 
 	public ElementType getElementType() {
@@ -398,9 +400,6 @@ public class FormulaElement implements Serializable {
 
 	private Object rawInterpretRecursive(Scope scope) {
 		ProjectManager projectManager = ProjectManager.getInstance();
-		Project currentProject = projectManager != null ? projectManager.getCurrentProject() : null;
-		Scene currentlyPlayingScene = projectManager != null ? projectManager.getCurrentlyPlayingScene() : null;
-		Scene currentlyEditedScene = projectManager != null ? projectManager.getCurrentlyEditedScene() : null;
 
 		switch (type) {
 			case BRACKET:
@@ -417,6 +416,8 @@ public class FormulaElement implements Serializable {
 				Functions function = Functions.getFunctionByValue(value);
 				return interpretFunction(function, scope);
 			case SENSOR:
+				Project currentProject = projectManager != null ? projectManager.getCurrentProject() : null;
+				Scene currentlyEditedScene = projectManager != null ? projectManager.getCurrentlyEditedScene() : null;
 				return interpretSensor(scope.getSprite(), currentlyEditedScene, currentProject, value);
 			case USER_VARIABLE:
 				UserVariable userVariable = UserDataWrapper.getUserVariable(value, scope);
@@ -429,6 +430,7 @@ public class FormulaElement implements Serializable {
 						scope.getSequence());
 				return interpretUserDefinedBrickInput(userBrickVariable);
 			case COLLISION_FORMULA:
+				Scene currentlyPlayingScene = projectManager != null ? projectManager.getCurrentlyPlayingScene() : null;
 				StageListener stageListener = StageActivity.stageListener;
 				return tryInterpretCollision(scope.getSprite().look, value, currentlyPlayingScene,
 						stageListener);
@@ -490,9 +492,9 @@ public class FormulaElement implements Serializable {
 				return new ColorAtXYDetection(scope, StageActivity.stageListener)
 						.tryInterpretFunctionColorAtXY(arguments.get(0), arguments.get(1));
 			case TEXT_BLOCK_FROM_CAMERA:
-				return textBlockFunctionProvider.interpretFunctionTextBlock(Double.parseDouble(arguments.get(0).toString()));
+				return TEXT_BLOCK_FUNCTIONS.interpretFunctionTextBlock(Double.parseDouble(arguments.get(0).toString()));
 			case TEXT_BLOCK_LANGUAGE_FROM_CAMERA:
-				return textBlockFunctionProvider.interpretFunctionTextBlockLanguage(Double.parseDouble(arguments.get(0).toString()));
+				return TEXT_BLOCK_FUNCTIONS.interpretFunctionTextBlockLanguage(Double.parseDouble(arguments.get(0).toString()));
 			case COLOR_EQUALS_COLOR:
 				return booleanToDouble(new ColorEqualsColor().tryInterpretFunctionColorEqualsColor(arguments.get(0), arguments.get(1),
 						arguments.get(2)));
@@ -530,7 +532,8 @@ public class FormulaElement implements Serializable {
 		for (Object argument : arguments) {
 			argumentsDouble.add(convertArgumentToDouble(argument));
 		}
-		FormulaFunction formulaFunction = formulaFunctions.get(function);
+		FormulaFunction formulaFunction = function == Functions.RAND
+				? new BinaryFunction(this::interpretFunctionRand) : FORMULA_FUNCTIONS.get(function);
 		if (formulaFunction == null) {
 			return FALSE;
 		}
@@ -802,7 +805,7 @@ public class FormulaElement implements Serializable {
 		return elseValue;
 	}
 
-	private double interpretFunctionIfThenElse(double condition, double thenValue, double elseValue) {
+	private static double interpretFunctionIfThenElse(double condition, double thenValue, double elseValue) {
 		if (Double.isNaN(condition)) {
 			return Double.NaN;
 		}
@@ -842,62 +845,28 @@ public class FormulaElement implements Serializable {
 		Object leftObject = tryInterpretElementRecursive(leftChild, scope);
 		Object rightObject = tryInterpretElementRecursive(rightChild, scope);
 
-		Double leftDouble = tryInterpretDoubleValue(leftObject);
-		Double rightDouble = tryInterpretDoubleValue(rightObject);
-
-		BigDecimal left;
-		BigDecimal right;
-		try {
-			left = BigDecimal.valueOf(tryInterpretDoubleValue(leftObject));
-		} catch (NumberFormatException e) {
-			left = BigDecimal.valueOf(0d);
-		}
-		try {
-			right = BigDecimal.valueOf(tryInterpretDoubleValue(rightObject));
-		} catch (NumberFormatException e) {
-			right = BigDecimal.valueOf(0d);
-		}
-
-		boolean atLeastOneIsNaN = Double.isNaN(leftDouble) || Double.isNaN(rightDouble);
+		double leftDouble = leftChild.toDouble(leftObject);
+		double rightDouble = rightChild.toDouble(rightObject);
 
 		switch (operator) {
 			case PLUS:
-				if (atLeastOneIsNaN) {
-					return Double.NaN;
-				}
-				return left.add(right, MathContext.DECIMAL128).doubleValue();
 			case MINUS:
-				if (atLeastOneIsNaN) {
-					return Double.NaN;
-				}
-				return left.subtract(right, MathContext.DECIMAL128).doubleValue();
 			case MULT:
-				if (atLeastOneIsNaN) {
-					return Double.NaN;
-				}
-				return left.multiply(right, MathContext.DECIMAL128).doubleValue();
 			case DIVIDE:
-				if (atLeastOneIsNaN || right.equals(BigDecimal.valueOf(0d))) {
-					return Double.NaN;
-				}
-				return left.divide(right, MathContext.DECIMAL128).doubleValue();
 			case POW:
-				if (atLeastOneIsNaN) {
-					return Double.NaN;
-				}
-				return Math.pow(left.doubleValue(), right.doubleValue());
+				return calculate(operator, leftDouble, rightDouble);
 			case EQUAL:
 				return booleanToDouble(interpretOperatorEqual(leftObject, rightObject));
 			case NOT_EQUAL:
 				return booleanToDouble(!(interpretOperatorEqual(leftObject, rightObject)));
 			case GREATER_THAN:
-				return booleanToDouble(leftDouble.compareTo(rightDouble) > 0);
+				return booleanToDouble(Double.compare(leftDouble, rightDouble) > 0);
 			case GREATER_OR_EQUAL:
-				return booleanToDouble(leftDouble.compareTo(rightDouble) >= 0);
+				return booleanToDouble(Double.compare(leftDouble, rightDouble) >= 0);
 			case SMALLER_THAN:
-				return booleanToDouble(leftDouble.compareTo(rightDouble) < 0);
+				return booleanToDouble(Double.compare(leftDouble, rightDouble) < 0);
 			case SMALLER_OR_EQUAL:
-				return booleanToDouble(leftDouble.compareTo(rightDouble) <= 0);
+				return booleanToDouble(Double.compare(leftDouble, rightDouble) <= 0);
 			case LOGICAL_AND:
 				return booleanToDouble(leftDouble != FALSE && rightDouble != FALSE);
 			case LOGICAL_OR:
@@ -905,6 +874,72 @@ public class FormulaElement implements Serializable {
 			default:
 				return FALSE;
 		}
+	}
+
+	/** The number of a literal is the same in every calculation, so its text is read only once. */
+	private double toDouble(Object interpretation) {
+		if (type != ElementType.NUMBER || interpretation != value) {
+			return tryInterpretDoubleValue(interpretation);
+		}
+		if (parsedValue != value) {
+			parsedNumber = tryInterpretDoubleValue(value);
+			parsedValue = value;
+		}
+		return parsedNumber;
+	}
+
+	private static double calculate(Operators operator, double left, double right) {
+		if (Double.isNaN(left) || Double.isNaN(right)) {
+			return Double.NaN;
+		}
+		if (operator != Operators.POW && isFastInteger(left) && isFastInteger(right)) {
+			return calculateFast(operator, left, right);
+		}
+		BigDecimal leftDecimal = toDecimal(left);
+		BigDecimal rightDecimal = toDecimal(right);
+		switch (operator) {
+			case PLUS:
+				return leftDecimal.add(rightDecimal, MathContext.DECIMAL128).doubleValue();
+			case MINUS:
+				return leftDecimal.subtract(rightDecimal, MathContext.DECIMAL128).doubleValue();
+			case MULT:
+				return leftDecimal.multiply(rightDecimal, MathContext.DECIMAL128).doubleValue();
+			case DIVIDE:
+				if (rightDecimal.signum() == 0) {
+					return Double.NaN;
+				}
+				return leftDecimal.divide(rightDecimal, MathContext.DECIMAL128).doubleValue();
+			default:
+				return Math.pow(leftDecimal.doubleValue(), rightDecimal.doubleValue());
+		}
+	}
+
+	private static double calculateFast(Operators operator, double left, double right) {
+		double result;
+		switch (operator) {
+			case PLUS:
+				result = left + right;
+				break;
+			case MINUS:
+				result = left - right;
+				break;
+			case MULT:
+				result = left * right;
+				break;
+			default:
+				result = right == 0d ? Double.NaN : left / right;
+				break;
+		}
+		// Decimal numbers know no negative zero.
+		return result + 0d;
+	}
+
+	private static boolean isFastInteger(double value) {
+		return Math.abs(value) <= LARGEST_FAST_INTEGER && value == Math.rint(value);
+	}
+
+	private static BigDecimal toDecimal(double value) {
+		return Double.isInfinite(value) ? BigDecimal.valueOf(0d) : BigDecimal.valueOf(value);
 	}
 
 	public FormulaElement getParent() {

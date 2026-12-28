@@ -28,8 +28,10 @@ import android.graphics.PixelFormat
 import android.os.Build
 import android.os.SystemClock
 import android.util.Log
+import android.view.Display
 import android.view.SurfaceView
 import android.view.WindowManager
+import androidx.annotation.VisibleForTesting
 import com.badlogic.gdx.backends.android.AndroidApplicationConfiguration
 import com.badlogic.gdx.backends.android.surfaceview.GLSurfaceView20
 import org.catrobat.catroid.ProjectManager
@@ -113,6 +115,8 @@ object StageLifeCycleController {
             stageActivity.initialize(stageListener, configuration)
         }
 
+        requestHighestRefreshRate(stageActivity)
+
         // CATROID-105: probably only needed for cast. Nobody has checked yet whether it makes a difference.
         (stageActivity.gdxGraphics.view as? SurfaceView)?.let { glView ->
             glView.holder.setFormat(PixelFormat.TRANSLUCENT)
@@ -138,6 +142,27 @@ object StageLifeCycleController {
             }.execute(stageActivity)
         }
     }
+
+    /** Many phones show an app with 60 pictures per second until it asks for more. */
+    private fun requestHighestRefreshRate(stageActivity: StageActivity) {
+        @Suppress("DEPRECATION")
+        val display = stageActivity.windowManager.defaultDisplay ?: return
+        val current = display.mode ?: return
+        val fastest = fastestMode(current, display.supportedModes.orEmpty().toList())
+        if (fastest.modeId != current.modeId) {
+            stageActivity.window.attributes = stageActivity.window.attributes.apply {
+                preferredDisplayModeId = fastest.modeId
+            }
+        }
+    }
+
+    /** Keeps the resolution, because another one makes the screen flicker. */
+    @VisibleForTesting
+    fun fastestMode(current: Display.Mode, supported: List<Display.Mode>): Display.Mode =
+        supported.filter { it.physicalWidth == current.physicalWidth && it.physicalHeight == current.physicalHeight }
+            .maxByOrNull { it.refreshRate }
+            ?.takeIf { it.refreshRate > current.refreshRate }
+            ?: current
 
     @JvmStatic
     fun stagePause(stageActivity: StageActivity) {

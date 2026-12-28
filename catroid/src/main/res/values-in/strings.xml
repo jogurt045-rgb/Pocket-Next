@@ -484,7 +484,6 @@
     <string formatted="false" name="add_look_object_library">Pustaka</string>
     <string formatted="false" name="add_look_draw_new_image">Gambar</string>
     <string formatted="false" name="add_look_choose_image">Galeri</string>
-    <string formatted="false" name="add_look_media_library">Tampilan</string>
     <string formatted="false" name="add_look_from_local_project">Proyek lokal</string>
     <string name="add_look_empty_object">Objek kosong</string>
     <string name="add_look_actors_and_object">Aktor dan objek lokal</string>
@@ -494,7 +493,6 @@
     <string formatted="false" name="add_sound_from_recorder">Rekam suara</string>
     <string formatted="false" name="add_sound_choose_file">Pilih file</string>
     <string formatted="false" name="add_sound_music">Komposer musik</string>
-    <string formatted="false" name="add_sound_choose_sound">Suara</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Pemilih nada</string>
     <!--  -->
@@ -1068,7 +1066,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Gambar pratinjau disimpan</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Pengunduhan/konversi ulang proyek dibatalkan</string>
-    <string formatted="false" name="notification_download_finished">Berhasil mengunduh</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Aplikasi ini membutuhkan izin yang diminta agar dapat berfungsi dengan baik. Misalnya, blok Kamera memerlukan akses ke kamera perangkat, elemen rumus \"lokasi\" memerlukan akses ke sensor geolokasi perangkat, dan untuk mengimpor dan mengekspor proyek dari dan ke memori lokal, aplikasi membutuhkan akses baca dan tulis ke memori tersebut. Anda selalu dapat mengubah izin melalui pengaturan perangkat Anda.</string>
@@ -1088,7 +1085,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Data bordir tidak ada.</string>
     <string formatted="false" name="error_plot_file_write">Terjadi kesalahan saat menulis file plot SVG.</string>
     <string formatted="false" name="error_plot_data_not_found">Data plot tidak ada.</string>
-    <string formatted="false" name="error_unknown_error">Terjadi kesalahan.</string>
     <string formatted="false" name="error_gps_not_available">Data geolokasi tidak tersedia.</string>
     <string formatted="false" name="error_set_description">Terjadi kesalahan saat menyimpan deskripsi baru.</string>
     <string formatted="false" name="error_set_notes_and_credits">Terjadi kesalahan saat menyimpan catatan dan kredit yang baru.</string>

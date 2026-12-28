@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Könyvtár</string>
     <string formatted="false" name="add_look_draw_new_image">Rajzolás</string>
     <string formatted="false" name="add_look_choose_image">Galéria</string>
-    <string formatted="false" name="add_look_media_library">Kinézetek</string>
     <string formatted="false" name="add_look_from_local_project">Helyi projektek</string>
     <string name="add_look_empty_object">Üres objektum</string>
     <string name="add_look_actors_and_object">Helyi szereplők és objektumok</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Hang felvétele</string>
     <string formatted="false" name="add_sound_choose_file">Fájl kiválasztása</string>
     <string formatted="false" name="add_sound_music">Zeneszerző</string>
-    <string formatted="false" name="add_sound_choose_sound">Hangok</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Hangjegyválasztó</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Előnézeti kép mentve</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">A projekt letöltése/újbóli átalakítása megszakítva</string>
-    <string formatted="false" name="notification_download_finished">Sikeres letöltés</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Az alkalmazásnak a megfelelő működéshez szüksége van a kért engedélyekre. Például a Kamera blokknak hozzá kell férnie az eszköz kamerájához, a „hely” képletelemnek az eszköz helymeghatározó érzékelőjéhez, a projektek helyi tárhelyre exportálásához és onnan importálásához pedig az alkalmazásnak olvasási és írási hozzáférés kell. Az engedélyeket bármikor módosíthatod az eszközöd beállításaiban.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Hiányzik a hímzés.</string>
     <string formatted="false" name="error_plot_file_write">Hiba történt az SVG-rajzfájl írása közben.</string>
     <string formatted="false" name="error_plot_data_not_found">Hiányzik a rajz.</string>
-    <string formatted="false" name="error_unknown_error">Hiba történt.</string>
     <string formatted="false" name="error_gps_not_available">A helyadatok nem érhetők el.</string>
     <string formatted="false" name="error_set_description">Hiba történt az új leírás mentése közben.</string>
     <string formatted="false" name="error_set_notes_and_credits">Hiba történt az új megjegyzések és köszönetnyilvánítás mentése közben.</string>

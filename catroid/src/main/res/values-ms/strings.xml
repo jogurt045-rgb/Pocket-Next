@@ -484,7 +484,6 @@
     <string formatted="false" name="add_look_object_library">Pustaka</string>
     <string formatted="false" name="add_look_draw_new_image">Lukis</string>
     <string formatted="false" name="add_look_choose_image">Galeri</string>
-    <string formatted="false" name="add_look_media_library">Rupa</string>
     <string formatted="false" name="add_look_from_local_project">Projek setempat</string>
     <string name="add_look_empty_object">Objek kosong</string>
     <string name="add_look_actors_and_object">Pelakon dan objek setempat</string>
@@ -494,7 +493,6 @@
     <string formatted="false" name="add_sound_from_recorder">Rakam bunyi</string>
     <string formatted="false" name="add_sound_choose_file">Pilih fail</string>
     <string formatted="false" name="add_sound_music">Penggubah muzik</string>
-    <string formatted="false" name="add_sound_choose_sound">Bunyi</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Pemilih not</string>
     <!--  -->
@@ -1068,7 +1066,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Imej pratonton disimpan</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Muat turun/penukaran semula projek dibatalkan</string>
-    <string formatted="false" name="notification_download_finished">Muat turun berjaya</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Aplikasi ini memerlukan kebenaran yang diminta untuk berfungsi dengan betul. Contohnya, blok Kamera memerlukan akses kepada kamera peranti, elemen formula \"lokasi\" memerlukan akses kepada penderia geolokasi peranti, dan untuk mengimport serta mengeksport projek dari dan ke memori setempat, aplikasi memerlukan akses baca dan tulis kepadanya. Anda sentiasa boleh menukar kebenaran melalui tetapan peranti anda.</string>
@@ -1088,7 +1085,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Data sulaman tiada.</string>
     <string formatted="false" name="error_plot_file_write">Berlaku masalah semasa menulis fail plot SVG.</string>
     <string formatted="false" name="error_plot_data_not_found">Data plot tiada.</string>
-    <string formatted="false" name="error_unknown_error">Berlaku masalah.</string>
     <string formatted="false" name="error_gps_not_available">Data geolokasi tidak tersedia.</string>
     <string formatted="false" name="error_set_description">Berlaku masalah semasa menyimpan huraian baharu.</string>
     <string formatted="false" name="error_set_notes_and_credits">Berlaku masalah semasa menyimpan nota dan penghargaan baharu.</string>

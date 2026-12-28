@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Kutubxona</string>
     <string formatted="false" name="add_look_draw_new_image">Chizish</string>
     <string formatted="false" name="add_look_choose_image">Galereya</string>
-    <string formatted="false" name="add_look_media_library">Qiyofalar</string>
     <string formatted="false" name="add_look_from_local_project">Qurilmadagi loyihalar</string>
     <string name="add_look_empty_object">Boʻsh obyekt</string>
     <string name="add_look_actors_and_object">Qurilmadagi personaj va obyektlar</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Tovush yozish</string>
     <string formatted="false" name="add_sound_choose_file">Fayl tanlash</string>
     <string formatted="false" name="add_sound_music">Musiqa bastakori</string>
-    <string formatted="false" name="add_sound_choose_sound">Tovushlar</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Nota tanlash</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Prevyu rasmi saqlandi</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Loyihani yuklab olish/qayta konvertatsiya qilish bekor qilindi</string>
-    <string formatted="false" name="notification_download_finished">Muvaffaqiyatli yuklab olindi</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Ilova toʻgʻri ishlashi uchun soʻralgan ruxsatlar kerak. Masalan, Kamera bloki qurilma kamerasiga, \"joylashuv\" formula elementi qurilmaning geolokatsiya sensoriga kirishi kerak, loyihalarni qurilma xotirasiga eksport va undan import qilish uchun esa ilova xotirani oʻqish va unga yozish huquqiga ega boʻlishi kerak. Ruxsatlarni istalgan vaqtda qurilma sozlamalarida oʻzgartirishingiz mumkin.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Kashta topilmadi.</string>
     <string formatted="false" name="error_plot_file_write">SVG chizma faylini yozishda xatolik yuz berdi.</string>
     <string formatted="false" name="error_plot_data_not_found">Chizma topilmadi.</string>
-    <string formatted="false" name="error_unknown_error">Xatolik yuz berdi.</string>
     <string formatted="false" name="error_gps_not_available">Geolokatsiya maʼlumotlari mavjud emas.</string>
     <string formatted="false" name="error_set_description">Yangi tavsifni saqlashda xatolik yuz berdi.</string>
     <string formatted="false" name="error_set_notes_and_credits">Yangi izohlar va mualliflarni saqlashda xatolik yuz berdi.</string>

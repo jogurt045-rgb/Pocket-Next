@@ -35,7 +35,6 @@ import com.badlogic.gdx.graphics.g2d.SpriteBatch;
 import com.badlogic.gdx.graphics.g2d.TextureRegion;
 import com.badlogic.gdx.graphics.glutils.FrameBuffer;
 import com.badlogic.gdx.scenes.scene2d.Actor;
-import com.badlogic.gdx.scenes.scene2d.ui.Image;
 
 import org.catrobat.catroid.ProjectManager;
 import org.catrobat.catroid.content.PenConfiguration;
@@ -45,46 +44,92 @@ import org.catrobat.catroid.content.XmlHeader;
 public class PenActor extends Actor {
 	private FrameBuffer buffer;
 	private Batch bufferBatch;
-	private OrthographicCamera camera;
-	private Float screenRatio;
+	private final float screenRatio;
+
+	private TextureRegion region;
+	private final int width;
+	private final int height;
+	private boolean isEmpty = true;
 
 	public PenActor() {
 		XmlHeader header = ProjectManager.getInstance().getCurrentProject().getXmlHeader();
-		buffer = new FrameBuffer(Pixmap.Format.RGBA8888, header.virtualScreenWidth, header.virtualScreenHeight, false);
-		bufferBatch = new SpriteBatch();
-		camera = new OrthographicCamera(header.virtualScreenWidth, header.virtualScreenHeight);
-		bufferBatch.setProjectionMatrix(camera.combined);
+		width = header.virtualScreenWidth;
+		height = header.virtualScreenHeight;
 		screenRatio = calculateScreenRatio();
-		reset();
 	}
 
 	@Override
 	public void draw(Batch batch, float parentAlpha) {
-		buffer.begin();
+		if (hasLinesToDraw()) {
+			// The lines use another program on the graphics chip than the batch.
+			batch.end();
+			drawLines();
+			batch.begin();
+		}
+		if (!isEmpty) {
+			batch.setColor(1f, 1f, 1f, parentAlpha);
+			batch.draw(region, -width / 2, -height / 2);
+		}
+	}
+
+	private boolean hasLinesToDraw() {
+		for (Sprite sprite : StageActivity.stageListener.getSpritesFromStage()) {
+			if (sprite.penConfiguration.hasLinesToDraw()) {
+				return true;
+			}
+		}
+		return false;
+	}
+
+	private void drawLines() {
+		beginBuffer();
+		Gdx.gl20.glEnable(GL20.GL_BLEND);
+		Gdx.gl20.glBlendFunc(GL20.GL_SRC_ALPHA, GL20.GL_ONE_MINUS_SRC_ALPHA);
 		for (Sprite sprite : StageActivity.stageListener.getSpritesFromStage()) {
 			PenConfiguration pen = sprite.penConfiguration;
-			pen.drawLinesForSprite(screenRatio, getStage().getViewport().getCamera());
+			if (pen.hasLinesToDraw()) {
+				pen.drawLinesForSprite(screenRatio, getStage().getViewport().getCamera());
+			}
 		}
 		buffer.end();
+	}
 
-		batch.end();
-		TextureRegion region = new TextureRegion(buffer.getColorBufferTexture());
-		region.flip(false, true);
-		Image image = new Image(region);
-		image.setPosition(-buffer.getWidth() / 2, -buffer.getHeight() / 2);
-		batch.begin();
-		image.draw(batch, parentAlpha);
+	/** Most programs never draw with the pen, so the picture for it is only created when needed. */
+	private void beginBuffer() {
+		if (buffer == null) {
+			buffer = new FrameBuffer(Pixmap.Format.RGBA8888, width, height, false);
+			region = new TextureRegion(buffer.getColorBufferTexture());
+			region.flip(false, true);
+			buffer.begin();
+			clearBuffer();
+		} else {
+			buffer.begin();
+		}
+		isEmpty = false;
+	}
+
+	private void clearBuffer() {
+		Gdx.gl20.glClearColor(0f, 0f, 0f, 0f);
+		Gdx.gl20.glClear(GL20.GL_COLOR_BUFFER_BIT);
 	}
 
 	public void reset() {
+		if (isEmpty) {
+			return;
+		}
 		buffer.begin();
-		Gdx.gl20.glClear(GL20.GL_COLOR_BUFFER_BIT);
+		clearBuffer();
 		buffer.end();
+		isEmpty = true;
 	}
 
 	public void stampToFrameBuffer() {
+		if (bufferBatch == null) {
+			bufferBatch = new SpriteBatch();
+			bufferBatch.setProjectionMatrix(new OrthographicCamera(width, height).combined);
+		}
+		beginBuffer();
 		bufferBatch.begin();
-		buffer.begin();
 		for (Sprite sprite : StageActivity.stageListener.getSpritesFromStage()) {
 			PenConfiguration pen = sprite.penConfiguration;
 			if (pen.hasStamp()) {
@@ -92,14 +137,16 @@ public class PenActor extends Actor {
 				pen.setStamp(false);
 			}
 		}
-		buffer.end();
 		bufferBatch.end();
+		buffer.end();
 	}
 
 	public void dispose() {
 		if (buffer != null) {
 			buffer.dispose();
 			buffer = null;
+			region = null;
+			isEmpty = true;
 		}
 		if (bufferBatch != null) {
 			bufferBatch.dispose();

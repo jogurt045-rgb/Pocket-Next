@@ -30,7 +30,6 @@ import com.badlogic.gdx.graphics.g2d.Batch;
 import com.badlogic.gdx.graphics.g2d.ParticleEffect;
 import com.badlogic.gdx.graphics.g2d.ParticleEmitter;
 import com.badlogic.gdx.graphics.g2d.TextureRegion;
-import com.badlogic.gdx.graphics.glutils.ShaderProgram;
 import com.badlogic.gdx.math.Polygon;
 import com.badlogic.gdx.math.Rectangle;
 import com.badlogic.gdx.scenes.scene2d.Action;
@@ -51,6 +50,7 @@ import org.catrobat.catroid.content.actions.ScriptSequenceActionWithWaiter;
 import org.catrobat.catroid.content.eventids.EventId;
 import org.catrobat.catroid.physics.ParticleConstants;
 import org.catrobat.catroid.sensing.CollisionInformation;
+import org.catrobat.catroid.stage.StageGraphics;
 import org.catrobat.catroid.utils.TouchUtil;
 
 import java.lang.annotation.Retention;
@@ -83,7 +83,6 @@ public class Look extends Image {
 	protected float brightness = 1f;
 	protected float hue = 0f;
 	protected Pixmap pixmap;
-	private BrightnessContrastHueShader shader;
 	private int rotationMode = ROTATION_STYLE_ALL_AROUND;
 	private float rotation = 90f;
 	private float realRotation = rotation;
@@ -192,12 +191,6 @@ public class Look extends Image {
 		return false;
 	}
 
-	public synchronized void createBrightnessContrastHueShader() {
-		shader = new BrightnessContrastHueShader();
-		shader.setBrightness(brightness);
-		shader.setHue(hue);
-	}
-
 	public ParticleEffect getParticleEffect() {
 		if (particleEffect == null) {
 			initialiseParticleEffect();
@@ -288,13 +281,21 @@ public class Look extends Image {
 			particleEffect.draw(batch);
 		}
 
-		batch.setShader(shader);
 		super.setVisible(alpha != 0.0f);
 
-		if (isLookVisible() && this.getDrawable() != null) {
-			super.draw(batch, this.alpha);
+		if (alpha != 0.0f && isLookVisible() && this.getDrawable() != null) {
+			if (lookData != null) {
+				lookData.showCurrentFrame();
+			}
+			// Looks with their own colors need no shader, so the batch can draw many of them at once.
+			if (LookShader.isNeeded(brightness, hue)) {
+				StageGraphics.useLookShader(batch, brightness, hue);
+				super.draw(batch, this.alpha);
+				batch.setShader(null);
+			} else {
+				super.draw(batch, this.alpha);
+			}
 		}
-		batch.setShader(null);
 	}
 
 	@Override
@@ -359,7 +360,7 @@ public class Look extends Image {
 		scheduler.setState(state);
 	}
 
-	public synchronized void refreshTextures(boolean refreshShader) {
+	public synchronized void refreshTextures() {
 		if (lookData == null) {
 			setBounds(getX() + getWidth() / 2f, getY() + getHeight() / 2f, 0f, 0f);
 			setDrawable(null);
@@ -373,19 +374,12 @@ public class Look extends Image {
 			setPosition(newX, newY);
 			setOrigin(getWidth() / 2f, getHeight() / 2f);
 			TextureRegion region = lookData.getTextureRegion();
-			TextureRegionDrawable drawable = new TextureRegionDrawable(region);
-			setDrawable(drawable);
-			flipLookDataIfNeeded(getRotationMode());
-			if (refreshShader) {
-				refreshShader();
+			if (!(getDrawable() instanceof TextureRegionDrawable)
+					|| ((TextureRegionDrawable) getDrawable()).getRegion() != region) {
+				setDrawable(new TextureRegionDrawable(region));
 			}
+			flipLookDataIfNeeded(getRotationMode());
 		}
-	}
-
-	private void refreshShader() {
-		createShaderIfNotExisting();
-		shader.setBrightness(brightness);
-		shader.setHue(hue);
 	}
 
 	public synchronized LookData getLookData() {
@@ -394,7 +388,7 @@ public class Look extends Image {
 
 	public synchronized void setLookData(LookData lookData) {
 		this.lookData = lookData;
-		refreshTextures(false);
+		refreshTextures();
 	}
 
 	public boolean haveAllThreadsFinished() {
@@ -649,7 +643,6 @@ public class Look extends Image {
 		}
 
 		brightness = percent / 100f;
-		refreshTextures(true);
 	}
 
 	public void changeBrightnessInUserInterfaceDimensionUnit(float changePercent) {
@@ -666,13 +659,6 @@ public class Look extends Image {
 			val = COLOR_SCALE + val;
 		}
 		hue = val / COLOR_SCALE;
-		refreshTextures(true);
-	}
-
-	private void createShaderIfNotExisting() {
-		if (shader == null) {
-			createBrightnessContrastHueShader();
-		}
 	}
 
 	public void changeColorInUserInterfaceDimensionUnit(float val) {
@@ -701,83 +687,6 @@ public class Look extends Image {
 	public float convertStageAngleToCatroidAngle(float stageAngle) {
 		float catroidAngle = -stageAngle + DEGREE_UI_OFFSET;
 		return breakDownCatroidAngle(catroidAngle);
-	}
-
-	private class BrightnessContrastHueShader extends ShaderProgram {
-
-		private static final String VERTEX_SHADER = "attribute vec4 " + ShaderProgram.POSITION_ATTRIBUTE + ";\n"
-				+ "attribute vec4 " + ShaderProgram.COLOR_ATTRIBUTE + ";\n" + "attribute vec2 "
-				+ ShaderProgram.TEXCOORD_ATTRIBUTE + "0;\n" + "uniform mat4 u_projTrans;\n" + "varying vec4 v_color;\n"
-				+ "varying vec2 v_texCoords;\n" + "\n" + "void main()\n" + "{\n" + " v_color = "
-				+ ShaderProgram.COLOR_ATTRIBUTE + ";\n" + " v_texCoords = " + ShaderProgram.TEXCOORD_ATTRIBUTE + "0;\n"
-				+ " gl_Position = u_projTrans * " + ShaderProgram.POSITION_ATTRIBUTE + ";\n" + "}\n";
-		private static final String FRAGMENT_SHADER = "#ifdef GL_ES\n"
-				+ "    #define LOWP lowp\n"
-				+ "    precision mediump float;\n"
-				+ "#else\n"
-				+ "    #define LOWP\n"
-				+ "#endif\n"
-				+ "varying LOWP vec4 v_color;\n"
-				+ "varying vec2 v_texCoords;\n"
-				+ "uniform sampler2D u_texture;\n"
-				+ "uniform float brightness;\n"
-				+ "uniform float contrast;\n"
-				+ "uniform float hue;\n"
-				+ "vec3 rgb2hsv(vec3 c)\n"
-				+ "{\n"
-				+ "    vec4 K = vec4(0.0, -1.0 / 3.0, 2.0 / 3.0, -1.0);\n"
-				+ "    vec4 p = mix(vec4(c.bg, K.wz), vec4(c.gb, K.xy), step(c.b, c.g));\n"
-				+ "    vec4 q = mix(vec4(p.xyw, c.r), vec4(c.r, p.yzx), step(p.x, c.r));\n"
-				+ "    float d = q.x - min(q.w, q.y);\n"
-				+ "    float e = 1.0e-10;\n"
-				+ "    return vec3(abs(q.z + (q.w - q.y) / (6.0 * d + e)), d / (q.x + e), q.x);\n"
-				+ "}\n"
-				+ "vec3 hsv2rgb(vec3 c)\n"
-				+ "{\n"
-				+ "    vec4 K = vec4(1.0, 2.0 / 3.0, 1.0 / 3.0, 3.0);\n"
-				+ "    vec3 p = abs(fract(c.xxx + K.xyz) * 6.0 - K.www);\n"
-				+ "    return c.z * mix(K.xxx, clamp(p - K.xxx, 0.0, 1.0), c.y);\n"
-				+ "}\n"
-				+ "void main()\n"
-				+ "{\n"
-				+ "    vec4 color = v_color * texture2D(u_texture, v_texCoords);\n"
-				+ "    color.rgb /= color.a;\n"
-				+ "    color.rgb = ((color.rgb - 0.5) * max(contrast, 0.0)) + 0.5;\n"
-				+ "    color.rgb += brightness;\n"
-				+ "    color.rgb *= color.a;\n"
-				+ "    vec3 hsv = rgb2hsv(color.rgb);\n"
-				+ "    hsv.x += hue;\n"
-				+ "    vec3 rgb = hsv2rgb(hsv);\n"
-				+ "    gl_FragColor = vec4(rgb.r, rgb.g, rgb.b, color.a);\n"
-				+ " }";
-
-		private static final String BRIGHTNESS_STRING_IN_SHADER = "brightness";
-		private static final String CONTRAST_STRING_IN_SHADER = "contrast";
-		private static final String HUE_STRING_IN_SHADER = "hue";
-
-		BrightnessContrastHueShader() {
-			super(VERTEX_SHADER, FRAGMENT_SHADER);
-			ShaderProgram.pedantic = false;
-			if (isCompiled()) {
-				begin();
-				setUniformf(BRIGHTNESS_STRING_IN_SHADER, 0.0f);
-				setUniformf(CONTRAST_STRING_IN_SHADER, 1.0f);
-				setUniformf(HUE_STRING_IN_SHADER, 0.0f);
-				end();
-			}
-		}
-
-		public void setBrightness(float brightness) {
-			begin();
-			setUniformf(BRIGHTNESS_STRING_IN_SHADER, brightness - 1f);
-			end();
-		}
-
-		public void setHue(float hue) {
-			begin();
-			setUniformf(HUE_STRING_IN_SHADER, hue);
-			end();
-		}
 	}
 
 	public Polygon[] getCurrentCollisionPolygon() {

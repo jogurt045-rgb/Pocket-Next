@@ -25,11 +25,10 @@ package org.catrobat.catroid.test.ui
 
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
 import android.net.Uri
 import android.preference.PreferenceManager
 import androidx.test.core.app.ApplicationProvider
-import org.catrobat.catroid.common.FlavoredConstants
-import org.catrobat.catroid.ui.WebViewActivity
 import org.catrobat.catroid.utils.CommunityDataCleaner
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -37,26 +36,35 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import java.io.File
 
 @RunWith(RobolectricTestRunner::class)
 class CommunityRemovedTest {
     private val context: Context = ApplicationProvider.getApplicationContext()
 
     @Test
-    fun `the media library opens`() {
-        assertTrue(WebViewActivity.isLibraryUrl(FlavoredConstants.LIBRARY_BASE_URL))
-        assertTrue(WebViewActivity.isLibraryUrl(FlavoredConstants.CATROBAT_CONTENT_LOOKS_URL))
-        assertTrue(WebViewActivity.isLibraryUrl(FlavoredConstants.LIBRARY_BASE_URL + "/animals"))
+    fun `the media library is gone`() {
+        val packageInfo = context.packageManager.getPackageInfo(
+            context.packageName, PackageManager.GET_ACTIVITIES or PackageManager.GET_SERVICES
+        )
+        val names = packageInfo.activities.orEmpty().map { it.name } + packageInfo.services.orEmpty().map { it.name }
+        assertTrue(names.isNotEmpty())
+        assertTrue(names.none { it.contains("WebView") || it.contains("MediaDownload") })
+        listOf("dialog_new_look", "dialog_new_actor", "dialog_new_sound").forEach {
+            val id = context.resources.getIdentifier("${it}_media_library", "id", context.packageName)
+            assertEquals(it, 0, id)
+        }
     }
 
     @Test
-    fun `the media library does not lead to the community`() {
-        val server = FlavoredConstants.LIBRARY_BASE_URL.substringBefore("/media-library")
-        listOf(
-            null, "", server, "$server/", "$server/login", "$server/media-library-other",
-            "$server/media-library/../login", "http" + FlavoredConstants.LIBRARY_BASE_URL.removePrefix("https"),
-            "https://example.com/pocketcode/media-library", "javascript:alert(1)"
-        ).forEach { assertFalse("$it", WebViewActivity.isLibraryUrl(it)) }
+    fun `downloaded library files are removed`() {
+        val file = File(context.cacheDir, "mediaLibrary/animals/cat.png")
+        file.parentFile!!.mkdirs()
+        file.writeText("x")
+
+        CommunityDataCleaner.clean(context)
+
+        assertFalse(file.exists())
     }
 
     @Test

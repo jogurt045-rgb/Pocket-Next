@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Βιβλιοθήκη</string>
     <string formatted="false" name="add_look_draw_new_image">Ζωγραφική</string>
     <string formatted="false" name="add_look_choose_image">Συλλογή</string>
-    <string formatted="false" name="add_look_media_library">Όψεις</string>
     <string formatted="false" name="add_look_from_local_project">Έργα της συσκευής</string>
     <string name="add_look_empty_object">Κενό αντικείμενο</string>
     <string name="add_look_actors_and_object">Χαρακτήρες και αντικείμενα της συσκευής</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Ηχογράφηση</string>
     <string formatted="false" name="add_sound_choose_file">Επιλογή αρχείου</string>
     <string formatted="false" name="add_sound_music">Σύνθεση μουσικής</string>
-    <string formatted="false" name="add_sound_choose_sound">Ήχοι</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Επιλογή νότας</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Η εικόνα προεπισκόπησης αποθηκεύτηκε</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Η λήψη/επαναμετατροπή του έργου ακυρώθηκε</string>
-    <string formatted="false" name="notification_download_finished">Η λήψη ολοκληρώθηκε</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Αυτή η εφαρμογή χρειάζεται τις άδειες που ζητούνται για να λειτουργεί σωστά. Για παράδειγμα, το μπλοκ κάμερας χρειάζεται πρόσβαση στην κάμερα της συσκευής, το στοιχείο τύπου «τοποθεσία» χρειάζεται πρόσβαση στον αισθητήρα γεωεντοπισμού της συσκευής και, για να εισάγει και να εξάγει έργα από και προς την τοπική μνήμη, η εφαρμογή χρειάζεται πρόσβαση ανάγνωσης και εγγραφής σε αυτήν. Μπορείς πάντα να αλλάξεις τις άδειες από τις ρυθμίσεις της συσκευής σου.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Λείπει το κέντημα.</string>
     <string formatted="false" name="error_plot_file_write">Κάτι πήγε στραβά κατά την εγγραφή του αρχείου σχεδίου SVG.</string>
     <string formatted="false" name="error_plot_data_not_found">Λείπει το σχέδιο.</string>
-    <string formatted="false" name="error_unknown_error">Κάτι πήγε στραβά.</string>
     <string formatted="false" name="error_gps_not_available">Τα δεδομένα γεωεντοπισμού δεν είναι διαθέσιμα.</string>
     <string formatted="false" name="error_set_description">Κάτι πήγε στραβά κατά την αποθήκευση της νέας περιγραφής.</string>
     <string formatted="false" name="error_set_notes_and_credits">Κάτι πήγε στραβά κατά την αποθήκευση των νέων σημειώσεων και ευχαριστιών.</string>

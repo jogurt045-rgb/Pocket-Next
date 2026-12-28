@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Bibliotek</string>
     <string formatted="false" name="add_look_draw_new_image">Rita</string>
     <string formatted="false" name="add_look_choose_image">Galleri</string>
-    <string formatted="false" name="add_look_media_library">Utseenden</string>
     <string formatted="false" name="add_look_from_local_project">Lokala projekt</string>
     <string name="add_look_empty_object">Tomt objekt</string>
     <string name="add_look_actors_and_object">Lokala figurer och objekt</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Spela in ljud</string>
     <string formatted="false" name="add_sound_choose_file">Välj fil</string>
     <string formatted="false" name="add_sound_music">Musikkompositör</string>
-    <string formatted="false" name="add_sound_choose_sound">Ljud</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Välj noter</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Förhandsbilden har sparats</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Nedladdningen/omkonverteringen av projektet avbröts</string>
-    <string formatted="false" name="notification_download_finished">Nedladdningen lyckades</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Appen behöver de begärda behörigheterna för att fungera som den ska. Till exempel behöver kamerablocket åtkomst till enhetens kamera, formelelementet \"position\" behöver åtkomst till enhetens platssensor, och för att kunna importera och exportera projekt till och från det lokala minnet behöver appen läs- och skrivåtkomst till det. Du kan alltid ändra behörigheterna i enhetens inställningar.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Broderiet saknas.</string>
     <string formatted="false" name="error_plot_file_write">Något gick fel när SVG-plotfilen skulle skrivas.</string>
     <string formatted="false" name="error_plot_data_not_found">Plotten saknas.</string>
-    <string formatted="false" name="error_unknown_error">Något gick fel.</string>
     <string formatted="false" name="error_gps_not_available">Platsdata är inte tillgängliga.</string>
     <string formatted="false" name="error_set_description">Något gick fel när den nya beskrivningen skulle sparas.</string>
     <string formatted="false" name="error_set_notes_and_credits">Något gick fel när de nya anteckningarna och tacken skulle sparas.</string>

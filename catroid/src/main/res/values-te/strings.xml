@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">లైబ్రరీ</string>
     <string formatted="false" name="add_look_draw_new_image">గీయి</string>
     <string formatted="false" name="add_look_choose_image">గ్యాలరీ</string>
-    <string formatted="false" name="add_look_media_library">రూపాలు</string>
     <string formatted="false" name="add_look_from_local_project">పరికరంలోని ప్రాజెక్ట్‌లు</string>
     <string name="add_look_empty_object">ఖాళీ వస్తువు</string>
     <string name="add_look_actors_and_object">పరికరంలోని పాత్రలు మరియు వస్తువులు</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">ధ్వనిని రికార్డ్ చేయి</string>
     <string formatted="false" name="add_sound_choose_file">ఫైల్‌ను ఎంచుకో</string>
     <string formatted="false" name="add_sound_music">సంగీతం కంపోజర్</string>
-    <string formatted="false" name="add_sound_choose_sound">ధ్వనులు</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">స్వరాన్ని ఎంచుకోండి</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">ప్రివ్యూ చిత్రం సేవ్ చేయబడింది</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">ప్రాజెక్ట్ డౌన్‌లోడ్/మళ్లీ కన్వర్ట్ చేయడం రద్దు చేయబడింది</string>
-    <string formatted="false" name="notification_download_finished">డౌన్‌లోడ్ విజయవంతమైంది</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">ఈ యాప్ సరిగ్గా పని చేయడానికి అభ్యర్థించిన అనుమతులు అవసరం. ఉదాహరణకు, కెమెరా బ్లాక్‌కు పరికరం కెమెరాకు యాక్సెస్ అవసరం, \"స్థానం\" సూత్ర మూలకానికి పరికరం భౌగోళిక స్థాన సెన్సార్‌కు యాక్సెస్ అవసరం, అలాగే స్థానిక మెమరీ నుండి ప్రాజెక్ట్‌లను దిగుమతి చేయడానికి మరియు దానిలోకి ఎగుమతి చేయడానికి యాప్‌కు దానిని చదవడానికి మరియు రాయడానికి యాక్సెస్ అవసరం. మీరు ఎప్పుడైనా మీ పరికర సెట్టింగ్‌ల ద్వారా అనుమతులను మార్చవచ్చు.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">ఎంబ్రాయిడరీ లేదు.</string>
     <string formatted="false" name="error_plot_file_write">SVG ప్లాట్ ఫైల్‌ను రాస్తున్నప్పుడు ఏదో తప్పు జరిగింది.</string>
     <string formatted="false" name="error_plot_data_not_found">ప్లాట్ లేదు.</string>
-    <string formatted="false" name="error_unknown_error">ఏదో తప్పు జరిగింది.</string>
     <string formatted="false" name="error_gps_not_available">భౌగోళిక స్థాన డేటా అందుబాటులో లేదు.</string>
     <string formatted="false" name="error_set_description">కొత్త వివరణను సేవ్ చేస్తున్నప్పుడు ఏదో తప్పు జరిగింది.</string>
     <string formatted="false" name="error_set_notes_and_credits">కొత్త గమనికలు మరియు క్రెడిట్‌లను సేవ్ చేస్తున్నప్పుడు ఏదో తప్పు జరిగింది.</string>

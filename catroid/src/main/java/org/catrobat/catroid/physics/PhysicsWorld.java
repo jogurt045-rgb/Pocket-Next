@@ -110,7 +110,7 @@ public class PhysicsWorld {
 	public void step(float deltaTime) {
 		if (stabilizingSteCounter < STABILIZING_STEPS) {
 			stabilizingSteCounter++;
-		} else {
+		} else if (!physicsObjects.isEmpty()) {
 			try {
 				world.step(deltaTime, PhysicsWorld.VELOCITY_ITERATIONS, PhysicsWorld.POSITION_ITERATIONS);
 			} catch (Exception exception) {
@@ -159,6 +159,16 @@ public class PhysicsWorld {
 		physicsObjects.put(sprite, physicsObject);
 
 		return physicsObject;
+	}
+
+	/** Takes a deleted clone out of the simulation, which otherwise gets slower with every clone. */
+	public void deactivate(Sprite sprite) {
+		PhysicsObject physicsObject = physicsObjects.remove(sprite);
+		if (physicsObject != null) {
+			activeHorizontalBounces.remove(sprite);
+			activeVerticalBounces.remove(sprite);
+			physicsObject.deactivate();
+		}
 	}
 
 	private PhysicsObject createPhysicsObject(Sprite sprite) {

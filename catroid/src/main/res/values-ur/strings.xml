@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">لائبریری</string>
     <string formatted="false" name="add_look_draw_new_image">تصویر بنائیں</string>
     <string formatted="false" name="add_look_choose_image">گیلری</string>
-    <string formatted="false" name="add_look_media_library">روپ</string>
     <string formatted="false" name="add_look_from_local_project">ڈیوائس کے پروجیکٹس</string>
     <string name="add_look_empty_object">خالی شے</string>
     <string name="add_look_actors_and_object">ڈیوائس کے کردار اور اشیاء</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">آواز ریکارڈ کریں</string>
     <string formatted="false" name="add_sound_choose_file">فائل منتخب کریں</string>
     <string formatted="false" name="add_sound_music">موسیقی کمپوزر</string>
-    <string formatted="false" name="add_sound_choose_sound">آوازیں</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">سُر منتخب کریں</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">پیش منظر کی تصویر محفوظ ہو گئی</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">پروجیکٹ کا ڈاؤن لوڈ/دوبارہ کنورژن منسوخ کر دیا گیا</string>
-    <string formatted="false" name="notification_download_finished">ڈاؤن لوڈ کامیاب رہا</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">اس ایپ کو درست طریقے سے کام کرنے کے لیے مانگی گئی اجازتوں کی ضرورت ہے۔ مثلاً کیمرا بلاک کو ڈیوائس کے کیمرے تک رسائی چاہیے، \"محل وقوع\" والے فارمولا عنصر کو ڈیوائس کے جغرافیائی محل وقوع کے سینسر تک رسائی چاہیے، اور ڈیوائس کی میموری سے پروجیکٹس درآمد اور برآمد کرنے کے لیے ایپ کو اسے پڑھنے اور اس میں لکھنے کی اجازت چاہیے۔ آپ اپنی ڈیوائس کی ترتیبات میں کسی بھی وقت اجازتیں تبدیل کر سکتے ہیں۔</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">کڑھائی موجود نہیں ہے۔</string>
     <string formatted="false" name="error_plot_file_write">SVG پلاٹ فائل لکھتے وقت کچھ غلط ہو گیا۔</string>
     <string formatted="false" name="error_plot_data_not_found">پلاٹ موجود نہیں ہے۔</string>
-    <string formatted="false" name="error_unknown_error">کچھ غلط ہو گیا۔</string>
     <string formatted="false" name="error_gps_not_available">جغرافیائی محل وقوع کا ڈیٹا دستیاب نہیں ہے۔</string>
     <string formatted="false" name="error_set_description">نئی تفصیل محفوظ کرتے وقت کچھ غلط ہو گیا۔</string>
     <string formatted="false" name="error_set_notes_and_credits">نئے نوٹس اور کریڈٹس محفوظ کرتے وقت کچھ غلط ہو گیا۔</string>

@@ -91,12 +91,8 @@ import static org.catrobat.catroid.common.Constants.DEFAULT_IMAGE_EXTENSION;
 import static org.catrobat.catroid.common.Constants.DEFAULT_SOUND_EXTENSION;
 import static org.catrobat.catroid.common.Constants.IMAGE_DIRECTORY_NAME;
 import static org.catrobat.catroid.common.Constants.JPEG_IMAGE_EXTENSION;
-import static org.catrobat.catroid.common.Constants.MEDIA_LIBRARY_CACHE_DIRECTORY;
 import static org.catrobat.catroid.common.Constants.SOUND_DIRECTORY_NAME;
 import static org.catrobat.catroid.common.Constants.TMP_IMAGE_FILE_NAME;
-import static org.catrobat.catroid.common.FlavoredConstants.CATROBAT_CONTENT_BACKGROUNDS_URL;
-import static org.catrobat.catroid.common.FlavoredConstants.CATROBAT_CONTENT_LOOKS_URL;
-import static org.catrobat.catroid.common.FlavoredConstants.CATROBAT_CONTENT_SOUNDS_URL;
 import static org.catrobat.catroid.common.SharedPreferenceKeys.INDEXING_VARIABLE_PREFERENCE_KEY;
 import static org.catrobat.catroid.stage.TestResult.TEST_RESULT_MESSAGE;
 import static org.catrobat.catroid.ui.SpriteActivityOnTabSelectedListenerKt.addTabLayout;
@@ -104,8 +100,6 @@ import static org.catrobat.catroid.ui.SpriteActivityOnTabSelectedListenerKt.getT
 import static org.catrobat.catroid.ui.SpriteActivityOnTabSelectedListenerKt.isFragmentWithTablayout;
 import static org.catrobat.catroid.ui.SpriteActivityOnTabSelectedListenerKt.loadFragment;
 import static org.catrobat.catroid.ui.SpriteActivityOnTabSelectedListenerKt.removeTabLayout;
-import static org.catrobat.catroid.ui.WebViewActivity.MEDIA_FILE_PATH;
-import static org.catrobat.catroid.ui.WebViewActivity.MEDIA_FILE_PATHS;
 import static org.catrobat.catroid.visualplacement.VisualPlacementActivity.CHANGED_COORDINATES;
 import static org.catrobat.catroid.visualplacement.VisualPlacementActivity.X_COORDINATE_BUNDLE_ARGUMENT;
 import static org.catrobat.catroid.visualplacement.VisualPlacementActivity.Y_COORDINATE_BUNDLE_ARGUMENT;
@@ -119,22 +113,18 @@ public class SpriteActivity extends BaseActivity {
 	public static final int FRAGMENT_SOUNDS = 2;
 
 	public static final int SPRITE_POCKET_PAINT = 0;
-	public static final int SPRITE_LIBRARY = 1;
 	public static final int SPRITE_FILE = 2;
 	public static final int SPRITE_CAMERA = 3;
 
 	public static final int BACKGROUND_POCKET_PAINT = 4;
-	public static final int BACKGROUND_LIBRARY = 5;
 	public static final int BACKGROUND_FILE = 6;
 	public static final int BACKGROUND_CAMERA = 7;
 
 	public static final int LOOK_POCKET_PAINT = 8;
-	public static final int LOOK_LIBRARY = 9;
 	public static final int LOOK_FILE = 10;
 	public static final int LOOK_CAMERA = 11;
 
 	public static final int SOUND_RECORD = 12;
-	public static final int SOUND_LIBRARY = 13;
 	public static final int SOUND_FILE = 14;
 
 	public static final int REQUEST_CODE_VISUAL_PLACEMENT = 2019;
@@ -376,11 +366,6 @@ public class SpriteActivity extends BaseActivity {
 				uri = new ImportFromPocketPaintLauncher(this).getPocketPaintCacheUri();
 				addSpriteFromUri(uri);
 				break;
-			case SPRITE_LIBRARY:
-				for (String path : getMediaFilePaths(data)) {
-					addSpriteFromUri(Uri.fromFile(new File(path)));
-				}
-				break;
 			case SPRITE_FILE:
 				uri = data.getData();
 				addSpriteFromUri(uri, JPEG_IMAGE_EXTENSION);
@@ -393,11 +378,6 @@ public class SpriteActivity extends BaseActivity {
 				uri = new ImportFromPocketPaintLauncher(this).getPocketPaintCacheUri();
 				addBackgroundFromUri(uri);
 				break;
-			case BACKGROUND_LIBRARY:
-				for (String path : getMediaFilePaths(data)) {
-					addBackgroundFromUri(Uri.fromFile(new File(path)));
-				}
-				break;
 			case BACKGROUND_FILE:
 				uri = data.getData();
 				addBackgroundFromUri(uri, JPEG_IMAGE_EXTENSION);
@@ -409,12 +389,6 @@ public class SpriteActivity extends BaseActivity {
 			case LOOK_POCKET_PAINT:
 				uri = new ImportFromPocketPaintLauncher(this).getPocketPaintCacheUri();
 				addLookFromUri(uri);
-				setUndoMenuItemVisibility(true);
-				break;
-			case LOOK_LIBRARY:
-				for (String path : getMediaFilePaths(data)) {
-					addLookFromUri(Uri.fromFile(new File(path)));
-				}
 				setUndoMenuItemVisibility(true);
 				break;
 			case LOOK_FILE:
@@ -431,11 +405,6 @@ public class SpriteActivity extends BaseActivity {
 			case SOUND_FILE:
 				uri = data.getData();
 				addSoundFromUri(uri);
-				break;
-			case SOUND_LIBRARY:
-				for (String path : getMediaFilePaths(data)) {
-					addSoundFromUri(Uri.fromFile(new File(path)));
-				}
 				break;
 			case REQUEST_CODE_VISUAL_PLACEMENT:
 				Bundle extras = data.getExtras();
@@ -479,15 +448,6 @@ public class SpriteActivity extends BaseActivity {
 
 	public void registerOnNewSoundListener(NewItemInterface<SoundInfo> listener) {
 		onNewSoundListener = listener;
-	}
-
-	private java.util.List<String> getMediaFilePaths(Intent data) {
-		java.util.ArrayList<String> paths = data.getStringArrayListExtra(MEDIA_FILE_PATHS);
-		if (paths != null && !paths.isEmpty()) {
-			return paths;
-		}
-		String singlePath = data.getStringExtra(MEDIA_FILE_PATH);
-		return singlePath != null ? java.util.Collections.singletonList(singlePath) : java.util.Collections.emptyList();
 	}
 
 	private void addSpriteFromUri(final Uri uri) {
@@ -543,15 +503,7 @@ public class SpriteActivity extends BaseActivity {
 				});
 
 		builder.setTitle(R.string.new_sprite_dialog_title)
-				.setNegativeButton(R.string.cancel, (dialog, which) -> {
-					try {
-						if (MEDIA_LIBRARY_CACHE_DIRECTORY.exists()) {
-							StorageOperations.deleteDir(MEDIA_LIBRARY_CACHE_DIRECTORY);
-						}
-					} catch (IOException e) {
-						Log.e(TAG, Log.getStackTraceString(e));
-					}
-				})
+				.setNegativeButton(R.string.cancel, null)
 				.show();
 	}
 
@@ -700,11 +652,6 @@ public class SpriteActivity extends BaseActivity {
 					.startActivityForResult(SPRITE_POCKET_PAINT);
 			alertDialog.dismiss();
 		});
-		root.findViewById(R.id.dialog_new_look_media_library).setOnClickListener(view -> {
-			new ImportFormMediaLibraryLauncher(this, CATROBAT_CONTENT_LOOKS_URL)
-					.startActivityForResult(SPRITE_LIBRARY);
-			alertDialog.dismiss();
-		});
 		root.findViewById(R.id.dialog_new_look_gallery).setOnClickListener(view -> {
 			new ImportFromFileLauncher(this, "image/*", getString(R.string.select_look_from_gallery))
 					.startActivityForResult(SPRITE_FILE);
@@ -732,11 +679,6 @@ public class SpriteActivity extends BaseActivity {
 					.startActivityForResult(BACKGROUND_POCKET_PAINT);
 			alertDialog.dismiss();
 		});
-		root.findViewById(R.id.dialog_new_look_media_library).setOnClickListener(view -> {
-			new ImportFormMediaLibraryLauncher(this, CATROBAT_CONTENT_BACKGROUNDS_URL)
-					.startActivityForResult(BACKGROUND_LIBRARY);
-			alertDialog.dismiss();
-		});
 		root.findViewById(R.id.dialog_new_look_gallery).setOnClickListener(view -> {
 			new ImportFromFileLauncher(this, "image/*", getString(R.string.select_look_from_gallery))
 					.startActivityForResult(BACKGROUND_FILE);
@@ -759,22 +701,9 @@ public class SpriteActivity extends BaseActivity {
 				.setView(root)
 				.create();
 
-		String mediaLibraryUrl;
-
-		if (currentSprite.equals(currentScene.getBackgroundSprite())) {
-			mediaLibraryUrl = CATROBAT_CONTENT_BACKGROUNDS_URL;
-		} else {
-			mediaLibraryUrl = CATROBAT_CONTENT_LOOKS_URL;
-		}
-
 		root.findViewById(R.id.dialog_new_look_paintroid).setOnClickListener(view -> {
 			new ImportFromPocketPaintLauncher(this)
 					.startActivityForResult(LOOK_POCKET_PAINT);
-			alertDialog.dismiss();
-		});
-		root.findViewById(R.id.dialog_new_look_media_library).setOnClickListener(view -> {
-			new ImportFormMediaLibraryLauncher(this, mediaLibraryUrl)
-					.startActivityForResult(LOOK_LIBRARY);
 			alertDialog.dismiss();
 		});
 		root.findViewById(R.id.dialog_new_look_gallery).setOnClickListener(view -> {
@@ -801,12 +730,6 @@ public class SpriteActivity extends BaseActivity {
 
 		root.findViewById(R.id.dialog_new_sound_recorder).setOnClickListener(view -> {
 			startActivityForResult(new Intent(this, SoundRecorderActivity.class), SOUND_RECORD);
-			alertDialog.dismiss();
-		});
-
-		root.findViewById(R.id.dialog_new_sound_media_library).setOnClickListener(view -> {
-			new ImportFormMediaLibraryLauncher(this, CATROBAT_CONTENT_SOUNDS_URL)
-					.startActivityForResult(SOUND_LIBRARY);
 			alertDialog.dismiss();
 		});
 		root.findViewById(R.id.dialog_new_sound_gallery).setOnClickListener(view -> {

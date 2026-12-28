@@ -90,6 +90,10 @@ public class PhysicsObject {
 		tmpVertice = new Vector2();
 	}
 
+	void deactivate() {
+		body.setActive(false);
+	}
+
 	public void copyTo(PhysicsObject destination) {
 		destination.setType(this.getType());
 		destination.setPosition(this.getPosition());

@@ -586,7 +586,6 @@
     <string formatted="false" name="add_look_object_library">Бібліотека</string>
     <string formatted="false" name="add_look_draw_new_image">Намалювати</string>
     <string formatted="false" name="add_look_choose_image">Галерея</string>
-    <string formatted="false" name="add_look_media_library">Вигляди</string>
     <string formatted="false" name="add_look_from_local_project">Локальні проєкти</string>
     <string name="add_look_empty_object">Порожній об’єкт</string>
     <string name="add_look_actors_and_object">Локальні актори та об’єкти</string>
@@ -596,7 +595,6 @@
     <string formatted="false" name="add_sound_from_recorder">Записати звук</string>
     <string formatted="false" name="add_sound_choose_file">Вибрати файл</string>
     <string formatted="false" name="add_sound_music">Музичний редактор</string>
-    <string formatted="false" name="add_sound_choose_sound">Звуки</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Вибір ноти</string>
     <!--  -->
@@ -1191,7 +1189,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Зображення попереднього перегляду збережено</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Завантаження/повторне конвертування проєкту скасовано</string>
-    <string formatted="false" name="notification_download_finished">Успішно завантажено</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Для належної роботи застосунку потрібні запитані дозволи. Наприклад, блоку «Камера» потрібен доступ до камери пристрою, елементу формули «розташування» – доступ до датчика геолокації, а щоб імпортувати й експортувати проєкти з локальної пам’яті та в неї, застосунку потрібен доступ на читання й запис. Дозволи завжди можна змінити в налаштуваннях пристрою.</string>
@@ -1211,7 +1208,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Вишивки немає.</string>
     <string formatted="false" name="error_plot_file_write">Під час запису SVG-файлу плотера сталася помилка.</string>
     <string formatted="false" name="error_plot_data_not_found">Малюнка плотера немає.</string>
-    <string formatted="false" name="error_unknown_error">Щось пішло не так.</string>
     <string formatted="false" name="error_gps_not_available">Дані геолокації недоступні.</string>
     <string formatted="false" name="error_set_description">Під час збереження нового опису сталася помилка.</string>
     <string formatted="false" name="error_set_notes_and_credits">Під час збереження нових приміток та авторів сталася помилка.</string>

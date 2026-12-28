@@ -28,15 +28,18 @@ import android.webkit.CookieManager
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import java.io.File
 
 /**
- * Earlier versions had the online community in the app. Removes the login and the cached project
- * lists that such a version left on the device. Projects are not touched.
+ * Earlier versions had the online community and the media library in the app. Removes the login,
+ * the cached project lists and the downloaded files that such a version left on the device.
+ * Projects are not touched.
  */
 object CommunityDataCleaner {
-    private const val DONE_KEY = "communityDataRemoved"
+    private const val DONE_KEY = "onlineDataRemoved"
     private const val DATABASE_NAME = "app_database"
     private const val TOKEN_PREFERENCES = "jwt_token_store"
+    private const val LIBRARY_DIRECTORY = "mediaLibrary"
     private val OLD_PREFERENCES = listOf(
         "token", "username", "email", "GOOGLE_ID_TOKEN", "GOOGLE_EXCHANGE_CODE", "GOOGLE_EMAIL",
         "GOOGLE_USERNAME", "GOOGLE_ID", "GOOGLE_LOCALE", "restricted_user", "showSurvey", "surveyUrl1Hash",
@@ -53,6 +56,7 @@ object CommunityDataCleaner {
     }
 
     fun clean(context: Context) {
+        File(context.cacheDir, LIBRARY_DIRECTORY).deleteRecursively()
         context.deleteDatabase(DATABASE_NAME)
         context.deleteSharedPreferences(TOKEN_PREFERENCES)
         val editor = PreferenceManager.getDefaultSharedPreferences(context).edit()

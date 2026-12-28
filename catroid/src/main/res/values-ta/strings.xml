@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">நூலகம்</string>
     <string formatted="false" name="add_look_draw_new_image">வரை</string>
     <string formatted="false" name="add_look_choose_image">படத்தொகுப்பு</string>
-    <string formatted="false" name="add_look_media_library">தோற்றங்கள்</string>
     <string formatted="false" name="add_look_from_local_project">சாதனத்திலுள்ள திட்டங்கள்</string>
     <string name="add_look_empty_object">வெற்றுப் பொருள்</string>
     <string name="add_look_actors_and_object">சாதனத்திலுள்ள நடிகர்களும் பொருள்களும்</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">ஒலியைப் பதிவுசெய்</string>
     <string formatted="false" name="add_sound_choose_file">கோப்பைத் தேர்ந்தெடு</string>
     <string formatted="false" name="add_sound_music">இசை அமைப்பாளர்</string>
-    <string formatted="false" name="add_sound_choose_sound">ஒலிகள்</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">இசைக்குறிப்புத் தேர்வி</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">முன்னோட்டப் படம் சேமிக்கப்பட்டது</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">திட்டத்தின் பதிவிறக்கம்/மறுமாற்றம் ரத்துசெய்யப்பட்டது</string>
-    <string formatted="false" name="notification_download_finished">பதிவிறக்கம் வெற்றிகரமாக முடிந்தது</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">இந்தச் செயலி சரியாகச் செயல்படக் கோரப்பட்ட அனுமதிகள் தேவை. எ.கா., கேமரா தொகுதிக்குச் சாதனத்தின் கேமராவை அணுக வேண்டும், \"இருப்பிடம்\" சூத்திர உறுப்புக்குச் சாதனத்தின் புவியிருப்பிட உணரியை அணுக வேண்டும், மேலும் சாதன நினைவகத்திலிருந்து திட்டங்களை இறக்குமதி செய்யவும் அதில் ஏற்றுமதி செய்யவும் செயலிக்கு அதைப் படிக்கவும் எழுதவும் அனுமதி தேவை. உங்கள் சாதனத்தின் அமைப்புகளில் அனுமதிகளை எப்போது வேண்டுமானாலும் மாற்றலாம்.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">பூத்தையல் தரவு இல்லை.</string>
     <string formatted="false" name="error_plot_file_write">SVG வரைவுக் கோப்பை எழுதும்போது ஏதோ தவறு நடந்தது.</string>
     <string formatted="false" name="error_plot_data_not_found">வரைவு இல்லை.</string>
-    <string formatted="false" name="error_unknown_error">ஏதோ தவறு நடந்தது.</string>
     <string formatted="false" name="error_gps_not_available">புவியிருப்பிடத் தரவு கிடைக்கவில்லை.</string>
     <string formatted="false" name="error_set_description">புதிய விளக்கத்தைச் சேமிக்கும்போது ஏதோ தவறு நடந்தது.</string>
     <string formatted="false" name="error_set_notes_and_credits">புதிய குறிப்புகளையும் நன்றிகளையும் சேமிக்கும்போது ஏதோ தவறு நடந்தது.</string>

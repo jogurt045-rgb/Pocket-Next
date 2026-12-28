@@ -24,7 +24,6 @@
 package org.catrobat.catroid.ui.recyclerview.adapter;
 
 import android.content.Context;
-import android.graphics.Bitmap;
 import android.view.View;
 
 import org.catrobat.catroid.R;
@@ -45,14 +44,8 @@ public class SpriteAdapter extends ExtendedRVAdapter<Sprite> {
 		Context context = holder.itemView.getContext();
 
 		Sprite item = items.get(position);
-		Bitmap lookData = null;
-
-		if (!item.getLookList().isEmpty()) {
-			lookData = item.getLookList().get(0).getThumbnailBitmap();
-		}
-
 		holder.title.setText(item.getName());
-		holder.image.setImageBitmap(lookData);
+		LookThumbnails.show(item.getLookList().isEmpty() ? null : item.getLookList().get(0), holder.image);
 
 		if (showDetails) {
 			holder.details.setText(String.format(Locale.getDefault(),

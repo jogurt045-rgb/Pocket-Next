@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Biblioteka</string>
     <string formatted="false" name="add_look_draw_new_image">Vizato</string>
     <string formatted="false" name="add_look_choose_image">Galeria</string>
-    <string formatted="false" name="add_look_media_library">Pamje</string>
     <string formatted="false" name="add_look_from_local_project">Projektet në pajisje</string>
     <string name="add_look_empty_object">Objekt bosh</string>
     <string name="add_look_actors_and_object">Aktorët dhe objektet në pajisje</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Regjistro tingull</string>
     <string formatted="false" name="add_sound_choose_file">Zgjidh skedar</string>
     <string formatted="false" name="add_sound_music">Kompozitori i muzikës</string>
-    <string formatted="false" name="add_sound_choose_sound">Tinguj</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Zgjedhësi i notave</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Figura e parapamjes u ruajt</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Shkarkimi/rikonvertimi i projektit u anulua</string>
-    <string formatted="false" name="notification_download_finished">Shkarkimi u krye me sukses</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Ky aplikacion ka nevojë për lejet e kërkuara për të funksionuar si duhet. P.sh., blloku Kamera ka nevojë për qasje në kamerën e pajisjes, elementi i formulës \"vendndodhja\" ka nevojë për qasje në sensorin e gjeolokacionit të pajisjes, dhe për të importuar dhe eksportuar projekte nga dhe në memorien lokale, aplikacioni ka nevojë për qasje leximi dhe shkrimi në të. Lejet mund t\'i ndryshosh kurdoherë te cilësimet e pajisjes.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Qëndisja mungon.</string>
     <string formatted="false" name="error_plot_file_write">Diçka shkoi keq gjatë shkrimit të skedarit SVG të vizatimit.</string>
     <string formatted="false" name="error_plot_data_not_found">Vizatimi mungon.</string>
-    <string formatted="false" name="error_unknown_error">Diçka shkoi keq.</string>
     <string formatted="false" name="error_gps_not_available">Të dhënat e gjeolokacionit nuk janë të disponueshme.</string>
     <string formatted="false" name="error_set_description">Diçka shkoi keq gjatë ruajtjes së përshkrimit të ri.</string>
     <string formatted="false" name="error_set_notes_and_credits">Diçka shkoi keq gjatë ruajtjes së shënimeve dhe meritave të reja.</string>

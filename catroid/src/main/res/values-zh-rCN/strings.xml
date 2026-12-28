@@ -484,7 +484,6 @@
     <string formatted="false" name="add_look_object_library">素材库</string>
     <string formatted="false" name="add_look_draw_new_image">绘制</string>
     <string formatted="false" name="add_look_choose_image">图库</string>
-    <string formatted="false" name="add_look_media_library">造型</string>
     <string formatted="false" name="add_look_from_local_project">本地项目</string>
     <string name="add_look_empty_object">空对象</string>
     <string name="add_look_actors_and_object">本地角色和对象</string>
@@ -494,7 +493,6 @@
     <string formatted="false" name="add_sound_from_recorder">录制声音</string>
     <string formatted="false" name="add_sound_choose_file">选择文件</string>
     <string formatted="false" name="add_sound_music">音乐编辑器</string>
-    <string formatted="false" name="add_sound_choose_sound">声音</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">音符选择器</string>
     <!--  -->
@@ -1068,7 +1066,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">预览图片已保存</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">已取消下载/重新转换项目</string>
-    <string formatted="false" name="notification_download_finished">下载成功</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">此应用需要所请求的权限才能正常运行。例如，摄像头积木需要访问设备的摄像头，“位置”公式元素需要访问设备的地理位置传感器；为了从本地存储导入项目以及将项目导出到本地存储，应用需要对其进行读写访问。您随时可以在设备设置中更改权限。</string>
@@ -1088,7 +1085,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">没有刺绣数据。</string>
     <string formatted="false" name="error_plot_file_write">写入 SVG 绘图文件时出错。</string>
     <string formatted="false" name="error_plot_data_not_found">没有绘图数据。</string>
-    <string formatted="false" name="error_unknown_error">出错了。</string>
     <string formatted="false" name="error_gps_not_available">地理位置数据不可用。</string>
     <string formatted="false" name="error_set_description">保存新描述时出错。</string>
     <string formatted="false" name="error_set_notes_and_credits">保存新的备注和致谢时出错。</string>

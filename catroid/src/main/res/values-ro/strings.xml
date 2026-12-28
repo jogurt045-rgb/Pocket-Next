@@ -552,7 +552,6 @@
     <string formatted="false" name="add_look_object_library">Bibliotecă</string>
     <string formatted="false" name="add_look_draw_new_image">Desenează</string>
     <string formatted="false" name="add_look_choose_image">Galerie</string>
-    <string formatted="false" name="add_look_media_library">Costume</string>
     <string formatted="false" name="add_look_from_local_project">Proiecte locale</string>
     <string name="add_look_empty_object">Obiect gol</string>
     <string name="add_look_actors_and_object">Personaje și obiecte locale</string>
@@ -562,7 +561,6 @@
     <string formatted="false" name="add_sound_from_recorder">Înregistrează un sunet</string>
     <string formatted="false" name="add_sound_choose_file">Selectează un fișier</string>
     <string formatted="false" name="add_sound_music">Compozitor muzical</string>
-    <string formatted="false" name="add_sound_choose_sound">Sunete</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Alegerea notei</string>
     <!--  -->
@@ -1150,7 +1148,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Imaginea de previzualizare a fost salvată</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Descărcarea/reconvertirea proiectului a fost anulată</string>
-    <string formatted="false" name="notification_download_finished">Descărcare reușită</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Această aplicație are nevoie de permisiunile cerute pentru a funcționa corect. De exemplu, blocul Cameră are nevoie de acces la camera dispozitivului, elementul de formulă „locație” are nevoie de acces la senzorul de geolocalizare al dispozitivului, iar pentru a importa și a exporta proiecte în și din memoria locală, aplicația are nevoie de acces de citire și scriere la aceasta. Poți schimba oricând permisiunile din setările dispozitivului.</string>
@@ -1170,7 +1167,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Broderia lipsește.</string>
     <string formatted="false" name="error_plot_file_write">Ceva nu a mers bine la scrierea fișierului SVG pentru plotter.</string>
     <string formatted="false" name="error_plot_data_not_found">Desenul pentru plotter lipsește.</string>
-    <string formatted="false" name="error_unknown_error">Ceva nu a mers bine.</string>
     <string formatted="false" name="error_gps_not_available">Datele de geolocalizare nu sunt disponibile.</string>
     <string formatted="false" name="error_set_description">Ceva nu a mers bine la salvarea descrierii noi.</string>
     <string formatted="false" name="error_set_notes_and_credits">Ceva nu a mers bine la salvarea notelor și mulțumirilor noi.</string>

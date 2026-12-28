@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">ბიბლიოთეკა</string>
     <string formatted="false" name="add_look_draw_new_image">დახატვა</string>
     <string formatted="false" name="add_look_choose_image">გალერეა</string>
-    <string formatted="false" name="add_look_media_library">იერსახეები</string>
     <string formatted="false" name="add_look_from_local_project">პროექტები მოწყობილობაზე</string>
     <string name="add_look_empty_object">ცარიელი ობიექტი</string>
     <string name="add_look_actors_and_object">პერსონაჟები და ობიექტები მოწყობილობაზე</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">ხმის ჩაწერა</string>
     <string formatted="false" name="add_sound_choose_file">ფაილის არჩევა</string>
     <string formatted="false" name="add_sound_music">მუსიკის კომპოზიტორი</string>
-    <string formatted="false" name="add_sound_choose_sound">ხმები</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">ნოტის არჩევა</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">გადახედვის სურათი შენახულია</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">პროექტის ჩამოტვირთვა/ხელახლა კონვერტირება გაუქმდა</string>
-    <string formatted="false" name="notification_download_finished">ჩამოტვირთვა წარმატებით დასრულდა</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">ამ აპს სწორად მუშაობისთვის მოთხოვნილი ნებართვები სჭირდება. მაგალითად, კამერის ბლოკს მოწყობილობის კამერაზე წვდომა სჭირდება, ფორმულის ელემენტს „მდებარეობა“ – მოწყობილობის გეოლოკაციის სენსორზე წვდომა, ხოლო პროექტების ლოკალურ მეხსიერებაში ექსპორტისა და იქიდან იმპორტისთვის აპს მასზე წაკითხვისა და ჩაწერის წვდომა სჭირდება. ნებართვების შეცვლა ყოველთვის შეგიძლია მოწყობილობის პარამეტრებში.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">ქარგვის მონაცემები არ არსებობს.</string>
     <string formatted="false" name="error_plot_file_write">ნახაზის SVG ფაილის ჩაწერისას რაღაც შეცდომა მოხდა.</string>
     <string formatted="false" name="error_plot_data_not_found">ნახაზი არ არსებობს.</string>
-    <string formatted="false" name="error_unknown_error">რაღაც შეცდომა მოხდა.</string>
     <string formatted="false" name="error_gps_not_available">გეოლოკაციის მონაცემები მიუწვდომელია.</string>
     <string formatted="false" name="error_set_description">ახალი აღწერის შენახვისას რაღაც შეცდომა მოხდა.</string>
     <string formatted="false" name="error_set_notes_and_credits">ახალი შენიშვნებისა და მადლობების შენახვისას რაღაც შეცდომა მოხდა.</string>

@@ -33,7 +33,6 @@ import androidx.appcompat.app.AlertDialog
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import org.catrobat.catroid.ProjectManager.checkForVariablesConflicts
 import org.catrobat.catroid.R
-import org.catrobat.catroid.common.Constants
 import org.catrobat.catroid.common.FlavoredConstants.DEFAULT_ROOT_DIRECTORY
 import org.catrobat.catroid.content.Project
 import org.catrobat.catroid.content.Scene
@@ -42,11 +41,9 @@ import org.catrobat.catroid.formulaeditor.UserList
 import org.catrobat.catroid.formulaeditor.UserVariable
 import org.catrobat.catroid.io.StorageOperations
 import org.catrobat.catroid.io.XstreamSerializer
-import org.catrobat.catroid.io.ZipArchiver
 import org.catrobat.catroid.projectfiles.ProjectFiles
 import org.catrobat.catroid.utils.ToastUtil
 import java.io.File
-import java.io.FileNotFoundException
 import java.io.IOException
 
 private val TAG = ImportProjectHelper::class.simpleName
@@ -161,27 +158,8 @@ class ImportProjectHelper(
             XstreamSerializer.getInstance()
                 .loadProject(projectDir, context)
         } else {
-            getNewProject(resolvedName)
+            null
         }
-    }
-
-    fun getNewProject(resolvedName: String): Project? {
-        try {
-            val cachedProjectDir =
-                File(Constants.MEDIA_LIBRARY_CACHE_DIRECTORY, resolvedName)
-            val cachedProject =
-                File(Constants.MEDIA_LIBRARY_CACHE_DIRECTORY, lookFileName)
-
-            ZipArchiver().unzip(cachedProject, cachedProjectDir)
-            return XstreamSerializer.getInstance()
-                .loadProject(cachedProjectDir, context)
-        } catch (e: IOException) {
-            Log.e(TAG, Log.getStackTraceString(e))
-        } catch (e: FileNotFoundException) {
-            Log.e(TAG, Log.getStackTraceString(e))
-        }
-        rejectImportDialog(null)
-        return null
     }
 
     fun rejectImportDialog(conflicts: ArrayList<String>?) {

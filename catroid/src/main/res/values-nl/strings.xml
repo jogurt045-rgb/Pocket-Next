@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Bibliotheek</string>
     <string formatted="false" name="add_look_draw_new_image">Tekenen</string>
     <string formatted="false" name="add_look_choose_image">Galerij</string>
-    <string formatted="false" name="add_look_media_library">Uiterlijken</string>
     <string formatted="false" name="add_look_from_local_project">Lokale projecten</string>
     <string name="add_look_empty_object">Leeg object</string>
     <string name="add_look_actors_and_object">Lokale figuren en objecten</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Geluid opnemen</string>
     <string formatted="false" name="add_sound_choose_file">Bestand kiezen</string>
     <string formatted="false" name="add_sound_music">Muziek componeren</string>
-    <string formatted="false" name="add_sound_choose_sound">Geluiden</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Noot kiezen</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Voorbeeldafbeelding opgeslagen</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Downloaden/opnieuw converteren van project geannuleerd</string>
-    <string formatted="false" name="notification_download_finished">Downloaden gelukt</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Deze app heeft de gevraagde toestemmingen nodig om goed te werken. Het blok Camera heeft bijvoorbeeld toegang nodig tot de camera van het apparaat, het formule-element \"locatie\" heeft toegang nodig tot de locatiesensor, en om projecten te importeren uit en te exporteren naar het lokale geheugen heeft de app lees- en schrijftoegang nodig. Je kunt toestemmingen altijd wijzigen in de instellingen van je apparaat.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Borduurwerk ontbreekt.</string>
     <string formatted="false" name="error_plot_file_write">Er ging iets mis bij het schrijven van het SVG-plotbestand.</string>
     <string formatted="false" name="error_plot_data_not_found">Plot ontbreekt.</string>
-    <string formatted="false" name="error_unknown_error">Er ging iets mis.</string>
     <string formatted="false" name="error_gps_not_available">Locatiegegevens zijn niet beschikbaar.</string>
     <string formatted="false" name="error_set_description">Er ging iets mis bij het opslaan van de nieuwe beschrijving.</string>
     <string formatted="false" name="error_set_notes_and_credits">Er ging iets mis bij het opslaan van de nieuwe opmerkingen en credits.</string>

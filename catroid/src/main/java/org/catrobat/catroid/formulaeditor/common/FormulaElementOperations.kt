@@ -66,6 +66,9 @@ object FormulaElementOperations {
 
     @JvmStatic
     fun interpretOperatorEqual(left: Any, right: Any): Boolean {
+        if (left is Double && right is Double) {
+            return equalsDoubleIEEE754(left, right)
+        }
         val leftString = booleanToDoubleForComparison(left).toString()
         val rightString = booleanToDoubleForComparison(right).toString()
         return try {

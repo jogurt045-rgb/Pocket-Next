@@ -552,7 +552,6 @@
     <string formatted="false" name="add_look_object_library">ספרייה</string>
     <string formatted="false" name="add_look_draw_new_image">ציור</string>
     <string formatted="false" name="add_look_choose_image">גלריה</string>
-    <string formatted="false" name="add_look_media_library">מראות</string>
     <string formatted="false" name="add_look_from_local_project">מיזמים מקומיים</string>
     <string name="add_look_empty_object">אובייקט ריק</string>
     <string name="add_look_actors_and_object">דמויות ואובייקטים מקומיים</string>
@@ -562,7 +561,6 @@
     <string formatted="false" name="add_sound_from_recorder">הקלטת צליל</string>
     <string formatted="false" name="add_sound_choose_file">בחירת קובץ</string>
     <string formatted="false" name="add_sound_music">מלחין מוזיקה</string>
-    <string formatted="false" name="add_sound_choose_sound">צלילים</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">בחירת תו</string>
     <!--  -->
@@ -1150,7 +1148,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">תמונת התצוגה המקדימה נשמרה</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">ההורדה או ההמרה מחדש של המיזם בוטלה</string>
-    <string formatted="false" name="notification_download_finished">ההורדה הושלמה</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">כדי לפעול כראוי, היישום זקוק להרשאות המבוקשות. לדוגמה, לבנת המצלמה זקוקה לגישה למצלמת המכשיר, רכיב הנוסחה \"מיקום\" זקוק לגישה לחיישן המיקום הגאוגרפי של המכשיר, וכדי לייבא ולייצא מיזמים מהזיכרון המקומי ואליו, היישום זקוק לגישת קריאה וכתיבה אליו. תמיד אפשר לשנות את ההרשאות בהגדרות המכשיר.</string>
@@ -1170,7 +1167,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">הרקמה חסרה.</string>
     <string formatted="false" name="error_plot_file_write">אירעה שגיאה בעת כתיבת קובץ השרטוט (SVG).</string>
     <string formatted="false" name="error_plot_data_not_found">השרטוט חסר.</string>
-    <string formatted="false" name="error_unknown_error">אירעה שגיאה.</string>
     <string formatted="false" name="error_gps_not_available">נתוני המיקום הגאוגרפי אינם זמינים.</string>
     <string formatted="false" name="error_set_description">אירעה שגיאה בעת שמירת התיאור החדש.</string>
     <string formatted="false" name="error_set_notes_and_credits">אירעה שגיאה בעת שמירת ההערות והתודות החדשות.</string>

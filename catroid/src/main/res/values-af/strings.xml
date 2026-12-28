@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Biblioteek</string>
     <string formatted="false" name="add_look_draw_new_image">Teken</string>
     <string formatted="false" name="add_look_choose_image">Galery</string>
-    <string formatted="false" name="add_look_media_library">Kostuums</string>
     <string formatted="false" name="add_look_from_local_project">Plaaslike projekte</string>
     <string name="add_look_empty_object">Leë voorwerp</string>
     <string name="add_look_actors_and_object">Plaaslike karakters en voorwerpe</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Neem klank op</string>
     <string formatted="false" name="add_sound_choose_file">Kies lêer</string>
     <string formatted="false" name="add_sound_music">Musiekkomponis</string>
-    <string formatted="false" name="add_sound_choose_sound">Klanke</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Nootkieser</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Voorskoubeeld gestoor</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Aflaai/heromskakeling van projek gekanselleer</string>
-    <string formatted="false" name="notification_download_finished">Aflaai suksesvol</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Hierdie app het die gevraagde toestemmings nodig om reg te werk. Byvoorbeeld: die Kamera-blok het toegang tot die toestel se kamera nodig, die formule-element \"ligging\" het toegang tot die toestel se geoliggingsensor nodig, en om projekte na en van die plaaslike geheue in en uit te voer, het die app lees- en skryftoegang daartoe nodig. Jy kan toestemmings altyd in jou toestel se instellings verander.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Borduurwerk ontbreek.</string>
     <string formatted="false" name="error_plot_file_write">Iets het verkeerd geloop tydens die skryf van die SVG-plotlêer.</string>
     <string formatted="false" name="error_plot_data_not_found">Plot ontbreek.</string>
-    <string formatted="false" name="error_unknown_error">Iets het verkeerd geloop.</string>
     <string formatted="false" name="error_gps_not_available">Geoliggingsdata is nie beskikbaar nie.</string>
     <string formatted="false" name="error_set_description">Iets het verkeerd geloop tydens die stoor van die nuwe beskrywing.</string>
     <string formatted="false" name="error_set_notes_and_credits">Iets het verkeerd geloop tydens die stoor van die nuwe notas en erkennings.</string>

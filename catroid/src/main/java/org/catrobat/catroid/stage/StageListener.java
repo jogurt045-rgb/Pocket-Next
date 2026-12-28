@@ -28,6 +28,7 @@ import android.util.DisplayMetrics;
 import android.util.Log;
 
 import com.badlogic.gdx.ApplicationListener;
+import com.badlogic.gdx.Application;
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.InputMultiplexer;
 import com.badlogic.gdx.graphics.Color;
@@ -77,6 +78,7 @@ import org.catrobat.catroid.formulaeditor.SensorHandler;
 import org.catrobat.catroid.formulaeditor.UserDataWrapper;
 import org.catrobat.catroid.gamepad.GamepadInput;
 import org.catrobat.catroid.stage.gamepad.GamepadUsage;
+import org.catrobat.catroid.stage.image.LookImages;
 import org.catrobat.catroid.stage.joystick.JoystickController;
 import org.catrobat.catroid.stage.joystick.JoystickInputProcessor;
 import org.catrobat.catroid.stage.joystick.JoystickRenderer;
@@ -117,11 +119,10 @@ import static org.koin.java.KoinJavaComponent.get;
 public class StageListener implements ApplicationListener {
 
 	private static final int AXIS_WIDTH = 4;
-	private static final float DELTA_ACTIONS_DIVIDER_MAXIMUM = 50f;
-	private static final int ACTIONS_COMPUTATION_TIME_MAXIMUM = 8;
 	private static final float AXIS_FONT_SIZE_SCALE_FACTOR = 0.025f;
 
-	private float deltaActionTimeDivisor = 10f;
+	private final ActionSteps actionSteps = new ActionSteps();
+	private Application stageApp;
 
 	private Stage stage = null;
 	private boolean paused = true;
@@ -212,7 +213,8 @@ public class StageListener implements ApplicationListener {
 
 	@Override
 	public void create() {
-		deltaActionTimeDivisor = 10f;
+		actionSteps.reset();
+		stageApp = Gdx.app;
 
 		shapeRenderer = new ShapeRenderer();
 
@@ -316,7 +318,6 @@ public class StageListener implements ApplicationListener {
 
 		for (Sprite sprite : sprites) {
 			sprite.resetSprite();
-			sprite.look.createBrightnessContrastHueShader();
 			stage.addActor(sprite.look);
 		}
 
@@ -345,11 +346,10 @@ public class StageListener implements ApplicationListener {
 		} else {
 			copy.myOriginal = cloneMe;
 		}
-		copy.look.createBrightnessContrastHueShader();
 		addCloneActorToStage(stage, stage.getRoot(), cloneMe.look, copy.look);
 		sprites.add(copy);
-		if (!copy.getLookList().isEmpty()) {
-			int currentLookDataIndex = cloneMe.getLookList().indexOf(cloneMe.look.getLookData());
+		int currentLookDataIndex = cloneMe.getLookList().indexOf(cloneMe.look.getLookData());
+		if (currentLookDataIndex != -1) {
 			copy.look.setLookData(copy.getLookList().get(currentLookDataIndex));
 		}
 		copy.initializeEventThreads(EventId.START_AS_CLONE);
@@ -370,6 +370,10 @@ public class StageListener implements ApplicationListener {
 		boolean removedSprite = sprites.remove(sprite);
 		if (removedSprite) {
 			joystickController.remove(sprite);
+			physicsWorld.deactivate(sprite);
+			for (LookData lookData : sprite.getLookList()) {
+				lookData.dispose();
+			}
 			sprite.look.remove();
 			sprite.invalidate();
 		}
@@ -575,7 +579,7 @@ public class StageListener implements ApplicationListener {
 		}
 
 		for (Sprite sprite : sprites) {
-			sprite.look.refreshTextures(true);
+			sprite.look.refreshTextures();
 		}
 	}
 
@@ -594,6 +598,7 @@ public class StageListener implements ApplicationListener {
 	public void render() {
 		CameraManager cameraManager = StageActivity.getActiveCameraManager();
 		float color = cameraManager != null && cameraManager.getPreviewVisible() ? 0f : 1f;
+		Gdx.gl20.glViewport(0, 0, Gdx.graphics.getBackBufferWidth(), Gdx.graphics.getBackBufferHeight());
 		Gdx.gl20.glClearColor(color, color, color, 0f);
 		Gdx.gl20.glClear(GL20.GL_COLOR_BUFFER_BIT);
 
@@ -656,23 +661,8 @@ public class StageListener implements ApplicationListener {
 			joystickController.onFrame(deltaTime);
 			videoController.onFrame();
 
-			float optimizedDeltaTime = deltaTime / deltaActionTimeDivisor;
-			long timeBeforeActionsUpdate = SystemClock.uptimeMillis();
-
-			while (deltaTime > 0f) {
-				physicsWorld.step(optimizedDeltaTime);
-				stage.act(optimizedDeltaTime);
-				deltaTime -= optimizedDeltaTime;
-			}
-
-			long executionTimeOfActionsUpdate = SystemClock.uptimeMillis() - timeBeforeActionsUpdate;
-			if (executionTimeOfActionsUpdate <= ACTIONS_COMPUTATION_TIME_MAXIMUM) {
-				deltaActionTimeDivisor += 1f;
-				deltaActionTimeDivisor = Math.min(DELTA_ACTIONS_DIVIDER_MAXIMUM, deltaActionTimeDivisor);
-			} else {
-				deltaActionTimeDivisor -= 1f;
-				deltaActionTimeDivisor = Math.max(1f, deltaActionTimeDivisor);
-			}
+			LookImages.advanceTime(deltaTime);
+			runActions(deltaTime);
 		}
 
 		if (!finished) {
@@ -725,6 +715,32 @@ public class StageListener implements ApplicationListener {
 		}
 
 		cameraPositioner.updateCameraPositionForFocusedSprite();
+	}
+
+	private void runActions(float deltaTime) {
+		if (deltaTime <= 0f) {
+			return;
+		}
+		int steps = actionSteps.stepsFor(deltaTime);
+		float stepTime = deltaTime / steps;
+		int stepsPerPhysicsStep = ActionSteps.actionStepsPerPhysicsStep(stepTime);
+		float physicsTime = 0f;
+		long start = System.nanoTime();
+
+		for (int step = 1; step <= steps; step++) {
+			physicsTime += stepTime;
+			if (step == steps || step % stepsPerPhysicsStep == 0) {
+				physicsWorld.step(physicsTime);
+				physicsTime = 0f;
+			}
+			if (step == 1) {
+				stage.act(stepTime);
+			} else {
+				// The stage would also search the actors under every finger again.
+				stage.getRoot().act(stepTime);
+			}
+		}
+		actionSteps.onStepsDone(steps, System.nanoTime() - start);
 	}
 
 	private void printPhysicsLabelOnScreen() {
@@ -796,6 +812,8 @@ public class StageListener implements ApplicationListener {
 
 		disposeTextures();
 		disposeClonedSprites();
+		LookImages.disposeAll(stageApp);
+		StageGraphics.dispose(stageApp);
 
 		SoundManager.getInstance().clear();
 		PhysicsShapeBuilder.getInstance().reset();
@@ -1046,7 +1064,6 @@ public class StageListener implements ApplicationListener {
 		Viewport viewPort;
 
 		boolean axesOn;
-		float deltaActionTimeDivisor;
 		boolean cameraRunning;
 	}
 
@@ -1084,7 +1101,6 @@ public class StageListener implements ApplicationListener {
 		backup.viewPort = viewPort;
 
 		backup.axesOn = axesOn;
-		backup.deltaActionTimeDivisor = deltaActionTimeDivisor;
 		backup.cameraRunning = cameraManager != null && cameraManager.isCameraActive();
 		if (backup.cameraRunning) {
 			cameraManager.pause();
@@ -1134,7 +1150,6 @@ public class StageListener implements ApplicationListener {
 		passepartout = backup.passepartout;
 		viewPort = backup.viewPort;
 		axesOn = backup.axesOn;
-		deltaActionTimeDivisor = backup.deltaActionTimeDivisor;
 		if (backup.cameraRunning && cameraManager != null) {
 			cameraManager.resume();
 		}

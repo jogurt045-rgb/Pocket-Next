@@ -586,7 +586,6 @@
     <string formatted="false" name="add_look_object_library">Biblioteka</string>
     <string formatted="false" name="add_look_draw_new_image">Rysuj</string>
     <string formatted="false" name="add_look_choose_image">Galeria</string>
-    <string formatted="false" name="add_look_media_library">Wyglądy</string>
     <string formatted="false" name="add_look_from_local_project">Projekty na urządzeniu</string>
     <string name="add_look_empty_object">Pusty obiekt</string>
     <string name="add_look_actors_and_object">Aktorzy i obiekty na urządzeniu</string>
@@ -596,7 +595,6 @@
     <string formatted="false" name="add_sound_from_recorder">Nagraj dźwięk</string>
     <string formatted="false" name="add_sound_choose_file">Wybierz plik</string>
     <string formatted="false" name="add_sound_music">Kompozytor muzyki</string>
-    <string formatted="false" name="add_sound_choose_sound">Dźwięki</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Wybór nuty</string>
     <!--  -->
@@ -1191,7 +1189,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Zapisano obraz podglądu</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Anulowano pobieranie/ponowną konwersję projektu</string>
-    <string formatted="false" name="notification_download_finished">Pobrano pomyślnie</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Ta aplikacja potrzebuje żądanych uprawnień, aby działać prawidłowo. Na przykład blok kamery potrzebuje dostępu do kamery urządzenia, element formuły „lokalizacja” potrzebuje dostępu do czujnika lokalizacji urządzenia, a do importowania i eksportowania projektów z pamięci lokalnej i do niej aplikacja potrzebuje uprawnień do odczytu i zapisu. Uprawnienia możesz zawsze zmienić w ustawieniach urządzenia.</string>
@@ -1211,7 +1208,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Brak danych haftu.</string>
     <string formatted="false" name="error_plot_file_write">Coś poszło nie tak podczas zapisywania pliku SVG plotera.</string>
     <string formatted="false" name="error_plot_data_not_found">Brak danych plotera.</string>
-    <string formatted="false" name="error_unknown_error">Coś poszło nie tak.</string>
     <string formatted="false" name="error_gps_not_available">Dane lokalizacji są niedostępne.</string>
     <string formatted="false" name="error_set_description">Coś poszło nie tak podczas zapisywania nowego opisu.</string>
     <string formatted="false" name="error_set_notes_and_credits">Coś poszło nie tak podczas zapisywania nowych uwag i podziękowań.</string>

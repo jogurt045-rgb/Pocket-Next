@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">ਲਾਇਬ੍ਰੇਰੀ</string>
     <string formatted="false" name="add_look_draw_new_image">ਚਿੱਤਰ ਬਣਾਓ</string>
     <string formatted="false" name="add_look_choose_image">ਗੈਲਰੀ</string>
-    <string formatted="false" name="add_look_media_library">ਦਿੱਖਾਂ</string>
     <string formatted="false" name="add_look_from_local_project">ਡਿਵਾਈਸ ਦੇ ਪ੍ਰੋਜੈਕਟ</string>
     <string name="add_look_empty_object">ਖਾਲੀ ਵਸਤੂ</string>
     <string name="add_look_actors_and_object">ਡਿਵਾਈਸ ਦੇ ਪਾਤਰ ਅਤੇ ਵਸਤੂਆਂ</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">ਆਵਾਜ਼ ਰਿਕਾਰਡ ਕਰੋ</string>
     <string formatted="false" name="add_sound_choose_file">ਫਾਈਲ ਚੁਣੋ</string>
     <string formatted="false" name="add_sound_music">ਸੰਗੀਤ ਰਚਨਾਕਾਰ</string>
-    <string formatted="false" name="add_sound_choose_sound">ਆਵਾਜ਼ਾਂ</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">ਸੁਰ ਚੋਣਕਾਰ</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">ਝਲਕ ਚਿੱਤਰ ਸੇਵ ਹੋ ਗਿਆ</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">ਪ੍ਰੋਜੈਕਟ ਦਾ ਡਾਊਨਲੋਡ/ਦੁਬਾਰਾ ਕਨਵਰਜ਼ਨ ਰੱਦ ਕਰ ਦਿੱਤਾ ਗਿਆ</string>
-    <string formatted="false" name="notification_download_finished">ਡਾਊਨਲੋਡ ਹੋ ਗਿਆ</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">ਸਹੀ ਤਰ੍ਹਾਂ ਕੰਮ ਕਰਨ ਲਈ ਇਸ ਐਪ ਨੂੰ ਮੰਗੀਆਂ ਗਈਆਂ ਇਜਾਜ਼ਤਾਂ ਦੀ ਲੋੜ ਹੈ। ਉਦਾਹਰਨ ਲਈ, ਕੈਮਰਾ ਬਲਾਕ ਨੂੰ ਡਿਵਾਈਸ ਦੇ ਕੈਮਰੇ ਤੱਕ ਪਹੁੰਚ ਚਾਹੀਦੀ ਹੈ, \"ਟਿਕਾਣਾ\" ਫ਼ਾਰਮੂਲਾ ਤੱਤ ਨੂੰ ਡਿਵਾਈਸ ਦੇ ਭੂਗੋਲਿਕ ਟਿਕਾਣਾ ਸੈਂਸਰ ਤੱਕ ਪਹੁੰਚ ਚਾਹੀਦੀ ਹੈ, ਅਤੇ ਡਿਵਾਈਸ ਦੀ ਮੈਮਰੀ ਤੋਂ ਪ੍ਰੋਜੈਕਟ ਇੰਪੋਰਟ ਕਰਨ ਅਤੇ ਉਸ ਵਿੱਚ ਐਕਸਪੋਰਟ ਕਰਨ ਲਈ ਐਪ ਨੂੰ ਉਸ ਨੂੰ ਪੜ੍ਹਨ ਅਤੇ ਲਿਖਣ ਦੀ ਪਹੁੰਚ ਚਾਹੀਦੀ ਹੈ। ਤੁਸੀਂ ਆਪਣੀ ਡਿਵਾਈਸ ਦੀਆਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਕਦੇ ਵੀ ਇਜਾਜ਼ਤਾਂ ਬਦਲ ਸਕਦੇ ਹੋ।</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">ਕਢਾਈ ਮੌਜੂਦ ਨਹੀਂ ਹੈ।</string>
     <string formatted="false" name="error_plot_file_write">SVG ਪਲਾਟ ਫ਼ਾਈਲ ਲਿਖਦੇ ਸਮੇਂ ਕੁਝ ਗ਼ਲਤ ਹੋ ਗਿਆ।</string>
     <string formatted="false" name="error_plot_data_not_found">ਪਲਾਟ ਮੌਜੂਦ ਨਹੀਂ ਹੈ।</string>
-    <string formatted="false" name="error_unknown_error">ਕੁਝ ਗ਼ਲਤ ਹੋ ਗਿਆ।</string>
     <string formatted="false" name="error_gps_not_available">ਭੂਗੋਲਿਕ ਟਿਕਾਣੇ ਦਾ ਡਾਟਾ ਉਪਲਬਧ ਨਹੀਂ ਹੈ।</string>
     <string formatted="false" name="error_set_description">ਨਵਾਂ ਵੇਰਵਾ ਸੇਵ ਕਰਦੇ ਸਮੇਂ ਕੁਝ ਗ਼ਲਤ ਹੋ ਗਿਆ।</string>
     <string formatted="false" name="error_set_notes_and_credits">ਨਵੇਂ ਨੋਟ ਅਤੇ ਕ੍ਰੈਡਿਟ ਸੇਵ ਕਰਦੇ ਸਮੇਂ ਕੁਝ ਗ਼ਲਤ ਹੋ ਗਿਆ।</string>

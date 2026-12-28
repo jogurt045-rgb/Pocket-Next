@@ -24,7 +24,6 @@
 package org.catrobat.catroid.ui.recyclerview.adapter;
 
 import android.content.Context;
-import android.graphics.Bitmap;
 import android.graphics.drawable.Drawable;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -100,6 +99,7 @@ public class MultiViewSpriteAdapter extends SpriteAdapter {
 					context.getTheme())
 					: ResourcesCompat.getDrawable(context.getResources(), R.drawable.ic_play_down,
 					context.getTheme());
+			LookThumbnails.show(null, holder.image);
 			holder.image.setImageDrawable(drawable);
 			holder.checkBox.setVisibility(GONE);
 			return;
@@ -120,11 +120,7 @@ public class MultiViewSpriteAdapter extends SpriteAdapter {
 			}
 		}
 
-		Bitmap lookData = null;
-		if (!item.getLookList().isEmpty()) {
-			lookData = item.getLookList().get(0).getThumbnailBitmap();
-		}
-		holder.image.setImageBitmap(lookData);
+		LookThumbnails.show(item.getLookList().isEmpty() ? null : item.getLookList().get(0), holder.image);
 
 		if (showDetails) {
 			holder.details.setText(String.format(Locale.getDefault(),

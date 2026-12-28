@@ -24,19 +24,18 @@ package org.catrobat.catroid.common;
 
 import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
-import android.util.Log;
 
-import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.graphics.Pixmap;
 import com.badlogic.gdx.graphics.Texture;
 import com.badlogic.gdx.graphics.g2d.Batch;
 import com.badlogic.gdx.graphics.g2d.TextureRegion;
-import com.badlogic.gdx.utils.GdxRuntimeException;
 import com.thoughtworks.xstream.annotations.XStreamAsAttribute;
 
 import org.catrobat.catroid.content.bricks.Brick;
 import org.catrobat.catroid.io.StorageOperations;
 import org.catrobat.catroid.sensing.CollisionInformation;
+import org.catrobat.catroid.stage.image.LookImage;
+import org.catrobat.catroid.stage.image.LookImages;
 import org.catrobat.catroid.utils.ImageEditing;
 
 import java.io.File;
@@ -44,6 +43,7 @@ import java.io.IOException;
 import java.io.Serializable;
 
 import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 
 public class LookData implements Cloneable, Nameable, Serializable {
@@ -61,13 +61,14 @@ public class LookData implements Cloneable, Nameable, Serializable {
 
 	protected transient File file;
 
-	private transient Bitmap thumbnailBitmap;
+	private transient volatile Bitmap thumbnailBitmap;
 
 	protected transient Integer width;
 	protected transient Integer height;
 
 	protected transient Pixmap pixmap = null;
 	transient TextureRegion textureRegion = null;
+	private transient LookImage image = null;
 
 	private transient CollisionInformation collisionInformation = null;
 
@@ -128,9 +129,34 @@ public class LookData implements Cloneable, Nameable, Serializable {
 			pixmap.dispose();
 			pixmap = null;
 		}
+		if (image != null) {
+			// The texture belongs to the image, which other looks may still use.
+			LookImages.release(image);
+			image = null;
+			textureRegion = null;
+		}
 		if (textureRegion != null) {
 			textureRegion.getTexture().dispose();
 			textureRegion = null;
+		}
+	}
+
+	@Nullable
+	private LookImage getImage() {
+		if (image != null && image.isDisposed()) {
+			image = null;
+			textureRegion = null;
+		}
+		if (image == null) {
+			image = LookImages.acquire(file);
+		}
+		return image;
+	}
+
+	/** Lets an animated picture show what is next. */
+	public void showCurrentFrame() {
+		if (image != null) {
+			image.showCurrentFrame();
 		}
 	}
 
@@ -168,8 +194,10 @@ public class LookData implements Cloneable, Nameable, Serializable {
 	}
 
 	public TextureRegion getTextureRegion() {
+		LookImage sharedImage = pixmap == null && (textureRegion == null || image != null) ? getImage() : null;
 		if (textureRegion == null) {
-			textureRegion = new TextureRegion(new Texture(getPixmap()));
+			textureRegion = new TextureRegion(
+					sharedImage != null ? sharedImage.getTexture() : new Texture(getPixmap()));
 		}
 		return textureRegion;
 	}
@@ -180,19 +208,11 @@ public class LookData implements Cloneable, Nameable, Serializable {
 	}
 
 	public Pixmap getPixmap() {
-		if (pixmap == null) {
-			try {
-				pixmap = new Pixmap(Gdx.files.absolute(file.getAbsolutePath()));
-			} catch (GdxRuntimeException gdxRuntimeException) {
-				Log.e(TAG, Log.getStackTraceString(gdxRuntimeException));
-				if (gdxRuntimeException.getMessage().startsWith("Couldn't load file:")) {
-					pixmap = new Pixmap(1, 1, Pixmap.Format.Alpha);
-				}
-			} catch (NullPointerException nullPointerException) {
-				Log.e(TAG, Log.getStackTraceString(nullPointerException));
-			}
+		if (pixmap != null) {
+			return pixmap;
 		}
-		return pixmap;
+		LookImage sharedImage = getImage();
+		return sharedImage == null ? null : sharedImage.getPixmap();
 	}
 
 	@VisibleForTesting
@@ -200,9 +220,15 @@ public class LookData implements Cloneable, Nameable, Serializable {
 		this.pixmap = pixmap;
 	}
 
+	/** The small picture for lists, or null as long as it was not loaded. */
+	public Bitmap getLoadedThumbnailBitmap() {
+		return thumbnailBitmap;
+	}
+
 	public Bitmap getThumbnailBitmap() {
-		if (thumbnailBitmap == null && file != null) {
-			thumbnailBitmap = ImageEditing.getScaledBitmapFromPath(file.getAbsolutePath(),
+		File thumbnailFile = file;
+		if (thumbnailBitmap == null && thumbnailFile != null) {
+			thumbnailBitmap = ImageEditing.getScaledBitmapFromPath(thumbnailFile.getAbsolutePath(),
 					THUMBNAIL_WIDTH,
 					THUMBNAIL_HEIGHT,
 					ImageEditing.ResizeType.STAY_IN_RECTANGLE_WITH_SAME_ASPECT_RATIO, false);
@@ -226,6 +252,13 @@ public class LookData implements Cloneable, Nameable, Serializable {
 
 	public void clearCollisionInformation() {
 		collisionInformation = null;
+	}
+
+	/** A copy of a look has the same shape, which takes long to find out again. */
+	public void copyCollisionShapeFrom(LookData original) {
+		if (original.collisionInformation != null && original.collisionInformation.collisionPolygons != null) {
+			getCollisionInformation().collisionPolygons = original.collisionInformation.collisionPolygons;
+		}
 	}
 
 	public CollisionInformation getCollisionInformation() {

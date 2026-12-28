@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">लाइब्रेरी</string>
     <string formatted="false" name="add_look_draw_new_image">बनाएँ</string>
     <string formatted="false" name="add_look_choose_image">गैलरी</string>
-    <string formatted="false" name="add_look_media_library">रूप</string>
     <string formatted="false" name="add_look_from_local_project">डिवाइस के प्रोजेक्ट</string>
     <string name="add_look_empty_object">खाली वस्तु</string>
     <string name="add_look_actors_and_object">डिवाइस के पात्र और वस्तुएँ</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">ध्वनि रिकॉर्ड करें</string>
     <string formatted="false" name="add_sound_choose_file">फ़ाइल चुनें</string>
     <string formatted="false" name="add_sound_music">संगीत रचना</string>
-    <string formatted="false" name="add_sound_choose_sound">ध्वनियाँ</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">सुर चुनें</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">पूर्वावलोकन चित्र सहेजा गया</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">प्रोजेक्ट का डाउनलोड/फिर से कन्वर्ज़न रद्द किया गया</string>
-    <string formatted="false" name="notification_download_finished">डाउनलोड हो गया</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">ठीक से काम करने के लिए इस ऐप को माँगी गई अनुमतियाँ चाहिए। उदाहरण के लिए, कैमरा ब्लॉक को डिवाइस के कैमरे तक पहुँच चाहिए, \"जगह\" सूत्र तत्व को डिवाइस के जियोलोकेशन सेंसर तक पहुँच चाहिए, और डिवाइस की मेमोरी से प्रोजेक्ट आयात और उसमें निर्यात करने के लिए ऐप को उसे पढ़ने और उसमें लिखने की अनुमति चाहिए। आप अपने डिवाइस की सेटिंग में जाकर अनुमतियाँ कभी भी बदल सकते हैं।</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">कढ़ाई मौजूद नहीं है।</string>
     <string formatted="false" name="error_plot_file_write">SVG प्लॉट फ़ाइल लिखते समय कुछ गड़बड़ हो गई।</string>
     <string formatted="false" name="error_plot_data_not_found">प्लॉट मौजूद नहीं है।</string>
-    <string formatted="false" name="error_unknown_error">कुछ गड़बड़ हो गई।</string>
     <string formatted="false" name="error_gps_not_available">जियोलोकेशन डेटा उपलब्ध नहीं है।</string>
     <string formatted="false" name="error_set_description">नया विवरण सहेजते समय कुछ गड़बड़ हो गई।</string>
     <string formatted="false" name="error_set_notes_and_credits">नए नोट्स और श्रेय सहेजते समय कुछ गड़बड़ हो गई।</string>

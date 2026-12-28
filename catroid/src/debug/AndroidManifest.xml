@@ -124,10 +124,6 @@
             android:name=".ui.NfcTagsActivity"
             android:screenOrientation="portrait" />-->
 
-<!--        <activity
-            android:name=".ui.WebViewActivity"
-            android:screenOrientation="portrait" />-->
-
 
 <!--        <activity
             android:name=".stage.StageActivity"
@@ -220,8 +216,7 @@
             android:name=".ui.filepicker.FilePickerActivity"
             />-->
 
-<!--        <service android:name=".transfers.MediaDownloadService" />
-        <service android:name=".cast.CastService" android:exported="false"/>-->
+<!--        <service android:name=".cast.CastService" android:exported="false"/>-->
 
         <provider
             android:authorities="${applicationId}.fileProvider"

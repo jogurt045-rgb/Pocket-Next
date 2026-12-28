@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Biblioteca</string>
     <string formatted="false" name="add_look_draw_new_image">Dibujar</string>
     <string formatted="false" name="add_look_choose_image">Galería</string>
-    <string formatted="false" name="add_look_media_library">Apariencias</string>
     <string formatted="false" name="add_look_from_local_project">Proyectos locales</string>
     <string name="add_look_empty_object">Objeto vacío</string>
     <string name="add_look_actors_and_object">Actores y objetos locales</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Grabar sonido</string>
     <string formatted="false" name="add_sound_choose_file">Seleccionar archivo</string>
     <string formatted="false" name="add_sound_music">Compositor musical</string>
-    <string formatted="false" name="add_sound_choose_sound">Sonidos</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Selector de notas</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Imagen de vista previa guardada</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Se canceló la descarga o reconversión del proyecto</string>
-    <string formatted="false" name="notification_download_finished">Descarga completada</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Esta aplicación necesita los permisos solicitados para funcionar correctamente. Por ejemplo, el bloque de cámara necesita acceso a la cámara del dispositivo, el elemento de fórmula \"ubicación\" necesita acceso al sensor de geolocalización del dispositivo y, para importar y exportar proyectos desde y hacia la memoria local, la aplicación necesita acceso de lectura y escritura a ella. Siempre puedes cambiar los permisos en la configuración de tu dispositivo.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Falta el bordado.</string>
     <string formatted="false" name="error_plot_file_write">Algo salió mal al escribir el archivo de trazado SVG.</string>
     <string formatted="false" name="error_plot_data_not_found">Falta el trazado.</string>
-    <string formatted="false" name="error_unknown_error">Algo salió mal.</string>
     <string formatted="false" name="error_gps_not_available">Los datos de geolocalización no están disponibles.</string>
     <string formatted="false" name="error_set_description">Algo salió mal al guardar la nueva descripción.</string>
     <string formatted="false" name="error_set_notes_and_credits">Algo salió mal al guardar las nuevas notas y créditos.</string>

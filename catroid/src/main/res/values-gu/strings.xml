@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">લાઇબ્રેરી</string>
     <string formatted="false" name="add_look_draw_new_image">દોરો</string>
     <string formatted="false" name="add_look_choose_image">ગૅલેરી</string>
-    <string formatted="false" name="add_look_media_library">દેખાવ</string>
     <string formatted="false" name="add_look_from_local_project">ડિવાઇસ પરના પ્રોજેક્ટ</string>
     <string name="add_look_empty_object">ખાલી વસ્તુ</string>
     <string name="add_look_actors_and_object">ડિવાઇસ પરનાં પાત્રો અને વસ્તુઓ</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">અવાજ રેકોર્ડ કરો</string>
     <string formatted="false" name="add_sound_choose_file">ફાઇલ પસંદ કરો</string>
     <string formatted="false" name="add_sound_music">સંગીત રચના</string>
-    <string formatted="false" name="add_sound_choose_sound">અવાજો</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">સ્વર પસંદ કરો</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">પૂર્વાવલોકન છબી સાચવી</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">પ્રોજેક્ટનું ડાઉનલોડ/ફરી કન્વર્ઝન રદ થયું</string>
-    <string formatted="false" name="notification_download_finished">સફળતાપૂર્વક ડાઉનલોડ થયું</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">આ ઍપને બરાબર કામ કરવા માટે માંગેલી પરવાનગીઓની જરૂર છે. ઉદાહરણ તરીકે, કૅમેરા બ્લોકને ડિવાઇસના કૅમેરાના ઍક્સેસની જરૂર છે, \"સ્થાન\" સૂત્ર ઘટકને ડિવાઇસના ભૌગોલિક સ્થાન સેન્સરના ઍક્સેસની જરૂર છે, અને ડિવાઇસની મેમરીમાંથી અને તેમાં પ્રોજેક્ટ આયાત અને નિકાસ કરવા માટે, ઍપને તેને વાંચવા અને તેમાં લખવાના ઍક્સેસની જરૂર છે. તમે તમારા ડિવાઇસની સેટિંગ્સમાં ક્યારેય પણ પરવાનગીઓ બદલી શકો છો.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">ભરતકામ ખૂટે છે.</string>
     <string formatted="false" name="error_plot_file_write">SVG પ્લૉટ ફાઇલ લખતી વખતે કંઈક ખોટું થયું.</string>
     <string formatted="false" name="error_plot_data_not_found">પ્લૉટ ખૂટે છે.</string>
-    <string formatted="false" name="error_unknown_error">કંઈક ખોટું થયું.</string>
     <string formatted="false" name="error_gps_not_available">ભૌગોલિક સ્થાનનો ડેટા ઉપલબ્ધ નથી.</string>
     <string formatted="false" name="error_set_description">નવું વર્ણન સાચવતી વખતે કંઈક ખોટું થયું.</string>
     <string formatted="false" name="error_set_notes_and_credits">નવી નોંધો અને શ્રેય સાચવતી વખતે કંઈક ખોટું થયું.</string>

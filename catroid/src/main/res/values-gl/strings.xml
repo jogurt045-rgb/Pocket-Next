@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Biblioteca</string>
     <string formatted="false" name="add_look_draw_new_image">Debuxar</string>
     <string formatted="false" name="add_look_choose_image">Galería</string>
-    <string formatted="false" name="add_look_media_library">Aparencias</string>
     <string formatted="false" name="add_look_from_local_project">Proxectos locais</string>
     <string name="add_look_empty_object">Obxecto baleiro</string>
     <string name="add_look_actors_and_object">Personaxes e obxectos locais</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Gravar son</string>
     <string formatted="false" name="add_sound_choose_file">Seleccionar ficheiro</string>
     <string formatted="false" name="add_sound_music">Compositor musical</string>
-    <string formatted="false" name="add_sound_choose_sound">Sons</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Selector de notas</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Gardouse a imaxe de vista previa</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Cancelouse a descarga/reconversión do proxecto</string>
-    <string formatted="false" name="notification_download_finished">Descarga completada</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Esta aplicación necesita os permisos solicitados para funcionar correctamente. Por exemplo, o bloque Cámara necesita acceder á cámara do dispositivo, o elemento de fórmula \"localización\" necesita acceder ao sensor de xeolocalización do dispositivo e, para importar e exportar proxectos desde e cara á memoria local, a aplicación necesita permiso de lectura e escritura nela. Sempre podes cambiar os permisos na configuración do teu dispositivo.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Falta o bordado.</string>
     <string formatted="false" name="error_plot_file_write">Algo foi mal ao escribir o ficheiro SVG do plóter.</string>
     <string formatted="false" name="error_plot_data_not_found">Falta o debuxo do plóter.</string>
-    <string formatted="false" name="error_unknown_error">Algo foi mal.</string>
     <string formatted="false" name="error_gps_not_available">Os datos de xeolocalización non están dispoñibles.</string>
     <string formatted="false" name="error_set_description">Algo foi mal ao gardar a nova descrición.</string>
     <string formatted="false" name="error_set_notes_and_credits">Algo foi mal ao gardar as novas notas e créditos.</string>

@@ -23,7 +23,6 @@
 
 package org.catrobat.catroid.ui.recyclerview.controller;
 
-import android.graphics.PointF;
 import android.util.Log;
 
 import org.catrobat.catroid.ProjectManager;
@@ -113,7 +112,9 @@ public class SpriteController {
 		sprite.setActionFactory(spriteToCopy.getActionFactory());
 
 		for (LookData look : spriteToCopy.getLookList()) {
-			sprite.getLookList().add(new LookData(look.getName(), look.getFile()));
+			LookData lookCopy = new LookData(look.getName(), look.getFile());
+			lookCopy.copyCollisionShapeFrom(look);
+			sprite.getLookList().add(lookCopy);
 		}
 
 		sprite.getSoundList().addAll(spriteToCopy.getSoundList());

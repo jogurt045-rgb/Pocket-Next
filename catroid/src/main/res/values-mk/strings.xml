@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Библиотека</string>
     <string formatted="false" name="add_look_draw_new_image">Цртај</string>
     <string formatted="false" name="add_look_choose_image">Галерија</string>
-    <string formatted="false" name="add_look_media_library">Изгледи</string>
     <string formatted="false" name="add_look_from_local_project">Локални проекти</string>
     <string name="add_look_empty_object">Празен објект</string>
     <string name="add_look_actors_and_object">Локални ликови и објекти</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Сними звук</string>
     <string formatted="false" name="add_sound_choose_file">Избери датотека</string>
     <string formatted="false" name="add_sound_music">Композитор на музика</string>
-    <string formatted="false" name="add_sound_choose_sound">Звуци</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Избор на нота</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Сликата за преглед е зачувана</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Преземањето/повторното конвертирање на проектот е откажано</string>
-    <string formatted="false" name="notification_download_finished">Успешно преземање</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">На апликацијата ѝ се потребни побараните дозволи за да работи правилно. На пример, блокот „Камера“ има потреба од пристап до камерата на уредот, елементот на формулата „локација“ има потреба од пристап до сензорот за геолокација, а за увезување и извезување проекти од и во локалната меморија, апликацијата има потреба од пристап за читање и запишување во неа. Дозволите секогаш можеш да ги промениш во поставките на уредот.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Везот недостасува.</string>
     <string formatted="false" name="error_plot_file_write">Нешто тргна наопаку при запишувањето на SVG-датотеката со цртежот.</string>
     <string formatted="false" name="error_plot_data_not_found">Цртежот недостасува.</string>
-    <string formatted="false" name="error_unknown_error">Нешто тргна наопаку.</string>
     <string formatted="false" name="error_gps_not_available">Податоците за геолокација не се достапни.</string>
     <string formatted="false" name="error_set_description">Нешто тргна наопаку при зачувувањето на новиот опис.</string>
     <string formatted="false" name="error_set_notes_and_credits">Нешто тргна наопаку при зачувувањето на новите белешки и заслуги.</string>

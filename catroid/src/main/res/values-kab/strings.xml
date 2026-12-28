@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Tamkarḍit</string>
     <string formatted="false" name="add_look_draw_new_image">Suneɣ</string>
     <string formatted="false" name="add_look_choose_image">Tamidelt</string>
-    <string formatted="false" name="add_look_media_library">Tilɣiwin</string>
     <string formatted="false" name="add_look_from_local_project">Isenfaren idiganen</string>
     <string name="add_look_empty_object">Taɣawsa tilemt</string>
     <string name="add_look_actors_and_object">Iwudam d tɣawsiwin idiganen</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Sekles imesli</string>
     <string formatted="false" name="add_sound_choose_file">Fren afaylu</string>
     <string formatted="false" name="add_sound_music">Amsuddes n uẓawan</string>
-    <string formatted="false" name="add_sound_choose_sound">Imeslan</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Amefran n tzenẓunin</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Tugna n teskant tettwasekles</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Asader/aselket tikkelt-nniḍen n usenfar yettwasefsex</string>
-    <string formatted="false" name="notification_download_finished">Asader yedda akken iwata</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Asnas-a yesra tisirag yettwasutren i wakken ad iteddu akken iwata. Amedya, ablug Takamiṛat yesra anekcum ɣer tkamiṛat n yibenk, aferdis n tenfalit \"adig\" yesra anekcum ɣer umaṭṭaf n wadig asiɣzan n yibenk, yerna i ukter d usifeḍ n yisenfaren seg tkatut tadigant d ɣur-s, asnas yesra anekcum n tɣuri d tira ɣur-s. Tzemreḍ yal tikkelt ad tbeddleḍ tisirag deg yiɣewwaṛen n yibenk-ik·im.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Ṭṭerz ulac-it.</string>
     <string formatted="false" name="error_plot_file_write">Yella wayen ur neddi ara deg tira n ufaylu n usuneɣ svg.</string>
     <string formatted="false" name="error_plot_data_not_found">Asuneɣ ulac-it.</string>
-    <string formatted="false" name="error_unknown_error">Yella wayen ur neddi ara.</string>
     <string formatted="false" name="error_gps_not_available">Isefka n wadig asiɣzan ulac-iten.</string>
     <string formatted="false" name="error_set_description">Yella wayen ur neddi ara deg usekles n uglam amaynut.</string>
     <string formatted="false" name="error_set_notes_and_credits">Yella wayen ur neddi ara deg usekles n tezmilin d yimttekkiyen imaynuten.</string>

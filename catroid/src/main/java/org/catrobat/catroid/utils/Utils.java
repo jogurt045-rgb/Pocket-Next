@@ -51,7 +51,6 @@ import org.catrobat.catroid.content.XmlHeader;
 import org.catrobat.catroid.formulaeditor.SensorHandler;
 import org.catrobat.catroid.io.StorageOperations;
 import org.catrobat.catroid.io.XstreamSerializer;
-import org.catrobat.catroid.web.WebConnectionException;
 import org.json.JSONException;
 import org.json.JSONObject;
 
@@ -117,10 +116,6 @@ public final class Utils {
 			ToastUtil.showError(context, R.string.error_internet_connection);
 		}
 		return networkAvailable;
-	}
-
-	public static boolean checkForNetworkError(WebConnectionException exception) {
-		return exception != null && exception.getStatusCode() == WebConnectionException.ERROR_NETWORK;
 	}
 
 	public static String generateRemixUrlsStringForMergedProgram(XmlHeader headerOfFirstProgram, XmlHeader headerOfSecondProgram) {

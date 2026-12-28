@@ -118,7 +118,6 @@ public final class Constants {
 	public static final File POCKET_PAINT_CACHE_DIRECTORY = new File(CACHE_DIRECTORY, "pocketPaint");
 	public static final File CAMERA_CACHE_DIRECTORY = new File(CACHE_DIRECTORY, "camera");
 	public static final File SOUND_RECORDER_CACHE_DIRECTORY = new File(CACHE_DIRECTORY, "soundRecorder");
-	public static final File MEDIA_LIBRARY_CACHE_DIRECTORY = new File(CACHE_DIRECTORY, "mediaLibrary");
 
 	public static final String TMP_IMAGE_FILE_NAME = "image";
 
@@ -258,9 +257,6 @@ public final class Constants {
 	public static final int TEXT_FROM_CAMERA_SENSOR_HASHCODE = 1613638780;
 
 	//Services + Notifications
-	public static final int UPDATE_DOWNLOAD_PROGRESS = 101;
-	public static final int UPDATE_DOWNLOAD_ERROR = 105;
-	public static final int UPDATE_DOWNLOAD_SUCCESS = 106;
 	public static final int MAX_PERCENT = 100;
 
 	//Up-/Download Status Codes

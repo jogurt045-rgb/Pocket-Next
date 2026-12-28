@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Liburutegia</string>
     <string formatted="false" name="add_look_draw_new_image">Marraztu</string>
     <string formatted="false" name="add_look_choose_image">Galeria</string>
-    <string formatted="false" name="add_look_media_library">Itxurak</string>
     <string formatted="false" name="add_look_from_local_project">Gailuko proiektuak</string>
     <string name="add_look_empty_object">Objektu hutsa</string>
     <string name="add_look_actors_and_object">Gailuko aktoreak eta objektuak</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Grabatu soinua</string>
     <string formatted="false" name="add_sound_choose_file">Hautatu fitxategia</string>
     <string formatted="false" name="add_sound_music">Musika-konposatzailea</string>
-    <string formatted="false" name="add_sound_choose_sound">Soinuak</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Nota-hautatzailea</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Aurrebistako irudia gorde da</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Proiektuaren deskarga/bihurketa bertan behera utzi da</string>
-    <string formatted="false" name="notification_download_finished">Deskarga behar bezala amaitu da</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Aplikazio honek eskatutako baimenak behar ditu behar bezala funtzionatzeko. Adibidez, Kamera blokeak gailuaren kamera erabili behar du, \"kokapena\" formula-elementuak gailuaren geokokapen-sentsorea erabili behar du, eta proiektuak barneko memoriatik inportatzeko eta hara esportatzeko, aplikazioak memoria hori irakurtzeko eta idazteko baimena behar du. Baimenak edonoiz alda ditzakezu gailuaren ezarpenetan.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Brodatua falta da.</string>
     <string formatted="false" name="error_plot_file_write">Zerbait gaizki joan da trazatuaren SVG fitxategia idaztean.</string>
     <string formatted="false" name="error_plot_data_not_found">Trazatua falta da.</string>
-    <string formatted="false" name="error_unknown_error">Zerbait gaizki joan da.</string>
     <string formatted="false" name="error_gps_not_available">Geokokapen-datuak ez daude erabilgarri.</string>
     <string formatted="false" name="error_set_description">Zerbait gaizki joan da deskribapen berria gordetzean.</string>
     <string formatted="false" name="error_set_notes_and_credits">Zerbait gaizki joan da ohar eta kreditu berriak gordetzean.</string>

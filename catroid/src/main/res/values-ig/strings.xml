@@ -484,7 +484,6 @@
     <string formatted="false" name="add_look_object_library">Ọbá akwụkwọ</string>
     <string formatted="false" name="add_look_draw_new_image">See ihe</string>
     <string formatted="false" name="add_look_choose_image">Ebe foto</string>
-    <string formatted="false" name="add_look_media_library">Ọdịdị</string>
     <string formatted="false" name="add_look_from_local_project">Ọrụ dị na ngwaọrụ</string>
     <string name="add_look_empty_object">Agwa tọgbọrọ chakoo</string>
     <string name="add_look_actors_and_object">Agwa dị na ngwaọrụ</string>
@@ -494,7 +493,6 @@
     <string formatted="false" name="add_sound_from_recorder">Dekọọ ụda</string>
     <string formatted="false" name="add_sound_choose_file">Họrọ faịlụ</string>
     <string formatted="false" name="add_sound_music">Ide egwu</string>
-    <string formatted="false" name="add_sound_choose_sound">Ụda</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Nhọrọ ndetu egwu</string>
     <!--  -->
@@ -1068,7 +1066,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Echekwala onyonyo nlele</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Akagbuola ibudata/ịtụgharịgharị ọrụ</string>
-    <string formatted="false" name="notification_download_finished">Nbudata gara nke ọma</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Ngwa a chọrọ ikike ndị a rịọrọ ka o wee rụọ ọrụ nke ọma. Dịka ọmụmaatụ, blọk Kamera chọrọ ohere iji kamera ngwaọrụ ahụ, ihe fọmụla \"ọnọdụ ebe\" chọrọ ohere iji sensọ ọnọdụ ebe nke ngwaọrụ ahụ, ma iji bubata ọrụ site na ebe nchekwa ngwaọrụ na ibupụ ha n\'ime ya, ngwa a chọrọ ohere ịgụ na ide n\'ime ya. Ị nwere ike ịgbanwe ikike mgbe ọ bụla site na ntọala ngwaọrụ gị.</string>
@@ -1088,7 +1085,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Data ịkpa akwa adịghị.</string>
     <string formatted="false" name="error_plot_file_write">Ihe adịghị mma mere mgbe a na-ede faịlụ plot svg.</string>
     <string formatted="false" name="error_plot_data_not_found">Plot adịghị.</string>
-    <string formatted="false" name="error_unknown_error">Ihe adịghị mma mere.</string>
     <string formatted="false" name="error_gps_not_available">Data ọnọdụ ebe adịghị.</string>
     <string formatted="false" name="error_set_description">Ihe adịghị mma mere mgbe a na-echekwa nkọwa ọhụrụ.</string>
     <string formatted="false" name="error_set_notes_and_credits">Ihe adịghị mma mere mgbe a na-echekwa ndetu na ekele ọhụrụ.</string>

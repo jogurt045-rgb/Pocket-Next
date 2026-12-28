@@ -795,28 +795,7 @@
         <item name="android:background">@drawable/brick_categories_darkblue</item>
     </style>
 
-     <style name="WebViewLoadingCircle" parent="android:Theme.Holo.Dialog">
-        <item name="android:alertDialogStyle">@style/WebViewLoadingCircleStyle</item>
-        <item name="android:windowBackground">@color/transparent</item>
-        <item name="android:textColorPrimary">@color/transparent</item>
-        <item name="android:backgroundDimEnabled">true</item>
-        <item name="android:textColor">@color/transparent</item>
-        <item name="android:textStyle">normal</item>
-        <item name="android:textSize">12sp</item>
-    </style>
 
-    <style name="WebViewLoadingCircleStyle">
-        <item name="android:bottomBright">@color/transparent</item>
-        <item name="android:bottomDark">@color/transparent</item>
-        <item name="android:bottomMedium">@color/transparent</item>
-        <item name="android:centerBright">@color/transparent</item>
-        <item name="android:centerDark">@color/transparent</item>
-        <item name="android:centerMedium">@color/transparent</item>
-        <item name="android:fullBright">@color/transparent</item>
-        <item name="android:fullDark">@color/transparent</item>
-        <item name="android:topBright">@color/transparent</item>
-        <item name="android:topDark">@color/transparent</item>
-    </style>
 
     <style name="TitleTextStyle">
         <item name="android:textAppearance">@style/TextAppearance.Material3.HeadlineSmall.Emphasized</item>
@@ -905,6 +884,10 @@
     <!-- Projects run full screen, but open like the other screens -->
     <style name="StageTheme" parent="@android:style/Theme.Light.NoTitleBar.Fullscreen">
         <item name="android:windowAnimationStyle">@style/Animation.Catroid.Screen</item>
+    </style>
+
+    <style name="GameTheme" parent="StageTheme">
+        <item name="android:windowBackground">@color/game_background</item>
     </style>
 
     <style name="ThemeOverlay.Catroid.AlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">

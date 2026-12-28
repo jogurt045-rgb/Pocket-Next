@@ -25,6 +25,8 @@ package org.catrobat.catroid.formulaeditor;
 import org.catrobat.catroid.utils.EnumUtils;
 
 import java.util.EnumSet;
+import java.util.HashMap;
+import java.util.Map;
 
 public enum Functions {
 
@@ -57,7 +59,15 @@ public enum Functions {
 		return BOOLEAN.contains(function);
 	}
 
+	private static final Map<String, Functions> BY_NAME = new HashMap<>();
+
+	static {
+		for (Functions value : values()) {
+			BY_NAME.put(value.name(), value);
+		}
+	}
+
 	public static Functions getFunctionByValue(String value) {
-		return EnumUtils.getEnum(Functions.class, value);
+		return BY_NAME.get(value);
 	}
 }

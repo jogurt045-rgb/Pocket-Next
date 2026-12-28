@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Bibliotek</string>
     <string formatted="false" name="add_look_draw_new_image">Tegn</string>
     <string formatted="false" name="add_look_choose_image">Galleri</string>
-    <string formatted="false" name="add_look_media_library">Kostumer</string>
     <string formatted="false" name="add_look_from_local_project">Lokale projekter</string>
     <string name="add_look_empty_object">Tomt objekt</string>
     <string name="add_look_actors_and_object">Lokale figurer og objekter</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Optag lyd</string>
     <string formatted="false" name="add_sound_choose_file">Vælg fil</string>
     <string formatted="false" name="add_sound_music">Musikkomponist</string>
-    <string formatted="false" name="add_sound_choose_sound">Lyde</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Vælg node</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Eksempelbillede gemt</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Download/genkonvertering af projekt annulleret</string>
-    <string formatted="false" name="notification_download_finished">Download fuldført</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Denne app skal have de anmodede tilladelser for at virke korrekt. Fx skal klodsen Kamera have adgang til enhedens kamera, formelelementet \"position\" skal have adgang til enhedens positionssensor, og for at importere og eksportere projekter fra og til det lokale lager skal appen have læse- og skriveadgang til det. Du kan altid ændre tilladelserne i enhedens indstillinger.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Broderiet mangler.</string>
     <string formatted="false" name="error_plot_file_write">Der opstod en fejl under skrivning af SVG-plotfilen.</string>
     <string formatted="false" name="error_plot_data_not_found">Plottet mangler.</string>
-    <string formatted="false" name="error_unknown_error">Der opstod en fejl.</string>
     <string formatted="false" name="error_gps_not_available">Positionsdata er ikke tilgængelige.</string>
     <string formatted="false" name="error_set_description">Der opstod en fejl under lagring af den nye beskrivelse.</string>
     <string formatted="false" name="error_set_notes_and_credits">Der opstod en fejl under lagring af de nye noter og anerkendelser.</string>

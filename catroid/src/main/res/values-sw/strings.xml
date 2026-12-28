@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Maktaba</string>
     <string formatted="false" name="add_look_draw_new_image">Chora</string>
     <string formatted="false" name="add_look_choose_image">Matunzio</string>
-    <string formatted="false" name="add_look_media_library">Mionekano</string>
     <string formatted="false" name="add_look_from_local_project">Miradi ya kifaa</string>
     <string name="add_look_empty_object">Kitu kitupu</string>
     <string name="add_look_actors_and_object">Wahusika na vitu vya kifaa</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Rekodi sauti</string>
     <string formatted="false" name="add_sound_choose_file">Chagua faili</string>
     <string formatted="false" name="add_sound_music">Mtunzi wa muziki</string>
-    <string formatted="false" name="add_sound_choose_sound">Sauti</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Kichagua noti</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Picha ya onyesho la awali imehifadhiwa</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Upakuaji/ugeuzaji upya wa mradi umeghairiwa</string>
-    <string formatted="false" name="notification_download_finished">Upakuaji umefaulu</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Programu hii inahitaji ruhusa zilizoombwa ili ifanye kazi ipasavyo. Kwa mfano, kipande cha Kamera kinahitaji ufikiaji wa kamera ya kifaa, kipengele cha fomula \"mahali\" kinahitaji ufikiaji wa kihisi cha mahali cha kifaa, na ili kuleta na kuhamisha miradi kutoka na kwenda kwenye kumbukumbu ya kifaa, programu inahitaji ruhusa ya kuisoma na kuiandikia. Unaweza kubadilisha ruhusa wakati wowote katika mipangilio ya kifaa chako.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Udarizi haupo.</string>
     <string formatted="false" name="error_plot_file_write">Kuna kitu kimeharibika wakati wa kuandika faili ya mchoro ya SVG.</string>
     <string formatted="false" name="error_plot_data_not_found">Mchoro haupo.</string>
-    <string formatted="false" name="error_unknown_error">Kuna kitu kimeharibika.</string>
     <string formatted="false" name="error_gps_not_available">Data ya mahali haipatikani.</string>
     <string formatted="false" name="error_set_description">Kuna kitu kimeharibika wakati wa kuhifadhi maelezo mapya.</string>
     <string formatted="false" name="error_set_notes_and_credits">Kuna kitu kimeharibika wakati wa kuhifadhi madokezo na shukrani mpya.</string>

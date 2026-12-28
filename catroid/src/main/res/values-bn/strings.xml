@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">লাইব্রেরি</string>
     <string formatted="false" name="add_look_draw_new_image">আঁকুন</string>
     <string formatted="false" name="add_look_choose_image">গ্যালারি</string>
-    <string formatted="false" name="add_look_media_library">রূপ</string>
     <string formatted="false" name="add_look_from_local_project">ডিভাইসের প্রজেক্ট</string>
     <string name="add_look_empty_object">খালি বস্তু</string>
     <string name="add_look_actors_and_object">এই প্রজেক্টের চরিত্র ও বস্তু</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">শব্দ রেকর্ড করুন</string>
     <string formatted="false" name="add_sound_choose_file">ফাইল নির্বাচন করুন</string>
     <string formatted="false" name="add_sound_music">সুর রচনা</string>
-    <string formatted="false" name="add_sound_choose_sound">শব্দ</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">স্বরলিপি নির্বাচন</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">প্রিভিউ ছবি সংরক্ষণ করা হয়েছে</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">প্রজেক্ট ডাউনলোড/পুনরায় কনভার্ট বাতিল করা হয়েছে</string>
-    <string formatted="false" name="notification_download_finished">ডাউনলোড সফল হয়েছে</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">ঠিকভাবে কাজ করার জন্য এই অ্যাপের অনুরোধ করা অনুমতিগুলো দরকার। যেমন, ক্যামেরা ব্লকের জন্য ডিভাইসের ক্যামেরায় অ্যাক্সেস লাগে, \"অবস্থান\" সূত্র-উপাদানের জন্য ডিভাইসের ভৌগোলিক অবস্থান সেন্সরে অ্যাক্সেস লাগে, আর লোকাল মেমোরি থেকে প্রজেক্ট ইমপোর্ট ও সেখানে এক্সপোর্ট করার জন্য অ্যাপের সেখানে পড়া ও লেখার অ্যাক্সেস লাগে। আপনি যেকোনো সময় ডিভাইসের সেটিংসে গিয়ে অনুমতিগুলো বদলাতে পারেন।</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">এমব্রয়ডারি পাওয়া যায়নি।</string>
     <string formatted="false" name="error_plot_file_write">SVG প্লট ফাইলটি লেখার সময় কিছু একটা ভুল হয়েছে।</string>
     <string formatted="false" name="error_plot_data_not_found">প্লট পাওয়া যায়নি।</string>
-    <string formatted="false" name="error_unknown_error">কিছু একটা ভুল হয়েছে।</string>
     <string formatted="false" name="error_gps_not_available">ভৌগোলিক অবস্থানের ডেটা উপলব্ধ নয়।</string>
     <string formatted="false" name="error_set_description">নতুন বর্ণনা সংরক্ষণ করার সময় কিছু একটা ভুল হয়েছে।</string>
     <string formatted="false" name="error_set_notes_and_credits">নতুন নোট ও কৃতজ্ঞতা সংরক্ষণ করার সময় কিছু একটা ভুল হয়েছে।</string>

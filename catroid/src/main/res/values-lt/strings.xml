@@ -586,7 +586,6 @@
     <string formatted="false" name="add_look_object_library">Biblioteka</string>
     <string formatted="false" name="add_look_draw_new_image">Piešti</string>
     <string formatted="false" name="add_look_choose_image">Galerija</string>
-    <string formatted="false" name="add_look_media_library">Išvaizdos</string>
     <string formatted="false" name="add_look_from_local_project">Projektai įrenginyje</string>
     <string name="add_look_empty_object">Tuščias objektas</string>
     <string name="add_look_actors_and_object">Veikėjai ir objektai įrenginyje</string>
@@ -596,7 +595,6 @@
     <string formatted="false" name="add_sound_from_recorder">Įrašyti garsą</string>
     <string formatted="false" name="add_sound_choose_file">Pasirinkti failą</string>
     <string formatted="false" name="add_sound_music">Muzikos kūrimas</string>
-    <string formatted="false" name="add_sound_choose_sound">Garsai</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Natos pasirinkimas</string>
     <!--  -->
@@ -1191,7 +1189,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Peržiūros vaizdas išsaugotas</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Projekto atsisiuntimas / pakartotinis konvertavimas atšauktas</string>
-    <string formatted="false" name="notification_download_finished">Sėkmingai atsisiųsta</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Kad programėlė veiktų tinkamai, jai reikia prašomų leidimų. Pavyzdžiui, kameros blokui reikia prieigos prie įrenginio kameros, formulės elementui „vieta“ reikia prieigos prie įrenginio geografinės vietos jutiklio, o norint importuoti ir eksportuoti projektus iš vietinės atminties ir į ją, programėlei reikia teisės ją skaityti ir į ją rašyti. Leidimus visada gali pakeisti įrenginio nustatymuose.</string>
@@ -1211,7 +1208,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Trūksta siuvinėjimo.</string>
     <string formatted="false" name="error_plot_file_write">Įrašant SVG brėžinio failą kažkas nepavyko.</string>
     <string formatted="false" name="error_plot_data_not_found">Trūksta brėžinio.</string>
-    <string formatted="false" name="error_unknown_error">Kažkas nepavyko.</string>
     <string formatted="false" name="error_gps_not_available">Geografinės vietos duomenys nepasiekiami.</string>
     <string formatted="false" name="error_set_description">Išsaugant naują aprašymą kažkas nepavyko.</string>
     <string formatted="false" name="error_set_notes_and_credits">Išsaugant naujas pastabas ir padėkas kažkas nepavyko.</string>

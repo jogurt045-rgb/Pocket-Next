@@ -484,7 +484,6 @@
     <string formatted="false" name="add_look_object_library">Thư viện</string>
     <string formatted="false" name="add_look_draw_new_image">Vẽ</string>
     <string formatted="false" name="add_look_choose_image">Thư viện ảnh</string>
-    <string formatted="false" name="add_look_media_library">Diện mạo</string>
     <string formatted="false" name="add_look_from_local_project">Dự án trên thiết bị</string>
     <string name="add_look_empty_object">Đối tượng trống</string>
     <string name="add_look_actors_and_object">Nhân vật và đối tượng trên thiết bị</string>
@@ -494,7 +493,6 @@
     <string formatted="false" name="add_sound_from_recorder">Ghi âm</string>
     <string formatted="false" name="add_sound_choose_file">Chọn tệp</string>
     <string formatted="false" name="add_sound_music">Sáng tác nhạc</string>
-    <string formatted="false" name="add_sound_choose_sound">Âm thanh</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Chọn nốt nhạc</string>
     <!--  -->
@@ -1068,7 +1066,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Đã lưu ảnh xem trước</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Đã hủy tải xuống/chuyển đổi lại dự án</string>
-    <string formatted="false" name="notification_download_finished">Tải xuống thành công</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Ứng dụng cần các quyền được yêu cầu để hoạt động đúng. Ví dụ: khối lệnh Máy ảnh cần truy cập máy ảnh của thiết bị, phần tử công thức \"vị trí\" cần truy cập cảm biến định vị của thiết bị, và để nhập và xuất dự án từ và vào bộ nhớ trong, ứng dụng cần quyền đọc và ghi bộ nhớ đó. Bạn luôn có thể thay đổi quyền trong phần cài đặt của thiết bị.</string>
@@ -1088,7 +1085,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Thiếu dữ liệu thêu.</string>
     <string formatted="false" name="error_plot_file_write">Đã xảy ra lỗi khi ghi tệp bản vẽ svg.</string>
     <string formatted="false" name="error_plot_data_not_found">Thiếu bản vẽ.</string>
-    <string formatted="false" name="error_unknown_error">Đã xảy ra lỗi.</string>
     <string formatted="false" name="error_gps_not_available">Dữ liệu định vị không khả dụng.</string>
     <string formatted="false" name="error_set_description">Đã xảy ra lỗi khi lưu mô tả mới.</string>
     <string formatted="false" name="error_set_notes_and_credits">Đã xảy ra lỗi khi lưu ghi chú và ghi công mới.</string>

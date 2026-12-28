@@ -43,8 +43,6 @@ import org.catrobat.catroid.ui.recyclerview.viewmodel.MainFragmentViewModel
 import org.catrobat.catroid.utils.DefaultDispatcherProvider
 import org.catrobat.catroid.utils.DispatcherProvider
 import org.catrobat.catroid.utils.MobileServiceAvailability
-import org.catrobat.catroid.web.CatrobatWebClient
-import org.catrobat.catroid.web.DownloadClient
 import org.koin.android.ext.koin.androidContext
 import org.koin.android.ext.koin.androidLogger
 import org.koin.androidx.viewmodel.dsl.viewModel
@@ -54,9 +52,6 @@ import org.koin.core.module.Module
 import org.koin.dsl.module
 
 val componentsModules = module(createdAtStart = true, override = false) {
-    // Download client for the media library
-    single { DownloadClient(CatrobatWebClient.client) }
-
     single { ProjectManager(androidContext()) }
     single<DispatcherProvider> { DefaultDispatcherProvider() }
     factory { HuaweiApiAvailability.getInstance() }

@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Kirjasto</string>
     <string formatted="false" name="add_look_draw_new_image">Piirrä</string>
     <string formatted="false" name="add_look_choose_image">Galleria</string>
-    <string formatted="false" name="add_look_media_library">Asusteet</string>
     <string formatted="false" name="add_look_from_local_project">Laitteen projektit</string>
     <string name="add_look_empty_object">Tyhjä objekti</string>
     <string name="add_look_actors_and_object">Laitteen hahmot ja objektit</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Nauhoita ääni</string>
     <string formatted="false" name="add_sound_choose_file">Valitse tiedosto</string>
     <string formatted="false" name="add_sound_music">Sävellystyökalu</string>
-    <string formatted="false" name="add_sound_choose_sound">Äänet</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Nuotin valinta</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Esikatselukuva tallennettu</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Projektin lataus/uudelleenmuunnos peruutettiin</string>
-    <string formatted="false" name="notification_download_finished">Lataus onnistui</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Sovellus tarvitsee pyydetyt käyttöoikeudet toimiakseen oikein. Esimerkiksi kamerapalikka tarvitsee pääsyn laitteen kameraan, kaavan \"sijainti\"-elementti tarvitsee pääsyn laitteen sijaintianturiin, ja projektien tuomiseen ja viemiseen laitteen muistista ja muistiin sovellus tarvitsee luku- ja kirjoitusoikeuden. Voit aina muuttaa käyttöoikeuksia laitteesi asetuksista.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Brodeeraus puuttuu.</string>
     <string formatted="false" name="error_plot_file_write">SVG-piirrostiedoston kirjoittamisessa tapahtui virhe.</string>
     <string formatted="false" name="error_plot_data_not_found">Piirros puuttuu.</string>
-    <string formatted="false" name="error_unknown_error">Tapahtui virhe.</string>
     <string formatted="false" name="error_gps_not_available">Sijaintitietoja ei ole saatavilla.</string>
     <string formatted="false" name="error_set_description">Uuden kuvauksen tallentamisessa tapahtui virhe.</string>
     <string formatted="false" name="error_set_notes_and_credits">Uusien muistiinpanojen ja tekijätietojen tallentamisessa tapahtui virhe.</string>

@@ -484,7 +484,6 @@
     <string formatted="false" name="add_look_object_library">라이브러리</string>
     <string formatted="false" name="add_look_draw_new_image">그리기</string>
     <string formatted="false" name="add_look_choose_image">갤러리</string>
-    <string formatted="false" name="add_look_media_library">모양</string>
     <string formatted="false" name="add_look_from_local_project">로컬 프로젝트</string>
     <string name="add_look_empty_object">빈 오브젝트</string>
     <string name="add_look_actors_and_object">로컬 오브젝트</string>
@@ -494,7 +493,6 @@
     <string formatted="false" name="add_sound_from_recorder">소리 녹음</string>
     <string formatted="false" name="add_sound_choose_file">파일 선택</string>
     <string formatted="false" name="add_sound_music">작곡하기</string>
-    <string formatted="false" name="add_sound_choose_sound">소리</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">음표 선택</string>
     <!--  -->
@@ -1068,7 +1066,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">미리 보기 이미지를 저장했습니다</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">프로젝트 다운로드/다시 변환을 취소했습니다</string>
-    <string formatted="false" name="notification_download_finished">다운로드 완료</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">이 앱이 제대로 작동하려면 요청한 권한이 필요합니다. 예를 들어 카메라 블록은 기기의 카메라에, \"위치\" 수식 요소는 기기의 위치 센서에 접근해야 하고, 프로젝트를 기기 저장소에서 가져오거나 저장소로 내보내려면 저장소를 읽고 쓸 수 있어야 합니다. 권한은 언제든지 기기 설정에서 변경할 수 있습니다.</string>
@@ -1088,7 +1085,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">자수 데이터가 없습니다.</string>
     <string formatted="false" name="error_plot_file_write">SVG 플롯 파일을 쓰는 동안 문제가 발생했습니다.</string>
     <string formatted="false" name="error_plot_data_not_found">플롯 데이터가 없습니다.</string>
-    <string formatted="false" name="error_unknown_error">문제가 발생했습니다.</string>
     <string formatted="false" name="error_gps_not_available">위치 정보를 사용할 수 없습니다.</string>
     <string formatted="false" name="error_set_description">새 설명을 저장하는 동안 문제가 발생했습니다.</string>
     <string formatted="false" name="error_set_notes_and_credits">새 메모 및 크레딧을 저장하는 동안 문제가 발생했습니다.</string>

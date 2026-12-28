@@ -49,7 +49,6 @@ import org.catrobat.catroid.ui.ProjectListActivity
 import org.catrobat.catroid.ui.ProjectListActivity.Companion.IMPORT_LOCAL_INTENT
 import org.catrobat.catroid.ui.SpriteActivity
 import org.catrobat.catroid.ui.UiUtils
-import org.catrobat.catroid.ui.WebViewActivity
 import org.catrobat.catroid.ui.controller.BackpackListManager
 import org.catrobat.catroid.ui.recyclerview.adapter.MultiViewSpriteAdapter
 import org.catrobat.catroid.ui.recyclerview.adapter.draganddrop.TouchHelperAdapterInterface
@@ -264,16 +263,6 @@ class SpriteListFragment : RecyclerViewFragment<Sprite?>() {
     private fun importSpritesFromIntent(data: Intent?) {
         if (data?.hasExtra(IMPORT_LOCAL_INTENT) == true) {
             importSpriteFromUri(Uri.fromFile(File(data.getStringExtra(IMPORT_LOCAL_INTENT))))
-            return
-        }
-        val paths = data?.getStringArrayListExtra(WebViewActivity.MEDIA_FILE_PATHS)
-        if (!paths.isNullOrEmpty()) {
-            paths.forEach { importSpriteFromUri(Uri.fromFile(File(it))) }
-            return
-        }
-        val single = data?.getStringExtra(WebViewActivity.MEDIA_FILE_PATH)
-        if (single != null) {
-            importSpriteFromUri(Uri.fromFile(File(single)))
         }
     }
 

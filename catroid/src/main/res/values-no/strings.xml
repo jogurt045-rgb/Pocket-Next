@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Bibliotek</string>
     <string formatted="false" name="add_look_draw_new_image">Tegn</string>
     <string formatted="false" name="add_look_choose_image">Galleri</string>
-    <string formatted="false" name="add_look_media_library">Drakter</string>
     <string formatted="false" name="add_look_from_local_project">Lokale prosjekter</string>
     <string name="add_look_empty_object">Tomt objekt</string>
     <string name="add_look_actors_and_object">Lokale figurer og objekter</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Ta opp lyd</string>
     <string formatted="false" name="add_sound_choose_file">Velg fil</string>
     <string formatted="false" name="add_sound_music">Musikkomponist</string>
-    <string formatted="false" name="add_sound_choose_sound">Lyder</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Notevelger</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Forhåndsvisningsbildet er lagret</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Avbrøt nedlastingen/den nye konverteringen av prosjektet</string>
-    <string formatted="false" name="notification_download_finished">Nedlastingen er fullført</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Denne appen trenger de forespurte tillatelsene for å fungere riktig. For eksempel trenger kameraklossen tilgang til kameraet på enheten, formelelementet \"posisjon\" trenger tilgang til posisjonssensoren på enheten, og for å importere og eksportere prosjekter fra og til det lokale minnet trenger appen lese- og skrivetilgang til det. Du kan når som helst endre tillatelsene i innstillingene på enheten.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Broderiet mangler.</string>
     <string formatted="false" name="error_plot_file_write">Noe gikk galt under skrivingen av SVG-plottfilen.</string>
     <string formatted="false" name="error_plot_data_not_found">Plottet mangler.</string>
-    <string formatted="false" name="error_unknown_error">Noe gikk galt.</string>
     <string formatted="false" name="error_gps_not_available">Posisjonsdata er ikke tilgjengelige.</string>
     <string formatted="false" name="error_set_description">Noe gikk galt under lagringen av den nye beskrivelsen.</string>
     <string formatted="false" name="error_set_notes_and_credits">Noe gikk galt under lagringen av de nye merknadene og krediteringen.</string>

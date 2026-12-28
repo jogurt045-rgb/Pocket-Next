@@ -135,4 +135,6 @@
 
     <!-- Bar of the color pipette: system tone 40, so that its white icons stay readable -->
     <color name="paint_primary">#00687A</color>
+
+    <color name="game_background">#FF14102B</color>
 </resources>

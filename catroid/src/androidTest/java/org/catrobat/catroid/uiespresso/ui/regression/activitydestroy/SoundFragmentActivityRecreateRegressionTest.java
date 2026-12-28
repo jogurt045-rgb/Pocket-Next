@@ -112,8 +112,6 @@ public class SoundFragmentActivityRecreateRegressionTest {
 				.check(matches(isDisplayed()));
 		onView(withText(R.string.add_sound_from_recorder)).inRoot(isDialog())
 				.check(matches(isDisplayed()));
-		onView(withText(R.string.add_sound_choose_sound)).inRoot(isDialog())
-				.check(matches(isDisplayed()));
 		onView(withText(R.string.add_sound_choose_file)).inRoot(isDialog())
 				.check(matches(isDisplayed()));
 		onView(withText(R.string.add_sound_music)).inRoot(isDialog())

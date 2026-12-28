@@ -34,6 +34,7 @@ import com.badlogic.gdx.graphics.Pixmap;
 import com.badlogic.gdx.graphics.Texture;
 import com.badlogic.gdx.graphics.g2d.Batch;
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.Stage;
 
 import org.catrobat.catroid.CatroidApplication;
 import org.catrobat.catroid.ProjectManager;
@@ -45,6 +46,7 @@ import org.catrobat.catroid.utils.ShowTextUtils.AndroidStringProvider;
 
 import java.util.List;
 import java.util.Locale;
+import java.util.Objects;
 
 import static org.catrobat.catroid.utils.ShowTextUtils.ALIGNMENT_STYLE_CENTERED;
 import static org.catrobat.catroid.utils.ShowTextUtils.DEFAULT_TEXT_SIZE;
@@ -58,6 +60,7 @@ import static org.catrobat.catroid.utils.ShowTextUtils.sanitizeTextSize;
 
 public class ShowTextActor extends Actor {
 
+	private static final int VARIABLE_LISTS = 3;
 	private static final int DEFAULT_ALIGNMENT = ALIGNMENT_STYLE_CENTERED;
 	private float textSize;
 	private int xPosition;
@@ -68,6 +71,7 @@ public class ShowTextActor extends Actor {
 	private int alignment;
 	private Sprite sprite;
 	private AndroidStringProvider androidStringProvider;
+	private final TextPicture[] pictures = new TextPicture[VARIABLE_LISTS];
 
 	public ShowTextActor(UserVariable userVariable, int xPosition, int yPosition, float relativeSize,
 			String color, Sprite sprite, int alignment, AndroidStringProvider androidStringProvider) {
@@ -97,18 +101,18 @@ public class ShowTextActor extends Actor {
 
 	@Override
 	public void draw(Batch batch, float parentAlpha) {
-		drawVariables(ProjectManager.getInstance().getCurrentProject().getUserVariables(), batch);
-		drawVariables(ProjectManager.getInstance().getCurrentProject().getMultiplayerVariables(), batch);
-		drawVariables(sprite.getUserVariables(), batch);
+		drawVariables(ProjectManager.getInstance().getCurrentProject().getUserVariables(), batch, 0);
+		drawVariables(ProjectManager.getInstance().getCurrentProject().getMultiplayerVariables(), batch, 1);
+		drawVariables(sprite.getUserVariables(), batch, 2);
 	}
 
-	private void drawVariables(List<UserVariable> variableList, Batch batch) {
+	private void drawVariables(List<UserVariable> variableList, Batch batch, int slot) {
 		if (variableList == null) {
 			return;
 		}
 
 		if (variableToShow.isDummy()) {
-			drawText(batch,
+			drawText(batch, slot,
 					CatroidApplication.getAppContext().getString(R.string.no_variable_selected),
 					xPosition, yPosition, color);
 		} else {
@@ -126,9 +130,9 @@ public class ShowTextActor extends Actor {
 					}
 					if (variable.getVisible()) {
 						if (isNumberAndInteger(variableValueString)) {
-							drawText(batch, getStringAsInteger(variableValueString), xPosition, yPosition, color);
+							drawText(batch, slot, getStringAsInteger(variableValueString), xPosition, yPosition, color);
 						} else {
-							drawText(batch, variableValueString, xPosition, yPosition, color);
+							drawText(batch, slot, variableValueString, xPosition, yPosition, color);
 						}
 					}
 					break;
@@ -137,46 +141,82 @@ public class ShowTextActor extends Actor {
 		}
 	}
 
-	private void drawText(Batch batch, String text, float posX, float posY, String color) {
-		// Convert to bitmap
-		Paint paint = new Paint();
-		float textSizeInPx = sanitizeTextSize(textSize);
-		paint.setTextSize(textSizeInPx);
-
+	private void drawText(Batch batch, int slot, String text, float posX, float posY, String color) {
 		if (isValidColorString(color)) {
-			color = color.toUpperCase(Locale.getDefault());
-			int[] rgb;
-			rgb = calculateColorRGBs(color);
-			paint.setColor((0xFF000000) | (rgb[0] << 16) | (rgb[1] << 8) | (rgb[2]));
+			int[] rgb = calculateColorRGBs(color.toUpperCase(Locale.getDefault()));
 			batch.setColor((float) rgb[0] / 255, (float) rgb[1] / 255, (float) rgb[2] / 255, 1);
-		} else {
-			paint.setColor(Color.BLACK);
+		}
+		int availableWidth = (int) Math.ceil(ScreenValues.currentScreenResolution.getWidth() + 2 * Math.abs(posX));
+		TextPicture picture = pictures[slot];
+		if (picture == null || !picture.shows(text, color, textSize, availableWidth)) {
+			if (picture != null) {
+				// The batch may still have to draw the old picture.
+				batch.flush();
+				picture.texture.dispose();
+			}
+			picture = new TextPicture(text, color, textSize, availableWidth, alignment);
+			pictures[slot] = picture;
+		}
+		batch.draw(picture.texture, posX - DEFAULT_X_OFFSET - picture.textStart, posY - sanitizeTextSize(textSize));
+	}
+
+	@Override
+	protected void setStage(Stage stage) {
+		super.setStage(stage);
+		if (stage == null) {
+			for (int slot = 0; slot < pictures.length; slot++) {
+				if (pictures[slot] != null) {
+					pictures[slot].texture.dispose();
+					pictures[slot] = null;
+				}
+			}
+		}
+	}
+
+	/** Drawing a text is slow, so its picture is kept until the text changes. */
+	private static final class TextPicture {
+		private final String text;
+		private final String color;
+		private final float textSize;
+		private final int fullWidth;
+		private final int width;
+		private final int textStart;
+		private final Texture texture;
+
+		TextPicture(String text, String color, float textSize, int availableWidth, int alignment) {
+			this.text = text;
+			this.color = color;
+			this.textSize = textSize;
+
+			Paint paint = new Paint();
+			paint.setTextSize(sanitizeTextSize(textSize));
+			if (isValidColorString(color)) {
+				int[] rgb = calculateColorRGBs(color.toUpperCase(Locale.getDefault()));
+				paint.setColor((0xFF000000) | (rgb[0] << 16) | (rgb[1] << 8) | (rgb[2]));
+			} else {
+				paint.setColor(Color.BLACK);
+			}
+			float baseline = -paint.ascent();
+			paint.setAntiAlias(true);
+
+			fullWidth = (int) paint.measureText(text);
+			width = Math.min(availableWidth, fullWidth);
+			textStart = calculateAlignmentValuesForText(paint, width, alignment);
+			int height = (int) (baseline + paint.descent());
+
+			Bitmap bitmap = Bitmap.createBitmap(Math.max(1, width), Math.max(1, height), Bitmap.Config.ARGB_8888);
+			new Canvas(bitmap).drawText(text, textStart, baseline, paint);
+			texture = new Texture(bitmap.getWidth(), bitmap.getHeight(), Pixmap.Format.RGBA8888);
+			GLES20.glBindTexture(GLES20.GL_TEXTURE_2D, texture.getTextureObjectHandle());
+			GLUtils.texImage2D(GLES20.GL_TEXTURE_2D, 0, bitmap, 0);
+			GLES20.glBindTexture(GLES20.GL_TEXTURE_2D, 0);
+			bitmap.recycle();
 		}
 
-		float baseline = -paint.ascent();
-		paint.setAntiAlias(true);
-
-		int availableWidth = (int) Math.ceil(ScreenValues.currentScreenResolution.getWidth() + 2 * Math.abs(posX));
-		int bitmapWidth = Math.min(availableWidth, (int) paint.measureText(text));
-		int canvasWidth = calculateAlignmentValuesForText(paint, bitmapWidth, alignment);
-		int height = (int) (baseline + paint.descent());
-
-		Bitmap bitmap = Bitmap.createBitmap(bitmapWidth, height, Bitmap.Config.ARGB_8888);
-		Canvas canvas = new Canvas(bitmap);
-		canvas.drawText(text, canvasWidth, baseline, paint);
-		// Convert to texture
-		Texture tex = new Texture(bitmap.getWidth(), bitmap.getHeight(),
-				Pixmap.Format.RGBA8888);
-		GLES20.glBindTexture(GLES20.GL_TEXTURE_2D,
-				tex.getTextureObjectHandle());
-		GLUtils.texImage2D(GLES20.GL_TEXTURE_2D, 0, bitmap, 0);
-		GLES20.glBindTexture(GLES20.GL_TEXTURE_2D, 0);
-		bitmap.recycle();
-		// Draw and dispose
-		float xOffset = DEFAULT_X_OFFSET + canvasWidth;
-		batch.draw(tex, posX - xOffset, posY - textSizeInPx);
-		batch.flush();
-		tex.dispose();
+		boolean shows(String text, String color, float textSize, int availableWidth) {
+			return this.text.equals(text) && Objects.equals(this.color, color) && this.textSize == textSize
+					&& width == Math.min(availableWidth, fullWidth);
+		}
 	}
 
 	public void setPositionX(int xPosition) {

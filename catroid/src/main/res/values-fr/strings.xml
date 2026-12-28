@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Bibliothèque</string>
     <string formatted="false" name="add_look_draw_new_image">Dessiner</string>
     <string formatted="false" name="add_look_choose_image">Galerie</string>
-    <string formatted="false" name="add_look_media_library">Apparences</string>
     <string formatted="false" name="add_look_from_local_project">Projets locaux</string>
     <string name="add_look_empty_object">Objet vide</string>
     <string name="add_look_actors_and_object">Acteurs et objets locaux</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Enregistrer un son</string>
     <string formatted="false" name="add_sound_choose_file">Sélectionner un fichier</string>
     <string formatted="false" name="add_sound_music">Compositeur de musique</string>
-    <string formatted="false" name="add_sound_choose_sound">Sons</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Sélecteur de notes</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Image d\'aperçu enregistrée</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Téléchargement/reconversion du projet annulé</string>
-    <string formatted="false" name="notification_download_finished">Téléchargement réussi</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Cette application a besoin des autorisations demandées pour fonctionner correctement. Par exemple, la brique Caméra doit accéder à l\'appareil photo, l\'élément de formule « position » doit accéder au capteur de géolocalisation de l\'appareil et, pour importer et exporter des projets depuis et vers la mémoire locale, l\'application doit pouvoir y lire et y écrire. Tu peux à tout moment modifier les autorisations dans les paramètres de ton appareil.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">La broderie est manquante.</string>
     <string formatted="false" name="error_plot_file_write">Une erreur s\'est produite lors de l\'écriture du fichier de tracé SVG.</string>
     <string formatted="false" name="error_plot_data_not_found">Le tracé est manquant.</string>
-    <string formatted="false" name="error_unknown_error">Une erreur s\'est produite.</string>
     <string formatted="false" name="error_gps_not_available">Les données de géolocalisation ne sont pas disponibles.</string>
     <string formatted="false" name="error_set_description">Une erreur s\'est produite lors de l\'enregistrement de la nouvelle description.</string>
     <string formatted="false" name="error_set_notes_and_credits">Une erreur s\'est produite lors de l\'enregistrement des nouvelles notes et des nouveaux crédits.</string>

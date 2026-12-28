@@ -50,6 +50,9 @@ class ThreadScheduler(private val actor: Actor) {
 
     fun tick(delta: Float) {
         val actions = actor.actions
+        if (startQueue.isEmpty && actions.isEmpty && stopQueue.isEmpty) {
+            return
+        }
         startThreadsInStartQueue()
         runThreadsForOneTick(actions, delta)
         stopThreadsInStopQueue(actions)
@@ -111,6 +114,9 @@ class ThreadScheduler(private val actor: Actor) {
     }
 
     private fun stopThreadsInStopQueue(actions: GdxArray<Action>) {
+        if (stopQueue.isEmpty) {
+            return
+        }
         actions.removeAll(stopQueue, true)
         stopQueue.forEach { it.notifyWaiterIfAny() }
         stopQueue.clear()

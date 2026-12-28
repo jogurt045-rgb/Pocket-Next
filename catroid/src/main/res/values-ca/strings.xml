@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Biblioteca</string>
     <string formatted="false" name="add_look_draw_new_image">Dibuixa</string>
     <string formatted="false" name="add_look_choose_image">Galeria</string>
-    <string formatted="false" name="add_look_media_library">Aparences</string>
     <string formatted="false" name="add_look_from_local_project">Projectes locals</string>
     <string name="add_look_empty_object">Objecte buit</string>
     <string name="add_look_actors_and_object">Actors i objectes locals</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Enregistra un so</string>
     <string formatted="false" name="add_sound_choose_file">Selecciona un fitxer</string>
     <string formatted="false" name="add_sound_music">Compositor de música</string>
-    <string formatted="false" name="add_sound_choose_sound">Sons</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Selector de notes</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">S\'ha desat la imatge de previsualització</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">S\'ha cancel·lat la baixada o reconversió del projecte</string>
-    <string formatted="false" name="notification_download_finished">Baixada correcta</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Aquesta aplicació necessita els permisos sol·licitats per funcionar correctament. Per exemple, el bloc Càmera necessita accés a la càmera del dispositiu, l\'element de fórmula \"ubicació\" necessita accés al sensor de geolocalització del dispositiu i, per importar i exportar projectes des de la memòria local i cap a ella, l\'aplicació necessita accés de lectura i escriptura. Sempre pots canviar els permisos a la configuració del dispositiu.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Falta el brodat.</string>
     <string formatted="false" name="error_plot_file_write">S\'ha produït un error en escriure el fitxer SVG del traçat.</string>
     <string formatted="false" name="error_plot_data_not_found">Falta el traçat.</string>
-    <string formatted="false" name="error_unknown_error">S\'ha produït un error.</string>
     <string formatted="false" name="error_gps_not_available">Les dades de geolocalització no estan disponibles.</string>
     <string formatted="false" name="error_set_description">S\'ha produït un error en desar la descripció nova.</string>
     <string formatted="false" name="error_set_notes_and_credits">S\'ha produït un error en desar les notes i els crèdits nous.</string>

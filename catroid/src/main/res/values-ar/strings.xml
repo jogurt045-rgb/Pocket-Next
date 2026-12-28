@@ -654,7 +654,6 @@
     <string formatted="false" name="add_look_object_library">المكتبة</string>
     <string formatted="false" name="add_look_draw_new_image">رسم</string>
     <string formatted="false" name="add_look_choose_image">المعرض</string>
-    <string formatted="false" name="add_look_media_library">المظاهر</string>
     <string formatted="false" name="add_look_from_local_project">المشاريع المحلية</string>
     <string name="add_look_empty_object">كائن فارغ</string>
     <string name="add_look_actors_and_object">الشخصيات والكائنات المحلية</string>
@@ -664,7 +663,6 @@
     <string formatted="false" name="add_sound_from_recorder">تسجيل صوت</string>
     <string formatted="false" name="add_sound_choose_file">اختيار ملف</string>
     <string formatted="false" name="add_sound_music">مؤلف الموسيقى</string>
-    <string formatted="false" name="add_sound_choose_sound">الأصوات</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">اختيار النوتة</string>
     <!--  -->
@@ -1273,7 +1271,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">تم حفظ صورة المعاينة</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">تم إلغاء تنزيل المشروع أو إعادة تحويله</string>
-    <string formatted="false" name="notification_download_finished">تم التنزيل بنجاح</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">يحتاج هذا التطبيق إلى الأذونات المطلوبة ليعمل بشكل صحيح. فمثلًا، تحتاج لبنة الكاميرا إلى الوصول إلى كاميرا الجهاز، ويحتاج عنصر الصيغة \"الموقع\" إلى الوصول إلى مستشعر الموقع الجغرافي في الجهاز، ولاستيراد المشاريع وتصديرها من الذاكرة المحلية وإليها يحتاج التطبيق إلى إذن القراءة والكتابة فيها. يمكنك دائمًا تغيير الأذونات من إعدادات جهازك.</string>
@@ -1293,7 +1290,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">بيانات التطريز مفقودة.</string>
     <string formatted="false" name="error_plot_file_write">حدث خطأ أثناء كتابة ملف الرسم بتنسيق SVG.</string>
     <string formatted="false" name="error_plot_data_not_found">بيانات الرسم مفقودة.</string>
-    <string formatted="false" name="error_unknown_error">حدث خطأ ما.</string>
     <string formatted="false" name="error_gps_not_available">بيانات الموقع الجغرافي غير متوفرة.</string>
     <string formatted="false" name="error_set_description">حدث خطأ أثناء حفظ الوصف الجديد.</string>
     <string formatted="false" name="error_set_notes_and_credits">حدث خطأ أثناء حفظ الملاحظات والشكر والتقدير الجديدة.</string>

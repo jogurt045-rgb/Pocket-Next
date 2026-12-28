@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Kitabxana</string>
     <string formatted="false" name="add_look_draw_new_image">Çək</string>
     <string formatted="false" name="add_look_choose_image">Qalereya</string>
-    <string formatted="false" name="add_look_media_library">Görünüşlər</string>
     <string formatted="false" name="add_look_from_local_project">Cihazdakı layihələr</string>
     <string name="add_look_empty_object">Boş obyekt</string>
     <string name="add_look_actors_and_object">Cihazdakı personajlar və obyektlər</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Səs yaz</string>
     <string formatted="false" name="add_sound_choose_file">Fayl seç</string>
     <string formatted="false" name="add_sound_music">Musiqi bəstəkarı</string>
-    <string formatted="false" name="add_sound_choose_sound">Səslər</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Not seçimi</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Önizləmə şəkli saxlanıldı</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Layihənin endirilməsi/yenidən çevrilməsi ləğv edildi</string>
-    <string formatted="false" name="notification_download_finished">Endirmə uğurla başa çatdı</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Bu tətbiqin düzgün işləməsi üçün tələb olunan icazələr lazımdır. Məsələn, Kamera bloku cihazın kamerasına, \"yer\" düstur elementi cihazın geolokasiya sensoruna giriş tələb edir, layihələri cihazın yaddaşına ixrac etmək və oradan idxal etmək üçün isə tətbiqə yaddaşı oxumaq və ona yazmaq icazəsi lazımdır. İcazələri istənilən vaxt cihazınızın ayarlarında dəyişə bilərsiniz.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Tikmə tapılmadı.</string>
     <string formatted="false" name="error_plot_file_write">SVG çertyoj faylı yazılarkən xəta baş verdi.</string>
     <string formatted="false" name="error_plot_data_not_found">Çertyoj tapılmadı.</string>
-    <string formatted="false" name="error_unknown_error">Xəta baş verdi.</string>
     <string formatted="false" name="error_gps_not_available">Geolokasiya məlumatları mövcud deyil.</string>
     <string formatted="false" name="error_set_description">Yeni təsvir saxlanılarkən xəta baş verdi.</string>
     <string formatted="false" name="error_set_notes_and_credits">Yeni qeydlər və təşəkkürlər saxlanılarkən xəta baş verdi.</string>

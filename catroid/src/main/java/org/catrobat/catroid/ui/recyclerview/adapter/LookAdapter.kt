@@ -33,7 +33,7 @@ class LookAdapter(items: List<LookData?>?) : ExtendedRVAdapter<LookData?>(items)
     override fun onBindViewHolder(holder: ExtendedViewHolder, position: Int) {
         val item = items[position]
         holder.title.text = item?.name
-        holder.image.setImageBitmap(item?.thumbnailBitmap)
+        LookThumbnails.show(item, holder.image)
         if (showDetails) {
             val measure = item?.measure
             val measureString = measure?.get(0).toString() + " x " + measure?.get(1)

@@ -43,7 +43,6 @@ import org.catrobat.catroid.R
 import org.catrobat.catroid.common.Constants
 import org.catrobat.catroid.common.Constants.DEFAULT_IMAGE_EXTENSION
 import org.catrobat.catroid.common.Constants.TMP_IMAGE_FILE_NAME
-import org.catrobat.catroid.common.FlavoredConstants
 import org.catrobat.catroid.content.Project
 import org.catrobat.catroid.content.StartScript
 import org.catrobat.catroid.content.bricks.Brick
@@ -91,10 +90,8 @@ class ProjectActivity : BaseCastActivity() {
         const val FRAGMENT_SPRITES = 1
 
         const val SPRITE_POCKET_PAINT = 0
-        const val SPRITE_LIBRARY = 1
         const val SPRITE_FILE = 2
         const val SPRITE_CAMERA = 3
-        const val SPRITE_OBJECT = 4
         const val SPRITE_FROM_LOCAL = 5
         const val EXTRA_IS_NEW_PROJECT = "isNewProject"
     }
@@ -314,14 +311,6 @@ class ProjectActivity : BaseCastActivity() {
                 addSpriteFromUri(uri)
             }
 
-            SPRITE_LIBRARY -> getMediaFilePaths(data!!).forEach { path ->
-                addSpriteFromUri(Uri.fromFile(File(path)))
-            }
-
-            SPRITE_OBJECT -> getMediaFilePaths(data!!).forEach { path ->
-                addObjectFromUri(Uri.fromFile(File(path)))
-            }
-
             SPRITE_FILE -> {
                 uri = data?.data
                 addSpriteFromUri(uri, Constants.JPEG_IMAGE_EXTENSION)
@@ -352,13 +341,6 @@ class ProjectActivity : BaseCastActivity() {
                 addObjectFromUri(uri)
             }
         }
-    }
-
-    private fun getMediaFilePaths(data: Intent): List<String> {
-        val paths = data.getStringArrayListExtra(WebViewActivity.MEDIA_FILE_PATHS)
-        if (!paths.isNullOrEmpty()) return paths
-        val single = data.getStringExtra(WebViewActivity.MEDIA_FILE_PATH)
-        return if (single != null) listOf(single) else emptyList()
     }
 
     private fun addSpriteFromUri(uri: Uri?, imageExtension: String = DEFAULT_IMAGE_EXTENSION) {
@@ -465,13 +447,6 @@ class ProjectActivity : BaseCastActivity() {
             ImportFromPocketPaintLauncher(this).startActivityForResult(SPRITE_POCKET_PAINT)
             alertDialog.dismiss()
         }
-        dialogNewActorBinding.dialogNewLookMediaLibrary.setOnClickListener {
-            ImportFormMediaLibraryLauncher(
-                this, FlavoredConstants.CATROBAT_CONTENT_LOOKS_URL
-            ).startActivityForResult(SPRITE_LIBRARY)
-            alertDialog.dismiss()
-        }
-
         dialogNewActorBinding.dialogNewLookGallery.setOnClickListener {
             ImportFromFileLauncher(
                 this, "image/*", getString(R.string.select_look_from_gallery)

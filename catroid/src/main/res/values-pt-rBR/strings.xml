@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Biblioteca</string>
     <string formatted="false" name="add_look_draw_new_image">Desenhar</string>
     <string formatted="false" name="add_look_choose_image">Galeria</string>
-    <string formatted="false" name="add_look_media_library">Aparências</string>
     <string formatted="false" name="add_look_from_local_project">Projetos locais</string>
     <string name="add_look_empty_object">Objeto vazio</string>
     <string name="add_look_actors_and_object">Atores e objetos locais</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Gravar som</string>
     <string formatted="false" name="add_sound_choose_file">Selecionar arquivo</string>
     <string formatted="false" name="add_sound_music">Compositor de música</string>
-    <string formatted="false" name="add_sound_choose_sound">Sons</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Seletor de notas</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Imagem de pré-visualização salva</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Download/reconversão do projeto cancelado</string>
-    <string formatted="false" name="notification_download_finished">Download concluído</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Este aplicativo precisa das permissões solicitadas para funcionar corretamente. Por exemplo, o bloco Câmera precisa de acesso à câmera do dispositivo, o elemento de fórmula \"localização\" precisa de acesso ao sensor de geolocalização do dispositivo e, para importar e exportar projetos da memória local e para ela, o aplicativo precisa de acesso de leitura e gravação. Você sempre pode alterar as permissões nas configurações do seu dispositivo.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">O bordado está faltando.</string>
     <string formatted="false" name="error_plot_file_write">Algo deu errado ao gravar o arquivo SVG da plotagem.</string>
     <string formatted="false" name="error_plot_data_not_found">A plotagem está faltando.</string>
-    <string formatted="false" name="error_unknown_error">Algo deu errado.</string>
     <string formatted="false" name="error_gps_not_available">Dados de geolocalização não estão disponíveis.</string>
     <string formatted="false" name="error_set_description">Algo deu errado ao salvar a nova descrição.</string>
     <string formatted="false" name="error_set_notes_and_credits">Algo deu errado ao salvar as novas notas e créditos.</string>

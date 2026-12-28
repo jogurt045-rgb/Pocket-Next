@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">لائبريري</string>
     <string formatted="false" name="add_look_draw_new_image">تصوير ٺاهيو</string>
     <string formatted="false" name="add_look_choose_image">گيلري</string>
-    <string formatted="false" name="add_look_media_library">روپ</string>
     <string formatted="false" name="add_look_from_local_project">ڊوائيس جا پروجيڪٽ</string>
     <string name="add_look_empty_object">خالي شيءِ</string>
     <string name="add_look_actors_and_object">ڊوائيس جا ڪردار ۽ شيون</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">آواز رڪارڊ ڪريو</string>
     <string formatted="false" name="add_sound_choose_file">فائل چونڊيو</string>
     <string formatted="false" name="add_sound_music">موسيقي ڪمپوزر</string>
-    <string formatted="false" name="add_sound_choose_sound">آواز</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">سُر چونڊيو</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">پيش منظر جي تصوير محفوظ ٿي وئي</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">پروجيڪٽ جي ڊائونلوڊ/ٻيهر ڪنورزن رد ڪئي وئي</string>
-    <string formatted="false" name="notification_download_finished">ڊائونلوڊ ڪامياب ٿيو</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">هن ايپ کي صحيح نموني ڪم ڪرڻ لاءِ گهربل اجازتن جي ضرورت آهي. مثال طور، ڪئميرا وارو بلاڪ ڊوائيس جي ڪئميرا تائين رسائي گهري ٿو، \"هنڌ\" وارو فارمولا عنصر ڊوائيس جي جاگرافيائي هنڌ واري سينسر تائين رسائي گهري ٿو، ۽ ڊوائيس جي ميموري مان پروجيڪٽ درآمد ۽ ان ۾ برآمد ڪرڻ لاءِ ايپ کي ان کي پڙهڻ ۽ ان ۾ لکڻ جي اجازت گهرجي. اوهان ڪنهن به وقت پنهنجي ڊوائيس جي سيٽنگن ۾ اجازتون بدلائي سگهو ٿا.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">ڪڙهائي موجود ناهي.</string>
     <string formatted="false" name="error_plot_file_write">SVG پلاٽ فائل لکندي ڪجهه غلط ٿي ويو.</string>
     <string formatted="false" name="error_plot_data_not_found">پلاٽ موجود ناهي.</string>
-    <string formatted="false" name="error_unknown_error">ڪجهه غلط ٿي ويو.</string>
     <string formatted="false" name="error_gps_not_available">جاگرافيائي هنڌ جو ڊيٽا موجود ناهي.</string>
     <string formatted="false" name="error_set_description">نئين وضاحت محفوظ ڪندي ڪجهه غلط ٿي ويو.</string>
     <string formatted="false" name="error_set_notes_and_credits">نوان نوٽس ۽ ڪريڊٽس محفوظ ڪندي ڪجهه غلط ٿي ويو.</string>

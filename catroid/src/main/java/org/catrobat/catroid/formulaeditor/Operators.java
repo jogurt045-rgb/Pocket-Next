@@ -24,6 +24,9 @@ package org.catrobat.catroid.formulaeditor;
 
 import org.catrobat.catroid.utils.EnumUtils;
 
+import java.util.HashMap;
+import java.util.Map;
+
 public enum Operators {
 	LOGICAL_AND(2, true), LOGICAL_OR(1, true), EQUAL(3, true), NOT_EQUAL(4, true), SMALLER_OR_EQUAL(4, true),
 	GREATER_OR_EQUAL(4, true), SMALLER_THAN(4, true), GREATER_THAN(4, true), PLUS(5), MINUS(5), MULT(6), DIVIDE(6),
@@ -48,8 +51,16 @@ public enum Operators {
 		return Integer.compare(priority, operator.priority);
 	}
 
+	private static final Map<String, Operators> BY_NAME = new HashMap<>();
+
+	static {
+		for (Operators value : values()) {
+			BY_NAME.put(value.name(), value);
+		}
+	}
+
 	public static Operators getOperatorByValue(String value) {
-		return EnumUtils.getEnum(Operators.class, value);
+		return BY_NAME.get(value);
 	}
 
 	public static boolean isOperator(String value) {

@@ -552,7 +552,6 @@
     <string formatted="false" name="add_look_object_library">Библиотека</string>
     <string formatted="false" name="add_look_draw_new_image">Нацртај</string>
     <string formatted="false" name="add_look_choose_image">Галерија</string>
-    <string formatted="false" name="add_look_media_library">Изгледи</string>
     <string formatted="false" name="add_look_from_local_project">Пројекти на уређају</string>
     <string name="add_look_empty_object">Празан објекат</string>
     <string name="add_look_actors_and_object">Ликови и објекти на уређају</string>
@@ -562,7 +561,6 @@
     <string formatted="false" name="add_sound_from_recorder">Сними звук</string>
     <string formatted="false" name="add_sound_choose_file">Изабери датотеку</string>
     <string formatted="false" name="add_sound_music">Композитор музике</string>
-    <string formatted="false" name="add_sound_choose_sound">Звукови</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Избор ноте</string>
     <!--  -->
@@ -1150,7 +1148,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Слика за преглед је сачувана</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Преузимање/поновно конвертовање пројекта је отказано</string>
-    <string formatted="false" name="notification_download_finished">Преузимање је успело</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Овој апликацији су потребне тражене дозволе да би исправно радила. На пример, блоку „Камера“ потребан је приступ камери уређаја, елементу формуле „локација“ потребан је приступ сензору геолокације, а за увоз и извоз пројеката из локалне меморије и у њу апликацији је потребан приступ за читање и писање. Дозволе увек можеш да промениш у подешавањима уређаја.</string>
@@ -1170,7 +1167,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Вез недостаје.</string>
     <string formatted="false" name="error_plot_file_write">Дошло је до грешке при упису SVG датотеке цртежа.</string>
     <string formatted="false" name="error_plot_data_not_found">Цртеж недостаје.</string>
-    <string formatted="false" name="error_unknown_error">Дошло је до грешке.</string>
     <string formatted="false" name="error_gps_not_available">Подаци о геолокацији нису доступни.</string>
     <string formatted="false" name="error_set_description">Дошло је до грешке при чувању новог описа.</string>
     <string formatted="false" name="error_set_notes_and_credits">Дошло је до грешке при чувању нових напомена и заслуга.</string>

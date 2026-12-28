@@ -30,6 +30,7 @@ import com.badlogic.gdx.physics.box2d.Shape;
 import org.catrobat.catroid.common.LookData;
 import org.catrobat.catroid.utils.Utils;
 
+import java.io.File;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -49,6 +50,7 @@ public final class PhysicsShapeBuilder {
 
 	private PhysicsShapeBuilderStrategy strategy = new PhysicsShapeBuilderStrategyFastHull();
 	private Map<String, ImageShapes> imageShapesMap = new HashMap<>();
+	private final Map<String, FileChecksum> checksums = new HashMap<>();
 
 	private PhysicsShapeBuilder() {
 	}
@@ -56,6 +58,7 @@ public final class PhysicsShapeBuilder {
 	public void reset() {
 		strategy = new PhysicsShapeBuilderStrategyFastHull();
 		imageShapesMap = new HashMap<>();
+		checksums.clear();
 	}
 
 	public synchronized Shape[] getScaledShapes(LookData lookData, float scaleFactor) throws RuntimeException {
@@ -71,13 +74,13 @@ public final class PhysicsShapeBuilder {
 			return null;
 		}
 
-		String imageIdentifier = Utils.md5Checksum(lookData.getFile());
+		String imageIdentifier = getImageIdentifier(lookData.getFile());
 		if (!imageShapesMap.containsKey(imageIdentifier)) {
-			imageShapesMap.put(imageIdentifier, new ImageShapes(pixmap));
+			imageShapesMap.put(imageIdentifier, new ImageShapes(pixmap.getWidth(), pixmap.getHeight()));
 		}
 
 		float accuracyLevel = getAccuracyLevel(scaleFactor);
-		Shape[] shapes = imageShapesMap.get(imageIdentifier).getShapes(accuracyLevel);
+		Shape[] shapes = imageShapesMap.get(imageIdentifier).getShapes(accuracyLevel, pixmap);
 
 		if (shapes == null) {
 			Log.e(TAG, "shapes should not be null");
@@ -85,6 +88,30 @@ public final class PhysicsShapeBuilder {
 		}
 
 		return PhysicsShapeScaleUtils.scaleShapes(shapes, scaleFactor);
+	}
+
+	/** Reading the whole file at every change of a look or a size would stop the stage for a moment. */
+	private String getImageIdentifier(File file) {
+		FileChecksum known = checksums.get(file.getPath());
+		long modified = file.lastModified();
+		long size = file.length();
+		if (known == null || known.modified != modified || known.size != size) {
+			known = new FileChecksum(Utils.md5Checksum(file), modified, size);
+			checksums.put(file.getPath(), known);
+		}
+		return known.checksum;
+	}
+
+	private static final class FileChecksum {
+		private final String checksum;
+		private final long modified;
+		private final long size;
+
+		FileChecksum(String checksum, long modified, long size) {
+			this.checksum = checksum;
+			this.modified = modified;
+			this.size = size;
+		}
 	}
 
 	private static float getAccuracyLevel(float scaleFactor) {
@@ -113,16 +140,9 @@ public final class PhysicsShapeBuilder {
 		private static final int MAX_ORIGINAL_PIXMAP_SIZE = 512;
 
 		private Map<String, Shape[]> shapeMap = new HashMap<>();
-		private Pixmap pixmap;
 		private float sizeAdjustmentScaleFactor = 1;
 
-		ImageShapes(Pixmap pixmap) {
-			if (pixmap == null) {
-				throw new RuntimeException("Pixmap must not null");
-			}
-			this.pixmap = pixmap;
-			int width = this.pixmap.getWidth();
-			int height = this.pixmap.getHeight();
+		ImageShapes(int width, int height) {
 			if (width > MAX_ORIGINAL_PIXMAP_SIZE || height > MAX_ORIGINAL_PIXMAP_SIZE) {
 				if (width > height) {
 					sizeAdjustmentScaleFactor = (float) MAX_ORIGINAL_PIXMAP_SIZE / width;
@@ -136,7 +156,7 @@ public final class PhysicsShapeBuilder {
 			return String.valueOf((int) (accuracyLevel * 100));
 		}
 
-		private Shape[] computeNewShape(float accuracy) {
+		private Shape[] computeNewShape(float accuracy, Pixmap pixmap) {
 			int width = pixmap.getWidth();
 			int height = pixmap.getHeight();
 			int scaledWidth = Math.round(width * sizeAdjustmentScaleFactor * accuracy);
@@ -157,11 +177,11 @@ public final class PhysicsShapeBuilder {
 			return PhysicsShapeScaleUtils.scaleShapes(scaledShapes, 1.0f, sizeAdjustmentScaleFactor * accuracy);
 		}
 
-		public Shape[] getShapes(float accuracyLevel) throws RuntimeException {
+		public Shape[] getShapes(float accuracyLevel, Pixmap pixmap) throws RuntimeException {
 			String shapeKey = getShapeKey(accuracyLevel);
 
 			if (!shapeMap.containsKey(shapeKey)) {
-				Shape[] shapes = computeNewShape(accuracyLevel);
+				Shape[] shapes = computeNewShape(accuracyLevel, pixmap);
 				if (shapes == null) {
 					return null;
 				}

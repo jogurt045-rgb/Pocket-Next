@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Библиотека</string>
     <string formatted="false" name="add_look_draw_new_image">Рисувай</string>
     <string formatted="false" name="add_look_choose_image">Галерия</string>
-    <string formatted="false" name="add_look_media_library">Облици</string>
     <string formatted="false" name="add_look_from_local_project">Проекти на устройството</string>
     <string name="add_look_empty_object">Празен обект</string>
     <string name="add_look_actors_and_object">Персонажи и обекти на устройството</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Запиши звук</string>
     <string formatted="false" name="add_sound_choose_file">Избери файл</string>
     <string formatted="false" name="add_sound_music">Композитор</string>
-    <string formatted="false" name="add_sound_choose_sound">Звуци</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Избор на нота</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Миниатюрата е запазена</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Изтеглянето/повторното конвертиране на проекта е отменено</string>
-    <string formatted="false" name="notification_download_finished">Изтеглянето е успешно</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Приложението се нуждае от поисканите разрешения, за да работи правилно. Например блокът „Камера“ се нуждае от достъп до камерата на устройството, елементът на формула \"местоположение\" се нуждае от достъп до сензора за местоположение, а за да импортира и експортира проекти от и към паметта на устройството, приложението се нуждае от достъп за четене и запис до нея. Винаги можеш да промениш разрешенията от настройките на устройството си.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Бродерията липсва.</string>
     <string formatted="false" name="error_plot_file_write">Нещо се обърка при записването на SVG файла с чертежа.</string>
     <string formatted="false" name="error_plot_data_not_found">Чертежът липсва.</string>
-    <string formatted="false" name="error_unknown_error">Нещо се обърка.</string>
     <string formatted="false" name="error_gps_not_available">Няма данни за местоположението.</string>
     <string formatted="false" name="error_set_description">Нещо се обърка при запазването на новото описание.</string>
     <string formatted="false" name="error_set_notes_and_credits">Нещо се обърка при запазването на новите бележки и благодарности.</string>

@@ -59,6 +59,10 @@ public class PenConfiguration {
 		renderer.end();
 	}
 
+	public boolean hasLinesToDraw() {
+		return currentQueueHasJobToHandle();
+	}
+
 	private boolean currentQueueHasJobToHandle() {
 		return !positions.isEmpty() && (positions.first().size > 1 || queuesToFinish > 0);
 	}

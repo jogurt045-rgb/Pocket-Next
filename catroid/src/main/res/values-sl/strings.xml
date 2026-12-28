@@ -586,7 +586,6 @@
     <string formatted="false" name="add_look_object_library">Knjižnica</string>
     <string formatted="false" name="add_look_draw_new_image">Nariši</string>
     <string formatted="false" name="add_look_choose_image">Galerija</string>
-    <string formatted="false" name="add_look_media_library">Videzi</string>
     <string formatted="false" name="add_look_from_local_project">Lokalni projekti</string>
     <string name="add_look_empty_object">Prazen predmet</string>
     <string name="add_look_actors_and_object">Lokalni liki in predmeti</string>
@@ -596,7 +595,6 @@
     <string formatted="false" name="add_sound_from_recorder">Posnemi zvok</string>
     <string formatted="false" name="add_sound_choose_file">Izberi datoteko</string>
     <string formatted="false" name="add_sound_music">Skladatelj glasbe</string>
-    <string formatted="false" name="add_sound_choose_sound">Zvoki</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Izbirnik not</string>
     <!--  -->
@@ -1191,7 +1189,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Slika predogleda je shranjena</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Prenos/ponovna pretvorba projekta je preklicana</string>
-    <string formatted="false" name="notification_download_finished">Prenos je uspel</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Aplikacija za pravilno delovanje potrebuje zahtevana dovoljenja. Kocka Kamera na primer potrebuje dostop do kamere naprave, element formule »položaj« potrebuje dostop do senzorja za geolokacijo naprave, za uvoz in izvoz projektov v lokalni pomnilnik in iz njega pa aplikacija potrebuje dostop za branje in pisanje. Dovoljenja lahko kadar koli spremenite v nastavitvah naprave.</string>
@@ -1211,7 +1208,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Vezenje manjka.</string>
     <string formatted="false" name="error_plot_file_write">Pri pisanju datoteke risbe SVG je prišlo do napake.</string>
     <string formatted="false" name="error_plot_data_not_found">Risba manjka.</string>
-    <string formatted="false" name="error_unknown_error">Prišlo je do napake.</string>
     <string formatted="false" name="error_gps_not_available">Podatki o geolokaciji niso na voljo.</string>
     <string formatted="false" name="error_set_description">Pri shranjevanju novega opisa je prišlo do napake.</string>
     <string formatted="false" name="error_set_notes_and_credits">Pri shranjevanju novih opomb in zaslug je prišlo do napake.</string>

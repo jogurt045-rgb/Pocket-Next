@@ -28,7 +28,6 @@ import android.util.Log
 import com.badlogic.gdx.graphics.Color
 import com.badlogic.gdx.graphics.OrthographicCamera
 import com.badlogic.gdx.graphics.Pixmap
-import com.badlogic.gdx.graphics.g2d.SpriteBatch
 import com.badlogic.gdx.math.Matrix4
 import org.catrobat.catroid.ProjectManager
 import org.catrobat.catroid.content.Look
@@ -36,6 +35,7 @@ import org.catrobat.catroid.content.Scope
 import org.catrobat.catroid.content.Sprite
 import org.catrobat.catroid.formulaeditor.common.Conversions.convertArgumentToDouble
 import org.catrobat.catroid.stage.StageActivity
+import org.catrobat.catroid.stage.StageGraphics
 import org.catrobat.catroid.stage.StageListener
 import kotlin.math.roundToInt
 
@@ -116,14 +116,13 @@ class ColorAtXYDetection(
     private fun getHexColorStringFromStagePixmap(): String {
         val lookList: MutableList<Look> = getLooksOfRelevantSprites() ?: return HEX_COLOR_BLACK
 
-        val batch = SpriteBatch()
-        val stagePixmap = createPicture(lookList, createProjectionMatrix(), batch)
+        val stagePixmap =
+            createPicture(lookList, createProjectionMatrix(), StageGraphics.getDetectionBatch())
         val color = Color(stagePixmap.getPixel(0, 0))
-        return tryRgbaColorToRGBHexString(color, batch, stagePixmap)
+        return tryRgbaColorToRGBHexString(color, stagePixmap)
     }
 
-    private fun tryRgbaColorToRGBHexString(color: Color, batch: SpriteBatch, stagePixmap: Pixmap):
-        String {
+    private fun tryRgbaColorToRGBHexString(color: Color, stagePixmap: Pixmap): String {
         return try {
             rgbaColorToRGBHexString(color)
         } catch (e: StringIndexOutOfBoundsException) {
@@ -131,7 +130,6 @@ class ColorAtXYDetection(
             return HEX_COLOR_BLACK
         } finally {
             stagePixmap.dispose()
-            batch.dispose()
         }
     }
 

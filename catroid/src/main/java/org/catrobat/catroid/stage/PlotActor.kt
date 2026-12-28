@@ -24,75 +24,97 @@ package org.catrobat.catroid.stage
 
 import android.content.res.Resources
 import com.badlogic.gdx.Gdx
+import com.badlogic.gdx.graphics.Camera
 import com.badlogic.gdx.graphics.GL20
-import com.badlogic.gdx.graphics.OrthographicCamera
 import com.badlogic.gdx.graphics.Pixmap
 import com.badlogic.gdx.graphics.g2d.Batch
-import com.badlogic.gdx.graphics.g2d.SpriteBatch
 import com.badlogic.gdx.graphics.g2d.TextureRegion
 import com.badlogic.gdx.graphics.glutils.FrameBuffer
 import com.badlogic.gdx.scenes.scene2d.Actor
-import com.badlogic.gdx.scenes.scene2d.ui.Image
 import org.catrobat.catroid.ProjectManager
+import org.catrobat.catroid.content.Sprite
 import kotlin.math.pow
 import kotlin.math.sqrt
 
 class PlotActor : Actor() {
-    private var buffer: FrameBuffer?
-    private var bufferBatch: Batch?
-    private val camera: OrthographicCamera
+    private val width: Int
+    private val height: Int
     private val screenRatio: Float
+    private var buffer: FrameBuffer? = null
+    private var region: TextureRegion? = null
+    private var isEmpty = true
 
     init {
         val header = ProjectManager.getInstance().currentProject.xmlHeader
-        buffer = FrameBuffer(
-            Pixmap.Format.RGBA8888,
-            header.virtualScreenWidth,
-            header.virtualScreenHeight,
-            false
-        )
-        bufferBatch = SpriteBatch()
-        camera = OrthographicCamera(
-            header.virtualScreenWidth.toFloat(),
-            header.virtualScreenHeight.toFloat()
-        )
-        (bufferBatch as SpriteBatch).setProjectionMatrix(camera.combined)
+        width = header.virtualScreenWidth
+        height = header.virtualScreenHeight
         screenRatio = calculateScreenRatio()
-        reset()
     }
 
     override fun draw(batch: Batch, parentAlpha: Float) {
-        buffer!!.begin()
-        for (sprite in StageActivity.stageListener.spritesFromStage) {
-            val plot = sprite.plot
-            plot.drawLinesForSprite(screenRatio, stage.viewport.camera)
+        val sprites = StageActivity.stageListener.spritesFromStage
+        val camera = stage.viewport.camera
+        var hasLines = false
+        for (sprite in sprites) {
+            sprite.plot.updateSize(camera)
+            hasLines = hasLines || sprite.plot.hasLinesToDraw()
         }
-        buffer!!.end()
+        if (hasLines) {
+            // The lines use another program on the graphics chip than the batch.
+            batch.end()
+            drawLines(sprites, camera)
+            batch.begin()
+        }
+        if (!isEmpty) {
+            batch.setColor(1f, 1f, 1f, parentAlpha)
+            batch.draw(region, (-width / 2).toFloat(), (-height / 2).toFloat())
+        }
+    }
 
-        batch.end()
-        val region = TextureRegion(buffer!!.colorBufferTexture)
-        region.flip(false, true)
-        val image = Image(region)
-        image.setPosition((-buffer!!.width / 2).toFloat(), (-buffer!!.height / 2).toFloat())
-        batch.begin()
-        image.draw(batch, parentAlpha)
+    private fun drawLines(sprites: List<Sprite>, camera: Camera) {
+        val target = beginBuffer()
+        Gdx.gl20.glEnable(GL20.GL_BLEND)
+        Gdx.gl20.glBlendFunc(GL20.GL_SRC_ALPHA, GL20.GL_ONE_MINUS_SRC_ALPHA)
+        sprites.forEach { it.plot.drawLinesForSprite(screenRatio, camera) }
+        target.end()
+    }
+
+    /** Most programs never plot, so the picture for it is only created when needed. */
+    private fun beginBuffer(): FrameBuffer {
+        val existing = buffer
+        isEmpty = false
+        if (existing != null) {
+            existing.begin()
+            return existing
+        }
+        val created = FrameBuffer(Pixmap.Format.RGBA8888, width, height, false)
+        buffer = created
+        region = TextureRegion(created.colorBufferTexture).apply { flip(false, true) }
+        created.begin()
+        clearBuffer()
+        return created
+    }
+
+    private fun clearBuffer() {
+        Gdx.gl20.glClearColor(0f, 0f, 0f, 0f)
+        Gdx.gl20.glClear(GL20.GL_COLOR_BUFFER_BIT)
     }
 
     fun reset() {
-        buffer!!.begin()
-        Gdx.gl20.glClear(GL20.GL_COLOR_BUFFER_BIT)
-        buffer!!.end()
+        if (isEmpty) {
+            return
+        }
+        buffer?.begin()
+        clearBuffer()
+        buffer?.end()
+        isEmpty = true
     }
 
     fun dispose() {
-        if (buffer != null) {
-            buffer!!.dispose()
-            buffer = null
-        }
-        if (bufferBatch != null) {
-            bufferBatch!!.dispose()
-            bufferBatch = null
-        }
+        buffer?.dispose()
+        buffer = null
+        region = null
+        isEmpty = true
     }
 
     private fun calculateScreenRatio(): Float {

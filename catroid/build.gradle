@@ -430,8 +430,10 @@ dependencies {
     implementation "io.insert-koin:koin-androidx-fragment:$koin_version"
     implementation "io.insert-koin:koin-androidx-scope:$koin_version"
 
-    // OkHttp (web request bricks and media library)
+    // OkHttp (web request bricks)
     implementation 'com.squareup.okhttp3:okhttp:3.14.9'
+    // Signs the games built on the phone
+    implementation 'com.android.tools.build:apksig:8.13.2'
     // Glide (Images downloader)
     implementation 'com.github.bumptech.glide:glide:4.11.0'
 
@@ -439,6 +441,7 @@ dependencies {
     implementation "androidx.lifecycle:lifecycle-extensions:$lifecycle_version"
     implementation "androidx.lifecycle:lifecycle-livedata-ktx:$lifecycle_version"
     implementation "androidx.lifecycle:lifecycle-runtime-ktx:$lifecycle_version"
+    implementation "androidx.lifecycle:lifecycle-viewmodel-ktx:$lifecycle_version"
 
     // Encrypted shared preferences
     implementation("androidx.security:security-crypto:1.0.0")

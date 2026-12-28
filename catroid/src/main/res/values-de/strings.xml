@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Bibliothek</string>
     <string formatted="false" name="add_look_draw_new_image">Zeichnen</string>
     <string formatted="false" name="add_look_choose_image">Galerie</string>
-    <string formatted="false" name="add_look_media_library">Aussehen</string>
     <string formatted="false" name="add_look_from_local_project">Lokale Projekte</string>
     <string name="add_look_empty_object">Leeres Objekt</string>
     <string name="add_look_actors_and_object">Lokale Figuren und Objekte</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Klang aufnehmen</string>
     <string formatted="false" name="add_sound_choose_file">Datei auswählen</string>
     <string formatted="false" name="add_sound_music">Musik komponieren</string>
-    <string formatted="false" name="add_sound_choose_sound">Klänge</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Notenauswahl</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Vorschaubild gespeichert</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Herunterladen/erneutes Konvertieren des Projekts abgebrochen</string>
-    <string formatted="false" name="notification_download_finished">Download erfolgreich</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Diese App benötigt die angeforderten Berechtigungen, um richtig zu funktionieren. Zum Beispiel braucht der Kamera-Baustein Zugriff auf die Kamera des Geräts, das Formelelement \"Standort\" braucht Zugriff auf den Standortsensor des Geräts, und zum Importieren und Exportieren von Projekten aus dem und in den lokalen Speicher braucht die App Lese- und Schreibzugriff darauf. Du kannst die Berechtigungen jederzeit in den Einstellungen deines Geräts ändern.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Stickerei fehlt.</string>
     <string formatted="false" name="error_plot_file_write">Beim Schreiben der SVG-Plotdatei ist etwas schiefgelaufen.</string>
     <string formatted="false" name="error_plot_data_not_found">Der Plot fehlt.</string>
-    <string formatted="false" name="error_unknown_error">Etwas ist schiefgelaufen.</string>
     <string formatted="false" name="error_gps_not_available">Standortdaten sind nicht verfügbar.</string>
     <string formatted="false" name="error_set_description">Beim Speichern der neuen Beschreibung ist etwas schiefgelaufen.</string>
     <string formatted="false" name="error_set_notes_and_credits">Beim Speichern der neuen Anmerkungen und Danksagungen ist etwas schiefgelaufen.</string>

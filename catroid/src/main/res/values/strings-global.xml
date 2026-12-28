@@ -58,4 +58,6 @@
         security_warning_approved_projects</string>
 
 
+    <string name="game_made_with" translatable="false">Made with</string>
+    <string name="game_pocket_next" translatable="false">Pocket Next</string>
 </resources>

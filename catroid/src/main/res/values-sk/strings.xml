@@ -586,7 +586,6 @@
     <string formatted="false" name="add_look_object_library">Knižnica</string>
     <string formatted="false" name="add_look_draw_new_image">Nakresliť</string>
     <string formatted="false" name="add_look_choose_image">Galéria</string>
-    <string formatted="false" name="add_look_media_library">Vzhľady</string>
     <string formatted="false" name="add_look_from_local_project">Projekty v zariadení</string>
     <string name="add_look_empty_object">Prázdny objekt</string>
     <string name="add_look_actors_and_object">Postavy a objekty v zariadení</string>
@@ -596,7 +595,6 @@
     <string formatted="false" name="add_sound_from_recorder">Nahrať zvuk</string>
     <string formatted="false" name="add_sound_choose_file">Vybrať súbor</string>
     <string formatted="false" name="add_sound_music">Skladateľ hudby</string>
-    <string formatted="false" name="add_sound_choose_sound">Zvuky</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Výber nôt</string>
     <!--  -->
@@ -1191,7 +1189,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Náhľad bol uložený</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Sťahovanie alebo opätovné konvertovanie projektu bolo zrušené</string>
-    <string formatted="false" name="notification_download_finished">Stiahnutie bolo úspešné</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Na správne fungovanie potrebuje aplikácia požadované povolenia. Napríklad blok Fotoaparát potrebuje prístup k fotoaparátu zariadenia, prvok vzorca „poloha“ potrebuje prístup k senzoru polohy zariadenia a na import a export projektov z miestneho úložiska a do neho potrebuje aplikácia prístup na čítanie aj zápis. Povolenia môžete kedykoľvek zmeniť v nastaveniach zariadenia.</string>
@@ -1211,7 +1208,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Údaje vyšívania chýbajú.</string>
     <string formatted="false" name="error_plot_file_write">Pri zapisovaní súboru SVG pre plotter sa niečo pokazilo.</string>
     <string formatted="false" name="error_plot_data_not_found">Kresba pre plotter chýba.</string>
-    <string formatted="false" name="error_unknown_error">Niečo sa pokazilo.</string>
     <string formatted="false" name="error_gps_not_available">Údaje o polohe nie sú k dispozícii.</string>
     <string formatted="false" name="error_set_description">Pri ukladaní nového popisu sa niečo pokazilo.</string>
     <string formatted="false" name="error_set_notes_and_credits">Pri ukladaní nových poznámok a poďakovania sa niečo pokazilo.</string>

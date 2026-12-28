@@ -44,7 +44,6 @@ import org.catrobat.catroid.ProjectManager
 import org.catrobat.catroid.R
 import org.catrobat.catroid.cast.CastManager
 import org.catrobat.catroid.common.BrickValues
-import org.catrobat.catroid.common.Constants
 import org.catrobat.catroid.common.Constants.IMAGE_DIRECTORY_NAME
 import org.catrobat.catroid.common.LookData
 import org.catrobat.catroid.common.SharedPreferenceKeys.NEW_SPRITE_VISUAL_PLACEMENT_KEY
@@ -110,9 +109,7 @@ class NewSpriteDialogFragment(
             }
 
         builder?.setTitle(R.string.new_sprite_dialog_title)
-            ?.setNegativeButton(R.string.cancel) { _, _ ->
-                handleNegativeButton()
-            }
+            ?.setNegativeButton(R.string.cancel, null)
 
         return builder
             ?.setView(view)
@@ -143,16 +140,6 @@ class NewSpriteDialogFragment(
 
         if (showCastDialog()) {
             CastManager.getInstance().openDeviceSelectorOrDisconnectDialog(activity as? AppCompatActivity)
-        }
-    }
-
-    private fun handleNegativeButton() {
-        try {
-            if (Constants.MEDIA_LIBRARY_CACHE_DIRECTORY.exists()) {
-                StorageOperations.deleteDir(Constants.MEDIA_LIBRARY_CACHE_DIRECTORY)
-            }
-        } catch (exception: IOException) {
-            Log.e(TAG, Log.getStackTraceString(exception))
         }
     }
 

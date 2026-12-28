@@ -429,6 +429,9 @@ public class Sprite implements Nameable, Serializable {
 	}
 
 	void evaluateConditionScriptTriggers() {
+		if (conditionScriptTriggers.isEmpty()) {
+			return;
+		}
 		for (ConditionScriptTrigger conditionScriptTrigger : conditionScriptTriggers) {
 			conditionScriptTrigger.evaluateAndTriggerActions(this);
 		}

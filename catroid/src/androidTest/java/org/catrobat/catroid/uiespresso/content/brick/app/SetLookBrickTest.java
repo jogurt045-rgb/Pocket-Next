@@ -23,12 +23,15 @@
 
 package org.catrobat.catroid.uiespresso.content.brick.app;
 
+import android.app.Activity;
+import android.app.Instrumentation.ActivityResult;
+import android.content.Intent;
+
 import org.catrobat.catroid.R;
 import org.catrobat.catroid.content.bricks.SetLookBrick;
 import org.catrobat.catroid.testsuites.annotations.Cat;
 import org.catrobat.catroid.testsuites.annotations.Level;
 import org.catrobat.catroid.ui.SpriteActivity;
-import org.catrobat.catroid.ui.WebViewActivity;
 import org.catrobat.catroid.uiespresso.util.UiTestUtils;
 import org.catrobat.catroid.uiespresso.util.rules.FragmentActivityTestRule;
 import org.junit.Before;
@@ -40,17 +43,13 @@ import org.junit.runner.RunWith;
 import androidx.test.espresso.intent.Intents;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
 
-import static org.catrobat.catroid.common.FlavoredConstants.CATROBAT_CONTENT_LOOKS_URL;
 import static org.catrobat.catroid.uiespresso.content.brick.utils.BrickDataInteractionWrapper.onBrickAtPosition;
-import static org.hamcrest.Matchers.equalTo;
-import static org.hamcrest.core.AllOf.allOf;
 
 import static androidx.test.espresso.Espresso.onView;
 import static androidx.test.espresso.action.ViewActions.click;
 import static androidx.test.espresso.intent.Intents.intended;
-import static androidx.test.espresso.intent.matcher.BundleMatchers.hasEntry;
-import static androidx.test.espresso.intent.matcher.IntentMatchers.hasComponent;
-import static androidx.test.espresso.intent.matcher.IntentMatchers.hasExtras;
+import static androidx.test.espresso.intent.Intents.intending;
+import static androidx.test.espresso.intent.matcher.IntentMatchers.hasAction;
 import static androidx.test.espresso.matcher.ViewMatchers.withId;
 
 @RunWith(AndroidJUnit4.class)
@@ -71,7 +70,7 @@ public class SetLookBrickTest {
 
 	@Category({Cat.AppUi.class, Level.Smoke.class})
 	@Test
-	public void testSetLookBrickMediaLibraryUrl() {
+	public void testSetLookBrickNewOptionOpensGallery() {
 		onBrickAtPosition(0).checkShowsText(R.string.brick_when_started);
 		onBrickAtPosition(brickPosition).checkShowsText(R.string.brick_set_look);
 
@@ -79,13 +78,13 @@ public class SetLookBrickTest {
 				.performSelectNameable(R.string.new_option);
 
 		Intents.init();
+		intending(hasAction(Intent.ACTION_CHOOSER))
+				.respondWith(new ActivityResult(Activity.RESULT_CANCELED, null));
 
-		onView(withId(R.id.dialog_new_look_media_library))
+		onView(withId(R.id.dialog_new_look_gallery))
 				.perform(click());
 
-		intended(allOf(hasComponent(WebViewActivity.class.getName()),
-				hasExtras(allOf(hasEntry(equalTo(WebViewActivity.INTENT_PARAMETER_URL),
-						equalTo(CATROBAT_CONTENT_LOOKS_URL))))));
+		intended(hasAction(Intent.ACTION_CHOOSER));
 
 		Intents.release();
 	}

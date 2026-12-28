@@ -151,32 +151,30 @@ class Plot {
         if (camera == null)
             return
 
-        val renderer = StageActivity.stageListener.shapeRenderer
-        renderer.color = Color.BLACK
-        renderer.begin(ShapeRenderer.ShapeType.Filled)
+        drawLines(plotQueue, Color.BLACK, screenRatio, camera)
+        drawLines(cutQueue, Color.RED, screenRatio, camera)
+        drawLines(engraveQueue, Color.BLUE, screenRatio, camera)
+        updateSize(camera)
+    }
 
-        while (canRender(plotQueue)) {
-            drawLine(plotQueue, screenRatio, renderer, camera)
-        }
-        renderer.end()
+    fun hasLinesToDraw(): Boolean = canRender(plotQueue) || canRender(cutQueue) || canRender(engraveQueue)
 
-        renderer.color = Color.RED
-        renderer.begin(ShapeRenderer.ShapeType.Filled)
-        while (canRender(cutQueue)) {
-            drawLine(cutQueue, screenRatio, renderer, camera)
-        }
-        renderer.end()
-
-
-        renderer.color = Color.BLUE
-        renderer.begin(ShapeRenderer.ShapeType.Filled)
-        while (canRender(engraveQueue)) {
-            drawLine(engraveQueue, screenRatio, renderer, camera)
-        }
-        renderer.end()
-
+    fun updateSize(camera: Camera) {
         width = camera.viewportWidth
         height = camera.viewportHeight
+    }
+
+    private fun drawLines(queue: Queue<Queue<PointF>>, color: Color, screenRatio: Float, camera: Camera) {
+        if (!canRender(queue)) {
+            return
+        }
+        val renderer = StageActivity.stageListener.shapeRenderer
+        renderer.color = color
+        renderer.begin(ShapeRenderer.ShapeType.Filled)
+        while (canRender(queue)) {
+            drawLine(queue, screenRatio, renderer, camera)
+        }
+        renderer.end()
     }
 
     private fun drawLine(

@@ -586,7 +586,6 @@
     <string formatted="false" name="add_look_object_library">Моя библиотека</string>
     <string formatted="false" name="add_look_draw_new_image">Нарисовать</string>
     <string formatted="false" name="add_look_choose_image">Загрузить из галереи</string>
-    <string formatted="false" name="add_look_media_library">Загрузить из библиотеки</string>
     <string formatted="false" name="add_look_from_local_project">Загрузить из локальных проектов</string>
     <string name="add_look_empty_object">Пустой объект</string>
     <string name="add_look_actors_and_object">Локальные актеры и объекты</string>
@@ -596,7 +595,6 @@
     <string formatted="false" name="add_sound_from_recorder">Записать звук</string>
     <string formatted="false" name="add_sound_choose_file">Выбрать файл</string>
     <string formatted="false" name="add_sound_music">Музыкальный композитор</string>
-    <string formatted="false" name="add_sound_choose_sound">Звуки</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Выбор нот</string>
     <!--  -->
@@ -1191,7 +1189,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Превью сохранено</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Скачивание или повторная конвертация проекта отменены</string>
-    <string formatted="false" name="notification_download_finished">Скачивание успешно завершено</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Этому приложению для правильной работы нужны запрошенные разрешения. Например, блоку камеры нужен доступ к камере устройства, элементу формулы \"местоположение\" нужен доступ к датчику геолокации устройства, а для импорта и экспорта проектов в локальную память приложению нужен доступ к ней на чтение и запись. Вы всегда можете изменить разрешения в настройках устройства.</string>
@@ -1211,7 +1208,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Данные вышивки отсутствуют.</string>
     <string formatted="false" name="error_plot_file_write">Что-то пошло не так при записи SVG-файла плоттера.</string>
     <string formatted="false" name="error_plot_data_not_found">Рисунок плоттера отсутствует.</string>
-    <string formatted="false" name="error_unknown_error">Что-то пошло не так.</string>
     <string formatted="false" name="error_gps_not_available">Данные местоположения недоступны.</string>
     <string formatted="false" name="error_set_description">Что-то пошло не так при сохранении нового описания.</string>
     <string formatted="false" name="error_set_notes_and_credits">Что-то пошло не так при сохранении новых примечаний и авторов.</string>

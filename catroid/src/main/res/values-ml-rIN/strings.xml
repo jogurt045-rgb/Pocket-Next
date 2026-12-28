@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">ലൈബ്രറി</string>
     <string formatted="false" name="add_look_draw_new_image">വരയ്ക്കുക</string>
     <string formatted="false" name="add_look_choose_image">ഗാലറി</string>
-    <string formatted="false" name="add_look_media_library">രൂപങ്ങൾ</string>
     <string formatted="false" name="add_look_from_local_project">ഉപകരണത്തിലെ പ്രോജക്റ്റുകൾ</string>
     <string name="add_look_empty_object">ശൂന്യമായ വസ്തു</string>
     <string name="add_look_actors_and_object">ഉപകരണത്തിലെ കഥാപാത്രങ്ങളും വസ്തുക്കളും</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">ശബ്ദം റെക്കോർഡ് ചെയ്യുക</string>
     <string formatted="false" name="add_sound_choose_file">ഫയൽ തിരഞ്ഞെടുക്കുക</string>
     <string formatted="false" name="add_sound_music">സംഗീത രചന</string>
-    <string formatted="false" name="add_sound_choose_sound">ശബ്ദങ്ങൾ</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">സ്വരം തിരഞ്ഞെടുക്കൽ</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">പ്രിവ്യൂ ചിത്രം സംരക്ഷിച്ചു</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">പ്രോജക്റ്റിന്റെ ഡൗൺലോഡ്/വീണ്ടും കൺവെർട്ട് ചെയ്യൽ റദ്ദാക്കി</string>
-    <string formatted="false" name="notification_download_finished">ഡൗൺലോഡ് വിജയിച്ചു</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">ശരിയായി പ്രവർത്തിക്കാൻ ഈ ആപ്പിന് ആവശ്യപ്പെട്ട അനുമതികൾ വേണം. ഉദാഹരണത്തിന്, ക്യാമറ ബ്ലോക്കിന് ഉപകരണത്തിന്റെ ക്യാമറയിലേക്കും, \"സ്ഥാനം\" എന്ന സൂത്രവാക്യ ഘടകത്തിന് ഉപകരണത്തിന്റെ ഭൂസ്ഥാന സെൻസറിലേക്കും ആക്‌സസ് വേണം. ഉപകരണത്തിന്റെ മെമ്മറിയിലേക്ക് പ്രോജക്റ്റുകൾ എക്സ്പോർട്ട് ചെയ്യാനും അവിടെ നിന്ന് ഇമ്പോർട്ട് ചെയ്യാനും ആപ്പിന് അതിൽ വായിക്കാനും എഴുതാനുമുള്ള ആക്‌സസ് വേണം. ഉപകരണത്തിന്റെ ക്രമീകരണങ്ങളിൽ നിങ്ങൾക്ക് എപ്പോൾ വേണമെങ്കിലും അനുമതികൾ മാറ്റാം.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">എംബ്രോയ്ഡറി ഡാറ്റ കാണുന്നില്ല.</string>
     <string formatted="false" name="error_plot_file_write">SVG പ്ലോട്ട് ഫയൽ എഴുതുമ്പോൾ എന്തോ പിശക് സംഭവിച്ചു.</string>
     <string formatted="false" name="error_plot_data_not_found">പ്ലോട്ട് കാണുന്നില്ല.</string>
-    <string formatted="false" name="error_unknown_error">എന്തോ പിശക് സംഭവിച്ചു.</string>
     <string formatted="false" name="error_gps_not_available">ഭൂസ്ഥാന ഡാറ്റ ലഭ്യമല്ല.</string>
     <string formatted="false" name="error_set_description">പുതിയ വിവരണം സംരക്ഷിക്കുമ്പോൾ എന്തോ പിശക് സംഭവിച്ചു.</string>
     <string formatted="false" name="error_set_notes_and_credits">പുതിയ കുറിപ്പുകളും കടപ്പാടുകളും സംരക്ഷിക്കുമ്പോൾ എന്തോ പിശക് സംഭവിച്ചു.</string>

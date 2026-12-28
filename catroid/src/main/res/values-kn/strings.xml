@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">ಲೈಬ್ರರಿ</string>
     <string formatted="false" name="add_look_draw_new_image">ಚಿತ್ರಿಸಿ</string>
     <string formatted="false" name="add_look_choose_image">ಗ್ಯಾಲರಿ</string>
-    <string formatted="false" name="add_look_media_library">ರೂಪಗಳು</string>
     <string formatted="false" name="add_look_from_local_project">ಸಾಧನದಲ್ಲಿರುವ ಪ್ರಾಜೆಕ್ಟ್‌ಗಳು</string>
     <string name="add_look_empty_object">ಖಾಲಿ ವಸ್ತು</string>
     <string name="add_look_actors_and_object">ಸಾಧನದಲ್ಲಿರುವ ಪಾತ್ರಗಳು ಮತ್ತು ವಸ್ತುಗಳು</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">ಧ್ವನಿಯನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಿ</string>
     <string formatted="false" name="add_sound_choose_file">ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ</string>
     <string formatted="false" name="add_sound_music">ಸಂಗೀತ ರಚನೆಕಾರ</string>
-    <string formatted="false" name="add_sound_choose_sound">ಧ್ವನಿಗಳು</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">ಸ್ವರ ಆಯ್ಕೆ</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">ಪೂರ್ವವೀಕ್ಷಣೆ ಚಿತ್ರವನ್ನು ಉಳಿಸಲಾಗಿದೆ</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">ಪ್ರಾಜೆಕ್ಟ್ ಡೌನ್‌ಲೋಡ್/ಮರುಪರಿವರ್ತನೆಯನ್ನು ರದ್ದುಮಾಡಲಾಗಿದೆ</string>
-    <string formatted="false" name="notification_download_finished">ಡೌನ್‌ಲೋಡ್ ಯಶಸ್ವಿಯಾಗಿದೆ</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">ಈ ಆ್ಯಪ್ ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡಲು ಕೇಳಲಾದ ಅನುಮತಿಗಳು ಅಗತ್ಯವಿವೆ. ಉದಾಹರಣೆಗೆ, ಕ್ಯಾಮರಾ ಬ್ಲಾಕ್‌ಗೆ ಸಾಧನದ ಕ್ಯಾಮರಾದ ಪ್ರವೇಶ ಬೇಕು, \"ಸ್ಥಳ\" ಸೂತ್ರ ಅಂಶಕ್ಕೆ ಸಾಧನದ ಭೌಗೋಳಿಕ ಸ್ಥಳ ಸೆನ್ಸರ್‌ನ ಪ್ರವೇಶ ಬೇಕು, ಮತ್ತು ಸ್ಥಳೀಯ ಮೆಮೊರಿಗೆ ಪ್ರಾಜೆಕ್ಟ್‌ಗಳನ್ನು ಆಮದು ಮತ್ತು ರಫ್ತು ಮಾಡಲು ಆ್ಯಪ್‌ಗೆ ಅದನ್ನು ಓದುವ ಮತ್ತು ಬರೆಯುವ ಪ್ರವೇಶ ಬೇಕು. ನಿಮ್ಮ ಸಾಧನದ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ನೀವು ಯಾವಾಗ ಬೇಕಾದರೂ ಅನುಮತಿಗಳನ್ನು ಬದಲಾಯಿಸಬಹುದು.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">ಕಸೂತಿ ಕಾಣೆಯಾಗಿದೆ.</string>
     <string formatted="false" name="error_plot_file_write">SVG ಪ್ಲಾಟ್ ಫೈಲ್ ಅನ್ನು ಬರೆಯುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
     <string formatted="false" name="error_plot_data_not_found">ಪ್ಲಾಟ್ ಕಾಣೆಯಾಗಿದೆ.</string>
-    <string formatted="false" name="error_unknown_error">ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
     <string formatted="false" name="error_gps_not_available">ಭೌಗೋಳಿಕ ಸ್ಥಳದ ಡೇಟಾ ಲಭ್ಯವಿಲ್ಲ.</string>
     <string formatted="false" name="error_set_description">ಹೊಸ ವಿವರಣೆಯನ್ನು ಉಳಿಸುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
     <string formatted="false" name="error_set_notes_and_credits">ಹೊಸ ಟಿಪ್ಪಣಿಗಳು ಮತ್ತು ಕೃತಜ್ಞತೆಗಳನ್ನು ಉಳಿಸುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>

@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Akorabea</string>
     <string formatted="false" name="add_look_draw_new_image">Twerɛ mfonini</string>
     <string formatted="false" name="add_look_choose_image">Mfonini korabea</string>
-    <string formatted="false" name="add_look_media_library">Nsɛsoɔ</string>
     <string formatted="false" name="add_look_from_local_project">Dwumadie a ɛwɔ afidie yi so</string>
     <string name="add_look_empty_object">Agodini hunu</string>
     <string name="add_look_actors_and_object">Agodifoɔ a ɛwɔ afidie yi so</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Kyere nnyegyeeɛ</string>
     <string formatted="false" name="add_sound_choose_file">Yi fael</string>
     <string formatted="false" name="add_sound_music">Nnwom yɛfoɔ</string>
-    <string formatted="false" name="add_sound_choose_sound">Nnyegyeeɛ</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Nnwom nsɛnkyerɛnne yifoɔ</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Yɛakora mfonini a wode hwɛ kan no so</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Wɔagyae dwumadie ntweeɛ/nsesaeɛ</string>
-    <string formatted="false" name="notification_download_finished">Ntweeɛ no ayɛ yie</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">App yi hia kwan a ɛrebisa no na ama ayɛ adwuma yie. Sɛ nhwɛsoɔ no, Kamera blɔk no hia kwan na ɛde afidie no kamera adi dwuma, fɔmula ade \"baabi a wowɔ\" no hia kwan na ɛde afidie no GPS sɛnsa adi dwuma, na sɛ ɛbɛfa dwumadie aba mu anaa de akɔ abɔnten afiri afidie no korabea mu a, app no hia kwan na ɛkenkan na ɛkyerɛw wɔ hɔ. Wobɛtumi asesa kwan yi daa wɔ w\'afidie no nhyehyɛeɛ mu.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Adepam no nni hɔ.</string>
     <string formatted="false" name="error_plot_file_write">Biribi anyɛ yie berɛ a na yɛrekyerɛw mfonini twerɛ svg fael no.</string>
     <string formatted="false" name="error_plot_data_not_found">Mfonini twerɛ no nni hɔ.</string>
-    <string formatted="false" name="error_unknown_error">Biribi anyɛ yie.</string>
     <string formatted="false" name="error_gps_not_available">Baabi a wowɔ ho data nni hɔ.</string>
     <string formatted="false" name="error_set_description">Biribi anyɛ yie berɛ a na yɛrekora nkyerɛmu foforɔ no so.</string>
     <string formatted="false" name="error_set_notes_and_credits">Biribi anyɛ yie berɛ a na yɛrekora nsɛm ne aseda foforɔ no so.</string>

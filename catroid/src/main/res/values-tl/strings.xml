@@ -518,7 +518,6 @@
     <string formatted="false" name="add_look_object_library">Library</string>
     <string formatted="false" name="add_look_draw_new_image">Gumuhit</string>
     <string formatted="false" name="add_look_choose_image">Gallery</string>
-    <string formatted="false" name="add_look_media_library">Mga itsura</string>
     <string formatted="false" name="add_look_from_local_project">Mga proyekto sa device</string>
     <string name="add_look_empty_object">Walang lamang bagay</string>
     <string name="add_look_actors_and_object">Mga aktor at bagay sa device</string>
@@ -528,7 +527,6 @@
     <string formatted="false" name="add_sound_from_recorder">Mag-record ng tunog</string>
     <string formatted="false" name="add_sound_choose_file">Pumili ng file</string>
     <string formatted="false" name="add_sound_music">Gumawa ng musika</string>
-    <string formatted="false" name="add_sound_choose_sound">Mga tunog</string>
     <!-- NotePickerDialog -->
     <string formatted="false" name="note_picker_title">Pumili ng nota</string>
     <!--  -->
@@ -1109,7 +1107,6 @@
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Na-save ang preview na larawan</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Kinansela ang pag-download/pag-convert ulit ng proyekto</string>
-    <string formatted="false" name="notification_download_finished">Matagumpay na na-download</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Kailangan ng app na ito ang mga hinihinging pahintulot para gumana nang maayos. Halimbawa, kailangan ng Camera block ng access sa camera ng device, kailangan ng formula element na \"lokasyon\" ng access sa geolocation sensor ng device, at para makapag-import at makapag-export ng mga proyekto mula at papunta sa lokal na memory, kailangan ng app ng access para magbasa at magsulat dito. Puwede mong baguhin ang mga pahintulot anumang oras sa mga setting ng device mo.</string>
@@ -1129,7 +1126,6 @@
     <string formatted="false" name="error_embroidery_data_not_found">Walang data ng pagbuburda.</string>
     <string formatted="false" name="error_plot_file_write">Nagkaproblema habang isinusulat ang SVG plot file.</string>
     <string formatted="false" name="error_plot_data_not_found">Walang plot.</string>
-    <string formatted="false" name="error_unknown_error">Nagkaproblema.</string>
     <string formatted="false" name="error_gps_not_available">Hindi available ang data ng lokasyon.</string>
     <string formatted="false" name="error_set_description">Nagkaproblema habang sine-save ang bagong paglalarawan.</string>
     <string formatted="false" name="error_set_notes_and_credits">Nagkaproblema habang sine-save ang bagong mga tala at pagkilala.</string>

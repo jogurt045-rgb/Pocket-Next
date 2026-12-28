@@ -109,7 +109,12 @@
 	    <attr name="bubbleTextAppearance" format="reference" />
 	</declare-styleable>
 
-    <declare-styleable name="AutoScrollableRecyclerView">
-        <attr name="delay" format="integer" />
+    <declare-styleable name="BlockDrawable">
+        <attr name="blockColor" format="color" />
+        <attr name="blockShape" format="enum">
+            <enum name="body" value="0" />
+            <enum name="header" value="1" />
+            <enum name="category" value="2" />
+        </attr>
     </declare-styleable>
 </resources>

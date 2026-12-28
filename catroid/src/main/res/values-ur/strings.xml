@@ -39,7 +39,6 @@
     <string formatted="false" name="next">اگلا</string>
     <string formatted="false" name="ok">ٹھیک ہے</string>
     <string formatted="false" name="done">مکمل</string>
-    <string formatted="false" name="close">بند کریں</string>
     <string formatted="false" name="assistant">معاون</string>
     <string formatted="false" name="yes">ہاں</string>
     <string formatted="false" name="no">نہیں</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">سب کا انتخاب ختم کریں</string>
     <string formatted="false" name="skip">چھوڑیں</string>
     <string formatted="false" name="warning">انتباہ</string>
-    <string formatted="false" name="loading">لوڈ ہو رہا ہے…</string>
     <string formatted="false" name="search_hint">تلاش کریں</string>
     <string formatted="false" name="backpack_add">بستے میں ڈالیں</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">آپ کا ڈاؤن لوڈ کیا ہوا پروجیکٹ پس منظر میں آپ کی آواز سنتا ہے اور انٹرنیٹ پر ڈیٹا بھی بھیجتا ہے۔ ہو سکتا ہے یہ بے ضرر ہو اور پروجیکٹ کے کام کے لیے ضروری ہو۔ پھر بھی براہ کرم یقینی بنائیں کہ پروجیکٹ چلتے وقت آپ جو کچھ کہہ رہے ہیں وہ محفوظ ہے۔ شک کی صورت میں ڈاؤن لوڈ کیا ہوا پروجیکٹ حذف کر دیں۔ اگر آپ کو یقین ہو کہ یہ نقصان دہ ہے تو آپ Catrobat کمیونٹی پلیٹ فارم پر اس پروجیکٹ کے صفحے پر اس کی رپورٹ بھی کر سکتے ہیں۔</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">تبدیلی کے بغیر اپ لوڈ کریں</string>
-    <string formatted="false" name="api_replacement_dialog_accept">کلیدیں بدل کر اپ لوڈ کریں</string>
-    <string formatted="false" name="api_replacement_dialog_warning">اس پروجیکٹ میں ایسے بلاک ہیں جو ویب تک رسائی کرتے ہیں، اور لگتا ہے کہ اس میں API کلیدیں بھی ہیں۔ براہ کرم %1s دیکھیں کہ ان کلیدوں کو اپ لوڈ کرنا کیوں خطرناک ہو سکتا ہے۔</string>
-    <string formatted="false" name="api_replacement">یہاں API کلید درج کریں</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">لاگ آؤٹ کامیاب رہا</string>
     <string formatted="false" name="degrees">ڈگری</string>
     <string formatted="false" name="background">پس منظر</string>
     <string formatted="false" name="landscape">افقی</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">نیا پروجیکٹ</string>
     <string formatted="false" name="main_menu_programs">پروجیکٹس</string>
     <string formatted="false" name="main_menu_help">مدد</string>
-    <string formatted="false" name="explore_share">ہماری کمیونٹی دیکھیں</string>
-    <string formatted="false" name="main_menu_upload">پروجیکٹ اپ لوڈ کریں</string>
     <string formatted="false" name="main_menu_play">پروجیکٹ چلائیں</string>
     <string formatted="false" name="main_menu_rate_app">ہمیں ریٹ کریں!</string>
     <string formatted="false" name="main_menu_terms_of_use">استعمال اور خدمات کی شرائط</string>
     <string formatted="false" name="main_menu_privacy_policy">رازداری کی پالیسی</string>
     <string formatted="false" name="main_menu_about">اس ایپ کے بارے میں</string>
-    <string formatted="false" name="main_menu_login">لاگ ان</string>
-    <string formatted="false" name="main_menu_logout">لاگ آؤٹ</string>
-    <string formatted="false" name="main_menu_scratch_converter">Scratch کنورٹر</string>
     <string formatted="false" name="main_menu_play_store_not_installed">ایپ اسٹور نہیں ملا</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">تیار کردہ بذریعہ</string>
-    <string formatted="false" name="marketing_app_details">اس ایپ کی تفصیلات</string>
-    <string formatted="false" name="marketing_more_on_google_play">ایپ اسٹور پر مزید ایپس</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">اوہو! Huawei AppGallery نہیں کھل سکی، براہ کرم بعد میں دوبارہ کوشش کریں۔</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">NFC ٹیگز</string>
     <!-- Settings activity -->
@@ -211,58 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">ٹیسٹنگ ایکسٹینشن</string>
     <string formatted="false" name="preference_description_test_bricks">ٹیسٹ بنانے کی اجازت دیتا ہے</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">بیٹا</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">اوہو! لگتا ہے پروجیکٹ غائب ہو گیا ہے، یا ہو سکتا ہے آپ کی اس تک رسائی ختم ہو گئی ہو۔</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">اوہو! لگتا ہے پروجیکٹ کے کچھ حصے موجود نہیں ہیں، براہ کرم بعد میں دوبارہ کوشش کریں۔</string>
-    <string formatted="false" name="error_request_timeout">اوہو! ہمارے سرور نے وقت پر جواب نہیں دیا، براہ کرم بعد میں دوبارہ کوشش کریں۔</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">اوہو! پروجیکٹ کنورٹ نہیں ہو سکا، براہ کرم بعد میں دوبارہ کوشش کریں۔</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">اوہو! %1$s کنورٹ نہیں ہو سکا، براہ کرم بعد میں دوبارہ کوشش کریں۔</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">اس ایپ کا آپ کا ورژن پرانا ہے۔ ہمارا Scratch کنورٹر صرف تازہ ترین ورژن پر کام کرتا ہے۔ براہ کرم ایپ اپ ڈیٹ کریں۔</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">میں یہ Scratch پروجیکٹ نہیں کھول سکا۔ لگتا ہے کہ آپ نے Scratch پروجیکٹ کا کنورژن/ڈاؤن لوڈ منسوخ کر دیا ہے، یا اس دوران پروجیکٹ کا نام بدل دیا/اسے حذف کر دیا ہے۔</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">آپ یہ پروجیکٹ ابھی نہیں کھول سکتے۔ براہ کرم اس کے ڈاؤن لوڈ ہونے تک انتظار کریں۔</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">آپ یہ پروجیکٹ ابھی نہیں کھول سکتے۔ براہ کرم پہلے اسے ڈاؤن لوڈ کریں اور پھر کھولیں۔</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">میں %1$s کنورٹ نہیں کر سکا۔ لگتا ہے یہ %2$s سے پہلے کا کوئی پرانا Scratch پروجیکٹ ہے۔ براہ کرم کوئی اور آزمائیں۔</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">آپ ایک وقت میں %d سے زیادہ پروجیکٹ کنورٹ نہیں کر سکتے۔ براہ کرم پہلے جاری کنورژن مکمل ہونے کا انتظار کریں۔</item>
-        <item quantity="other">آپ ایک وقت میں %d سے زیادہ پروجیکٹس کنورٹ نہیں کر سکتے۔ براہ کرم پہلے جاری کنورژنز مکمل ہونے کا انتظار کریں۔</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">آپ یہ پروجیکٹ نہیں کھول سکتے کیونکہ یہ درست طریقے سے کنورٹ نہیں ہوا۔ براہ کرم اسے دوبارہ کنورٹ کرنے کی کوشش کریں۔</string>
-    <string formatted="false" name="search_failed">کچھ نہیں ملا، براہ کرم بعد میں دوبارہ کوشش کریں۔</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">سرور سے کنکشن ختم ہو گیا۔</string>
-    <string formatted="false" name="connection_failed">ہم اس وقت آپ کو سرور سے منسلک نہیں کر سکتے، براہ کرم بعد میں دوبارہ کوشش کریں۔</string>
-    <string formatted="false" name="authentication_failed">لگتا ہے سروس سے آپ کے کنکشن میں کوئی مسئلہ ہے۔ براہ کرم Catrobat ٹیم سے رابطہ کریں۔</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">%d Scratch پروجیکٹ قطار میں شامل کر دیا گیا…</item>
-        <item quantity="other">%d Scratch پروجیکٹس قطار میں شامل کر دیے گئے…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Scratch پروجیکٹ کا کنورژن شروع ہو گیا…</string>
-    <string formatted="false" name="convert">کنورٹ کریں</string>
-    <string formatted="false" name="converting">کنورٹ ہو رہا ہے…</string>
-    <string formatted="false" name="status_scheduled">شیڈول شدہ</string>
-    <string formatted="false" name="status_waiting_for_worker">کسی فارغ ورکر کی تلاش جاری ہے… براہ کرم انتظار کریں…</string>
-    <string formatted="false" name="status_started">شروع ہو گیا…</string>
-    <string formatted="false" name="status_conversion_finished">کنورژن مکمل ہو گیا</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">جاری: %d کام</item>
-        <item quantity="other">جاری: %d کام</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">مکمل: %d کام</item>
-        <item quantity="other">مکمل: %d کام</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">کنورژن ناکام ہو گیا!</string>
-    <string formatted="false" name="status_downloading">ڈاؤن لوڈ ہو رہا ہے…</string>
-    <string formatted="false" name="status_download_finished">ڈاؤن لوڈ مکمل ہو گیا۔</string>
-    <string formatted="false" name="status_download_canceled">ڈاؤن لوڈ منسوخ ہو گیا!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">جاری</string>
-    <string formatted="false" name="scratch_programs_finished_title">کنورٹ شدہ پروجیکٹس</string>
-    <string formatted="false" name="by_x">از %1$s</string>
-    <string formatted="false" name="warning_program_visibility">انتباہ:\nلگتا ہے یہ ایک نجی پروجیکٹ ہے۔ آپ اسے کنورٹ کرنے کی کوشش کر سکتے ہیں، لیکن ہو سکتا ہے یہ کام نہ کرے۔</string>
-    <string formatted="false" name="instructions">ہدایات</string>
-    <string formatted="false" name="notes_and_credits">نوٹس اور کریڈٹس</string>
-    <string formatted="false" name="shared_at_x">شیئر کیا گیا: %1$s</string>
-    <string formatted="false" name="modified_at_x">ترمیم کی گئی: %1$s</string>
-    <string formatted="false" name="remixes">ریمکسز</string>
     <!--  -->
     <string formatted="false" name="author">مصنف:</string>
     <string formatted="false" name="screen_size">اسٹیج کا سائز:</string>
@@ -289,7 +218,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">ہماری ایپ استعمال کرنے کے لیے ہماری استعمال اور خدمات کی شرائط قبول کرنا ضروری ہے۔ لیکن اگر آپ ایسا کرنا مناسب نہیں سمجھتے تو آپ ہماری مفت ویب سروسز یہاں استعمال کر سکتے ہیں:</string>
     <string formatted="false" name="wtf_error">ایک غیر متوقع خرابی پیش آئی: میں نمونے کا پروجیکٹ بحال نہیں کر سکا۔</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">پروجیکٹ کاپی کرتے وقت خرابی پیش آئی</string>
@@ -306,7 +234,6 @@
     <string formatted="false" name="am_copy">کاپی کریں</string>
     <string formatted="false" name="am_delete">حذف کریں</string>
     <string formatted="false" name="am_rename">نام بدلیں</string>
-    <string formatted="false" name="am_convert">کنورٹ کریں</string>
     <string formatted="false" name="am_merge">ضم کریں</string>
     <string formatted="false" name="dialog_confirm_delete">آپ اسے کالعدم نہیں کر سکیں گے!</string>
     <string formatted="false" name="list_headline_sprites">کردار اور اشیاء</string>
@@ -606,11 +533,6 @@
     <string formatted="false" name="note_picker_title">سُر منتخب کریں</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">ایپ کو ریٹ کریں</string>
-    <string formatted="false" name="rating_google_play_dialog_text">اگر آپ کو یہ ایپ پسند ہے تو براہ کرم ایپ اسٹور پر ہمیں ریٹ کریں۔</string>
-    <string formatted="false" name="rating_dialog_rate_now">ابھی</string>
-    <string formatted="false" name="rating_dialog_rate_later">بعد میں</string>
-    <string formatted="false" name="rating_dialog_rate_never">کبھی نہیں</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">استعمال اور خدمات کی شرائط</string>
@@ -632,12 +554,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">کوئی نیٹ ورک نہیں</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">پروجیکٹ اپ لوڈ کریں</string>
-    <string formatted="false" name="upload_description">تفصیل:</string>
-    <string formatted="false" name="upload_notes_and_credits">نوٹس اور کریڈٹس:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">آپ نے یہ پروجیکٹ کیسے بنایا؟ کیا آپ نے دوسروں کے خیالات، اسکرپٹس یا آرٹ ورک استعمال کیے؟ یہاں ان کا شکریہ ادا کریں۔</string>
-    <string formatted="false" name="upload_tag_dialog_title">براہ کرم زیادہ سے زیادہ تین زمرے منتخب کریں</string>
-    <string formatted="false" name="upload_tags_maximum_error">3 سے زیادہ ٹیگز منتخب کرنا ممکن نہیں ہے۔</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">پروجیکٹ برآمد کریں</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -676,29 +592,8 @@
     <string formatted="false" name="play_scene_dialog_current">موجودہ منظر (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">صارف نام</string>
-    <string formatted="false" name="password">پاس ورڈ</string>
-    <string formatted="false" name="reset_password">پاس ورڈ ری سیٹ کریں</string>
-    <string formatted="false" name="register_terms">رجسٹر کر کے آپ ہماری اس دستاویز سے اتفاق کرتے ہیں:</string>
-    <string formatted="false" name="register_code_terms_of_use_text">استعمال اور خدمات کی شرائط</string>
-    <string formatted="false" name="login">لاگ ان</string>
-    <string formatted="false" name="register">رجسٹر کریں</string>
-    <string formatted="false" name="sign_in_or">یا</string>
-    <string formatted="false" name="show_password">پاس ورڈ دکھائیں</string>
-    <string formatted="false" name="sign_in_error">سائن ان کے دوران کچھ غلط ہو گیا۔</string>
-    <string formatted="false" name="sign_in_wrong_credentials">غلط صارف نام یا پاس ورڈ۔</string>
-    <string formatted="false" name="sign_in_account_suspended">آپ کا اکاؤنٹ معطل کر دیا گیا ہے، اس لیے آپ فی الحال سائن ان نہیں کر سکتے۔</string>
-    <string formatted="false" name="error_google_plus_sign_in">Google سائن ان میں خرابی۔ اسٹیٹس: %s</string>
-    <string formatted="false" name="error_register_empty_username">صارف نام خالی ہے</string>
-    <string formatted="false" name="error_register_invalid_username">صارف نام میں صرف حروف (a–z)، اعداد (0–9)، ڈیش (-)، انڈر اسکور (_) اور نقطے (.) ہونے چاہئیں۔</string>
-    <string formatted="false" name="error_register_empty_password">پاس ورڈ کا خانہ خالی ہے</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">پاس ورڈ کم از کم 6 حروف کا ہونا چاہیے</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">پروجیکٹ موجود ہے۔</string>
-    <string formatted="false" name="overwrite_text">اس نام کا پروجیکٹ پہلے سے موجود ہے۔</string>
-    <string formatted="false" name="overwrite_replace">پروجیکٹ کو اوور رائٹ کریں</string>
-    <string formatted="false" name="overwrite_rename">نیا نام منتخب کریں</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">بے عنوان گانا</string>
@@ -1213,35 +1108,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">پیش منظر کی تصویر محفوظ ہو گئی</string>
-    <string formatted="false" name="notification_download_project_cancel">پروجیکٹ کا ڈاؤن لوڈ منسوخ کریں</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">پروجیکٹ کا ڈاؤن لوڈ/دوبارہ کنورژن منسوخ کر دیا گیا</string>
-    <string formatted="false" name="notification_upload_title_pending">"اپ لوڈ ہو رہا ہے"</string>
-    <string formatted="false" name="notification_upload_title_finished">"یہ دیکھیں:"</string>
-    <string formatted="false" name="notification_upload_pending">اپ لوڈ جاری ہے</string>
-    <string formatted="false" name="notification_upload_finished">اپ لوڈ کامیاب رہا</string>
-    <string formatted="false" name="notification_upload_rejected">اپ لوڈ کیا گیا پروجیکٹ مسترد کر دیا گیا</string>
-    <string formatted="false" name="notification_upload_retry">دوبارہ کوشش کریں</string>
-    <string formatted="false" name="notification_open_play_store">ایپ اسٹور کھولیں</string>
-    <string formatted="false" name="notification_download_title_pending">"ڈاؤن لوڈ ہو رہا ہے"</string>
-    <string formatted="false" name="notification_download_pending">ڈاؤن لوڈ جاری ہے</string>
     <string formatted="false" name="notification_download_finished">ڈاؤن لوڈ کامیاب رہا</string>
-    <string formatted="false" name="notification_title_open">"کھولیں"</string>
-    <string formatted="false" name="size_of_project">سائز:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">اس ایپ کو درست طریقے سے کام کرنے کے لیے مانگی گئی اجازتوں کی ضرورت ہے۔ مثلاً کیمرا بلاک کو ڈیوائس کے کیمرے تک رسائی چاہیے، \"محل وقوع\" والے فارمولا عنصر کو ڈیوائس کے جغرافیائی محل وقوع کے سینسر تک رسائی چاہیے، اور ڈیوائس کی میموری سے پروجیکٹس درآمد اور برآمد کرنے کے لیے ایپ کو اسے پڑھنے اور اس میں لکھنے کی اجازت چاہیے۔ آپ اپنی ڈیوائس کی ترتیبات میں کسی بھی وقت اجازتیں تبدیل کر سکتے ہیں۔</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">پروجیکٹ اپ لوڈ کرتے وقت کچھ غلط ہو گیا۔</string>
-    <string formatted="false" name="error_project_upload_rate_limit">بہت زیادہ اپ لوڈز۔ براہ کرم چند منٹ انتظار کریں اور دوبارہ کوشش کریں۔</string>
-    <string formatted="false" name="error_project_upload_verify_email">پروجیکٹ شیئر کرنے سے پہلے براہ کرم اپنے ای میل پتے کی تصدیق کریں۔ ہم نے آپ کو تصدیقی لنک بھیج دیا ہے۔</string>
-    <string formatted="false" name="error_project_upload_account_suspended">آپ کا اکاؤنٹ معطل کر دیا گیا ہے، اس لیے آپ فی الحال پروجیکٹس شیئر نہیں کر سکتے۔</string>
-    <string formatted="false" name="error_project_upload_parental_consent">پروجیکٹس شیئر کرنے سے پہلے آپ کے والدین کو ابھی آپ کے اکاؤنٹ کی تصدیق کرنی ہوگی۔</string>
-    <string formatted="false" name="error_project_upload_complete_registration">پروجیکٹ شیئر کرنے سے پہلے براہ کرم اپنی رجسٹریشن مکمل کریں۔</string>
-    <string formatted="false" name="error_project_upload_login_required">آپ کا سیشن ختم ہو گیا ہے۔ براہ کرم دوبارہ لاگ ان کریں اور اپ لوڈ دوبارہ کرنے کی کوشش کریں۔</string>
-    <string formatted="false" name="error_project_too_large_for_upload">پروجیکٹ کا سائز %1$s ہے، جو %2$s MB کی اپ لوڈ حد سے زیادہ ہے۔ براہ کرم شیئر کرنے سے پہلے پروجیکٹ کا سائز کم کریں۔</string>
-    <string formatted="false" name="error_project_download">پروجیکٹ ڈاؤن لوڈ کرتے وقت کچھ غلط ہو گیا۔</string>
-    <string formatted="false" name="error_project_already_in_queue">"پروجیکٹ %s پہلے سے قطار میں ہے۔"</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"آپ کا ڈاؤن لوڈ شروع نہیں ہو سکا، لگتا ہے ہمارے سرور میں کوئی مسئلہ ہے۔"</string>
     <string formatted="false" name="error_new_project">نیا پروجیکٹ بناتے وقت کچھ غلط ہو گیا۔</string>
     <string formatted="false" name="error_rename_scene">منظر کا نام بدلتے وقت کچھ غلط ہو گیا۔</string>
     <string formatted="false" name="error_load_project">پروجیکٹ لوڈ کرتے وقت کچھ غلط ہو گیا۔</string>
@@ -1249,7 +1121,6 @@
     <string formatted="false" name="error_internet_connection">ایک نامعلوم خرابی پیش آئی۔ اپنا انٹرنیٹ کنکشن چیک کریں۔</string>
     <string formatted="false" name="error_project_compatibility">یہ پروجیکٹ ایپ کے اس ورژن کے ساتھ مطابقت نہیں رکھتا۔</string>
     <string formatted="false" name="error_outdated_version">ایپ کا یہ ورژن پرانا ہے۔ ابھی اپ ڈیٹ کریں؟</string>
-    <string formatted="false" name="error_upload_project_with_default_name">آپ \"%s\" نام والا پروجیکٹ اپ لوڈ نہیں کر سکتے۔ براہ کرم پروجیکٹ کا نام بدلیں۔</string>
     <string formatted="false" name="error_upload_default_project">آپ بغیر تبدیلی کے مثالی پروجیکٹ اپ لوڈ نہیں کر سکتے۔ براہ کرم کچھ تبدیل کریں اور دوبارہ کوشش کریں۔</string>
     <string formatted="false" name="error_adding_brick">یہ بلاک شامل کرتے وقت کچھ غلط ہو گیا۔</string>
     <string formatted="false" name="error_copying_brick">یہ بلاک کاپی کرتے وقت کچھ غلط ہو گیا۔</string>
@@ -1262,7 +1133,6 @@
     <string formatted="false" name="error_gps_not_available">جغرافیائی محل وقوع کا ڈیٹا دستیاب نہیں ہے۔</string>
     <string formatted="false" name="error_set_description">نئی تفصیل محفوظ کرتے وقت کچھ غلط ہو گیا۔</string>
     <string formatted="false" name="error_set_notes_and_credits">نئے نوٹس اور کریڈٹس محفوظ کرتے وقت کچھ غلط ہو گیا۔</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp انسٹال نہیں ہے</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">یہ اسکرپٹ Chromecast پروجیکٹ میں شامل نہیں کیا جا سکتا۔</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1980,16 +1850,8 @@
     <string formatted="false" name="deletion_alert_title">حذف کریں؟</string>
     <string formatted="false" name="deletion_alert_text">ایسا متغیر یا فہرست حذف کرنے سے جو ابھی استعمال میں ہو، خرابیاں پیدا ہو سکتی ہیں۔ آپ اسے کالعدم نہیں کر سکیں گے!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">آپ کا پروجیکٹ ایپ کی شیئرنگ سائٹ پر اپ لوڈ ہو جاتا ہے جہاں دوسرے اسے استعمال اور ڈاؤن لوڈ کر سکتے ہیں۔ آپ اپنا پروجیکٹ ایک الگ ایپ کے طور پر بھی ڈاؤن لوڈ کر سکتے ہیں۔</string>
-    <string formatted="false" name="progress_upload_dialog_processing">سرور پر پروسیس ہو رہا ہے…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">اپ لوڈ ناکام ہو گیا۔ اپ لوڈ کی سہولت اس وقت دستیاب نہیں ہے۔ براہ کرم بعد میں دوبارہ کوشش کریں۔</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">پروجیکٹ دکھائیں</string>
-    <string name="upload_progress_percent">%1$d%%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">جو پروجیکٹ آپ اپ لوڈ کرنے کی کوشش کر رہے ہیں وہ کمیونٹی پلیٹ فارم پر بالکل اسی شکل میں پہلے سے موجود ہے۔ اپنا ریمکس کیا ہوا پروجیکٹ اپ لوڈ کرنے سے پہلے براہ کرم اس میں تبدیلی کریں، بہتر ہے کہ اسے بہتر بنا کر۔</string>
-    <string formatted="false" name="unchanged_upload_info">براہ کرم کمیونٹی سائٹ کے کریڈٹس والے حصے میں یا پروجیکٹ کے اختیارات میں اصل مصنف کے لیے کچھ اچھے الفاظ لکھنے پر غور کریں۔ یاد رہے کہ آپ کے کامیاب اپ لوڈ کے بعد اس صارف کو اطلاع ملے گی۔</string>
-    <string formatted="false" name="unchanged_upload_url">ریمکسز کے بارے میں مزید جاننے کے لیے براہ کرم %1s دیکھیں۔</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">سمجھ گیا</string>
@@ -2015,7 +1877,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">انٹرنیٹ کنکشن نہیں ہے۔ یقینی بنائیں کہ Wi-Fi یا موبائل ڈیٹا آن ہے۔</string>
     <string formatted="false" name="edit">ترمیم کریں</string>
     <string formatted="false" name="data_value">قدر</string>
     <string formatted="false" name="category_recently_used">حال ہی میں استعمال شدہ</string>

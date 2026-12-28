@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Следно</string>
     <string formatted="false" name="ok">Во ред</string>
     <string formatted="false" name="done">Готово</string>
-    <string formatted="false" name="close">Затвори</string>
     <string formatted="false" name="assistant">Асистент</string>
     <string formatted="false" name="yes">Да</string>
     <string formatted="false" name="no">Не</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Поништи го изборот</string>
     <string formatted="false" name="skip">прескокни</string>
     <string formatted="false" name="warning">Предупредување</string>
-    <string formatted="false" name="loading">Се вчитува…</string>
     <string formatted="false" name="search_hint">Пребарај</string>
     <string formatted="false" name="backpack_add">Додај во ранецот</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">Проектот што го преземе те слуша во позадина и испраќа податоци на интернет. Тоа може да е безопасно и потребно за она што проектот треба да го прави. Сепак, внимавај што зборуваш додека проектот работи. Ако се сомневаш, избриши го преземениот проект. Ако си сигурен дека е штетен, можеш и да го пријавиш на неговата страница на платформата на заедницата Catrobat.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Прикачи без промена</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Прикачи со заменети клучеви</string>
-    <string formatted="false" name="api_replacement_dialog_warning">Проектот содржи блокови што пристапуваат до интернет, а изгледа содржи и API-клучеви. Види %1s зошто прикачувањето на овие клучеви може да е опасно.</string>
-    <string formatted="false" name="api_replacement">внеси го API-клучот тука</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">Успешно се одјави</string>
     <string formatted="false" name="degrees">степени</string>
     <string formatted="false" name="background">Позадина</string>
     <string formatted="false" name="landscape">хоризонтално</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Нов проект</string>
     <string formatted="false" name="main_menu_programs">Проекти</string>
     <string formatted="false" name="main_menu_help">Помош</string>
-    <string formatted="false" name="explore_share">Истражи ја нашата заедница</string>
-    <string formatted="false" name="main_menu_upload">Прикачи проект</string>
     <string formatted="false" name="main_menu_play">Стартувај проект</string>
     <string formatted="false" name="main_menu_rate_app">Оцени нè!</string>
     <string formatted="false" name="main_menu_terms_of_use">Услови за користење</string>
     <string formatted="false" name="main_menu_privacy_policy">Политика за приватност</string>
     <string formatted="false" name="main_menu_about">За апликацијата</string>
-    <string formatted="false" name="main_menu_login">Најава</string>
-    <string formatted="false" name="main_menu_logout">Одјава</string>
-    <string formatted="false" name="main_menu_scratch_converter">Конвертор за Scratch</string>
     <string formatted="false" name="main_menu_play_store_not_installed">Не е пронајдена продавница за апликации</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">Создадено со</string>
-    <string formatted="false" name="marketing_app_details">Детали за апликацијата</string>
-    <string formatted="false" name="marketing_more_on_google_play">Повеќе апликации во продавницата</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Упс! Не успеав да ја отворам Huawei AppGallery. Обиди се повторно подоцна.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">NFC-ознаки</string>
     <!-- Settings activity -->
@@ -211,58 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Проширување за тестирање</string>
     <string formatted="false" name="preference_description_test_bricks">Овозможува создавање тестови</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">БЕТА</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Упс! Изгледа дека проектот исчезнал или повеќе немаш пристап до него.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Упс! Изгледа дека недостасуваат делови од проектот. Обиди се повторно подоцна.</string>
-    <string formatted="false" name="error_request_timeout">Упс! Нашиот сервер не одговори навреме. Обиди се повторно подоцна.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Упс! Не успеав да го конвертирам проектот. Обиди се повторно подоцна.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Упс! Не успеав да го конвертирам %1$s. Обиди се повторно подоцна.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">Твојата верзија на апликацијата е застарена. Нашиот конвертор за Scratch работи само со најновата верзија. Ажурирај ја апликацијата.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Не можев да го отворам овој проект од Scratch. Изгледа дека го откажа конвертирањето/преземањето на проектот од Scratch или во меѓувреме го преименува/избриша проектот.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Сè уште не можеш да го отвориш проектот. Почекај додека не се преземе.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Сè уште не можеш да го отвориш проектот. Прво преземи го, па потоа отвори го.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">Не можев да го конвертирам %1$s. Изгледа дека ова е стар проект од Scratch, направен пред %2$s. Пробај друг.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">Не можеш да конвертираш повеќе од %d проект истовремено. Прво почекај да завршат тековните конвертирања.</item>
-        <item quantity="other">Не можеш да конвертираш повеќе од %d проекти истовремено. Прво почекај да завршат тековните конвертирања.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">Не можеш да го отвориш проектот затоа што не беше правилно конвертиран. Обиди се повторно да го конвертираш.</string>
-    <string formatted="false" name="search_failed">Ништо не е пронајдено. Обиди се повторно подоцна.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">Врската со серверот е прекината.</string>
-    <string formatted="false" name="connection_failed">Моментално не можеме да те поврземе со серверот. Обиди се повторно подоцна.</string>
-    <string formatted="false" name="authentication_failed">Изгледа дека има проблем со твојата врска до услугата. Контактирај со тимот на Catrobat.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">Додаден е %d проект од Scratch во редицата…</item>
-        <item quantity="other">Додадени се %d проекти од Scratch во редицата…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Започна конвертирањето на проектот од Scratch…</string>
-    <string formatted="false" name="convert">Конвертирај</string>
-    <string formatted="false" name="converting">Се конвертира…</string>
-    <string formatted="false" name="status_scheduled">Закажано</string>
-    <string formatted="false" name="status_waiting_for_worker">Се бара слободен работник… Почекај…</string>
-    <string formatted="false" name="status_started">Започнато…</string>
-    <string formatted="false" name="status_conversion_finished">Конвертирањето е завршено</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">Во тек: %d задача</item>
-        <item quantity="other">Во тек: %d задачи</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">Завршено: %d задача</item>
-        <item quantity="other">Завршено: %d задачи</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Конвертирањето не успеа!</string>
-    <string formatted="false" name="status_downloading">Се презема…</string>
-    <string formatted="false" name="status_download_finished">Преземањето е завршено.</string>
-    <string formatted="false" name="status_download_canceled">Преземањето е откажано!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">Во тек</string>
-    <string formatted="false" name="scratch_programs_finished_title">Конвертирани проекти</string>
-    <string formatted="false" name="by_x">од %1$s</string>
-    <string formatted="false" name="warning_program_visibility">ПРЕДУПРЕДУВАЊЕ:\nИзгледа дека ова е приватен проект. Можеш да пробаш да го конвертираш, но можеби нема да успее.</string>
-    <string formatted="false" name="instructions">Упатства</string>
-    <string formatted="false" name="notes_and_credits">Белешки и заслуги</string>
-    <string formatted="false" name="shared_at_x">Споделено: %1$s</string>
-    <string formatted="false" name="modified_at_x">Изменето: %1$s</string>
-    <string formatted="false" name="remixes">Ремикси</string>
     <!--  -->
     <string formatted="false" name="author">Автор:</string>
     <string formatted="false" name="screen_size">Големина на бината:</string>
@@ -289,7 +218,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">За да ја користиш нашата апликација, мора да ги прифатиш нашите Услови за користење. Ако не сакаш да го направиш тоа, можеш да ги користиш нашите бесплатни веб-услуги на</string>
     <string formatted="false" name="wtf_error">Се случи неочекувана грешка: не можев да го вратам примерниот проект.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Се случи грешка при копирањето на проектот</string>
@@ -306,7 +234,6 @@
     <string formatted="false" name="am_copy">Копирај</string>
     <string formatted="false" name="am_delete">Избриши</string>
     <string formatted="false" name="am_rename">Преименувај</string>
-    <string formatted="false" name="am_convert">Конвертирај</string>
     <string formatted="false" name="am_merge">Спои</string>
     <string formatted="false" name="dialog_confirm_delete">Ова не може да се врати!</string>
     <string formatted="false" name="list_headline_sprites">Ликови и објекти</string>
@@ -606,11 +533,6 @@
     <string formatted="false" name="note_picker_title">Избор на нота</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">Оцени ја апликацијата</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Ако ти се допаѓа апликацијата, оцени нè во продавницата за апликации.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Сега</string>
-    <string formatted="false" name="rating_dialog_rate_later">Подоцна</string>
-    <string formatted="false" name="rating_dialog_rate_never">Никогаш</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Услови за користење</string>
@@ -632,12 +554,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Нема мрежа</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Прикачи проект</string>
-    <string formatted="false" name="upload_description">Опис:</string>
-    <string formatted="false" name="upload_notes_and_credits">Белешки и заслуги:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Како го создаде овој проект? Дали користеше идеи, скрипти или слики од други луѓе? Заблагодари им се тука.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Избери најмногу три категории</string>
-    <string formatted="false" name="upload_tags_maximum_error">Не можеш да избереш повеќе од 3 ознаки.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Извези проект</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -676,29 +592,8 @@
     <string formatted="false" name="play_scene_dialog_current">Тековна сцена (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Корисничко име</string>
-    <string formatted="false" name="password">Лозинка</string>
-    <string formatted="false" name="reset_password">Ресетирај ја лозинката</string>
-    <string formatted="false" name="register_terms">Со регистрирањето се согласуваш со нашите</string>
-    <string formatted="false" name="register_code_terms_of_use_text">Услови за користење</string>
-    <string formatted="false" name="login">Најава</string>
-    <string formatted="false" name="register">Регистрирај се</string>
-    <string formatted="false" name="sign_in_or">или</string>
-    <string formatted="false" name="show_password">Прикажи ја лозинката</string>
-    <string formatted="false" name="sign_in_error">Нешто тргна наопаку при најавувањето.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Погрешно корисничко име или лозинка.</string>
-    <string formatted="false" name="sign_in_account_suspended">Твојата сметка е суспендирана, па моментално не можеш да се најавиш.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Грешка при најава со Google. Статус: %s</string>
-    <string formatted="false" name="error_register_empty_username">Празно корисничко име</string>
-    <string formatted="false" name="error_register_invalid_username">Корисничкото име смее да содржи само букви (a–z), бројки (0–9), цртички (-), долни црти (_) и точки (.).</string>
-    <string formatted="false" name="error_register_empty_password">Полето за лозинка е празно</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Лозинката мора да има најмалку 6 знаци</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">Проектот постои.</string>
-    <string formatted="false" name="overwrite_text">Веќе постои проект со ова име.</string>
-    <string formatted="false" name="overwrite_replace">Презапиши го проектот</string>
-    <string formatted="false" name="overwrite_rename">Избери ново име</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Песна без наслов</string>
@@ -1213,35 +1108,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Сликата за преглед е зачувана</string>
-    <string formatted="false" name="notification_download_project_cancel">Откажи го преземањето на проектот</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Преземањето/повторното конвертирање на проектот е откажано</string>
-    <string formatted="false" name="notification_upload_title_pending">"Се прикачува"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Погледни"</string>
-    <string formatted="false" name="notification_upload_pending">Прикачувањето е во тек</string>
-    <string formatted="false" name="notification_upload_finished">Успешно прикачување</string>
-    <string formatted="false" name="notification_upload_rejected">Прикачениот проект е одбиен</string>
-    <string formatted="false" name="notification_upload_retry">Обиди се повторно</string>
-    <string formatted="false" name="notification_open_play_store">Отвори продавница за апликации</string>
-    <string formatted="false" name="notification_download_title_pending">"Се презема"</string>
-    <string formatted="false" name="notification_download_pending">Преземањето е во тек</string>
     <string formatted="false" name="notification_download_finished">Успешно преземање</string>
-    <string formatted="false" name="notification_title_open">"Отвори"</string>
-    <string formatted="false" name="size_of_project">Големина:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">На апликацијата ѝ се потребни побараните дозволи за да работи правилно. На пример, блокот „Камера“ има потреба од пристап до камерата на уредот, елементот на формулата „локација“ има потреба од пристап до сензорот за геолокација, а за увезување и извезување проекти од и во локалната меморија, апликацијата има потреба од пристап за читање и запишување во неа. Дозволите секогаш можеш да ги промениш во поставките на уредот.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Нешто тргна наопаку при прикачувањето на проектот.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Премногу прикачувања. Почекај неколку минути и обиди се повторно.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Потврди ја твојата адреса за е-пошта пред да споделиш проект. Ти испративме врска за потврда.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">Твојата сметка е суспендирана, па моментално не можеш да споделуваш проекти.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Твоите родители сè уште треба да ја потврдат твојата сметка пред да можеш да споделуваш проекти.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Заврши ја регистрацијата пред да споделиш проект.</string>
-    <string formatted="false" name="error_project_upload_login_required">Твојата сесија истече. Најави се повторно и обиди се повторно со прикачувањето.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">Големината на проектот (%1$s) го надминува ограничувањето за прикачување од %2$s MB. Намали ја големината на проектот пред да го споделиш.</string>
-    <string formatted="false" name="error_project_download">Нешто тргна наопаку при преземањето на проектот.</string>
-    <string formatted="false" name="error_project_already_in_queue">"Проектот %s веќе е во редицата."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Преземањето не можеше да започне, изгледа дека има проблем со нашиот сервер."</string>
     <string formatted="false" name="error_new_project">Нешто тргна наопаку при создавањето нов проект.</string>
     <string formatted="false" name="error_rename_scene">Нешто тргна наопаку при преименувањето на сцената.</string>
     <string formatted="false" name="error_load_project">Нешто тргна наопаку при вчитувањето на проектот.</string>
@@ -1249,7 +1121,6 @@
     <string formatted="false" name="error_internet_connection">Се случи непозната грешка. Провери ја врската со интернет.</string>
     <string formatted="false" name="error_project_compatibility">Проектот не е компатибилен со оваа верзија на апликацијата.</string>
     <string formatted="false" name="error_outdated_version">Оваа верзија на апликацијата е застарена. Да се ажурира сега?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">Не можеш да прикачиш проект со името \"%s\". Преименувај го проектот.</string>
     <string formatted="false" name="error_upload_default_project">Не можеш да прикачиш непроменет примерен проект. Промени нешто и обиди се повторно.</string>
     <string formatted="false" name="error_adding_brick">Нешто тргна наопаку при додавањето на овој блок.</string>
     <string formatted="false" name="error_copying_brick">Нешто тргна наопаку при копирањето на овој блок.</string>
@@ -1262,7 +1133,6 @@
     <string formatted="false" name="error_gps_not_available">Податоците за геолокација не се достапни.</string>
     <string formatted="false" name="error_set_description">Нешто тргна наопаку при зачувувањето на новиот опис.</string>
     <string formatted="false" name="error_set_notes_and_credits">Нешто тргна наопаку при зачувувањето на новите белешки и заслуги.</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp не е инсталиран</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Оваа скрипта не може да се додаде во проект за Chromecast.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1980,16 +1850,8 @@
     <string formatted="false" name="deletion_alert_title">Да се избрише?</string>
     <string formatted="false" name="deletion_alert_text">Бришењето променлива или листа што сè уште се користи може да предизвика грешки. Ова не може да се врати!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">Твојот проект се прикачува на веб-страницата за споделување, каде што другите можат да го користат и преземат. Можеш да го преземеш проектот и како самостојна апликација.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">Се обработува на серверот…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Прикачувањето не успеа. Функцијата за прикачување моментално не е достапна. Обиди се повторно подоцна.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Прикажи го проектот</string>
-    <string name="upload_progress_percent">%1$d%%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Проектот што се обидуваш да го прикачиш веќе постои на платформата на заедницата во истиот облик. Промени го проектот, најдобро подобри го, пред да го прикачиш твојот ремикс.</string>
-    <string formatted="false" name="unchanged_upload_info">Би било убаво да му напишеш неколку љубезни зборови на оригиналниот автор во делот „Заслуги“ на страницата на заедницата или во опциите за проектот. Корисникот ќе добие известување откако успешно ќе го прикачиш проектот.</string>
-    <string formatted="false" name="unchanged_upload_url">За да дознаеш повеќе за ремиксите, посети %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Разбрав</string>
@@ -2015,7 +1877,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">Нема врска со интернет. Провери дали е вклучен Wi-Fi или мобилниот интернет.</string>
     <string formatted="false" name="edit">Уреди</string>
     <string formatted="false" name="data_value">Вредност</string>
     <string formatted="false" name="category_recently_used">Неодамна користени</string>

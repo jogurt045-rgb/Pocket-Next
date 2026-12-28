@@ -40,7 +40,6 @@
     <color name="app_background">@color/md_surface</color>
     <color name="button_background">@color/md_surface_container</color>
     <color name="advertising_button_background">@color/md_primary_container</color>
-    <color name="button_bottom_bar">@color/md_surface_container</color>
     <color name="button_border_top">@color/md_outline</color>
 
     <!-- Accent Colors -->
@@ -83,7 +82,6 @@
     <color name="stage_dialog_share_embroidery_button_background">@color/md_tertiary_container</color>
 
     <!-- Scratch Converter Colors -->
-    <color name="beta_label_color">@color/md_tertiary</color>
 
     <!-- Pocket Music Colors -->
     <color name="turquoise_play_line">#FF008b96</color>
@@ -107,9 +105,6 @@
     <color name="color_picker_dialog_button">@color/md_primary</color>
 
     <!-- indicator colors -->
-    <color name="indicator_selected_color">@color/md_primary</color>
-    <color name="indicator_unselected_color">@color/md_outline_variant</color>
-    <color name="no_internet_color">@color/md_on_surface_variant</color>
 
     <!-- bricks -->
     <!-- NOTE: for SDK 23 & SDK 24 (Android 6.0 & Android 7.0) pngs are needed, see values/styles.xml

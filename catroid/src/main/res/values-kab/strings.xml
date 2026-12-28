@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Uḍfiṛ</string>
     <string formatted="false" name="ok">Ih</string>
     <string formatted="false" name="done">Yettwaxdem</string>
-    <string formatted="false" name="close">Mdel</string>
     <string formatted="false" name="assistant">Amɛiwen</string>
     <string formatted="false" name="yes">Ih</string>
     <string formatted="false" name="no">Ala</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Kkes afran meṛṛa</string>
     <string formatted="false" name="skip">zgel</string>
     <string formatted="false" name="warning">Ḥader</string>
-    <string formatted="false" name="loading">Yessalay-d…</string>
     <string formatted="false" name="search_hint">Anadi…</string>
     <string formatted="false" name="backpack_add">Rnu ɣer uqrab</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">Asenfar i d-tsadreḍ yettḥessis i taɣect-ik·im deg ugilal yerna yettazen isefka ɣer Internet. Ahat ulac deg-s ugur, yerna yezmer ad yili d ayen ilaqen i tikli-ines. Maca, ma ulac aɣilif, ḥrez ad yili wayen i d-tettiniḍ mi ara iteddu usenfar d ayen ur nesɛi ugur. Ma tcukkeḍ, ma ulac aɣilif kkes asenfar i d-tsadreḍ. Tzemreḍ daɣen ad tcetkiḍ ɣef usenfar deg usebter-ines deg tɣerɣert n temɣiwant Catrobat ma tettḥeqqeḍ d akken yeẓẓi.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Sali war abeddel</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Sali s tsura yettusemselsen</string>
-    <string formatted="false" name="api_replacement_dialog_warning">Asenfar-a yegber iblugen yeqqnen ɣer Web, yerna yettban-d yegber tisura API. Ma ulac aɣilif, wali %1s i wakken ad tẓreḍ acimi asali n tsura-a yezmer ad yili d aɣbel.</string>
-    <string formatted="false" name="api_replacement">sekcem tasarut API dagi</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">Tuffɣa tedda akken iwata</string>
     <string formatted="false" name="degrees">tiseddarin</string>
     <string formatted="false" name="background">Agilal</string>
     <string formatted="false" name="landscape">s tehri</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Asenfar amaynut</string>
     <string formatted="false" name="main_menu_programs">Isenfaren</string>
     <string formatted="false" name="main_menu_help">Tallelt</string>
-    <string formatted="false" name="explore_share">Snirem tamɣiwant-nneɣ</string>
-    <string formatted="false" name="main_menu_upload">Sali asenfar</string>
     <string formatted="false" name="main_menu_play">Urar asenfar</string>
     <string formatted="false" name="main_menu_rate_app">Mudd-aɣ tazmilt!</string>
     <string formatted="false" name="main_menu_terms_of_use">Tiwtilin n useqdec d tenfa</string>
     <string formatted="false" name="main_menu_privacy_policy">Tasertit n tbaḍnit</string>
     <string formatted="false" name="main_menu_about">Ɣef usnas-a</string>
-    <string formatted="false" name="main_menu_login">Qqen</string>
-    <string formatted="false" name="main_menu_logout">Ffeɣ</string>
-    <string formatted="false" name="main_menu_scratch_converter">Amselkat n Scratch</string>
     <string formatted="false" name="main_menu_play_store_not_installed">Ulac taḥanut n yisnasen</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">Yettwaxleq s</string>
-    <string formatted="false" name="marketing_app_details">Talqayt ɣef usnas-a</string>
-    <string formatted="false" name="marketing_more_on_google_play">Ugar n yisnasen deg tḥanut n yisnasen</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Ayhuh! Ur yezmir ara ad yeldi Huawei AppGallery, ma ulac aɣilif ɛreḍ tikkelt-nniḍen ticki.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">Tibzimin NFC</string>
     <!-- Settings activity -->
@@ -211,58 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Asiɣzef n yisekyad</string>
     <string formatted="false" name="preference_description_test_bricks">Ad yeǧǧ asnulfu n yisekyad</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Ayhuh! Yettban-d d akken asenfar yenṣer neɣ ahat tesruḥeḍ anekcum ɣur-s.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Ayhuh! Yettban-d d akken kra n tgezmiwin n usenfar xuṣṣent, ma ulac aɣilif ɛreḍ tikkelt-nniḍen ticki.</string>
-    <string formatted="false" name="error_request_timeout">Ayhuh! Aqeddac-nneɣ ur d-yerri ara deg wakud, ma ulac aɣilif ɛreḍ tikkelt-nniḍen ticki.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Ayhuh! Aselket n usenfar ur yeddi ara, ma ulac aɣilif ɛreḍ tikkelt-nniḍen ticki.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Ayhuh! Aselket n %1$s ur yeddi ara, ma ulac aɣilif ɛreḍ tikkelt-nniḍen ticki.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">Lqem-ik·im n usnas-a yezri-t wakud. Amselkat-nneɣ n Scratch iteddu kan s lqem aneggaru. Ma ulac aɣilif, leqqem asnas.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Ur zmireɣ ara ad ldiɣ asenfar-a n Scratch. Yettban-d d akken tesfesxeḍ aselket/asader n usenfar n Scratch, neɣ tesnifleḍ isem/tekkseḍ asenfar deg leɛḍil.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Ur tezmireḍ ara ad teldiḍ asenfar akka tura. Ma ulac aɣilif, rǧu alamma yettwasader.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Ur tezmireḍ ara ad teldiḍ asenfar akka tura. Ma ulac aɣilif, sader-it qbel, syin ldi-t.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">Ur zmireɣ ara ad selketeɣ %1$s. Yettban-d d asenfar aqbur n Scratch seg uqbel %2$s. Ma ulac aɣilif, ɛreḍ wayeḍ.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">Ur tezmireḍ ara ad tselketeḍ ugar n %d n usenfar deg yiwen n wakud. Ma ulac aɣilif, rǧu ad fakken yiselkiten i iteddun qbel.</item>
-        <item quantity="other">Ur tezmireḍ ara ad tselketeḍ ugar n %d n yisenfaren deg yiwen n wakud. Ma ulac aɣilif, rǧu ad fakken yiselkiten i iteddun qbel.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">Ur tezmireḍ ara ad teldiḍ asenfar acku ur yettwaselket ara akken iwata. Ma ulac aɣilif, ɛreḍ ad t-tselketeḍ tikkelt-nniḍen.</string>
-    <string formatted="false" name="search_failed">Ulac ayen yettwafen, ma ulac aɣilif ɛreḍ tikkelt-nniḍen ticki.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">Tuqqna ɣer uqeddac tṛuḥ.</string>
-    <string formatted="false" name="connection_failed">Ur nezmir ara ad k·m-neqqen ɣer uqeddac akka tura, ma ulac aɣilif ɛreḍ tikkelt-nniḍen ticki.</string>
-    <string formatted="false" name="authentication_failed">Yettban-d yella wugur deg tuqqna-k·m ɣer umeẓlu. Ma ulac aɣilif, nermes tarbaɛt n Catrobat.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">Yettwarna %d n usenfar n Scratch ɣer udras…</item>
-        <item quantity="other">Ttwarnan %d n yisenfaren n Scratch ɣer udras…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Aselket n usenfar n Scratch yebda…</string>
-    <string formatted="false" name="convert">Selket</string>
-    <string formatted="false" name="converting">Aselket…</string>
-    <string formatted="false" name="status_scheduled">Yettusɣiwes</string>
-    <string formatted="false" name="status_waiting_for_worker">Anadi ɣef umahil ilelli… Ma ulac aɣilif, rǧu…</string>
-    <string formatted="false" name="status_started">Yebda…</string>
-    <string formatted="false" name="status_conversion_finished">Aselket yemmed</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">Itteddu: %d n twuri</item>
-        <item quantity="other">Itteddu: %d n twuriwin</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">Immed: %d n twuri</item>
-        <item quantity="other">Immed: %d n twuriwin</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Aselket ur yeddi ara!</string>
-    <string formatted="false" name="status_downloading">Asader…</string>
-    <string formatted="false" name="status_download_finished">Asader yemmed.</string>
-    <string formatted="false" name="status_download_canceled">Asader yettwasefsex!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">Itteddu</string>
-    <string formatted="false" name="scratch_programs_finished_title">Isenfaren yettwaselketen</string>
-    <string formatted="false" name="by_x">sɣur %1$s</string>
-    <string formatted="false" name="warning_program_visibility">ḤADER:\nYettban-d d asenfar uslig. Tzemreḍ ad t-tɛerḍeḍ ad t-tselketeḍ maca ahat ur iteddu ara.</string>
-    <string formatted="false" name="instructions">Iwellihen</string>
-    <string formatted="false" name="notes_and_credits">Tizmilin d yimttekkiyen</string>
-    <string formatted="false" name="shared_at_x">Yettwabḍa: %1$s</string>
-    <string formatted="false" name="modified_at_x">Yettwabeddel: %1$s</string>
-    <string formatted="false" name="remixes">Isenfaren yettwaɛawden</string>
     <!--  -->
     <string formatted="false" name="author">Ameskar:</string>
     <string formatted="false" name="screen_size">Tiddi n usayes:</string>
@@ -289,7 +218,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">I useqdec n usnas-nneɣ, yessefk ad tqebleḍ Tiwtilin-nneɣ n useqdec d tenfa. Maca, ma ur tebɣiḍ ara, tzemreḍ ad tesqedceḍ tinfa-nneɣ n Web tilelliyin deg</string>
     <string formatted="false" name="wtf_error">Teḍra-d tuccḍa ur nettwarǧa ara: ur zmireɣ ara ad d-erreɣ asenfar n umedya.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Teḍra-d tuccḍa deg unɣal n usenfar</string>
@@ -306,7 +234,6 @@
     <string formatted="false" name="am_copy">Nɣel</string>
     <string formatted="false" name="am_delete">Kkes</string>
     <string formatted="false" name="am_rename">Snifel isem</string>
-    <string formatted="false" name="am_convert">Selket</string>
     <string formatted="false" name="am_merge">Sdukkel</string>
     <string formatted="false" name="dialog_confirm_delete">Ur tezmireḍ ara ad tesfesxeḍ aya!</string>
     <string formatted="false" name="list_headline_sprites">Iwudam d tɣawsiwin</string>
@@ -606,11 +533,6 @@
     <string formatted="false" name="note_picker_title">Amefran n tzenẓunin</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">Mudd tazmilt i usnas</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Ma yeɛǧeb-ak·am usnas-a, ma ulac aɣilif mudd-aɣ tazmilt deg tḥanut n yisnasen.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Tura</string>
-    <string formatted="false" name="rating_dialog_rate_later">Ticki</string>
-    <string formatted="false" name="rating_dialog_rate_never">Werǧin</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Tiwtilin n useqdec d tenfa</string>
@@ -632,12 +554,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Ulac aẓeḍḍa</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Sali asenfar</string>
-    <string formatted="false" name="upload_description">Aglam:</string>
-    <string formatted="false" name="upload_notes_and_credits">Tizmilin d yimttekkiyen:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Amek i d-tesnulfaḍ asenfar-a? Tesqedceḍ tikta, iskripten neɣ tiɣawsiwin n tẓuri n yemdanen-nniḍen? Snemmer-iten dagi.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Ma ulac aɣilif, fren armi d kraḍ n taggayin</string>
-    <string formatted="false" name="upload_tags_maximum_error">Ur yezmir ara ad tferneḍ ugar n 3 n tebzimin.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Sifeḍ asenfar</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -676,29 +592,8 @@
     <string formatted="false" name="play_scene_dialog_current">Aḥric amiran (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Isem n useqdac</string>
-    <string formatted="false" name="password">Awal uffir</string>
-    <string formatted="false" name="reset_password">Wennez awal uffir</string>
-    <string formatted="false" name="register_terms">S ujerred, ad tqebleḍ</string>
-    <string formatted="false" name="register_code_terms_of_use_text">Tiwtilin n useqdec d tenfa</string>
-    <string formatted="false" name="login">Qqen</string>
-    <string formatted="false" name="register">Jerred</string>
-    <string formatted="false" name="sign_in_or">neɣ</string>
-    <string formatted="false" name="show_password">Sken awal uffir</string>
-    <string formatted="false" name="sign_in_error">Yella wayen ur neddi ara deg tuqqna.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Isem n useqdac neɣ awal uffir d arameɣtu.</string>
-    <string formatted="false" name="sign_in_account_suspended">Amiḍan-ik·im yettwaḥbes, ihi ur tezmireḍ ara ad teqqneḍ akka tura.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Tuccḍa deg tuqqna s Google. Addad: %s</string>
-    <string formatted="false" name="error_register_empty_username">Isem n useqdac d ilem</string>
-    <string formatted="false" name="error_register_invalid_username">Isem n useqdac ilaq ad yegber kan isekkilen (a–z), uṭṭunen (0–9), ijerriden (-), ijerriden n wadda (_), d tenqiḍin (.).</string>
-    <string formatted="false" name="error_register_empty_password">Urti n wawal uffir d ilem</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Awal uffir ilaq ad yesɛu ma drus 6 n yisekkilen</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">Asenfar yella.</string>
-    <string formatted="false" name="overwrite_text">Asenfar s yisem-a yella yakan.</string>
-    <string formatted="false" name="overwrite_replace">Semselsi asenfar</string>
-    <string formatted="false" name="overwrite_rename">Fren isem amaynut</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Tizlit war azwel</string>
@@ -1213,35 +1108,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Tugna n teskant tettwasekles</string>
-    <string formatted="false" name="notification_download_project_cancel">Sefsex asader n usenfar</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Asader/aselket tikkelt-nniḍen n usenfar yettwasefsex</string>
-    <string formatted="false" name="notification_upload_title_pending">"Asali"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Wali"</string>
-    <string formatted="false" name="notification_upload_pending">Asali itteddu</string>
-    <string formatted="false" name="notification_upload_finished">Asali yedda akken iwata</string>
-    <string formatted="false" name="notification_upload_rejected">Asenfar yettwasalin yettwagi</string>
-    <string formatted="false" name="notification_upload_retry">Ɛreḍ tikkelt-nniḍen</string>
-    <string formatted="false" name="notification_open_play_store">Ldi taḥanut n yisnasen</string>
-    <string formatted="false" name="notification_download_title_pending">"Asader"</string>
-    <string formatted="false" name="notification_download_pending">Asader itteddu</string>
     <string formatted="false" name="notification_download_finished">Asader yedda akken iwata</string>
-    <string formatted="false" name="notification_title_open">"Ldi"</string>
-    <string formatted="false" name="size_of_project">Tiddi:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Asnas-a yesra tisirag yettwasutren i wakken ad iteddu akken iwata. Amedya, ablug Takamiṛat yesra anekcum ɣer tkamiṛat n yibenk, aferdis n tenfalit \"adig\" yesra anekcum ɣer umaṭṭaf n wadig asiɣzan n yibenk, yerna i ukter d usifeḍ n yisenfaren seg tkatut tadigant d ɣur-s, asnas yesra anekcum n tɣuri d tira ɣur-s. Tzemreḍ yal tikkelt ad tbeddleḍ tisirag deg yiɣewwaṛen n yibenk-ik·im.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Yella wayen ur neddi ara deg usali n usenfar.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Aṭas n usali. Ma ulac aɣilif, rǧu kra n tesdatin syin ɛreḍ tikkelt-nniḍen.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Ma ulac aɣilif, sentem tansa-ik·im n yimayl send ad tebḍuḍ asenfar. Nuzen-ak·am-d aseɣwen n usentem.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">Amiḍan-ik·im yettwaḥbes, ihi ur tezmireḍ ara ad tebḍuḍ isenfaren akka tura.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Imawlan-ik·im ilaq mazal ad sentmen amiḍan-ik·im send ad tizmireḍ ad tebḍuḍ isenfaren.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Ma ulac aɣilif, smed ajerred-ik·im send ad tebḍuḍ asenfar.</string>
-    <string formatted="false" name="error_project_upload_login_required">Tiɣimit-ik·im tfuk. Ma ulac aɣilif, qqen tikkelt-nniḍen syin ɛreḍ asali tikkelt-nniḍen.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">Teɣzi n usenfar %1$s tɛedda talast n usali n %2$s MB. Ma ulac aɣilif, senqes teɣzi n usenfar send ad t-tebḍuḍ.</string>
-    <string formatted="false" name="error_project_download">Yella wayen ur neddi ara deg usader n usenfar.</string>
-    <string formatted="false" name="error_project_already_in_queue">"Asenfar %s yella yakan deg udras."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Asader-ik·im ur yezmir ara ad yebdu, yettban-d yella wugur deg uqeddac-nneɣ."</string>
     <string formatted="false" name="error_new_project">Yella wayen ur neddi ara deg usnulfu n usenfar amaynut.</string>
     <string formatted="false" name="error_rename_scene">Yella wayen ur neddi ara deg usnifel n yisem n uḥric.</string>
     <string formatted="false" name="error_load_project">Yella wayen ur neddi ara deg ulday n usenfar.</string>
@@ -1249,7 +1121,6 @@
     <string formatted="false" name="error_internet_connection">Teḍra-d tuccḍa tarussint. Senqed tuqqna-k·m ɣer Internet.</string>
     <string formatted="false" name="error_project_compatibility">Asenfar-a ur yemṣada ara d lqem-a n usnas.</string>
     <string formatted="false" name="error_outdated_version">Lqem-a n usnas yezri-t wakud. Leqqem-it tura?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">Ur tezmireḍ ara ad tsaliḍ asenfar s yisem \"%s\". Ma ulac aɣilif, snifel isem n usenfar.</string>
     <string formatted="false" name="error_upload_default_project">Ur tezmireḍ ara ad tsaliḍ asenfar n umedya ur nettwabeddel ara. Ma ulac aɣilif, beddel kra syin ɛreḍ tikkelt-nniḍen.</string>
     <string formatted="false" name="error_adding_brick">Yella wayen ur neddi ara deg tmerna n yiblug-a.</string>
     <string formatted="false" name="error_copying_brick">Yella wayen ur neddi ara deg unɣal n yiblug-a.</string>
@@ -1262,7 +1133,6 @@
     <string formatted="false" name="error_gps_not_available">Isefka n wadig asiɣzan ulac-iten.</string>
     <string formatted="false" name="error_set_description">Yella wayen ur neddi ara deg usekles n uglam amaynut.</string>
     <string formatted="false" name="error_set_notes_and_credits">Yella wayen ur neddi ara deg usekles n tezmilin d yimttekkiyen imaynuten.</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp ur yettwasbedd ara</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Askript-a ur yezmir ara ad yettwarnu ɣer usenfar Chromecast.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1980,16 +1850,8 @@
     <string formatted="false" name="deletion_alert_title">Kkes?</string>
     <string formatted="false" name="deletion_alert_text">Tukksa n umutti neɣ n tebdart i mazal yettwasqedcen tezmer ad d-tesseɣli tuccḍiwin. Ur tezmireḍ ara ad tesfesxeḍ aya!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">Asenfar-ik·im ad yettwasali ɣer usmel n beṭṭu n usnas, anida wiyaḍ zemren ad t-sqedcen yerna ad t-id-sadren. Tzemreḍ daɣen ad d-tsadreḍ asenfar-ik·im d asnas iman-is.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">Asesfer ɣef uqeddac…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Asali ur yeddi ara. Tamahilt n usali ulac-itt akka tura. Ma ulac aɣilif, ɛreḍ tikkelt-nniḍen ticki.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Sken asenfar</string>
-    <string name="upload_progress_percent">%1$d %%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Asenfar i tɛerḍeḍ ad tsaliḍ yella yakan deg tɣerɣert n temɣiwant s yiwet n talɣa kifkif. Ma ulac aɣilif, beddel asenfar-ik·im, xersum s usnerni-ines, send ad tsaliḍ asenfar-ik·im yettwaɛawden.</string>
-    <string formatted="false" name="unchanged_upload_info">Ma ulac aɣilif, rnu kra n wawalen igerrzen i umeskar aɣbalu deg tgezmi n yimttekkiyen deg usmel n temɣiwant neɣ deg textiṛiyin n usenfar. Ẓer belli aseqdac ad d-yawi alɣu mi ara yedd usali-k·m.</string>
-    <string formatted="false" name="unchanged_upload_url">I wakken ad tissineḍ ugar ɣef yisenfaren yettwaɛawden, ma ulac aɣilif rzu ɣer %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Fehmeɣ</string>
@@ -2015,7 +1877,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">Ulac tuqqna ɣer Internet. Ḥrez ad yili Wi-Fi neɣ isefka n uziraz rmed.</string>
     <string formatted="false" name="edit">Ẓreg</string>
     <string formatted="false" name="data_value">Azal</string>
     <string formatted="false" name="category_recently_used">Yettwasqedcen melmi kan</string>

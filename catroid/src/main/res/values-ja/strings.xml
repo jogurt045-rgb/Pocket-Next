@@ -39,7 +39,6 @@
     <string formatted="false" name="next">次へ</string>
     <string formatted="false" name="ok">OK</string>
     <string formatted="false" name="done">完了</string>
-    <string formatted="false" name="close">閉じる</string>
     <string formatted="false" name="assistant">アシスタント</string>
     <string formatted="false" name="yes">はい</string>
     <string formatted="false" name="no">いいえ</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">すべての選択を解除</string>
     <string formatted="false" name="skip">スキップ</string>
     <string formatted="false" name="warning">警告</string>
-    <string formatted="false" name="loading">読み込み中…</string>
     <string formatted="false" name="search_hint">検索</string>
     <string formatted="false" name="backpack_add">バックパックに追加</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">ダウンロードしたプロジェクトは、バックグラウンドであなたの声を聞き、インターネットにデータを送信します。これは問題のない動作で、プロジェクトに必要なものかもしれません。ただし、プロジェクトの実行中に話す内容が知られても安全であることを確認してください。疑わしい場合は、ダウンロードしたプロジェクトを削除してください。有害であることが確かな場合は、Catrobat コミュニティプラットフォームのプロジェクトページで報告することもできます。</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">変更せずにアップロード</string>
-    <string formatted="false" name="api_replacement_dialog_accept">キーを置き換えてアップロード</string>
-    <string formatted="false" name="api_replacement_dialog_warning">このプロジェクトにはウェブにアクセスするブロックがあり、API キーも含まれているようです。これらのキーをアップロードすると危険な理由については %1s を参照してください。</string>
-    <string formatted="false" name="api_replacement">ここに API キーを入力</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">ログアウトしました</string>
     <string formatted="false" name="degrees">度</string>
     <string formatted="false" name="background">背景</string>
     <string formatted="false" name="landscape">横向き</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">新規プロジェクト</string>
     <string formatted="false" name="main_menu_programs">プロジェクト</string>
     <string formatted="false" name="main_menu_help">ヘルプ</string>
-    <string formatted="false" name="explore_share">コミュニティを探索</string>
-    <string formatted="false" name="main_menu_upload">プロジェクトをアップロード</string>
     <string formatted="false" name="main_menu_play">プロジェクトをプレイ</string>
     <string formatted="false" name="main_menu_rate_app">アプリを評価してください！</string>
     <string formatted="false" name="main_menu_terms_of_use">利用規約</string>
     <string formatted="false" name="main_menu_privacy_policy">プライバシーポリシー</string>
     <string formatted="false" name="main_menu_about">このアプリについて</string>
-    <string formatted="false" name="main_menu_login">ログイン</string>
-    <string formatted="false" name="main_menu_logout">ログアウト</string>
-    <string formatted="false" name="main_menu_scratch_converter">Scratch コンバーター</string>
     <string formatted="false" name="main_menu_play_store_not_installed">アプリストアが見つかりません</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">作成ツール</string>
-    <string formatted="false" name="marketing_app_details">このアプリの詳細について</string>
-    <string formatted="false" name="marketing_more_on_google_play">アプリストアで他のアプリを見る</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">おっと！Huawei AppGallery を開けませんでした。後でもう一度お試しください。</string>
-    <string formatted="false" name="google_play_store_logo">Google Play ストア</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">NFC タグ</string>
     <!-- Settings activity -->
@@ -211,54 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">テスト拡張機能</string>
     <string formatted="false" name="preference_description_test_bricks">テストを作成できるようにする</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">おっと！プロジェクトが消えたか、アクセスできなくなったようです。</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">おっと！プロジェクトの一部が欠けているようです。後でもう一度お試しください。</string>
-    <string formatted="false" name="error_request_timeout">おっと！サーバーが時間内に応答しませんでした。後でもう一度お試しください。</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">おっと！プロジェクトを変換できませんでした。後でもう一度お試しください。</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">おっと！%1$s を変換できませんでした。後でもう一度お試しください。</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">お使いのアプリのバージョンは古くなっています。Scratch コンバーターは最新バージョンでのみ動作します。アプリをアップデートしてください。</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">この Scratch プロジェクトを開けませんでした。Scratch プロジェクトの変換／ダウンロードをキャンセルしたか、その間にプロジェクトの名前を変更または削除した可能性があります。</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">まだプロジェクトを開けません。ダウンロードが終わるまでお待ちください。</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">まだプロジェクトを開けません。先にダウンロードしてから開いてください。</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">%1$s を変換できませんでした。%2$s より前の古い Scratch プロジェクトのようです。別のプロジェクトを試してください。</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="other">同時に %d 件を超えるプロジェクトを変換することはできません。実行中の変換が終わるまでお待ちください。</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">正しく変換されなかったため、プロジェクトを開けません。もう一度変換してみてください。</string>
-    <string formatted="false" name="search_failed">何も見つかりませんでした。後でもう一度お試しください。</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">サーバーとの接続が切れました。</string>
-    <string formatted="false" name="connection_failed">現在サーバーに接続できません。後でもう一度お試しください。</string>
-    <string formatted="false" name="authentication_failed">サービスへの接続に問題があるようです。Catrobat チームにご連絡ください。</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="other">Scratch プロジェクト %d 件をキューに追加しました…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Scratch プロジェクトの変換を開始しました…</string>
-    <string formatted="false" name="convert">変換</string>
-    <string formatted="false" name="converting">変換中…</string>
-    <string formatted="false" name="status_scheduled">予定済み</string>
-    <string formatted="false" name="status_waiting_for_worker">空いているワーカーを探しています… しばらくお待ちください…</string>
-    <string formatted="false" name="status_started">開始しました…</string>
-    <string formatted="false" name="status_conversion_finished">変換が終了しました</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="other">進行中: %d 件のジョブ</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="other">完了: %d 件のジョブ</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">変換に失敗しました！</string>
-    <string formatted="false" name="status_downloading">ダウンロード中…</string>
-    <string formatted="false" name="status_download_finished">ダウンロードが完了しました。</string>
-    <string formatted="false" name="status_download_canceled">ダウンロードをキャンセルしました！</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">進行中</string>
-    <string formatted="false" name="scratch_programs_finished_title">変換済みプロジェクト</string>
-    <string formatted="false" name="by_x">作成者: %1$s</string>
-    <string formatted="false" name="warning_program_visibility">警告:\nこれは非公開のプロジェクトのようです。変換を試すことはできますが、うまく動かない可能性があります。</string>
-    <string formatted="false" name="instructions">説明</string>
-    <string formatted="false" name="notes_and_credits">メモとクレジット</string>
-    <string formatted="false" name="shared_at_x">共有: %1$s</string>
-    <string formatted="false" name="modified_at_x">更新: %1$s</string>
-    <string formatted="false" name="remixes">リミックス</string>
     <!--  -->
     <string formatted="false" name="author">作成者:</string>
     <string formatted="false" name="screen_size">ステージのサイズ:</string>
@@ -282,7 +215,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">このアプリを使うには、利用規約に同意する必要があります。同意したくない場合は、次の無料ウェブサービスをご利用いただけます:</string>
     <string formatted="false" name="wtf_error">予期しないエラーが発生しました: サンプルプロジェクトを復元できませんでした。</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">プロジェクトのコピー中にエラーが発生しました</string>
@@ -299,7 +231,6 @@
     <string formatted="false" name="am_copy">コピー</string>
     <string formatted="false" name="am_delete">削除</string>
     <string formatted="false" name="am_rename">名前を変更</string>
-    <string formatted="false" name="am_convert">変換</string>
     <string formatted="false" name="am_merge">結合</string>
     <string formatted="false" name="dialog_confirm_delete">この操作は元に戻せません！</string>
     <string formatted="false" name="list_headline_sprites">オブジェクト</string>
@@ -568,11 +499,6 @@
     <string formatted="false" name="note_picker_title">音符の選択</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">アプリを評価</string>
-    <string formatted="false" name="rating_google_play_dialog_text">このアプリを気に入っていただけたら、アプリストアで評価してください。</string>
-    <string formatted="false" name="rating_dialog_rate_now">今すぐ</string>
-    <string formatted="false" name="rating_dialog_rate_later">後で</string>
-    <string formatted="false" name="rating_dialog_rate_never">評価しない</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">利用規約</string>
@@ -594,12 +520,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">ネットワーク接続がありません</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">プロジェクトをアップロード</string>
-    <string formatted="false" name="upload_description">説明:</string>
-    <string formatted="false" name="upload_notes_and_credits">メモとクレジット:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">このプロジェクトをどのように作りましたか？ほかの人のアイデア、スクリプト、アートワークを使いましたか？ここでその人たちに感謝しましょう。</string>
-    <string formatted="false" name="upload_tag_dialog_title">カテゴリを 3 つまで選んでください</string>
-    <string formatted="false" name="upload_tags_maximum_error">4 つ以上のタグは選択できません。</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">プロジェクトをエクスポート</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -638,29 +558,8 @@
     <string formatted="false" name="play_scene_dialog_current">現在のシーン (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">ユーザー名</string>
-    <string formatted="false" name="password">パスワード</string>
-    <string formatted="false" name="reset_password">パスワードをリセット</string>
-    <string formatted="false" name="register_terms">登録すると、次に同意したことになります:</string>
-    <string formatted="false" name="register_code_terms_of_use_text">利用規約</string>
-    <string formatted="false" name="login">ログイン</string>
-    <string formatted="false" name="register">登録</string>
-    <string formatted="false" name="sign_in_or">または</string>
-    <string formatted="false" name="show_password">パスワードを表示</string>
-    <string formatted="false" name="sign_in_error">ログイン中に問題が発生しました。</string>
-    <string formatted="false" name="sign_in_wrong_credentials">ユーザー名またはパスワードが正しくありません。</string>
-    <string formatted="false" name="sign_in_account_suspended">アカウントが停止されているため、現在ログインできません。</string>
-    <string formatted="false" name="error_google_plus_sign_in">Google ログインエラー。ステータス: %s</string>
-    <string formatted="false" name="error_register_empty_username">ユーザー名が空です</string>
-    <string formatted="false" name="error_register_invalid_username">ユーザー名に使えるのは、英字（a–z）、数字（0–9）、ダッシュ（-）、アンダースコア（_）、ピリオド（.）だけです。</string>
-    <string formatted="false" name="error_register_empty_password">パスワードが入力されていません</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">パスワードは 6 文字以上にしてください</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">プロジェクトが存在します。</string>
-    <string formatted="false" name="overwrite_text">この名前のプロジェクトは既に存在します。</string>
-    <string formatted="false" name="overwrite_replace">プロジェクトを上書き</string>
-    <string formatted="false" name="overwrite_rename">新しい名前を付ける</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">無題の曲</string>
@@ -1168,35 +1067,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">プレビュー画像を保存しました</string>
-    <string formatted="false" name="notification_download_project_cancel">プロジェクトのダウンロードをキャンセル</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">プロジェクトのダウンロード／再変換をキャンセルしました</string>
-    <string formatted="false" name="notification_upload_title_pending">"アップロード中"</string>
-    <string formatted="false" name="notification_upload_title_finished">"見てください:"</string>
-    <string formatted="false" name="notification_upload_pending">アップロード中</string>
-    <string formatted="false" name="notification_upload_finished">アップロードが完了しました</string>
-    <string formatted="false" name="notification_upload_rejected">アップロードしたプロジェクトは拒否されました</string>
-    <string formatted="false" name="notification_upload_retry">再試行</string>
-    <string formatted="false" name="notification_open_play_store">アプリストアを開く</string>
-    <string formatted="false" name="notification_download_title_pending">"ダウンロード中"</string>
-    <string formatted="false" name="notification_download_pending">ダウンロード中</string>
     <string formatted="false" name="notification_download_finished">ダウンロードが完了しました</string>
-    <string formatted="false" name="notification_title_open">"開く"</string>
-    <string formatted="false" name="size_of_project">サイズ:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">このアプリが正しく動作するには、求めている権限が必要です。たとえば、カメラのブロックにはデバイスのカメラへのアクセスが、数式の「位置」要素にはデバイスの位置情報センサーへのアクセスが必要です。また、ローカルのストレージとの間でプロジェクトをインポート・エクスポートするには、ストレージの読み取りと書き込みのアクセスが必要です。権限はデバイスの設定からいつでも変更できます。</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">プロジェクトのアップロード中に問題が発生しました。</string>
-    <string formatted="false" name="error_project_upload_rate_limit">アップロードの回数が多すぎます。数分待ってからもう一度お試しください。</string>
-    <string formatted="false" name="error_project_upload_verify_email">プロジェクトを共有する前に、メールアドレスを確認してください。確認用のリンクをお送りしました。</string>
-    <string formatted="false" name="error_project_upload_account_suspended">アカウントが停止されているため、現在プロジェクトを共有できません。</string>
-    <string formatted="false" name="error_project_upload_parental_consent">プロジェクトを共有するには、保護者の方によるアカウントの確認がまだ必要です。</string>
-    <string formatted="false" name="error_project_upload_complete_registration">プロジェクトを共有する前に、登録を完了してください。</string>
-    <string formatted="false" name="error_project_upload_login_required">セッションの有効期限が切れました。もう一度ログインして、アップロードをやり直してください。</string>
-    <string formatted="false" name="error_project_too_large_for_upload">プロジェクトのサイズ（%1$s）がアップロードの上限（%2$s MB）を超えています。共有する前にプロジェクトのサイズを小さくしてください。</string>
-    <string formatted="false" name="error_project_download">プロジェクトのダウンロード中に問題が発生しました。</string>
-    <string formatted="false" name="error_project_already_in_queue">"プロジェクト %s は既にキューに入っています。"</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"ダウンロードを開始できませんでした。サーバーに問題があるようです。"</string>
     <string formatted="false" name="error_new_project">新しいプロジェクトの作成中に問題が発生しました。</string>
     <string formatted="false" name="error_rename_scene">シーンの名前の変更中に問題が発生しました。</string>
     <string formatted="false" name="error_load_project">プロジェクトの読み込み中に問題が発生しました。</string>
@@ -1204,7 +1080,6 @@
     <string formatted="false" name="error_internet_connection">不明なエラーが発生しました。インターネット接続を確認してください。</string>
     <string formatted="false" name="error_project_compatibility">このプロジェクトは、このバージョンのアプリには対応していません。</string>
     <string formatted="false" name="error_outdated_version">このアプリのバージョンは古くなっています。今すぐアップデートしますか？</string>
-    <string formatted="false" name="error_upload_project_with_default_name">「%s」という名前のプロジェクトはアップロードできません。プロジェクトの名前を変更してください。</string>
     <string formatted="false" name="error_upload_default_project">変更していないサンプルプロジェクトはアップロードできません。何かを変更してから、もう一度お試しください。</string>
     <string formatted="false" name="error_adding_brick">このブロックの追加中に問題が発生しました。</string>
     <string formatted="false" name="error_copying_brick">このブロックのコピー中に問題が発生しました。</string>
@@ -1217,7 +1092,6 @@
     <string formatted="false" name="error_gps_not_available">位置情報データを利用できません。</string>
     <string formatted="false" name="error_set_description">新しい説明の保存中に問題が発生しました。</string>
     <string formatted="false" name="error_set_notes_and_credits">新しいメモとクレジットの保存中に問題が発生しました。</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp がインストールされていません</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">このスクリプトは Chromecast プロジェクトに追加できません。</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1935,16 +1809,8 @@
     <string formatted="false" name="deletion_alert_title">削除しますか？</string>
     <string formatted="false" name="deletion_alert_text">使用中の変数やリストを削除すると、エラーが発生することがあります。この操作は元に戻せません！</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">プロジェクトはアプリの共有サイトにアップロードされ、ほかの人が使ったりダウンロードしたりできるようになります。プロジェクトを単体のアプリとしてダウンロードすることもできます。</string>
-    <string formatted="false" name="progress_upload_dialog_processing">サーバーで処理しています…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">アップロードに失敗しました。アップロード機能は現在利用できません。後でもう一度お試しください。</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">プロジェクトを表示</string>
-    <string name="upload_progress_percent">%1$d%%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">アップロードしようとしているプロジェクトは、まったく同じ形で既にコミュニティプラットフォームにあります。リミックスしたプロジェクトをアップロードする前に、プロジェクトを変更してください。できれば、よりよくしてからアップロードしましょう。</string>
-    <string formatted="false" name="unchanged_upload_info">コミュニティサイトの「クレジット」欄やプロジェクトのオプションで、元の作者へのあたたかい言葉を添えることを考えてみてください。アップロードが完了すると、元の作者に通知が届きます。</string>
-    <string formatted="false" name="unchanged_upload_url">リミックスについて詳しくは、%1s をご覧ください。</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">わかりました</string>
@@ -1970,7 +1836,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">Hz</string>
-    <string formatted="false" name="no_internet_connection">インターネットに接続されていません。Wi-Fi またはモバイルデータがオンになっていることを確認してください。</string>
     <string formatted="false" name="edit">編集</string>
     <string formatted="false" name="data_value">値</string>
     <string formatted="false" name="category_recently_used">最近使用したもの</string>

@@ -93,8 +93,6 @@
     <activity
         android:name=".ui.ConnectBluetoothDeviceTestActivity" />
 
-    <activity
-        android:name=".ui.ProjectUploadTestActivity" />
 <!--
         <activity
             android:name=".ui.SettingsActivity"
@@ -112,14 +110,6 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
             <intent-filter>
-                <action android:name="android.intent.action.VIEW" />
-                <category android:name="android.intent.category.BROWSABLE" />
-                <category android:name="android.intent.category.DEFAULT" />
-                <data android:scheme="${intentFilterScheme}"
-                    android:host="${intentFilterHost}"
-                    android:pathPattern="${intentFilterPathPattern}"/>
-            </intent-filter>
-            <intent-filter>
                 <action android:name="android.nfc.action.NDEF_DISCOVERED" />
                 <category android:name="android.intent.category.DEFAULT" />
                 <data
@@ -129,9 +119,6 @@
             </intent-filter>
         </activity>-->
 
-       <!-- <activity
-            android:name=".ui.MarketingActivity"
-            android:screenOrientation="portrait" />-->
 
 <!--        <activity
             android:name=".ui.NfcTagsActivity"
@@ -141,10 +128,6 @@
             android:name=".ui.WebViewActivity"
             android:screenOrientation="portrait" />-->
 
-<!--        <activity
-            android:name=".ui.ProjectUploadActivity"
-            android:screenOrientation="portrait"
-            android:windowSoftInputMode="adjustNothing"/>-->
 
 <!--        <activity
             android:name=".stage.StageActivity"
@@ -198,26 +181,13 @@
                 android:resource="@xml/searchable"/>
         </activity>-->
 
-<!--        <activity
-            android:name=".ui.SignInActivity"
-            android:screenOrientation="portrait"
-            android:windowSoftInputMode="adjustNothing" />-->
 
 <!--        <activity
             android:name=".ui.recyclerview.backpack.BackpackActivity"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustNothing" />-->
 
-<!--        <activity
-            android:name=".ui.ScratchConverterActivity"
-            android:screenOrientation="portrait"
-            android:windowSoftInputMode="adjustNothing">
-        </activity>-->
 
-<!--        <activity
-            android:name=".ui.ScratchProgramDetailsActivity"
-            android:screenOrientation="portrait"
-            android:windowSoftInputMode="adjustNothing" />-->
 
 <!--        <activity
             android:name=".soundrecorder.SoundRecorderActivity"
@@ -250,10 +220,7 @@
             android:name=".ui.filepicker.FilePickerActivity"
             />-->
 
-<!--        <service android:name=".transfers.project.ProjectUploadService" />
-        <service android:name=".transfers.project.ProjectDownloadService" />
-        <service android:name=".transfers.MediaDownloadService" />
-        <service android:name=".utils.notifications.StatusBarNotificationManager$NotificationActionService" />
+<!--        <service android:name=".transfers.MediaDownloadService" />
         <service android:name=".cast.CastService" android:exported="false"/>-->
 
         <provider

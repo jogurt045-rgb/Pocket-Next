@@ -36,6 +36,7 @@ import com.huawei.agconnect.config.AGConnectServicesConfig;
 import com.huawei.hms.mlsdk.common.MLApplication;
 
 import org.catrobat.catroid.koin.CatroidKoinHelperKt;
+import org.catrobat.catroid.utils.CommunityDataCleaner;
 import org.catrobat.catroid.utils.Utils;
 
 import java.util.Locale;
@@ -67,6 +68,8 @@ public class CatroidApplication extends Application {
 		context = getApplicationContext();
 
 		CatroidKoinHelperKt.start(this, CatroidKoinHelperKt.getMyModules());
+
+		CommunityDataCleaner.cleanInBackground(this);
 
 		Utils.fetchSpeechRecognitionSupportedLanguages(this);
 

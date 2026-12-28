@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Επόμενο</string>
     <string formatted="false" name="ok">ΟΚ</string>
     <string formatted="false" name="done">Ολοκληρώθηκε</string>
-    <string formatted="false" name="close">Κλείσιμο</string>
     <string formatted="false" name="assistant">Βοηθός</string>
     <string formatted="false" name="yes">Ναι</string>
     <string formatted="false" name="no">Όχι</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Αποεπιλογή όλων</string>
     <string formatted="false" name="skip">παράλειψη</string>
     <string formatted="false" name="warning">Προσοχή</string>
-    <string formatted="false" name="loading">Φόρτωση…</string>
     <string formatted="false" name="search_hint">Αναζήτηση</string>
     <string formatted="false" name="backpack_add">Προσθήκη στο σακίδιο</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">Το έργο που κατέβασες ακούει τη φωνή σου στο παρασκήνιο και στέλνει επίσης δεδομένα στο διαδίκτυο. Αυτό μπορεί να είναι ακίνδυνο και απαραίτητο για τη λειτουργία του. Ωστόσο, φρόντισε όσα λες ενώ εκτελείται το έργο να είναι ασφαλή. Αν έχεις αμφιβολίες, διάγραψε το έργο που κατέβασες. Αν είσαι σίγουρος ότι είναι επιβλαβές, μπορείς επίσης να το αναφέρεις στη σελίδα του στην πλατφόρμα της κοινότητας Catrobat.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Ανέβασμα χωρίς αλλαγές</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Ανέβασμα με αντικατεστημένα κλειδιά</string>
-    <string formatted="false" name="api_replacement_dialog_warning">Το έργο περιέχει μπλοκ που έχουν πρόσβαση στο διαδίκτυο και φαίνεται ότι περιέχει και κλειδιά API. Δες στο %1s γιατί το ανέβασμα αυτών των κλειδιών μπορεί να είναι επικίνδυνο.</string>
-    <string formatted="false" name="api_replacement">βάλε εδώ το κλειδί API</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">Επιτυχής αποσύνδεση</string>
     <string formatted="false" name="degrees">μοίρες</string>
     <string formatted="false" name="background">Φόντο</string>
     <string formatted="false" name="landscape">οριζόντια</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Νέο έργο</string>
     <string formatted="false" name="main_menu_programs">Έργα</string>
     <string formatted="false" name="main_menu_help">Βοήθεια</string>
-    <string formatted="false" name="explore_share">Εξερεύνησε την κοινότητά μας</string>
-    <string formatted="false" name="main_menu_upload">Ανέβασμα έργου</string>
     <string formatted="false" name="main_menu_play">Παίξε το έργο</string>
     <string formatted="false" name="main_menu_rate_app">Βαθμολόγησέ μας!</string>
     <string formatted="false" name="main_menu_terms_of_use">Όροι χρήσης και παροχής υπηρεσιών</string>
     <string formatted="false" name="main_menu_privacy_policy">Πολιτική απορρήτου</string>
     <string formatted="false" name="main_menu_about">Σχετικά με την εφαρμογή</string>
-    <string formatted="false" name="main_menu_login">Σύνδεση</string>
-    <string formatted="false" name="main_menu_logout">Αποσύνδεση</string>
-    <string formatted="false" name="main_menu_scratch_converter">Μετατροπέας Scratch</string>
     <string formatted="false" name="main_menu_play_store_not_installed">Δεν βρέθηκε κατάστημα εφαρμογών</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">Δημιουργήθηκε με</string>
-    <string formatted="false" name="marketing_app_details">Λεπτομέρειες για την εφαρμογή</string>
-    <string formatted="false" name="marketing_more_on_google_play">Περισσότερες εφαρμογές στο κατάστημα</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Ωχ! Δεν ήταν δυνατό να ανοίξει το Huawei AppGallery. Δοκίμασε ξανά αργότερα.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">Ετικέτες NFC</string>
     <!-- Settings activity -->
@@ -211,58 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Επέκταση δοκιμών</string>
     <string formatted="false" name="preference_description_test_bricks">Επιτρέπει τη δημιουργία δοκιμών</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Ωχ! Το έργο φαίνεται ότι εξαφανίστηκε ή ίσως δεν έχεις πια πρόσβαση σε αυτό.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Ωχ! Κάποια μέρη του έργου φαίνεται ότι λείπουν. Δοκίμασε ξανά αργότερα.</string>
-    <string formatted="false" name="error_request_timeout">Ωχ! Ο διακομιστής μας δεν απάντησε εγκαίρως. Δοκίμασε ξανά αργότερα.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Ωχ! Η μετατροπή του έργου απέτυχε. Δοκίμασε ξανά αργότερα.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Ωχ! Η μετατροπή του %1$s απέτυχε. Δοκίμασε ξανά αργότερα.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">Η έκδοση της εφαρμογής σου είναι παλιά. Ο μετατροπέας Scratch λειτουργεί μόνο με την τελευταία έκδοση. Ενημέρωσε την εφαρμογή.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Δεν μπόρεσα να ανοίξω αυτό το έργο Scratch. Φαίνεται ότι ακύρωσες τη μετατροπή/λήψη του έργου Scratch ή ότι στο μεταξύ μετονόμασες/διέγραψες το έργο.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Δεν μπορείς να ανοίξεις ακόμα το έργο. Περίμενε μέχρι να ολοκληρωθεί η λήψη του.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Δεν μπορείς να ανοίξεις ακόμα το έργο. Κατέβασέ το πρώτα και μετά άνοιξέ το.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">Δεν μπόρεσα να μετατρέψω το %1$s. Φαίνεται ότι είναι παλιό έργο Scratch από πριν το %2$s. Δοκίμασε κάποιο άλλο.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">Δεν μπορείς να μετατρέψεις περισσότερα από %d έργο ταυτόχρονα. Περίμενε πρώτα να ολοκληρωθούν οι τρέχουσες μετατροπές.</item>
-        <item quantity="other">Δεν μπορείς να μετατρέψεις περισσότερα από %d έργα ταυτόχρονα. Περίμενε πρώτα να ολοκληρωθούν οι τρέχουσες μετατροπές.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">Δεν μπορείς να ανοίξεις το έργο, επειδή δεν μετατράπηκε σωστά. Δοκίμασε να το μετατρέψεις ξανά.</string>
-    <string formatted="false" name="search_failed">Δεν βρέθηκε τίποτα. Δοκίμασε ξανά αργότερα.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">Η σύνδεση με τον διακομιστή χάθηκε.</string>
-    <string formatted="false" name="connection_failed">Δεν μπορούμε να σε συνδέσουμε με τον διακομιστή αυτή τη στιγμή. Δοκίμασε ξανά αργότερα.</string>
-    <string formatted="false" name="authentication_failed">Φαίνεται ότι υπάρχει πρόβλημα με τη σύνδεσή σου στην υπηρεσία. Επικοινώνησε με την ομάδα της Catrobat.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">Προστέθηκε %d έργο Scratch στην ουρά…</item>
-        <item quantity="other">Προστέθηκαν %d έργα Scratch στην ουρά…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Ξεκίνησε η μετατροπή του έργου Scratch…</string>
-    <string formatted="false" name="convert">Μετατροπή</string>
-    <string formatted="false" name="converting">Μετατροπή…</string>
-    <string formatted="false" name="status_scheduled">Προγραμματίστηκε</string>
-    <string formatted="false" name="status_waiting_for_worker">Αναζήτηση διαθέσιμου διακομιστή μετατροπής… Περίμενε…</string>
-    <string formatted="false" name="status_started">Ξεκίνησε…</string>
-    <string formatted="false" name="status_conversion_finished">Η μετατροπή ολοκληρώθηκε</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">Σε εξέλιξη: %d εργασία</item>
-        <item quantity="other">Σε εξέλιξη: %d εργασίες</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">Ολοκληρώθηκε: %d εργασία</item>
-        <item quantity="other">Ολοκληρώθηκαν: %d εργασίες</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Η μετατροπή απέτυχε!</string>
-    <string formatted="false" name="status_downloading">Λήψη…</string>
-    <string formatted="false" name="status_download_finished">Η λήψη ολοκληρώθηκε.</string>
-    <string formatted="false" name="status_download_canceled">Η λήψη ακυρώθηκε!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">Σε εξέλιξη</string>
-    <string formatted="false" name="scratch_programs_finished_title">Έργα που μετατράπηκαν</string>
-    <string formatted="false" name="by_x">από %1$s</string>
-    <string formatted="false" name="warning_program_visibility">ΠΡΟΣΟΧΗ:\nΑυτό φαίνεται να είναι ιδιωτικό έργο. Μπορείς να δοκιμάσεις να το μετατρέψεις, αλλά ίσως να μη λειτουργήσει.</string>
-    <string formatted="false" name="instructions">Οδηγίες</string>
-    <string formatted="false" name="notes_and_credits">Σημειώσεις και ευχαριστίες</string>
-    <string formatted="false" name="shared_at_x">Κοινοποιήθηκε: %1$s</string>
-    <string formatted="false" name="modified_at_x">Τροποποιήθηκε: %1$s</string>
-    <string formatted="false" name="remixes">Διασκευές</string>
     <!--  -->
     <string formatted="false" name="author">Δημιουργός:</string>
     <string formatted="false" name="screen_size">Μέγεθος σκηνής:</string>
@@ -289,7 +218,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">Για να χρησιμοποιήσεις την εφαρμογή μας, πρέπει να αποδεχτείς τους Όρους χρήσης και παροχής υπηρεσιών. Αν όμως δεν αισθάνεσαι άνετα με αυτό, μπορείς να χρησιμοποιήσεις τις δωρεάν διαδικτυακές μας υπηρεσίες στο</string>
     <string formatted="false" name="wtf_error">Παρουσιάστηκε ένα απρόσμενο σφάλμα: δεν μπόρεσα να επαναφέρω το παράδειγμα έργου.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Παρουσιάστηκε σφάλμα κατά την αντιγραφή του έργου</string>
@@ -306,7 +234,6 @@
     <string formatted="false" name="am_copy">Αντιγραφή</string>
     <string formatted="false" name="am_delete">Διαγραφή</string>
     <string formatted="false" name="am_rename">Μετονομασία</string>
-    <string formatted="false" name="am_convert">Μετατροπή</string>
     <string formatted="false" name="am_merge">Συγχώνευση</string>
     <string formatted="false" name="dialog_confirm_delete">Αυτό δεν μπορεί να αναιρεθεί!</string>
     <string formatted="false" name="list_headline_sprites">Χαρακτήρες και αντικείμενα</string>
@@ -606,11 +533,6 @@
     <string formatted="false" name="note_picker_title">Επιλογή νότας</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">Βαθμολόγηση εφαρμογής</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Αν σου αρέσει αυτή η εφαρμογή, βαθμολόγησέ μας στο κατάστημα εφαρμογών.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Τώρα</string>
-    <string formatted="false" name="rating_dialog_rate_later">Αργότερα</string>
-    <string formatted="false" name="rating_dialog_rate_never">Ποτέ</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Όροι χρήσης και παροχής υπηρεσιών</string>
@@ -632,12 +554,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Δεν υπάρχει δίκτυο</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Ανέβασμα έργου</string>
-    <string formatted="false" name="upload_description">Περιγραφή:</string>
-    <string formatted="false" name="upload_notes_and_credits">Σημειώσεις και ευχαριστίες:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Πώς δημιούργησες αυτό το έργο; Χρησιμοποίησες ιδέες, σενάρια ή εικόνες άλλων; Ευχαρίστησέ τους εδώ.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Διάλεξε έως τρεις κατηγορίες</string>
-    <string formatted="false" name="upload_tags_maximum_error">Δεν μπορείς να επιλέξεις περισσότερες από 3 ετικέτες.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Εξαγωγή έργου</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -676,29 +592,8 @@
     <string formatted="false" name="play_scene_dialog_current">Τρέχον σκηνικό (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Όνομα χρήστη</string>
-    <string formatted="false" name="password">Κωδικός πρόσβασης</string>
-    <string formatted="false" name="reset_password">Επαναφορά κωδικού πρόσβασης</string>
-    <string formatted="false" name="register_terms">Με την εγγραφή σου αποδέχεσαι τους εξής όρους:</string>
-    <string formatted="false" name="register_code_terms_of_use_text">Όροι χρήσης και παροχής υπηρεσιών</string>
-    <string formatted="false" name="login">Σύνδεση</string>
-    <string formatted="false" name="register">Εγγραφή</string>
-    <string formatted="false" name="sign_in_or">ή</string>
-    <string formatted="false" name="show_password">Εμφάνιση κωδικού πρόσβασης</string>
-    <string formatted="false" name="sign_in_error">Κάτι πήγε στραβά κατά τη σύνδεση.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Λάθος όνομα χρήστη ή κωδικός πρόσβασης.</string>
-    <string formatted="false" name="sign_in_account_suspended">Ο λογαριασμός σου έχει ανασταλεί, οπότε δεν μπορείς να συνδεθείς αυτή τη στιγμή.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Σφάλμα σύνδεσης Google. Κατάσταση: %s</string>
-    <string formatted="false" name="error_register_empty_username">Κενό όνομα χρήστη</string>
-    <string formatted="false" name="error_register_invalid_username">Το όνομα χρήστη πρέπει να περιέχει μόνο λατινικά γράμματα (a–z), αριθμούς (0–9), παύλες (-), κάτω παύλες (_) και τελείες (.).</string>
-    <string formatted="false" name="error_register_empty_password">Το πεδίο κωδικού πρόσβασης είναι κενό</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Ο κωδικός πρόσβασης πρέπει να έχει τουλάχιστον 6 χαρακτήρες</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">Το έργο υπάρχει.</string>
-    <string formatted="false" name="overwrite_text">Υπάρχει ήδη ένα έργο με αυτό το όνομα.</string>
-    <string formatted="false" name="overwrite_replace">Αντικατάσταση έργου</string>
-    <string formatted="false" name="overwrite_rename">Διάλεξε νέο όνομα</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Τραγούδι χωρίς τίτλο</string>
@@ -1213,35 +1108,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Η εικόνα προεπισκόπησης αποθηκεύτηκε</string>
-    <string formatted="false" name="notification_download_project_cancel">Ακύρωση λήψης έργου</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Η λήψη/επαναμετατροπή του έργου ακυρώθηκε</string>
-    <string formatted="false" name="notification_upload_title_pending">"Ανέβασμα"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Δες το"</string>
-    <string formatted="false" name="notification_upload_pending">Ανέβασμα σε εξέλιξη</string>
-    <string formatted="false" name="notification_upload_finished">Το ανέβασμα ολοκληρώθηκε</string>
-    <string formatted="false" name="notification_upload_rejected">Το έργο που ανέβηκε απορρίφθηκε</string>
-    <string formatted="false" name="notification_upload_retry">Νέα προσπάθεια</string>
-    <string formatted="false" name="notification_open_play_store">Άνοιγμα καταστήματος εφαρμογών</string>
-    <string formatted="false" name="notification_download_title_pending">"Λήψη"</string>
-    <string formatted="false" name="notification_download_pending">Λήψη σε εξέλιξη</string>
     <string formatted="false" name="notification_download_finished">Η λήψη ολοκληρώθηκε</string>
-    <string formatted="false" name="notification_title_open">"Άνοιγμα"</string>
-    <string formatted="false" name="size_of_project">Μέγεθος:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Αυτή η εφαρμογή χρειάζεται τις άδειες που ζητούνται για να λειτουργεί σωστά. Για παράδειγμα, το μπλοκ κάμερας χρειάζεται πρόσβαση στην κάμερα της συσκευής, το στοιχείο τύπου «τοποθεσία» χρειάζεται πρόσβαση στον αισθητήρα γεωεντοπισμού της συσκευής και, για να εισάγει και να εξάγει έργα από και προς την τοπική μνήμη, η εφαρμογή χρειάζεται πρόσβαση ανάγνωσης και εγγραφής σε αυτήν. Μπορείς πάντα να αλλάξεις τις άδειες από τις ρυθμίσεις της συσκευής σου.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Κάτι πήγε στραβά κατά το ανέβασμα του έργου.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Πάρα πολλά ανεβάσματα. Περίμενε λίγα λεπτά και δοκίμασε ξανά.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Επιβεβαίωσε τη διεύθυνση e-mail σου πριν κοινοποιήσεις ένα έργο. Σου στείλαμε έναν σύνδεσμο επιβεβαίωσης.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">Ο λογαριασμός σου έχει ανασταλεί, οπότε δεν μπορείς να κοινοποιήσεις έργα αυτή τη στιγμή.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Οι γονείς σου πρέπει ακόμα να επιβεβαιώσουν τον λογαριασμό σου για να μπορείς να κοινοποιείς έργα.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Ολοκλήρωσε την εγγραφή σου πριν κοινοποιήσεις ένα έργο.</string>
-    <string formatted="false" name="error_project_upload_login_required">Η συνεδρία σου έληξε. Συνδέσου ξανά και δοκίμασε πάλι το ανέβασμα.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">Το μέγεθος του έργου (%1$s) ξεπερνά το όριο ανεβάσματος των %2$s MB. Μείωσε το μέγεθος του έργου πριν το κοινοποιήσεις.</string>
-    <string formatted="false" name="error_project_download">Κάτι πήγε στραβά κατά τη λήψη του έργου.</string>
-    <string formatted="false" name="error_project_already_in_queue">"Το έργο %s είναι ήδη στην ουρά."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Δεν ήταν δυνατό να ξεκινήσει η λήψη. Φαίνεται ότι υπάρχει πρόβλημα με τον διακομιστή μας."</string>
     <string formatted="false" name="error_new_project">Κάτι πήγε στραβά κατά τη δημιουργία νέου έργου.</string>
     <string formatted="false" name="error_rename_scene">Κάτι πήγε στραβά κατά τη μετονομασία του σκηνικού.</string>
     <string formatted="false" name="error_load_project">Κάτι πήγε στραβά κατά τη φόρτωση του έργου.</string>
@@ -1249,7 +1121,6 @@
     <string formatted="false" name="error_internet_connection">Παρουσιάστηκε άγνωστο σφάλμα. Έλεγξε τη σύνδεσή σου στο διαδίκτυο.</string>
     <string formatted="false" name="error_project_compatibility">Το έργο δεν είναι συμβατό με αυτή την έκδοση της εφαρμογής.</string>
     <string formatted="false" name="error_outdated_version">Αυτή η έκδοση της εφαρμογής είναι παλιά. Να γίνει ενημέρωση τώρα;</string>
-    <string formatted="false" name="error_upload_project_with_default_name">Δεν μπορείς να ανεβάσεις έργο με το όνομα «%s». Μετονόμασε το έργο.</string>
     <string formatted="false" name="error_upload_default_project">Δεν μπορείς να ανεβάσεις ένα παράδειγμα έργου χωρίς αλλαγές. Άλλαξε κάτι και δοκίμασε ξανά.</string>
     <string formatted="false" name="error_adding_brick">Κάτι πήγε στραβά κατά την προσθήκη αυτού του μπλοκ.</string>
     <string formatted="false" name="error_copying_brick">Κάτι πήγε στραβά κατά την αντιγραφή αυτού του μπλοκ.</string>
@@ -1262,7 +1133,6 @@
     <string formatted="false" name="error_gps_not_available">Τα δεδομένα γεωεντοπισμού δεν είναι διαθέσιμα.</string>
     <string formatted="false" name="error_set_description">Κάτι πήγε στραβά κατά την αποθήκευση της νέας περιγραφής.</string>
     <string formatted="false" name="error_set_notes_and_credits">Κάτι πήγε στραβά κατά την αποθήκευση των νέων σημειώσεων και ευχαριστιών.</string>
-    <string formatted="false" name="error_no_whatsapp">Το WhatsApp δεν είναι εγκατεστημένο</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Αυτό το σενάριο δεν μπορεί να προστεθεί σε έργο Chromecast.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1980,16 +1850,8 @@
     <string formatted="false" name="deletion_alert_title">Διαγραφή;</string>
     <string formatted="false" name="deletion_alert_text">Η διαγραφή μιας μεταβλητής ή λίστας που χρησιμοποιείται ακόμα μπορεί να προκαλέσει σφάλματα. Αυτό δεν μπορεί να αναιρεθεί!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">Το έργο σου ανεβαίνει στον ιστότοπο κοινοποίησης της εφαρμογής, όπου άλλοι μπορούν να το χρησιμοποιήσουν και να το κατεβάσουν. Μπορείς επίσης να κατεβάσεις το έργο σου ως αυτόνομη εφαρμογή.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">Γίνεται επεξεργασία στον διακομιστή…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Το ανέβασμα απέτυχε. Η λειτουργία ανεβάσματος δεν είναι διαθέσιμη αυτή τη στιγμή. Δοκίμασε ξανά αργότερα.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Εμφάνιση έργου</string>
-    <string name="upload_progress_percent">%1$d%%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Το έργο που προσπαθείς να ανεβάσεις υπάρχει ήδη ακριβώς ίδιο στην πλατφόρμα της κοινότητας. Άλλαξε το έργο σου, ιδανικά βελτιώνοντάς το, πριν ανεβάσεις τη δική σου εκδοχή (remix).</string>
-    <string formatted="false" name="unchanged_upload_info">Σκέψου να γράψεις μερικά καλά λόγια για τον αρχικό δημιουργό στην ενότητα «Ευχαριστίες» στον ιστότοπο της κοινότητας ή στις επιλογές του έργου. Ο χρήστης θα λάβει ειδοποίηση μετά το επιτυχημένο ανέβασμά σου.</string>
-    <string formatted="false" name="unchanged_upload_url">Για να μάθεις περισσότερα για τα remix, επισκέψου το %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Κατάλαβα</string>
@@ -2015,7 +1877,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">Δεν υπάρχει σύνδεση στο διαδίκτυο. Βεβαιώσου ότι το Wi-Fi ή τα δεδομένα κινητής είναι ενεργοποιημένα.</string>
     <string formatted="false" name="edit">Επεξεργασία</string>
     <string formatted="false" name="data_value">Τιμή</string>
     <string formatted="false" name="category_recently_used">Πρόσφατα</string>

@@ -39,7 +39,6 @@
     <string formatted="false" name="next">შემდეგი</string>
     <string formatted="false" name="ok">კარგი</string>
     <string formatted="false" name="done">მზადაა</string>
-    <string formatted="false" name="close">დახურვა</string>
     <string formatted="false" name="assistant">ასისტენტი</string>
     <string formatted="false" name="yes">დიახ</string>
     <string formatted="false" name="no">არა</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">მონიშვნის მოხსნა</string>
     <string formatted="false" name="skip">გამოტოვება</string>
     <string formatted="false" name="warning">გაფრთხილება</string>
-    <string formatted="false" name="loading">იტვირთება…</string>
     <string formatted="false" name="search_hint">ძიება</string>
     <string formatted="false" name="backpack_add">ზურგჩანთაში ჩადება</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">შენ მიერ ჩამოტვირთული პროექტი ფონურ რეჟიმში გისმენს და მონაცემებს ინტერნეტშიც აგზავნის. ეს შეიძლება უვნებელი იყოს და პროექტის მუშაობისთვის იყოს საჭირო. მაინც დარწმუნდი, რომ ის, რასაც პროექტის მუშაობისას ამბობ, უსაფრთხოა. ეჭვის შემთხვევაში წაშალე ჩამოტვირთული პროექტი. თუ დარწმუნებული ხარ, რომ პროექტი მავნეა, შეგიძლია მის შესახებ შეატყობინო მის გვერდზე Catrobat-ის საზოგადოების პლატფორმაზე.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">ატვირთვა ცვლილების გარეშე</string>
-    <string formatted="false" name="api_replacement_dialog_accept">ატვირთვა გასაღებების ჩანაცვლებით</string>
-    <string formatted="false" name="api_replacement_dialog_warning">პროექტი შეიცავს ბლოკებს, რომლებიც ინტერნეტს მიმართავენ, და, როგორც ჩანს, API გასაღებებსაც. რატომ შეიძლება იყოს ამ გასაღებების ატვირთვა საშიში, ნახე აქ: %1s</string>
-    <string formatted="false" name="api_replacement">აქ ჩასვი API გასაღები</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">გამოსვლა წარმატებით შესრულდა</string>
     <string formatted="false" name="degrees">გრადუსი</string>
     <string formatted="false" name="background">ფონი</string>
     <string formatted="false" name="landscape">ჰორიზონტალური</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">ახალი პროექტი</string>
     <string formatted="false" name="main_menu_programs">პროექტები</string>
     <string formatted="false" name="main_menu_help">დახმარება</string>
-    <string formatted="false" name="explore_share">გაეცანი ჩვენს საზოგადოებას</string>
-    <string formatted="false" name="main_menu_upload">პროექტის ატვირთვა</string>
     <string formatted="false" name="main_menu_play">პროექტის გაშვება</string>
     <string formatted="false" name="main_menu_rate_app">შეგვაფასე!</string>
     <string formatted="false" name="main_menu_terms_of_use">გამოყენების წესები და პირობები</string>
     <string formatted="false" name="main_menu_privacy_policy">კონფიდენციალურობის პოლიტიკა</string>
     <string formatted="false" name="main_menu_about">აპის შესახებ</string>
-    <string formatted="false" name="main_menu_login">შესვლა</string>
-    <string formatted="false" name="main_menu_logout">გამოსვლა</string>
-    <string formatted="false" name="main_menu_scratch_converter">Scratch-ის კონვერტერი</string>
     <string formatted="false" name="main_menu_play_store_not_installed">აპების მაღაზია ვერ მოიძებნა</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">შექმნილია აპით</string>
-    <string formatted="false" name="marketing_app_details">ინფორმაცია ამ აპის შესახებ</string>
-    <string formatted="false" name="marketing_more_on_google_play">მეტი აპი აპების მაღაზიაში</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">უი! Huawei AppGallery-ის გახსნა ვერ მოხერხდა, სცადე მოგვიანებით.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">NFC ტეგები</string>
     <!-- Settings activity -->
@@ -211,58 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">ტესტირების გაფართოება</string>
     <string formatted="false" name="preference_description_test_bricks">ტესტების შექმნის საშუალებას იძლევა</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">ბეტა</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">უი! როგორც ჩანს, პროექტი გაქრა ან მასზე წვდომა დაკარგე.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">უი! როგორც ჩანს, პროექტის ზოგიერთი ნაწილი აკლია, სცადე მოგვიანებით.</string>
-    <string formatted="false" name="error_request_timeout">უი! ჩვენმა სერვერმა დროულად არ უპასუხა, სცადე მოგვიანებით.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">უი! პროექტის კონვერტირება ვერ მოხერხდა, სცადე მოგვიანებით.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">უი! %1$s-ის კონვერტირება ვერ მოხერხდა, სცადე მოგვიანებით.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">ამ აპის შენი ვერსია მოძველებულია. ჩვენი Scratch-ის კონვერტერი მხოლოდ უახლეს ვერსიაზე მუშაობს. განაახლე აპი.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">ამ Scratch-ის პროექტის გახსნა ვერ მოვახერხე. როგორც ჩანს, Scratch-ის პროექტის კონვერტირება/ჩამოტვირთვა გააუქმე, ან ამასობაში პროექტს სახელი გადაარქვი ან წაშალე.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">პროექტს ჯერ ვერ გახსნი. მოიცადე, სანამ ჩამოიტვირთება.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">პროექტს ჯერ ვერ გახსნი. ჯერ ჩამოტვირთე და შემდეგ გახსენი.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">%1$s-ის კონვერტირება ვერ მოვახერხე. როგორც ჩანს, ეს Scratch-ის ძველი პროექტია, შექმნილი %2$s-მდე. სცადე სხვა პროექტი.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">ერთდროულად %d პროექტზე მეტის კონვერტირებას ვერ შეძლებ. ჯერ დაელოდე მიმდინარე კონვერტირებების დასრულებას.</item>
-        <item quantity="other">ერთდროულად %d პროექტზე მეტის კონვერტირებას ვერ შეძლებ. ჯერ დაელოდე მიმდინარე კონვერტირებების დასრულებას.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">პროექტს ვერ გახსნი, რადგან ის სწორად არ დაკონვერტირდა. სცადე ხელახლა კონვერტირება.</string>
-    <string formatted="false" name="search_failed">ვერაფერი მოიძებნა, სცადე მოგვიანებით.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">სერვერთან კავშირი გაწყდა.</string>
-    <string formatted="false" name="connection_failed">ახლა სერვერთან დაკავშირება ვერ ხერხდება, სცადე მოგვიანებით.</string>
-    <string formatted="false" name="authentication_failed">როგორც ჩანს, სერვისთან კავშირში პრობლემაა. დაუკავშირდი Catrobat-ის გუნდს.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">რიგში დაემატა %d Scratch-ის პროექტი…</item>
-        <item quantity="other">რიგში დაემატა %d Scratch-ის პროექტი…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Scratch-ის პროექტის კონვერტირება დაიწყო…</string>
-    <string formatted="false" name="convert">კონვერტირება</string>
-    <string formatted="false" name="converting">კონვერტირება…</string>
-    <string formatted="false" name="status_scheduled">დაგეგმილია</string>
-    <string formatted="false" name="status_waiting_for_worker">თავისუფალი შემსრულებლის ძებნა… მოიცადე…</string>
-    <string formatted="false" name="status_started">დაიწყო…</string>
-    <string formatted="false" name="status_conversion_finished">კონვერტირება დასრულდა</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">მიმდინარეობს: %d დავალება</item>
-        <item quantity="other">მიმდინარეობს: %d დავალება</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">დასრულებულია: %d დავალება</item>
-        <item quantity="other">დასრულებულია: %d დავალება</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">კონვერტირება ვერ მოხერხდა!</string>
-    <string formatted="false" name="status_downloading">ჩამოტვირთვა…</string>
-    <string formatted="false" name="status_download_finished">ჩამოტვირთვა დასრულდა.</string>
-    <string formatted="false" name="status_download_canceled">ჩამოტვირთვა გაუქმდა!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">მიმდინარე</string>
-    <string formatted="false" name="scratch_programs_finished_title">დაკონვერტირებული პროექტები</string>
-    <string formatted="false" name="by_x">ავტორი: %1$s</string>
-    <string formatted="false" name="warning_program_visibility">გაფრთხილება:\nროგორც ჩანს, ეს პირადი პროექტია. შეგიძლია სცადო მისი კონვერტირება, მაგრამ შეიძლება არ გამოვიდეს.</string>
-    <string formatted="false" name="instructions">ინსტრუქცია</string>
-    <string formatted="false" name="notes_and_credits">შენიშვნები და მადლობები</string>
-    <string formatted="false" name="shared_at_x">გაზიარებულია: %1$s</string>
-    <string formatted="false" name="modified_at_x">შეცვლილია: %1$s</string>
-    <string formatted="false" name="remixes">რემიქსები</string>
     <!--  -->
     <string formatted="false" name="author">ავტორი:</string>
     <string formatted="false" name="screen_size">სცენის ზომა:</string>
@@ -289,7 +218,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">ჩვენი აპის გამოსაყენებლად აუცილებელია გამოყენების წესებსა და პირობებზე დათანხმება. თუ ამის გაკეთება არ გსურს, შეგიძლია ისარგებლო ჩვენი უფასო ვებსერვისებით აქ:</string>
     <string formatted="false" name="wtf_error">მოულოდნელი შეცდომა: ნიმუშის პროექტის აღდგენა ვერ მოვახერხე.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">პროექტის კოპირებისას მოხდა შეცდომა</string>
@@ -306,7 +234,6 @@
     <string formatted="false" name="am_copy">კოპირება</string>
     <string formatted="false" name="am_delete">წაშლა</string>
     <string formatted="false" name="am_rename">სახელის გადარქმევა</string>
-    <string formatted="false" name="am_convert">კონვერტირება</string>
     <string formatted="false" name="am_merge">გაერთიანება</string>
     <string formatted="false" name="dialog_confirm_delete">ამის დაბრუნება შეუძლებელია!</string>
     <string formatted="false" name="list_headline_sprites">პერსონაჟები და ობიექტები</string>
@@ -606,11 +533,6 @@
     <string formatted="false" name="note_picker_title">ნოტის არჩევა</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">აპის შეფასება</string>
-    <string formatted="false" name="rating_google_play_dialog_text">თუ ეს აპი მოგწონს, შეგვაფასე აპების მაღაზიაში.</string>
-    <string formatted="false" name="rating_dialog_rate_now">ახლა</string>
-    <string formatted="false" name="rating_dialog_rate_later">მოგვიანებით</string>
-    <string formatted="false" name="rating_dialog_rate_never">არასდროს</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">გამოყენების წესები და პირობები</string>
@@ -632,12 +554,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">ქსელი არ არის</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">პროექტის ატვირთვა</string>
-    <string formatted="false" name="upload_description">აღწერა:</string>
-    <string formatted="false" name="upload_notes_and_credits">შენიშვნები და მადლობები:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">როგორ შექმენი ეს პროექტი? გამოიყენე სხვისი იდეები, სკრიპტები ან ნახატები? აქ გადაუხადე მათ მადლობა.</string>
-    <string formatted="false" name="upload_tag_dialog_title">აირჩიე სამამდე კატეგორია</string>
-    <string formatted="false" name="upload_tags_maximum_error">3-ზე მეტი ტეგის არჩევა შეუძლებელია.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">პროექტის ექსპორტი</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -676,29 +592,8 @@
     <string formatted="false" name="play_scene_dialog_current">მიმდინარე ეპიზოდი (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">მომხმარებლის სახელი</string>
-    <string formatted="false" name="password">პაროლი</string>
-    <string formatted="false" name="reset_password">პაროლის აღდგენა</string>
-    <string formatted="false" name="register_terms">რეგისტრაციით ეთანხმები ჩვენს</string>
-    <string formatted="false" name="register_code_terms_of_use_text">გამოყენების წესებსა და პირობებს</string>
-    <string formatted="false" name="login">შესვლა</string>
-    <string formatted="false" name="register">რეგისტრაცია</string>
-    <string formatted="false" name="sign_in_or">ან</string>
-    <string formatted="false" name="show_password">პაროლის ჩვენება</string>
-    <string formatted="false" name="sign_in_error">შესვლისას რაღაც შეცდომა მოხდა.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">მომხმარებლის სახელი ან პაროლი არასწორია.</string>
-    <string formatted="false" name="sign_in_account_suspended">შენი ანგარიში შეჩერებულია, ამიტომ ახლა შესვლა არ შეგიძლია.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Google-ით შესვლის შეცდომა. სტატუსი: %s</string>
-    <string formatted="false" name="error_register_empty_username">მომხმარებლის სახელი ცარიელია</string>
-    <string formatted="false" name="error_register_invalid_username">მომხმარებლის სახელი უნდა შეიცავდეს მხოლოდ ლათინურ ასოებს (a–z), ციფრებს (0–9), დეფისებს (-), ქვედა ტირეებს (_) და წერტილებს (.).</string>
-    <string formatted="false" name="error_register_empty_password">პაროლის ველი ცარიელია</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">პაროლი მინიმუმ 6 სიმბოლოსგან უნდა შედგებოდეს</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">პროექტი უკვე არსებობს.</string>
-    <string formatted="false" name="overwrite_text">ამ სახელის პროექტი უკვე არსებობს.</string>
-    <string formatted="false" name="overwrite_replace">პროექტის გადაწერა</string>
-    <string formatted="false" name="overwrite_rename">ახალი სახელის არჩევა</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">უსათაურო სიმღერა</string>
@@ -1213,35 +1108,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">გადახედვის სურათი შენახულია</string>
-    <string formatted="false" name="notification_download_project_cancel">პროექტის ჩამოტვირთვის გაუქმება</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">პროექტის ჩამოტვირთვა/ხელახლა კონვერტირება გაუქმდა</string>
-    <string formatted="false" name="notification_upload_title_pending">"იტვირთება"</string>
-    <string formatted="false" name="notification_upload_title_finished">"ნახე"</string>
-    <string formatted="false" name="notification_upload_pending">ატვირთვა მიმდინარეობს</string>
-    <string formatted="false" name="notification_upload_finished">ატვირთვა წარმატებით დასრულდა</string>
-    <string formatted="false" name="notification_upload_rejected">ატვირთული პროექტი უარყოფილია</string>
-    <string formatted="false" name="notification_upload_retry">ხელახლა ცდა</string>
-    <string formatted="false" name="notification_open_play_store">აპების მაღაზიის გახსნა</string>
-    <string formatted="false" name="notification_download_title_pending">"ჩამოიტვირთება"</string>
-    <string formatted="false" name="notification_download_pending">ჩამოტვირთვა მიმდინარეობს</string>
     <string formatted="false" name="notification_download_finished">ჩამოტვირთვა წარმატებით დასრულდა</string>
-    <string formatted="false" name="notification_title_open">"გახსნა"</string>
-    <string formatted="false" name="size_of_project">ზომა:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">ამ აპს სწორად მუშაობისთვის მოთხოვნილი ნებართვები სჭირდება. მაგალითად, კამერის ბლოკს მოწყობილობის კამერაზე წვდომა სჭირდება, ფორმულის ელემენტს „მდებარეობა“ – მოწყობილობის გეოლოკაციის სენსორზე წვდომა, ხოლო პროექტების ლოკალურ მეხსიერებაში ექსპორტისა და იქიდან იმპორტისთვის აპს მასზე წაკითხვისა და ჩაწერის წვდომა სჭირდება. ნებართვების შეცვლა ყოველთვის შეგიძლია მოწყობილობის პარამეტრებში.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">პროექტის ატვირთვისას რაღაც შეცდომა მოხდა.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">ძალიან ბევრი ატვირთვა. დაელოდე რამდენიმე წუთს და სცადე ხელახლა.</string>
-    <string formatted="false" name="error_project_upload_verify_email">პროექტის გაზიარებამდე დაადასტურე შენი ელფოსტის მისამართი. დადასტურების ბმული გამოგიგზავნეთ.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">შენი ანგარიში შეჩერებულია, ამიტომ ახლა პროექტების გაზიარება არ შეგიძლია.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">პროექტების გაზიარებამდე შენმა მშობლებმა ჯერ კიდევ უნდა დაადასტურონ შენი ანგარიში.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">პროექტის გაზიარებამდე დაასრულე რეგისტრაცია.</string>
-    <string formatted="false" name="error_project_upload_login_required">სესიის ვადა ამოიწურა. ხელახლა შედი და კვლავ სცადე ატვირთვა.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">პროექტის ზომა (%1$s) აღემატება ატვირთვის ლიმიტს — %2$s MB. გაზიარებამდე შეამცირე პროექტის ზომა.</string>
-    <string formatted="false" name="error_project_download">პროექტის ჩამოტვირთვისას რაღაც შეცდომა მოხდა.</string>
-    <string formatted="false" name="error_project_already_in_queue">"პროექტი %s უკვე რიგშია."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"ჩამოტვირთვის დაწყება ვერ მოხერხდა, როგორც ჩანს, ჩვენს სერვერზე პრობლემაა."</string>
     <string formatted="false" name="error_new_project">ახალი პროექტის შექმნისას რაღაც შეცდომა მოხდა.</string>
     <string formatted="false" name="error_rename_scene">ეპიზოდისთვის სახელის გადარქმევისას რაღაც შეცდომა მოხდა.</string>
     <string formatted="false" name="error_load_project">პროექტის ჩატვირთვისას რაღაც შეცდომა მოხდა.</string>
@@ -1249,7 +1121,6 @@
     <string formatted="false" name="error_internet_connection">მოხდა უცნობი შეცდომა. შეამოწმე ინტერნეტთან კავშირი.</string>
     <string formatted="false" name="error_project_compatibility">პროექტი აპის ამ ვერსიასთან თავსებადი არ არის.</string>
     <string formatted="false" name="error_outdated_version">აპის ეს ვერსია მოძველებულია. განვაახლო ახლავე?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">პროექტს სახელით „%s“ ვერ ატვირთავ. გადაარქვი პროექტს სახელი.</string>
     <string formatted="false" name="error_upload_default_project">შეუცვლელ სანიმუშო პროექტს ვერ ატვირთავ. შეცვალე რამე და სცადე ხელახლა.</string>
     <string formatted="false" name="error_adding_brick">ამ ბლოკის დამატებისას რაღაც შეცდომა მოხდა.</string>
     <string formatted="false" name="error_copying_brick">ამ ბლოკის კოპირებისას რაღაც შეცდომა მოხდა.</string>
@@ -1262,7 +1133,6 @@
     <string formatted="false" name="error_gps_not_available">გეოლოკაციის მონაცემები მიუწვდომელია.</string>
     <string formatted="false" name="error_set_description">ახალი აღწერის შენახვისას რაღაც შეცდომა მოხდა.</string>
     <string formatted="false" name="error_set_notes_and_credits">ახალი შენიშვნებისა და მადლობების შენახვისას რაღაც შეცდომა მოხდა.</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp დაყენებული არ არის</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">ამ სკრიპტის დამატება Chromecast პროექტში შეუძლებელია.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1980,16 +1850,8 @@
     <string formatted="false" name="deletion_alert_title">წავშალო?</string>
     <string formatted="false" name="deletion_alert_text">ცვლადის ან სიის წაშლამ, რომელიც ჯერ კიდევ გამოიყენება, შეიძლება შეცდომები გამოიწვიოს. ამის დაბრუნება შეუძლებელია!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">შენი პროექტი იტვირთება აპის გაზიარების საიტზე, სადაც სხვებს შეეძლებათ მისი გამოყენება და ჩამოტვირთვა. შეგიძლია შენი პროექტი დამოუკიდებელი აპის სახითაც ჩამოტვირთო.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">მიმდინარეობს დამუშავება სერვერზე…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">ატვირთვა ვერ მოხერხდა. ატვირთვის ფუნქცია ახლა მიუწვდომელია. სცადე მოგვიანებით.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">პროექტის ნახვა</string>
-    <string name="upload_progress_percent">%1$d %%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">პროექტი, რომლის ატვირთვასაც ცდილობ, საზოგადოების პლატფორმაზე უკვე არსებობს ზუსტად იგივე სახით. რემიქსის ატვირთვამდე შეცვალე პროექტი, სასურველია, გააუმჯობესე.</string>
-    <string formatted="false" name="unchanged_upload_info">გთხოვ, საზოგადოების საიტზე მადლობების განყოფილებაში ან პროექტის პარამეტრებში ორიგინალის ავტორს თბილი სიტყვები უთხარი. გაითვალისწინე, რომ წარმატებული ატვირთვის შემდეგ ავტორი შეტყობინებას მიიღებს.</string>
-    <string formatted="false" name="unchanged_upload_url">რემიქსების შესახებ მეტის გასაგებად ეწვიე: %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">გასაგებია</string>
@@ -2015,7 +1877,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">ინტერნეტთან კავშირი არ არის. დარწმუნდი, რომ Wi-Fi ან მობილური ინტერნეტი ჩართულია.</string>
     <string formatted="false" name="edit">რედაქტირება</string>
     <string formatted="false" name="data_value">მნიშვნელობა</string>
     <string formatted="false" name="category_recently_used">ბოლოს გამოყენებული</string>

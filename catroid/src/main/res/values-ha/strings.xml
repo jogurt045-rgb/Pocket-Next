@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Na gaba</string>
     <string formatted="false" name="ok">To</string>
     <string formatted="false" name="done">An gama</string>
-    <string formatted="false" name="close">Rufe</string>
     <string formatted="false" name="assistant">Mataimaki</string>
     <string formatted="false" name="yes">Ee</string>
     <string formatted="false" name="no">A\'a</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Cire zaɓin duka</string>
     <string formatted="false" name="skip">tsallake</string>
     <string formatted="false" name="warning">Gargaɗi</string>
-    <string formatted="false" name="loading">Ana lodawa…</string>
     <string formatted="false" name="search_hint">Bincika</string>
     <string formatted="false" name="backpack_add">Saka a jakar baya</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">Shirin da kuka sauke yana sauraron muryarku a ɓoye kuma yana aika bayanai zuwa intanet. Wannan na iya zama ba shi da lahani, kuma yana iya zama dole don aikinsa. Amma, da fatan ku tabbatar cewa abin da kuke faɗi yayin da shirin ke gudana ba shi da haɗari. Idan kuna da shakka, da fatan ku goge shirin da kuka sauke. Kuna iya kuma kai rahoton shirin a shafinsa na dandalin al\'ummar Catrobat idan kun tabbata cewa yana da lahani.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Ɗora ba tare da canji ba</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Ɗora tare da maye gurbin maɓallai</string>
-    <string formatted="false" name="api_replacement_dialog_warning">Shirin yana ƙunshe da tubala masu shiga yanar gizo, kuma da alama yana ƙunshe da maɓallan API. Da fatan ku duba %1s don ganin dalilin da ya sa ɗora waɗannan maɓallai ke iya zama haɗari.</string>
-    <string formatted="false" name="api_replacement">saka maɓallin API a nan</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">An fita cikin nasara</string>
     <string formatted="false" name="degrees">digiri</string>
     <string formatted="false" name="background">Bango</string>
     <string formatted="false" name="landscape">a kwance</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Sabon shiri</string>
     <string formatted="false" name="main_menu_programs">Shirye-shirye</string>
     <string formatted="false" name="main_menu_help">Taimako</string>
-    <string formatted="false" name="explore_share">Bincika al\'ummarmu</string>
-    <string formatted="false" name="main_menu_upload">Ɗora shiri</string>
     <string formatted="false" name="main_menu_play">Kunna shiri</string>
     <string formatted="false" name="main_menu_rate_app">Ku ba mu maki!</string>
     <string formatted="false" name="main_menu_terms_of_use">Sharuɗɗan Amfani da Sabis</string>
     <string formatted="false" name="main_menu_privacy_policy">Manufar Sirri</string>
     <string formatted="false" name="main_menu_about">Game da wannan manhaja</string>
-    <string formatted="false" name="main_menu_login">Shiga</string>
-    <string formatted="false" name="main_menu_logout">Fita</string>
-    <string formatted="false" name="main_menu_scratch_converter">Mai sauya Scratch</string>
     <string formatted="false" name="main_menu_play_store_not_installed">Ba a sami shagon manhajoji ba</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">An ƙirƙira da</string>
-    <string formatted="false" name="marketing_app_details">Bayani game da wannan manhaja</string>
-    <string formatted="false" name="marketing_more_on_google_play">Ƙarin manhajoji a shagon manhajoji</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Kash! An kasa buɗe Huawei AppGallery, da fatan a sake gwadawa daga baya.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">Alamun NFC</string>
     <!-- Settings activity -->
@@ -211,58 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Ƙarin gwaji</string>
     <string formatted="false" name="preference_description_test_bricks">Yana ba da damar ƙirƙirar gwaje-gwaje</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Kash! Da alama shirin ya ɓace ko kuma kun rasa damar shiga gare shi.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Kash! Da alama wasu sassan shirin sun ɓace, da fatan a sake gwadawa daga baya.</string>
-    <string formatted="false" name="error_request_timeout">Kash! Sabar mu ba ta amsa a kan lokaci ba, da fatan a sake gwadawa daga baya.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Kash! An kasa sauya shirin, da fatan a sake gwadawa daga baya.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Kash! An kasa sauya %1$s, da fatan a sake gwadawa daga baya.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">Sigar wannan manhaja da kuke da ita ta tsufa. Mai sauya Scratch ɗinmu yana aiki ne da sabuwar sigar kawai. Da fatan ku sabunta manhajar.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Na kasa buɗe wannan shirin Scratch. Da alama kun soke sauyawa/saukewar shirin Scratch ɗin, ko kun sake suna/goge shirin a halin yanzu.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Ba za ku iya buɗe shirin ba tukuna. Da fatan ku jira har sai an gama sauke shi.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Ba za ku iya buɗe shirin ba tukuna. Da fatan ku fara sauke shi sannan ku buɗe shi.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">Na kasa sauya %1$s. Da alama wannan tsohon shirin Scratch ne daga kafin %2$s. Da fatan ku gwada wani daban.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">Ba za ku iya sauya fiye da shiri %d a lokaci ɗaya ba. Da fatan ku jira sauye-sauyen da ke gudana su ƙare tukuna.</item>
-        <item quantity="other">Ba za ku iya sauya fiye da shirye-shirye %d a lokaci ɗaya ba. Da fatan ku jira sauye-sauyen da ke gudana su ƙare tukuna.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">Ba za ku iya buɗe shirin ba saboda ba a sauya shi daidai ba. Da fatan ku sake gwada sauya shi.</string>
-    <string formatted="false" name="search_failed">Ba a sami komai ba, da fatan a sake gwadawa daga baya.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">An rasa haɗi da sabar.</string>
-    <string formatted="false" name="connection_failed">Ba za mu iya haɗa ku da sabar a yanzu ba, da fatan a sake gwadawa daga baya.</string>
-    <string formatted="false" name="authentication_failed">Da alama akwai matsala game da haɗinku da sabis ɗin. Da fatan ku tuntuɓi ƙungiyar Catrobat.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">An ƙara shirin Scratch %d cikin layin jira…</item>
-        <item quantity="other">An ƙara shirye-shiryen Scratch %d cikin layin jira…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">An fara sauya shirin Scratch…</string>
-    <string formatted="false" name="convert">Sauya</string>
-    <string formatted="false" name="converting">Ana sauyawa…</string>
-    <string formatted="false" name="status_scheduled">An tsara</string>
-    <string formatted="false" name="status_waiting_for_worker">Ana neman ma\'aikaci da ke da sarari… Da fatan a jira…</string>
-    <string formatted="false" name="status_started">An fara…</string>
-    <string formatted="false" name="status_conversion_finished">An gama sauyawa</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">Ana kan aiki: aiki %d</item>
-        <item quantity="other">Ana kan aiki: ayyuka %d</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">An kammala: aiki %d</item>
-        <item quantity="other">An kammala: ayyuka %d</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Sauyawa ta gaza!</string>
-    <string formatted="false" name="status_downloading">Ana saukewa…</string>
-    <string formatted="false" name="status_download_finished">An gama saukewa.</string>
-    <string formatted="false" name="status_download_canceled">An soke saukewa!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">Ana kan aiki</string>
-    <string formatted="false" name="scratch_programs_finished_title">Shirye-shiryen da aka sauya</string>
-    <string formatted="false" name="by_x">daga %1$s</string>
-    <string formatted="false" name="warning_program_visibility">GARGAƊI:\nDa alama wannan shiri ne na sirri. Kuna iya gwada sauya shi amma watakila ba zai yi aiki ba.</string>
-    <string formatted="false" name="instructions">Umarni</string>
-    <string formatted="false" name="notes_and_credits">Bayanai da Godiya</string>
-    <string formatted="false" name="shared_at_x">An raba: %1$s</string>
-    <string formatted="false" name="modified_at_x">An gyara: %1$s</string>
-    <string formatted="false" name="remixes">Remix</string>
     <!--  -->
     <string formatted="false" name="author">Marubuci:</string>
     <string formatted="false" name="screen_size">Girman fage:</string>
@@ -289,7 +218,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">Don amfani da manhajarmu, ya zama dole ku karɓi Sharuɗɗan Amfani da Sabis ɗinmu. Amma idan ba ku ji daɗin yin hakan ba, kuna iya amfani da sabis ɗinmu na yanar gizo kyauta a</string>
     <string formatted="false" name="wtf_error">Wani kuskure da ba a zata ba ya faru: na kasa dawo da shirin samfuri.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Kuskure ya faru yayin kwafar shiri</string>
@@ -306,7 +234,6 @@
     <string formatted="false" name="am_copy">Kwafa</string>
     <string formatted="false" name="am_delete">Goge</string>
     <string formatted="false" name="am_rename">Sake suna</string>
-    <string formatted="false" name="am_convert">Sauya</string>
     <string formatted="false" name="am_merge">Haɗa</string>
     <string formatted="false" name="dialog_confirm_delete">Ba za ku iya janye wannan ba!</string>
     <string formatted="false" name="list_headline_sprites">Ƴan wasa da abubuwa</string>
@@ -606,11 +533,6 @@
     <string formatted="false" name="note_picker_title">Mai zaɓar rubutun waƙa</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">Ba manhajar maki</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Idan kuna jin daɗin wannan manhaja, da fatan ku ba mu maki a shagon manhajoji.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Yanzu</string>
-    <string formatted="false" name="rating_dialog_rate_later">Daga baya</string>
-    <string formatted="false" name="rating_dialog_rate_never">Ba zan taɓa ba</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Sharuɗɗan Amfani da Sabis</string>
@@ -632,12 +554,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Babu hanyar sadarwa</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Ɗora shiri</string>
-    <string formatted="false" name="upload_description">Bayani:</string>
-    <string formatted="false" name="upload_notes_and_credits">Bayanai da godiya:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Ta yaya kuka ƙirƙiri wannan shiri? Shin kun yi amfani da ra\'ayoyi, rubuce-rubucen umarni ko zane-zane na wasu mutane? Ku gode musu a nan.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Da fatan ku zaɓi rukunoni har zuwa uku</string>
-    <string formatted="false" name="upload_tags_maximum_error">Ba zai yiwu a zaɓi rukunoni fiye da 3 ba.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Fitar da shiri</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -676,29 +592,8 @@
     <string formatted="false" name="play_scene_dialog_current">Sashe na yanzu (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Sunan mai amfani</string>
-    <string formatted="false" name="password">Kalmar sirri</string>
-    <string formatted="false" name="reset_password">Sake saita kalmar sirri</string>
-    <string formatted="false" name="register_terms">Ta hanyar yin rajista kun amince da</string>
-    <string formatted="false" name="register_code_terms_of_use_text">Sharuɗɗan amfani da sabis</string>
-    <string formatted="false" name="login">Shiga</string>
-    <string formatted="false" name="register">Yi rajista</string>
-    <string formatted="false" name="sign_in_or">ko</string>
-    <string formatted="false" name="show_password">Nuna kalmar sirri</string>
-    <string formatted="false" name="sign_in_error">Wani abu ya faru ba daidai ba yayin shiga.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Sunan mai amfani ko kalmar sirri ba daidai ba ne.</string>
-    <string formatted="false" name="sign_in_account_suspended">An dakatar da asusunku, don haka ba za ku iya shiga a yanzu ba.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Kuskuren shiga da Google. Matsayi: %s</string>
-    <string formatted="false" name="error_register_empty_username">Sunan mai amfani babu komai</string>
-    <string formatted="false" name="error_register_invalid_username">Sunan mai amfani ya kamata ya ƙunshi haruffa (a–z), lambobi (0–9), layukan haɗi (-), layukan ƙasa (_), da ɗigo (.) kawai.</string>
-    <string formatted="false" name="error_register_empty_password">Akwatin kalmar sirri babu komai</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Kalmar sirri ya kamata ta kasance aƙalla haruffa 6</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">Shirin ya wanzu.</string>
-    <string formatted="false" name="overwrite_text">Akwai shiri mai wannan suna tuni.</string>
-    <string formatted="false" name="overwrite_replace">Maye gurbin shirin</string>
-    <string formatted="false" name="overwrite_rename">Zaɓi sabon suna</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Waƙa marar suna</string>
@@ -1213,35 +1108,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">An ajiye hoton samfoti</string>
-    <string formatted="false" name="notification_download_project_cancel">Soke saukewar shiri</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">An soke saukewa/sake sauya shiri</string>
-    <string formatted="false" name="notification_upload_title_pending">"Ana ɗorawa"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Duba"</string>
-    <string formatted="false" name="notification_upload_pending">Ana kan ɗorawa</string>
-    <string formatted="false" name="notification_upload_finished">An ɗora cikin nasara</string>
-    <string formatted="false" name="notification_upload_rejected">An ƙi shirin da aka ɗora</string>
-    <string formatted="false" name="notification_upload_retry">Sake gwadawa</string>
-    <string formatted="false" name="notification_open_play_store">Buɗe shagon manhajoji</string>
-    <string formatted="false" name="notification_download_title_pending">"Ana saukewa"</string>
-    <string formatted="false" name="notification_download_pending">Ana kan saukewa</string>
     <string formatted="false" name="notification_download_finished">An sauke cikin nasara</string>
-    <string formatted="false" name="notification_title_open">"Buɗe"</string>
-    <string formatted="false" name="size_of_project">Girma:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Wannan manhaja tana buƙatar izinin da aka nema don ta yi aiki yadda ya kamata. Misali, tubalin Kyamara yana buƙatar damar amfani da kyamarar na\'urar, sashen dabara na \"wuri\" yana buƙatar damar amfani da sensar wurin da na\'urar take, kuma don shigo da fitar da shirye-shirye daga ƙwaƙwalwar na\'ura da zuwa gare ta, manhajar tana buƙatar damar karantawa da rubutawa a cikinta. Kuna iya canza izini a kowane lokaci ta saitunan na\'urarku.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Wani abu ya faru ba daidai ba yayin ɗora shirin.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Ɗorawa sun yi yawa. Da fatan a jira \'yan mintuna sannan a sake gwadawa.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Da fatan a tabbatar da adireshin imel ɗinku kafin raba shiri. Mun aiko muku da hanyar haɗin tabbatarwa.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">An dakatar da asusunku, don haka ba za ku iya raba shirye-shirye a yanzu ba.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Iyayenku har yanzu suna buƙatar tabbatar da asusunku kafin ku iya raba shirye-shirye.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Da fatan a kammala rajistarku kafin raba shiri.</string>
-    <string formatted="false" name="error_project_upload_login_required">Zaman ku ya ƙare. Da fatan a sake shiga sannan a sake gwada ɗorawa.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">Girman shirin %1$s ya wuce iyakar ɗorawa ta %2$s MB. Da fatan a rage girman shirin kafin raba shi.</string>
-    <string formatted="false" name="error_project_download">Wani abu ya faru ba daidai ba yayin sauke shirin.</string>
-    <string formatted="false" name="error_project_already_in_queue">"Shirin %s yana cikin layin jira tuni."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Ba a iya fara saukewarku ba, da alama akwai matsala a sabar mu."</string>
     <string formatted="false" name="error_new_project">Wani abu ya faru ba daidai ba yayin ƙirƙirar sabon shiri.</string>
     <string formatted="false" name="error_rename_scene">Wani abu ya faru ba daidai ba yayin sake sunan sashen.</string>
     <string formatted="false" name="error_load_project">Wani abu ya faru ba daidai ba yayin loda shirin.</string>
@@ -1249,7 +1121,6 @@
     <string formatted="false" name="error_internet_connection">Wani kuskure da ba a sani ba ya faru. Duba haɗin intanet ɗinku.</string>
     <string formatted="false" name="error_project_compatibility">Shirin bai dace da wannan sigar manhajar ba.</string>
     <string formatted="false" name="error_outdated_version">Wannan sigar manhaja ta tsufa. A sabunta yanzu?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">Ba za ku iya ɗora shiri mai suna \"%s\" ba. Da fatan ku sake sunan shirin.</string>
     <string formatted="false" name="error_upload_default_project">Ba za ku iya ɗora shirin misali da ba a canza ba. Da fatan ku canza wani abu sannan ku sake gwadawa.</string>
     <string formatted="false" name="error_adding_brick">Wani abu ya faru ba daidai ba yayin ƙara wannan tubalin.</string>
     <string formatted="false" name="error_copying_brick">Wani abu ya faru ba daidai ba yayin kwafar wannan tubalin.</string>
@@ -1262,7 +1133,6 @@
     <string formatted="false" name="error_gps_not_available">Babu bayanan wurin da ake.</string>
     <string formatted="false" name="error_set_description">Wani abu ya faru ba daidai ba yayin ajiye sabon bayani.</string>
     <string formatted="false" name="error_set_notes_and_credits">Wani abu ya faru ba daidai ba yayin ajiye sababbin bayanai da godiya.</string>
-    <string formatted="false" name="error_no_whatsapp">Ba a saka WhatsApp ba</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Ba za a iya ƙara wannan rubutun umarni zuwa shirin Chromecast ba.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1980,16 +1850,8 @@
     <string formatted="false" name="deletion_alert_title">A goge?</string>
     <string formatted="false" name="deletion_alert_text">Goge mai canzawa ko jerin da ake amfani da shi har yanzu na iya haifar da kurakurai. Ba za ku iya janye wannan ba!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">Ana ɗora shirinku zuwa shafin rabawa na manhajar inda wasu za su iya amfani da shi su sauke shi. Kuna iya kuma sauke shirinku a matsayin manhaja mai zaman kanta.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">Ana sarrafawa a kan sabar…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Ɗorawa ta gaza. Fasalin ɗorawa ba ya samuwa a yanzu. Da fatan a sake gwadawa daga baya.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Nuna shiri</string>
-    <string name="upload_progress_percent">%1$d%%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Shirin da kuke ƙoƙarin ɗorawa ya riga ya wanzu a dandalin al\'umma daidai da yadda yake. Da fatan ku canza shirinku, zai fi kyau ta hanyar inganta shi, kafin ku ɗora shirinku na remix.</string>
-    <string formatted="false" name="unchanged_upload_info">Da fatan ku yi la\'akari da ƙara wasu kalmomi masu daɗi ga ainihin marubucin a sashen Godiya a shafin al\'umma ko a zaɓuɓɓukan shiri. Ku lura cewa mai amfanin zai sami sanarwa bayan ɗorawarku ta yi nasara.</string>
-    <string formatted="false" name="unchanged_upload_url">Don ƙarin koyo game da remix, da fatan ku ziyarci %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Na gane</string>
@@ -2015,7 +1877,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">Babu haɗin intanet. Tabbatar cewa Wi-Fi ko bayanan wayar hannu suna kunne.</string>
     <string formatted="false" name="edit">Gyara</string>
     <string formatted="false" name="data_value">Ƙima</string>
     <string formatted="false" name="category_recently_used">Waɗanda aka yi amfani da su kwanan nan</string>

@@ -24,12 +24,19 @@ package org.catrobat.catroid.ui
 
 import android.app.Activity
 import android.view.View
+import android.view.ViewGroup
+import androidx.core.view.children
 import org.catrobat.catroid.R
+import org.catrobat.catroid.ui.animation.Motion
 
 object BottomBar {
     @JvmStatic
     fun showBottomBar(activity: Activity?) {
-        activity?.findViewById<View?>(R.id.bottom_bar)?.visibility = View.VISIBLE
+        val bar = activity?.findViewById<ViewGroup?>(R.id.bottom_bar) ?: return
+        if (bar.visibility != View.VISIBLE) {
+            bar.visibility = View.VISIBLE
+            Motion.staggerIn(bar)
+        }
     }
 
     @JvmStatic
@@ -39,7 +46,7 @@ object BottomBar {
 
     @JvmStatic
     fun showAddButton(activity: Activity?) {
-        activity?.findViewById<View?>(R.id.button_add)?.visibility = View.VISIBLE
+        show(activity?.findViewById(R.id.button_add))
     }
 
     @JvmStatic
@@ -49,7 +56,7 @@ object BottomBar {
 
     @JvmStatic
     fun showPlayButton(activity: Activity?) {
-        activity?.findViewById<View?>(R.id.button_play)?.visibility = View.VISIBLE
+        show(activity?.findViewById(R.id.button_play))
     }
 
     @JvmStatic
@@ -59,11 +66,26 @@ object BottomBar {
 
     @JvmStatic
     fun showAiAssistButton(activity: Activity?) {
-        activity?.findViewById<View?>(R.id.button_ai_assist)?.visibility = View.VISIBLE
+        show(activity?.findViewById(R.id.button_ai_assist))
     }
 
     @JvmStatic
     fun hideAiAssistButton(activity: Activity?) {
         activity?.findViewById<View?>(R.id.button_ai_assist)?.visibility = View.GONE
+    }
+
+    private fun show(button: View?) {
+        if (button != null && button.visibility != View.VISIBLE) {
+            button.visibility = View.VISIBLE
+            Motion.popIn(button)
+        }
+    }
+
+    /** Lets the buttons enter with their screen, and react to a touch. */
+    @JvmStatic
+    fun animateButtons(activity: Activity) {
+        val bar = activity.findViewById<ViewGroup?>(R.id.bottom_bar) ?: return
+        Motion.staggerIn(bar)
+        Motion.squishOnTouch(*bar.children.toList().toTypedArray())
     }
 }

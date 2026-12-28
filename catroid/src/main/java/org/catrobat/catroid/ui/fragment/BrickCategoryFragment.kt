@@ -44,6 +44,7 @@ import org.catrobat.catroid.ui.SpriteActivity
 import org.catrobat.catroid.ui.ViewSwitchLock
 import org.catrobat.catroid.ui.adapter.BrickCategoryAdapter
 import org.catrobat.catroid.ui.addTabLayout
+import org.catrobat.catroid.ui.animation.Motion
 import org.catrobat.catroid.ui.removeTabLayout
 import org.catrobat.catroid.utils.SnackbarUtil
 import java.util.concurrent.locks.Lock
@@ -74,6 +75,7 @@ class BrickCategoryFragment : ListFragment() {
 
     override fun onCreateView(inflater: LayoutInflater, container: ViewGroup?, savedInstanceState: Bundle?): View? {
         val rootView = inflater.inflate(R.layout.fragment_brick_categories, container, false)
+        Motion.animateList(rootView.findViewById(R.id.brick_category_list))
         setUpActionBar()
         hideBottomBar(activity)
         setupBrickCategories()

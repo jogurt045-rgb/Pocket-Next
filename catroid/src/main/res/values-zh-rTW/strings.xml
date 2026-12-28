@@ -39,7 +39,6 @@
     <string formatted="false" name="next">下一步</string>
     <string formatted="false" name="ok">確定</string>
     <string formatted="false" name="done">完成</string>
-    <string formatted="false" name="close">關閉</string>
     <string formatted="false" name="assistant">助理</string>
     <string formatted="false" name="yes">是</string>
     <string formatted="false" name="no">否</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">取消全選</string>
     <string formatted="false" name="skip">略過</string>
     <string formatted="false" name="warning">警告</string>
-    <string formatted="false" name="loading">載入中…</string>
     <string formatted="false" name="search_hint">搜尋</string>
     <string formatted="false" name="backpack_add">放進背包</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">你下載的專案會在背景聆聽你的聲音，並將資料傳送到網際網路。這可能沒有害處，也可能是專案正常運作所必需的。不過，執行專案時，請確保你所說的內容是安全的。如有疑慮，請刪除下載的專案。如果你確定這個專案有害，也可以在 Catrobat 社群平台上該專案的頁面檢舉它。</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">直接上傳，不做變更</string>
-    <string formatted="false" name="api_replacement_dialog_accept">取代金鑰後上傳</string>
-    <string formatted="false" name="api_replacement_dialog_warning">這個專案包含存取網路的積木，而且似乎也含有 API 金鑰。請參閱 %1s，了解為什麼上傳這些金鑰可能有危險。</string>
-    <string formatted="false" name="api_replacement">在此輸入 API 金鑰</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">已成功登出</string>
     <string formatted="false" name="degrees">度</string>
     <string formatted="false" name="background">背景</string>
     <string formatted="false" name="landscape">橫式</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">新專案</string>
     <string formatted="false" name="main_menu_programs">專案</string>
     <string formatted="false" name="main_menu_help">說明</string>
-    <string formatted="false" name="explore_share">探索我們的社群</string>
-    <string formatted="false" name="main_menu_upload">上傳專案</string>
     <string formatted="false" name="main_menu_play">執行專案</string>
     <string formatted="false" name="main_menu_rate_app">幫我們評分！</string>
     <string formatted="false" name="main_menu_terms_of_use">使用與服務條款</string>
     <string formatted="false" name="main_menu_privacy_policy">隱私權政策</string>
     <string formatted="false" name="main_menu_about">關於這個應用程式</string>
-    <string formatted="false" name="main_menu_login">登入</string>
-    <string formatted="false" name="main_menu_logout">登出</string>
-    <string formatted="false" name="main_menu_scratch_converter">Scratch 轉換器</string>
     <string formatted="false" name="main_menu_play_store_not_installed">找不到應用程式商店</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">使用以下工具建立</string>
-    <string formatted="false" name="marketing_app_details">關於這個應用程式的詳細資訊</string>
-    <string formatted="false" name="marketing_more_on_google_play">應用程式商店中的更多應用程式</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">哎呀！無法開啟 Huawei AppGallery，請稍後再試。</string>
-    <string formatted="false" name="google_play_store_logo">Google Play 商店</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei AppGallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">NFC 標籤</string>
     <!-- Settings activity -->
@@ -211,54 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">測試擴充功能</string>
     <string formatted="false" name="preference_description_test_bricks">允許建立測試</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">測試版</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">哎呀！這個專案好像不見了，或是你可能已經無法存取它。</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">哎呀！專案的某些部分好像遺失了，請稍後再試。</string>
-    <string formatted="false" name="error_request_timeout">哎呀！我們的伺服器沒有及時回應，請稍後再試。</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">哎呀！無法轉換這個專案，請稍後再試。</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">哎呀！無法轉換 %1$s，請稍後再試。</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">你的應用程式版本已過時。我們的 Scratch 轉換器只支援最新版本。請更新應用程式。</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">我無法開啟這個 Scratch 專案。你可能已取消了這個 Scratch 專案的轉換／下載，或是在這段期間將專案重新命名或刪除了。</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">你還不能開啟這個專案。請等待下載完成。</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">你還不能開啟這個專案。請先下載，然後再開啟。</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">我無法轉換 %1$s。這似乎是 %2$s 之前的舊版 Scratch 專案。請試試其他專案。</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="other">你無法同時轉換超過 %d 個專案。請先等待進行中的轉換完成。</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">這個專案沒有正確轉換，因此無法開啟。請再轉換一次。</string>
-    <string formatted="false" name="search_failed">找不到任何結果，請稍後再試。</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">與伺服器的連線中斷。</string>
-    <string formatted="false" name="connection_failed">目前無法連線到伺服器，請稍後再試。</string>
-    <string formatted="false" name="authentication_failed">你與服務的連線似乎有問題。請聯絡 Catrobat 團隊。</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="other">已將 %d 個 Scratch 專案加入佇列…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">已開始轉換 Scratch 專案…</string>
-    <string formatted="false" name="convert">轉換</string>
-    <string formatted="false" name="converting">正在轉換…</string>
-    <string formatted="false" name="status_scheduled">已排入佇列</string>
-    <string formatted="false" name="status_waiting_for_worker">正在尋找可用的轉換伺服器…請稍候…</string>
-    <string formatted="false" name="status_started">已開始…</string>
-    <string formatted="false" name="status_conversion_finished">轉換完成</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="other">進行中：%d 個作業</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="other">已完成：%d 個作業</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">轉換失敗！</string>
-    <string formatted="false" name="status_downloading">正在下載…</string>
-    <string formatted="false" name="status_download_finished">下載完成。</string>
-    <string formatted="false" name="status_download_canceled">下載已取消！</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">進行中</string>
-    <string formatted="false" name="scratch_programs_finished_title">已轉換的專案</string>
-    <string formatted="false" name="by_x">作者：%1$s</string>
-    <string formatted="false" name="warning_program_visibility">警告：\n這似乎是私人專案。你可以嘗試轉換，但可能無法成功。</string>
-    <string formatted="false" name="instructions">說明</string>
-    <string formatted="false" name="notes_and_credits">附註與致謝</string>
-    <string formatted="false" name="shared_at_x">分享時間：%1$s</string>
-    <string formatted="false" name="modified_at_x">修改時間：%1$s</string>
-    <string formatted="false" name="remixes">重混作品</string>
     <!--  -->
     <string formatted="false" name="author">作者：</string>
     <string formatted="false" name="screen_size">舞台大小：</string>
@@ -282,7 +215,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">你必須接受我們的使用與服務條款才能使用這個應用程式。不過，如果你不想接受，也可以使用我們的免費網路服務：</string>
     <string formatted="false" name="wtf_error">發生未預期的錯誤：我無法還原範例專案。</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">複製專案時發生錯誤</string>
@@ -299,7 +231,6 @@
     <string formatted="false" name="am_copy">複製</string>
     <string formatted="false" name="am_delete">刪除</string>
     <string formatted="false" name="am_rename">重新命名</string>
-    <string formatted="false" name="am_convert">轉換</string>
     <string formatted="false" name="am_merge">合併</string>
     <string formatted="false" name="dialog_confirm_delete">這個動作無法復原！</string>
     <string formatted="false" name="list_headline_sprites">角色和物件</string>
@@ -568,11 +499,6 @@
     <string formatted="false" name="note_picker_title">音符選擇器</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">為應用程式評分</string>
-    <string formatted="false" name="rating_google_play_dialog_text">如果你喜歡這個應用程式，請到應用程式商店幫我們評分。</string>
-    <string formatted="false" name="rating_dialog_rate_now">現在評分</string>
-    <string formatted="false" name="rating_dialog_rate_later">稍後</string>
-    <string formatted="false" name="rating_dialog_rate_never">不要再問</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">使用與服務條款</string>
@@ -594,12 +520,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">沒有網路連線</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">上傳專案</string>
-    <string formatted="false" name="upload_description">說明：</string>
-    <string formatted="false" name="upload_notes_and_credits">附註與致謝：</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">你是怎麼建立這個專案的？你有沒有使用別人的點子、腳本或美術作品？在這裡感謝他們吧。</string>
-    <string formatted="false" name="upload_tag_dialog_title">請選擇最多三個類別</string>
-    <string formatted="false" name="upload_tags_maximum_error">最多只能選擇 3 個標籤。</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">匯出專案</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -638,29 +558,8 @@
     <string formatted="false" name="play_scene_dialog_current">目前場景（%1$s）</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">使用者名稱</string>
-    <string formatted="false" name="password">密碼</string>
-    <string formatted="false" name="reset_password">重設密碼</string>
-    <string formatted="false" name="register_terms">註冊即表示你同意我們的</string>
-    <string formatted="false" name="register_code_terms_of_use_text">使用與服務條款</string>
-    <string formatted="false" name="login">登入</string>
-    <string formatted="false" name="register">註冊</string>
-    <string formatted="false" name="sign_in_or">或</string>
-    <string formatted="false" name="show_password">顯示密碼</string>
-    <string formatted="false" name="sign_in_error">登入時發生錯誤。</string>
-    <string formatted="false" name="sign_in_wrong_credentials">使用者名稱或密碼錯誤。</string>
-    <string formatted="false" name="sign_in_account_suspended">你的帳號已被停權，因此目前無法登入。</string>
-    <string formatted="false" name="error_google_plus_sign_in">Google 登入錯誤。狀態：%s</string>
-    <string formatted="false" name="error_register_empty_username">使用者名稱空白</string>
-    <string formatted="false" name="error_register_invalid_username">使用者名稱只能包含字母（a–z）、數字（0–9）、連字號（-）、底線（_）和句點（.）。</string>
-    <string formatted="false" name="error_register_empty_password">密碼欄位空白</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">密碼長度至少要 6 個字元</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">專案已存在。</string>
-    <string formatted="false" name="overwrite_text">已經有同名的專案。</string>
-    <string formatted="false" name="overwrite_replace">覆寫專案</string>
-    <string formatted="false" name="overwrite_rename">選擇新名稱</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">未命名歌曲</string>
@@ -1168,35 +1067,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">已儲存預覽圖片</string>
-    <string formatted="false" name="notification_download_project_cancel">取消下載專案</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">已取消下載／重新轉換專案</string>
-    <string formatted="false" name="notification_upload_title_pending">"正在上傳"</string>
-    <string formatted="false" name="notification_upload_title_finished">"查看"</string>
-    <string formatted="false" name="notification_upload_pending">上傳進行中</string>
-    <string formatted="false" name="notification_upload_finished">上傳成功</string>
-    <string formatted="false" name="notification_upload_rejected">上傳的專案遭到拒絕</string>
-    <string formatted="false" name="notification_upload_retry">重試</string>
-    <string formatted="false" name="notification_open_play_store">開啟應用程式商店</string>
-    <string formatted="false" name="notification_download_title_pending">"正在下載"</string>
-    <string formatted="false" name="notification_download_pending">下載進行中</string>
     <string formatted="false" name="notification_download_finished">下載成功</string>
-    <string formatted="false" name="notification_title_open">"開啟"</string>
-    <string formatted="false" name="size_of_project">大小：</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">這個應用程式需要你授予要求的權限才能正常運作。例如，「相機」積木需要存取裝置的相機，「位置」公式元素需要存取裝置的地理位置感測器；而為了從本機儲存空間匯入專案或將專案匯出到本機儲存空間，應用程式需要讀取和寫入的權限。你隨時可以在裝置的設定中變更權限。</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">上傳專案時發生錯誤。</string>
-    <string formatted="false" name="error_project_upload_rate_limit">上傳次數過多。請等幾分鐘後再試一次。</string>
-    <string formatted="false" name="error_project_upload_verify_email">分享專案前，請先確認你的電子郵件地址。我們已傳送確認連結給你。</string>
-    <string formatted="false" name="error_project_upload_account_suspended">你的帳號已被停權，因此目前無法分享專案。</string>
-    <string formatted="false" name="error_project_upload_parental_consent">你的家長還需要確認你的帳號，你才能分享專案。</string>
-    <string formatted="false" name="error_project_upload_complete_registration">分享專案前，請先完成註冊。</string>
-    <string formatted="false" name="error_project_upload_login_required">你的登入已逾時。請重新登入，然後再試一次上傳。</string>
-    <string formatted="false" name="error_project_too_large_for_upload">專案大小（%1$s）超過 %2$s MB 的上傳上限。分享前請先縮小專案大小。</string>
-    <string formatted="false" name="error_project_download">下載專案時發生錯誤。</string>
-    <string formatted="false" name="error_project_already_in_queue">"專案 %s 已在佇列中。"</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"無法開始下載，我們的伺服器似乎發生問題。"</string>
     <string formatted="false" name="error_new_project">建立新專案時發生錯誤。</string>
     <string formatted="false" name="error_rename_scene">重新命名場景時發生錯誤。</string>
     <string formatted="false" name="error_load_project">載入專案時發生錯誤。</string>
@@ -1204,7 +1080,6 @@
     <string formatted="false" name="error_internet_connection">發生未知的錯誤。請檢查你的網際網路連線。</string>
     <string formatted="false" name="error_project_compatibility">這個專案與此版本的應用程式不相容。</string>
     <string formatted="false" name="error_outdated_version">這個應用程式版本已過時。要立即更新嗎？</string>
-    <string formatted="false" name="error_upload_project_with_default_name">你無法上傳名稱為「%s」的專案。請將專案重新命名。</string>
     <string formatted="false" name="error_upload_default_project">你無法上傳未經修改的範例專案。請修改一些內容後再試一次。</string>
     <string formatted="false" name="error_adding_brick">新增這個積木時發生錯誤。</string>
     <string formatted="false" name="error_copying_brick">複製這個積木時發生錯誤。</string>
@@ -1217,7 +1092,6 @@
     <string formatted="false" name="error_gps_not_available">無法取得地理位置資料。</string>
     <string formatted="false" name="error_set_description">儲存新的說明時發生錯誤。</string>
     <string formatted="false" name="error_set_notes_and_credits">儲存新的附註與致謝時發生錯誤。</string>
-    <string formatted="false" name="error_no_whatsapp">未安裝 WhatsApp</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">無法將這個腳本新增到 Chromecast 專案。</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1935,16 +1809,8 @@
     <string formatted="false" name="deletion_alert_title">刪除？</string>
     <string formatted="false" name="deletion_alert_text">刪除仍在使用中的變數或清單可能會導致錯誤。這個動作無法復原！</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">你的專案會上傳到這個應用程式的分享網站，其他人可以在那裡使用和下載。你也可以將專案下載為獨立的應用程式。</string>
-    <string formatted="false" name="progress_upload_dialog_processing">正在伺服器上處理…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">上傳失敗。上傳功能目前無法使用，請稍後再試。</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">查看專案</string>
-    <string name="upload_progress_percent">%1$d%%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">你要上傳的專案已經以完全相同的形式存在於社群平台上。請先修改你的專案（最好是加以改進），再上傳你的重混專案。</string>
-    <string formatted="false" name="unchanged_upload_info">請考慮在社群網站的「致謝」區塊或專案選項中，對原作者說些感謝的話。請注意，你上傳成功後，原作者會收到通知。</string>
-    <string formatted="false" name="unchanged_upload_url">想進一步了解重混，請造訪 %1s。</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">知道了</string>
@@ -1970,7 +1836,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">沒有網際網路連線。請確認 Wi-Fi 或行動數據已開啟。</string>
     <string formatted="false" name="edit">編輯</string>
     <string formatted="false" name="data_value">值</string>
     <string formatted="false" name="category_recently_used">最近使用過</string>

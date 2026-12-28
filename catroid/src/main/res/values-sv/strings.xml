@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Nästa</string>
     <string formatted="false" name="ok">OK</string>
     <string formatted="false" name="done">Klar</string>
-    <string formatted="false" name="close">Stäng</string>
     <string formatted="false" name="assistant">Assistent</string>
     <string formatted="false" name="yes">Ja</string>
     <string formatted="false" name="no">Nej</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Avmarkera alla</string>
     <string formatted="false" name="skip">hoppa över</string>
     <string formatted="false" name="warning">Varning</string>
-    <string formatted="false" name="loading">Läser in…</string>
     <string formatted="false" name="search_hint">Sök</string>
     <string formatted="false" name="backpack_add">Lägg i ryggsäcken</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">Projektet som du har laddat ner lyssnar på din röst i bakgrunden och skickar dessutom data till internet. Det kan vara ofarligt och nödvändigt för att projektet ska fungera som tänkt. Se ändå till att det du säger medan projektet körs är ofarligt. Om du är osäker, ta bort det nedladdade projektet. Om du är säker på att projektet är skadligt kan du också anmäla det på dess sida på Catrobats communityplattform.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Ladda upp utan ändringar</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Ladda upp med ersatta nycklar</string>
-    <string formatted="false" name="api_replacement_dialog_warning">Projektet innehåller block som använder webben och verkar också innehålla API-nycklar. Läs på %1s varför det kan vara farligt att ladda upp de här nycklarna.</string>
-    <string formatted="false" name="api_replacement">infoga API-nyckel här</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">Du är utloggad</string>
     <string formatted="false" name="degrees">grader</string>
     <string formatted="false" name="background">Bakgrund</string>
     <string formatted="false" name="landscape">liggande</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Nytt projekt</string>
     <string formatted="false" name="main_menu_programs">Projekt</string>
     <string formatted="false" name="main_menu_help">Hjälp</string>
-    <string formatted="false" name="explore_share">Utforska vår gemenskap</string>
-    <string formatted="false" name="main_menu_upload">Ladda upp projekt</string>
     <string formatted="false" name="main_menu_play">Spela projekt</string>
     <string formatted="false" name="main_menu_rate_app">Betygsätt oss!</string>
     <string formatted="false" name="main_menu_terms_of_use">Användarvillkor</string>
     <string formatted="false" name="main_menu_privacy_policy">Integritetspolicy</string>
     <string formatted="false" name="main_menu_about">Om appen</string>
-    <string formatted="false" name="main_menu_login">Logga in</string>
-    <string formatted="false" name="main_menu_logout">Logga ut</string>
-    <string formatted="false" name="main_menu_scratch_converter">Scratch-konverterare</string>
     <string formatted="false" name="main_menu_play_store_not_installed">Ingen appbutik hittades</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">Skapad med</string>
-    <string formatted="false" name="marketing_app_details">Information om appen</string>
-    <string formatted="false" name="marketing_more_on_google_play">Fler appar i appbutiken</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Hoppsan! Det gick inte att öppna Huawei AppGallery. Försök igen senare.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Butik</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei AppGallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">NFC-taggar</string>
     <!-- Settings activity -->
@@ -211,58 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Testtillägg</string>
     <string formatted="false" name="preference_description_test_bricks">Gör det möjligt att skapa tester</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Hoppsan! Projektet verkar ha försvunnit, eller så har du inte längre åtkomst till det.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Hoppsan! Några delar av projektet verkar saknas. Försök igen senare.</string>
-    <string formatted="false" name="error_request_timeout">Hoppsan! Vår server svarade inte i tid. Försök igen senare.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Hoppsan! Det gick inte att konvertera projektet. Försök igen senare.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Hoppsan! Det gick inte att konvertera %1$s. Försök igen senare.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">Din version av appen är föråldrad. Vår Scratch-konverterare fungerar bara med den senaste versionen. Uppdatera appen.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Det gick inte att öppna Scratch-projektet. Du har antagligen avbrutit konverteringen/nedladdningen av Scratch-projektet, eller så har du bytt namn på eller tagit bort projektet under tiden.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Du kan inte öppna projektet än. Vänta tills det har laddats ner.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Du kan inte öppna projektet än. Ladda ner det först och öppna det sedan.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">Det gick inte att konvertera %1$s. Det verkar vara ett gammalt Scratch-projekt från före %2$s. Prova ett annat.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">Du kan inte konvertera fler än %d projekt samtidigt. Vänta tills de pågående konverteringarna är klara.</item>
-        <item quantity="other">Du kan inte konvertera fler än %d projekt samtidigt. Vänta tills de pågående konverteringarna är klara.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">Du kan inte öppna projektet eftersom det inte konverterades korrekt. Försök att konvertera det igen.</string>
-    <string formatted="false" name="search_failed">Ingenting hittades. Försök igen senare.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">Anslutningen till servern bröts.</string>
-    <string formatted="false" name="connection_failed">Vi kan inte ansluta dig till servern just nu. Försök igen senare.</string>
-    <string formatted="false" name="authentication_failed">Det verkar vara problem med din anslutning till tjänsten. Kontakta Catrobat-teamet.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">%d Scratch-projekt har lagts till i kön…</item>
-        <item quantity="other">%d Scratch-projekt har lagts till i kön…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Konverteringen av Scratch-projektet har startat…</string>
-    <string formatted="false" name="convert">Konvertera</string>
-    <string formatted="false" name="converting">Konverterar…</string>
-    <string formatted="false" name="status_scheduled">Schemalagd</string>
-    <string formatted="false" name="status_waiting_for_worker">Letar efter en ledig server… Vänta…</string>
-    <string formatted="false" name="status_started">Startad…</string>
-    <string formatted="false" name="status_conversion_finished">Konverteringen är klar</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">Pågående: %d jobb</item>
-        <item quantity="other">Pågående: %d jobb</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">Klara: %d jobb</item>
-        <item quantity="other">Klara: %d jobb</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Konverteringen misslyckades!</string>
-    <string formatted="false" name="status_downloading">Laddar ner…</string>
-    <string formatted="false" name="status_download_finished">Nedladdningen är klar.</string>
-    <string formatted="false" name="status_download_canceled">Nedladdningen avbröts!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">Pågående</string>
-    <string formatted="false" name="scratch_programs_finished_title">Konverterade projekt</string>
-    <string formatted="false" name="by_x">av %1$s</string>
-    <string formatted="false" name="warning_program_visibility">VARNING:\nDet här verkar vara ett privat projekt. Du kan försöka konvertera det, men det kanske inte fungerar.</string>
-    <string formatted="false" name="instructions">Instruktioner</string>
-    <string formatted="false" name="notes_and_credits">Anteckningar och tack</string>
-    <string formatted="false" name="shared_at_x">Delat: %1$s</string>
-    <string formatted="false" name="modified_at_x">Ändrat: %1$s</string>
-    <string formatted="false" name="remixes">Remixar</string>
     <!--  -->
     <string formatted="false" name="author">Upphovsperson:</string>
     <string formatted="false" name="screen_size">Spelplanens storlek:</string>
@@ -289,7 +218,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">För att använda appen måste du godkänna våra användarvillkor. Om du inte vill göra det kan du i stället använda våra kostnadsfria webbtjänster på</string>
     <string formatted="false" name="wtf_error">Ett oväntat fel uppstod: Det gick inte att återställa exempelprojektet.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Ett fel uppstod när projektet skulle kopieras</string>
@@ -306,7 +234,6 @@
     <string formatted="false" name="am_copy">Kopiera</string>
     <string formatted="false" name="am_delete">Ta bort</string>
     <string formatted="false" name="am_rename">Byt namn</string>
-    <string formatted="false" name="am_convert">Konvertera</string>
     <string formatted="false" name="am_merge">Slå ihop</string>
     <string formatted="false" name="dialog_confirm_delete">Det här går inte att ångra!</string>
     <string formatted="false" name="list_headline_sprites">Figurer och objekt</string>
@@ -606,11 +533,6 @@
     <string formatted="false" name="note_picker_title">Välj noter</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">Betygsätt appen</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Om du gillar appen får du gärna betygsätta oss i appbutiken.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Nu</string>
-    <string formatted="false" name="rating_dialog_rate_later">Senare</string>
-    <string formatted="false" name="rating_dialog_rate_never">Aldrig</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Användarvillkor</string>
@@ -632,12 +554,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Inget nätverk</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Ladda upp projekt</string>
-    <string formatted="false" name="upload_description">Beskrivning:</string>
-    <string formatted="false" name="upload_notes_and_credits">Anteckningar och tack:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Hur skapade du det här projektet? Använde du idéer, skript eller bilder från andra? Tacka dem här.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Välj upp till tre kategorier</string>
-    <string formatted="false" name="upload_tags_maximum_error">Du kan inte välja fler än 3 taggar.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Exportera projekt</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -676,29 +592,8 @@
     <string formatted="false" name="play_scene_dialog_current">Aktuell scen (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Användarnamn</string>
-    <string formatted="false" name="password">Lösenord</string>
-    <string formatted="false" name="reset_password">Återställ lösenord</string>
-    <string formatted="false" name="register_terms">Genom att registrera dig godkänner du våra</string>
-    <string formatted="false" name="register_code_terms_of_use_text">användarvillkor</string>
-    <string formatted="false" name="login">Logga in</string>
-    <string formatted="false" name="register">Registrera</string>
-    <string formatted="false" name="sign_in_or">eller</string>
-    <string formatted="false" name="show_password">Visa lösenord</string>
-    <string formatted="false" name="sign_in_error">Något gick fel under inloggningen.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Fel användarnamn eller lösenord.</string>
-    <string formatted="false" name="sign_in_account_suspended">Ditt konto har stängts av, så du kan inte logga in just nu.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Fel vid Google-inloggning. Status: %s</string>
-    <string formatted="false" name="error_register_empty_username">Tomt användarnamn</string>
-    <string formatted="false" name="error_register_invalid_username">Användarnamnet får bara innehålla bokstäver (a–z), siffror (0–9), bindestreck (-), understreck (_) och punkter (.).</string>
-    <string formatted="false" name="error_register_empty_password">Lösenordsfältet är tomt</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Lösenordet måste ha minst 6 tecken</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">Projektet finns redan.</string>
-    <string formatted="false" name="overwrite_text">Det finns redan ett projekt med det här namnet.</string>
-    <string formatted="false" name="overwrite_replace">Skriv över projekt</string>
-    <string formatted="false" name="overwrite_rename">Välj ett nytt namn</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Namnlös låt</string>
@@ -1213,35 +1108,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Förhandsbilden har sparats</string>
-    <string formatted="false" name="notification_download_project_cancel">Avbryt nedladdningen av projektet</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Nedladdningen/omkonverteringen av projektet avbröts</string>
-    <string formatted="false" name="notification_upload_title_pending">"Laddar upp"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Titta på"</string>
-    <string formatted="false" name="notification_upload_pending">Uppladdning pågår</string>
-    <string formatted="false" name="notification_upload_finished">Uppladdningen lyckades</string>
-    <string formatted="false" name="notification_upload_rejected">Det uppladdade projektet avvisades</string>
-    <string formatted="false" name="notification_upload_retry">Försök igen</string>
-    <string formatted="false" name="notification_open_play_store">Öppna appbutiken</string>
-    <string formatted="false" name="notification_download_title_pending">"Laddar ner"</string>
-    <string formatted="false" name="notification_download_pending">Nedladdning pågår</string>
     <string formatted="false" name="notification_download_finished">Nedladdningen lyckades</string>
-    <string formatted="false" name="notification_title_open">"Öppna"</string>
-    <string formatted="false" name="size_of_project">Storlek:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Appen behöver de begärda behörigheterna för att fungera som den ska. Till exempel behöver kamerablocket åtkomst till enhetens kamera, formelelementet \"position\" behöver åtkomst till enhetens platssensor, och för att kunna importera och exportera projekt till och från det lokala minnet behöver appen läs- och skrivåtkomst till det. Du kan alltid ändra behörigheterna i enhetens inställningar.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Något gick fel när projektet skulle laddas upp.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">För många uppladdningar. Vänta några minuter och försök igen.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Bekräfta din e-postadress innan du delar ett projekt. Vi har skickat en bekräftelselänk till dig.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">Ditt konto har stängts av, så du kan inte dela projekt just nu.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Dina föräldrar måste fortfarande bekräfta ditt konto innan du kan dela projekt.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Slutför din registrering innan du delar ett projekt.</string>
-    <string formatted="false" name="error_project_upload_login_required">Din session har gått ut. Logga in igen och försök ladda upp på nytt.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">Projektets storlek på %1$s överskrider uppladdningsgränsen på %2$s MB. Gör projektet mindre innan du delar det.</string>
-    <string formatted="false" name="error_project_download">Något gick fel när projektet skulle laddas ner.</string>
-    <string formatted="false" name="error_project_already_in_queue">"Projektet %s finns redan i kön."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Det gick inte att starta nedladdningen. Det verkar vara problem med vår server."</string>
     <string formatted="false" name="error_new_project">Något gick fel när det nya projektet skulle skapas.</string>
     <string formatted="false" name="error_rename_scene">Något gick fel när scenen skulle byta namn.</string>
     <string formatted="false" name="error_load_project">Något gick fel när projektet skulle läsas in.</string>
@@ -1249,7 +1121,6 @@
     <string formatted="false" name="error_internet_connection">Ett okänt fel uppstod. Kontrollera internetanslutningen.</string>
     <string formatted="false" name="error_project_compatibility">Projektet är inte kompatibelt med den här versionen av appen.</string>
     <string formatted="false" name="error_outdated_version">Den här versionen av appen är föråldrad. Vill du uppdatera nu?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">Du kan inte ladda upp ett projekt med namnet \"%s\". Byt namn på projektet.</string>
     <string formatted="false" name="error_upload_default_project">Du kan inte ladda upp ett oförändrat exempelprojekt. Ändra något och försök igen.</string>
     <string formatted="false" name="error_adding_brick">Något gick fel när blocket skulle läggas till.</string>
     <string formatted="false" name="error_copying_brick">Något gick fel när blocket skulle kopieras.</string>
@@ -1262,7 +1133,6 @@
     <string formatted="false" name="error_gps_not_available">Platsdata är inte tillgängliga.</string>
     <string formatted="false" name="error_set_description">Något gick fel när den nya beskrivningen skulle sparas.</string>
     <string formatted="false" name="error_set_notes_and_credits">Något gick fel när de nya anteckningarna och tacken skulle sparas.</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp är inte installerat</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Det här skriptet kan inte läggas till i ett Chromecast-projekt.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1980,16 +1850,8 @@
     <string formatted="false" name="deletion_alert_title">Ta bort?</string>
     <string formatted="false" name="deletion_alert_text">Om du tar bort en variabel eller lista som fortfarande används kan det orsaka fel. Det här går inte att ångra!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">Ditt projekt laddas upp till appens delningswebbplats, där andra kan använda och ladda ner det. Du kan också ladda ner ditt projekt som en fristående app.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">Bearbetas på servern…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Uppladdningen misslyckades. Uppladdningsfunktionen är inte tillgänglig just nu. Försök igen senare.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Visa projekt</string>
-    <string name="upload_progress_percent">%1$d %%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Projektet som du försöker ladda upp finns redan i exakt samma form på communityplattformen. Ändra ditt projekt, helst genom att förbättra det, innan du laddar upp din remix.</string>
-    <string formatted="false" name="unchanged_upload_info">Skriv gärna några vänliga ord till den ursprungliga upphovspersonen under Tack på communitywebbplatsen eller i projektalternativen. Observera att användaren får en avisering när din uppladdning har lyckats.</string>
-    <string formatted="false" name="unchanged_upload_url">Läs mer om remixar på %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Uppfattat</string>
@@ -2015,7 +1877,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">Ingen internetanslutning. Kontrollera att wifi eller mobildata är påslaget.</string>
     <string formatted="false" name="edit">Redigera</string>
     <string formatted="false" name="data_value">Värde</string>
     <string formatted="false" name="category_recently_used">Senast använda</string>

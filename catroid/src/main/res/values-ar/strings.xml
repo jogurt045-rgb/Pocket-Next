@@ -39,7 +39,6 @@
     <string formatted="false" name="next">التالي</string>
     <string formatted="false" name="ok">موافق</string>
     <string formatted="false" name="done">تم</string>
-    <string formatted="false" name="close">إغلاق</string>
     <string formatted="false" name="assistant">المساعد</string>
     <string formatted="false" name="yes">نعم</string>
     <string formatted="false" name="no">لا</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">إلغاء تحديد الكل</string>
     <string formatted="false" name="skip">تخطٍّ</string>
     <string formatted="false" name="warning">تحذير</string>
-    <string formatted="false" name="loading">جارٍ التحميل…</string>
     <string formatted="false" name="search_hint">بحث</string>
     <string formatted="false" name="backpack_add">إضافة إلى حقيبة الظهر</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">المشروع الذي نزّلته يستمع إلى صوتك في الخلفية ويرسل أيضًا بيانات إلى الإنترنت. قد يكون هذا غير ضار وضروريًا لعمل المشروع كما هو مقصود. ومع ذلك، تأكد من أن ما تقوله أثناء تشغيل المشروع آمن. إذا كنت في شك، فاحذف المشروع الذي نزّلته. ويمكنك أيضًا الإبلاغ عن المشروع في صفحته على موقع مجتمع Catrobat إذا كنت متأكدًا من أنه ضار.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">رفع دون تغيير</string>
-    <string formatted="false" name="api_replacement_dialog_accept">رفع مع استبدال المفاتيح</string>
-    <string formatted="false" name="api_replacement_dialog_warning">يحتوي المشروع على لبنات تتصل بالويب، ويبدو أنه يحتوي أيضًا على مفاتيح API. يُرجى الاطلاع على %1s لمعرفة لماذا قد يكون رفع هذه المفاتيح خطيرًا.</string>
-    <string formatted="false" name="api_replacement">أدخل مفتاح API هنا</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">تم تسجيل الخروج بنجاح</string>
     <string formatted="false" name="degrees">درجة</string>
     <string formatted="false" name="background">الخلفية</string>
     <string formatted="false" name="landscape">أفقي</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">مشروع جديد</string>
     <string formatted="false" name="main_menu_programs">المشاريع</string>
     <string formatted="false" name="main_menu_help">المساعدة</string>
-    <string formatted="false" name="explore_share">استكشف مجتمعنا</string>
-    <string formatted="false" name="main_menu_upload">رفع المشروع</string>
     <string formatted="false" name="main_menu_play">تشغيل المشروع</string>
     <string formatted="false" name="main_menu_rate_app">قيّمنا!</string>
     <string formatted="false" name="main_menu_terms_of_use">شروط الاستخدام والخدمة</string>
     <string formatted="false" name="main_menu_privacy_policy">سياسة الخصوصية</string>
     <string formatted="false" name="main_menu_about">حول هذا التطبيق</string>
-    <string formatted="false" name="main_menu_login">تسجيل الدخول</string>
-    <string formatted="false" name="main_menu_logout">تسجيل الخروج</string>
-    <string formatted="false" name="main_menu_scratch_converter">محوّل Scratch</string>
     <string formatted="false" name="main_menu_play_store_not_installed">لم يتم العثور على متجر التطبيقات</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">صُنع باستخدام</string>
-    <string formatted="false" name="marketing_app_details">تفاصيل حول هذا التطبيق</string>
-    <string formatted="false" name="marketing_more_on_google_play">مزيد من التطبيقات في متجر التطبيقات</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">عذرًا! تعذّر فتح Huawei AppGallery، يُرجى المحاولة مرة أخرى لاحقًا.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">وسوم NFC</string>
     <!-- Settings activity -->
@@ -211,74 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">إضافة الاختبار</string>
     <string formatted="false" name="preference_description_test_bricks">تتيح إنشاء اختبارات</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">تجريبي</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">عذرًا! يبدو أن المشروع قد اختفى أو أنك فقدت صلاحية الوصول إليه.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">عذرًا! يبدو أن بعض أجزاء المشروع مفقودة، يُرجى المحاولة مرة أخرى لاحقًا.</string>
-    <string formatted="false" name="error_request_timeout">عذرًا! لم يستجب خادمنا في الوقت المحدد، يُرجى المحاولة مرة أخرى لاحقًا.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">عذرًا! تعذّر تحويل المشروع، يُرجى المحاولة مرة أخرى لاحقًا.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">عذرًا! تعذّر تحويل %1$s، يُرجى المحاولة مرة أخرى لاحقًا.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">إصدار هذا التطبيق لديك قديم. يعمل محوّل Scratch مع أحدث إصدار فقط. يُرجى تحديث التطبيق.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">تعذّر عليّ فتح مشروع Scratch هذا. يبدو أنك ألغيت تحويل/تنزيل مشروع Scratch، أو أنك أعدت تسمية المشروع أو حذفته في هذه الأثناء.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">لا يمكنك فتح المشروع بعد. يُرجى الانتظار حتى يكتمل تنزيله.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">لا يمكنك فتح المشروع بعد. نزّله أولًا ثم افتحه.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">تعذّر عليّ تحويل %1$s. يبدو أن هذا مشروع Scratch قديم من قبل %2$s. يُرجى تجربة مشروع آخر.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="zero">لا يمكنك تحويل أكثر من %d مشروع في الوقت نفسه. يُرجى الانتظار أولًا حتى تنتهي عمليات التحويل الجارية.</item>
-        <item quantity="one">لا يمكنك تحويل أكثر من مشروع واحد في الوقت نفسه. يُرجى الانتظار أولًا حتى تنتهي عمليات التحويل الجارية.</item>
-        <item quantity="two">لا يمكنك تحويل أكثر من مشروعين في الوقت نفسه. يُرجى الانتظار أولًا حتى تنتهي عمليات التحويل الجارية.</item>
-        <item quantity="few">لا يمكنك تحويل أكثر من %d مشاريع في الوقت نفسه. يُرجى الانتظار أولًا حتى تنتهي عمليات التحويل الجارية.</item>
-        <item quantity="many">لا يمكنك تحويل أكثر من %d مشروعًا في الوقت نفسه. يُرجى الانتظار أولًا حتى تنتهي عمليات التحويل الجارية.</item>
-        <item quantity="other">لا يمكنك تحويل أكثر من %d مشروع في الوقت نفسه. يُرجى الانتظار أولًا حتى تنتهي عمليات التحويل الجارية.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">لا يمكنك فتح المشروع لأنه لم يُحوَّل بشكل صحيح. يُرجى محاولة تحويله مرة أخرى.</string>
-    <string formatted="false" name="search_failed">لم يُعثر على شيء، يُرجى المحاولة مرة أخرى لاحقًا.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">انقطع الاتصال بالخادم.</string>
-    <string formatted="false" name="connection_failed">لا يمكننا توصيلك بالخادم الآن، يُرجى المحاولة مرة أخرى لاحقًا.</string>
-    <string formatted="false" name="authentication_failed">يبدو أن هناك مشكلة في اتصالك بالخدمة. يُرجى التواصل مع فريق Catrobat.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="zero">لا توجد مشاريع Scratch مجدولة.</item>
-        <item quantity="one">تمت إضافة مشروع Scratch واحد إلى قائمة الانتظار…</item>
-        <item quantity="two">تمت إضافة مشروعَي Scratch إلى قائمة الانتظار…</item>
-        <item quantity="few">تمت إضافة %d مشاريع Scratch إلى قائمة الانتظار…</item>
-        <item quantity="many">تمت إضافة %d مشروعًا من Scratch إلى قائمة الانتظار…</item>
-        <item quantity="other">تمت إضافة %d مشروع Scratch إلى قائمة الانتظار…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">بدأ تحويل مشروع Scratch…</string>
-    <string formatted="false" name="convert">تحويل</string>
-    <string formatted="false" name="converting">جارٍ التحويل…</string>
-    <string formatted="false" name="status_scheduled">مجدول</string>
-    <string formatted="false" name="status_waiting_for_worker">جارٍ البحث عن خادم متاح… يُرجى الانتظار…</string>
-    <string formatted="false" name="status_started">بدأ…</string>
-    <string formatted="false" name="status_conversion_finished">اكتمل التحويل</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="zero">قيد التنفيذ: %d مهمة</item>
-        <item quantity="one">قيد التنفيذ: مهمة واحدة</item>
-        <item quantity="two">قيد التنفيذ: مهمتان</item>
-        <item quantity="few">قيد التنفيذ: %d مهام</item>
-        <item quantity="many">قيد التنفيذ: %d مهمة</item>
-        <item quantity="other">قيد التنفيذ: %d مهمة</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="zero">مكتملة: %d مهمة</item>
-        <item quantity="one">مكتملة: مهمة واحدة</item>
-        <item quantity="two">مكتملة: مهمتان</item>
-        <item quantity="few">مكتملة: %d مهام</item>
-        <item quantity="many">مكتملة: %d مهمة</item>
-        <item quantity="other">مكتملة: %d مهمة</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">فشل التحويل!</string>
-    <string formatted="false" name="status_downloading">جارٍ التنزيل…</string>
-    <string formatted="false" name="status_download_finished">اكتمل التنزيل.</string>
-    <string formatted="false" name="status_download_canceled">تم إلغاء التنزيل!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">قيد التنفيذ</string>
-    <string formatted="false" name="scratch_programs_finished_title">المشاريع المحوَّلة</string>
-    <string formatted="false" name="by_x">بواسطة %1$s</string>
-    <string formatted="false" name="warning_program_visibility">تحذير:\nيبدو أن هذا مشروع خاص. يمكنك محاولة تحويله، لكن قد لا ينجح ذلك.</string>
-    <string formatted="false" name="instructions">التعليمات</string>
-    <string formatted="false" name="notes_and_credits">ملاحظات وشكر وتقدير</string>
-    <string formatted="false" name="shared_at_x">تمت المشاركة: %1$s</string>
-    <string formatted="false" name="modified_at_x">آخر تعديل: %1$s</string>
-    <string formatted="false" name="remixes">إعادات المزج</string>
     <!--  -->
     <string formatted="false" name="author">المؤلف:</string>
     <string formatted="false" name="screen_size">حجم المسرح:</string>
@@ -317,7 +230,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">لاستخدام تطبيقنا، يجب قبول شروط الاستخدام والخدمة. ومع ذلك، إذا لم تكن مرتاحًا لذلك، يمكنك استخدام خدمات الويب المجانية الخاصة بنا على</string>
     <string formatted="false" name="wtf_error">حدث خطأ غير متوقع: تعذّر عليّ استعادة المشروع النموذجي.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">حدث خطأ أثناء نسخ المشروع</string>
@@ -334,7 +246,6 @@
     <string formatted="false" name="am_copy">نسخ</string>
     <string formatted="false" name="am_delete">حذف</string>
     <string formatted="false" name="am_rename">إعادة تسمية</string>
-    <string formatted="false" name="am_convert">تحويل</string>
     <string formatted="false" name="am_merge">دمج</string>
     <string formatted="false" name="dialog_confirm_delete">لا يمكنك التراجع عن هذا!</string>
     <string formatted="false" name="list_headline_sprites">الشخصيات والكائنات</string>
@@ -758,11 +669,6 @@
     <string formatted="false" name="note_picker_title">اختيار النوتة</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">قيّم التطبيق</string>
-    <string formatted="false" name="rating_google_play_dialog_text">إذا أعجبك هذا التطبيق، يُرجى تقييمنا في متجر التطبيقات.</string>
-    <string formatted="false" name="rating_dialog_rate_now">الآن</string>
-    <string formatted="false" name="rating_dialog_rate_later">لاحقًا</string>
-    <string formatted="false" name="rating_dialog_rate_never">أبدًا</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">شروط الاستخدام والخدمة</string>
@@ -784,12 +690,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">لا يوجد اتصال بالشبكة</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">رفع المشروع</string>
-    <string formatted="false" name="upload_description">الوصف:</string>
-    <string formatted="false" name="upload_notes_and_credits">ملاحظات وشكر وتقدير:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">كيف أنشأت هذا المشروع؟ هل استخدمت أفكارًا أو نصوصًا برمجية أو أعمالًا فنية من أشخاص آخرين؟ اشكرهم هنا.</string>
-    <string formatted="false" name="upload_tag_dialog_title">يُرجى اختيار ثلاث فئات كحد أقصى</string>
-    <string formatted="false" name="upload_tags_maximum_error">لا يمكن تحديد أكثر من 3 وسوم.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">تصدير المشروع</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -828,29 +728,8 @@
     <string formatted="false" name="play_scene_dialog_current">المشهد الحالي (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">اسم المستخدم</string>
-    <string formatted="false" name="password">كلمة المرور</string>
-    <string formatted="false" name="reset_password">إعادة تعيين كلمة المرور</string>
-    <string formatted="false" name="register_terms">بالتسجيل، أنت توافق على</string>
-    <string formatted="false" name="register_code_terms_of_use_text">شروط الاستخدام والخدمة</string>
-    <string formatted="false" name="login">تسجيل الدخول</string>
-    <string formatted="false" name="register">التسجيل</string>
-    <string formatted="false" name="sign_in_or">أو</string>
-    <string formatted="false" name="show_password">إظهار كلمة المرور</string>
-    <string formatted="false" name="sign_in_error">حدث خطأ أثناء تسجيل الدخول.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">اسم المستخدم أو كلمة المرور غير صحيحة.</string>
-    <string formatted="false" name="sign_in_account_suspended">تم تعليق حسابك، لذا لا يمكنك تسجيل الدخول في الوقت الحالي.</string>
-    <string formatted="false" name="error_google_plus_sign_in">خطأ في تسجيل الدخول عبر Google. الحالة: %s</string>
-    <string formatted="false" name="error_register_empty_username">اسم المستخدم فارغ</string>
-    <string formatted="false" name="error_register_invalid_username">يجب أن يحتوي اسم المستخدم على حروف (a–z) وأرقام (0–9) وشرطات (-) وشرطات سفلية (_) ونقاط (.) فقط.</string>
-    <string formatted="false" name="error_register_empty_password">حقل كلمة المرور فارغ</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">يجب أن تتكون كلمة المرور من 6 أحرف على الأقل</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">المشروع موجود.</string>
-    <string formatted="false" name="overwrite_text">يوجد مشروع بهذا الاسم بالفعل.</string>
-    <string formatted="false" name="overwrite_replace">استبدال المشروع</string>
-    <string formatted="false" name="overwrite_rename">اختر اسمًا جديدًا</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">أغنية بلا عنوان</string>
@@ -1393,35 +1272,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">تم حفظ صورة المعاينة</string>
-    <string formatted="false" name="notification_download_project_cancel">إلغاء تنزيل المشروع</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">تم إلغاء تنزيل المشروع أو إعادة تحويله</string>
-    <string formatted="false" name="notification_upload_title_pending">"جارٍ الرفع"</string>
-    <string formatted="false" name="notification_upload_title_finished">"انظر إلى"</string>
-    <string formatted="false" name="notification_upload_pending">الرفع قيد التقدم</string>
-    <string formatted="false" name="notification_upload_finished">تم الرفع بنجاح</string>
-    <string formatted="false" name="notification_upload_rejected">تم رفض المشروع المرفوع</string>
-    <string formatted="false" name="notification_upload_retry">إعادة المحاولة</string>
-    <string formatted="false" name="notification_open_play_store">فتح متجر التطبيقات</string>
-    <string formatted="false" name="notification_download_title_pending">"جارٍ التنزيل"</string>
-    <string formatted="false" name="notification_download_pending">التنزيل قيد التقدم</string>
     <string formatted="false" name="notification_download_finished">تم التنزيل بنجاح</string>
-    <string formatted="false" name="notification_title_open">"فتح"</string>
-    <string formatted="false" name="size_of_project">الحجم:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">يحتاج هذا التطبيق إلى الأذونات المطلوبة ليعمل بشكل صحيح. فمثلًا، تحتاج لبنة الكاميرا إلى الوصول إلى كاميرا الجهاز، ويحتاج عنصر الصيغة \"الموقع\" إلى الوصول إلى مستشعر الموقع الجغرافي في الجهاز، ولاستيراد المشاريع وتصديرها من الذاكرة المحلية وإليها يحتاج التطبيق إلى إذن القراءة والكتابة فيها. يمكنك دائمًا تغيير الأذونات من إعدادات جهازك.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">حدث خطأ أثناء رفع المشروع.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">عدد كبير جدًا من عمليات الرفع. يُرجى الانتظار بضع دقائق ثم المحاولة مرة أخرى.</string>
-    <string formatted="false" name="error_project_upload_verify_email">يُرجى تأكيد عنوان بريدك الإلكتروني قبل مشاركة أي مشروع. لقد أرسلنا إليك رابط تأكيد.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">تم تعليق حسابك، لذا لا يمكنك مشاركة المشاريع في الوقت الحالي.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">لا يزال على والديك تأكيد حسابك قبل أن تتمكن من مشاركة المشاريع.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">يُرجى إكمال تسجيلك قبل مشاركة أي مشروع.</string>
-    <string formatted="false" name="error_project_upload_login_required">انتهت صلاحية جلستك. يُرجى تسجيل الدخول مرة أخرى وإعادة محاولة الرفع.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">حجم المشروع %1$s يتجاوز حد الرفع البالغ %2$s ميغابايت. يُرجى تقليل حجم المشروع قبل مشاركته.</string>
-    <string formatted="false" name="error_project_download">حدث خطأ أثناء تنزيل المشروع.</string>
-    <string formatted="false" name="error_project_already_in_queue">"المشروع %s موجود بالفعل في قائمة الانتظار."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"تعذّر بدء التنزيل، يبدو أن هناك مشكلة في خادمنا."</string>
     <string formatted="false" name="error_new_project">حدث خطأ أثناء إنشاء مشروع جديد.</string>
     <string formatted="false" name="error_rename_scene">حدث خطأ أثناء إعادة تسمية المشهد.</string>
     <string formatted="false" name="error_load_project">حدث خطأ أثناء تحميل المشروع.</string>
@@ -1429,7 +1285,6 @@
     <string formatted="false" name="error_internet_connection">حدث خطأ غير معروف. تحقّق من اتصالك بالإنترنت.</string>
     <string formatted="false" name="error_project_compatibility">المشروع غير متوافق مع هذا الإصدار من التطبيق.</string>
     <string formatted="false" name="error_outdated_version">إصدار هذا التطبيق قديم. هل تريد التحديث الآن؟</string>
-    <string formatted="false" name="error_upload_project_with_default_name">لا يمكنك رفع مشروع باسم \"%s\". يُرجى إعادة تسمية المشروع.</string>
     <string formatted="false" name="error_upload_default_project">لا يمكنك رفع مشروع نموذجي دون تعديله. يُرجى تغيير شيء ما ثم المحاولة مرة أخرى.</string>
     <string formatted="false" name="error_adding_brick">حدث خطأ أثناء إضافة هذه اللبنة.</string>
     <string formatted="false" name="error_copying_brick">حدث خطأ أثناء نسخ هذه اللبنة.</string>
@@ -1442,7 +1297,6 @@
     <string formatted="false" name="error_gps_not_available">بيانات الموقع الجغرافي غير متوفرة.</string>
     <string formatted="false" name="error_set_description">حدث خطأ أثناء حفظ الوصف الجديد.</string>
     <string formatted="false" name="error_set_notes_and_credits">حدث خطأ أثناء حفظ الملاحظات والشكر والتقدير الجديدة.</string>
-    <string formatted="false" name="error_no_whatsapp">تطبيق WhatsApp غير مثبّت</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">لا يمكن إضافة هذا النص البرمجي إلى مشروع Chromecast.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -2160,16 +2014,8 @@
     <string formatted="false" name="deletion_alert_title">حذف؟</string>
     <string formatted="false" name="deletion_alert_text">قد يؤدي حذف متغير أو قائمة لا تزال قيد الاستخدام إلى حدوث أخطاء. لا يمكنك التراجع عن هذا!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">يُرفع مشروعك إلى موقع المشاركة الخاص بالتطبيق، حيث يمكن للآخرين استخدامه وتنزيله. يمكنك أيضًا تنزيل مشروعك كتطبيق مستقل.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">جارٍ المعالجة على الخادم…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">فشل الرفع. ميزة الرفع غير متاحة حاليًا. يُرجى المحاولة مرة أخرى لاحقًا.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">عرض المشروع</string>
-    <string name="upload_progress_percent">%1$d%%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">المشروع الذي تحاول رفعه موجود بالفعل على منصة المجتمع بالشكل نفسه تمامًا. يُرجى تغيير مشروعك، ويُفضّل أن يكون ذلك بتحسينه، قبل رفع مشروعك المُعاد مزجه.</string>
-    <string formatted="false" name="unchanged_upload_info">يُرجى التفكير في كتابة بضع كلمات لطيفة للمؤلف الأصلي في قسم الشكر والتقدير على موقع المجتمع أو في خيارات المشروع. لاحظ أن هذا المستخدم سيتلقى إشعارًا بعد نجاح رفع مشروعك.</string>
-    <string formatted="false" name="unchanged_upload_url">لمعرفة المزيد عن إعادة المزج، يُرجى زيارة %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">فهمت</string>
@@ -2195,7 +2041,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">هرتز</string>
-    <string formatted="false" name="no_internet_connection">لا يوجد اتصال بالإنترنت. تأكّد من تشغيل Wi-Fi أو بيانات الجوال.</string>
     <string formatted="false" name="edit">تعديل</string>
     <string formatted="false" name="data_value">القيمة</string>
     <string formatted="false" name="category_recently_used">المستخدمة مؤخرًا</string>

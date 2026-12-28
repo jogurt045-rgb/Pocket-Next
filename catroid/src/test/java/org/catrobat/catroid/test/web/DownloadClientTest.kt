@@ -23,23 +23,23 @@
 
 package org.catrobat.catroid.test.web
 
-import io.mockk.every
 import io.mockk.mockk
-import okhttp3.Call
 import okhttp3.OkHttpClient
 import okhttp3.Protocol
 import okhttp3.Request
 import okhttp3.Response
 import okhttp3.ResponseBody
 import org.catrobat.catroid.web.DownloadClient
+import org.catrobat.catroid.web.WebConnectionException
 import org.junit.Assert.assertEquals
-import org.junit.Assert.assertTrue
-import org.junit.Before
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertThrows
 import org.junit.Rule
 import org.junit.Test
 import org.junit.rules.TemporaryFolder
 import org.junit.runner.RunWith
 import org.junit.runners.JUnit4
+import java.io.File
 
 @RunWith(JUnit4::class)
 class DownloadClientTest {
@@ -47,17 +47,8 @@ class DownloadClientTest {
     @get:Rule
     val tempFolder = TemporaryFolder()
 
-    private lateinit var okHttpClient: OkHttpClient
-    private lateinit var client: DownloadClient
-
-    @Before
-    fun setUp() {
-        okHttpClient = mockk(relaxed = true)
-        client = DownloadClient(okHttpClient)
-    }
-
     private fun buildResponse(code: Int, body: String): Response {
-        val request = Request.Builder().url("https://share.catrobat.org/test").build()
+        val request = Request.Builder().url("https://example.com/test").build()
         return Response.Builder()
             .request(request)
             .protocol(Protocol.HTTP_1_1)
@@ -67,54 +58,32 @@ class DownloadClientTest {
             .build()
     }
 
+    private fun clientAnswering(code: Int, body: String) = DownloadClient(
+        OkHttpClient.Builder().addInterceptor { buildResponse(code, body) }.build()
+    )
+
     @Test
-    fun `downloadProject writes file and calls success on 200`() {
-        val content = "fake-project-zip"
-        val call = mockk<Call>()
-        every { call.execute() } returns buildResponse(200, content)
+    fun `a media file is written to the given path`() {
+        val destination = File(tempFolder.root, "media/look.png")
 
-        val realClient = OkHttpClient.Builder()
-            .addInterceptor { chain ->
-                buildResponse(200, content)
-            }
-            .build()
+        clientAnswering(200, "picture").downloadMedia(URL, destination.path, mockk(relaxed = true))
 
-        val downloadClient = DownloadClient(realClient)
-        val destination = tempFolder.newFile("test.catrobat")
-        var successCalled = false
-
-        downloadClient.downloadProject(
-            "https://share.catrobat.org/api/projects/123/catrobat",
-            destination,
-            successCallback = { successCalled = true },
-            errorCallback = { _, _ -> throw AssertionError("Should not fail") },
-            progressCallback = { }
-        )
-
-        assertTrue(successCalled)
-        assertEquals(content, destination.readText())
+        assertEquals("picture", destination.readText())
     }
 
     @Test
-    fun `downloadProject calls error on non-200`() {
-        val realClient = OkHttpClient.Builder()
-            .addInterceptor { chain ->
-                buildResponse(404, "Not Found")
-            }
-            .build()
+    fun `an error of the server is passed on`() {
+        val destination = File(tempFolder.root, "look.png")
 
-        val downloadClient = DownloadClient(realClient)
-        val destination = tempFolder.newFile("test.catrobat")
-        var errorCode = -1
+        val exception = assertThrows(WebConnectionException::class.java) {
+            clientAnswering(404, "Not Found").downloadMedia(URL, destination.path, mockk(relaxed = true))
+        }
 
-        downloadClient.downloadProject(
-            "https://share.catrobat.org/api/projects/999/catrobat",
-            destination,
-            successCallback = { throw AssertionError("Should not succeed") },
-            errorCallback = { code, _ -> errorCode = code },
-            progressCallback = { }
-        )
+        assertEquals(404, exception.statusCode)
+        assertFalse(destination.exists())
+    }
 
-        assertEquals(404, errorCode)
+    private companion object {
+        const val URL = "https://example.com/api/media/assets/1/download"
     }
 }

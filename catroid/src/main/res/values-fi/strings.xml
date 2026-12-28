@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Seuraava</string>
     <string formatted="false" name="ok">OK</string>
     <string formatted="false" name="done">Valmis</string>
-    <string formatted="false" name="close">Sulje</string>
     <string formatted="false" name="assistant">Avustaja</string>
     <string formatted="false" name="yes">Kyllä</string>
     <string formatted="false" name="no">Ei</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Poista valinnat</string>
     <string formatted="false" name="skip">ohita</string>
     <string formatted="false" name="warning">Varoitus</string>
-    <string formatted="false" name="loading">Ladataan…</string>
     <string formatted="false" name="search_hint">Hae</string>
     <string formatted="false" name="backpack_add">Lisää reppuun</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">Lataamasi projekti kuuntelee ääntäsi taustalla ja lähettää tietoja myös internetiin. Tämä voi olla vaaratonta ja tarpeellista projektin toiminnan kannalta. Varmista kuitenkin, että se, mitä sanot projektin ollessa käynnissä, on turvallista. Jos olet epävarma, poista ladattu projekti. Jos olet varma, että projekti on haitallinen, voit myös ilmoittaa siitä projektin sivulla Catrobat-yhteisöalustalla.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Lähetä muuttamatta</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Lähetä avaimet korvattuina</string>
-    <string formatted="false" name="api_replacement_dialog_warning">Projekti sisältää verkkoa käyttäviä palikoita ja näyttää sisältävän myös API-avaimia. Katso osoitteesta %1s, miksi näiden avainten lähettäminen voi olla vaarallista.</string>
-    <string formatted="false" name="api_replacement">lisää API-avain tähän</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">Uloskirjautuminen onnistui</string>
     <string formatted="false" name="degrees">astetta</string>
     <string formatted="false" name="background">Tausta</string>
     <string formatted="false" name="landscape">vaaka</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Uusi projekti</string>
     <string formatted="false" name="main_menu_programs">Projektit</string>
     <string formatted="false" name="main_menu_help">Ohje</string>
-    <string formatted="false" name="explore_share">Tutustu yhteisöömme</string>
-    <string formatted="false" name="main_menu_upload">Lähetä projekti</string>
     <string formatted="false" name="main_menu_play">Toista projekti</string>
     <string formatted="false" name="main_menu_rate_app">Arvioi meidät!</string>
     <string formatted="false" name="main_menu_terms_of_use">Käyttöehdot</string>
     <string formatted="false" name="main_menu_privacy_policy">Tietosuojakäytäntö</string>
     <string formatted="false" name="main_menu_about">Tietoa sovelluksesta</string>
-    <string formatted="false" name="main_menu_login">Kirjaudu sisään</string>
-    <string formatted="false" name="main_menu_logout">Kirjaudu ulos</string>
-    <string formatted="false" name="main_menu_scratch_converter">Scratch-muunnin</string>
     <string formatted="false" name="main_menu_play_store_not_installed">Sovelluskauppaa ei löytynyt</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">Tehty sovelluksella</string>
-    <string formatted="false" name="marketing_app_details">Tietoja tästä sovelluksesta</string>
-    <string formatted="false" name="marketing_more_on_google_play">Lisää sovelluksia sovelluskaupassa</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Hups! Huawei AppGalleryn avaaminen epäonnistui. Yritä myöhemmin uudelleen.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Kauppa</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">NFC-tagit</string>
     <!-- Settings activity -->
@@ -211,58 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Testauslaajennus</string>
     <string formatted="false" name="preference_description_test_bricks">Mahdollistaa testien luomisen</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Hups! Projekti näyttää kadonneen, tai sinulla ei ehkä ole enää pääsyä siihen.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Hups! Projektista näyttää puuttuvan osia. Yritä myöhemmin uudelleen.</string>
-    <string formatted="false" name="error_request_timeout">Hups! Palvelimemme ei vastannut ajoissa. Yritä myöhemmin uudelleen.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Hups! Projektin muuntaminen epäonnistui. Yritä myöhemmin uudelleen.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Hups! Kohteen %1$s muuntaminen epäonnistui. Yritä myöhemmin uudelleen.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">Sovelluksesi versio on vanhentunut. Scratch-muuntimemme toimii vain uusimmassa versiossa. Päivitä sovellus.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">En voinut avata tätä Scratch-projektia. Näyttää siltä, että olet peruuttanut Scratch-projektin muuntamisen tai lataamisen tai nimennyt projektin uudelleen tai poistanut sen sillä välin.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Et voi vielä avata projektia. Odota, kunnes se on ladattu.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Et voi vielä avata projektia. Lataa se ensin ja avaa se sitten.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">En voinut muuntaa kohdetta %1$s. Se näyttää olevan vanha Scratch-projekti ajalta ennen %2$s. Kokeile jotain toista.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">Et voi muuntaa useampaa kuin %d projektia kerrallaan. Odota ensin, että käynnissä olevat muunnokset valmistuvat.</item>
-        <item quantity="other">Et voi muuntaa useampaa kuin %d projektia kerrallaan. Odota ensin, että käynnissä olevat muunnokset valmistuvat.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">Et voi avata projektia, koska sitä ei muunnettu oikein. Yritä muuntaa se uudelleen.</string>
-    <string formatted="false" name="search_failed">Mitään ei löytynyt. Yritä myöhemmin uudelleen.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">Yhteys palvelimeen katkesi.</string>
-    <string formatted="false" name="connection_failed">Emme saa sinua juuri nyt yhdistettyä palvelimeen. Yritä myöhemmin uudelleen.</string>
-    <string formatted="false" name="authentication_failed">Yhteydessäsi palveluun näyttää olevan ongelma. Ota yhteyttä Catrobat-tiimiin.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">Lisättiin %d Scratch-projekti jonoon…</item>
-        <item quantity="other">Lisättiin %d Scratch-projektia jonoon…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Scratch-projektin muuntaminen aloitettiin…</string>
-    <string formatted="false" name="convert">Muunna</string>
-    <string formatted="false" name="converting">Muunnetaan…</string>
-    <string formatted="false" name="status_scheduled">Ajoitettu</string>
-    <string formatted="false" name="status_waiting_for_worker">Etsitään vapaata työprosessia… Odota hetki…</string>
-    <string formatted="false" name="status_started">Aloitettu…</string>
-    <string formatted="false" name="status_conversion_finished">Muunnos valmis</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">Käynnissä: %d työ</item>
-        <item quantity="other">Käynnissä: %d työtä</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">Valmiina: %d työ</item>
-        <item quantity="other">Valmiina: %d työtä</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Muunnos epäonnistui!</string>
-    <string formatted="false" name="status_downloading">Ladataan…</string>
-    <string formatted="false" name="status_download_finished">Lataus valmis.</string>
-    <string formatted="false" name="status_download_canceled">Lataus peruutettu!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">Käynnissä</string>
-    <string formatted="false" name="scratch_programs_finished_title">Muunnetut projektit</string>
-    <string formatted="false" name="by_x">tekijä: %1$s</string>
-    <string formatted="false" name="warning_program_visibility">VAROITUS:\nTämä näyttää olevan yksityinen projekti. Voit yrittää muuntaa sen, mutta se ei ehkä onnistu.</string>
-    <string formatted="false" name="instructions">Ohjeet</string>
-    <string formatted="false" name="notes_and_credits">Muistiinpanot ja tekijät</string>
-    <string formatted="false" name="shared_at_x">Jaettu: %1$s</string>
-    <string formatted="false" name="modified_at_x">Muokattu: %1$s</string>
-    <string formatted="false" name="remixes">Remiksit</string>
     <!--  -->
     <string formatted="false" name="author">Tekijä:</string>
     <string formatted="false" name="screen_size">Esiintymislavan koko:</string>
@@ -289,7 +218,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">Sovelluksen käyttäminen edellyttää käyttöehtojemme hyväksymistä. Jos et halua hyväksyä niitä, voit käyttää ilmaisia verkkopalvelujamme osoitteessa</string>
     <string formatted="false" name="wtf_error">Tapahtui odottamaton virhe: esimerkkiprojektia ei voitu palauttaa.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Projektin kopioinnissa tapahtui virhe</string>
@@ -306,7 +234,6 @@
     <string formatted="false" name="am_copy">Kopioi</string>
     <string formatted="false" name="am_delete">Poista</string>
     <string formatted="false" name="am_rename">Nimeä uudelleen</string>
-    <string formatted="false" name="am_convert">Muunna</string>
     <string formatted="false" name="am_merge">Yhdistä</string>
     <string formatted="false" name="dialog_confirm_delete">Tätä ei voi kumota!</string>
     <string formatted="false" name="list_headline_sprites">Hahmot ja objektit</string>
@@ -606,11 +533,6 @@
     <string formatted="false" name="note_picker_title">Nuotin valinta</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">Arvioi sovellus</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Jos pidät tästä sovelluksesta, arvioi meidät sovelluskaupassa.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Nyt</string>
-    <string formatted="false" name="rating_dialog_rate_later">Myöhemmin</string>
-    <string formatted="false" name="rating_dialog_rate_never">Ei koskaan</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Käyttöehdot</string>
@@ -632,12 +554,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Ei verkkoyhteyttä</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Lähetä projekti</string>
-    <string formatted="false" name="upload_description">Kuvaus:</string>
-    <string formatted="false" name="upload_notes_and_credits">Muistiinpanot ja tekijät:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Miten teit tämän projektin? Käytitkö muiden ideoita, skriptejä tai kuvia? Kiitä heitä tässä.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Valitse enintään kolme luokkaa</string>
-    <string formatted="false" name="upload_tags_maximum_error">Et voi valita yli 3 tunnistetta.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Vie projekti</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -676,29 +592,8 @@
     <string formatted="false" name="play_scene_dialog_current">Nykyinen kohtaus (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Käyttäjänimi</string>
-    <string formatted="false" name="password">Salasana</string>
-    <string formatted="false" name="reset_password">Nollaa salasana</string>
-    <string formatted="false" name="register_terms">Rekisteröitymällä hyväksyt seuraavat:</string>
-    <string formatted="false" name="register_code_terms_of_use_text">Käyttöehdot</string>
-    <string formatted="false" name="login">Kirjaudu sisään</string>
-    <string formatted="false" name="register">Rekisteröidy</string>
-    <string formatted="false" name="sign_in_or">tai</string>
-    <string formatted="false" name="show_password">Näytä salasana</string>
-    <string formatted="false" name="sign_in_error">Kirjautumisessa tapahtui virhe.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Väärä käyttäjänimi tai salasana.</string>
-    <string formatted="false" name="sign_in_account_suspended">Tilisi on jäädytetty, joten et voi kirjautua sisään tällä hetkellä.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Google-kirjautumisvirhe. Tila: %s</string>
-    <string formatted="false" name="error_register_empty_username">Käyttäjänimi puuttuu</string>
-    <string formatted="false" name="error_register_invalid_username">Käyttäjänimessä saa olla vain kirjaimia (a–z), numeroita (0–9), yhdysmerkkejä (-), alaviivoja (_) ja pisteitä (.).</string>
-    <string formatted="false" name="error_register_empty_password">Salasanakenttä on tyhjä</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Salasanassa on oltava vähintään 6 merkkiä</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">Projekti on jo olemassa.</string>
-    <string formatted="false" name="overwrite_text">Tämänniminen projekti on jo olemassa.</string>
-    <string formatted="false" name="overwrite_replace">Korvaa projekti</string>
-    <string formatted="false" name="overwrite_rename">Valitse uusi nimi</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Nimetön kappale</string>
@@ -1213,35 +1108,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Esikatselukuva tallennettu</string>
-    <string formatted="false" name="notification_download_project_cancel">Peruuta projektin lataus</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Projektin lataus/uudelleenmuunnos peruutettiin</string>
-    <string formatted="false" name="notification_upload_title_pending">"Lähetetään"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Katso"</string>
-    <string formatted="false" name="notification_upload_pending">Lähetys käynnissä</string>
-    <string formatted="false" name="notification_upload_finished">Lähetys onnistui</string>
-    <string formatted="false" name="notification_upload_rejected">Lähetetty projekti hylättiin</string>
-    <string formatted="false" name="notification_upload_retry">Yritä uudelleen</string>
-    <string formatted="false" name="notification_open_play_store">Avaa sovelluskauppa</string>
-    <string formatted="false" name="notification_download_title_pending">"Ladataan"</string>
-    <string formatted="false" name="notification_download_pending">Lataus käynnissä</string>
     <string formatted="false" name="notification_download_finished">Lataus onnistui</string>
-    <string formatted="false" name="notification_title_open">"Avaa"</string>
-    <string formatted="false" name="size_of_project">Koko:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Sovellus tarvitsee pyydetyt käyttöoikeudet toimiakseen oikein. Esimerkiksi kamerapalikka tarvitsee pääsyn laitteen kameraan, kaavan \"sijainti\"-elementti tarvitsee pääsyn laitteen sijaintianturiin, ja projektien tuomiseen ja viemiseen laitteen muistista ja muistiin sovellus tarvitsee luku- ja kirjoitusoikeuden. Voit aina muuttaa käyttöoikeuksia laitteesi asetuksista.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Projektin lähettämisessä tapahtui virhe.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Liian monta lähetystä. Odota muutama minuutti ja yritä uudelleen.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Vahvista sähköpostiosoitteesi ennen kuin jaat projektin. Lähetimme sinulle vahvistuslinkin.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">Tilisi on jäädytetty, joten et voi jakaa projekteja tällä hetkellä.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Vanhempiesi täytyy vielä vahvistaa tilisi, ennen kuin voit jakaa projekteja.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Viimeistele rekisteröitymisesi ennen kuin jaat projektin.</string>
-    <string formatted="false" name="error_project_upload_login_required">Istuntosi on vanhentunut. Kirjaudu uudelleen sisään ja yritä lähettämistä uudelleen.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">Projektin koko %1$s ylittää %2$s Mt:n lähetysrajan. Pienennä projektia ennen jakamista.</string>
-    <string formatted="false" name="error_project_download">Projektin lataamisessa tapahtui virhe.</string>
-    <string formatted="false" name="error_project_already_in_queue">"Projekti %s on jo jonossa."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Latausta ei voitu aloittaa. Palvelimessamme näyttää olevan ongelma."</string>
     <string formatted="false" name="error_new_project">Uuden projektin luomisessa tapahtui virhe.</string>
     <string formatted="false" name="error_rename_scene">Kohtauksen nimeämisessä uudelleen tapahtui virhe.</string>
     <string formatted="false" name="error_load_project">Projektin lataamisessa tapahtui virhe.</string>
@@ -1249,7 +1121,6 @@
     <string formatted="false" name="error_internet_connection">Tapahtui tuntematon virhe. Tarkista internetyhteytesi.</string>
     <string formatted="false" name="error_project_compatibility">Projekti ei ole yhteensopiva tämän sovellusversion kanssa.</string>
     <string formatted="false" name="error_outdated_version">Tämä sovellusversio on vanhentunut. Päivitetäänkö nyt?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">Et voi lähettää projektia, jonka nimi on \"%s\". Nimeä projekti uudelleen.</string>
     <string formatted="false" name="error_upload_default_project">Et voi lähettää muuttamatonta esimerkkiprojektia. Muuta jotain ja yritä uudelleen.</string>
     <string formatted="false" name="error_adding_brick">Tämän palikan lisäämisessä tapahtui virhe.</string>
     <string formatted="false" name="error_copying_brick">Tämän palikan kopioinnissa tapahtui virhe.</string>
@@ -1262,7 +1133,6 @@
     <string formatted="false" name="error_gps_not_available">Sijaintitietoja ei ole saatavilla.</string>
     <string formatted="false" name="error_set_description">Uuden kuvauksen tallentamisessa tapahtui virhe.</string>
     <string formatted="false" name="error_set_notes_and_credits">Uusien muistiinpanojen ja tekijätietojen tallentamisessa tapahtui virhe.</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsAppia ei ole asennettu</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Tätä skriptiä ei voi lisätä Chromecast-projektiin.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1980,16 +1850,8 @@
     <string formatted="false" name="deletion_alert_title">Poistetaanko?</string>
     <string formatted="false" name="deletion_alert_text">Käytössä olevan muuttujan tai listan poistaminen voi aiheuttaa virheitä. Tätä ei voi kumota!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">Projektisi lähetetään sovelluksen jakosivustolle, jossa muut voivat käyttää ja ladata sitä. Voit myös ladata projektisi erillisenä sovelluksena.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">Käsitellään palvelimella…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Lähetys epäonnistui. Lähetystoiminto ei ole tällä hetkellä käytettävissä. Yritä myöhemmin uudelleen.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Näytä projekti</string>
-    <string name="upload_progress_percent">%1$d %%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Projekti, jota yrität lähettää, on jo yhteisöalustalla täsmälleen samanlaisena. Muuta projektiasi, mieluiten parantamalla sitä, ennen kuin lähetät remiksisi.</string>
-    <string formatted="false" name="unchanged_upload_info">Voisit kirjoittaa alkuperäiselle tekijälle muutaman ystävällisen sanan yhteisösivuston tekijätiedot-osioon tai projektin asetuksiin. Huomaa, että käyttäjä saa ilmoituksen, kun lähetyksesi on onnistunut.</string>
-    <string formatted="false" name="unchanged_upload_url">Lisätietoja remikseistä on osoitteessa %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Selvä</string>
@@ -2015,7 +1877,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">Ei internetyhteyttä. Varmista, että Wi-Fi tai mobiilidata on päällä.</string>
     <string formatted="false" name="edit">Muokkaa</string>
     <string formatted="false" name="data_value">Arvo</string>
     <string formatted="false" name="category_recently_used">Viimeksi käytetyt</string>

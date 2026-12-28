@@ -39,7 +39,6 @@
     <string formatted="false" name="next">بعدی</string>
     <string formatted="false" name="ok">تأیید</string>
     <string formatted="false" name="done">انجام شد</string>
-    <string formatted="false" name="close">بستن</string>
     <string formatted="false" name="assistant">دستیار</string>
     <string formatted="false" name="yes">بله</string>
     <string formatted="false" name="no">خیر</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">لغو انتخاب همه</string>
     <string formatted="false" name="skip">رد شدن</string>
     <string formatted="false" name="warning">هشدار</string>
-    <string formatted="false" name="loading">در حال بارگذاری…</string>
     <string formatted="false" name="search_hint">جستجو</string>
     <string formatted="false" name="backpack_add">افزودن به کوله‌پشتی</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">پروژه‌ای که دانلود کرده‌اید در پس‌زمینه به صدای شما گوش می‌دهد و داده‌هایی را نیز به اینترنت می‌فرستد. این کار ممکن است بی‌خطر و برای عملکرد مورد نظر پروژه لازم باشد. با این حال، لطفاً مطمئن شوید که آنچه هنگام اجرای پروژه می‌گویید مشکلی ایجاد نمی‌کند. اگر شک دارید، پروژهٔ دانلودشده را حذف کنید. اگر مطمئن هستید که این پروژه آسیب‌رسان است، می‌توانید آن را در صفحهٔ خودش در پلتفرم جامعهٔ Catrobat گزارش دهید.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">آپلود بدون تغییر</string>
-    <string formatted="false" name="api_replacement_dialog_accept">آپلود با جایگزینی کلیدها</string>
-    <string formatted="false" name="api_replacement_dialog_warning">این پروژه بلوک‌هایی دارد که به وب دسترسی پیدا می‌کنند و به نظر می‌رسد کلیدهای API هم در آن هست. لطفاً %1s را ببینید تا بدانید چرا آپلود این کلیدها می‌تواند خطرناک باشد.</string>
-    <string formatted="false" name="api_replacement">کلید API را اینجا وارد کنید</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">با موفقیت خارج شدید</string>
     <string formatted="false" name="degrees">درجه</string>
     <string formatted="false" name="background">پس‌زمینه</string>
     <string formatted="false" name="landscape">افقی</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">پروژهٔ جدید</string>
     <string formatted="false" name="main_menu_programs">پروژه‌ها</string>
     <string formatted="false" name="main_menu_help">راهنما</string>
-    <string formatted="false" name="explore_share">جامعهٔ ما را کاوش کنید</string>
-    <string formatted="false" name="main_menu_upload">آپلود پروژه</string>
     <string formatted="false" name="main_menu_play">اجرای پروژه</string>
     <string formatted="false" name="main_menu_rate_app">به ما امتیاز دهید!</string>
     <string formatted="false" name="main_menu_terms_of_use">شرایط استفاده و خدمات</string>
     <string formatted="false" name="main_menu_privacy_policy">سیاست حفظ حریم خصوصی</string>
     <string formatted="false" name="main_menu_about">دربارهٔ این برنامه</string>
-    <string formatted="false" name="main_menu_login">ورود</string>
-    <string formatted="false" name="main_menu_logout">خروج</string>
-    <string formatted="false" name="main_menu_scratch_converter">مبدل Scratch</string>
     <string formatted="false" name="main_menu_play_store_not_installed">فروشگاه برنامه پیدا نشد</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">ساخته‌شده با</string>
-    <string formatted="false" name="marketing_app_details">جزئیات این برنامه</string>
-    <string formatted="false" name="marketing_more_on_google_play">برنامه‌های بیشتر در فروشگاه برنامه</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">ای وای! باز کردن Huawei AppGallery ممکن نشد. لطفاً بعداً دوباره امتحان کنید.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">برچسب‌های NFC</string>
     <!-- Settings activity -->
@@ -211,58 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">افزونهٔ آزمون</string>
     <string formatted="false" name="preference_description_test_bricks">امکان ساخت آزمون را می‌دهد</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">بتا</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">ای وای! به نظر می‌رسد پروژه ناپدید شده یا دیگر به آن دسترسی ندارید.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">ای وای! به نظر می‌رسد بخش‌هایی از پروژه وجود ندارد. لطفاً بعداً دوباره امتحان کنید.</string>
-    <string formatted="false" name="error_request_timeout">ای وای! سرور ما به‌موقع پاسخ نداد. لطفاً بعداً دوباره امتحان کنید.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">ای وای! تبدیل پروژه انجام نشد. لطفاً بعداً دوباره امتحان کنید.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">ای وای! تبدیل %1$s انجام نشد. لطفاً بعداً دوباره امتحان کنید.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">نسخهٔ این برنامه روی دستگاه شما قدیمی است. مبدل Scratch ما فقط با جدیدترین نسخه کار می‌کند. لطفاً برنامه را به‌روزرسانی کنید.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">نتوانستم این پروژهٔ Scratch را باز کنم. به نظر می‌رسد تبدیل یا دانلود پروژهٔ Scratch را لغو کرده‌اید یا در این فاصله نام پروژه را تغییر داده یا آن را حذف کرده‌اید.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">هنوز نمی‌توانید پروژه را باز کنید. لطفاً صبر کنید تا دانلود آن تمام شود.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">هنوز نمی‌توانید پروژه را باز کنید. لطفاً اول آن را دانلود کنید و سپس باز کنید.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">نتوانستم %1$s را تبدیل کنم. به نظر می‌رسد این یک پروژهٔ قدیمی Scratch از پیش از %2$s است. لطفاً پروژهٔ دیگری را امتحان کنید.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">نمی‌توانید هم‌زمان بیش از %d پروژه را تبدیل کنید. لطفاً اول صبر کنید تا تبدیل‌های در حال اجرا تمام شوند.</item>
-        <item quantity="other">نمی‌توانید هم‌زمان بیش از %d پروژه را تبدیل کنید. لطفاً اول صبر کنید تا تبدیل‌های در حال اجرا تمام شوند.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">نمی‌توانید پروژه را باز کنید، چون درست تبدیل نشده است. لطفاً دوباره آن را تبدیل کنید.</string>
-    <string formatted="false" name="search_failed">چیزی پیدا نشد. لطفاً بعداً دوباره امتحان کنید.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">اتصال به سرور قطع شد.</string>
-    <string formatted="false" name="connection_failed">در حال حاضر نمی‌توانیم شما را به سرور وصل کنیم. لطفاً بعداً دوباره امتحان کنید.</string>
-    <string formatted="false" name="authentication_failed">به نظر می‌رسد در اتصال شما به سرویس مشکلی وجود دارد. لطفاً با تیم Catrobat تماس بگیرید.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">%d پروژهٔ Scratch به صف اضافه شد…</item>
-        <item quantity="other">%d پروژهٔ Scratch به صف اضافه شد…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">تبدیل پروژهٔ Scratch شروع شد…</string>
-    <string formatted="false" name="convert">تبدیل</string>
-    <string formatted="false" name="converting">در حال تبدیل…</string>
-    <string formatted="false" name="status_scheduled">در صف</string>
-    <string formatted="false" name="status_waiting_for_worker">در جستجوی پردازشگر آزاد… لطفاً صبر کنید…</string>
-    <string formatted="false" name="status_started">شروع شد…</string>
-    <string formatted="false" name="status_conversion_finished">تبدیل تمام شد</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">در حال انجام: %d کار</item>
-        <item quantity="other">در حال انجام: %d کار</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">انجام‌شده: %d کار</item>
-        <item quantity="other">انجام‌شده: %d کار</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">تبدیل ناموفق بود!</string>
-    <string formatted="false" name="status_downloading">در حال دانلود…</string>
-    <string formatted="false" name="status_download_finished">دانلود تمام شد.</string>
-    <string formatted="false" name="status_download_canceled">دانلود لغو شد!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">در حال انجام</string>
-    <string formatted="false" name="scratch_programs_finished_title">پروژه‌های تبدیل‌شده</string>
-    <string formatted="false" name="by_x">از %1$s</string>
-    <string formatted="false" name="warning_program_visibility">هشدار:\nبه نظر می‌رسد این یک پروژهٔ خصوصی است. می‌توانید تبدیل آن را امتحان کنید، اما ممکن است درست کار نکند.</string>
-    <string formatted="false" name="instructions">دستورالعمل‌ها</string>
-    <string formatted="false" name="notes_and_credits">یادداشت‌ها و قدردانی‌ها</string>
-    <string formatted="false" name="shared_at_x">به اشتراک گذاشته شده: %1$s</string>
-    <string formatted="false" name="modified_at_x">تغییر یافته: %1$s</string>
-    <string formatted="false" name="remixes">ریمیکس‌ها</string>
     <!--  -->
     <string formatted="false" name="author">سازنده:</string>
     <string formatted="false" name="screen_size">اندازهٔ صحنه:</string>
@@ -289,7 +218,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">برای استفاده از برنامهٔ ما باید شرایط استفاده و خدمات ما را بپذیرید. اما اگر با این کار راحت نیستید، می‌توانید از خدمات وب رایگان ما در این نشانی استفاده کنید:</string>
     <string formatted="false" name="wtf_error">یک خطای غیرمنتظره رخ داد: نتوانستم پروژهٔ نمونه را بازیابی کنم.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">هنگام کپی کردن پروژه خطایی رخ داد</string>
@@ -306,7 +234,6 @@
     <string formatted="false" name="am_copy">کپی</string>
     <string formatted="false" name="am_delete">حذف</string>
     <string formatted="false" name="am_rename">تغییر نام</string>
-    <string formatted="false" name="am_convert">تبدیل</string>
     <string formatted="false" name="am_merge">ادغام</string>
     <string formatted="false" name="dialog_confirm_delete">این کار برگشت‌پذیر نیست!</string>
     <string formatted="false" name="list_headline_sprites">بازیگرها و اشیا</string>
@@ -606,11 +533,6 @@
     <string formatted="false" name="note_picker_title">انتخاب نت</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">امتیاز دادن به برنامه</string>
-    <string formatted="false" name="rating_google_play_dialog_text">اگر از این برنامه لذت می‌برید، لطفاً در فروشگاه برنامه به ما امتیاز دهید.</string>
-    <string formatted="false" name="rating_dialog_rate_now">همین حالا</string>
-    <string formatted="false" name="rating_dialog_rate_later">بعداً</string>
-    <string formatted="false" name="rating_dialog_rate_never">هرگز</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">شرایط استفاده و خدمات</string>
@@ -632,12 +554,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">شبکه در دسترس نیست</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">آپلود پروژه</string>
-    <string formatted="false" name="upload_description">توضیحات:</string>
-    <string formatted="false" name="upload_notes_and_credits">یادداشت‌ها و قدردانی‌ها:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">این پروژه را چطور ساختید؟ از ایده‌ها، اسکریپت‌ها یا آثار هنری دیگران استفاده کرده‌اید؟ اینجا از آن‌ها تشکر کنید.</string>
-    <string formatted="false" name="upload_tag_dialog_title">لطفاً حداکثر سه دسته انتخاب کنید</string>
-    <string formatted="false" name="upload_tags_maximum_error">انتخاب بیش از ۳ برچسب ممکن نیست.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">صادر کردن پروژه</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -676,29 +592,8 @@
     <string formatted="false" name="play_scene_dialog_current">سکانس فعلی (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">نام کاربری</string>
-    <string formatted="false" name="password">رمز عبور</string>
-    <string formatted="false" name="reset_password">بازنشانی رمز عبور</string>
-    <string formatted="false" name="register_terms">با ثبت‌نام، این موارد را می‌پذیرید:</string>
-    <string formatted="false" name="register_code_terms_of_use_text">شرایط استفاده و خدمات</string>
-    <string formatted="false" name="login">ورود</string>
-    <string formatted="false" name="register">ثبت‌نام</string>
-    <string formatted="false" name="sign_in_or">یا</string>
-    <string formatted="false" name="show_password">نمایش رمز عبور</string>
-    <string formatted="false" name="sign_in_error">هنگام ورود مشکلی پیش آمد.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">نام کاربری یا رمز عبور اشتباه است.</string>
-    <string formatted="false" name="sign_in_account_suspended">حساب شما تعلیق شده است، بنابراین در حال حاضر نمی‌توانید وارد شوید.</string>
-    <string formatted="false" name="error_google_plus_sign_in">خطا در ورود با Google. وضعیت: %s</string>
-    <string formatted="false" name="error_register_empty_username">نام کاربری خالی است</string>
-    <string formatted="false" name="error_register_invalid_username">نام کاربری فقط می‌تواند شامل حروف (a–z)، اعداد (0–9)، خط تیره (-)، زیرخط (_) و نقطه (.) باشد.</string>
-    <string formatted="false" name="error_register_empty_password">کادر رمز عبور خالی است</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">رمز عبور باید دست‌کم ۶ نویسه باشد</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">پروژه وجود دارد.</string>
-    <string formatted="false" name="overwrite_text">پروژه‌ای با این نام از قبل وجود دارد.</string>
-    <string formatted="false" name="overwrite_replace">بازنویسی پروژه</string>
-    <string formatted="false" name="overwrite_rename">انتخاب نام جدید</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">آهنگ بی‌نام</string>
@@ -1213,35 +1108,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">تصویر پیش‌نمایش ذخیره شد</string>
-    <string formatted="false" name="notification_download_project_cancel">لغو دانلود پروژه</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">دانلود یا تبدیل دوبارهٔ پروژه لغو شد</string>
-    <string formatted="false" name="notification_upload_title_pending">"در حال آپلود"</string>
-    <string formatted="false" name="notification_upload_title_finished">"ببینید:"</string>
-    <string formatted="false" name="notification_upload_pending">آپلود در حال انجام است</string>
-    <string formatted="false" name="notification_upload_finished">آپلود با موفقیت انجام شد</string>
-    <string formatted="false" name="notification_upload_rejected">پروژهٔ آپلودشده پذیرفته نشد</string>
-    <string formatted="false" name="notification_upload_retry">دوباره امتحان کنید</string>
-    <string formatted="false" name="notification_open_play_store">باز کردن فروشگاه برنامه</string>
-    <string formatted="false" name="notification_download_title_pending">"در حال دانلود"</string>
-    <string formatted="false" name="notification_download_pending">دانلود در حال انجام است</string>
     <string formatted="false" name="notification_download_finished">دانلود با موفقیت انجام شد</string>
-    <string formatted="false" name="notification_title_open">"باز کردن"</string>
-    <string formatted="false" name="size_of_project">اندازه:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">این برنامه برای کار درست به مجوزهای درخواست‌شده نیاز دارد. برای نمونه، بلوک دوربین به دوربین دستگاه دسترسی لازم دارد، جزء فرمول «موقعیت» به حسگر موقعیت جغرافیایی دستگاه دسترسی لازم دارد و برنامه برای وارد کردن پروژه‌ها از حافظهٔ دستگاه و صادر کردن آن‌ها به آن، به اجازهٔ خواندن و نوشتن نیاز دارد. همیشه می‌توانید مجوزها را در تنظیمات دستگاه خود تغییر دهید.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">هنگام آپلود پروژه مشکلی پیش آمد.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">تعداد آپلودها خیلی زیاد است. لطفاً چند دقیقه صبر کنید و دوباره امتحان کنید.</string>
-    <string formatted="false" name="error_project_upload_verify_email">لطفاً پیش از اشتراک‌گذاری پروژه، نشانی ایمیل خود را تأیید کنید. پیوند تأیید را برایتان فرستادیم.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">حساب شما تعلیق شده است، بنابراین در حال حاضر نمی‌توانید پروژه‌ای به اشتراک بگذارید.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">والدین شما هنوز باید حسابتان را تأیید کنند تا بتوانید پروژه‌ها را به اشتراک بگذارید.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">لطفاً پیش از اشتراک‌گذاری پروژه، ثبت‌نام خود را کامل کنید.</string>
-    <string formatted="false" name="error_project_upload_login_required">نشست شما منقضی شده است. لطفاً دوباره وارد شوید و آپلود را دوباره امتحان کنید.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">اندازهٔ پروژه (%1$s) از سقف آپلود %2$s مگابایت بیشتر است. لطفاً پیش از اشتراک‌گذاری، حجم پروژه را کم کنید.</string>
-    <string formatted="false" name="error_project_download">هنگام دانلود پروژه مشکلی پیش آمد.</string>
-    <string formatted="false" name="error_project_already_in_queue">"پروژهٔ %s از قبل در صف است."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"دانلود شروع نشد؛ به نظر می‌رسد سرور ما مشکلی دارد."</string>
     <string formatted="false" name="error_new_project">هنگام ساختن پروژهٔ جدید مشکلی پیش آمد.</string>
     <string formatted="false" name="error_rename_scene">هنگام تغییر نام سکانس مشکلی پیش آمد.</string>
     <string formatted="false" name="error_load_project">هنگام بارگذاری پروژه مشکلی پیش آمد.</string>
@@ -1249,7 +1121,6 @@
     <string formatted="false" name="error_internet_connection">خطای ناشناخته‌ای رخ داد. اتصال اینترنت خود را بررسی کنید.</string>
     <string formatted="false" name="error_project_compatibility">این پروژه با این نسخهٔ برنامه سازگار نیست.</string>
     <string formatted="false" name="error_outdated_version">این نسخهٔ برنامه قدیمی است. همین حالا به‌روزرسانی شود؟</string>
-    <string formatted="false" name="error_upload_project_with_default_name">نمی‌توانید پروژه‌ای با نام «%s» آپلود کنید. لطفاً نام پروژه را تغییر دهید.</string>
     <string formatted="false" name="error_upload_default_project">نمی‌توانید پروژهٔ نمونه را بدون تغییر آپلود کنید. لطفاً چیزی را در آن تغییر دهید و دوباره امتحان کنید.</string>
     <string formatted="false" name="error_adding_brick">هنگام افزودن این بلوک مشکلی پیش آمد.</string>
     <string formatted="false" name="error_copying_brick">هنگام کپی کردن این بلوک مشکلی پیش آمد.</string>
@@ -1262,7 +1133,6 @@
     <string formatted="false" name="error_gps_not_available">داده‌های موقعیت جغرافیایی در دسترس نیست.</string>
     <string formatted="false" name="error_set_description">هنگام ذخیرهٔ توضیحات جدید مشکلی پیش آمد.</string>
     <string formatted="false" name="error_set_notes_and_credits">هنگام ذخیرهٔ یادداشت‌ها و قدردانی‌های جدید مشکلی پیش آمد.</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp نصب نیست</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">این اسکریپت را نمی‌توان به پروژهٔ Chromecast اضافه کرد.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1980,16 +1850,8 @@
     <string formatted="false" name="deletion_alert_title">حذف شود؟</string>
     <string formatted="false" name="deletion_alert_text">حذف متغیر یا لیستی که هنوز استفاده می‌شود ممکن است باعث خطا شود. این کار برگشت‌پذیر نیست!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">پروژهٔ شما در سایت اشتراک‌گذاری برنامه آپلود می‌شود تا دیگران بتوانند از آن استفاده کنند و آن را دانلود کنند. همچنین می‌توانید پروژهٔ خود را به‌صورت یک برنامهٔ مستقل دانلود کنید.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">در حال پردازش روی سرور…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">آپلود انجام نشد. امکان آپلود در حال حاضر در دسترس نیست. لطفاً بعداً دوباره امتحان کنید.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">نمایش پروژه</string>
-    <string name="upload_progress_percent">%1$d٪</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">پروژه‌ای که می‌خواهید آپلود کنید دقیقاً به همین شکل در پلتفرم جامعه وجود دارد. لطفاً پیش از آپلود ریمیکس خود، پروژه را تغییر دهید؛ بهتر است آن را بهتر کنید.</string>
-    <string formatted="false" name="unchanged_upload_info">خوب است در بخش قدردانی‌ها در سایت جامعه یا در گزینه‌های پروژه، چند کلمهٔ محبت‌آمیز برای سازندهٔ اصلی بنویسید. توجه کنید که پس از آپلود موفق شما، آن کاربر یک اعلان دریافت می‌کند.</string>
-    <string formatted="false" name="unchanged_upload_url">برای اطلاعات بیشتر دربارهٔ ریمیکس‌ها، لطفاً به %1s سر بزنید.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">فهمیدم</string>
@@ -2015,7 +1877,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">هرتز</string>
-    <string formatted="false" name="no_internet_connection">اتصال اینترنت وجود ندارد. مطمئن شوید که Wi-Fi یا دادهٔ تلفن همراه روشن است.</string>
     <string formatted="false" name="edit">ویرایش</string>
     <string formatted="false" name="data_value">مقدار</string>
     <string formatted="false" name="category_recently_used">اخیراً استفاده‌شده</string>

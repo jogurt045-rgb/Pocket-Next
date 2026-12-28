@@ -39,7 +39,6 @@
     <string formatted="false" name="next">ಮುಂದೆ</string>
     <string formatted="false" name="ok">ಸರಿ</string>
     <string formatted="false" name="done">ಮುಗಿದಿದೆ</string>
-    <string formatted="false" name="close">ಮುಚ್ಚಿ</string>
     <string formatted="false" name="assistant">ಸಹಾಯಕ</string>
     <string formatted="false" name="yes">ಹೌದು</string>
     <string formatted="false" name="no">ಇಲ್ಲ</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">ಎಲ್ಲವನ್ನೂ ಆಯ್ಕೆ ರದ್ದುಮಾಡಿ</string>
     <string formatted="false" name="skip">ಸ್ಕಿಪ್ ಮಾಡಿ</string>
     <string formatted="false" name="warning">ಎಚ್ಚರಿಕೆ</string>
-    <string formatted="false" name="loading">ಲೋಡ್ ಆಗುತ್ತಿದೆ…</string>
     <string formatted="false" name="search_hint">ಹುಡುಕಿ</string>
     <string formatted="false" name="backpack_add">ಬ್ಯಾಕ್‌ಪ್ಯಾಕ್‌ಗೆ ಸೇರಿಸಿ</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">ನೀವು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಪ್ರಾಜೆಕ್ಟ್ ಹಿನ್ನೆಲೆಯಲ್ಲಿ ನಿಮ್ಮ ಧ್ವನಿಯನ್ನು ಆಲಿಸುತ್ತದೆ ಮತ್ತು ಇಂಟರ್ನೆಟ್‌ಗೆ ಡೇಟಾವನ್ನು ಕಳುಹಿಸುತ್ತದೆ. ಇದು ಹಾನಿಕರವಲ್ಲದಿರಬಹುದು ಮತ್ತು ಅದರ ಉದ್ದೇಶಿತ ಕೆಲಸಕ್ಕೆ ಅಗತ್ಯವಾಗಿರಬಹುದು. ಆದರೂ, ಪ್ರಾಜೆಕ್ಟ್ ಚಾಲನೆಯಲ್ಲಿರುವಾಗ ನೀವು ಹೇಳುವುದು ಸುರಕ್ಷಿತವಾಗಿದೆಯೇ ಎಂದು ದಯವಿಟ್ಟು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ. ಸಂದೇಹವಿದ್ದರೆ, ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಅಳಿಸಿ. ಅದು ಹಾನಿಕರ ಎಂದು ನಿಮಗೆ ಖಚಿತವಾಗಿದ್ದರೆ, Catrobat ಸಮುದಾಯ ವೇದಿಕೆಯಲ್ಲಿರುವ ಅದರ ಪುಟದಲ್ಲಿ ಪ್ರಾಜೆಕ್ಟ್ ಬಗ್ಗೆ ವರದಿ ಮಾಡಬಹುದು.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">ಬದಲಾವಣೆ ಇಲ್ಲದೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ</string>
-    <string formatted="false" name="api_replacement_dialog_accept">ಕೀಗಳನ್ನು ಬದಲಿಸಿ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ</string>
-    <string formatted="false" name="api_replacement_dialog_warning">ಈ ಪ್ರಾಜೆಕ್ಟ್ ವೆಬ್ ಅನ್ನು ಬಳಸುವ ಬ್ಲಾಕ್‌ಗಳನ್ನು ಹೊಂದಿದೆ ಮತ್ತು API ಕೀಗಳನ್ನೂ ಹೊಂದಿರುವಂತೆ ತೋರುತ್ತದೆ. ಈ ಕೀಗಳನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡುವುದು ಏಕೆ ಅಪಾಯಕಾರಿ ಎಂದು ತಿಳಿಯಲು ದಯವಿಟ್ಟು %1s ನೋಡಿ.</string>
-    <string formatted="false" name="api_replacement">API ಕೀಯನ್ನು ಇಲ್ಲಿ ಸೇರಿಸಿ</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">ಲಾಗ್ ಔಟ್ ಯಶಸ್ವಿಯಾಗಿದೆ</string>
     <string formatted="false" name="degrees">ಡಿಗ್ರಿ</string>
     <string formatted="false" name="background">ಹಿನ್ನೆಲೆ</string>
     <string formatted="false" name="landscape">ಅಡ್ಡ</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">ಹೊಸ ಪ್ರಾಜೆಕ್ಟ್</string>
     <string formatted="false" name="main_menu_programs">ಪ್ರಾಜೆಕ್ಟ್‌ಗಳು</string>
     <string formatted="false" name="main_menu_help">ಸಹಾಯ</string>
-    <string formatted="false" name="explore_share">ನಮ್ಮ ಸಮುದಾಯವನ್ನು ಅನ್ವೇಷಿಸಿ</string>
-    <string formatted="false" name="main_menu_upload">ಪ್ರಾಜೆಕ್ಟ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ</string>
     <string formatted="false" name="main_menu_play">ಪ್ರಾಜೆಕ್ಟ್ ಪ್ಲೇ ಮಾಡಿ</string>
     <string formatted="false" name="main_menu_rate_app">ನಮ್ಮನ್ನು ರೇಟ್ ಮಾಡಿ!</string>
     <string formatted="false" name="main_menu_terms_of_use">ಬಳಕೆ ಮತ್ತು ಸೇವೆಯ ನಿಯಮಗಳು</string>
     <string formatted="false" name="main_menu_privacy_policy">ಗೌಪ್ಯತಾ ನೀತಿ</string>
     <string formatted="false" name="main_menu_about">ಈ ಆ್ಯಪ್ ಕುರಿತು</string>
-    <string formatted="false" name="main_menu_login">ಲಾಗ್ ಇನ್</string>
-    <string formatted="false" name="main_menu_logout">ಲಾಗ್ ಔಟ್</string>
-    <string formatted="false" name="main_menu_scratch_converter">Scratch ಪರಿವರ್ತಕ</string>
     <string formatted="false" name="main_menu_play_store_not_installed">ಆ್ಯಪ್ ಸ್ಟೋರ್ ಕಂಡುಬಂದಿಲ್ಲ</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">ಇದರಿಂದ ರಚಿಸಲಾಗಿದೆ</string>
-    <string formatted="false" name="marketing_app_details">ಈ ಆ್ಯಪ್ ಕುರಿತು ವಿವರಗಳು</string>
-    <string formatted="false" name="marketing_more_on_google_play">ಆ್ಯಪ್ ಸ್ಟೋರ್‌ನಲ್ಲಿ ಇನ್ನಷ್ಟು ಆ್ಯಪ್‌ಗಳು</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">ಅಯ್ಯೋ! Huawei AppGallery ತೆರೆಯಲು ವಿಫಲವಾಗಿದೆ, ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">NFC ಟ್ಯಾಗ್‌ಗಳು</string>
     <!-- Settings activity -->
@@ -211,58 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">ಪರೀಕ್ಷಾ ವಿಸ್ತರಣೆ</string>
     <string formatted="false" name="preference_description_test_bricks">ಪರೀಕ್ಷೆಗಳನ್ನು ರಚಿಸಲು ಅನುಮತಿಸುತ್ತದೆ</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">ಬೀಟಾ</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">ಅಯ್ಯೋ! ಪ್ರಾಜೆಕ್ಟ್ ಕಣ್ಮರೆಯಾದಂತೆ ತೋರುತ್ತದೆ ಅಥವಾ ನೀವು ಅದರ ಪ್ರವೇಶವನ್ನು ಕಳೆದುಕೊಂಡಿರಬಹುದು.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">ಅಯ್ಯೋ! ಪ್ರಾಜೆಕ್ಟ್‌ನ ಕೆಲವು ಭಾಗಗಳು ಕಾಣೆಯಾಗಿರುವಂತೆ ತೋರುತ್ತದೆ, ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
-    <string formatted="false" name="error_request_timeout">ಅಯ್ಯೋ! ನಮ್ಮ ಸರ್ವರ್ ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಪ್ರತಿಕ್ರಿಯಿಸಲಿಲ್ಲ, ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">ಅಯ್ಯೋ! ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಪರಿವರ್ತಿಸಲು ವಿಫಲವಾಗಿದೆ, ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">ಅಯ್ಯೋ! %1$s ಅನ್ನು ಪರಿವರ್ತಿಸಲು ವಿಫಲವಾಗಿದೆ, ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">ನಿಮ್ಮ ಈ ಆ್ಯಪ್‌ನ ಆವೃತ್ತಿ ಹಳೆಯದಾಗಿದೆ. ನಮ್ಮ Scratch ಪರಿವರ್ತಕವು ಇತ್ತೀಚಿನ ಆವೃತ್ತಿಯಲ್ಲಿ ಮಾತ್ರ ಕೆಲಸ ಮಾಡುತ್ತದೆ. ದಯವಿಟ್ಟು ಆ್ಯಪ್ ಅನ್ನು ಅಪ್‌ಡೇಟ್ ಮಾಡಿ.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">ಈ Scratch ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ತೆರೆಯಲು ನನಗೆ ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನೀವು Scratch ಪ್ರಾಜೆಕ್ಟ್‌ನ ಪರಿವರ್ತನೆ/ಡೌನ್‌ಲೋಡ್ ಅನ್ನು ರದ್ದುಮಾಡಿರುವಂತೆ ಅಥವಾ ಈ ನಡುವೆ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಮರುಹೆಸರಿಸಿರುವಂತೆ/ಅಳಿಸಿರುವಂತೆ ತೋರುತ್ತದೆ.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">ನೀವು ಇನ್ನೂ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ತೆರೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ. ಅದು ಡೌನ್‌ಲೋಡ್ ಆಗುವವರೆಗೆ ದಯವಿಟ್ಟು ನಿರೀಕ್ಷಿಸಿ.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">ನೀವು ಇನ್ನೂ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ತೆರೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ಮೊದಲು ಅದನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ, ನಂತರ ತೆರೆಯಿರಿ.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">%1$s ಅನ್ನು ಪರಿವರ್ತಿಸಲು ನನಗೆ ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಇದು %2$s ಕ್ಕಿಂತ ಹಿಂದಿನ ಹಳೆಯ Scratch ಪ್ರಾಜೆಕ್ಟ್‌ನಂತೆ ತೋರುತ್ತದೆ. ದಯವಿಟ್ಟು ಬೇರೊಂದನ್ನು ಪ್ರಯತ್ನಿಸಿ.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">ನೀವು ಒಂದೇ ಸಮಯದಲ್ಲಿ %d ಕ್ಕಿಂತ ಹೆಚ್ಚು ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಪರಿವರ್ತಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ಮೊದಲು ನಡೆಯುತ್ತಿರುವ ಪರಿವರ್ತನೆಗಳು ಮುಗಿಯುವವರೆಗೆ ನಿರೀಕ್ಷಿಸಿ.</item>
-        <item quantity="other">ನೀವು ಒಂದೇ ಸಮಯದಲ್ಲಿ %d ಕ್ಕಿಂತ ಹೆಚ್ಚು ಪ್ರಾಜೆಕ್ಟ್‌ಗಳನ್ನು ಪರಿವರ್ತಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ಮೊದಲು ನಡೆಯುತ್ತಿರುವ ಪರಿವರ್ತನೆಗಳು ಮುಗಿಯುವವರೆಗೆ ನಿರೀಕ್ಷಿಸಿ.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">ಪ್ರಾಜೆಕ್ಟ್ ಸರಿಯಾಗಿ ಪರಿವರ್ತನೆಯಾಗದ ಕಾರಣ ನೀವು ಅದನ್ನು ತೆರೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ಅದನ್ನು ಮತ್ತೆ ಪರಿವರ್ತಿಸಲು ಪ್ರಯತ್ನಿಸಿ.</string>
-    <string formatted="false" name="search_failed">ಏನೂ ಕಂಡುಬಂದಿಲ್ಲ, ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">ಸರ್ವರ್ ಸಂಪರ್ಕ ಕಡಿತಗೊಂಡಿದೆ.</string>
-    <string formatted="false" name="connection_failed">ಈಗ ನಿಮ್ಮನ್ನು ಸರ್ವರ್‌ಗೆ ಸಂಪರ್ಕಿಸಲು ನಮಗೆ ಸಾಧ್ಯವಾಗುತ್ತಿಲ್ಲ, ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
-    <string formatted="false" name="authentication_failed">ಸೇವೆಗೆ ನಿಮ್ಮ ಸಂಪರ್ಕದಲ್ಲಿ ಸಮಸ್ಯೆ ಇರುವಂತೆ ತೋರುತ್ತದೆ. ದಯವಿಟ್ಟು Catrobat ತಂಡವನ್ನು ಸಂಪರ್ಕಿಸಿ.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">%d Scratch ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಸರತಿಗೆ ಸೇರಿಸಲಾಗಿದೆ…</item>
-        <item quantity="other">%d Scratch ಪ್ರಾಜೆಕ್ಟ್‌ಗಳನ್ನು ಸರತಿಗೆ ಸೇರಿಸಲಾಗಿದೆ…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Scratch ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಪರಿವರ್ತಿಸಲು ಪ್ರಾರಂಭಿಸಲಾಗಿದೆ…</string>
-    <string formatted="false" name="convert">ಪರಿವರ್ತಿಸಿ</string>
-    <string formatted="false" name="converting">ಪರಿವರ್ತಿಸಲಾಗುತ್ತಿದೆ…</string>
-    <string formatted="false" name="status_scheduled">ನಿಗದಿಪಡಿಸಲಾಗಿದೆ</string>
-    <string formatted="false" name="status_waiting_for_worker">ಖಾಲಿ ಇರುವ ವರ್ಕರ್‌ಗಾಗಿ ಹುಡುಕಲಾಗುತ್ತಿದೆ… ದಯವಿಟ್ಟು ನಿರೀಕ್ಷಿಸಿ…</string>
-    <string formatted="false" name="status_started">ಪ್ರಾರಂಭವಾಗಿದೆ…</string>
-    <string formatted="false" name="status_conversion_finished">ಪರಿವರ್ತನೆ ಮುಗಿದಿದೆ</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">ಪ್ರಗತಿಯಲ್ಲಿದೆ: %d ಕೆಲಸ</item>
-        <item quantity="other">ಪ್ರಗತಿಯಲ್ಲಿದೆ: %d ಕೆಲಸಗಳು</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">ಪೂರ್ಣಗೊಂಡಿದೆ: %d ಕೆಲಸ</item>
-        <item quantity="other">ಪೂರ್ಣಗೊಂಡಿದೆ: %d ಕೆಲಸಗಳು</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">ಪರಿವರ್ತನೆ ವಿಫಲವಾಗಿದೆ!</string>
-    <string formatted="false" name="status_downloading">ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ…</string>
-    <string formatted="false" name="status_download_finished">ಡೌನ್‌ಲೋಡ್ ಮುಗಿದಿದೆ.</string>
-    <string formatted="false" name="status_download_canceled">ಡೌನ್‌ಲೋಡ್ ರದ್ದುಗೊಂಡಿದೆ!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">ಪ್ರಗತಿಯಲ್ಲಿದೆ</string>
-    <string formatted="false" name="scratch_programs_finished_title">ಪರಿವರ್ತಿಸಿದ ಪ್ರಾಜೆಕ್ಟ್‌ಗಳು</string>
-    <string formatted="false" name="by_x">%1$s ಅವರಿಂದ</string>
-    <string formatted="false" name="warning_program_visibility">ಎಚ್ಚರಿಕೆ:\nಇದು ಖಾಸಗಿ ಪ್ರಾಜೆಕ್ಟ್‌ನಂತೆ ತೋರುತ್ತದೆ. ನೀವು ಅದನ್ನು ಪರಿವರ್ತಿಸಲು ಪ್ರಯತ್ನಿಸಬಹುದು, ಆದರೆ ಅದು ಕೆಲಸ ಮಾಡದಿರಬಹುದು.</string>
-    <string formatted="false" name="instructions">ಸೂಚನೆಗಳು</string>
-    <string formatted="false" name="notes_and_credits">ಟಿಪ್ಪಣಿಗಳು ಮತ್ತು ಕೃತಜ್ಞತೆಗಳು</string>
-    <string formatted="false" name="shared_at_x">ಹಂಚಿಕೊಂಡದ್ದು: %1$s</string>
-    <string formatted="false" name="modified_at_x">ಮಾರ್ಪಡಿಸಿದ್ದು: %1$s</string>
-    <string formatted="false" name="remixes">ರೀಮಿಕ್ಸ್‌ಗಳು</string>
     <!--  -->
     <string formatted="false" name="author">ರಚನೆಕಾರರು:</string>
     <string formatted="false" name="screen_size">ವೇದಿಕೆಯ ಗಾತ್ರ:</string>
@@ -289,7 +218,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">ನಮ್ಮ ಆ್ಯಪ್ ಬಳಸಲು, ನಮ್ಮ ಬಳಕೆ ಮತ್ತು ಸೇವೆಯ ನಿಯಮಗಳನ್ನು ಸ್ವೀಕರಿಸುವುದು ಅಗತ್ಯ. ಆದರೆ ಹಾಗೆ ಮಾಡಲು ನಿಮಗೆ ಇಷ್ಟವಿಲ್ಲದಿದ್ದರೆ, ನೀವು ನಮ್ಮ ಉಚಿತ ವೆಬ್ ಸೇವೆಗಳನ್ನು ಇಲ್ಲಿ ಬಳಸಬಹುದು:</string>
     <string formatted="false" name="wtf_error">ಅನಿರೀಕ್ಷಿತ ದೋಷ ಸಂಭವಿಸಿದೆ: ಮಾದರಿ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಮರುಸ್ಥಾಪಿಸಲು ನನಗೆ ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ನಕಲಿಸುವಾಗ ದೋಷ ಸಂಭವಿಸಿದೆ</string>
@@ -306,7 +234,6 @@
     <string formatted="false" name="am_copy">ನಕಲಿಸಿ</string>
     <string formatted="false" name="am_delete">ಅಳಿಸಿ</string>
     <string formatted="false" name="am_rename">ಮರುಹೆಸರಿಸಿ</string>
-    <string formatted="false" name="am_convert">ಪರಿವರ್ತಿಸಿ</string>
     <string formatted="false" name="am_merge">ವಿಲೀನಗೊಳಿಸಿ</string>
     <string formatted="false" name="dialog_confirm_delete">ಇದನ್ನು ಹಿಂತೆಗೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ!</string>
     <string formatted="false" name="list_headline_sprites">ಪಾತ್ರಗಳು ಮತ್ತು ವಸ್ತುಗಳು</string>
@@ -606,11 +533,6 @@
     <string formatted="false" name="note_picker_title">ಸ್ವರ ಆಯ್ಕೆ</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">ಆ್ಯಪ್ ರೇಟ್ ಮಾಡಿ</string>
-    <string formatted="false" name="rating_google_play_dialog_text">ನಿಮಗೆ ಈ ಆ್ಯಪ್ ಇಷ್ಟವಾದರೆ, ದಯವಿಟ್ಟು ಆ್ಯಪ್ ಸ್ಟೋರ್‌ನಲ್ಲಿ ನಮ್ಮನ್ನು ರೇಟ್ ಮಾಡಿ.</string>
-    <string formatted="false" name="rating_dialog_rate_now">ಈಗ</string>
-    <string formatted="false" name="rating_dialog_rate_later">ನಂತರ</string>
-    <string formatted="false" name="rating_dialog_rate_never">ಎಂದಿಗೂ ಬೇಡ</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">ಬಳಕೆ ಮತ್ತು ಸೇವೆಯ ನಿಯಮಗಳು</string>
@@ -632,12 +554,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">ನೆಟ್‌ವರ್ಕ್ ಇಲ್ಲ</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">ಪ್ರಾಜೆಕ್ಟ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ</string>
-    <string formatted="false" name="upload_description">ವಿವರಣೆ:</string>
-    <string formatted="false" name="upload_notes_and_credits">ಟಿಪ್ಪಣಿಗಳು ಮತ್ತು ಕೃತಜ್ಞತೆಗಳು:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">ನೀವು ಈ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಹೇಗೆ ರಚಿಸಿದಿರಿ? ನೀವು ಇತರರ ಆಲೋಚನೆಗಳು, ಸ್ಕ್ರಿಪ್ಟ್‌ಗಳು ಅಥವಾ ಕಲಾಕೃತಿಗಳನ್ನು ಬಳಸಿದ್ದೀರಾ? ಇಲ್ಲಿ ಅವರಿಗೆ ಧನ್ಯವಾದ ತಿಳಿಸಿ.</string>
-    <string formatted="false" name="upload_tag_dialog_title">ದಯವಿಟ್ಟು ಮೂರು ವರ್ಗಗಳವರೆಗೆ ಆರಿಸಿ</string>
-    <string formatted="false" name="upload_tags_maximum_error">3 ಕ್ಕಿಂತ ಹೆಚ್ಚು ಟ್ಯಾಗ್‌ಗಳನ್ನು ಆಯ್ಕೆಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">ಪ್ರಾಜೆಕ್ಟ್ ರಫ್ತು ಮಾಡಿ</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -676,29 +592,8 @@
     <string formatted="false" name="play_scene_dialog_current">ಪ್ರಸ್ತುತ ದೃಶ್ಯ (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">ಬಳಕೆದಾರ ಹೆಸರು</string>
-    <string formatted="false" name="password">ಪಾಸ್‌ವರ್ಡ್</string>
-    <string formatted="false" name="reset_password">ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸಿ</string>
-    <string formatted="false" name="register_terms">ನೋಂದಾಯಿಸುವ ಮೂಲಕ ನೀವು ಇದಕ್ಕೆ ಒಪ್ಪುತ್ತೀರಿ:</string>
-    <string formatted="false" name="register_code_terms_of_use_text">ಬಳಕೆ ಮತ್ತು ಸೇವೆಯ ನಿಯಮಗಳು</string>
-    <string formatted="false" name="login">ಲಾಗ್ ಇನ್</string>
-    <string formatted="false" name="register">ನೋಂದಾಯಿಸಿ</string>
-    <string formatted="false" name="sign_in_or">ಅಥವಾ</string>
-    <string formatted="false" name="show_password">ಪಾಸ್‌ವರ್ಡ್ ತೋರಿಸಿ</string>
-    <string formatted="false" name="sign_in_error">ಲಾಗ್ ಇನ್ ಮಾಡುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">ತಪ್ಪಾದ ಬಳಕೆದಾರ ಹೆಸರು ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್.</string>
-    <string formatted="false" name="sign_in_account_suspended">ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಅಮಾನತುಗೊಳಿಸಲಾಗಿದೆ, ಆದ್ದರಿಂದ ಸದ್ಯಕ್ಕೆ ನೀವು ಲಾಗ್ ಇನ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Google ಲಾಗ್ ಇನ್ ದೋಷ. ಸ್ಥಿತಿ: %s</string>
-    <string formatted="false" name="error_register_empty_username">ಬಳಕೆದಾರ ಹೆಸರು ಖಾಲಿಯಾಗಿದೆ</string>
-    <string formatted="false" name="error_register_invalid_username">ಬಳಕೆದಾರ ಹೆಸರಿನಲ್ಲಿ ಅಕ್ಷರಗಳು (a–z), ಸಂಖ್ಯೆಗಳು (0–9), ಡ್ಯಾಶ್‌ಗಳು (-), ಅಂಡರ್‌ಸ್ಕೋರ್‌ಗಳು (_) ಮತ್ತು ಪೂರ್ಣವಿರಾಮಗಳು (.) ಮಾತ್ರ ಇರಬೇಕು.</string>
-    <string formatted="false" name="error_register_empty_password">ಪಾಸ್‌ವರ್ಡ್ ಕ್ಷೇತ್ರ ಖಾಲಿಯಾಗಿದೆ</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">ಪಾಸ್‌ವರ್ಡ್ ಕನಿಷ್ಠ 6 ಅಕ್ಷರಗಳಿರಬೇಕು</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">ಪ್ರಾಜೆಕ್ಟ್ ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ.</string>
-    <string formatted="false" name="overwrite_text">ಈ ಹೆಸರಿನ ಪ್ರಾಜೆಕ್ಟ್ ಈಗಾಗಲೇ ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ.</string>
-    <string formatted="false" name="overwrite_replace">ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಓವರ್‌ರೈಟ್ ಮಾಡಿ</string>
-    <string formatted="false" name="overwrite_rename">ಹೊಸ ಹೆಸರನ್ನು ಆರಿಸಿ</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">ಶೀರ್ಷಿಕೆರಹಿತ ಹಾಡು</string>
@@ -1213,35 +1108,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">ಪೂರ್ವವೀಕ್ಷಣೆ ಚಿತ್ರವನ್ನು ಉಳಿಸಲಾಗಿದೆ</string>
-    <string formatted="false" name="notification_download_project_cancel">ಪ್ರಾಜೆಕ್ಟ್ ಡೌನ್‌ಲೋಡ್ ರದ್ದುಮಾಡಿ</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">ಪ್ರಾಜೆಕ್ಟ್ ಡೌನ್‌ಲೋಡ್/ಮರುಪರಿವರ್ತನೆಯನ್ನು ರದ್ದುಮಾಡಲಾಗಿದೆ</string>
-    <string formatted="false" name="notification_upload_title_pending">"ಅಪ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ"</string>
-    <string formatted="false" name="notification_upload_title_finished">"ನೋಡಿ:"</string>
-    <string formatted="false" name="notification_upload_pending">ಅಪ್‌ಲೋಡ್ ಪ್ರಗತಿಯಲ್ಲಿದೆ</string>
-    <string formatted="false" name="notification_upload_finished">ಅಪ್‌ಲೋಡ್ ಯಶಸ್ವಿಯಾಗಿದೆ</string>
-    <string formatted="false" name="notification_upload_rejected">ಅಪ್‌ಲೋಡ್ ಮಾಡಿದ ಪ್ರಾಜೆಕ್ಟ್ ತಿರಸ್ಕೃತವಾಗಿದೆ</string>
-    <string formatted="false" name="notification_upload_retry">ಮರುಯತ್ನಿಸಿ</string>
-    <string formatted="false" name="notification_open_play_store">ಆ್ಯಪ್ ಸ್ಟೋರ್ ತೆರೆಯಿರಿ</string>
-    <string formatted="false" name="notification_download_title_pending">"ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ"</string>
-    <string formatted="false" name="notification_download_pending">ಡೌನ್‌ಲೋಡ್ ಪ್ರಗತಿಯಲ್ಲಿದೆ</string>
     <string formatted="false" name="notification_download_finished">ಡೌನ್‌ಲೋಡ್ ಯಶಸ್ವಿಯಾಗಿದೆ</string>
-    <string formatted="false" name="notification_title_open">"ತೆರೆಯಿರಿ"</string>
-    <string formatted="false" name="size_of_project">ಗಾತ್ರ:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">ಈ ಆ್ಯಪ್ ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡಲು ಕೇಳಲಾದ ಅನುಮತಿಗಳು ಅಗತ್ಯವಿವೆ. ಉದಾಹರಣೆಗೆ, ಕ್ಯಾಮರಾ ಬ್ಲಾಕ್‌ಗೆ ಸಾಧನದ ಕ್ಯಾಮರಾದ ಪ್ರವೇಶ ಬೇಕು, \"ಸ್ಥಳ\" ಸೂತ್ರ ಅಂಶಕ್ಕೆ ಸಾಧನದ ಭೌಗೋಳಿಕ ಸ್ಥಳ ಸೆನ್ಸರ್‌ನ ಪ್ರವೇಶ ಬೇಕು, ಮತ್ತು ಸ್ಥಳೀಯ ಮೆಮೊರಿಗೆ ಪ್ರಾಜೆಕ್ಟ್‌ಗಳನ್ನು ಆಮದು ಮತ್ತು ರಫ್ತು ಮಾಡಲು ಆ್ಯಪ್‌ಗೆ ಅದನ್ನು ಓದುವ ಮತ್ತು ಬರೆಯುವ ಪ್ರವೇಶ ಬೇಕು. ನಿಮ್ಮ ಸಾಧನದ ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ನೀವು ಯಾವಾಗ ಬೇಕಾದರೂ ಅನುಮತಿಗಳನ್ನು ಬದಲಾಯಿಸಬಹುದು.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">ಹಲವಾರು ಅಪ್‌ಲೋಡ್‌ಗಳು. ದಯವಿಟ್ಟು ಕೆಲವು ನಿಮಿಷ ಕಾಯಿರಿ ಮತ್ತು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
-    <string formatted="false" name="error_project_upload_verify_email">ಪ್ರಾಜೆಕ್ಟ್ ಹಂಚಿಕೊಳ್ಳುವ ಮೊದಲು ದಯವಿಟ್ಟು ನಿಮ್ಮ ಇಮೇಲ್ ವಿಳಾಸವನ್ನು ದೃಢೀಕರಿಸಿ. ನಾವು ನಿಮಗೆ ದೃಢೀಕರಣ ಲಿಂಕ್ ಕಳುಹಿಸಿದ್ದೇವೆ.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">ನಿಮ್ಮ ಖಾತೆಯನ್ನು ಅಮಾನತುಗೊಳಿಸಲಾಗಿದೆ, ಆದ್ದರಿಂದ ಸದ್ಯಕ್ಕೆ ನೀವು ಪ್ರಾಜೆಕ್ಟ್‌ಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">ನೀವು ಪ್ರಾಜೆಕ್ಟ್‌ಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳುವ ಮೊದಲು ನಿಮ್ಮ ಪೋಷಕರು ಇನ್ನೂ ನಿಮ್ಮ ಖಾತೆಯನ್ನು ದೃಢೀಕರಿಸಬೇಕು.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">ಪ್ರಾಜೆಕ್ಟ್ ಹಂಚಿಕೊಳ್ಳುವ ಮೊದಲು ದಯವಿಟ್ಟು ನಿಮ್ಮ ನೋಂದಣಿಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ.</string>
-    <string formatted="false" name="error_project_upload_login_required">ನಿಮ್ಮ ಸೆಷನ್ ಅವಧಿ ಮುಗಿದಿದೆ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಲಾಗ್ ಇನ್ ಮಾಡಿ ಮತ್ತು ಅಪ್‌ಲೋಡ್ ಅನ್ನು ಮರುಪ್ರಯತ್ನಿಸಿ.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">ಪ್ರಾಜೆಕ್ಟ್ ಗಾತ್ರ %1$s, ಇದು %2$s MB ಅಪ್‌ಲೋಡ್ ಮಿತಿಯನ್ನು ಮೀರಿದೆ. ಹಂಚಿಕೊಳ್ಳುವ ಮೊದಲು ದಯವಿಟ್ಟು ಪ್ರಾಜೆಕ್ಟ್ ಗಾತ್ರವನ್ನು ಕಡಿಮೆ ಮಾಡಿ.</string>
-    <string formatted="false" name="error_project_download">ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
-    <string formatted="false" name="error_project_already_in_queue">"ಪ್ರಾಜೆಕ್ಟ್ %s ಈಗಾಗಲೇ ಸರತಿಯಲ್ಲಿದೆ."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"ನಿಮ್ಮ ಡೌನ್‌ಲೋಡ್ ಪ್ರಾರಂಭಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ, ನಮ್ಮ ಸರ್ವರ್‌ನಲ್ಲಿ ಸಮಸ್ಯೆ ಇರುವಂತೆ ತೋರುತ್ತದೆ."</string>
     <string formatted="false" name="error_new_project">ಹೊಸ ಪ್ರಾಜೆಕ್ಟ್ ರಚಿಸುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
     <string formatted="false" name="error_rename_scene">ದೃಶ್ಯವನ್ನು ಮರುಹೆಸರಿಸುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
     <string formatted="false" name="error_load_project">ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಲೋಡ್ ಮಾಡುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
@@ -1249,7 +1121,6 @@
     <string formatted="false" name="error_internet_connection">ಅಜ್ಞಾತ ದೋಷ ಸಂಭವಿಸಿದೆ. ನಿಮ್ಮ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ.</string>
     <string formatted="false" name="error_project_compatibility">ಈ ಪ್ರಾಜೆಕ್ಟ್ ಆ್ಯಪ್‌ನ ಈ ಆವೃತ್ತಿಗೆ ಹೊಂದಿಕೆಯಾಗುವುದಿಲ್ಲ.</string>
     <string formatted="false" name="error_outdated_version">ಈ ಆ್ಯಪ್ ಆವೃತ್ತಿ ಹಳೆಯದಾಗಿದೆ. ಈಗ ಅಪ್‌ಡೇಟ್ ಮಾಡಬೇಕೇ?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">\"%s\" ಹೆಸರಿನ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ನೀವು ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಮರುಹೆಸರಿಸಿ.</string>
     <string formatted="false" name="error_upload_default_project">ಬದಲಾಯಿಸದ ಮಾದರಿ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ನೀವು ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ಏನನ್ನಾದರೂ ಬದಲಾಯಿಸಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
     <string formatted="false" name="error_adding_brick">ಈ ಬ್ಲಾಕ್ ಅನ್ನು ಸೇರಿಸುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
     <string formatted="false" name="error_copying_brick">ಈ ಬ್ಲಾಕ್ ಅನ್ನು ನಕಲಿಸುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
@@ -1262,7 +1133,6 @@
     <string formatted="false" name="error_gps_not_available">ಭೌಗೋಳಿಕ ಸ್ಥಳದ ಡೇಟಾ ಲಭ್ಯವಿಲ್ಲ.</string>
     <string formatted="false" name="error_set_description">ಹೊಸ ವಿವರಣೆಯನ್ನು ಉಳಿಸುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
     <string formatted="false" name="error_set_notes_and_credits">ಹೊಸ ಟಿಪ್ಪಣಿಗಳು ಮತ್ತು ಕೃತಜ್ಞತೆಗಳನ್ನು ಉಳಿಸುವಾಗ ಏನೋ ತಪ್ಪಾಗಿದೆ.</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp ಇನ್‌ಸ್ಟಾಲ್ ಆಗಿಲ್ಲ</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">ಈ ಸ್ಕ್ರಿಪ್ಟ್ ಅನ್ನು Chromecast ಪ್ರಾಜೆಕ್ಟ್‌ಗೆ ಸೇರಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1980,16 +1850,8 @@
     <string formatted="false" name="deletion_alert_title">ಅಳಿಸಬೇಕೇ?</string>
     <string formatted="false" name="deletion_alert_text">ಇನ್ನೂ ಬಳಕೆಯಲ್ಲಿರುವ ವೇರಿಯೇಬಲ್ ಅಥವಾ ಪಟ್ಟಿಯನ್ನು ಅಳಿಸುವುದರಿಂದ ದೋಷಗಳು ಉಂಟಾಗಬಹುದು. ಇದನ್ನು ಹಿಂತೆಗೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">ನಿಮ್ಮ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಆ್ಯಪ್‌ನ ಹಂಚಿಕೆ ವೆಬ್‌ಸೈಟ್‌ಗೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಲಾಗುತ್ತದೆ, ಅಲ್ಲಿ ಇತರರು ಅದನ್ನು ಬಳಸಬಹುದು ಮತ್ತು ಡೌನ್‌ಲೋಡ್ ಮಾಡಬಹುದು. ನಿಮ್ಮ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಸ್ವತಂತ್ರ ಆ್ಯಪ್ ಆಗಿಯೂ ಡೌನ್‌ಲೋಡ್ ಮಾಡಬಹುದು.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">ಸರ್ವರ್‌ನಲ್ಲಿ ಪ್ರಕ್ರಿಯೆಗೊಳಿಸಲಾಗುತ್ತಿದೆ…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">ಅಪ್‌ಲೋಡ್ ವಿಫಲವಾಗಿದೆ. ಅಪ್‌ಲೋಡ್ ವೈಶಿಷ್ಟ್ಯ ಸದ್ಯಕ್ಕೆ ಲಭ್ಯವಿಲ್ಲ. ದಯವಿಟ್ಟು ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">ಪ್ರಾಜೆಕ್ಟ್ ತೋರಿಸಿ</string>
-    <string name="upload_progress_percent">%1$d%%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">ನೀವು ಅಪ್‌ಲೋಡ್ ಮಾಡಲು ಪ್ರಯತ್ನಿಸುತ್ತಿರುವ ಪ್ರಾಜೆಕ್ಟ್ ಸಮುದಾಯ ವೇದಿಕೆಯಲ್ಲಿ ಇದೇ ರೂಪದಲ್ಲಿ ಈಗಾಗಲೇ ಅಸ್ತಿತ್ವದಲ್ಲಿದೆ. ನಿಮ್ಮ ರೀಮಿಕ್ಸ್ ಪ್ರಾಜೆಕ್ಟ್ ಅನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡುವ ಮೊದಲು ದಯವಿಟ್ಟು ಅದನ್ನು ಬದಲಾಯಿಸಿ, ಸಾಧ್ಯವಾದರೆ ಸುಧಾರಿಸಿ.</string>
-    <string formatted="false" name="unchanged_upload_info">ಸಮುದಾಯ ವೆಬ್‌ಸೈಟ್‌ನ ಕೃತಜ್ಞತೆಗಳ ವಿಭಾಗದಲ್ಲಿ ಅಥವಾ ಪ್ರಾಜೆಕ್ಟ್ ಆಯ್ಕೆಗಳಲ್ಲಿ ಮೂಲ ರಚನೆಕಾರರಿಗೆ ಕೆಲವು ಒಳ್ಳೆಯ ಮಾತುಗಳನ್ನು ಸೇರಿಸುವುದನ್ನು ಪರಿಗಣಿಸಿ. ನಿಮ್ಮ ಅಪ್‌ಲೋಡ್ ಯಶಸ್ವಿಯಾದ ನಂತರ ಆ ಬಳಕೆದಾರರಿಗೆ ಅಧಿಸೂಚನೆ ಹೋಗುತ್ತದೆ ಎಂಬುದನ್ನು ಗಮನಿಸಿ.</string>
-    <string formatted="false" name="unchanged_upload_url">ರೀಮಿಕ್ಸ್‌ಗಳ ಕುರಿತು ಇನ್ನಷ್ಟು ತಿಳಿಯಲು, ದಯವಿಟ್ಟು %1s ಗೆ ಭೇಟಿ ನೀಡಿ.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">ಅರ್ಥವಾಯಿತು</string>
@@ -2015,7 +1877,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವಿಲ್ಲ. Wi-Fi ಅಥವಾ ಮೊಬೈಲ್ ಡೇಟಾ ಆನ್ ಆಗಿದೆಯೇ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.</string>
     <string formatted="false" name="edit">ಎಡಿಟ್ ಮಾಡಿ</string>
     <string formatted="false" name="data_value">ಮೌಲ್ಯ</string>
     <string formatted="false" name="category_recently_used">ಇತ್ತೀಚೆಗೆ ಬಳಸಿದವು</string>

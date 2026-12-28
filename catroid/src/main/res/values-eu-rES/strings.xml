@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Hurrengoa</string>
     <string formatted="false" name="ok">Ados</string>
     <string formatted="false" name="done">Eginda</string>
-    <string formatted="false" name="close">Itxi</string>
     <string formatted="false" name="assistant">Laguntzailea</string>
     <string formatted="false" name="yes">Bai</string>
     <string formatted="false" name="no">Ez</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Desautatu denak</string>
     <string formatted="false" name="skip">saltatu</string>
     <string formatted="false" name="warning">Abisua</string>
-    <string formatted="false" name="loading">Kargatzen…</string>
     <string formatted="false" name="search_hint">Bilatu</string>
     <string formatted="false" name="backpack_add">Gehitu motxilara</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">Deskargatu duzun proiektuak zure ahotsa entzuten du atzeko planoan, eta datuak bidaltzen ditu Internetera. Baliteke kaltegabea izatea eta proiektuak behar bezala funtzionatzeko beharrezkoa izatea. Hala ere, ziurtatu proiektua exekutatzen ari den bitartean esaten duzuna segurua dela. Zalantzarik baduzu, ezabatu deskargatutako proiektua. Kaltegarria dela ziur bazaude, proiektua salatu dezakezu Catrobat komunitatearen plataformako bere orrian.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Igo aldatu gabe</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Igo gakoak ordeztuta</string>
-    <string formatted="false" name="api_replacement_dialog_warning">Proiektuak webera sartzen diren blokeak ditu, eta API gakoak ere badituela dirudi. Ikusi %1s gako horiek igotzea zergatik izan daitekeen arriskutsua.</string>
-    <string formatted="false" name="api_replacement">txertatu API gakoa hemen</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">Saioa behar bezala amaitu da</string>
     <string formatted="false" name="degrees">gradu</string>
     <string formatted="false" name="background">Atzeko planoa</string>
     <string formatted="false" name="landscape">horizontala</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Proiektu berria</string>
     <string formatted="false" name="main_menu_programs">Proiektuak</string>
     <string formatted="false" name="main_menu_help">Laguntza</string>
-    <string formatted="false" name="explore_share">Esploratu gure komunitatea</string>
-    <string formatted="false" name="main_menu_upload">Igo proiektua</string>
     <string formatted="false" name="main_menu_play">Abiarazi proiektua</string>
     <string formatted="false" name="main_menu_rate_app">Baloratu gaitzazu!</string>
     <string formatted="false" name="main_menu_terms_of_use">Erabilera- eta zerbitzu-baldintzak</string>
     <string formatted="false" name="main_menu_privacy_policy">Pribatutasun-politika</string>
     <string formatted="false" name="main_menu_about">Aplikazio honi buruz</string>
-    <string formatted="false" name="main_menu_login">Hasi saioa</string>
-    <string formatted="false" name="main_menu_logout">Amaitu saioa</string>
-    <string formatted="false" name="main_menu_scratch_converter">Scratch bihurgailua</string>
     <string formatted="false" name="main_menu_play_store_not_installed">Ez da aplikazio-dendarik aurkitu</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">Honekin sortua:</string>
-    <string formatted="false" name="marketing_app_details">Aplikazio honen xehetasunak</string>
-    <string formatted="false" name="marketing_more_on_google_play">Aplikazio gehiago aplikazio-dendan</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Ups! Ezin izan da Huawei AppGallery ireki. Saiatu berriro geroago.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">NFC etiketak</string>
     <!-- Settings activity -->
@@ -211,58 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Proba-hedapena</string>
     <string formatted="false" name="preference_description_test_bricks">Probak sortzeko aukera ematen du</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Ups! Badirudi proiektua desagertu egin dela edo agian ez duzula hartarako sarbiderik jada.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Ups! Badirudi proiektuaren zati batzuk falta direla. Saiatu berriro geroago.</string>
-    <string formatted="false" name="error_request_timeout">Ups! Gure zerbitzariak ez du garaiz erantzun. Saiatu berriro geroago.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Ups! Ezin izan da proiektua bihurtu. Saiatu berriro geroago.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Ups! Ezin izan da bihurtu: %1$s. Saiatu berriro geroago.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">Aplikazio honen bertsioa zaharkituta dago. Gure Scratch bihurgailuak azken bertsioarekin bakarrik funtzionatzen du. Eguneratu aplikazioa.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Ezin izan dut Scratch proiektu hau ireki. Badirudi Scratch proiektuaren bihurketa/deskarga bertan behera utzi duzula, edo bitartean proiektuari izena aldatu diozula edo ezabatu duzula.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Oraindik ezin duzu proiektua ireki. Itxaron deskargatu arte.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Oraindik ezin duzu proiektua ireki. Deskargatu lehenik eta gero ireki.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">Ezin izan dut bihurtu: %1$s. Badirudi %2$s baino lehenagoko Scratch proiektu zaharra dela. Saiatu beste batekin.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">Ezin duzu aldi berean %d proiektu baino gehiago bihurtu. Itxaron abian diren bihurketak amaitu arte.</item>
-        <item quantity="other">Ezin duzu aldi berean %d proiektu baino gehiago bihurtu. Itxaron abian diren bihurketak amaitu arte.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">Ezin duzu proiektua ireki, ez delako behar bezala bihurtu. Saiatu berriro bihurtzen.</string>
-    <string formatted="false" name="search_failed">Ez da ezer aurkitu. Saiatu berriro geroago.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">Zerbitzariarekiko konexioa galdu da.</string>
-    <string formatted="false" name="connection_failed">Une honetan ezin zaitugu zerbitzarira konektatu. Saiatu berriro geroago.</string>
-    <string formatted="false" name="authentication_failed">Badirudi arazo bat dagoela zerbitzuarekiko konexioan. Jarri harremanetan Catrobat taldearekin.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">%d Scratch proiektu gehitu da ilarara…</item>
-        <item quantity="other">%d Scratch proiektu gehitu dira ilarara…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Scratch proiektua bihurtzen hasi da…</string>
-    <string formatted="false" name="convert">Bihurtu</string>
-    <string formatted="false" name="converting">Bihurtzen…</string>
-    <string formatted="false" name="status_scheduled">Programatuta</string>
-    <string formatted="false" name="status_waiting_for_worker">Langile libre baten bila… Itxaron, mesedez…</string>
-    <string formatted="false" name="status_started">Hasita…</string>
-    <string formatted="false" name="status_conversion_finished">Bihurketa amaitu da</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">Abian: %d lan</item>
-        <item quantity="other">Abian: %d lan</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">Osatuta: %d lan</item>
-        <item quantity="other">Osatuta: %d lan</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Bihurketak huts egin du!</string>
-    <string formatted="false" name="status_downloading">Deskargatzen…</string>
-    <string formatted="false" name="status_download_finished">Deskarga amaitu da.</string>
-    <string formatted="false" name="status_download_canceled">Deskarga bertan behera utzi da!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">Abian</string>
-    <string formatted="false" name="scratch_programs_finished_title">Bihurtutako proiektuak</string>
-    <string formatted="false" name="by_x">Egilea: %1$s</string>
-    <string formatted="false" name="warning_program_visibility">ABISUA:\nBadirudi proiektu pribatua dela. Bihurtzen saia zaitezke, baina baliteke ez funtzionatzea.</string>
-    <string formatted="false" name="instructions">Argibideak</string>
-    <string formatted="false" name="notes_and_credits">Oharrak eta kredituak</string>
-    <string formatted="false" name="shared_at_x">Partekatua: %1$s</string>
-    <string formatted="false" name="modified_at_x">Aldatua: %1$s</string>
-    <string formatted="false" name="remixes">Remixak</string>
     <!--  -->
     <string formatted="false" name="author">Egilea:</string>
     <string formatted="false" name="screen_size">Agertokiaren tamaina:</string>
@@ -289,7 +218,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">Gure aplikazioa erabiltzeko, beharrezkoa da gure erabilera- eta zerbitzu-baldintzak onartzea. Hala ere, horretarako gogorik ez baduzu, gure web-zerbitzu doakoak erabil ditzakezu hemen:</string>
     <string formatted="false" name="wtf_error">Ustekabeko errore bat gertatu da: ezin izan dut adibide-proiektua leheneratu.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Errore bat gertatu da proiektua kopiatzean</string>
@@ -306,7 +234,6 @@
     <string formatted="false" name="am_copy">Kopiatu</string>
     <string formatted="false" name="am_delete">Ezabatu</string>
     <string formatted="false" name="am_rename">Aldatu izena</string>
-    <string formatted="false" name="am_convert">Bihurtu</string>
     <string formatted="false" name="am_merge">Bateratu</string>
     <string formatted="false" name="dialog_confirm_delete">Ezin izango duzu hau desegin!</string>
     <string formatted="false" name="list_headline_sprites">Aktoreak eta objektuak</string>
@@ -606,11 +533,6 @@
     <string formatted="false" name="note_picker_title">Nota-hautatzailea</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">Baloratu aplikazioa</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Aplikazio hau gustatzen bazaizu, balora gaitzazu aplikazio-dendan.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Orain</string>
-    <string formatted="false" name="rating_dialog_rate_later">Geroago</string>
-    <string formatted="false" name="rating_dialog_rate_never">Inoiz ez</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Erabilera- eta zerbitzu-baldintzak</string>
@@ -632,12 +554,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Ez dago sarerik</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Igo proiektua</string>
-    <string formatted="false" name="upload_description">Deskribapena:</string>
-    <string formatted="false" name="upload_notes_and_credits">Oharrak eta kredituak:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Nola sortu duzu proiektu hau? Beste pertsona batzuen ideiak, scriptak edo artelanak erabili dituzu? Eskerrak eman iezazkiezu hemen.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Aukeratu gehienez hiru kategoria</string>
-    <string formatted="false" name="upload_tags_maximum_error">Ezin da 3 etiketa baino gehiago hautatu.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Esportatu proiektua</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -676,29 +592,8 @@
     <string formatted="false" name="play_scene_dialog_current">Uneko eszena (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Erabiltzaile-izena</string>
-    <string formatted="false" name="password">Pasahitza</string>
-    <string formatted="false" name="reset_password">Berrezarri pasahitza</string>
-    <string formatted="false" name="register_terms">Erregistratzean, hau onartzen duzu:</string>
-    <string formatted="false" name="register_code_terms_of_use_text">Erabilera- eta zerbitzu-baldintzak</string>
-    <string formatted="false" name="login">Hasi saioa</string>
-    <string formatted="false" name="register">Erregistratu</string>
-    <string formatted="false" name="sign_in_or">edo</string>
-    <string formatted="false" name="show_password">Erakutsi pasahitza</string>
-    <string formatted="false" name="sign_in_error">Zerbait gaizki joan da saioa hastean.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Erabiltzaile-izena edo pasahitza okerra da.</string>
-    <string formatted="false" name="sign_in_account_suspended">Zure kontua eten egin da; beraz, une honetan ezin duzu saioa hasi.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Errorea Google bidez saioa hastean. Egoera: %s</string>
-    <string formatted="false" name="error_register_empty_username">Erabiltzaile-izena hutsik dago</string>
-    <string formatted="false" name="error_register_invalid_username">Erabiltzaile-izenak letrak (a–z), zenbakiak (0–9), marratxoak (-), azpimarrak (_) eta puntuak (.) soilik izan ditzake.</string>
-    <string formatted="false" name="error_register_empty_password">Pasahitzaren eremua hutsik dago</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Pasahitzak gutxienez 6 karaktere izan behar ditu</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">Proiektua badago jada.</string>
-    <string formatted="false" name="overwrite_text">Izen hori duen proiektu bat badago jada.</string>
-    <string formatted="false" name="overwrite_replace">Gainidatzi proiektua</string>
-    <string formatted="false" name="overwrite_rename">Aukeratu izen berri bat</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Izenik gabeko abestia</string>
@@ -1213,35 +1108,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Aurrebistako irudia gorde da</string>
-    <string formatted="false" name="notification_download_project_cancel">Utzi proiektuaren deskarga</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Proiektuaren deskarga/bihurketa bertan behera utzi da</string>
-    <string formatted="false" name="notification_upload_title_pending">"Igotzen"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Ikusi"</string>
-    <string formatted="false" name="notification_upload_pending">Igoera abian</string>
-    <string formatted="false" name="notification_upload_finished">Igoera behar bezala amaitu da</string>
-    <string formatted="false" name="notification_upload_rejected">Igotako proiektua baztertu da</string>
-    <string formatted="false" name="notification_upload_retry">Saiatu berriro</string>
-    <string formatted="false" name="notification_open_play_store">Ireki aplikazio-denda</string>
-    <string formatted="false" name="notification_download_title_pending">"Deskargatzen"</string>
-    <string formatted="false" name="notification_download_pending">Deskarga abian</string>
     <string formatted="false" name="notification_download_finished">Deskarga behar bezala amaitu da</string>
-    <string formatted="false" name="notification_title_open">"Ireki"</string>
-    <string formatted="false" name="size_of_project">Tamaina:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Aplikazio honek eskatutako baimenak behar ditu behar bezala funtzionatzeko. Adibidez, Kamera blokeak gailuaren kamera erabili behar du, \"kokapena\" formula-elementuak gailuaren geokokapen-sentsorea erabili behar du, eta proiektuak barneko memoriatik inportatzeko eta hara esportatzeko, aplikazioak memoria hori irakurtzeko eta idazteko baimena behar du. Baimenak edonoiz alda ditzakezu gailuaren ezarpenetan.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Zerbait gaizki joan da proiektua igotzean.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Igoera gehiegi. Itxaron minutu batzuk eta saiatu berriro.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Berretsi zure helbide elektronikoa proiektu bat partekatu aurretik. Berresteko esteka bat bidali dizugu.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">Zure kontua eten egin da; beraz, une honetan ezin duzu proiekturik partekatu.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Zure gurasoek oraindik zure kontua berretsi behar dute proiektuak partekatu ahal izateko.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Osatu zure erregistroa proiektu bat partekatu aurretik.</string>
-    <string formatted="false" name="error_project_upload_login_required">Saioa iraungi da. Hasi saioa berriro eta saiatu berriro igotzen.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">Proiektuaren tamainak (%1$s) %2$s MB-ko igotze-muga gainditzen du. Txikitu proiektuaren tamaina partekatu aurretik.</string>
-    <string formatted="false" name="error_project_download">Zerbait gaizki joan da proiektua deskargatzean.</string>
-    <string formatted="false" name="error_project_already_in_queue">"%s proiektua ilaran dago jada."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Ezin izan da deskarga hasi. Badirudi arazo bat dagoela gure zerbitzarian."</string>
     <string formatted="false" name="error_new_project">Zerbait gaizki joan da proiektu berria sortzean.</string>
     <string formatted="false" name="error_rename_scene">Zerbait gaizki joan da eszenaren izena aldatzean.</string>
     <string formatted="false" name="error_load_project">Zerbait gaizki joan da proiektua kargatzean.</string>
@@ -1249,7 +1121,6 @@
     <string formatted="false" name="error_internet_connection">Errore ezezagun bat gertatu da. Egiaztatu Interneterako konexioa.</string>
     <string formatted="false" name="error_project_compatibility">Proiektua ez da aplikazioaren bertsio honekin bateragarria.</string>
     <string formatted="false" name="error_outdated_version">Aplikazioaren bertsio hau zaharkituta dago. Eguneratu orain?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">Ezin duzu \"%s\" izeneko proiekturik igo. Aldatu proiektuaren izena.</string>
     <string formatted="false" name="error_upload_default_project">Ezin duzu aldatu gabeko adibide-proiektu bat igo. Aldatu zerbait eta saiatu berriro.</string>
     <string formatted="false" name="error_adding_brick">Zerbait gaizki joan da bloke hau gehitzean.</string>
     <string formatted="false" name="error_copying_brick">Zerbait gaizki joan da bloke hau kopiatzean.</string>
@@ -1262,7 +1133,6 @@
     <string formatted="false" name="error_gps_not_available">Geokokapen-datuak ez daude erabilgarri.</string>
     <string formatted="false" name="error_set_description">Zerbait gaizki joan da deskribapen berria gordetzean.</string>
     <string formatted="false" name="error_set_notes_and_credits">Zerbait gaizki joan da ohar eta kreditu berriak gordetzean.</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp ez dago instalatuta</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Script hau ezin da Chromecast proiektu bati gehitu.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1980,16 +1850,8 @@
     <string formatted="false" name="deletion_alert_title">Ezabatu?</string>
     <string formatted="false" name="deletion_alert_text">Oraindik erabiltzen ari den aldagai edo zerrenda bat ezabatzeak erroreak eragin ditzake. Ezin izango duzu hau desegin!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">Zure proiektua aplikazioaren partekatze-gunera igotzen da, eta beste batzuek erabili eta deskargatu ahal izango dute. Zure proiektua aplikazio independente gisa ere deskarga dezakezu.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">Zerbitzarian prozesatzen…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Igoerak huts egin du. Igotzeko funtzioa ez dago erabilgarri une honetan. Saiatu berriro geroago.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Erakutsi proiektua</string>
-    <string name="upload_progress_percent">%% %1$d</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Igo nahi duzun proiektua komunitatearen plataforman dago jada, forma berean. Aldatu zure proiektua, ahal bada hobetuz, zure remixa igo aurretik.</string>
-    <string formatted="false" name="unchanged_upload_info">Komunitatearen webguneko Kredituak atalean edo proiektuaren aukeretan, idatzi hitz atsegin batzuk jatorrizko egilearentzat. Kontuan izan erabiltzaileak jakinarazpen bat jasoko duela zuk proiektua behar bezala igotzen duzunean.</string>
-    <string formatted="false" name="unchanged_upload_url">Remixei buruz gehiago jakiteko, bisitatu %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Ulertuta</string>
@@ -2015,7 +1877,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">Ez dago Interneterako konexiorik. Ziurtatu wifia edo datu mugikorrak aktibatuta daudela.</string>
     <string formatted="false" name="edit">Editatu</string>
     <string formatted="false" name="data_value">Balioa</string>
     <string formatted="false" name="category_recently_used">Azkenaldian erabiliak</string>

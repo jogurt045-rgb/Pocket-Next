@@ -30,33 +30,12 @@ import okhttp3.ConnectionSpec
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import okhttp3.Response
-import okio.buffer
-import okio.sink
 import org.catrobat.catroid.BuildConfig
 import org.catrobat.catroid.common.Constants
 import java.io.File
 import java.io.IOException
 
 class DownloadClient(private val okHttpClient: OkHttpClient) {
-
-    fun downloadProject(
-        url: String,
-        destination: File,
-        successCallback: () -> Unit,
-        errorCallback: (code: Int, message: String) -> Unit,
-        progressCallback: (progress: Long) -> Unit
-    ) {
-        try {
-            executeDownload(url, destination) { progress -> progressCallback(progress) }
-            successCallback()
-        } catch (e: WebConnectionException) {
-            Log.v(TAG, "Download not successful")
-            errorCallback(e.statusCode, e.message ?: "Download failed")
-        } catch (e: IOException) {
-            Log.e(TAG, Log.getStackTraceString(e))
-            errorCallback(WebConnectionException.ERROR_NETWORK, "I/O Exception")
-        }
-    }
 
     @Throws(IOException::class, WebConnectionException::class)
     fun downloadMedia(url: String, filePath: String, receiver: ResultReceiver) {
@@ -90,7 +69,7 @@ class DownloadClient(private val okHttpClient: OkHttpClient) {
             WebConnectionException.ERROR_NETWORK, "Empty response body"
         )
         try {
-            destination.sink().buffer().use { it.writeAll(body.source()) }
+            body.byteStream().use { input -> destination.outputStream().use { input.copyTo(it) } }
         } catch (e: IOException) {
             throw WebConnectionException(WebConnectionException.ERROR_NETWORK, Log.getStackTraceString(e))
         }

@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Na-esote</string>
     <string formatted="false" name="ok">Ọ dị mma</string>
     <string formatted="false" name="done">Emechaala</string>
-    <string formatted="false" name="close">Mechie</string>
     <string formatted="false" name="assistant">Onye enyemaka</string>
     <string formatted="false" name="yes">Ee</string>
     <string formatted="false" name="no">Mba</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Ewepụ nhọrọ niile</string>
     <string formatted="false" name="skip">gafere</string>
     <string formatted="false" name="warning">Ịdọ aka na ntị</string>
-    <string formatted="false" name="loading">Na-ebu…</string>
     <string formatted="false" name="search_hint">Chọọ</string>
     <string formatted="false" name="backpack_add">Tinye n\'akpa azụ</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">Ọrụ ị budatara na-ege olu gị n\'azụ ma na-ezigakwa data n\'ịntanetị. Nke a nwere ike ịbụ ihe na-adịghị njọ, nke dị mkpa maka ihe ọ na-eme. Otú ọ dị, biko hụ na ihe ị na-ekwu mgbe ọrụ ahụ na-agba dị mma. Ọ bụrụ na obi abụọ dị gị, biko hichapụ ọrụ ị budatara. Ị nwekwara ike ịkọ banyere ọrụ ahụ na peeji ya n\'ikpo okwu obodo Catrobat ma ọ bụrụ na o doro gị anya na ọ na-emerụ ahụ.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Bulite na-agbanweghị ihe ọ bụla</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Bulite ma dochie igodo</string>
-    <string formatted="false" name="api_replacement_dialog_warning">Ọrụ a nwere blọk ndị na-abanye n\'ịntanetị, ọ dịkwa ka o nwere igodo API. Biko lee %1s ihe kpatara iji bulite igodo ndị a nwere ike ịdị ize ndụ.</string>
-    <string formatted="false" name="api_replacement">tinye igodo API ebe a</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">Ịpụ gara nke ọma</string>
     <string formatted="false" name="degrees">digrii</string>
     <string formatted="false" name="background">Ndabere</string>
     <string formatted="false" name="landscape">n\'ịgha</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Ọrụ ọhụrụ</string>
     <string formatted="false" name="main_menu_programs">Ọrụ</string>
     <string formatted="false" name="main_menu_help">Enyemaka</string>
-    <string formatted="false" name="explore_share">Nyochaa obodo anyị</string>
-    <string formatted="false" name="main_menu_upload">Bulite ọrụ</string>
     <string formatted="false" name="main_menu_play">Kpọọ ọrụ</string>
     <string formatted="false" name="main_menu_rate_app">Nye anyị akara!</string>
     <string formatted="false" name="main_menu_terms_of_use">Usoro Ojiji na Ọrụ</string>
     <string formatted="false" name="main_menu_privacy_policy">Iwu Nzuzo</string>
     <string formatted="false" name="main_menu_about">Banyere ngwa a</string>
-    <string formatted="false" name="main_menu_login">Banye</string>
-    <string formatted="false" name="main_menu_logout">Pụọ</string>
-    <string formatted="false" name="main_menu_scratch_converter">Ntụgharị Scratch</string>
     <string formatted="false" name="main_menu_play_store_not_installed">Achọtaghị ụlọ ahịa ngwa</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">E ji mepụta ya</string>
-    <string formatted="false" name="marketing_app_details">Nkọwa banyere ngwa a</string>
-    <string formatted="false" name="marketing_more_on_google_play">Ngwa ndị ọzọ n\'ụlọ ahịa ngwa</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Ewoo! Imeghe Huawei AppGallery agaghị nke ọma, biko nwaa ọzọ ma emechaa.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">Tag NFC</string>
     <!-- Settings activity -->
@@ -211,54 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Mgbatị nnwale</string>
     <string formatted="false" name="preference_description_test_bricks">Na-enye ohere ịmepụta nnwale</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Ewoo! Ọ dị ka ọrụ ahụ apụọla, ma ọ bụ na ị nweghịzi ohere ịbanye na ya.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Ewoo! Ọ dị ka akụkụ ụfọdụ nke ọrụ ahụ adịghị, biko nwaa ọzọ ma emechaa.</string>
-    <string formatted="false" name="error_request_timeout">Ewoo! Sava anyị azaghị n\'oge, biko nwaa ọzọ ma emechaa.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Ewoo! Ịtụgharị ọrụ ahụ agaghị nke ọma, biko nwaa ọzọ ma emechaa.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Ewoo! Ịtụgharị %1$s agaghị nke ọma, biko nwaa ọzọ ma emechaa.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">Ụdị ngwa a ị nwere adịla ochie. Ntụgharị Scratch anyị na-arụ naanị na ụdị kachasị ọhụrụ. Biko melite ngwa a.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Enweghị m ike imeghe ọrụ Scratch a. Ọ dị ka ị kagburu ntụgharị/nbudata nke ọrụ Scratch ahụ, ma ọ bụ na ị gbanwere aha ya/hichapụrụ ya n\'oge a.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Ị nweghị ike imeghe ọrụ ahụ ugbu a. Biko chere ruo mgbe e budatara ya.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Ị nweghị ike imeghe ọrụ ahụ ugbu a. Biko buru ụzọ budata ya, mgbe ahụ meghee ya.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">Enweghị m ike ịtụgharị %1$s. Ọ dị ka nke a bụ ọrụ Scratch ochie site na tupu %2$s. Biko nwaa nke ọzọ.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="other">Ị nweghị ike ịtụgharị ihe karịrị ọrụ %d n\'otu oge. Biko buru ụzọ chere ka ntụgharị ndị na-aga n\'ihu gwụchaa.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">Ị nweghị ike imeghe ọrụ ahụ n\'ihi na a tụgharịghị ya nke ọma. Biko nwaa ịtụgharị ya ọzọ.</string>
-    <string formatted="false" name="search_failed">Achọtaghị ihe ọ bụla, biko nwaa ọzọ ma emechaa.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">Njikọ sava efuola.</string>
-    <string formatted="false" name="connection_failed">Anyị enweghị ike ijikọ gị na sava ugbu a, biko nwaa ọzọ ma emechaa.</string>
-    <string formatted="false" name="authentication_failed">Ọ dị ka e nwere nsogbu na njikọ gị na ọrụ ahụ. Biko kpọtụrụ otu Catrobat.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="other">Etinyela ọrụ Scratch %d n\'ahịrị…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Amalitela ịtụgharị ọrụ Scratch…</string>
-    <string formatted="false" name="convert">Tụgharịa</string>
-    <string formatted="false" name="converting">Na-atụgharị…</string>
-    <string formatted="false" name="status_scheduled">Edoberela ya</string>
-    <string formatted="false" name="status_waiting_for_worker">Na-achọ onye ọrụ tọgbọrọ chakoo… Biko chere…</string>
-    <string formatted="false" name="status_started">Amalitela…</string>
-    <string formatted="false" name="status_conversion_finished">Ntụgharị agwụla</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="other">Na-aga n\'ihu: %d</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="other">Emechaala: %d</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Ntụgharị agaghị nke ọma!</string>
-    <string formatted="false" name="status_downloading">Na-ebudata…</string>
-    <string formatted="false" name="status_download_finished">Nbudata agwụla.</string>
-    <string formatted="false" name="status_download_canceled">Akagbuola nbudata!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">Na-aga n\'ihu</string>
-    <string formatted="false" name="scratch_programs_finished_title">Ọrụ a tụgharịrị</string>
-    <string formatted="false" name="by_x">site n\'aka %1$s</string>
-    <string formatted="false" name="warning_program_visibility">ỊDỌ AKA NA NTỊ:\nỌ dị ka nke a bụ ọrụ nzuzo. Ị nwere ike ịnwa ịtụgharị ya mana o nwere ike ọ gaghị arụ ọrụ.</string>
-    <string formatted="false" name="instructions">Ntuziaka</string>
-    <string formatted="false" name="notes_and_credits">Ndetu na Ekele</string>
-    <string formatted="false" name="shared_at_x">Ekerịtara: %1$s</string>
-    <string formatted="false" name="modified_at_x">Agbanwere: %1$s</string>
-    <string formatted="false" name="remixes">Mgbanwe ndị ọzọ (remix)</string>
     <!--  -->
     <string formatted="false" name="author">Onye dere ya:</string>
     <string formatted="false" name="screen_size">Nha ogbo:</string>
@@ -282,7 +215,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">Iji jiri ngwa anyị, ọ dị mkpa ịnabata Usoro Ojiji na Ọrụ anyị. Otú ọ dị, ọ bụrụ na obi adịghị gị mma ime nke ahụ, ị nwere ike iji ọrụ weebụ anyị n\'efu na</string>
     <string formatted="false" name="wtf_error">Njehie a na-atụghị anya mere: Enweghị m ike iweghachi ọrụ ihe atụ ahụ.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Njehie mere mgbe a na-edetuo ọrụ</string>
@@ -299,7 +231,6 @@
     <string formatted="false" name="am_copy">Detuo</string>
     <string formatted="false" name="am_delete">Hichapụ</string>
     <string formatted="false" name="am_rename">Gbanwee aha</string>
-    <string formatted="false" name="am_convert">Tụgharịa</string>
     <string formatted="false" name="am_merge">Jikọta</string>
     <string formatted="false" name="dialog_confirm_delete">Ị nweghị ike imeghachi nke a!</string>
     <string formatted="false" name="list_headline_sprites">Agwa</string>
@@ -568,11 +499,6 @@
     <string formatted="false" name="note_picker_title">Nhọrọ ndetu egwu</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">Nye ngwa akara</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Ọ bụrụ na ngwa a na-atọ gị ụtọ, biko nye anyị akara n\'ụlọ ahịa ngwa.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Ugbu a</string>
-    <string formatted="false" name="rating_dialog_rate_later">Emechaa</string>
-    <string formatted="false" name="rating_dialog_rate_never">Mba ọ dịghị mgbe</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Usoro Ojiji na Ọrụ</string>
@@ -594,12 +520,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Enweghị netwọk</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Bulite ọrụ</string>
-    <string formatted="false" name="upload_description">Nkọwa:</string>
-    <string formatted="false" name="upload_notes_and_credits">Ndetu na ekele:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Kedu ka i si mepụta ọrụ a? Ị jiri echiche, skrịpt ma ọ bụ ihe osise nke ndị ọzọ? Kelee ha ebe a.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Biko họrọ ngalaba ruo atọ</string>
-    <string formatted="false" name="upload_tags_maximum_error">Ọ gaghị ekwe omume ịhọrọ ihe karịrị tag 3.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Bupụ ọrụ</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -638,29 +558,8 @@
     <string formatted="false" name="play_scene_dialog_current">Nkebi dị ugbu a (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Aha njirimara</string>
-    <string formatted="false" name="password">Okwuntughe</string>
-    <string formatted="false" name="reset_password">Tọgharịa okwuntughe</string>
-    <string formatted="false" name="register_terms">Site n\'ịdebanye aha, ị kwenyere na</string>
-    <string formatted="false" name="register_code_terms_of_use_text">Usoro Ojiji na Ọrụ</string>
-    <string formatted="false" name="login">Banye</string>
-    <string formatted="false" name="register">Debanye aha</string>
-    <string formatted="false" name="sign_in_or">ma ọ bụ</string>
-    <string formatted="false" name="show_password">Gosi okwuntughe</string>
-    <string formatted="false" name="sign_in_error">Ihe adịghị mma mere mgbe a na-abanye.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Aha njirimara ma ọ bụ okwuntughe ezighi ezi.</string>
-    <string formatted="false" name="sign_in_account_suspended">Akwụsịtụla akaụntụ gị, ya mere ị nweghị ike ịbanye ugbu a.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Njehie mbanye Google. Ọnọdụ: %s</string>
-    <string formatted="false" name="error_register_empty_username">Aha njirimara tọgbọrọ chakoo</string>
-    <string formatted="false" name="error_register_invalid_username">Aha njirimara kwesịrị inwe naanị mkpụrụedemede (a–z), nọmba (0–9), mkpịsị (-), ahịrị ala (_), na ntụpọ (.).</string>
-    <string formatted="false" name="error_register_empty_password">Ebe okwuntughe tọgbọrọ chakoo</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Okwuntughe kwesịrị inwe opekata mpe mkpụrụedemede 6</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">Ọrụ ahụ adịlarị.</string>
-    <string formatted="false" name="overwrite_text">Ọrụ nwere aha a adịlarị.</string>
-    <string formatted="false" name="overwrite_replace">Dochie ọrụ ahụ</string>
-    <string formatted="false" name="overwrite_rename">Họrọ aha ọhụrụ</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Egwu enweghị aha</string>
@@ -1168,35 +1067,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Echekwala onyonyo nlele</string>
-    <string formatted="false" name="notification_download_project_cancel">Kagbuo nbudata ọrụ</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Akagbuola ibudata/ịtụgharịgharị ọrụ</string>
-    <string formatted="false" name="notification_upload_title_pending">"Na-ebulite"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Lee"</string>
-    <string formatted="false" name="notification_upload_pending">Mbulite na-aga n\'ihu</string>
-    <string formatted="false" name="notification_upload_finished">Mbulite gara nke ọma</string>
-    <string formatted="false" name="notification_upload_rejected">A jụrụ ọrụ e bulitere</string>
-    <string formatted="false" name="notification_upload_retry">Nwaa ọzọ</string>
-    <string formatted="false" name="notification_open_play_store">Meghee ụlọ ahịa ngwa</string>
-    <string formatted="false" name="notification_download_title_pending">"Na-ebudata"</string>
-    <string formatted="false" name="notification_download_pending">Nbudata na-aga n\'ihu</string>
     <string formatted="false" name="notification_download_finished">Nbudata gara nke ọma</string>
-    <string formatted="false" name="notification_title_open">"Meghee"</string>
-    <string formatted="false" name="size_of_project">Nha:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Ngwa a chọrọ ikike ndị a rịọrọ ka o wee rụọ ọrụ nke ọma. Dịka ọmụmaatụ, blọk Kamera chọrọ ohere iji kamera ngwaọrụ ahụ, ihe fọmụla \"ọnọdụ ebe\" chọrọ ohere iji sensọ ọnọdụ ebe nke ngwaọrụ ahụ, ma iji bubata ọrụ site na ebe nchekwa ngwaọrụ na ibupụ ha n\'ime ya, ngwa a chọrọ ohere ịgụ na ide n\'ime ya. Ị nwere ike ịgbanwe ikike mgbe ọ bụla site na ntọala ngwaọrụ gị.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Ihe adịghị mma mere mgbe a na-ebulite ọrụ ahụ.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Mbulite karịrị akarị. Biko chere nkeji ole na ole ma nwaa ọzọ.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Biko kwado adreesị email gị tupu ị kerịta ọrụ. Anyị zitere gị njikọ nkwado.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">Akwụsịtụla akaụntụ gị, ya mere ị nweghị ike ịkerịta ọrụ ugbu a.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Ndị mụrụ gị ka ga-akwado akaụntụ gị tupu ị nwee ike ịkerịta ọrụ.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Biko mezue ndebanye aha gị tupu ị kerịta ọrụ.</string>
-    <string formatted="false" name="error_project_upload_login_required">Oge nnọkọ gị agwụla. Biko banye ọzọ ma nwaa ibulite ọzọ.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">Nha ọrụ ahụ bụ %1$s, nke karịrị oke mbulite nke %2$s MB. Biko belata nha ọrụ ahụ tupu ị kerịta ya.</string>
-    <string formatted="false" name="error_project_download">Ihe adịghị mma mere mgbe a na-ebudata ọrụ ahụ.</string>
-    <string formatted="false" name="error_project_already_in_queue">"Ọrụ %s nọlarị n\'ahịrị."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Enweghị ike ịmalite nbudata gị, ọ dị ka e nwere nsogbu na sava anyị."</string>
     <string formatted="false" name="error_new_project">Ihe adịghị mma mere mgbe a na-emepụta ọrụ ọhụrụ.</string>
     <string formatted="false" name="error_rename_scene">Ihe adịghị mma mere mgbe a na-agbanwe aha nkebi ahụ.</string>
     <string formatted="false" name="error_load_project">Ihe adịghị mma mere mgbe a na-ebu ọrụ ahụ.</string>
@@ -1204,7 +1080,6 @@
     <string formatted="false" name="error_internet_connection">Njehie a na-amaghị mere. Lelee njikọ ịntanetị gị.</string>
     <string formatted="false" name="error_project_compatibility">Ọrụ a adabaghị na ụdị ngwa a.</string>
     <string formatted="false" name="error_outdated_version">Ụdị ngwa a adịla ochie. Melite ugbu a?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">Ị nweghị ike ibulite ọrụ nwere aha \"%s\". Biko gbanwee aha ọrụ ahụ.</string>
     <string formatted="false" name="error_upload_default_project">Ị nweghị ike ibulite ọrụ ihe atụ a na-agbanweghị. Biko gbanwee ihe ma nwaa ọzọ.</string>
     <string formatted="false" name="error_adding_brick">Ihe adịghị mma mere mgbe a na-agbakwunye blọk a.</string>
     <string formatted="false" name="error_copying_brick">Ihe adịghị mma mere mgbe a na-edetuo blọk a.</string>
@@ -1217,7 +1092,6 @@
     <string formatted="false" name="error_gps_not_available">Data ọnọdụ ebe adịghị.</string>
     <string formatted="false" name="error_set_description">Ihe adịghị mma mere mgbe a na-echekwa nkọwa ọhụrụ.</string>
     <string formatted="false" name="error_set_notes_and_credits">Ihe adịghị mma mere mgbe a na-echekwa ndetu na ekele ọhụrụ.</string>
-    <string formatted="false" name="error_no_whatsapp">Etinyeghị WhatsApp</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Enweghị ike ịgbakwunye skrịpt a na ọrụ Chromecast.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1935,16 +1809,8 @@
     <string formatted="false" name="deletion_alert_title">Hichapụ?</string>
     <string formatted="false" name="deletion_alert_text">Ihichapụ varịabụl ma ọ bụ ndepụta a ka na-eji nwere ike ibute njehie. Ị nweghị ike imeghachi nke a!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">A na-ebulite ọrụ gị na weebụsaịtị nkekọrịta nke ngwa a, ebe ndị ọzọ nwere ike iji ya ma budata ya. Ị nwekwara ike ibudata ọrụ gị dị ka ngwa nọọrọ onwe ya.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">A na-edozi ya na sava…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Mbulite agaghị nke ọma. Njirimara mbulite adịghị ugbu a. Biko nwaa ọzọ ma emechaa.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Gosi ọrụ</string>
-    <string name="upload_progress_percent">%1$d%%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Ọrụ ị na-anwa ibulite adịlarị n\'ikpo okwu obodo n\'otu ụdị ahụ kpọmkwem. Biko gbanwee ọrụ gị, ọkachasị site n\'ime ka ọ ka mma, tupu i bulite ọrụ ahụ ị gbanwere.</string>
-    <string formatted="false" name="unchanged_upload_info">Biko tụlee itinye okwu ọma ole na ole nye onye dere ya na mbụ na ngalaba Ekele na weebụsaịtị obodo ma ọ bụ na nhọrọ ọrụ. Biko mara na onye ọrụ ahụ ga-enweta ọkwa mgbe mbulite gị gara nke ọma.</string>
-    <string formatted="false" name="unchanged_upload_url">Iji mụtakwuo banyere remix, biko gaa na %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Aghọtala m</string>
@@ -1970,7 +1836,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">Enweghị njikọ ịntanetị. Hụ na Wi-Fi ma ọ bụ data ekwentị gbanyere.</string>
     <string formatted="false" name="edit">Dezie</string>
     <string formatted="false" name="data_value">Ụkpụrụ</string>
     <string formatted="false" name="category_recently_used">Ndị e jiri n\'oge na-adịbeghị anya</string>

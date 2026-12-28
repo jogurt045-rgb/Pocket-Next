@@ -48,6 +48,7 @@ import org.catrobat.catroid.stage.StageActivity;
 import org.catrobat.catroid.stage.StageLifeCycleController;
 import org.catrobat.catroid.stage.StageListener;
 import org.catrobat.catroid.ui.ExportEmbroideryFileLauncher;
+import org.catrobat.catroid.ui.animation.Motion;
 import org.catrobat.catroid.utils.FileMetaDataExtractor;
 import org.catrobat.catroid.utils.ToastUtil;
 
@@ -98,6 +99,8 @@ public class StageDialog extends Dialog implements View.OnClickListener {
 	@Override
 	public void show() {
 		super.show();
+		Motion.staggerIn(findViewById(R.id.stage_layout_linear));
+		Motion.popIn(findViewById(R.id.stage_dialog_button_maximize));
 		if (stageListener.embroideryPatternManager != null && stageListener.embroideryPatternManager.validPatternExists()) {
 			(findViewById(R.id.stage_layout_linear_share)).setVisibility(View.VISIBLE);
 			(findViewById(R.id.stage_dialog_button_share)).setOnClickListener(this);

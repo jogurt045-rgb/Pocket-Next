@@ -64,6 +64,7 @@ import org.catrobat.catroid.io.StorageOperations;
 import org.catrobat.catroid.io.XstreamSerializer;
 import org.catrobat.catroid.io.asynctask.ProjectLoader;
 import org.catrobat.catroid.io.asynctask.ProjectSaver;
+import org.catrobat.catroid.ui.animation.Motion;
 import org.catrobat.catroid.ui.BottomBar;
 import org.catrobat.catroid.ui.ScriptFinder;
 import org.catrobat.catroid.ui.SpriteActivity;
@@ -268,6 +269,7 @@ public class ScriptFragment extends ListFragment implements ActionMode.Callback,
 	public View onCreateView(LayoutInflater inflater, ViewGroup container, Bundle savedInstanceState) {
 		View view = View.inflate(getActivity(), R.layout.fragment_script, null);
 		listView = view.findViewById(android.R.id.list);
+		Motion.animateList(listView);
 		int bottomListPadding;
 		if (BuildConfig.FEATURE_AI_ASSIST_ENABLED) {
 			bottomListPadding = (int) (ScreenValues.currentScreenResolution.getHeight() / 2.5);

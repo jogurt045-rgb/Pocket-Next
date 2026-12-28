@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Toliau</string>
     <string formatted="false" name="ok">Gerai</string>
     <string formatted="false" name="done">Atlikta</string>
-    <string formatted="false" name="close">Uždaryti</string>
     <string formatted="false" name="assistant">Asistentas</string>
     <string formatted="false" name="yes">Taip</string>
     <string formatted="false" name="no">Ne</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Atžymėti viską</string>
     <string formatted="false" name="skip">praleisti</string>
     <string formatted="false" name="warning">Įspėjimas</string>
-    <string formatted="false" name="loading">Įkeliama…</string>
     <string formatted="false" name="search_hint">Ieškoti</string>
     <string formatted="false" name="backpack_add">Įdėti į kuprinę</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">Projektas, kurį atsisiuntei, fone klausosi tavo balso ir siunčia duomenis į internetą. Tai gali būti nekenksminga ir reikalinga, kad projektas veiktų taip, kaip numatyta. Vis dėlto pasirūpink, kad tai, ką sakai, kol projektas veikia, būtų saugu. Jei abejoji, ištrink atsisiųstą projektą. Jei neabejoji, kad projektas kenksmingas, gali apie jį pranešti jo puslapyje Catrobat bendruomenės platformoje.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Įkelti nekeičiant</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Įkelti pakeitus raktus</string>
-    <string formatted="false" name="api_replacement_dialog_warning">Projekte yra blokų, kurie jungiasi prie interneto, ir, atrodo, yra API raktų. Kodėl šių raktų įkėlimas gali būti pavojingas, skaityk čia: %1s.</string>
-    <string formatted="false" name="api_replacement">čia įrašyk API raktą</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">Sėkmingai atsijungta</string>
     <string formatted="false" name="degrees">laipsnių</string>
     <string formatted="false" name="background">Fonas</string>
     <string formatted="false" name="landscape">gulsčias</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Naujas projektas</string>
     <string formatted="false" name="main_menu_programs">Projektai</string>
     <string formatted="false" name="main_menu_help">Pagalba</string>
-    <string formatted="false" name="explore_share">Tyrinėk mūsų bendruomenę</string>
-    <string formatted="false" name="main_menu_upload">Įkelti projektą</string>
     <string formatted="false" name="main_menu_play">Paleisti projektą</string>
     <string formatted="false" name="main_menu_rate_app">Įvertink mus!</string>
     <string formatted="false" name="main_menu_terms_of_use">Naudojimo sąlygos</string>
     <string formatted="false" name="main_menu_privacy_policy">Privatumo politika</string>
     <string formatted="false" name="main_menu_about">Apie šią programėlę</string>
-    <string formatted="false" name="main_menu_login">Prisijungti</string>
-    <string formatted="false" name="main_menu_logout">Atsijungti</string>
-    <string formatted="false" name="main_menu_scratch_converter">Scratch konverteris</string>
     <string formatted="false" name="main_menu_play_store_not_installed">Programėlių parduotuvė nerasta</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">Sukurta su</string>
-    <string formatted="false" name="marketing_app_details">Išsamiau apie šią programėlę</string>
-    <string formatted="false" name="marketing_more_on_google_play">Daugiau programėlių parduotuvėje</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Oi! Nepavyko atidaryti Huawei AppGallery. Pabandyk vėliau.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">NFC žymos</string>
     <!-- Settings activity -->
@@ -211,66 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Testavimo plėtinys</string>
     <string formatted="false" name="preference_description_test_bricks">Leidžia kurti testus</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Oi! Panašu, kad projektas dingo arba nebeturi prie jo prieigos.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Oi! Panašu, kad trūksta kai kurių projekto dalių. Pabandyk vėliau.</string>
-    <string formatted="false" name="error_request_timeout">Oi! Mūsų serveris laiku neatsakė. Pabandyk vėliau.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Oi! Nepavyko konvertuoti projekto. Pabandyk vėliau.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Oi! Nepavyko konvertuoti %1$s. Pabandyk vėliau.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">Tavo programėlės versija pasenusi. Mūsų Scratch konverteris veikia tik su naujausia versija. Atnaujink programėlę.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Nepavyko atidaryti šio Scratch projekto. Panašu, kad atšaukei Scratch projekto konvertavimą ar atsisiuntimą arba tuo metu pervadinai ar ištrynei projektą.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Projekto dar negali atidaryti. Palauk, kol jis bus atsisiųstas.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Projekto dar negali atidaryti. Pirmiausia jį atsisiųsk, tada atidaryk.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">Nepavyko konvertuoti %1$s. Panašu, kad tai senas Scratch projektas, sukurtas anksčiau nei %2$s. Pabandyk kitą.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">Vienu metu gali konvertuoti ne daugiau kaip %d projektą. Palauk, kol baigsis vykstantys konvertavimai.</item>
-        <item quantity="few">Vienu metu gali konvertuoti ne daugiau kaip %d projektus. Palauk, kol baigsis vykstantys konvertavimai.</item>
-        <item quantity="many">Vienu metu gali konvertuoti ne daugiau kaip %d projekto. Palauk, kol baigsis vykstantys konvertavimai.</item>
-        <item quantity="other">Vienu metu gali konvertuoti ne daugiau kaip %d projektų. Palauk, kol baigsis vykstantys konvertavimai.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">Projekto negali atidaryti, nes jis nebuvo tinkamai konvertuotas. Pabandyk konvertuoti jį dar kartą.</string>
-    <string formatted="false" name="search_failed">Nieko nerasta, pabandyk vėliau.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">Nutrūko ryšys su serveriu.</string>
-    <string formatted="false" name="connection_failed">Šiuo metu nepavyksta prisijungti prie serverio. Pabandyk vėliau.</string>
-    <string formatted="false" name="authentication_failed">Panašu, kad kilo problema jungiantis prie paslaugos. Susisiek su Catrobat komanda.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">Į eilę įtrauktas %d Scratch projektas…</item>
-        <item quantity="few">Į eilę įtraukti %d Scratch projektai…</item>
-        <item quantity="many">Į eilę įtraukta %d Scratch projekto…</item>
-        <item quantity="other">Į eilę įtraukta %d Scratch projektų…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Pradėtas Scratch projekto konvertavimas…</string>
-    <string formatted="false" name="convert">Konvertuoti</string>
-    <string formatted="false" name="converting">Konvertuojama…</string>
-    <string formatted="false" name="status_scheduled">Suplanuota</string>
-    <string formatted="false" name="status_waiting_for_worker">Ieškoma laisvo vykdytojo… Palauk…</string>
-    <string formatted="false" name="status_started">Pradėta…</string>
-    <string formatted="false" name="status_conversion_finished">Konvertavimas baigtas</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">Vykdoma: %d užduotis</item>
-        <item quantity="few">Vykdoma: %d užduotys</item>
-        <item quantity="many">Vykdoma: %d užduoties</item>
-        <item quantity="other">Vykdoma: %d užduočių</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">Atlikta: %d užduotis</item>
-        <item quantity="few">Atlikta: %d užduotys</item>
-        <item quantity="many">Atlikta: %d užduoties</item>
-        <item quantity="other">Atlikta: %d užduočių</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Konvertuoti nepavyko!</string>
-    <string formatted="false" name="status_downloading">Atsisiunčiama…</string>
-    <string formatted="false" name="status_download_finished">Atsisiuntimas baigtas.</string>
-    <string formatted="false" name="status_download_canceled">Atsisiuntimas atšauktas!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">Vykdoma</string>
-    <string formatted="false" name="scratch_programs_finished_title">Konvertuoti projektai</string>
-    <string formatted="false" name="by_x">autorius: %1$s</string>
-    <string formatted="false" name="warning_program_visibility">ĮSPĖJIMAS:\nPanašu, kad tai privatus projektas. Gali pabandyti jį konvertuoti, bet gali nepavykti.</string>
-    <string formatted="false" name="instructions">Instrukcijos</string>
-    <string formatted="false" name="notes_and_credits">Pastabos ir padėkos</string>
-    <string formatted="false" name="shared_at_x">Bendrinta: %1$s</string>
-    <string formatted="false" name="modified_at_x">Pakeista: %1$s</string>
-    <string formatted="false" name="remixes">Remiksai</string>
     <!--  -->
     <string formatted="false" name="author">Autorius:</string>
     <string formatted="false" name="screen_size">Scenos dydis:</string>
@@ -303,7 +224,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">Norint naudotis mūsų programėle, būtina sutikti su mūsų naudojimo sąlygomis. Jei nenori to daryti, gali naudotis mūsų nemokamomis interneto paslaugomis adresu</string>
     <string formatted="false" name="wtf_error">Įvyko netikėta klaida: nepavyko atkurti pavyzdinio projekto.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Kopijuojant projektą įvyko klaida</string>
@@ -320,7 +240,6 @@
     <string formatted="false" name="am_copy">Kopijuoti</string>
     <string formatted="false" name="am_delete">Ištrinti</string>
     <string formatted="false" name="am_rename">Pervadinti</string>
-    <string formatted="false" name="am_convert">Konvertuoti</string>
     <string formatted="false" name="am_merge">Sujungti</string>
     <string formatted="false" name="dialog_confirm_delete">To nebus galima anuliuoti!</string>
     <string formatted="false" name="list_headline_sprites">Veikėjai ir objektai</string>
@@ -682,11 +601,6 @@
     <string formatted="false" name="note_picker_title">Natos pasirinkimas</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">Įvertinti programėlę</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Jei ši programėlė tau patinka, įvertink mus programėlių parduotuvėje.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Dabar</string>
-    <string formatted="false" name="rating_dialog_rate_later">Vėliau</string>
-    <string formatted="false" name="rating_dialog_rate_never">Niekada</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Naudojimo sąlygos</string>
@@ -708,12 +622,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Nėra tinklo</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Įkelti projektą</string>
-    <string formatted="false" name="upload_description">Aprašymas:</string>
-    <string formatted="false" name="upload_notes_and_credits">Pastabos ir padėkos:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Kaip sukūrei šį projektą? Ar naudojai kitų žmonių idėjas, scenarijus ar piešinius? Padėkok jiems čia.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Pasirink iki trijų kategorijų</string>
-    <string formatted="false" name="upload_tags_maximum_error">Pasirinkti daugiau nei 3 žymių negalima.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Eksportuoti projektą</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -752,29 +660,8 @@
     <string formatted="false" name="play_scene_dialog_current">Dabartinis epizodas (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Vartotojo vardas</string>
-    <string formatted="false" name="password">Slaptažodis</string>
-    <string formatted="false" name="reset_password">Atkurti slaptažodį</string>
-    <string formatted="false" name="register_terms">Registruodamasis sutinki su mūsų</string>
-    <string formatted="false" name="register_code_terms_of_use_text">Naudojimo sąlygomis</string>
-    <string formatted="false" name="login">Prisijungti</string>
-    <string formatted="false" name="register">Registruotis</string>
-    <string formatted="false" name="sign_in_or">arba</string>
-    <string formatted="false" name="show_password">Rodyti slaptažodį</string>
-    <string formatted="false" name="sign_in_error">Prisijungiant kažkas nepavyko.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Neteisingas vartotojo vardas arba slaptažodis.</string>
-    <string formatted="false" name="sign_in_account_suspended">Tavo paskyra sustabdyta, todėl šiuo metu negali prisijungti.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Google prisijungimo klaida. Būsena: %s</string>
-    <string formatted="false" name="error_register_empty_username">Tuščias vartotojo vardas</string>
-    <string formatted="false" name="error_register_invalid_username">Vartotojo varde gali būti tik raidės (a–z), skaičiai (0–9), brūkšneliai (-), pabraukimo brūkšniai (_) ir taškai (.).</string>
-    <string formatted="false" name="error_register_empty_password">Slaptažodžio laukas tuščias</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Slaptažodį turi sudaryti bent 6 simboliai</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">Projektas jau yra.</string>
-    <string formatted="false" name="overwrite_text">Projektas tokiu pavadinimu jau yra.</string>
-    <string formatted="false" name="overwrite_replace">Perrašyti projektą</string>
-    <string formatted="false" name="overwrite_rename">Pasirinkti naują pavadinimą</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Daina be pavadinimo</string>
@@ -1303,35 +1190,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Peržiūros vaizdas išsaugotas</string>
-    <string formatted="false" name="notification_download_project_cancel">Atšaukti projekto atsisiuntimą</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Projekto atsisiuntimas / pakartotinis konvertavimas atšauktas</string>
-    <string formatted="false" name="notification_upload_title_pending">"Įkeliama"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Peržiūrėk"</string>
-    <string formatted="false" name="notification_upload_pending">Įkeliama</string>
-    <string formatted="false" name="notification_upload_finished">Sėkmingai įkelta</string>
-    <string formatted="false" name="notification_upload_rejected">Įkeltas projektas atmestas</string>
-    <string formatted="false" name="notification_upload_retry">Bandyti dar kartą</string>
-    <string formatted="false" name="notification_open_play_store">Atidaryti programėlių parduotuvę</string>
-    <string formatted="false" name="notification_download_title_pending">"Atsisiunčiama"</string>
-    <string formatted="false" name="notification_download_pending">Atsisiunčiama</string>
     <string formatted="false" name="notification_download_finished">Sėkmingai atsisiųsta</string>
-    <string formatted="false" name="notification_title_open">"Atidaryti"</string>
-    <string formatted="false" name="size_of_project">Dydis:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Kad programėlė veiktų tinkamai, jai reikia prašomų leidimų. Pavyzdžiui, kameros blokui reikia prieigos prie įrenginio kameros, formulės elementui „vieta“ reikia prieigos prie įrenginio geografinės vietos jutiklio, o norint importuoti ir eksportuoti projektus iš vietinės atminties ir į ją, programėlei reikia teisės ją skaityti ir į ją rašyti. Leidimus visada gali pakeisti įrenginio nustatymuose.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Įkeliant projektą kažkas nepavyko.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Per daug įkėlimų. Palauk kelias minutes ir bandyk dar kartą.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Prieš bendrinant projektą, patvirtink savo el. pašto adresą. Išsiuntėme tau patvirtinimo nuorodą.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">Tavo paskyra sustabdyta, todėl šiuo metu negali bendrinti projektų.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Kad galėtum bendrinti projektus, tavo tėvai dar turi patvirtinti tavo paskyrą.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Prieš bendrinant projektą, užbaik registraciją.</string>
-    <string formatted="false" name="error_project_upload_login_required">Tavo sesija baigėsi. Prisijunk iš naujo ir pabandyk įkelti dar kartą.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">Projekto dydis (%1$s) viršija %2$s MB įkėlimo ribą. Prieš bendrinant sumažink projekto dydį.</string>
-    <string formatted="false" name="error_project_download">Atsisiunčiant projektą kažkas nepavyko.</string>
-    <string formatted="false" name="error_project_already_in_queue">"Projektas %s jau yra eilėje."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Nepavyko pradėti atsisiuntimo, panašu, kad kilo problema mūsų serveryje."</string>
     <string formatted="false" name="error_new_project">Kuriant naują projektą kažkas nepavyko.</string>
     <string formatted="false" name="error_rename_scene">Pervadinant epizodą kažkas nepavyko.</string>
     <string formatted="false" name="error_load_project">Įkeliant projektą kažkas nepavyko.</string>
@@ -1339,7 +1203,6 @@
     <string formatted="false" name="error_internet_connection">Įvyko nežinoma klaida. Patikrink interneto ryšį.</string>
     <string formatted="false" name="error_project_compatibility">Projektas nesuderinamas su šia programėlės versija.</string>
     <string formatted="false" name="error_outdated_version">Ši programėlės versija pasenusi. Atnaujinti dabar?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">Negali įkelti projekto pavadinimu „%s“. Pervadink projektą.</string>
     <string formatted="false" name="error_upload_default_project">Negali įkelti nepakeisto pavyzdinio projekto. Ką nors pakeisk ir bandyk dar kartą.</string>
     <string formatted="false" name="error_adding_brick">Pridedant šį bloką kažkas nepavyko.</string>
     <string formatted="false" name="error_copying_brick">Kopijuojant šį bloką kažkas nepavyko.</string>
@@ -1352,7 +1215,6 @@
     <string formatted="false" name="error_gps_not_available">Geografinės vietos duomenys nepasiekiami.</string>
     <string formatted="false" name="error_set_description">Išsaugant naują aprašymą kažkas nepavyko.</string>
     <string formatted="false" name="error_set_notes_and_credits">Išsaugant naujas pastabas ir padėkas kažkas nepavyko.</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp neįdiegta</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Šio scenarijaus negalima pridėti prie Chromecast projekto.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -2070,16 +1932,8 @@
     <string formatted="false" name="deletion_alert_title">Ištrinti?</string>
     <string formatted="false" name="deletion_alert_text">Ištrynus kintamąjį ar sąrašą, kuris dar naudojamas, gali atsirasti klaidų. Šio veiksmo anuliuoti negalėsi!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">Tavo projektas įkeliamas į programėlės bendrinimo svetainę, kur kiti galės jį naudoti ir atsisiųsti. Savo projektą taip pat gali atsisiųsti kaip atskirą programėlę.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">Apdorojama serveryje…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Įkelti nepavyko. Įkėlimo funkcija šiuo metu nepasiekiama. Pabandyk vėliau.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Rodyti projektą</string>
-    <string name="upload_progress_percent">%1$d %%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Projektas, kurį bandai įkelti, bendruomenės platformoje jau yra lygiai toks pat. Prieš įkeldamas savo remiksą, pakeisk projektą, geriausia – jį patobulink.</string>
-    <string formatted="false" name="unchanged_upload_info">Apsvarstyk galimybę bendruomenės svetainės skiltyje „Padėkos“ arba projekto parinktyse parašyti kelis gerus žodžius originalo autoriui. Atmink, kad sėkmingai įkėlus projektą, tas vartotojas gaus pranešimą.</string>
-    <string formatted="false" name="unchanged_upload_url">Daugiau apie remiksus sužinosi apsilankęs %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Supratau</string>
@@ -2105,7 +1959,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">Nėra interneto ryšio. Įsitikink, kad įjungtas Wi-Fi arba mobilieji duomenys.</string>
     <string formatted="false" name="edit">Redaguoti</string>
     <string formatted="false" name="data_value">Reikšmė</string>
     <string formatted="false" name="category_recently_used">Neseniai naudoti</string>

@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Susunod</string>
     <string formatted="false" name="ok">OK</string>
     <string formatted="false" name="done">Tapos na</string>
-    <string formatted="false" name="close">Isara</string>
     <string formatted="false" name="assistant">Assistant</string>
     <string formatted="false" name="yes">Oo</string>
     <string formatted="false" name="no">Hindi</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Alisin ang pagpili sa lahat</string>
     <string formatted="false" name="skip">laktawan</string>
     <string formatted="false" name="warning">Babala</string>
-    <string formatted="false" name="loading">Naglo-load…</string>
     <string formatted="false" name="search_hint">Maghanap</string>
     <string formatted="false" name="backpack_add">Idagdag sa backpack</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">Ang proyektong na-download mo ay nakikinig sa boses mo sa background at nagpapadala rin ng data sa internet. Maaaring hindi ito nakakapinsala at kailangan ito para gumana ang proyekto ayon sa layunin nito. Gayunman, siguraduhin mong ligtas ang mga sinasabi mo habang tumatakbo ang proyekto. Kung may pag-aalinlangan ka, i-delete ang na-download na proyekto. Maaari mo ring i-report ang proyekto sa page nito sa Catrobat community platform kung sigurado kang nakakapinsala ito.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">I-upload nang walang pagbabago</string>
-    <string formatted="false" name="api_replacement_dialog_accept">I-upload nang may pinalitang mga key</string>
-    <string formatted="false" name="api_replacement_dialog_warning">May mga block ang proyekto na kumokonekta sa web, at mukhang may mga API key din ito. Tingnan ang %1s kung bakit maaaring mapanganib ang pag-upload ng mga key na ito.</string>
-    <string formatted="false" name="api_replacement">ilagay dito ang API key</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">Matagumpay na naka-log out</string>
     <string formatted="false" name="degrees">digri</string>
     <string formatted="false" name="background">Background</string>
     <string formatted="false" name="landscape">pahiga</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Bagong proyekto</string>
     <string formatted="false" name="main_menu_programs">Mga proyekto</string>
     <string formatted="false" name="main_menu_help">Tulong</string>
-    <string formatted="false" name="explore_share">Tuklasin ang aming komunidad</string>
-    <string formatted="false" name="main_menu_upload">I-upload ang proyekto</string>
     <string formatted="false" name="main_menu_play">I-play ang proyekto</string>
     <string formatted="false" name="main_menu_rate_app">I-rate kami!</string>
     <string formatted="false" name="main_menu_terms_of_use">Mga Tuntunin ng Paggamit at Serbisyo</string>
     <string formatted="false" name="main_menu_privacy_policy">Patakaran sa Privacy</string>
     <string formatted="false" name="main_menu_about">Tungkol sa app na ito</string>
-    <string formatted="false" name="main_menu_login">Mag-log in</string>
-    <string formatted="false" name="main_menu_logout">Mag-log out</string>
-    <string formatted="false" name="main_menu_scratch_converter">Scratch converter</string>
     <string formatted="false" name="main_menu_play_store_not_installed">Hindi makita ang app store</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">Ginawa gamit ang</string>
-    <string formatted="false" name="marketing_app_details">Mga detalye tungkol sa app na ito</string>
-    <string formatted="false" name="marketing_more_on_google_play">Iba pang app sa App store</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Naku! Hindi mabuksan ang Huawei AppGallery. Pakisubukan ulit mamaya.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">Mga NFC tag</string>
     <!-- Settings activity -->
@@ -211,58 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Extension para sa pagsubok</string>
     <string formatted="false" name="preference_description_test_bricks">Payagang gumawa ng mga pagsubok</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Naku! Mukhang nawala ang proyekto o maaaring wala ka nang access dito.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Naku! Mukhang may ilang bahagi ng proyekto na nawawala. Pakisubukan ulit mamaya.</string>
-    <string formatted="false" name="error_request_timeout">Naku! Hindi sumagot sa oras ang aming server. Pakisubukan ulit mamaya.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Naku! Hindi na-convert ang proyekto. Pakisubukan ulit mamaya.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Naku! Hindi na-convert ang %1$s. Pakisubukan ulit mamaya.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">Luma na ang bersyon mo ng app na ito. Gumagana lang ang aming Scratch converter sa pinakabagong bersyon. Pakii-update ang app.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Hindi ko mabuksan ang proyektong Scratch na ito. Mukhang kinansela mo ang pag-convert/pag-download ng proyektong Scratch, o pinalitan mo ang pangalan o na-delete mo ang proyekto habang hinihintay ito.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Hindi mo pa mabubuksan ang proyekto. Pakihintay hanggang ma-download ito.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Hindi mo pa mabubuksan ang proyekto. I-download mo muna ito at saka buksan.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">Hindi ko ma-convert ang %1$s. Mukhang lumang proyektong Scratch ito mula bago ang %2$s. Sumubok ng iba.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">Hindi ka puwedeng mag-convert ng higit sa %d proyekto nang sabay-sabay. Pakihintay munang matapos ang mga kasalukuyang pag-convert.</item>
-        <item quantity="other">Hindi ka puwedeng mag-convert ng higit sa %d proyekto nang sabay-sabay. Pakihintay munang matapos ang mga kasalukuyang pag-convert.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">Hindi mo mabubuksan ang proyekto dahil hindi ito na-convert nang tama. Subukan mo itong i-convert ulit.</string>
-    <string formatted="false" name="search_failed">Walang nahanap. Pakisubukan ulit mamaya.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">Nawala ang koneksyon sa server.</string>
-    <string formatted="false" name="connection_failed">Hindi ka namin maikonekta sa server ngayon. Pakisubukan ulit mamaya.</string>
-    <string formatted="false" name="authentication_failed">Mukhang may problema sa koneksyon mo sa serbisyo. Makipag-ugnayan sa Catrobat team.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">Naidagdag ang %d proyektong Scratch sa pila…</item>
-        <item quantity="other">Naidagdag ang %d proyektong Scratch sa pila…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Sinimulang i-convert ang proyektong Scratch…</string>
-    <string formatted="false" name="convert">I-convert</string>
-    <string formatted="false" name="converting">Kino-convert…</string>
-    <string formatted="false" name="status_scheduled">Naka-iskedyul</string>
-    <string formatted="false" name="status_waiting_for_worker">Naghahanap ng bakanteng worker… Pakihintay…</string>
-    <string formatted="false" name="status_started">Nagsimula na…</string>
-    <string formatted="false" name="status_conversion_finished">Tapos na ang pag-convert</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">Kasalukuyang ginagawa: %d trabaho</item>
-        <item quantity="other">Kasalukuyang ginagawa: %d trabaho</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">Natapos: %d trabaho</item>
-        <item quantity="other">Natapos: %d trabaho</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Hindi nagtagumpay ang pag-convert!</string>
-    <string formatted="false" name="status_downloading">Nagda-download…</string>
-    <string formatted="false" name="status_download_finished">Tapos na ang pag-download.</string>
-    <string formatted="false" name="status_download_canceled">Kinansela ang pag-download!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">Ginagawa pa</string>
-    <string formatted="false" name="scratch_programs_finished_title">Mga na-convert na proyekto</string>
-    <string formatted="false" name="by_x">ni %1$s</string>
-    <string formatted="false" name="warning_program_visibility">BABALA:\nMukhang pribadong proyekto ito. Puwede mong subukang i-convert ito pero baka hindi ito gumana.</string>
-    <string formatted="false" name="instructions">Mga tagubilin</string>
-    <string formatted="false" name="notes_and_credits">Mga Tala at Pagkilala</string>
-    <string formatted="false" name="shared_at_x">Ibinahagi: %1$s</string>
-    <string formatted="false" name="modified_at_x">Binago: %1$s</string>
-    <string formatted="false" name="remixes">Mga remix</string>
     <!--  -->
     <string formatted="false" name="author">May-akda:</string>
     <string formatted="false" name="screen_size">Laki ng entablado:</string>
@@ -289,7 +218,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">Para magamit ang aming app, kailangang tanggapin ang aming Mga Tuntunin ng Paggamit at Serbisyo. Pero kung hindi ka komportableng gawin ito, puwede mong gamitin ang aming libreng web services sa</string>
     <string formatted="false" name="wtf_error">May hindi inaasahang error: Hindi ko maibalik ang sample na proyekto.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Nagkaroon ng error habang kinokopya ang proyekto</string>
@@ -306,7 +234,6 @@
     <string formatted="false" name="am_copy">Kopyahin</string>
     <string formatted="false" name="am_delete">I-delete</string>
     <string formatted="false" name="am_rename">Palitan ang pangalan</string>
-    <string formatted="false" name="am_convert">I-convert</string>
     <string formatted="false" name="am_merge">Pagsamahin</string>
     <string formatted="false" name="dialog_confirm_delete">Hindi mo na ito maa-undo!</string>
     <string formatted="false" name="list_headline_sprites">Mga aktor at bagay</string>
@@ -606,11 +533,6 @@
     <string formatted="false" name="note_picker_title">Pumili ng nota</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">I-rate ang app</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Kung nag-e-enjoy ka sa app na ito, i-rate mo kami sa App store.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Ngayon</string>
-    <string formatted="false" name="rating_dialog_rate_later">Mamaya</string>
-    <string formatted="false" name="rating_dialog_rate_never">Hindi kailanman</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Mga Tuntunin ng Paggamit at Serbisyo</string>
@@ -632,12 +554,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Walang network</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">I-upload ang proyekto</string>
-    <string formatted="false" name="upload_description">Paglalarawan:</string>
-    <string formatted="false" name="upload_notes_and_credits">Mga tala at pagkilala:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Paano mo ginawa ang proyektong ito? Gumamit ka ba ng mga ideya, script o artwork ng ibang tao? Pasalamatan mo sila rito.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Pumili ng hanggang tatlong kategorya</string>
-    <string formatted="false" name="upload_tags_maximum_error">Hindi puwedeng pumili ng higit sa 3 tag.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">I-export ang proyekto</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -676,29 +592,8 @@
     <string formatted="false" name="play_scene_dialog_current">Kasalukuyang eksena (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Username</string>
-    <string formatted="false" name="password">Password</string>
-    <string formatted="false" name="reset_password">I-reset ang password</string>
-    <string formatted="false" name="register_terms">Sa pagpaparehistro, sumasang-ayon ka sa aming</string>
-    <string formatted="false" name="register_code_terms_of_use_text">Mga Tuntunin ng Paggamit at Serbisyo</string>
-    <string formatted="false" name="login">Mag-log in</string>
-    <string formatted="false" name="register">Magparehistro</string>
-    <string formatted="false" name="sign_in_or">o</string>
-    <string formatted="false" name="show_password">Ipakita ang password</string>
-    <string formatted="false" name="sign_in_error">Nagkaproblema habang nagla-log in.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Mali ang username o password.</string>
-    <string formatted="false" name="sign_in_account_suspended">Na-suspend ang account mo, kaya hindi ka muna makakapag-log in.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Error sa Google sign-in. Status: %s</string>
-    <string formatted="false" name="error_register_empty_username">Walang username</string>
-    <string formatted="false" name="error_register_invalid_username">Mga titik (a–z), numero (0–9), gitling (-), underscore (_) at tuldok (.) lang ang dapat nasa username.</string>
-    <string formatted="false" name="error_register_empty_password">Walang laman ang field ng password</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Dapat hindi bababa sa 6 na character ang password</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">May proyekto nang ganito.</string>
-    <string formatted="false" name="overwrite_text">May proyekto nang may ganitong pangalan.</string>
-    <string formatted="false" name="overwrite_replace">I-overwrite ang proyekto</string>
-    <string formatted="false" name="overwrite_rename">Pumili ng bagong pangalan</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Kantang walang pamagat</string>
@@ -1213,35 +1108,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Na-save ang preview na larawan</string>
-    <string formatted="false" name="notification_download_project_cancel">Kanselahin ang pag-download ng proyekto</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Kinansela ang pag-download/pag-convert ulit ng proyekto</string>
-    <string formatted="false" name="notification_upload_title_pending">"Ina-upload"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Tingnan ang"</string>
-    <string formatted="false" name="notification_upload_pending">Kasalukuyang nag-a-upload</string>
-    <string formatted="false" name="notification_upload_finished">Matagumpay na na-upload</string>
-    <string formatted="false" name="notification_upload_rejected">Tinanggihan ang na-upload na proyekto</string>
-    <string formatted="false" name="notification_upload_retry">Subukan ulit</string>
-    <string formatted="false" name="notification_open_play_store">Buksan ang App store</string>
-    <string formatted="false" name="notification_download_title_pending">"Nagda-download"</string>
-    <string formatted="false" name="notification_download_pending">Kasalukuyang nagda-download</string>
     <string formatted="false" name="notification_download_finished">Matagumpay na na-download</string>
-    <string formatted="false" name="notification_title_open">"Buksan"</string>
-    <string formatted="false" name="size_of_project">Laki:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Kailangan ng app na ito ang mga hinihinging pahintulot para gumana nang maayos. Halimbawa, kailangan ng Camera block ng access sa camera ng device, kailangan ng formula element na \"lokasyon\" ng access sa geolocation sensor ng device, at para makapag-import at makapag-export ng mga proyekto mula at papunta sa lokal na memory, kailangan ng app ng access para magbasa at magsulat dito. Puwede mong baguhin ang mga pahintulot anumang oras sa mga setting ng device mo.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Nagkaproblema habang ina-upload ang proyekto.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Masyadong maraming upload. Maghintay ng ilang minuto at subukan ulit.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Pakikumpirma ang iyong e-mail address bago magbahagi ng proyekto. Nagpadala kami sa iyo ng link para sa kumpirmasyon.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">Na-suspend ang account mo, kaya hindi ka muna makakapagbahagi ng mga proyekto.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Kailangan pang kumpirmahin ng mga magulang mo ang account mo bago ka makapagbahagi ng mga proyekto.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Pakitapos ang pagpaparehistro mo bago magbahagi ng proyekto.</string>
-    <string formatted="false" name="error_project_upload_login_required">Nag-expire na ang session mo. Mag-log in ulit at subukang i-upload muli.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">Ang laki ng proyekto na %1$s ay lampas sa %2$s MB na limitasyon sa pag-upload. Paliitin muna ang proyekto bago ito ibahagi.</string>
-    <string formatted="false" name="error_project_download">Nagkaproblema habang dina-download ang proyekto.</string>
-    <string formatted="false" name="error_project_already_in_queue">"Nasa pila na ang proyektong %s."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Hindi masimulan ang pag-download mo, mukhang may problema sa aming server."</string>
     <string formatted="false" name="error_new_project">Nagkaproblema habang gumagawa ng bagong proyekto.</string>
     <string formatted="false" name="error_rename_scene">Nagkaproblema habang pinapalitan ang pangalan ng eksena.</string>
     <string formatted="false" name="error_load_project">Nagkaproblema habang nilo-load ang proyekto.</string>
@@ -1249,7 +1121,6 @@
     <string formatted="false" name="error_internet_connection">May hindi kilalang error. Tingnan ang koneksyon mo sa Internet.</string>
     <string formatted="false" name="error_project_compatibility">Hindi compatible ang proyekto sa bersyong ito ng app.</string>
     <string formatted="false" name="error_outdated_version">Luma na ang bersyong ito ng app. I-update ngayon?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">Hindi ka puwedeng mag-upload ng proyektong may pangalang \"%s\". Palitan ang pangalan ng proyekto.</string>
     <string formatted="false" name="error_upload_default_project">Hindi ka puwedeng mag-upload ng halimbawang proyekto na hindi binago. Baguhin ang isang bagay at subukan ulit.</string>
     <string formatted="false" name="error_adding_brick">Nagkaproblema habang idinadagdag ang block na ito.</string>
     <string formatted="false" name="error_copying_brick">Nagkaproblema habang kinokopya ang block na ito.</string>
@@ -1262,7 +1133,6 @@
     <string formatted="false" name="error_gps_not_available">Hindi available ang data ng lokasyon.</string>
     <string formatted="false" name="error_set_description">Nagkaproblema habang sine-save ang bagong paglalarawan.</string>
     <string formatted="false" name="error_set_notes_and_credits">Nagkaproblema habang sine-save ang bagong mga tala at pagkilala.</string>
-    <string formatted="false" name="error_no_whatsapp">Hindi naka-install ang WhatsApp</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Hindi puwedeng idagdag ang script na ito sa isang Chromecast na proyekto.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1980,16 +1850,8 @@
     <string formatted="false" name="deletion_alert_title">I-delete?</string>
     <string formatted="false" name="deletion_alert_text">Maaaring magdulot ng mga error ang pag-delete ng variable o listahang ginagamit pa. Hindi mo na ito maa-undo!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">Ina-upload ang proyekto mo sa sharing site ng app, kung saan puwede itong gamitin at i-download ng iba. Puwede mo ring i-download ang proyekto mo bilang hiwalay na app.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">Pinoproseso sa server…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Hindi na-upload. Hindi available ngayon ang pag-upload. Pakisubukan ulit mamaya.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Ipakita ang proyekto</string>
-    <string name="upload_progress_percent">%1$d%%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Ang proyektong sinusubukan mong i-upload ay nasa community platform na nang eksaktong ganito. Baguhin muna ang proyekto mo, mas mabuti kung pagagandahin mo ito, bago i-upload ang remix mo.</string>
-    <string formatted="false" name="unchanged_upload_info">Mainam na magdagdag ng ilang magagandang salita para sa orihinal na may-akda sa seksyong Pagkilala sa community site o sa mga opsyon ng proyekto. Tandaan na makakatanggap ng notification ang user pagkatapos ng matagumpay mong pag-upload.</string>
-    <string formatted="false" name="unchanged_upload_url">Para matuto pa tungkol sa mga remix, bisitahin ang %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Sige</string>
@@ -2015,7 +1877,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">Walang koneksyon sa internet. Siguraduhing naka-on ang Wi-Fi o mobile data.</string>
     <string formatted="false" name="edit">I-edit</string>
     <string formatted="false" name="data_value">Halaga</string>
     <string formatted="false" name="category_recently_used">Kamakailang ginamit</string>

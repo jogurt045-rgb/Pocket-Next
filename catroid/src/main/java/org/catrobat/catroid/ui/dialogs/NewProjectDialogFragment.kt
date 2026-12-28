@@ -44,7 +44,7 @@ import org.catrobat.catroid.databinding.DialogNewProjectBinding
 import org.catrobat.catroid.merge.NewProjectNameTextWatcher
 import org.catrobat.catroid.ui.EdgeToEdge
 import org.catrobat.catroid.ui.ProjectActivity
-import org.catrobat.catroid.ui.recyclerview.dialog.ReplaceExistingProjectDialogFragment.projectExistsInDirectory
+import org.catrobat.catroid.utils.FileMetaDataExtractor.projectExistsInDirectory
 import org.catrobat.catroid.ui.recyclerview.util.UniqueNameProvider
 import org.catrobat.catroid.ui.settingsfragments.SettingsFragment.isCastSharedPreferenceEnabled
 import org.catrobat.catroid.utils.ToastUtil
@@ -153,7 +153,10 @@ class NewProjectDialogFragment : DialogFragment() {
                 )
             }
 
-            activity?.startActivity(Intent(activity, ProjectActivity::class.java))
+            activity?.startActivity(
+                Intent(activity, ProjectActivity::class.java)
+                    .putExtra(ProjectActivity.EXTRA_IS_NEW_PROJECT, true)
+            )
         } catch (_: IOException) {
             ToastUtil.showError(activity, R.string.error_new_project)
         }

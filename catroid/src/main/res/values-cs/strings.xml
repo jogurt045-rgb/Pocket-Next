@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Další</string>
     <string formatted="false" name="ok">OK</string>
     <string formatted="false" name="done">Hotovo</string>
-    <string formatted="false" name="close">Zavřít</string>
     <string formatted="false" name="assistant">Asistent</string>
     <string formatted="false" name="yes">Ano</string>
     <string formatted="false" name="no">Ne</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Zrušit výběr</string>
     <string formatted="false" name="skip">Přeskočit</string>
     <string formatted="false" name="warning">Varování</string>
-    <string formatted="false" name="loading">Načítání…</string>
     <string formatted="false" name="search_hint">Hledat</string>
     <string formatted="false" name="backpack_add">Přidat do batohu</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">Stažený projekt na pozadí poslouchá tvůj hlas a zároveň odesílá data na internet. Může to být neškodné a nutné pro jeho zamýšlené chování. Přesto si prosím dej pozor, aby bylo bezpečné to, co říkáš, zatímco projekt běží. V případě pochybností stažený projekt raději smaž. Pokud víš jistě, že je škodlivý, můžeš projekt také nahlásit na jeho stránce v komunitě Catrobat.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Nahrát beze změny</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Nahrát s nahrazenými klíči</string>
-    <string formatted="false" name="api_replacement_dialog_warning">Projekt obsahuje bloky, které přistupují na web, a zdá se, že obsahuje i klíče API. Na %1s zjistíš, proč může být nahrání těchto klíčů nebezpečné.</string>
-    <string formatted="false" name="api_replacement">sem vlož klíč API</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">Odhlášení proběhlo úspěšně</string>
     <string formatted="false" name="degrees">stupňů</string>
     <string formatted="false" name="background">Pozadí</string>
     <string formatted="false" name="landscape">na šířku</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Nový projekt</string>
     <string formatted="false" name="main_menu_programs">Projekty</string>
     <string formatted="false" name="main_menu_help">Nápověda</string>
-    <string formatted="false" name="explore_share">Prozkoumej naši komunitu</string>
-    <string formatted="false" name="main_menu_upload">Nahrát projekt</string>
     <string formatted="false" name="main_menu_play">Spustit projekt</string>
     <string formatted="false" name="main_menu_rate_app">Ohodnoť nás!</string>
     <string formatted="false" name="main_menu_terms_of_use">Podmínky používání a služby</string>
     <string formatted="false" name="main_menu_privacy_policy">Zásady ochrany osobních údajů</string>
     <string formatted="false" name="main_menu_about">O aplikaci</string>
-    <string formatted="false" name="main_menu_login">Přihlásit se</string>
-    <string formatted="false" name="main_menu_logout">Odhlásit se</string>
-    <string formatted="false" name="main_menu_scratch_converter">Převodník Scratch</string>
     <string formatted="false" name="main_menu_play_store_not_installed">Obchod s aplikacemi nebyl nalezen</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">Vytvořeno pomocí</string>
-    <string formatted="false" name="marketing_app_details">Podrobnosti o této aplikaci</string>
-    <string formatted="false" name="marketing_more_on_google_play">Další aplikace v obchodě</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Jejda! Huawei AppGallery se nepodařilo otevřít, zkus to prosím později.</string>
-    <string formatted="false" name="google_play_store_logo">Obchod Google Play</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei AppGallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">NFC tagy</string>
     <!-- Settings activity -->
@@ -211,66 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Rozšíření testování</string>
     <string formatted="false" name="preference_description_test_bricks">Umožňuje vytvářet testy</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Jejda! Zdá se, že projekt zmizel nebo k němu už nemáš přístup.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Jejda! Zdá se, že některé části projektu chybí, zkus to prosím později.</string>
-    <string formatted="false" name="error_request_timeout">Jejda! Náš server neodpověděl včas, zkus to prosím později.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Jejda! Projekt se nepodařilo převést, zkus to prosím později.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Jejda! %1$s se nepodařilo převést, zkus to prosím později.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">Tvoje verze aplikace je zastaralá. Náš převodník Scratch funguje jen s nejnovější verzí. Aktualizuj prosím aplikaci.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Tento projekt Scratch se nepodařilo otevřít. Zdá se, že převod nebo stahování projektu Scratch bylo zrušeno, nebo byl projekt mezitím přejmenován či smazán.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Projekt zatím nelze otevřít. Počkej prosím, až se stáhne.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Projekt zatím nelze otevřít. Nejdřív ho prosím stáhni a pak otevři.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">%1$s se nepodařilo převést. Zdá se, že jde o starý projekt Scratch z doby před %2$s. Zkus prosím jiný.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">Nelze převádět víc než %d projekt najednou. Počkej prosím, až probíhající převody skončí.</item>
-        <item quantity="few">Nelze převádět víc než %d projekty najednou. Počkej prosím, až probíhající převody skončí.</item>
-        <item quantity="many">Nelze převádět víc než %d projektů najednou. Počkej prosím, až probíhající převody skončí.</item>
-        <item quantity="other">Nelze převádět víc než %d projektů najednou. Počkej prosím, až probíhající převody skončí.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">Projekt nelze otevřít, protože nebyl správně převeden. Zkus ho prosím převést znovu.</string>
-    <string formatted="false" name="search_failed">Nic nenalezeno, zkus to prosím později.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">Spojení se serverem bylo ztraceno.</string>
-    <string formatted="false" name="connection_failed">Teď se nemůžeme připojit k serveru, zkus to prosím později.</string>
-    <string formatted="false" name="authentication_failed">Zdá se, že je problém s tvým připojením ke službě. Kontaktuj prosím tým Catrobat.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">Do fronty byl přidán %d projekt Scratch…</item>
-        <item quantity="few">Do fronty byly přidány %d projekty Scratch…</item>
-        <item quantity="many">Do fronty bylo přidáno %d projektů Scratch…</item>
-        <item quantity="other">Do fronty bylo přidáno %d projektů Scratch…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Převod projektu Scratch začal…</string>
-    <string formatted="false" name="convert">Převést</string>
-    <string formatted="false" name="converting">Převádění…</string>
-    <string formatted="false" name="status_scheduled">Naplánováno</string>
-    <string formatted="false" name="status_waiting_for_worker">Hledání volného serveru… Počkej prosím…</string>
-    <string formatted="false" name="status_started">Zahájeno…</string>
-    <string formatted="false" name="status_conversion_finished">Převod dokončen</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">Probíhá: %d úloha</item>
-        <item quantity="few">Probíhá: %d úlohy</item>
-        <item quantity="many">Probíhá: %d úloh</item>
-        <item quantity="other">Probíhá: %d úloh</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">Dokončeno: %d úloha</item>
-        <item quantity="few">Dokončeno: %d úlohy</item>
-        <item quantity="many">Dokončeno: %d úloh</item>
-        <item quantity="other">Dokončeno: %d úloh</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Převod se nezdařil!</string>
-    <string formatted="false" name="status_downloading">Stahování…</string>
-    <string formatted="false" name="status_download_finished">Stahování dokončeno.</string>
-    <string formatted="false" name="status_download_canceled">Stahování zrušeno!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">Probíhá</string>
-    <string formatted="false" name="scratch_programs_finished_title">Převedené projekty</string>
-    <string formatted="false" name="by_x">od %1$s</string>
-    <string formatted="false" name="warning_program_visibility">VAROVÁNÍ:\nZdá se, že jde o soukromý projekt. Můžeš ho zkusit převést, ale nemusí to fungovat.</string>
-    <string formatted="false" name="instructions">Návod</string>
-    <string formatted="false" name="notes_and_credits">Poznámky a poděkování</string>
-    <string formatted="false" name="shared_at_x">Sdíleno: %1$s</string>
-    <string formatted="false" name="modified_at_x">Upraveno: %1$s</string>
-    <string formatted="false" name="remixes">Remixy</string>
     <!--  -->
     <string formatted="false" name="author">Autor:</string>
     <string formatted="false" name="screen_size">Velikost jeviště:</string>
@@ -303,7 +224,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">Pro používání naší aplikace je nutné přijmout naše Podmínky používání a služby. Pokud se ti to nezamlouvá, můžeš využívat naše bezplatné webové služby na</string>
     <string formatted="false" name="wtf_error">Došlo k neočekávané chybě: ukázkový projekt se nepodařilo obnovit.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Při kopírování projektu došlo k chybě</string>
@@ -320,7 +240,6 @@
     <string formatted="false" name="am_copy">Kopírovat</string>
     <string formatted="false" name="am_delete">Smazat</string>
     <string formatted="false" name="am_rename">Přejmenovat</string>
-    <string formatted="false" name="am_convert">Převést</string>
     <string formatted="false" name="am_merge">Sloučit</string>
     <string formatted="false" name="dialog_confirm_delete">Tuto akci nelze vrátit zpět!</string>
     <string formatted="false" name="list_headline_sprites">Postavy a objekty</string>
@@ -682,11 +601,6 @@
     <string formatted="false" name="note_picker_title">Výběr noty</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">Ohodnotit aplikaci</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Pokud tě tato aplikace baví, ohodnoť nás prosím v obchodě s aplikacemi.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Teď</string>
-    <string formatted="false" name="rating_dialog_rate_later">Později</string>
-    <string formatted="false" name="rating_dialog_rate_never">Nikdy</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Podmínky používání a služby</string>
@@ -708,12 +622,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Žádná síť</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Nahrát projekt</string>
-    <string formatted="false" name="upload_description">Popis:</string>
-    <string formatted="false" name="upload_notes_and_credits">Poznámky a poděkování:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Jak vznikl tento projekt? Využívá nápady, skripty nebo grafiku od jiných lidí? Tady jim poděkuj.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Vyber prosím až tři kategorie</string>
-    <string formatted="false" name="upload_tags_maximum_error">Nelze vybrat víc než 3 štítky.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Exportovat projekt</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -752,29 +660,8 @@
     <string formatted="false" name="play_scene_dialog_current">Aktuální scéna (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Uživatelské jméno</string>
-    <string formatted="false" name="password">Heslo</string>
-    <string formatted="false" name="reset_password">Obnovit heslo</string>
-    <string formatted="false" name="register_terms">Registrací souhlasíš s našimi</string>
-    <string formatted="false" name="register_code_terms_of_use_text">Podmínkami používání a služby</string>
-    <string formatted="false" name="login">Přihlásit se</string>
-    <string formatted="false" name="register">Registrovat se</string>
-    <string formatted="false" name="sign_in_or">nebo</string>
-    <string formatted="false" name="show_password">Zobrazit heslo</string>
-    <string formatted="false" name="sign_in_error">Při přihlašování se něco pokazilo.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Nesprávné uživatelské jméno nebo heslo.</string>
-    <string formatted="false" name="sign_in_account_suspended">Tvůj účet byl pozastaven, takže se teď nemůžeš přihlásit.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Chyba přihlášení přes Google. Stav: %s</string>
-    <string formatted="false" name="error_register_empty_username">Prázdné uživatelské jméno</string>
-    <string formatted="false" name="error_register_invalid_username">Uživatelské jméno smí obsahovat jen písmena (a–z), číslice (0–9), pomlčky (-), podtržítka (_) a tečky (.).</string>
-    <string formatted="false" name="error_register_empty_password">Pole pro heslo je prázdné</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Heslo musí mít alespoň 6 znaků</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">Projekt existuje.</string>
-    <string formatted="false" name="overwrite_text">Projekt s tímto názvem už existuje.</string>
-    <string formatted="false" name="overwrite_replace">Přepsat projekt</string>
-    <string formatted="false" name="overwrite_rename">Zvolit nový název</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Píseň bez názvu</string>
@@ -1303,35 +1190,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Náhled byl uložen</string>
-    <string formatted="false" name="notification_download_project_cancel">Zrušit stahování projektu</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Stahování nebo nový převod projektu byl zrušen</string>
-    <string formatted="false" name="notification_upload_title_pending">"Nahrává se"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Podívej se na"</string>
-    <string formatted="false" name="notification_upload_pending">Probíhá nahrávání</string>
-    <string formatted="false" name="notification_upload_finished">Nahrání proběhlo úspěšně</string>
-    <string formatted="false" name="notification_upload_rejected">Nahraný projekt byl odmítnut</string>
-    <string formatted="false" name="notification_upload_retry">Zkusit znovu</string>
-    <string formatted="false" name="notification_open_play_store">Otevřít obchod s aplikacemi</string>
-    <string formatted="false" name="notification_download_title_pending">"Stahuje se"</string>
-    <string formatted="false" name="notification_download_pending">Probíhá stahování</string>
     <string formatted="false" name="notification_download_finished">Stažení proběhlo úspěšně</string>
-    <string formatted="false" name="notification_title_open">"Otevřít"</string>
-    <string formatted="false" name="size_of_project">Velikost:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Aby aplikace správně fungovala, potřebuje požadovaná oprávnění. Například blok Fotoaparát potřebuje přístup k fotoaparátu zařízení, prvek vzorce „poloha“ potřebuje přístup k určování polohy zařízení a k importu a exportu projektů z místního úložiště a do něj potřebuje aplikace přístup pro čtení i zápis. Oprávnění můžeš kdykoli změnit v nastavení zařízení.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Při nahrávání projektu se něco pokazilo.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Příliš mnoho nahrávání. Počkej prosím pár minut a zkus to znovu.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Před sdílením projektu prosím potvrď svou e-mailovou adresu. Poslali jsme ti potvrzovací odkaz.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">Tvůj účet byl pozastaven, takže teď nemůžeš sdílet projekty.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Než budeš moct sdílet projekty, musí tvoji rodiče ještě potvrdit tvůj účet.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Před sdílením projektu prosím dokonči registraci.</string>
-    <string formatted="false" name="error_project_upload_login_required">Tvoje přihlášení vypršelo. Přihlas se prosím znovu a zkus nahrání zopakovat.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">Velikost projektu %1$s překračuje limit pro nahrání %2$s MB. Před sdílením prosím zmenši velikost projektu.</string>
-    <string formatted="false" name="error_project_download">Při stahování projektu se něco pokazilo.</string>
-    <string formatted="false" name="error_project_already_in_queue">"Projekt %s už je ve frontě."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Stahování se nepodařilo spustit, zdá se, že je problém s naším serverem."</string>
     <string formatted="false" name="error_new_project">Při vytváření nového projektu se něco pokazilo.</string>
     <string formatted="false" name="error_rename_scene">Při přejmenování scény se něco pokazilo.</string>
     <string formatted="false" name="error_load_project">Při načítání projektu se něco pokazilo.</string>
@@ -1339,7 +1203,6 @@
     <string formatted="false" name="error_internet_connection">Došlo k neznámé chybě. Zkontroluj připojení k internetu.</string>
     <string formatted="false" name="error_project_compatibility">Projekt není kompatibilní s touto verzí aplikace.</string>
     <string formatted="false" name="error_outdated_version">Tato verze aplikace je zastaralá. Aktualizovat teď?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">Projekt s názvem \"%s\" nelze nahrát. Přejmenuj prosím projekt.</string>
     <string formatted="false" name="error_upload_default_project">Neupravený ukázkový projekt nelze nahrát. Něco v něm prosím změň a zkus to znovu.</string>
     <string formatted="false" name="error_adding_brick">Při přidávání tohoto bloku se něco pokazilo.</string>
     <string formatted="false" name="error_copying_brick">Při kopírování tohoto bloku se něco pokazilo.</string>
@@ -1352,7 +1215,6 @@
     <string formatted="false" name="error_gps_not_available">Údaje o poloze nejsou k dispozici.</string>
     <string formatted="false" name="error_set_description">Při ukládání nového popisu se něco pokazilo.</string>
     <string formatted="false" name="error_set_notes_and_credits">Při ukládání nových poznámek a poděkování se něco pokazilo.</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp není nainstalován</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Tento skript nelze přidat do projektu pro Chromecast.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -2070,16 +1932,8 @@
     <string formatted="false" name="deletion_alert_title">Smazat?</string>
     <string formatted="false" name="deletion_alert_text">Smazání proměnné nebo seznamu, které se ještě používají, může způsobit chyby. Tuto akci nelze vrátit zpět!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">Tvůj projekt se nahraje na stránku pro sdílení, kde ho ostatní mohou používat a stahovat. Projekt si tam můžeš stáhnout i jako samostatnou aplikaci.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">Zpracovává se na serveru…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Nahrání se nezdařilo. Nahrávání teď není k dispozici. Zkus to prosím později.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Zobrazit projekt</string>
-    <string name="upload_progress_percent">%1$d %%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Projekt, který se snažíš nahrát, už v komunitě existuje v úplně stejné podobě. Než svůj remix nahraješ, prosím ho změň, nejlépe vylepši.</string>
-    <string formatted="false" name="unchanged_upload_info">Zvaž prosím, jestli v sekci Poděkování na stránkách komunity nebo v možnostech projektu nenapíšeš pár milých slov původnímu autorovi. Po úspěšném nahrání dostane autor upozornění.</string>
-    <string formatted="false" name="unchanged_upload_url">Víc o remixech se dozvíš na %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Rozumím</string>
@@ -2105,7 +1959,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">Hz</string>
-    <string formatted="false" name="no_internet_connection">Žádné připojení k internetu. Zkontroluj, že máš zapnutou Wi-Fi nebo mobilní data.</string>
     <string formatted="false" name="edit">Upravit</string>
     <string formatted="false" name="data_value">Hodnota</string>
     <string formatted="false" name="category_recently_used">Nedávno použité</string>

@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Weiter</string>
     <string formatted="false" name="ok">OK</string>
     <string formatted="false" name="done">Fertig</string>
-    <string formatted="false" name="close">Schließen</string>
     <string formatted="false" name="assistant">Assistent</string>
     <string formatted="false" name="yes">Ja</string>
     <string formatted="false" name="no">Nein</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Auswahl aufheben</string>
     <string formatted="false" name="skip">überspringen</string>
     <string formatted="false" name="warning">Warnung</string>
-    <string formatted="false" name="loading">Wird geladen…</string>
     <string formatted="false" name="search_hint">Suchen</string>
     <string formatted="false" name="backpack_add">In den Rucksack packen</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">Das Projekt, das du heruntergeladen hast, hört im Hintergrund auf deine Stimme und sendet außerdem Daten ins Internet. Das kann harmlos und für die vorgesehene Funktion notwendig sein. Achte aber bitte darauf, dass das, was du sagst, während das Projekt läuft, unbedenklich ist. Lösche im Zweifelsfall das heruntergeladene Projekt. Wenn du sicher bist, dass es schädlich ist, kannst du das Projekt auch auf seiner Seite in der Catrobat-Community melden.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Ohne Änderung hochladen</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Mit ersetzten Schlüsseln hochladen</string>
-    <string formatted="false" name="api_replacement_dialog_warning">Das Projekt enthält Bausteine, die auf das Internet zugreifen, und scheint auch API-Schlüssel zu enthalten. Unter %1s erfährst du, warum das Hochladen dieser Schlüssel gefährlich sein kann.</string>
-    <string formatted="false" name="api_replacement">API-Schlüssel hier einfügen</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">Abmeldung erfolgreich</string>
     <string formatted="false" name="degrees">Grad</string>
     <string formatted="false" name="background">Hintergrund</string>
     <string formatted="false" name="landscape">Querformat</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Neues Projekt</string>
     <string formatted="false" name="main_menu_programs">Projekte</string>
     <string formatted="false" name="main_menu_help">Hilfe</string>
-    <string formatted="false" name="explore_share">Entdecke unsere Community</string>
-    <string formatted="false" name="main_menu_upload">Projekt hochladen</string>
     <string formatted="false" name="main_menu_play">Projekt starten</string>
     <string formatted="false" name="main_menu_rate_app">Bewerte uns!</string>
     <string formatted="false" name="main_menu_terms_of_use">Nutzungsbedingungen</string>
     <string formatted="false" name="main_menu_privacy_policy">Datenschutzerklärung</string>
     <string formatted="false" name="main_menu_about">Über diese App</string>
-    <string formatted="false" name="main_menu_login">Anmelden</string>
-    <string formatted="false" name="main_menu_logout">Abmelden</string>
-    <string formatted="false" name="main_menu_scratch_converter">Scratch-Konverter</string>
     <string formatted="false" name="main_menu_play_store_not_installed">App-Store nicht gefunden</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">Erstellt mit</string>
-    <string formatted="false" name="marketing_app_details">Details zu dieser App</string>
-    <string formatted="false" name="marketing_more_on_google_play">Weitere Apps im App-Store</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Hoppla! Huawei AppGallery konnte nicht geöffnet werden. Bitte versuche es später erneut.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei AppGallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">NFC-Tags</string>
     <!-- Settings activity -->
@@ -211,58 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Erweiterung Tests</string>
     <string formatted="false" name="preference_description_test_bricks">Erlaubt das Erstellen von Tests</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Hoppla! Das Projekt scheint verschwunden zu sein, oder du hast keinen Zugriff mehr darauf.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Hoppla! Einige Teile des Projekts scheinen zu fehlen. Bitte versuche es später erneut.</string>
-    <string formatted="false" name="error_request_timeout">Hoppla! Unser Server hat nicht rechtzeitig geantwortet. Bitte versuche es später erneut.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Hoppla! Das Projekt konnte nicht konvertiert werden. Bitte versuche es später erneut.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Hoppla! %1$s konnte nicht konvertiert werden. Bitte versuche es später erneut.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">Deine Version dieser App ist veraltet. Unser Scratch-Konverter funktioniert nur mit der neuesten Version. Bitte aktualisiere die App.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Dieses Scratch-Projekt konnte nicht geöffnet werden. Anscheinend hast du die Konvertierung oder den Download abgebrochen oder das Projekt inzwischen umbenannt oder gelöscht.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Du kannst das Projekt noch nicht öffnen. Bitte warte, bis es heruntergeladen ist.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Du kannst das Projekt noch nicht öffnen. Bitte lade es zuerst herunter und öffne es dann.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">%1$s konnte nicht konvertiert werden. Es scheint ein altes Scratch-Projekt von vor %2$s zu sein. Bitte versuche ein anderes.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">Du kannst nicht mehr als %d Projekt gleichzeitig konvertieren. Bitte warte, bis die laufenden Konvertierungen abgeschlossen sind.</item>
-        <item quantity="other">Du kannst nicht mehr als %d Projekte gleichzeitig konvertieren. Bitte warte, bis die laufenden Konvertierungen abgeschlossen sind.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">Du kannst das Projekt nicht öffnen, weil es nicht richtig konvertiert wurde. Bitte versuche, es erneut zu konvertieren.</string>
-    <string formatted="false" name="search_failed">Nichts gefunden. Bitte versuche es später erneut.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">Verbindung zum Server unterbrochen.</string>
-    <string formatted="false" name="connection_failed">Wir können dich gerade nicht mit dem Server verbinden. Bitte versuche es später erneut.</string>
-    <string formatted="false" name="authentication_failed">Es scheint ein Problem mit deiner Verbindung zum Dienst zu geben. Bitte kontaktiere das Catrobat-Team.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">%d Scratch-Projekt zur Warteschlange hinzugefügt…</item>
-        <item quantity="other">%d Scratch-Projekte zur Warteschlange hinzugefügt…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Konvertierung des Scratch-Projekts gestartet…</string>
-    <string formatted="false" name="convert">Konvertieren</string>
-    <string formatted="false" name="converting">Wird konvertiert…</string>
-    <string formatted="false" name="status_scheduled">Geplant</string>
-    <string formatted="false" name="status_waiting_for_worker">Suche nach einem freien Worker… Bitte warten…</string>
-    <string formatted="false" name="status_started">Gestartet…</string>
-    <string formatted="false" name="status_conversion_finished">Konvertierung abgeschlossen</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">In Bearbeitung: %d Auftrag</item>
-        <item quantity="other">In Bearbeitung: %d Aufträge</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">Abgeschlossen: %d Auftrag</item>
-        <item quantity="other">Abgeschlossen: %d Aufträge</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Konvertierung fehlgeschlagen!</string>
-    <string formatted="false" name="status_downloading">Wird heruntergeladen…</string>
-    <string formatted="false" name="status_download_finished">Download abgeschlossen.</string>
-    <string formatted="false" name="status_download_canceled">Download abgebrochen!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">In Bearbeitung</string>
-    <string formatted="false" name="scratch_programs_finished_title">Konvertierte Projekte</string>
-    <string formatted="false" name="by_x">von %1$s</string>
-    <string formatted="false" name="warning_program_visibility">WARNUNG:\nDas scheint ein privates Projekt zu sein. Du kannst versuchen, es zu konvertieren, aber es funktioniert möglicherweise nicht.</string>
-    <string formatted="false" name="instructions">Anleitung</string>
-    <string formatted="false" name="notes_and_credits">Anmerkungen und Danksagungen</string>
-    <string formatted="false" name="shared_at_x">Veröffentlicht: %1$s</string>
-    <string formatted="false" name="modified_at_x">Geändert: %1$s</string>
-    <string formatted="false" name="remixes">Remixe</string>
     <!--  -->
     <string formatted="false" name="author">Autor:</string>
     <string formatted="false" name="screen_size">Bühnengröße:</string>
@@ -289,7 +218,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">Um unsere App zu nutzen, musst du unsere Nutzungsbedingungen akzeptieren. Wenn du das nicht möchtest, kannst du unsere kostenlosen Webdienste nutzen unter</string>
     <string formatted="false" name="wtf_error">Ein unerwarteter Fehler ist aufgetreten: Das Beispielprojekt konnte nicht wiederhergestellt werden.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Beim Kopieren des Projekts ist ein Fehler aufgetreten</string>
@@ -306,7 +234,6 @@
     <string formatted="false" name="am_copy">Kopieren</string>
     <string formatted="false" name="am_delete">Löschen</string>
     <string formatted="false" name="am_rename">Umbenennen</string>
-    <string formatted="false" name="am_convert">Konvertieren</string>
     <string formatted="false" name="am_merge">Zusammenführen</string>
     <string formatted="false" name="dialog_confirm_delete">Du kannst das nicht rückgängig machen!</string>
     <string formatted="false" name="list_headline_sprites">Figuren und Objekte</string>
@@ -606,11 +533,6 @@
     <string formatted="false" name="note_picker_title">Notenauswahl</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">App bewerten</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Wenn dir diese App gefällt, bewerte uns bitte im App-Store.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Jetzt</string>
-    <string formatted="false" name="rating_dialog_rate_later">Später</string>
-    <string formatted="false" name="rating_dialog_rate_never">Nie</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Nutzungsbedingungen</string>
@@ -632,12 +554,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Kein Netzwerk</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Projekt hochladen</string>
-    <string formatted="false" name="upload_description">Beschreibung:</string>
-    <string formatted="false" name="upload_notes_and_credits">Anmerkungen und Danksagungen:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Wie hast du dieses Projekt erstellt? Hast du Ideen, Skripte oder Grafiken von anderen verwendet? Bedanke dich hier bei ihnen.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Bitte wähle bis zu drei Kategorien</string>
-    <string formatted="false" name="upload_tags_maximum_error">Du kannst höchstens 3 Tags auswählen.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Projekt exportieren</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -676,29 +592,8 @@
     <string formatted="false" name="play_scene_dialog_current">Aktuelle Szene (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Benutzername</string>
-    <string formatted="false" name="password">Passwort</string>
-    <string formatted="false" name="reset_password">Passwort zurücksetzen</string>
-    <string formatted="false" name="register_terms">Mit der Registrierung akzeptierst du unsere</string>
-    <string formatted="false" name="register_code_terms_of_use_text">Nutzungsbedingungen</string>
-    <string formatted="false" name="login">Anmelden</string>
-    <string formatted="false" name="register">Registrieren</string>
-    <string formatted="false" name="sign_in_or">oder</string>
-    <string formatted="false" name="show_password">Passwort anzeigen</string>
-    <string formatted="false" name="sign_in_error">Beim Anmelden ist etwas schiefgelaufen.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Falscher Benutzername oder falsches Passwort.</string>
-    <string formatted="false" name="sign_in_account_suspended">Dein Konto wurde gesperrt, deshalb kannst du dich im Moment nicht anmelden.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Fehler bei der Google-Anmeldung. Status: %s</string>
-    <string formatted="false" name="error_register_empty_username">Leerer Benutzername</string>
-    <string formatted="false" name="error_register_invalid_username">Der Benutzername darf nur Buchstaben (a–z), Ziffern (0–9), Bindestriche (-), Unterstriche (_) und Punkte (.) enthalten.</string>
-    <string formatted="false" name="error_register_empty_password">Das Passwortfeld ist leer</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Das Passwort muss mindestens 6 Zeichen lang sein</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">Projekt existiert bereits.</string>
-    <string formatted="false" name="overwrite_text">Es gibt bereits ein Projekt mit diesem Namen.</string>
-    <string formatted="false" name="overwrite_replace">Projekt überschreiben</string>
-    <string formatted="false" name="overwrite_rename">Neuen Namen wählen</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Unbenanntes Lied</string>
@@ -1213,35 +1108,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Vorschaubild gespeichert</string>
-    <string formatted="false" name="notification_download_project_cancel">Projekt-Download abbrechen</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Herunterladen/erneutes Konvertieren des Projekts abgebrochen</string>
-    <string formatted="false" name="notification_upload_title_pending">"Wird hochgeladen:"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Ansehen:"</string>
-    <string formatted="false" name="notification_upload_pending">Wird hochgeladen</string>
-    <string formatted="false" name="notification_upload_finished">Upload erfolgreich</string>
-    <string formatted="false" name="notification_upload_rejected">Hochgeladenes Projekt abgelehnt</string>
-    <string formatted="false" name="notification_upload_retry">Erneut versuchen</string>
-    <string formatted="false" name="notification_open_play_store">App-Store öffnen</string>
-    <string formatted="false" name="notification_download_title_pending">"Wird heruntergeladen:"</string>
-    <string formatted="false" name="notification_download_pending">Wird heruntergeladen</string>
     <string formatted="false" name="notification_download_finished">Download erfolgreich</string>
-    <string formatted="false" name="notification_title_open">"Öffnen:"</string>
-    <string formatted="false" name="size_of_project">Größe:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Diese App benötigt die angeforderten Berechtigungen, um richtig zu funktionieren. Zum Beispiel braucht der Kamera-Baustein Zugriff auf die Kamera des Geräts, das Formelelement \"Standort\" braucht Zugriff auf den Standortsensor des Geräts, und zum Importieren und Exportieren von Projekten aus dem und in den lokalen Speicher braucht die App Lese- und Schreibzugriff darauf. Du kannst die Berechtigungen jederzeit in den Einstellungen deines Geräts ändern.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Beim Hochladen des Projekts ist etwas schiefgelaufen.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Zu viele Uploads. Bitte warte ein paar Minuten und versuche es dann erneut.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Bitte bestätige deine E-Mail-Adresse, bevor du ein Projekt teilst. Wir haben dir einen Bestätigungslink geschickt.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">Dein Konto wurde gesperrt, deshalb kannst du im Moment keine Projekte teilen.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Deine Eltern müssen dein Konto noch bestätigen, bevor du Projekte teilen kannst.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Bitte schließe deine Registrierung ab, bevor du ein Projekt teilst.</string>
-    <string formatted="false" name="error_project_upload_login_required">Deine Sitzung ist abgelaufen. Bitte melde dich erneut an und versuche das Hochladen noch einmal.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">Die Projektgröße von %1$s überschreitet das Upload-Limit von %2$s MB. Bitte verkleinere das Projekt, bevor du es teilst.</string>
-    <string formatted="false" name="error_project_download">Beim Herunterladen des Projekts ist etwas schiefgelaufen.</string>
-    <string formatted="false" name="error_project_already_in_queue">"Projekt %s ist bereits in der Warteschlange."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Dein Download konnte nicht gestartet werden. Anscheinend gibt es ein Problem mit unserem Server."</string>
     <string formatted="false" name="error_new_project">Beim Erstellen eines neuen Projekts ist etwas schiefgelaufen.</string>
     <string formatted="false" name="error_rename_scene">Beim Umbenennen der Szene ist etwas schiefgelaufen.</string>
     <string formatted="false" name="error_load_project">Beim Laden des Projekts ist etwas schiefgelaufen.</string>
@@ -1249,7 +1121,6 @@
     <string formatted="false" name="error_internet_connection">Ein unbekannter Fehler ist aufgetreten. Überprüfe deine Internetverbindung.</string>
     <string formatted="false" name="error_project_compatibility">Das Projekt ist nicht mit dieser Version der App kompatibel.</string>
     <string formatted="false" name="error_outdated_version">Diese App-Version ist veraltet. Jetzt aktualisieren?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">Du kannst kein Projekt mit dem Namen \"%s\" hochladen. Bitte benenne das Projekt um.</string>
     <string formatted="false" name="error_upload_default_project">Du kannst kein unverändertes Beispielprojekt hochladen. Bitte ändere etwas und versuche es erneut.</string>
     <string formatted="false" name="error_adding_brick">Beim Hinzufügen dieses Bausteins ist etwas schiefgelaufen.</string>
     <string formatted="false" name="error_copying_brick">Beim Kopieren dieses Bausteins ist etwas schiefgelaufen.</string>
@@ -1262,7 +1133,6 @@
     <string formatted="false" name="error_gps_not_available">Standortdaten sind nicht verfügbar.</string>
     <string formatted="false" name="error_set_description">Beim Speichern der neuen Beschreibung ist etwas schiefgelaufen.</string>
     <string formatted="false" name="error_set_notes_and_credits">Beim Speichern der neuen Anmerkungen und Danksagungen ist etwas schiefgelaufen.</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp nicht installiert</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Dieses Skript kann keinem Chromecast-Projekt hinzugefügt werden.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1978,16 +1848,8 @@
     <string formatted="false" name="deletion_alert_title">Löschen?</string>
     <string formatted="false" name="deletion_alert_text">Wenn du eine Variable oder Liste löschst, die noch verwendet wird, kann das Fehler verursachen. Du kannst das nicht rückgängig machen!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">Dein Projekt wird auf die Community-Seite der App hochgeladen, wo andere es verwenden und herunterladen können. Du kannst dein Projekt dort auch als eigenständige App herunterladen.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">Wird auf dem Server verarbeitet…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Hochladen fehlgeschlagen. Die Upload-Funktion ist derzeit nicht verfügbar. Bitte versuche es später erneut.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Projekt anzeigen</string>
-    <string name="upload_progress_percent">%1$d %%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Das Projekt, das du hochladen möchtest, gibt es auf der Community-Plattform bereits in genau dieser Form. Bitte ändere dein Projekt, am besten indem du es verbesserst, bevor du deinen Remix hochlädst.</string>
-    <string formatted="false" name="unchanged_upload_info">Bitte schreib ein paar freundliche Worte an die ursprüngliche Autorin oder den ursprünglichen Autor in den Danksagungen auf der Community-Seite oder in den Projektoptionen. Beachte, dass die Person nach deinem erfolgreichen Hochladen eine Benachrichtigung erhält.</string>
-    <string formatted="false" name="unchanged_upload_url">Um mehr über Remixe zu erfahren, besuche bitte %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Alles klar</string>
@@ -2013,7 +1875,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">Keine Internetverbindung. Stelle sicher, dass WLAN oder mobile Daten eingeschaltet sind.</string>
     <string formatted="false" name="edit">Bearbeiten</string>
     <string formatted="false" name="data_value">Wert</string>
     <string formatted="false" name="category_recently_used">Zuletzt verwendet</string>

@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Següent</string>
     <string formatted="false" name="ok">D\'acord</string>
     <string formatted="false" name="done">Fet</string>
-    <string formatted="false" name="close">Tanca</string>
     <string formatted="false" name="assistant">Assistent</string>
     <string formatted="false" name="yes">Sí</string>
     <string formatted="false" name="no">No</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Desselecciona-ho tot</string>
     <string formatted="false" name="skip">omet</string>
     <string formatted="false" name="warning">Advertència</string>
-    <string formatted="false" name="loading">S\'està carregant…</string>
     <string formatted="false" name="search_hint">Cerca…</string>
     <string formatted="false" name="backpack_add">Afegeix a la motxilla</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">El projecte que has baixat t\'escolta en segon pla i també envia dades a internet. Pot ser inofensiu i necessari per al seu funcionament. Tanmateix, assegura\'t que el que dius mentre el projecte s\'executa no comporta cap risc. En cas de dubte, elimina el projecte baixat. Si estàs segur que és perjudicial, també pots denunciar el projecte a la seva pàgina de la plataforma de la comunitat Catrobat.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Puja sense canvis</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Puja amb les claus substituïdes</string>
-    <string formatted="false" name="api_replacement_dialog_warning">El projecte conté blocs que accedeixen a la web i sembla que també conté claus d\'API. Consulta %1s per saber per què pujar aquestes claus pot ser perillós.</string>
-    <string formatted="false" name="api_replacement">insereix aquí la clau d\'API</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">S\'ha tancat la sessió</string>
     <string formatted="false" name="degrees">graus</string>
     <string formatted="false" name="background">Fons</string>
     <string formatted="false" name="landscape">horitzontal</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Projecte nou</string>
     <string formatted="false" name="main_menu_programs">Projectes</string>
     <string formatted="false" name="main_menu_help">Ajuda</string>
-    <string formatted="false" name="explore_share">Explora la nostra comunitat</string>
-    <string formatted="false" name="main_menu_upload">Puja el projecte</string>
     <string formatted="false" name="main_menu_play">Executa el projecte</string>
     <string formatted="false" name="main_menu_rate_app">Valora\'ns!</string>
     <string formatted="false" name="main_menu_terms_of_use">Condicions d\'ús i del servei</string>
     <string formatted="false" name="main_menu_privacy_policy">Política de privadesa</string>
     <string formatted="false" name="main_menu_about">Quant a aquesta aplicació</string>
-    <string formatted="false" name="main_menu_login">Inicia la sessió</string>
-    <string formatted="false" name="main_menu_logout">Tanca la sessió</string>
-    <string formatted="false" name="main_menu_scratch_converter">Convertidor de Scratch</string>
     <string formatted="false" name="main_menu_play_store_not_installed">No s\'ha trobat la botiga d\'aplicacions</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">Creat amb</string>
-    <string formatted="false" name="marketing_app_details">Detalls d\'aquesta aplicació</string>
-    <string formatted="false" name="marketing_more_on_google_play">Més aplicacions a la botiga d\'aplicacions</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Vaja! No s\'ha pogut obrir Huawei AppGallery. Torna-ho a provar més tard.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">Etiquetes NFC</string>
     <!-- Settings activity -->
@@ -211,58 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Extensió de proves</string>
     <string formatted="false" name="preference_description_test_bricks">Permet crear proves</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Vaja! Sembla que el projecte ha desaparegut o que ja no hi tens accés.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Vaja! Sembla que falten algunes parts del projecte. Torna-ho a provar més tard.</string>
-    <string formatted="false" name="error_request_timeout">Vaja! El nostre servidor no ha respost a temps. Torna-ho a provar més tard.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Vaja! No s\'ha pogut convertir el projecte. Torna-ho a provar més tard.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Vaja! No s\'ha pogut convertir %1$s. Torna-ho a provar més tard.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">La teva versió d\'aquesta aplicació és antiga. El nostre convertidor de Scratch només funciona amb la versió més recent. Actualitza l\'aplicació.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">No he pogut obrir aquest projecte de Scratch. Sembla que has cancel·lat la conversió o la baixada del projecte de Scratch, o bé que mentrestant n\'has canviat el nom o l\'has eliminat.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Encara no pots obrir el projecte. Espera fins que s\'hagi baixat.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Encara no pots obrir el projecte. Primer baixa\'l i després obre\'l.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">No he pogut convertir %1$s. Sembla que és un projecte de Scratch antic, d\'abans de %2$s. Prova\'n un altre.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">No pots convertir més de %d projecte alhora. Espera que acabin les conversions en curs.</item>
-        <item quantity="other">No pots convertir més de %d projectes alhora. Espera que acabin les conversions en curs.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">No pots obrir el projecte perquè no s\'ha convertit correctament. Torna a provar de convertir-lo.</string>
-    <string formatted="false" name="search_failed">No s\'ha trobat res. Torna-ho a provar més tard.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">S\'ha perdut la connexió amb el servidor.</string>
-    <string formatted="false" name="connection_failed">Ara mateix no et podem connectar al servidor. Torna-ho a provar més tard.</string>
-    <string formatted="false" name="authentication_failed">Sembla que hi ha un problema amb la teva connexió al servei. Posa\'t en contacte amb l\'equip de Catrobat.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">S\'ha afegit %d projecte de Scratch a la cua…</item>
-        <item quantity="other">S\'han afegit %d projectes de Scratch a la cua…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">S\'ha començat a convertir el projecte de Scratch…</string>
-    <string formatted="false" name="convert">Converteix</string>
-    <string formatted="false" name="converting">S\'està convertint…</string>
-    <string formatted="false" name="status_scheduled">Programat</string>
-    <string formatted="false" name="status_waiting_for_worker">S\'està cercant un procés lliure… Espera, si us plau…</string>
-    <string formatted="false" name="status_started">S\'ha iniciat…</string>
-    <string formatted="false" name="status_conversion_finished">Conversió acabada</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">En curs: %d tasca</item>
-        <item quantity="other">En curs: %d tasques</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">Completades: %d tasca</item>
-        <item quantity="other">Completades: %d tasques</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Ha fallat la conversió!</string>
-    <string formatted="false" name="status_downloading">S\'està baixant…</string>
-    <string formatted="false" name="status_download_finished">Baixada acabada.</string>
-    <string formatted="false" name="status_download_canceled">S\'ha cancel·lat la baixada!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">En curs</string>
-    <string formatted="false" name="scratch_programs_finished_title">Projectes convertits</string>
-    <string formatted="false" name="by_x">de %1$s</string>
-    <string formatted="false" name="warning_program_visibility">ATENCIÓ:\nSembla que aquest és un projecte privat. Pots provar de convertir-lo, però potser no funcionarà.</string>
-    <string formatted="false" name="instructions">Instruccions</string>
-    <string formatted="false" name="notes_and_credits">Notes i crèdits</string>
-    <string formatted="false" name="shared_at_x">Compartit: %1$s</string>
-    <string formatted="false" name="modified_at_x">Modificat: %1$s</string>
-    <string formatted="false" name="remixes">Remescles</string>
     <!--  -->
     <string formatted="false" name="author">Autor:</string>
     <string formatted="false" name="screen_size">Mida de l\'escenari:</string>
@@ -289,7 +218,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">Per utilitzar la nostra aplicació cal acceptar les nostres condicions d\'ús i del servei. Tanmateix, si no t\'hi sents còmode, pots utilitzar els nostres serveis web gratuïts a</string>
     <string formatted="false" name="wtf_error">S\'ha produït un error inesperat: no he pogut restaurar el projecte d\'exemple.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">S\'ha produït un error en copiar el projecte</string>
@@ -306,7 +234,6 @@
     <string formatted="false" name="am_copy">Copia</string>
     <string formatted="false" name="am_delete">Elimina</string>
     <string formatted="false" name="am_rename">Canvia el nom</string>
-    <string formatted="false" name="am_convert">Converteix</string>
     <string formatted="false" name="am_merge">Fusiona</string>
     <string formatted="false" name="dialog_confirm_delete">Això no es pot desfer!</string>
     <string formatted="false" name="list_headline_sprites">Actors i objectes</string>
@@ -606,11 +533,6 @@
     <string formatted="false" name="note_picker_title">Selector de notes</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">Valora l\'aplicació</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Si t\'agrada aquesta aplicació, valora-la a la botiga d\'aplicacions.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Ara</string>
-    <string formatted="false" name="rating_dialog_rate_later">Més tard</string>
-    <string formatted="false" name="rating_dialog_rate_never">Mai</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Condicions d\'ús i del servei</string>
@@ -632,12 +554,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">No hi ha xarxa</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Puja el projecte</string>
-    <string formatted="false" name="upload_description">Descripció:</string>
-    <string formatted="false" name="upload_notes_and_credits">Notes i crèdits:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Com has creat aquest projecte? Has utilitzat idees, scripts o imatges d\'altres persones? Dona\'ls les gràcies aquí.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Tria fins a tres categories</string>
-    <string formatted="false" name="upload_tags_maximum_error">No pots seleccionar més de 3 etiquetes.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Exporta el projecte</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -676,29 +592,8 @@
     <string formatted="false" name="play_scene_dialog_current">Escena actual (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Nom d\'usuari</string>
-    <string formatted="false" name="password">Contrasenya</string>
-    <string formatted="false" name="reset_password">Restableix la contrasenya</string>
-    <string formatted="false" name="register_terms">En registrar-te acceptes les nostres</string>
-    <string formatted="false" name="register_code_terms_of_use_text">Condicions d\'ús i del servei</string>
-    <string formatted="false" name="login">Inicia la sessió</string>
-    <string formatted="false" name="register">Registra\'t</string>
-    <string formatted="false" name="sign_in_or">o</string>
-    <string formatted="false" name="show_password">Mostra la contrasenya</string>
-    <string formatted="false" name="sign_in_error">S\'ha produït un error en iniciar la sessió.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">El nom d\'usuari o la contrasenya no són correctes.</string>
-    <string formatted="false" name="sign_in_account_suspended">El teu compte s\'ha suspès, així que ara mateix no pots iniciar la sessió.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Error en iniciar la sessió amb Google. Estat: %s</string>
-    <string formatted="false" name="error_register_empty_username">El nom d\'usuari és buit</string>
-    <string formatted="false" name="error_register_invalid_username">El nom d\'usuari només pot contenir lletres (a–z), números (0–9), guions (-), guions baixos (_) i punts (.).</string>
-    <string formatted="false" name="error_register_empty_password">El camp de la contrasenya és buit</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">La contrasenya ha de tenir com a mínim 6 caràcters</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">El projecte ja existeix.</string>
-    <string formatted="false" name="overwrite_text">Ja existeix un projecte amb aquest nom.</string>
-    <string formatted="false" name="overwrite_replace">Sobreescriu el projecte</string>
-    <string formatted="false" name="overwrite_rename">Tria un nom nou</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Cançó sense títol</string>
@@ -1213,35 +1108,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">S\'ha desat la imatge de previsualització</string>
-    <string formatted="false" name="notification_download_project_cancel">Cancel·la la baixada del projecte</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">S\'ha cancel·lat la baixada o reconversió del projecte</string>
-    <string formatted="false" name="notification_upload_title_pending">"S\'està pujant"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Mira"</string>
-    <string formatted="false" name="notification_upload_pending">Pujada en curs</string>
-    <string formatted="false" name="notification_upload_finished">Pujada correcta</string>
-    <string formatted="false" name="notification_upload_rejected">S\'ha rebutjat el projecte pujat</string>
-    <string formatted="false" name="notification_upload_retry">Torna-ho a provar</string>
-    <string formatted="false" name="notification_open_play_store">Obre la botiga d\'aplicacions</string>
-    <string formatted="false" name="notification_download_title_pending">"S\'està baixant"</string>
-    <string formatted="false" name="notification_download_pending">Baixada en curs</string>
     <string formatted="false" name="notification_download_finished">Baixada correcta</string>
-    <string formatted="false" name="notification_title_open">"Obre"</string>
-    <string formatted="false" name="size_of_project">Mida:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Aquesta aplicació necessita els permisos sol·licitats per funcionar correctament. Per exemple, el bloc Càmera necessita accés a la càmera del dispositiu, l\'element de fórmula \"ubicació\" necessita accés al sensor de geolocalització del dispositiu i, per importar i exportar projectes des de la memòria local i cap a ella, l\'aplicació necessita accés de lectura i escriptura. Sempre pots canviar els permisos a la configuració del dispositiu.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">S\'ha produït un error en pujar el projecte.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Massa pujades. Espera uns minuts i torna-ho a provar.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Confirma la teva adreça de correu electrònic abans de compartir un projecte. T\'hem enviat un enllaç de confirmació.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">El teu compte s\'ha suspès, així que ara mateix no pots compartir projectes.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Els teus pares encara han de confirmar el teu compte abans que puguis compartir projectes.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Completa el registre abans de compartir un projecte.</string>
-    <string formatted="false" name="error_project_upload_login_required">La sessió ha caducat. Torna a iniciar la sessió i torna a provar de pujar el projecte.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">La mida del projecte (%1$s) supera el límit de pujada de %2$s MB. Redueix la mida del projecte abans de compartir-lo.</string>
-    <string formatted="false" name="error_project_download">S\'ha produït un error en baixar el projecte.</string>
-    <string formatted="false" name="error_project_already_in_queue">"El projecte %s ja és a la cua."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"No s\'ha pogut iniciar la baixada. Sembla que hi ha un problema amb el nostre servidor."</string>
     <string formatted="false" name="error_new_project">S\'ha produït un error en crear un projecte nou.</string>
     <string formatted="false" name="error_rename_scene">S\'ha produït un error en canviar el nom de l\'escena.</string>
     <string formatted="false" name="error_load_project">S\'ha produït un error en carregar el projecte.</string>
@@ -1249,7 +1121,6 @@
     <string formatted="false" name="error_internet_connection">S\'ha produït un error desconegut. Comprova la connexió a internet.</string>
     <string formatted="false" name="error_project_compatibility">El projecte no és compatible amb aquesta versió de l\'aplicació.</string>
     <string formatted="false" name="error_outdated_version">Aquesta versió de l\'aplicació està obsoleta. Vols actualitzar-la ara?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">No pots pujar un projecte amb el nom \"%s\". Canvia el nom del projecte.</string>
     <string formatted="false" name="error_upload_default_project">No pots pujar un projecte d\'exemple sense modificar. Canvia alguna cosa i torna-ho a provar.</string>
     <string formatted="false" name="error_adding_brick">S\'ha produït un error en afegir aquest bloc.</string>
     <string formatted="false" name="error_copying_brick">S\'ha produït un error en copiar aquest bloc.</string>
@@ -1262,7 +1133,6 @@
     <string formatted="false" name="error_gps_not_available">Les dades de geolocalització no estan disponibles.</string>
     <string formatted="false" name="error_set_description">S\'ha produït un error en desar la descripció nova.</string>
     <string formatted="false" name="error_set_notes_and_credits">S\'ha produït un error en desar les notes i els crèdits nous.</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp no està instal·lat</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Aquest script no es pot afegir a un projecte per a Chromecast.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1980,16 +1850,8 @@
     <string formatted="false" name="deletion_alert_title">Vols eliminar-ho?</string>
     <string formatted="false" name="deletion_alert_text">Eliminar una variable o llista que encara s\'utilitza pot provocar errors. Això no es pot desfer!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">El teu projecte es puja al lloc web de l\'aplicació per compartir projectes, on altres persones el poden utilitzar i baixar. També pots baixar el teu projecte com a aplicació independent.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">S\'està processant al servidor…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">No s\'ha pogut pujar. La funció de pujada no està disponible ara mateix. Torna-ho a provar més tard.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Mostra el projecte</string>
-    <string name="upload_progress_percent">%1$d %%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">El projecte que intentes pujar ja existeix exactament igual a la plataforma de la comunitat. Canvia el projecte, idealment millorant-lo, abans de pujar la teva remescla.</string>
-    <string formatted="false" name="unchanged_upload_info">Pensa a dedicar unes paraules amables a l\'autor original a la secció de crèdits del lloc web de la comunitat o a les opcions del projecte. Tingues en compte que l\'usuari rebrà una notificació quan l\'hagis pujat correctament.</string>
-    <string formatted="false" name="unchanged_upload_url">Per saber més coses sobre les remescles, visita %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Entesos</string>
@@ -2015,7 +1877,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">No hi ha connexió a internet. Assegura\'t que la wifi o les dades mòbils estan activades.</string>
     <string formatted="false" name="edit">Edita</string>
     <string formatted="false" name="data_value">Valor</string>
     <string formatted="false" name="category_recently_used">Utilitzats recentment</string>

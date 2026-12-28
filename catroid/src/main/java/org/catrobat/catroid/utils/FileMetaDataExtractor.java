@@ -35,6 +35,7 @@ import java.util.Collections;
 import java.util.List;
 
 import static org.catrobat.catroid.common.Constants.CODE_XML_FILE_NAME;
+import static org.catrobat.catroid.common.FlavoredConstants.DEFAULT_ROOT_DIRECTORY;
 
 public final class FileMetaDataExtractor {
 
@@ -125,5 +126,9 @@ public final class FileMetaDataExtractor {
 		projectName = projectName.replace("%22", "\"");
 		projectName = projectName.replace("%25", "%");
 		return projectName;
+	}
+
+	public static boolean projectExistsInDirectory(String projectName) {
+		return new File(DEFAULT_ROOT_DIRECTORY, encodeSpecialCharsForFileSystem(projectName)).exists();
 	}
 }

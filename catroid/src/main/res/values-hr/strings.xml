@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Dalje</string>
     <string formatted="false" name="ok">U redu</string>
     <string formatted="false" name="done">Gotovo</string>
-    <string formatted="false" name="close">Zatvori</string>
     <string formatted="false" name="assistant">Pomoćnik</string>
     <string formatted="false" name="yes">Da</string>
     <string formatted="false" name="no">Ne</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Poništi odabir</string>
     <string formatted="false" name="skip">preskoči</string>
     <string formatted="false" name="warning">Upozorenje</string>
-    <string formatted="false" name="loading">Učitavanje…</string>
     <string formatted="false" name="search_hint">Traži</string>
     <string formatted="false" name="backpack_add">Dodaj u ruksak</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">Preuzeti projekt u pozadini sluša tvoj glas i šalje podatke na internet. To može biti bezopasno i potrebno za njegovo predviđeno ponašanje. Ipak, pazi da je sigurno ono što govoriš dok je projekt pokrenut. U slučaju sumnje izbriši preuzeti projekt. Ako je projekt sigurno štetan, možeš ga i prijaviti na njegovoj stranici na platformi zajednice Catrobat.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Prenesi bez promjene</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Prenesi sa zamijenjenim ključevima</string>
-    <string formatted="false" name="api_replacement_dialog_warning">Projekt sadrži blokove koji pristupaju webu, a čini se da sadrži i API ključeve. Pogledaj %1s zašto prijenos tih ključeva može biti opasan.</string>
-    <string formatted="false" name="api_replacement">ovdje upiši API ključ</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">Odjava je uspjela</string>
     <string formatted="false" name="degrees">stupnjeva</string>
     <string formatted="false" name="background">Pozadina</string>
     <string formatted="false" name="landscape">vodoravni prikaz</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Novi projekt</string>
     <string formatted="false" name="main_menu_programs">Projekti</string>
     <string formatted="false" name="main_menu_help">Pomoć</string>
-    <string formatted="false" name="explore_share">Istraži našu zajednicu</string>
-    <string formatted="false" name="main_menu_upload">Prenesi projekt</string>
     <string formatted="false" name="main_menu_play">Pokreni projekt</string>
     <string formatted="false" name="main_menu_rate_app">Ocijeni nas!</string>
     <string formatted="false" name="main_menu_terms_of_use">Uvjeti korištenja i pružanja usluge</string>
     <string formatted="false" name="main_menu_privacy_policy">Pravila privatnosti</string>
     <string formatted="false" name="main_menu_about">O aplikaciji</string>
-    <string formatted="false" name="main_menu_login">Prijava</string>
-    <string formatted="false" name="main_menu_logout">Odjava</string>
-    <string formatted="false" name="main_menu_scratch_converter">Scratch pretvarač</string>
     <string formatted="false" name="main_menu_play_store_not_installed">Trgovina aplikacija nije pronađena</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">Izrađeno pomoću</string>
-    <string formatted="false" name="marketing_app_details">Detalji o ovoj aplikaciji</string>
-    <string formatted="false" name="marketing_more_on_google_play">Više aplikacija u trgovini aplikacija</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Ups! Otvaranje trgovine Huawei AppGallery nije uspjelo, pokušaj ponovno kasnije.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">NFC oznake</string>
     <!-- Settings activity -->
@@ -211,62 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Proširenje za testiranje</string>
     <string formatted="false" name="preference_description_test_bricks">Omogućuje izradu testova</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Ups! Čini se da je projekt nestao ili ti više nije dostupan.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Ups! Čini se da neki dijelovi projekta nedostaju, pokušaj ponovno kasnije.</string>
-    <string formatted="false" name="error_request_timeout">Ups! Naš poslužitelj nije odgovorio na vrijeme, pokušaj ponovno kasnije.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Ups! Pretvaranje projekta nije uspjelo, pokušaj ponovno kasnije.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Ups! Pretvaranje projekta %1$s nije uspjelo, pokušaj ponovno kasnije.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">Tvoja verzija aplikacije je zastarjela. Naš Scratch pretvarač radi samo s najnovijom verzijom. Ažuriraj aplikaciju.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Ovaj Scratch projekt nije moguće otvoriti. Čini se da je pretvaranje ili preuzimanje Scratch projekta otkazano ili je projekt u međuvremenu preimenovan ili izbrisan.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Projekt se još ne može otvoriti. Pričekaj da se preuzme.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Projekt se još ne može otvoriti. Najprije ga preuzmi, a zatim otvori.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">Projekt %1$s nije moguće pretvoriti. Čini se da je to stari Scratch projekt iz razdoblja prije %2$s. Pokušaj s nekim drugim.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">Ne možeš istodobno pretvarati više od %d projekta. Najprije pričekaj da se završe pretvaranja u tijeku.</item>
-        <item quantity="few">Ne možeš istodobno pretvarati više od %d projekta. Najprije pričekaj da se završe pretvaranja u tijeku.</item>
-        <item quantity="other">Ne možeš istodobno pretvarati više od %d projekata. Najprije pričekaj da se završe pretvaranja u tijeku.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">Projekt se ne može otvoriti jer nije ispravno pretvoren. Pokušaj ga ponovno pretvoriti.</string>
-    <string formatted="false" name="search_failed">Ništa nije pronađeno, pokušaj ponovno kasnije.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">Veza s poslužiteljem je prekinuta.</string>
-    <string formatted="false" name="connection_failed">Trenutačno se ne možeš povezati s poslužiteljem, pokušaj ponovno kasnije.</string>
-    <string formatted="false" name="authentication_failed">Čini se da postoji problem s tvojom vezom s uslugom. Obrati se timu Catrobat.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">%d Scratch projekt dodan je u red čekanja…</item>
-        <item quantity="few">%d Scratch projekta dodana su u red čekanja…</item>
-        <item quantity="other">%d Scratch projekata dodano je u red čekanja…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Pretvaranje Scratch projekta je započelo…</string>
-    <string formatted="false" name="convert">Pretvori</string>
-    <string formatted="false" name="converting">Pretvaranje…</string>
-    <string formatted="false" name="status_scheduled">Zakazano</string>
-    <string formatted="false" name="status_waiting_for_worker">Traži se slobodni procesor… Pričekaj…</string>
-    <string formatted="false" name="status_started">Započeto…</string>
-    <string formatted="false" name="status_conversion_finished">Pretvaranje je završeno</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">U tijeku: %d zadatak</item>
-        <item quantity="few">U tijeku: %d zadatka</item>
-        <item quantity="other">U tijeku: %d zadataka</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">Dovršeno: %d zadatak</item>
-        <item quantity="few">Dovršeno: %d zadatka</item>
-        <item quantity="other">Dovršeno: %d zadataka</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Pretvaranje nije uspjelo!</string>
-    <string formatted="false" name="status_downloading">Preuzimanje…</string>
-    <string formatted="false" name="status_download_finished">Preuzimanje je završeno.</string>
-    <string formatted="false" name="status_download_canceled">Preuzimanje je otkazano!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">U tijeku</string>
-    <string formatted="false" name="scratch_programs_finished_title">Pretvoreni projekti</string>
-    <string formatted="false" name="by_x">autor: %1$s</string>
-    <string formatted="false" name="warning_program_visibility">UPOZORENJE:\nČini se da je ovo privatni projekt. Možeš ga pokušati pretvoriti, ali možda neće uspjeti.</string>
-    <string formatted="false" name="instructions">Upute</string>
-    <string formatted="false" name="notes_and_credits">Bilješke i zasluge</string>
-    <string formatted="false" name="shared_at_x">Podijeljeno: %1$s</string>
-    <string formatted="false" name="modified_at_x">Promijenjeno: %1$s</string>
-    <string formatted="false" name="remixes">Remiksi</string>
     <!--  -->
     <string formatted="false" name="author">Autor:</string>
     <string formatted="false" name="screen_size">Veličina pozornice:</string>
@@ -296,7 +221,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">Za korištenje naše aplikacije potrebno je prihvatiti naše Uvjete korištenja i pružanja usluge. Ako se s time ne osjećaš ugodno, možeš koristiti naše besplatne web-usluge na</string>
     <string formatted="false" name="wtf_error">Došlo je do neočekivane pogreške: primjer projekta nije moguće vratiti.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Došlo je do pogreške tijekom kopiranja projekta</string>
@@ -313,7 +237,6 @@
     <string formatted="false" name="am_copy">Kopiraj</string>
     <string formatted="false" name="am_delete">Izbriši</string>
     <string formatted="false" name="am_rename">Preimenuj</string>
-    <string formatted="false" name="am_convert">Pretvori</string>
     <string formatted="false" name="am_merge">Spoji</string>
     <string formatted="false" name="dialog_confirm_delete">Ovo ne možeš poništiti!</string>
     <string formatted="false" name="list_headline_sprites">Likovi i objekti</string>
@@ -644,11 +567,6 @@
     <string formatted="false" name="note_picker_title">Odabir note</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">Ocijeni aplikaciju</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Ako ti se sviđa ova aplikacija, ocijeni nas u trgovini aplikacija.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Sada</string>
-    <string formatted="false" name="rating_dialog_rate_later">Kasnije</string>
-    <string formatted="false" name="rating_dialog_rate_never">Nikada</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Uvjeti korištenja i pružanja usluge</string>
@@ -670,12 +588,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Nema mreže</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Prenesi projekt</string>
-    <string formatted="false" name="upload_description">Opis:</string>
-    <string formatted="false" name="upload_notes_and_credits">Bilješke i zasluge:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Kako je nastao ovaj projekt? Jesu li u njemu korištene ideje, skripte ili crteži drugih ljudi? Ovdje im zahvali.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Odaberi najviše tri kategorije</string>
-    <string formatted="false" name="upload_tags_maximum_error">Nije moguće odabrati više od 3 oznake.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Izvezi projekt</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -714,29 +626,8 @@
     <string formatted="false" name="play_scene_dialog_current">Trenutna scena (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Korisničko ime</string>
-    <string formatted="false" name="password">Lozinka</string>
-    <string formatted="false" name="reset_password">Ponovno postavi lozinku</string>
-    <string formatted="false" name="register_terms">Registracijom prihvaćaš naše</string>
-    <string formatted="false" name="register_code_terms_of_use_text">Uvjete korištenja i pružanja usluge</string>
-    <string formatted="false" name="login">Prijava</string>
-    <string formatted="false" name="register">Registracija</string>
-    <string formatted="false" name="sign_in_or">ili</string>
-    <string formatted="false" name="show_password">Prikaži lozinku</string>
-    <string formatted="false" name="sign_in_error">Došlo je do pogreške tijekom prijave.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Pogrešno korisničko ime ili lozinka.</string>
-    <string formatted="false" name="sign_in_account_suspended">Tvoj je račun suspendiran, pa se trenutačno ne možeš prijaviti.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Pogreška pri prijavi putem Googlea. Status: %s</string>
-    <string formatted="false" name="error_register_empty_username">Korisničko ime je prazno</string>
-    <string formatted="false" name="error_register_invalid_username">Korisničko ime smije sadržavati samo slova (a–z), brojke (0–9), crtice (-), podvlake (_) i točke (.).</string>
-    <string formatted="false" name="error_register_empty_password">Polje za lozinku je prazno</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Lozinka mora imati najmanje 6 znakova</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">Projekt postoji.</string>
-    <string formatted="false" name="overwrite_text">Projekt s ovim nazivom već postoji.</string>
-    <string formatted="false" name="overwrite_replace">Prepiši projekt</string>
-    <string formatted="false" name="overwrite_rename">Odaberi novi naziv</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Pjesma bez naziva</string>
@@ -1258,35 +1149,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Slika za pregled je spremljena</string>
-    <string formatted="false" name="notification_download_project_cancel">Otkaži preuzimanje projekta</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Preuzimanje ili ponovno pretvaranje projekta je otkazano</string>
-    <string formatted="false" name="notification_upload_title_pending">"Prijenos"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Pogledaj"</string>
-    <string formatted="false" name="notification_upload_pending">Prijenos je u tijeku</string>
-    <string formatted="false" name="notification_upload_finished">Prijenos je uspio</string>
-    <string formatted="false" name="notification_upload_rejected">Preneseni projekt je odbijen</string>
-    <string formatted="false" name="notification_upload_retry">Pokušaj ponovno</string>
-    <string formatted="false" name="notification_open_play_store">Otvori trgovinu aplikacija</string>
-    <string formatted="false" name="notification_download_title_pending">"Preuzimanje"</string>
-    <string formatted="false" name="notification_download_pending">Preuzimanje je u tijeku</string>
     <string formatted="false" name="notification_download_finished">Preuzimanje je uspjelo</string>
-    <string formatted="false" name="notification_title_open">"Otvori"</string>
-    <string formatted="false" name="size_of_project">Veličina:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Ova aplikacija treba zatražena dopuštenja za ispravan rad. Npr. blok Kamera treba pristup kameri uređaja, element formule \"lokacija\" treba pristup senzoru geolokacije uređaja, a za uvoz i izvoz projekata u lokalnu memoriju i iz nje aplikacija treba pristup za čitanje i pisanje. Dopuštenja uvijek možeš promijeniti u postavkama uređaja.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Došlo je do pogreške tijekom prijenosa projekta.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Previše prijenosa. Pričekaj nekoliko minuta i pokušaj ponovno.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Potvrdi svoju adresu e-pošte prije dijeljenja projekta. Poslali smo ti poveznicu za potvrdu.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">Tvoj je račun suspendiran, pa trenutačno ne možeš dijeliti projekte.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Prije dijeljenja projekata tvoji roditelji još moraju potvrditi tvoj račun.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Dovrši registraciju prije dijeljenja projekta.</string>
-    <string formatted="false" name="error_project_upload_login_required">Tvoja je sesija istekla. Ponovno se prijavi i pokušaj ponovno prenijeti projekt.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">Veličina projekta od %1$s premašuje ograničenje prijenosa od %2$s MB. Smanji veličinu projekta prije dijeljenja.</string>
-    <string formatted="false" name="error_project_download">Došlo je do pogreške tijekom preuzimanja projekta.</string>
-    <string formatted="false" name="error_project_already_in_queue">"Projekt %s već je u redu čekanja."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Preuzimanje nije moguće pokrenuti, čini se da postoji problem s našim poslužiteljem."</string>
     <string formatted="false" name="error_new_project">Došlo je do pogreške tijekom izrade novog projekta.</string>
     <string formatted="false" name="error_rename_scene">Došlo je do pogreške tijekom preimenovanja scene.</string>
     <string formatted="false" name="error_load_project">Došlo je do pogreške tijekom učitavanja projekta.</string>
@@ -1294,7 +1162,6 @@
     <string formatted="false" name="error_internet_connection">Došlo je do nepoznate pogreške. Provjeri internetsku vezu.</string>
     <string formatted="false" name="error_project_compatibility">Projekt nije kompatibilan s ovom verzijom aplikacije.</string>
     <string formatted="false" name="error_outdated_version">Ova verzija aplikacije je zastarjela. Ažurirati sada?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">Ne možeš prenijeti projekt s nazivom \"%s\". Preimenuj projekt.</string>
     <string formatted="false" name="error_upload_default_project">Ne možeš prenijeti nepromijenjeni primjer projekta. Promijeni nešto i pokušaj ponovno.</string>
     <string formatted="false" name="error_adding_brick">Došlo je do pogreške tijekom dodavanja ovog bloka.</string>
     <string formatted="false" name="error_copying_brick">Došlo je do pogreške tijekom kopiranja ovog bloka.</string>
@@ -1307,7 +1174,6 @@
     <string formatted="false" name="error_gps_not_available">Podaci o geolokaciji nisu dostupni.</string>
     <string formatted="false" name="error_set_description">Došlo je do pogreške tijekom spremanja novog opisa.</string>
     <string formatted="false" name="error_set_notes_and_credits">Došlo je do pogreške tijekom spremanja novih bilješki i zasluga.</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp nije instaliran</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Ova se skripta ne može dodati u Chromecast projekt.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -2025,16 +1891,8 @@
     <string formatted="false" name="deletion_alert_title">Izbrisati?</string>
     <string formatted="false" name="deletion_alert_text">Brisanje varijable ili liste koja se još koristi može uzrokovati pogreške. Ovo ne možeš poništiti!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">Tvoj se projekt prenosi na stranicu za dijeljenje aplikacije, gdje ga drugi mogu koristiti i preuzeti. Svoj projekt možeš preuzeti i kao samostalnu aplikaciju.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">Obrada na poslužitelju…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Prijenos nije uspio. Funkcija prijenosa trenutačno nije dostupna. Pokušaj ponovno kasnije.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Prikaži projekt</string>
-    <string name="upload_progress_percent">%1$d %%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Projekt koji pokušavaš prenijeti već postoji na platformi zajednice u potpuno istom obliku. Prije prijenosa svog remiksa promijeni projekt, najbolje tako da ga poboljšaš.</string>
-    <string formatted="false" name="unchanged_upload_info">Razmisli o tome da izvornom autoru napišeš nekoliko lijepih riječi u odjeljku Zasluge na stranici zajednice ili u mogućnostima projekta. Imaj na umu da će korisnik dobiti obavijest nakon tvog uspješnog prijenosa.</string>
-    <string formatted="false" name="unchanged_upload_url">Više o remiksima saznaj na %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Razumijem</string>
@@ -2060,7 +1918,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">Nema internetske veze. Provjeri jesu li uključeni Wi-Fi ili mobilni podaci.</string>
     <string formatted="false" name="edit">Uredi</string>
     <string formatted="false" name="data_value">Vrijednost</string>
     <string formatted="false" name="category_recently_used">Nedavno korišteno</string>

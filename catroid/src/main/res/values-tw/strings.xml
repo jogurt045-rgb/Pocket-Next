@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Ɛdi hɔ</string>
     <string formatted="false" name="ok">OK</string>
     <string formatted="false" name="done">Awie</string>
-    <string formatted="false" name="close">To mu</string>
     <string formatted="false" name="assistant">Ɔboafoɔ</string>
     <string formatted="false" name="yes">Aane</string>
     <string formatted="false" name="no">Daabi</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Gyaa ne nyinaa</string>
     <string formatted="false" name="skip">twa so</string>
     <string formatted="false" name="warning">Kɔkɔbɔ</string>
-    <string formatted="false" name="loading">Ɛreyɛ krado…</string>
     <string formatted="false" name="search_hint">Hwehwɛ</string>
     <string formatted="false" name="backpack_add">Fa gu kotokuo mu</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">Dwumadie a wotwee no tie wo nne wɔ akyiri, na ɛsan de data kɔ intanɛt so. Ebia ɛnni bɔne biara, na ɛho hia na ama dwumadie no ayɛ adwuma sɛdeɛ ɛsɛ. Nanso mesrɛ wo, hwɛ sɛ deɛ woka berɛ a dwumadie no rekɔ so no nni asiane biara. Sɛ wonnye nni a, mesrɛ wo pepa dwumadie a wotwee no. Sɛ wogye di pintinn sɛ ɛwɔ asiane a, wobɛtumi abɔ dwumadie no ho amaneɛ wɔ ne krataafa so wɔ Catrobat kuo no wɛbsaet so.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Fa to intanɛt so a wonsesa hwee</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Sesa keys no na fa to intanɛt so</string>
-    <string formatted="false" name="api_replacement_dialog_warning">Dwumadie no wɔ blɔk a ɛkɔ intanɛt so, na ɛte sɛ API keys nso wɔ mu. Mesrɛ wo hwɛ %1s na hunu deɛ enti a ɛwɔ asiane sɛ wode keys yi bɛto intanɛt so.</string>
-    <string formatted="false" name="api_replacement">hyɛ API key wɔ ha</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">Woafiri mu yie</string>
     <string formatted="false" name="degrees">digrii</string>
     <string formatted="false" name="background">Akyiri mfonini</string>
     <string formatted="false" name="landscape">ɛda hɔ</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Dwumadie foforɔ</string>
     <string formatted="false" name="main_menu_programs">Dwumadie ahodoɔ</string>
     <string formatted="false" name="main_menu_help">Mmoa</string>
-    <string formatted="false" name="explore_share">Hwehwɛ yɛn kuo no mu</string>
-    <string formatted="false" name="main_menu_upload">Fa dwumadie to intanɛt so</string>
     <string formatted="false" name="main_menu_play">Hyɛ dwumadie ase</string>
     <string formatted="false" name="main_menu_rate_app">Ka wo adwene kyerɛ yɛn!</string>
     <string formatted="false" name="main_menu_terms_of_use">Mmara a ɛfa app yi ho</string>
     <string formatted="false" name="main_menu_privacy_policy">Kokoam nsɛm ho mmara</string>
     <string formatted="false" name="main_menu_about">App yi ho nsɛm</string>
-    <string formatted="false" name="main_menu_login">Wura mu</string>
-    <string formatted="false" name="main_menu_logout">Firi mu</string>
-    <string formatted="false" name="main_menu_scratch_converter">Scratch sesafoɔ</string>
     <string formatted="false" name="main_menu_play_store_not_installed">Yɛanhunu app store</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">Wɔde yɛeɛ</string>
-    <string formatted="false" name="marketing_app_details">App yi ho nsɛm kɔkɔɔ</string>
-    <string formatted="false" name="marketing_more_on_google_play">Apps foforɔ wɔ app store so</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Ao! Yɛantumi ammue Huawei AppGallery. Mesrɛ wo, san bɔ mmɔden akyire yi.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">NFC tag ahodoɔ</string>
     <!-- Settings activity -->
@@ -211,58 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Sɔhwɛ ntrɛmu</string>
     <string formatted="false" name="preference_description_test_bricks">Ma wotumi yɛ sɔhwɛ</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Ao! Ɛte sɛ dwumadie no ayera, anaa ebia wonnya kwan nkɔ mu bio.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Ao! Ɛte sɛ dwumadie no afa bi nni hɔ. Mesrɛ wo, san bɔ mmɔden akyire yi.</string>
-    <string formatted="false" name="error_request_timeout">Ao! Yɛn server no annye so ntɛm. Mesrɛ wo, san bɔ mmɔden akyire yi.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Ao! Yɛantumi ansesa dwumadie no. Mesrɛ wo, san bɔ mmɔden akyire yi.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Ao! Yɛantumi ansesa %1$s. Mesrɛ wo, san bɔ mmɔden akyire yi.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">App yi a wowɔ no ayɛ dada. Yɛn Scratch sesafoɔ yɛ adwuma wɔ app no foforɔ a ɛtwa toɔ no so nko ara. Mesrɛ wo, yɛ app no foforɔ.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Mantumi ammue Scratch dwumadie yi. Ɛte sɛ wogyae Scratch dwumadie no nsesaeɛ/ntweeɛ no, anaa wosesaa dwumadie no din/wopepaa no wɔ saa berɛ no mu.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Wontumi mmue dwumadie no seesei. Mesrɛ wo, twɛn kɔsi sɛ wobɛtwe no awie.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Wontumi mmue dwumadie no seesei. Mesrɛ wo, di kan twe no na afei bue no.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">Mantumi ansesa %1$s. Ɛte sɛ ɛyɛ Scratch dwumadie dada a wɔyɛeɛ ansa na %2$s reba. Mesrɛ wo, sɔ foforɔ hwɛ.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">Wontumi nsesa dwumadie boro %d prɛko pɛ. Mesrɛ wo, twɛn kɔsi sɛ nsesaeɛ a ɛrekɔ so no bɛwie.</item>
-        <item quantity="other">Wontumi nsesa dwumadie boro %d prɛko pɛ. Mesrɛ wo, twɛn kɔsi sɛ nsesaeɛ a ɛrekɔ so no bɛwie.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">Wontumi mmue dwumadie no, ɛfiri sɛ wɔansesa no yie. Mesrɛ wo, san sesa no bio.</string>
-    <string formatted="false" name="search_failed">Yɛanhunu hwee. Mesrɛ wo, san hwehwɛ akyire yi.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">Nkitahodie a ɛne server no ntam no atwa mu.</string>
-    <string formatted="false" name="connection_failed">Yɛntumi mfa wo nkɔ server no so seesei. Mesrɛ wo, san bɔ mmɔden akyire yi.</string>
-    <string formatted="false" name="authentication_failed">Ɛte sɛ ɔhaw bi wɔ wo ne adwumayɛbea no ntam nkitahodie no mu. Mesrɛ wo, ne Catrobat kuo no nkasa.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">Yɛde Scratch dwumadie %d aka deɛ ɛretwɛn no ho…</item>
-        <item quantity="other">Yɛde Scratch dwumadie %d aka deɛ ɛretwɛn no ho…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Yɛafiri ase resesa Scratch dwumadie no…</string>
-    <string formatted="false" name="convert">Sesa</string>
-    <string formatted="false" name="converting">Ɛresesa…</string>
-    <string formatted="false" name="status_scheduled">Ɛretwɛn</string>
-    <string formatted="false" name="status_waiting_for_worker">Yɛrehwehwɛ adwumayɛfoɔ a ɔnni adwuma… Mesrɛ wo, twɛn…</string>
-    <string formatted="false" name="status_started">Yɛafiri ase…</string>
-    <string formatted="false" name="status_conversion_finished">Nsesaeɛ no awie</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">Ɛrekɔ so: adwuma %d</item>
-        <item quantity="other">Ɛrekɔ so: nnwuma %d</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">Awie: adwuma %d</item>
-        <item quantity="other">Awie: nnwuma %d</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Nsesaeɛ no anyɛ yie!</string>
-    <string formatted="false" name="status_downloading">Ɛretwe…</string>
-    <string formatted="false" name="status_download_finished">Ntweeɛ no awie.</string>
-    <string formatted="false" name="status_download_canceled">Wɔagyae ntweeɛ no!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">Ɛrekɔ so</string>
-    <string formatted="false" name="scratch_programs_finished_title">Dwumadie a wɔasesa</string>
-    <string formatted="false" name="by_x">ɛfiri %1$s</string>
-    <string formatted="false" name="warning_program_visibility">KƆKƆBƆ:\nƐte sɛ yei yɛ kokoam dwumadie. Wobɛtumi asɔ ahwɛ sɛ wobɛsesa no, nanso ebia ɛrenyɛ adwuma.</string>
-    <string formatted="false" name="instructions">Akwankyerɛ</string>
-    <string formatted="false" name="notes_and_credits">Nsɛm ne aseda</string>
-    <string formatted="false" name="shared_at_x">Wɔkyɛeɛ: %1$s</string>
-    <string formatted="false" name="modified_at_x">Wɔsesaeɛ: %1$s</string>
-    <string formatted="false" name="remixes">Remix ahodoɔ</string>
     <!--  -->
     <string formatted="false" name="author">Ɔyɛfoɔ:</string>
     <string formatted="false" name="screen_size">Agoprama kɛseɛ:</string>
@@ -289,7 +218,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">Sɛ wopɛ sɛ wode yɛn app di dwuma a, ɛsɛ sɛ wogye yɛn mmara no tom. Nanso sɛ ɛnyɛ wo fɛ sɛ wobɛyɛ saa a, wobɛtumi de yɛn intanɛt so nneɛma a ɛyɛ kwa no adi dwuma wɔ</string>
     <string formatted="false" name="wtf_error">Mfomsoɔ bi a yɛanhwɛ kwan asi: mantumi ansan amfa dwumadie nhwɛsoɔ no amma.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Mfomsoɔ bi sii berɛ a na yɛrekɔpi dwumadie no</string>
@@ -306,7 +234,6 @@
     <string formatted="false" name="am_copy">Kɔpi</string>
     <string formatted="false" name="am_delete">Pepa</string>
     <string formatted="false" name="am_rename">Sesa din</string>
-    <string formatted="false" name="am_convert">Sesa</string>
     <string formatted="false" name="am_merge">Ka bom</string>
     <string formatted="false" name="dialog_confirm_delete">Wontumi nsan yei nkɔ akyi!</string>
     <string formatted="false" name="list_headline_sprites">Agodifoɔ</string>
@@ -606,11 +533,6 @@
     <string formatted="false" name="note_picker_title">Nnwom nsɛnkyerɛnne yifoɔ</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">Ka wo adwene wɔ app no ho</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Sɛ app yi yɛ wo dɛ a, mesrɛ wo ka wo adwene kyerɛ yɛn wɔ app store so.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Seesei</string>
-    <string formatted="false" name="rating_dialog_rate_later">Akyire yi</string>
-    <string formatted="false" name="rating_dialog_rate_never">Daabi da</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Mmara a ɛfa app yi ho</string>
@@ -632,12 +554,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Intanɛt nni hɔ</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Fa dwumadie to intanɛt so</string>
-    <string formatted="false" name="upload_description">Nkyerɛmu:</string>
-    <string formatted="false" name="upload_notes_and_credits">Nsɛm ne aseda:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Ɔkwan bɛn so na woyɛɛ dwumadie yi? Wode afoforɔ adwene, skrip anaa mfonini dii dwuma? Da wɔn ase wɔ ha.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Mesrɛ wo, yi akuo mmiɛnsa anaa deɛ ɛnsene saa</string>
-    <string formatted="false" name="upload_tags_maximum_error">Wontumi nyi tags boro 3.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Fa dwumadie kɔ abɔnten</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -676,29 +592,8 @@
     <string formatted="false" name="play_scene_dialog_current">Ɔfa a ɛwɔ hɔ seesei (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Ɔdefoɔ din</string>
-    <string formatted="false" name="password">Ahintasɛm</string>
-    <string formatted="false" name="reset_password">Yɛ ahintasɛm foforɔ</string>
-    <string formatted="false" name="register_terms">Sɛ wokyerɛw wo din a, na wopene yɛn</string>
-    <string formatted="false" name="register_code_terms_of_use_text">Mmara a ɛfa app yi ho</string>
-    <string formatted="false" name="login">Wura mu</string>
-    <string formatted="false" name="register">Kyerɛw wo din</string>
-    <string formatted="false" name="sign_in_or">anaa</string>
-    <string formatted="false" name="show_password">Kyerɛ ahintasɛm no</string>
-    <string formatted="false" name="sign_in_error">Biribi anyɛ yie berɛ a na worewura mu.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Ɔdefoɔ din anaa ahintasɛm no nteɛ.</string>
-    <string formatted="false" name="sign_in_account_suspended">Yɛasiw wo akawnt no kwan, enti seesei worentumi nwura mu.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Google wuramu mfomsoɔ. Tebea: %s</string>
-    <string formatted="false" name="error_register_empty_username">Ɔdefoɔ din nni hɔ</string>
-    <string formatted="false" name="error_register_invalid_username">Ɛsɛ sɛ ɔdefoɔ din no wɔ nkyerɛwnsɛm (a–z), nɔma (0–9), dashes (-), underscores (_), ne periods (.) nko ara.</string>
-    <string formatted="false" name="error_register_empty_password">Ahintasɛm baabi no da mpan</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Ɛsɛ sɛ ahintasɛm no wɔ nkyerɛwnsɛm 6 anaa deɛ ɛboro saa</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">Dwumadie no wɔ hɔ dada.</string>
-    <string formatted="false" name="overwrite_text">Dwumadie a ne din te saa wɔ hɔ dada.</string>
-    <string formatted="false" name="overwrite_replace">Fa foforɔ si dwumadie no ananmu</string>
-    <string formatted="false" name="overwrite_rename">Yi din foforɔ</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Nnwom a enni din</string>
@@ -1213,35 +1108,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Yɛakora mfonini a wode hwɛ kan no so</string>
-    <string formatted="false" name="notification_download_project_cancel">Gyae dwumadie ntweeɛ</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Wɔagyae dwumadie ntweeɛ/nsesaeɛ</string>
-    <string formatted="false" name="notification_upload_title_pending">"Ɛde reto intanɛt so"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Hwɛ"</string>
-    <string formatted="false" name="notification_upload_pending">Ɛde reto intanɛt so</string>
-    <string formatted="false" name="notification_upload_finished">Yɛde ato intanɛt so yie</string>
-    <string formatted="false" name="notification_upload_rejected">Wɔapo dwumadie a wode too intanɛt so no</string>
-    <string formatted="false" name="notification_upload_retry">San bɔ mmɔden</string>
-    <string formatted="false" name="notification_open_play_store">Bue app store</string>
-    <string formatted="false" name="notification_download_title_pending">"Ɛretwe"</string>
-    <string formatted="false" name="notification_download_pending">Ɛretwe</string>
     <string formatted="false" name="notification_download_finished">Ntweeɛ no ayɛ yie</string>
-    <string formatted="false" name="notification_title_open">"Bue"</string>
-    <string formatted="false" name="size_of_project">Kɛseɛ:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">App yi hia kwan a ɛrebisa no na ama ayɛ adwuma yie. Sɛ nhwɛsoɔ no, Kamera blɔk no hia kwan na ɛde afidie no kamera adi dwuma, fɔmula ade \"baabi a wowɔ\" no hia kwan na ɛde afidie no GPS sɛnsa adi dwuma, na sɛ ɛbɛfa dwumadie aba mu anaa de akɔ abɔnten afiri afidie no korabea mu a, app no hia kwan na ɛkenkan na ɛkyerɛw wɔ hɔ. Wobɛtumi asesa kwan yi daa wɔ w\'afidie no nhyehyɛeɛ mu.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Biribi anyɛ yie berɛ a na yɛde dwumadie no reto intanɛt so.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Woato pii dodo. Mesrɛ wo, twɛn simma kakra na san bɔ mmɔden.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Mesrɛ wo, si wo e-mail address no so dua ansa na wo kyɛ dwumadie. Yɛde link bi akɔma wo sɛ wode bɛsi so dua.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">Yɛasiw wo akawnt no kwan, enti seesei worentumi nkyɛ dwumadie biara.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Ɛsɛ sɛ wo awofoɔ si wo akawnt no so dua ansa na woatumi akyɛ dwumadie.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Mesrɛ wo, wie wo din kyerɛw no ansa na wo kyɛ dwumadie.</string>
-    <string formatted="false" name="error_project_upload_login_required">Wo berɛ no atwam. Mesrɛ wo, san wura mu na san bɔ mmɔden sɛ wode bɛto intanɛt so.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">Dwumadie no kɛseɛ yɛ %1$s, ɛboro %2$s MB a ɛyɛ anohyeto ma intanɛt so de-to. Mesrɛ wo, te dwumadie no so ansa na wo kyɛ.</string>
-    <string formatted="false" name="error_project_download">Biribi anyɛ yie berɛ a na yɛretwe dwumadie no.</string>
-    <string formatted="false" name="error_project_already_in_queue">"Dwumadie %s retwɛn dada."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Yɛantumi amfi wo ntweeɛ no ase, ɛte sɛ ɔhaw bi wɔ yɛn server no so."</string>
     <string formatted="false" name="error_new_project">Biribi anyɛ yie berɛ a na yɛreyɛ dwumadie foforɔ.</string>
     <string formatted="false" name="error_rename_scene">Biribi anyɛ yie berɛ a na yɛresesa ɔfa no din.</string>
     <string formatted="false" name="error_load_project">Biribi anyɛ yie berɛ a na yɛrebue dwumadie no.</string>
@@ -1249,7 +1121,6 @@
     <string formatted="false" name="error_internet_connection">Mfomsoɔ bi a yɛnnim asi. Hwɛ wo intanɛt nkitahodie.</string>
     <string formatted="false" name="error_project_compatibility">Dwumadie no ne app yi version yi nhyia.</string>
     <string formatted="false" name="error_outdated_version">App version yi ayɛ dada. Wopɛ sɛ woyɛ no foforɔ seesei?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">Wontumi mfa dwumadie a ne din yɛ \"%s\" nto intanɛt so. Mesrɛ wo, sesa dwumadie no din.</string>
     <string formatted="false" name="error_upload_default_project">Wontumi mfa dwumadie nhwɛsoɔ a wonsesaa hwee nto intanɛt so. Mesrɛ wo, sesa biribi na san bɔ mmɔden.</string>
     <string formatted="false" name="error_adding_brick">Biribi anyɛ yie berɛ a na yɛde blɔk yi reka ho.</string>
     <string formatted="false" name="error_copying_brick">Biribi anyɛ yie berɛ a na yɛrekɔpi blɔk yi.</string>
@@ -1262,7 +1133,6 @@
     <string formatted="false" name="error_gps_not_available">Baabi a wowɔ ho data nni hɔ.</string>
     <string formatted="false" name="error_set_description">Biribi anyɛ yie berɛ a na yɛrekora nkyerɛmu foforɔ no so.</string>
     <string formatted="false" name="error_set_notes_and_credits">Biribi anyɛ yie berɛ a na yɛrekora nsɛm ne aseda foforɔ no so.</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp nni afidie no so</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Wontumi mfa skrip yi nka Chromecast dwumadie ho.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1980,16 +1850,8 @@
     <string formatted="false" name="deletion_alert_title">Pepa?</string>
     <string formatted="false" name="deletion_alert_text">Sɛ wopepa nsesadeɛ anaa ntoatoasoɔ a wɔda so de di dwuma a, ɛbɛtumi de mfomsoɔ aba. Wontumi nsan yei nkɔ akyi!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">Yɛde wo dwumadie reto app no kyɛbea wɛbsaet so, baabi a afoforɔ bɛtumi de adi dwuma na wɔatwe. Wobɛtumi nso atwe wo dwumadie no sɛ app a ɛgyina ne ho.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">Yɛreyɛ ho adwuma wɔ server no so…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Yɛantumi amfa anto intanɛt so. Seesei de wode to intanɛt so no nni hɔ. Mesrɛ wo, san bɔ mmɔden akyire yi.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Kyerɛ dwumadie no</string>
-    <string name="upload_progress_percent">%1$d%%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Dwumadie a worepɛ sɛ wode to intanɛt so no wɔ kuo no wɛbsaet so dada pɛpɛɛpɛ saa ara. Mesrɛ wo, sesa wo dwumadie no, ne titire no ma ɛnyɛ yie kɛseɛ, ansa na wode remix no ato intanɛt so.</string>
-    <string formatted="false" name="unchanged_upload_info">Mesrɛ wo, susu sɛ wobɛkyerɛw nsɛm pa kakra ama ɔyɛfoɔ a ɔdi kan no wɔ Aseda fa no mu wɔ kuo no wɛbsaet so anaa wɔ dwumadie nhyehyɛeɛ mu. Hyɛ no nsow sɛ ɔbɛnya amaneɛbɔ sɛ wode adwuma no ato intanɛt so yie a.</string>
-    <string formatted="false" name="unchanged_upload_url">Sɛ wopɛ sɛ wohunu remix ho nsɛm pii a, mesrɛ wo, kɔ %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Mate aseɛ</string>
@@ -2015,7 +1877,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">Intanɛt nni hɔ. Hwɛ sɛ Wi-Fi anaa mobile data reyɛ adwuma.</string>
     <string formatted="false" name="edit">Sesa</string>
     <string formatted="false" name="data_value">Boɔ</string>
     <string formatted="false" name="category_recently_used">Deɛ wode dii dwuma nnansa yi</string>

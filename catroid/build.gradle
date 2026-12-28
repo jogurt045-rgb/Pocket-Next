@@ -38,7 +38,6 @@ buildscript {
 
 plugins {
     id "io.gitlab.arturbosch.detekt" version "1.23.7"
-    id 'com.google.devtools.ksp' version '2.0.21-1.0.25' apply true
     id 'checkstyle'
 }
 
@@ -63,9 +62,7 @@ ext {
     espressoVersion = '3.6.1'
     playServicesVersion = '18.1.1'
     cameraXVersion = '1.4.0'
-    room_version = "2.6.1"
     coroutines_version = '1.9.0'
-    work_manager_version = '2.9.1'
 }
 
 apply plugin: 'com.android.application'
@@ -167,10 +164,7 @@ android {
         println "VersionCode is $versionCode"
         println "VersionName is $versionName"
         manifestPlaceholders += [appName: manifestAppName,
-                                 appIcon: manifestAppIcon,
-                                 intentFilterScheme: "https",
-                                 intentFilterHost: "share.catrobat.org",
-                                 intentFilterPathPattern: "/.*/project/.*"]
+                                 appIcon: manifestAppIcon]
 
         buildConfigField "String", "GIT_COMMIT_INFO", "\"${getGitCommitInfo()}\""
         buildConfigField "String", "WEB_TEST_URL", "\"" + project.getProperties().get('webTestUrl') + "\""
@@ -218,12 +212,6 @@ android {
         resValue "string", "FEATURE_AI_PREFERENCES_ENABLED", "false"
         resValue "string", "SNACKBAR_HINTS_ENABLED", "false"
         resValue "string", "DEBUG_MODE", "false"
-
-        javaCompileOptions {
-            annotationProcessorOptions {
-                arguments += ["room.schemaLocation": "$projectDir/schemas".toString()]
-            }
-        }
     }
 
     testOptions {
@@ -409,10 +397,6 @@ dependencies {
     implementation ('com.esotericsoftware:kryo:5.1.1')
     implementation 'id.zelory:compressor:2.1.1'
     implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
-    // WorkManager
-    implementation "androidx.work:work-runtime-ktx:$work_manager_version"
-    implementation "androidx.work:work-runtime:$work_manager_version"
-
     // Kotlin
     implementation "org.jetbrains.kotlin:kotlin-stdlib:$kotlin_version"
     implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:$coroutines_version"
@@ -446,12 +430,8 @@ dependencies {
     implementation "io.insert-koin:koin-androidx-fragment:$koin_version"
     implementation "io.insert-koin:koin-androidx-scope:$koin_version"
 
-    // Retrofit
-    implementation 'com.squareup.retrofit2:retrofit:2.9.0'
-    // retrofit moshi converter
-    implementation 'com.squareup.retrofit2:converter-moshi:2.7.1'
-    // Moshi Kotlin support (reflection adapter for Kotlin data classes)
-    implementation 'com.squareup.moshi:moshi-kotlin:1.15.1'
+    // OkHttp (web request bricks and media library)
+    implementation 'com.squareup.okhttp3:okhttp:3.14.9'
     // Glide (Images downloader)
     implementation 'com.github.bumptech.glide:glide:4.11.0'
 
@@ -459,13 +439,6 @@ dependencies {
     implementation "androidx.lifecycle:lifecycle-extensions:$lifecycle_version"
     implementation "androidx.lifecycle:lifecycle-livedata-ktx:$lifecycle_version"
     implementation "androidx.lifecycle:lifecycle-runtime-ktx:$lifecycle_version"
-
-    // Room
-    implementation("androidx.room:room-runtime:$room_version")
-    ksp("androidx.room:room-compiler:$room_version")
-
-    // Kotlin Extensions and Coroutines support for Room
-    implementation("androidx.room:room-ktx:$room_version")
 
     // Encrypted shared preferences
     implementation("androidx.security:security-crypto:1.0.0")
@@ -529,8 +502,6 @@ dependencies {
     natives "com.badlogicgames.gdx:gdx-box2d-platform:$gdxVersion:natives-armeabi-v7a"
     natives "com.badlogicgames.gdx:gdx-box2d-platform:$gdxVersion:natives-arm64-v8a"
 
-    implementation "com.google.android.gms:play-services-auth:17.0.0"
-
     androidTestImplementation('tools.fastlane:screengrab:2.1.1') {
         // https://issuetracker.google.com/issues/123060356
         exclude group: 'com.android.support.test.uiautomator', module: 'uiautomator-v18'
@@ -573,8 +544,6 @@ dependencies {
     androidTestImplementation 'androidx.test.uiautomator:uiautomator:2.2.0'
 
     // Room Test helpers
-    testImplementation("androidx.room:room-testing:$room_version")
-    androidTestImplementation("androidx.room:room-testing:$room_version")
 }
 
 static def getGitCommitInfo() {

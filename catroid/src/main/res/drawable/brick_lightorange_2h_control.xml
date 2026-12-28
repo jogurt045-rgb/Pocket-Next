@@ -21,35 +21,7 @@
   ~ You should have received a copy of the GNU Affero General Public License
   ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
   -->
-<!-- Expressive script header: rounded block with a raised hat -->
-<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item
-        android:gravity="top|left"
-        android:top="6dp"
-        android:width="136dp"
-        android:height="44dp">
-        <shape android:shape="rectangle">
-            <solid android:color="@color/brick_color_lightorange" />
-            <corners android:topLeftRadius="28dp" android:topRightRadius="28dp" />
-        </shape>
-    </item>
-    <item android:top="22dp" android:bottom="6dp">
-        <shape android:shape="rectangle">
-            <solid android:color="@color/brick_color_lightorange" />
-            <corners android:topRightRadius="24dp" android:bottomLeftRadius="18dp" android:bottomRightRadius="18dp" />
-        </shape>
-    </item>
-    <item
-        android:gravity="bottom|left"
-        android:left="24dp">
-        <vector
-            android:width="22dp"
-            android:height="7dp"
-            android:viewportWidth="22"
-            android:viewportHeight="7">
-            <path
-                android:fillColor="@color/brick_color_lightorange"
-                android:pathData="M0,0H22V1C20.5,1 20,2 19.5,3.5C18.5,6 17.5,7 16,7H6C4.5,7 3.5,6 2.5,3.5C2,2 1.5,1 0,1Z" />
-        </vector>
-    </item>
-</layer-list>
+<drawable xmlns:app="http://schemas.android.com/apk/res-auto"
+    class="org.catrobat.catroid.ui.BlockDrawable"
+    app:blockColor="@color/brick_color_lightorange"
+    app:blockShape="header" />

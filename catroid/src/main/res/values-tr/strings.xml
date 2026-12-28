@@ -39,7 +39,6 @@
     <string formatted="false" name="next">İleri</string>
     <string formatted="false" name="ok">Tamam</string>
     <string formatted="false" name="done">Tamam</string>
-    <string formatted="false" name="close">Kapat</string>
     <string formatted="false" name="assistant">Asistan</string>
     <string formatted="false" name="yes">Evet</string>
     <string formatted="false" name="no">Hayır</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Seçimi kaldır</string>
     <string formatted="false" name="skip">atla</string>
     <string formatted="false" name="warning">Uyarı</string>
-    <string formatted="false" name="loading">Yükleniyor…</string>
     <string formatted="false" name="search_hint">Ara…</string>
     <string formatted="false" name="backpack_add">Sırt çantasına ekle</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">İndirdiğiniz proje arka planda sesinizi dinliyor ve internete veri gönderiyor. Bu zararsız olabilir ve projenin amaçlanan işleyişi için gerekli olabilir. Yine de proje çalışırken söylediklerinizin güvenli olduğundan emin olun. Şüpheniz varsa lütfen indirilen projeyi silin. Projenin zararlı olduğundan eminseniz, projeyi Catrobat topluluk platformundaki sayfasında da bildirebilirsiniz.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Değişiklik yapmadan yükle</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Anahtarları değiştirerek yükle</string>
-    <string formatted="false" name="api_replacement_dialog_warning">Proje, web\'e erişen bloklar ve ayrıca API anahtarları içeriyor gibi görünüyor. Bu anahtarları yüklemenin neden tehlikeli olabileceğini öğrenmek için lütfen %1s sayfasına bakın.</string>
-    <string formatted="false" name="api_replacement">API anahtarını buraya girin</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">Çıkış başarılı</string>
     <string formatted="false" name="degrees">derece</string>
     <string formatted="false" name="background">Arka plan</string>
     <string formatted="false" name="landscape">yatay</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Yeni proje</string>
     <string formatted="false" name="main_menu_programs">Projeler</string>
     <string formatted="false" name="main_menu_help">Yardım</string>
-    <string formatted="false" name="explore_share">Topluluğumuzu keşfedin</string>
-    <string formatted="false" name="main_menu_upload">Projeyi yükle</string>
     <string formatted="false" name="main_menu_play">Projeyi oynat</string>
     <string formatted="false" name="main_menu_rate_app">Bizi değerlendirin!</string>
     <string formatted="false" name="main_menu_terms_of_use">Kullanım ve Hizmet Koşulları</string>
     <string formatted="false" name="main_menu_privacy_policy">Gizlilik Politikası</string>
     <string formatted="false" name="main_menu_about">Bu uygulama hakkında</string>
-    <string formatted="false" name="main_menu_login">Giriş yap</string>
-    <string formatted="false" name="main_menu_logout">Çıkış yap</string>
-    <string formatted="false" name="main_menu_scratch_converter">Scratch dönüştürücü</string>
     <string formatted="false" name="main_menu_play_store_not_installed">Uygulama mağazası bulunamadı</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">Şununla oluşturuldu:</string>
-    <string formatted="false" name="marketing_app_details">Bu uygulama hakkında ayrıntılar</string>
-    <string formatted="false" name="marketing_more_on_google_play">Uygulama mağazasında daha fazla uygulama</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Eyvah! Huawei AppGallery açılamadı, lütfen daha sonra tekrar deneyin.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei AppGallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">NFC etiketleri</string>
     <!-- Settings activity -->
@@ -211,58 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Test uzantısı</string>
     <string formatted="false" name="preference_description_test_bricks">Test oluşturmaya olanak tanır</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Hay aksi! Proje kaybolmuş gibi görünüyor ya da projeye erişiminizi kaybetmiş olabilirsiniz.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Hay aksi! Projenin bazı kısımları eksik görünüyor, lütfen daha sonra tekrar deneyin.</string>
-    <string formatted="false" name="error_request_timeout">Hay aksi! Sunucumuz zamanında yanıt vermedi, lütfen daha sonra tekrar deneyin.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Hay aksi! Proje dönüştürülemedi, lütfen daha sonra tekrar deneyin.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Hay aksi! %1$s dönüştürülemedi, lütfen daha sonra tekrar deneyin.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">Bu uygulamanın sürümü eski. Scratch dönüştürücümüz yalnızca en son sürümle çalışır. Lütfen uygulamayı güncelleyin.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Bu Scratch projesi açılamadı. Görünüşe göre Scratch projesinin dönüştürülmesini/indirilmesini iptal ettiniz ya da bu sırada projeyi yeniden adlandırdınız/sildiniz.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Henüz projeyi açamazsınız. Lütfen indirilene kadar bekleyin.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Henüz projeyi açamazsınız. Lütfen önce indirin ve sonra açın.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">%1$s dönüştürülemedi. Bu, %2$s tarihinden önceki eski bir Scratch projesi gibi görünüyor. Lütfen başka bir proje deneyin.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">Aynı anda %d projeden fazlasını dönüştüremezsiniz. Lütfen önce devam eden dönüştürmelerin bitmesini bekleyin.</item>
-        <item quantity="other">Aynı anda %d projeden fazlasını dönüştüremezsiniz. Lütfen önce devam eden dönüştürmelerin bitmesini bekleyin.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">Proje doğru dönüştürülemediği için açılamıyor. Lütfen yeniden dönüştürmeyi deneyin.</string>
-    <string formatted="false" name="search_failed">Hiçbir şey bulunamadı, lütfen daha sonra tekrar deneyin.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">Sunucu bağlantısı kesildi.</string>
-    <string formatted="false" name="connection_failed">Sizi şu anda sunucuya bağlayamıyoruz, lütfen daha sonra tekrar deneyin.</string>
-    <string formatted="false" name="authentication_failed">Hizmete bağlantınızla ilgili bir sorun var gibi görünüyor. Lütfen Catrobat ekibiyle iletişime geçin.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">Kuyruğa %d Scratch projesi eklendi…</item>
-        <item quantity="other">Kuyruğa %d Scratch projesi eklendi…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Scratch projesi dönüştürülmeye başlandı…</string>
-    <string formatted="false" name="convert">Dönüştür</string>
-    <string formatted="false" name="converting">Dönüştürülüyor…</string>
-    <string formatted="false" name="status_scheduled">Planlandı</string>
-    <string formatted="false" name="status_waiting_for_worker">Boşta bir sunucu aranıyor… Lütfen bekleyin…</string>
-    <string formatted="false" name="status_started">Başladı…</string>
-    <string formatted="false" name="status_conversion_finished">Dönüştürme tamamlandı</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">Devam ediyor: %d iş</item>
-        <item quantity="other">Devam ediyor: %d iş</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">Tamamlandı: %d iş</item>
-        <item quantity="other">Tamamlandı: %d iş</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Dönüştürme başarısız oldu!</string>
-    <string formatted="false" name="status_downloading">İndiriliyor…</string>
-    <string formatted="false" name="status_download_finished">İndirme tamamlandı.</string>
-    <string formatted="false" name="status_download_canceled">İndirme iptal edildi!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">Devam ediyor</string>
-    <string formatted="false" name="scratch_programs_finished_title">Dönüştürülen projeler</string>
-    <string formatted="false" name="by_x">Yazan: %1$s</string>
-    <string formatted="false" name="warning_program_visibility">UYARI:\nBu özel bir proje gibi görünüyor. Dönüştürmeyi deneyebilirsiniz ama işe yaramayabilir.</string>
-    <string formatted="false" name="instructions">Talimatlar</string>
-    <string formatted="false" name="notes_and_credits">Notlar ve emeği geçenler</string>
-    <string formatted="false" name="shared_at_x">Paylaşıldı: %1$s</string>
-    <string formatted="false" name="modified_at_x">Değiştirildi: %1$s</string>
-    <string formatted="false" name="remixes">Remiksler</string>
     <!--  -->
     <string formatted="false" name="author">Yazar:</string>
     <string formatted="false" name="screen_size">Sahne boyutu:</string>
@@ -289,7 +218,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">Uygulamamızı kullanmak için Kullanım ve Hizmet Koşullarımızı kabul etmeniz gerekir. Bunu yapmak istemiyorsanız ücretsiz web hizmetlerimizi şu adreste kullanabilirsiniz:</string>
     <string formatted="false" name="wtf_error">Beklenmeyen bir hata oluştu: Örnek proje geri yüklenemedi.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Proje kopyalanırken bir hata oluştu</string>
@@ -306,7 +234,6 @@
     <string formatted="false" name="am_copy">Kopyala</string>
     <string formatted="false" name="am_delete">Sil</string>
     <string formatted="false" name="am_rename">Yeniden adlandır</string>
-    <string formatted="false" name="am_convert">Dönüştür</string>
     <string formatted="false" name="am_merge">Birleştir</string>
     <string formatted="false" name="dialog_confirm_delete">Bunu geri alamazsınız!</string>
     <string formatted="false" name="list_headline_sprites">Karakterler ve nesneler</string>
@@ -606,11 +533,6 @@
     <string formatted="false" name="note_picker_title">Nota seçici</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">Uygulamayı değerlendir</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Bu uygulamayı beğendiyseniz lütfen uygulama mağazasında bizi değerlendirin.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Şimdi</string>
-    <string formatted="false" name="rating_dialog_rate_later">Sonra</string>
-    <string formatted="false" name="rating_dialog_rate_never">Asla</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Kullanım ve Hizmet Koşulları</string>
@@ -632,12 +554,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Ağ bağlantısı yok</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Projeyi yükle</string>
-    <string formatted="false" name="upload_description">Açıklama:</string>
-    <string formatted="false" name="upload_notes_and_credits">Notlar ve emeği geçenler:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Bu projeyi nasıl oluşturdunuz? Başkalarının fikirlerini, betiklerini veya çizimlerini kullandınız mı? Onlara burada teşekkür edin.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Lütfen en fazla üç kategori seçin</string>
-    <string formatted="false" name="upload_tags_maximum_error">3\'ten fazla etiket seçilemez.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Projeyi dışa aktar</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -676,29 +592,8 @@
     <string formatted="false" name="play_scene_dialog_current">Geçerli bölüm (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Kullanıcı adı</string>
-    <string formatted="false" name="password">Şifre</string>
-    <string formatted="false" name="reset_password">Şifreyi sıfırla</string>
-    <string formatted="false" name="register_terms">Kaydolarak şunları kabul etmiş olursunuz:</string>
-    <string formatted="false" name="register_code_terms_of_use_text">Kullanım ve Hizmet Koşulları</string>
-    <string formatted="false" name="login">Giriş yap</string>
-    <string formatted="false" name="register">Kaydol</string>
-    <string formatted="false" name="sign_in_or">veya</string>
-    <string formatted="false" name="show_password">Şifreyi göster</string>
-    <string formatted="false" name="sign_in_error">Giriş sırasında bir sorun oluştu.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Kullanıcı adı veya şifre yanlış.</string>
-    <string formatted="false" name="sign_in_account_suspended">Hesabınız askıya alındı, bu nedenle şu anda giriş yapamazsınız.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Google ile giriş hatası. Durum: %s</string>
-    <string formatted="false" name="error_register_empty_username">Kullanıcı adı boş</string>
-    <string formatted="false" name="error_register_invalid_username">Kullanıcı adı yalnızca harf (a–z), rakam (0–9), tire (-), alt çizgi (_) ve nokta (.) içermelidir.</string>
-    <string formatted="false" name="error_register_empty_password">Şifre alanı boş</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Şifre en az 6 karakter olmalıdır</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">Proje zaten var.</string>
-    <string formatted="false" name="overwrite_text">Bu adda bir proje zaten var.</string>
-    <string formatted="false" name="overwrite_replace">Projenin üzerine yaz</string>
-    <string formatted="false" name="overwrite_rename">Yeni bir ad seçin</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Adsız şarkı</string>
@@ -1213,35 +1108,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Önizleme resmi kaydedildi</string>
-    <string formatted="false" name="notification_download_project_cancel">Proje indirmeyi iptal et</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Projenin indirilmesi/yeniden dönüştürülmesi iptal edildi</string>
-    <string formatted="false" name="notification_upload_title_pending">"Yükleniyor"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Göz atın"</string>
-    <string formatted="false" name="notification_upload_pending">Yükleme devam ediyor</string>
-    <string formatted="false" name="notification_upload_finished">Yükleme başarılı</string>
-    <string formatted="false" name="notification_upload_rejected">Yüklenen proje reddedildi</string>
-    <string formatted="false" name="notification_upload_retry">Yeniden dene</string>
-    <string formatted="false" name="notification_open_play_store">Uygulama mağazasını aç</string>
-    <string formatted="false" name="notification_download_title_pending">"İndiriliyor"</string>
-    <string formatted="false" name="notification_download_pending">İndirme devam ediyor</string>
     <string formatted="false" name="notification_download_finished">İndirme başarılı</string>
-    <string formatted="false" name="notification_title_open">"Aç"</string>
-    <string formatted="false" name="size_of_project">Boyut:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Bu uygulamanın düzgün çalışması için istenen izinlere ihtiyacı vardır. Örneğin Kamera bloğunun cihazın kamerasına, \"konum\" formül öğesinin cihazın konum sensörüne erişmesi gerekir; projeleri yerel belleğe aktarmak ve oradan almak için de uygulamanın bu belleği okuma ve yazma iznine ihtiyacı vardır. İzinleri istediğiniz zaman cihazınızın ayarlarından değiştirebilirsiniz.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Proje yüklenirken bir sorun oluştu.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Çok fazla yükleme yapıldı. Lütfen birkaç dakika bekleyip tekrar deneyin.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Lütfen bir projeyi paylaşmadan önce e-posta adresinizi onaylayın. Size bir onay bağlantısı gönderdik.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">Hesabınız askıya alındı, bu nedenle şu anda proje paylaşamazsınız.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Proje paylaşabilmeniz için ebeveynlerinizin önce hesabınızı onaylaması gerekiyor.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Lütfen bir projeyi paylaşmadan önce kaydınızı tamamlayın.</string>
-    <string formatted="false" name="error_project_upload_login_required">Oturumunuzun süresi doldu. Lütfen tekrar giriş yapın ve yüklemeyi yeniden deneyin.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">Proje boyutu (%1$s), %2$s MB yükleme sınırını aşıyor. Lütfen paylaşmadan önce proje boyutunu küçültün.</string>
-    <string formatted="false" name="error_project_download">Proje indirilirken bir sorun oluştu.</string>
-    <string formatted="false" name="error_project_already_in_queue">"%s projesi zaten sırada."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"İndirme başlatılamadı, sunucumuzda bir sorun var gibi görünüyor."</string>
     <string formatted="false" name="error_new_project">Yeni proje oluşturulurken bir sorun oluştu.</string>
     <string formatted="false" name="error_rename_scene">Bölüm yeniden adlandırılırken bir sorun oluştu.</string>
     <string formatted="false" name="error_load_project">Proje yüklenirken bir sorun oluştu.</string>
@@ -1249,7 +1121,6 @@
     <string formatted="false" name="error_internet_connection">Bilinmeyen bir hata oluştu. İnternet bağlantınızı kontrol edin.</string>
     <string formatted="false" name="error_project_compatibility">Proje, uygulamanın bu sürümüyle uyumlu değil.</string>
     <string formatted="false" name="error_outdated_version">Uygulamanın bu sürümü eski. Şimdi güncellensin mi?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">\"%s\" adıyla bir proje yükleyemezsiniz. Lütfen projeyi yeniden adlandırın.</string>
     <string formatted="false" name="error_upload_default_project">Değiştirilmemiş bir örnek projeyi yükleyemezsiniz. Lütfen bir şeyi değiştirip tekrar deneyin.</string>
     <string formatted="false" name="error_adding_brick">Bu blok eklenirken bir sorun oluştu.</string>
     <string formatted="false" name="error_copying_brick">Bu blok kopyalanırken bir sorun oluştu.</string>
@@ -1262,7 +1133,6 @@
     <string formatted="false" name="error_gps_not_available">Konum verileri kullanılamıyor.</string>
     <string formatted="false" name="error_set_description">Yeni açıklama kaydedilirken bir sorun oluştu.</string>
     <string formatted="false" name="error_set_notes_and_credits">Yeni notlar ve emeği geçenler kaydedilirken bir sorun oluştu.</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp yüklü değil</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Bu betik bir Chromecast projesine eklenemez.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1980,16 +1850,8 @@
     <string formatted="false" name="deletion_alert_title">Silinsin mi?</string>
     <string formatted="false" name="deletion_alert_text">Hâlâ kullanılan bir değişkeni veya listeyi silmek hatalara yol açabilir. Bunu geri alamazsınız!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">Projeniz, uygulamanın paylaşım sitesine yüklenir; orada başkaları onu kullanabilir ve indirebilir. Projenizi bağımsız bir uygulama olarak da indirebilirsiniz.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">Sunucuda işleniyor…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Yükleme başarısız oldu. Yükleme özelliği şu anda kullanılamıyor. Lütfen daha sonra tekrar deneyin.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Projeyi göster</string>
-    <string name="upload_progress_percent">%%%1$d</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Yüklemeye çalıştığınız proje topluluk platformunda tamamen aynı hâliyle zaten var. Remiks projenizi yüklemeden önce lütfen projenizi değiştirin, tercihen geliştirerek.</string>
-    <string formatted="false" name="unchanged_upload_info">Topluluk sitesindeki emeği geçenler bölümünde veya proje seçeneklerinde asıl yazara birkaç güzel söz yazmayı düşünün. Başarılı yüklemenizden sonra kullanıcının bir bildirim alacağını unutmayın.</string>
-    <string formatted="false" name="unchanged_upload_url">Remiksler hakkında daha fazla bilgi için lütfen %1s adresini ziyaret edin.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Anladım</string>
@@ -2015,7 +1877,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">İnternet bağlantısı yok. Wi-Fi veya mobil verinin açık olduğundan emin olun.</string>
     <string formatted="false" name="edit">Düzenle</string>
     <string formatted="false" name="data_value">Değer</string>
     <string formatted="false" name="category_recently_used">Son kullanılanlar</string>

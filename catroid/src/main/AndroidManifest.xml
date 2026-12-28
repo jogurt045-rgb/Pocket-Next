@@ -129,15 +129,6 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
             <intent-filter>
-                <action android:name="android.intent.action.VIEW" />
-                <category android:name="android.intent.category.BROWSABLE" />
-                <category android:name="android.intent.category.DEFAULT" />
-                <data android:scheme="${intentFilterScheme}"
-                    android:host="${intentFilterHost}"
-                    android:pathPattern="${intentFilterPathPattern}"/>
-                <data android:host="share.catrob.at" />
-            </intent-filter>
-            <intent-filter>
                 <action android:name="android.nfc.action.NDEF_DISCOVERED" />
                 <category android:name="android.intent.category.DEFAULT" />
                 <data
@@ -148,10 +139,6 @@
         </activity>
 
         <activity
-            android:name=".ui.MarketingActivity"
-            android:screenOrientation="portrait" />
-
-        <activity
             android:name=".ui.NfcTagsActivity"
             android:screenOrientation="portrait" />
 
@@ -160,16 +147,11 @@
             android:screenOrientation="portrait" />
 
         <activity
-            android:name=".ui.ProjectUploadActivity"
-            android:screenOrientation="portrait"
-            android:windowSoftInputMode="adjustNothing"/>
-
-        <activity
             android:name=".stage.StageActivity"
             android:configChanges="orientation|screenSize"
             android:label="@string/stage"
             android:screenOrientation="portrait"
-            android:theme="@android:style/Theme.Light.NoTitleBar.Fullscreen" />
+            android:theme="@style/StageTheme" />
 
         <activity
             android:name=".ui.ProjectListActivity"
@@ -222,28 +204,12 @@
         </activity>
 
         <activity
-            android:name=".ui.SignInActivity"
-            android:screenOrientation="portrait"
-            android:windowSoftInputMode="adjustNothing" />
-
-        <activity
             android:name=".ui.recyclerview.backpack.BackpackActivity"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustNothing" />
 
         <activity
             android:name=".ui.recyclerview.backpack.ActorAndObjectActivity"
-            android:screenOrientation="portrait"
-            android:windowSoftInputMode="adjustNothing" />
-
-        <activity
-            android:name=".ui.ScratchConverterActivity"
-            android:screenOrientation="portrait"
-            android:windowSoftInputMode="adjustNothing">
-        </activity>
-
-        <activity
-            android:name=".ui.ScratchProgramDetailsActivity"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustNothing" />
 
@@ -282,14 +248,7 @@
             android:taskAffinity=""
             android:theme="@android:style/Theme.Translucent.NoTitleBar" />
 
-        <service
-            android:name=".transfers.project.ProjectUploadService"
-            android:foregroundServiceType="dataSync" />
-        <service
-            android:name=".transfers.project.ProjectDownloadService"
-            android:foregroundServiceType="dataSync" />
         <service android:name=".transfers.MediaDownloadService" />
-        <service android:name=".utils.notifications.StatusBarNotificationManager$NotificationActionService" />
         <service android:name=".cast.CastService"/>
 
         <provider

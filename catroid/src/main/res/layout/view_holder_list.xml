@@ -31,7 +31,8 @@
     android:layout_marginBottom="?attr/element_spacing"
     xmlns:tools="http://schemas.android.com/tools"
     tools:ignore="Overdraw"
-    android:background="@drawable/button_background_selector">
+    android:background="@drawable/button_background_selector"
+    android:stateListAnimator="@animator/press_squish">
 
     <CheckBox
         android:id="@+id/checkbox"

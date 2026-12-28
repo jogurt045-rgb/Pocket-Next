@@ -30,17 +30,24 @@ import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.Canvas
 import android.graphics.Color
+import android.graphics.Paint
+import android.graphics.PorterDuff
+import android.graphics.PorterDuffColorFilter
 import android.graphics.Rect
 import android.graphics.drawable.BitmapDrawable
 import android.util.AttributeSet
 import android.view.MotionEvent
 import android.view.View
+import android.view.animation.OvershootInterpolator
 import android.widget.ListAdapter
 import android.widget.ListView
 import androidx.annotation.VisibleForTesting
+import androidx.core.graphics.withRotation
+import androidx.core.graphics.withScale
 import org.catrobat.catroid.content.bricks.Brick
 import org.catrobat.catroid.content.bricks.CompositeBrick
 import org.catrobat.catroid.content.bricks.EndBrick
+import org.catrobat.catroid.ui.animation.Motion
 import java.util.ArrayList
 
 private const val SMOOTH_SCROLL_BY = 15
@@ -51,6 +58,12 @@ private const val ANIMATION_REPEAT_COUNT = 5
 private const val UPPER_SCROLL_BOUND_MULTIPLIER = 0.05
 private const val LOWER_SCROLL_BOUND_MULTIPLIER = 0.85
 private const val Y_TRANSLATION_CONSTANT = 10
+private const val LIFT_SCALE = 0.05f
+private const val LIFT_ROTATION = -1.5f
+private const val LIFT_TENSION = 3f
+private const val SWAP_TENSION = 1.4f
+private const val SHADOW_DISTANCE = 8f
+private const val SHADOW_ALPHA = 90
 
 class BrickListView : ListView {
     private var upperScrollBound = 0
@@ -67,6 +80,11 @@ class BrickListView : ListView {
     private val translucentBlack = Color.argb(TRANSLUCENT_BLACK_ALPHA, 0, 0, 0)
     private var scrollRunnable: Runnable? = null
     private var isScrollRunnableRunning = false
+    private var lift = 0f
+    private var liftAnimator: ValueAnimator? = null
+    private val shadowPaint = Paint(Paint.FILTER_BITMAP_FLAG).apply {
+        colorFilter = PorterDuffColorFilter(Color.BLACK, PorterDuff.Mode.SRC_IN)
+    }
 
     constructor(context: Context?) : super(context)
     constructor(context: Context?, attributes: AttributeSet?) : super(context, attributes)
@@ -136,6 +154,7 @@ class BrickListView : ListView {
         invalidateHoveringItem = true
 
         prepareHoveringItem(getChildAtVisiblePosition(currentPositionOfHoveringBrick))
+        liftHoveringItem()
         brickAdapterInterface?.setItemVisible(currentPositionOfHoveringBrick, false)
 
         if (!brickAdapterInterface!!.removeItems(flatList)) {
@@ -146,14 +165,21 @@ class BrickListView : ListView {
     fun stopMoving() {
         removeCallbacks(scrollRunnable)
         isScrollRunnableRunning = false
-        brickAdapterInterface?.moveItemTo(currentPositionOfHoveringBrick, brickToMove)
+        val landedBrick = brickToMove
+        brickAdapterInterface?.moveItemTo(currentPositionOfHoveringBrick, landedBrick)
         cancelMove()
+        post {
+            val position = brickAdapterInterface?.getPosition(landedBrick) ?: return@post
+            Motion.landBlock(getChildAtVisiblePosition(position))
+        }
     }
 
     fun cancelMove() {
         brickAdapterInterface?.setAllPositionsVisible()
         brickToMove = null
         hoveringDrawable = null
+        liftAnimator?.cancel()
+        lift = 0f
         motionEventId = -1
     }
 
@@ -205,11 +231,39 @@ class BrickListView : ListView {
             }
         }
 
-        hoveringDrawable?.draw(canvas)
+        drawHoveringItem(canvas)
 
         for (pos in brickPositionsToHighlight) {
             if (pos in firstVisiblePosition..lastVisiblePosition) {
                 drawHighlightedItem(getChildAtVisiblePosition(pos), canvas)
+            }
+        }
+    }
+
+    private fun liftHoveringItem() {
+        liftAnimator?.cancel()
+        liftAnimator = ValueAnimator.ofFloat(0f, 1f).apply {
+            duration = ANIMATION_DURATION.toLong()
+            interpolator = OvershootInterpolator(LIFT_TENSION)
+            addUpdateListener {
+                lift = it.animatedValue as Float
+                invalidate()
+            }
+            start()
+        }
+    }
+
+    /** The block in the hand is larger, a little turned, and has a shadow. */
+    private fun drawHoveringItem(canvas: Canvas) {
+        val drawable = hoveringDrawable ?: return
+        val bounds = drawable.bounds
+        val scale = 1f + LIFT_SCALE * lift
+        canvas.withScale(scale, scale, bounds.exactCenterX(), bounds.exactCenterY()) {
+            withRotation(LIFT_ROTATION * lift, bounds.exactCenterX(), bounds.exactCenterY()) {
+                shadowPaint.alpha = (SHADOW_ALPHA * lift.coerceIn(0f, 1f)).toInt()
+                val distance = SHADOW_DISTANCE * resources.displayMetrics.density * lift
+                drawBitmap(drawable.bitmap, bounds.left + distance / 2, bounds.top + distance, shadowPaint)
+                drawable.draw(this)
             }
         }
     }
@@ -273,6 +327,7 @@ class BrickListView : ListView {
     private fun startAnimationToSwap(viewToSwapWith: View?, translationY: Int) {
         val animator = ObjectAnimator.ofFloat(viewToSwapWith, TRANSLATION_Y, translationY.toFloat())
         animator.duration = ANIMATION_DURATION.toLong()
+        animator.interpolator = OvershootInterpolator(SWAP_TENSION)
         animator.start()
 
         animator.addListener(object : Animator.AnimatorListener {

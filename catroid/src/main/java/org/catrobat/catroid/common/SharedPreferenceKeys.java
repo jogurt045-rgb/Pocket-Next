@@ -44,7 +44,6 @@ public final class SharedPreferenceKeys {
 	public static final String SHOW_DETAILS_LOOKS_PREFERENCE_KEY = "showDetailsLookList";
 	public static final String SHOW_DETAILS_PROJECTS_PREFERENCE_KEY = "showDetailsProjectList";
 	public static final String SHOW_DETAILS_SCENES_PREFERENCE_KEY = "showDetailsSceneList";
-	public static final String SHOW_DETAILS_SCRATCH_PROJECTS_PREFERENCE_KEY = "showDetailsScratchProjects";
 	public static final String SHOW_DETAILS_SOUNDS_PREFERENCE_KEY = "showDetailsSoundList";
 	public static final String SHOW_DETAILS_SPRITES_PREFERENCE_KEY = "showDetailsSpriteList";
 
@@ -56,15 +55,7 @@ public final class SharedPreferenceKeys {
 	public static final String DISABLE_HINTS_DIALOG_SHOWN_PREFERENCE_KEY =
 			"disableHintsDialogShown";
 
-	public static final String SCRATCH_CONVERTER_CLIENT_ID_PREFERENCE_KEY = "scratchconverter.clientID";
-	public static final String SCRATCH_CONVERTER_DOWNLOAD_STATE_PREFERENCE_KEY = "scratchconverter"
-			+ ".downloadStatePref";
 
-	public static final String TIME_SPENT_IN_APP_IN_SECONDS_KEY = "timeSpentInApp";
-	public static final String LAST_USED_DATE_KEY = "lastUsedDate";
-	public static final String SHOW_SURVEY_KEY = "showSurvey";
-	public static final String SURVEY_URL1_HASH_KEY = "surveyUrl1Hash";
-	public static final String SURVEY_URL2_HASH_KEY = "surveyUrl2Hash";
 	public static final String NEW_SPRITE_VISUAL_PLACEMENT_KEY = "newSpriteVisualPlacement";
 	public static final String SHOW_MULTIPLAYER_BLUETOOTH_DIALOG_KEY = "showMultiplayerBluetoothDialog";
 }

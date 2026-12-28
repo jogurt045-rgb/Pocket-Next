@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Volgende</string>
     <string formatted="false" name="ok">OK</string>
     <string formatted="false" name="done">Klaar</string>
-    <string formatted="false" name="close">Sluiten</string>
     <string formatted="false" name="assistant">Assistent</string>
     <string formatted="false" name="yes">Ja</string>
     <string formatted="false" name="no">Nee</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Alles deselecteren</string>
     <string formatted="false" name="skip">overslaan</string>
     <string formatted="false" name="warning">Waarschuwing</string>
-    <string formatted="false" name="loading">Laden…</string>
     <string formatted="false" name="search_hint">Zoeken</string>
     <string formatted="false" name="backpack_add">Toevoegen aan rugzak</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">Het project dat je hebt gedownload, luistert op de achtergrond naar je stem en stuurt ook gegevens naar het internet. Dat kan onschuldig zijn en nodig voor wat het project moet doen. Let er toch op dat wat je zegt terwijl het project draait, veilig is. Verwijder bij twijfel het gedownloade project. Als je zeker weet dat het schadelijk is, kun je het project ook melden op zijn pagina op het Catrobat-communityplatform.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Uploaden zonder wijziging</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Uploaden met vervangen sleutels</string>
-    <string formatted="false" name="api_replacement_dialog_warning">Het project bevat blokken die het web gebruiken en lijkt ook API-sleutels te bevatten. Zie %1s waarom het uploaden van deze sleutels gevaarlijk kan zijn.</string>
-    <string formatted="false" name="api_replacement">vul hier de API-sleutel in</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">Uitloggen gelukt</string>
     <string formatted="false" name="degrees">graden</string>
     <string formatted="false" name="background">Achtergrond</string>
     <string formatted="false" name="landscape">liggend</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Nieuw project</string>
     <string formatted="false" name="main_menu_programs">Projecten</string>
     <string formatted="false" name="main_menu_help">Help</string>
-    <string formatted="false" name="explore_share">Ontdek onze community</string>
-    <string formatted="false" name="main_menu_upload">Project uploaden</string>
     <string formatted="false" name="main_menu_play">Project afspelen</string>
     <string formatted="false" name="main_menu_rate_app">Beoordeel ons!</string>
     <string formatted="false" name="main_menu_terms_of_use">Gebruiksvoorwaarden</string>
     <string formatted="false" name="main_menu_privacy_policy">Privacybeleid</string>
     <string formatted="false" name="main_menu_about">Over deze app</string>
-    <string formatted="false" name="main_menu_login">Inloggen</string>
-    <string formatted="false" name="main_menu_logout">Uitloggen</string>
-    <string formatted="false" name="main_menu_scratch_converter">Scratch-converter</string>
     <string formatted="false" name="main_menu_play_store_not_installed">App store niet gevonden</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">Gemaakt met</string>
-    <string formatted="false" name="marketing_app_details">Details over deze app</string>
-    <string formatted="false" name="marketing_more_on_google_play">Meer apps in de app store</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Oeps! Huawei AppGallery kon niet worden geopend. Probeer het later opnieuw.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">NFC-tags</string>
     <!-- Settings activity -->
@@ -211,58 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Extensie testen</string>
     <string formatted="false" name="preference_description_test_bricks">Maakt het mogelijk om tests te maken</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BÈTA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Oeps! Het project lijkt verdwenen te zijn, of je hebt er misschien geen toegang meer toe.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Oeps! Er lijken delen van het project te ontbreken. Probeer het later opnieuw.</string>
-    <string formatted="false" name="error_request_timeout">Oeps! Onze server reageerde niet op tijd. Probeer het later opnieuw.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Oeps! Het project kon niet worden geconverteerd. Probeer het later opnieuw.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Oeps! %1$s kon niet worden geconverteerd. Probeer het later opnieuw.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">Je versie van deze app is verouderd. Onze Scratch-converter werkt alleen met de nieuwste versie. Werk de app bij.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Ik kon dit Scratch-project niet openen. Het lijkt erop dat je het converteren/downloaden van het Scratch-project hebt geannuleerd, of dat je het project intussen hebt hernoemd/verwijderd.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Je kunt het project nog niet openen. Wacht tot het is gedownload.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Je kunt het project nog niet openen. Download het eerst en open het dan.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">Ik kon %1$s niet converteren. Dit lijkt een oud Scratch-project van vóór %2$s te zijn. Probeer een ander project.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">Je kunt niet meer dan %d project tegelijk converteren. Wacht eerst tot de lopende conversies klaar zijn.</item>
-        <item quantity="other">Je kunt niet meer dan %d projecten tegelijk converteren. Wacht eerst tot de lopende conversies klaar zijn.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">Je kunt het project niet openen, omdat het niet goed is geconverteerd. Probeer het opnieuw te converteren.</string>
-    <string formatted="false" name="search_failed">Niets gevonden. Probeer het later opnieuw.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">Verbinding met de server verbroken.</string>
-    <string formatted="false" name="connection_failed">We kunnen je op dit moment niet met de server verbinden. Probeer het later opnieuw.</string>
-    <string formatted="false" name="authentication_failed">Er lijkt een probleem te zijn met je verbinding met de dienst. Neem contact op met het Catrobat-team.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">%d Scratch-project aan de wachtrij toegevoegd…</item>
-        <item quantity="other">%d Scratch-projecten aan de wachtrij toegevoegd…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Converteren van Scratch-project gestart…</string>
-    <string formatted="false" name="convert">Converteren</string>
-    <string formatted="false" name="converting">Converteren…</string>
-    <string formatted="false" name="status_scheduled">Gepland</string>
-    <string formatted="false" name="status_waiting_for_worker">Op zoek naar een vrije verwerker… Even geduld…</string>
-    <string formatted="false" name="status_started">Gestart…</string>
-    <string formatted="false" name="status_conversion_finished">Conversie voltooid</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">Bezig: %d taak</item>
-        <item quantity="other">Bezig: %d taken</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">Voltooid: %d taak</item>
-        <item quantity="other">Voltooid: %d taken</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Conversie mislukt!</string>
-    <string formatted="false" name="status_downloading">Downloaden…</string>
-    <string formatted="false" name="status_download_finished">Download voltooid.</string>
-    <string formatted="false" name="status_download_canceled">Download geannuleerd!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">Bezig</string>
-    <string formatted="false" name="scratch_programs_finished_title">Geconverteerde projecten</string>
-    <string formatted="false" name="by_x">door %1$s</string>
-    <string formatted="false" name="warning_program_visibility">WAARSCHUWING:\nDit lijkt een privéproject te zijn. Je kunt proberen het te converteren, maar dat werkt misschien niet.</string>
-    <string formatted="false" name="instructions">Instructies</string>
-    <string formatted="false" name="notes_and_credits">Opmerkingen en credits</string>
-    <string formatted="false" name="shared_at_x">Gedeeld: %1$s</string>
-    <string formatted="false" name="modified_at_x">Gewijzigd: %1$s</string>
-    <string formatted="false" name="remixes">Remixes</string>
     <!--  -->
     <string formatted="false" name="author">Auteur:</string>
     <string formatted="false" name="screen_size">Grootte speelveld:</string>
@@ -289,7 +218,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">Om onze app te gebruiken, moet je onze gebruiksvoorwaarden accepteren. Wil je dat liever niet, dan kun je onze gratis webdiensten gebruiken op</string>
     <string formatted="false" name="wtf_error">Er is een onverwachte fout opgetreden: ik kon het voorbeeldproject niet herstellen.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Er is een fout opgetreden bij het kopiëren van het project</string>
@@ -306,7 +234,6 @@
     <string formatted="false" name="am_copy">Kopiëren</string>
     <string formatted="false" name="am_delete">Verwijderen</string>
     <string formatted="false" name="am_rename">Hernoemen</string>
-    <string formatted="false" name="am_convert">Converteren</string>
     <string formatted="false" name="am_merge">Samenvoegen</string>
     <string formatted="false" name="dialog_confirm_delete">Je kunt dit niet ongedaan maken!</string>
     <string formatted="false" name="list_headline_sprites">Figuren en objecten</string>
@@ -606,11 +533,6 @@
     <string formatted="false" name="note_picker_title">Noot kiezen</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">App beoordelen</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Vind je deze app leuk? Geef ons dan een beoordeling in de app store.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Nu</string>
-    <string formatted="false" name="rating_dialog_rate_later">Later</string>
-    <string formatted="false" name="rating_dialog_rate_never">Nooit</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Gebruiksvoorwaarden</string>
@@ -632,12 +554,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Geen netwerk</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Project uploaden</string>
-    <string formatted="false" name="upload_description">Beschrijving:</string>
-    <string formatted="false" name="upload_notes_and_credits">Opmerkingen en credits:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Hoe heb je dit project gemaakt? Heb je ideeën, scripts of afbeeldingen van anderen gebruikt? Bedank ze hier.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Kies maximaal drie categorieën</string>
-    <string formatted="false" name="upload_tags_maximum_error">Je kunt niet meer dan 3 tags kiezen.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Project exporteren</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -676,29 +592,8 @@
     <string formatted="false" name="play_scene_dialog_current">Huidige scène (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Gebruikersnaam</string>
-    <string formatted="false" name="password">Wachtwoord</string>
-    <string formatted="false" name="reset_password">Wachtwoord opnieuw instellen</string>
-    <string formatted="false" name="register_terms">Door je te registreren, ga je akkoord met onze</string>
-    <string formatted="false" name="register_code_terms_of_use_text">gebruiksvoorwaarden</string>
-    <string formatted="false" name="login">Inloggen</string>
-    <string formatted="false" name="register">Registreren</string>
-    <string formatted="false" name="sign_in_or">of</string>
-    <string formatted="false" name="show_password">Wachtwoord tonen</string>
-    <string formatted="false" name="sign_in_error">Er ging iets mis bij het inloggen.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Onjuiste gebruikersnaam of wachtwoord.</string>
-    <string formatted="false" name="sign_in_account_suspended">Je account is geblokkeerd, dus je kunt op dit moment niet inloggen.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Fout bij inloggen met Google. Status: %s</string>
-    <string formatted="false" name="error_register_empty_username">Gebruikersnaam is leeg</string>
-    <string formatted="false" name="error_register_invalid_username">Een gebruikersnaam mag alleen letters (a–z), cijfers (0–9), streepjes (-), underscores (_) en punten (.) bevatten.</string>
-    <string formatted="false" name="error_register_empty_password">Het wachtwoordveld is leeg</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Het wachtwoord moet minstens 6 tekens lang zijn</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">Project bestaat al.</string>
-    <string formatted="false" name="overwrite_text">Er bestaat al een project met deze naam.</string>
-    <string formatted="false" name="overwrite_replace">Project overschrijven</string>
-    <string formatted="false" name="overwrite_rename">Kies een nieuwe naam</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Naamloos liedje</string>
@@ -1213,35 +1108,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Voorbeeldafbeelding opgeslagen</string>
-    <string formatted="false" name="notification_download_project_cancel">Downloaden van project annuleren</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Downloaden/opnieuw converteren van project geannuleerd</string>
-    <string formatted="false" name="notification_upload_title_pending">"Uploaden"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Bekijk"</string>
-    <string formatted="false" name="notification_upload_pending">Bezig met uploaden</string>
-    <string formatted="false" name="notification_upload_finished">Uploaden gelukt</string>
-    <string formatted="false" name="notification_upload_rejected">Geüpload project afgewezen</string>
-    <string formatted="false" name="notification_upload_retry">Opnieuw proberen</string>
-    <string formatted="false" name="notification_open_play_store">App store openen</string>
-    <string formatted="false" name="notification_download_title_pending">"Downloaden"</string>
-    <string formatted="false" name="notification_download_pending">Bezig met downloaden</string>
     <string formatted="false" name="notification_download_finished">Downloaden gelukt</string>
-    <string formatted="false" name="notification_title_open">"Openen"</string>
-    <string formatted="false" name="size_of_project">Grootte:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Deze app heeft de gevraagde toestemmingen nodig om goed te werken. Het blok Camera heeft bijvoorbeeld toegang nodig tot de camera van het apparaat, het formule-element \"locatie\" heeft toegang nodig tot de locatiesensor, en om projecten te importeren uit en te exporteren naar het lokale geheugen heeft de app lees- en schrijftoegang nodig. Je kunt toestemmingen altijd wijzigen in de instellingen van je apparaat.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Er ging iets mis bij het uploaden van het project.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Te veel uploads. Wacht een paar minuten en probeer het opnieuw.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Bevestig je e-mailadres voordat je een project deelt. We hebben je een bevestigingslink gestuurd.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">Je account is geblokkeerd, dus je kunt op dit moment geen projecten delen.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Je ouders moeten je account nog bevestigen voordat je projecten kunt delen.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Rond je registratie af voordat je een project deelt.</string>
-    <string formatted="false" name="error_project_upload_login_required">Je sessie is verlopen. Log opnieuw in en probeer het uploaden nog een keer.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">De projectgrootte van %1$s overschrijdt de uploadlimiet van %2$s MB. Maak het project kleiner voordat je het deelt.</string>
-    <string formatted="false" name="error_project_download">Er ging iets mis bij het downloaden van het project.</string>
-    <string formatted="false" name="error_project_already_in_queue">"Project %s staat al in de wachtrij."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Je download kon niet worden gestart. Er lijkt een probleem te zijn met onze server."</string>
     <string formatted="false" name="error_new_project">Er ging iets mis bij het maken van een nieuw project.</string>
     <string formatted="false" name="error_rename_scene">Er ging iets mis bij het hernoemen van de scène.</string>
     <string formatted="false" name="error_load_project">Er ging iets mis bij het laden van het project.</string>
@@ -1249,7 +1121,6 @@
     <string formatted="false" name="error_internet_connection">Er is een onbekende fout opgetreden. Controleer je internetverbinding.</string>
     <string formatted="false" name="error_project_compatibility">Het project is niet compatibel met deze versie van de app.</string>
     <string formatted="false" name="error_outdated_version">Deze versie van de app is verouderd. Nu bijwerken?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">Je kunt geen project uploaden met de naam \"%s\". Hernoem het project.</string>
     <string formatted="false" name="error_upload_default_project">Je kunt geen ongewijzigd voorbeeldproject uploaden. Verander iets en probeer het opnieuw.</string>
     <string formatted="false" name="error_adding_brick">Er ging iets mis bij het toevoegen van dit blok.</string>
     <string formatted="false" name="error_copying_brick">Er ging iets mis bij het kopiëren van dit blok.</string>
@@ -1262,7 +1133,6 @@
     <string formatted="false" name="error_gps_not_available">Locatiegegevens zijn niet beschikbaar.</string>
     <string formatted="false" name="error_set_description">Er ging iets mis bij het opslaan van de nieuwe beschrijving.</string>
     <string formatted="false" name="error_set_notes_and_credits">Er ging iets mis bij het opslaan van de nieuwe opmerkingen en credits.</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp is niet geïnstalleerd</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Dit script kan niet aan een Chromecast-project worden toegevoegd.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1980,16 +1850,8 @@
     <string formatted="false" name="deletion_alert_title">Verwijderen?</string>
     <string formatted="false" name="deletion_alert_text">Als je een variabele of lijst verwijdert die nog wordt gebruikt, kan dat fouten veroorzaken. Je kunt dit niet ongedaan maken!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">Je project wordt geüpload naar de deelwebsite van de app, waar anderen het kunnen gebruiken en downloaden. Je kunt je project ook downloaden als losse app.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">Wordt verwerkt op de server…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Uploaden mislukt. Uploaden is op dit moment niet beschikbaar. Probeer het later opnieuw.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Project tonen</string>
-    <string name="upload_progress_percent">%1$d%%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Het project dat je wilt uploaden, bestaat al in precies dezelfde vorm op het communityplatform. Verander je project eerst, het liefst door het te verbeteren, en upload dan je remix.</string>
-    <string formatted="false" name="unchanged_upload_info">Schrijf eventueel een paar vriendelijke woorden voor de oorspronkelijke maker bij de credits op de communitywebsite of in de projectopties. Let op: de maker krijgt een melding nadat je upload is gelukt.</string>
-    <string formatted="false" name="unchanged_upload_url">Meer over remixes lees je op %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Begrepen</string>
@@ -2015,7 +1877,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">Geen internetverbinding. Controleer of wifi of mobiele data aanstaat.</string>
     <string formatted="false" name="edit">Bewerken</string>
     <string formatted="false" name="data_value">Waarde</string>
     <string formatted="false" name="category_recently_used">Recent gebruikt</string>

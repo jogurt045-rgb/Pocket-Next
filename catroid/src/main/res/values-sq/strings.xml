@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Tjetër</string>
     <string formatted="false" name="ok">OK</string>
     <string formatted="false" name="done">U krye</string>
-    <string formatted="false" name="close">Mbyll</string>
     <string formatted="false" name="assistant">Asistenti</string>
     <string formatted="false" name="yes">Po</string>
     <string formatted="false" name="no">Jo</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Hiq të gjitha zgjedhjet</string>
     <string formatted="false" name="skip">kapërce</string>
     <string formatted="false" name="warning">Paralajmërim</string>
-    <string formatted="false" name="loading">Po ngarkohet…</string>
     <string formatted="false" name="search_hint">Kërko</string>
     <string formatted="false" name="backpack_add">Shto në çantë</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">Projekti që shkarkove dëgjon zërin tënd në sfond dhe dërgon gjithashtu të dhëna në internet. Kjo mund të jetë e padëmshme dhe e nevojshme për funksionimin e tij. Megjithatë, sigurohu që ajo që thua ndërsa projekti po ekzekutohet është e sigurt. Në rast dyshimi, fshije projektin e shkarkuar. Nëse je i sigurt që projekti është i dëmshëm, mund ta raportosh edhe në faqen e tij në platformën e komunitetit Catrobat.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Ngarko pa ndryshime</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Ngarko me çelësat e zëvendësuar</string>
-    <string formatted="false" name="api_replacement_dialog_warning">Projekti përmban blloqe që përdorin internetin dhe duket se përmban edhe çelësa API. Shiko %1s pse ngarkimi i këtyre çelësave mund të jetë i rrezikshëm.</string>
-    <string formatted="false" name="api_replacement">vendos çelësin API këtu</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">Dalja u krye me sukses</string>
     <string formatted="false" name="degrees">gradë</string>
     <string formatted="false" name="background">Sfondi</string>
     <string formatted="false" name="landscape">horizontal</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Projekt i ri</string>
     <string formatted="false" name="main_menu_programs">Projektet</string>
     <string formatted="false" name="main_menu_help">Ndihmë</string>
-    <string formatted="false" name="explore_share">Eksploro komunitetin tonë</string>
-    <string formatted="false" name="main_menu_upload">Ngarko projektin</string>
     <string formatted="false" name="main_menu_play">Luaj projektin</string>
     <string formatted="false" name="main_menu_rate_app">Na vlerëso!</string>
     <string formatted="false" name="main_menu_terms_of_use">Kushtet e përdorimit dhe të shërbimit</string>
     <string formatted="false" name="main_menu_privacy_policy">Politika e privatësisë</string>
     <string formatted="false" name="main_menu_about">Rreth këtij aplikacioni</string>
-    <string formatted="false" name="main_menu_login">Hyr</string>
-    <string formatted="false" name="main_menu_logout">Dil</string>
-    <string formatted="false" name="main_menu_scratch_converter">Konvertuesi i Scratch</string>
     <string formatted="false" name="main_menu_play_store_not_installed">Dyqani i aplikacioneve nuk u gjet</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">Krijuar me</string>
-    <string formatted="false" name="marketing_app_details">Detaje për këtë aplikacion</string>
-    <string formatted="false" name="marketing_more_on_google_play">Më shumë aplikacione në dyqan</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Oh! Huawei AppGallery nuk u hap, provo përsëri më vonë.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">Etiketat NFC</string>
     <!-- Settings activity -->
@@ -211,58 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Shtesa e testimit</string>
     <string formatted="false" name="preference_description_test_bricks">Lejon krijimin e testeve</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Oh! Projekti duket se është zhdukur ose mund ta kesh humbur qasjen në të.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Oh! Disa pjesë të projektit duket se mungojnë, provo përsëri më vonë.</string>
-    <string formatted="false" name="error_request_timeout">Oh! Serveri ynë nuk u përgjigj në kohë, provo përsëri më vonë.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Oh! Konvertimi i projektit dështoi, provo përsëri më vonë.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Oh! Konvertimi i %1$s dështoi, provo përsëri më vonë.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">Versioni yt i këtij aplikacioni është i vjetëruar. Konvertuesi ynë i Scratch funksionon vetëm me versionin më të fundit. Përditëso aplikacionin.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Nuk mund ta hapja këtë projekt Scratch. Duket se e ke anuluar konvertimin/shkarkimin e projektit Scratch, ose ndërkohë e ke riemërtuar/fshirë projektin.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Nuk mund ta hapësh ende projektin. Prit derisa të shkarkohet.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Nuk mund ta hapësh ende projektin. Fillimisht shkarkoje dhe pastaj hape.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">Nuk mund ta konvertoja %1$s. Duket se është një projekt i vjetër Scratch nga para %2$s. Provo një tjetër.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">Nuk mund të konvertosh më shumë se %d projekt njëkohësisht. Prit fillimisht që të përfundojnë konvertimet në vazhdim.</item>
-        <item quantity="other">Nuk mund të konvertosh më shumë se %d projekte njëkohësisht. Prit fillimisht që të përfundojnë konvertimet në vazhdim.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">Nuk mund ta hapësh projektin sepse nuk u konvertua si duhet. Provo ta konvertosh përsëri.</string>
-    <string formatted="false" name="search_failed">Nuk u gjet asgjë, provo përsëri më vonë.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">Lidhja me serverin u humb.</string>
-    <string formatted="false" name="connection_failed">Për momentin nuk mund të të lidhim me serverin, provo përsëri më vonë.</string>
-    <string formatted="false" name="authentication_failed">Duket se ka një problem me lidhjen tënde me shërbimin. Kontakto ekipin e Catrobat.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">U shtua %d projekt Scratch në radhë…</item>
-        <item quantity="other">U shtuan %d projekte Scratch në radhë…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Filloi konvertimi i projektit Scratch…</string>
-    <string formatted="false" name="convert">Konverto</string>
-    <string formatted="false" name="converting">Po konvertohet…</string>
-    <string formatted="false" name="status_scheduled">Në radhë</string>
-    <string formatted="false" name="status_waiting_for_worker">Po kërkohet një server i lirë… Të lutem prit…</string>
-    <string formatted="false" name="status_started">Filloi…</string>
-    <string formatted="false" name="status_conversion_finished">Konvertimi përfundoi</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">Në vazhdim: %d punë</item>
-        <item quantity="other">Në vazhdim: %d punë</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">Të përfunduara: %d punë</item>
-        <item quantity="other">Të përfunduara: %d punë</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Konvertimi dështoi!</string>
-    <string formatted="false" name="status_downloading">Po shkarkohet…</string>
-    <string formatted="false" name="status_download_finished">Shkarkimi përfundoi.</string>
-    <string formatted="false" name="status_download_canceled">Shkarkimi u anulua!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">Në vazhdim</string>
-    <string formatted="false" name="scratch_programs_finished_title">Projektet e konvertuara</string>
-    <string formatted="false" name="by_x">nga %1$s</string>
-    <string formatted="false" name="warning_program_visibility">KUJDES:\nKy duket se është një projekt privat. Mund të provosh ta konvertosh, por mund të mos funksionojë.</string>
-    <string formatted="false" name="instructions">Udhëzime</string>
-    <string formatted="false" name="notes_and_credits">Shënime dhe meritat</string>
-    <string formatted="false" name="shared_at_x">Ndarë: %1$s</string>
-    <string formatted="false" name="modified_at_x">Ndryshuar: %1$s</string>
-    <string formatted="false" name="remixes">Remikse</string>
     <!--  -->
     <string formatted="false" name="author">Autori:</string>
     <string formatted="false" name="screen_size">Madhësia e skenës:</string>
@@ -289,7 +218,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">Për të përdorur aplikacionin tonë, është e nevojshme të pranosh Kushtet tona të përdorimit dhe të shërbimit. Megjithatë, nëse nuk ndihesh rehat ta bësh këtë, mund të përdorësh shërbimet tona falas në internet në</string>
     <string formatted="false" name="wtf_error">Ndodhi një gabim i papritur: nuk mund ta rikuperoja projektin shembull.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Ndodhi një gabim gjatë kopjimit të projektit</string>
@@ -306,7 +234,6 @@
     <string formatted="false" name="am_copy">Kopjo</string>
     <string formatted="false" name="am_delete">Fshi</string>
     <string formatted="false" name="am_rename">Riemërto</string>
-    <string formatted="false" name="am_convert">Konverto</string>
     <string formatted="false" name="am_merge">Bashko</string>
     <string formatted="false" name="dialog_confirm_delete">Këtë nuk mund ta zhbësh!</string>
     <string formatted="false" name="list_headline_sprites">Aktorët dhe objektet</string>
@@ -606,11 +533,6 @@
     <string formatted="false" name="note_picker_title">Zgjedhësi i notave</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">Vlerëso aplikacionin</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Nëse të pëlqen ky aplikacion, na vlerëso në dyqanin e aplikacioneve.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Tani</string>
-    <string formatted="false" name="rating_dialog_rate_later">Më vonë</string>
-    <string formatted="false" name="rating_dialog_rate_never">Kurrë</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Kushtet e përdorimit dhe të shërbimit</string>
@@ -632,12 +554,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Nuk ka rrjet</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Ngarko projektin</string>
-    <string formatted="false" name="upload_description">Përshkrimi:</string>
-    <string formatted="false" name="upload_notes_and_credits">Shënime dhe merita:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Si e krijove këtë projekt? A përdore ide, skripte ose vepra arti nga njerëz të tjerë? Falënderoji këtu.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Zgjidh deri në tri kategori</string>
-    <string formatted="false" name="upload_tags_maximum_error">Nuk mund të zgjidhen më shumë se 3 etiketa.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Eksporto projektin</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -676,29 +592,8 @@
     <string formatted="false" name="play_scene_dialog_current">Episodi aktual (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Emri i përdoruesit</string>
-    <string formatted="false" name="password">Fjalëkalimi</string>
-    <string formatted="false" name="reset_password">Rivendos fjalëkalimin</string>
-    <string formatted="false" name="register_terms">Duke u regjistruar, pranon</string>
-    <string formatted="false" name="register_code_terms_of_use_text">Kushtet e përdorimit dhe të shërbimit</string>
-    <string formatted="false" name="login">Hyr</string>
-    <string formatted="false" name="register">Regjistrohu</string>
-    <string formatted="false" name="sign_in_or">ose</string>
-    <string formatted="false" name="show_password">Shfaq fjalëkalimin</string>
-    <string formatted="false" name="sign_in_error">Diçka shkoi keq gjatë hyrjes.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Emër përdoruesi ose fjalëkalim i gabuar.</string>
-    <string formatted="false" name="sign_in_account_suspended">Llogaria jote është pezulluar, prandaj për momentin nuk mund të hysh.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Gabim gjatë hyrjes me Google. Statusi: %s</string>
-    <string formatted="false" name="error_register_empty_username">Emri i përdoruesit është bosh</string>
-    <string formatted="false" name="error_register_invalid_username">Emri i përdoruesit duhet të përmbajë vetëm shkronja (a–z), numra (0–9), viza (-), nënvija (_) dhe pika (.).</string>
-    <string formatted="false" name="error_register_empty_password">Fusha e fjalëkalimit është bosh</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Fjalëkalimi duhet të ketë të paktën 6 karaktere</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">Projekti ekziston.</string>
-    <string formatted="false" name="overwrite_text">Ekziston tashmë një projekt me këtë emër.</string>
-    <string formatted="false" name="overwrite_replace">Mbishkruaj projektin</string>
-    <string formatted="false" name="overwrite_rename">Zgjidh një emër të ri</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Këngë pa titull</string>
@@ -1213,35 +1108,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Figura e parapamjes u ruajt</string>
-    <string formatted="false" name="notification_download_project_cancel">Anulo shkarkimin e projektit</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Shkarkimi/rikonvertimi i projektit u anulua</string>
-    <string formatted="false" name="notification_upload_title_pending">"Po ngarkohet"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Shiko"</string>
-    <string formatted="false" name="notification_upload_pending">Ngarkimi në vazhdim</string>
-    <string formatted="false" name="notification_upload_finished">Ngarkimi u krye me sukses</string>
-    <string formatted="false" name="notification_upload_rejected">Projekti i ngarkuar u refuzua</string>
-    <string formatted="false" name="notification_upload_retry">Provo përsëri</string>
-    <string formatted="false" name="notification_open_play_store">Hap dyqanin e aplikacioneve</string>
-    <string formatted="false" name="notification_download_title_pending">"Po shkarkohet"</string>
-    <string formatted="false" name="notification_download_pending">Shkarkimi në vazhdim</string>
     <string formatted="false" name="notification_download_finished">Shkarkimi u krye me sukses</string>
-    <string formatted="false" name="notification_title_open">"Hap"</string>
-    <string formatted="false" name="size_of_project">Madhësia:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Ky aplikacion ka nevojë për lejet e kërkuara për të funksionuar si duhet. P.sh., blloku Kamera ka nevojë për qasje në kamerën e pajisjes, elementi i formulës \"vendndodhja\" ka nevojë për qasje në sensorin e gjeolokacionit të pajisjes, dhe për të importuar dhe eksportuar projekte nga dhe në memorien lokale, aplikacioni ka nevojë për qasje leximi dhe shkrimi në të. Lejet mund t\'i ndryshosh kurdoherë te cilësimet e pajisjes.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Diçka shkoi keq gjatë ngarkimit të projektit.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Shumë ngarkime. Prit disa minuta dhe provo përsëri.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Konfirmo adresën tënde të email-it para se të ndash një projekt. Të dërguam një lidhje konfirmimi.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">Llogaria jote është pezulluar, prandaj për momentin nuk mund të ndash projekte.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Prindërit e tu duhet ende të konfirmojnë llogarinë tënde para se të mund të ndash projekte.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Përfundo regjistrimin para se të ndash një projekt.</string>
-    <string formatted="false" name="error_project_upload_login_required">Seanca jote ka skaduar. Hyr përsëri dhe provo sërish ngarkimin.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">Madhësia e projektit (%1$s) e tejkalon kufirin e ngarkimit prej %2$s MB. Zvogëlo madhësinë e projektit para se ta ndash.</string>
-    <string formatted="false" name="error_project_download">Diçka shkoi keq gjatë shkarkimit të projektit.</string>
-    <string formatted="false" name="error_project_already_in_queue">"Projekti %s është tashmë në radhë."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Shkarkimi yt nuk mund të nisej, duket se ka një problem me serverin tonë."</string>
     <string formatted="false" name="error_new_project">Diçka shkoi keq gjatë krijimit të projektit të ri.</string>
     <string formatted="false" name="error_rename_scene">Diçka shkoi keq gjatë riemërtimit të episodit.</string>
     <string formatted="false" name="error_load_project">Diçka shkoi keq gjatë ngarkimit të projektit.</string>
@@ -1249,7 +1121,6 @@
     <string formatted="false" name="error_internet_connection">Ndodhi një gabim i panjohur. Kontrollo lidhjen me internetin.</string>
     <string formatted="false" name="error_project_compatibility">Projekti nuk është i përputhshëm me këtë version të aplikacionit.</string>
     <string formatted="false" name="error_outdated_version">Ky version i aplikacionit është i vjetëruar. Ta përditësosh tani?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">Nuk mund të ngarkosh një projekt me emrin \"%s\". Riemërto projektin.</string>
     <string formatted="false" name="error_upload_default_project">Nuk mund të ngarkosh një projekt shembull të pandryshuar. Ndrysho diçka dhe provo përsëri.</string>
     <string formatted="false" name="error_adding_brick">Diçka shkoi keq gjatë shtimit të këtij blloku.</string>
     <string formatted="false" name="error_copying_brick">Diçka shkoi keq gjatë kopjimit të këtij blloku.</string>
@@ -1262,7 +1133,6 @@
     <string formatted="false" name="error_gps_not_available">Të dhënat e gjeolokacionit nuk janë të disponueshme.</string>
     <string formatted="false" name="error_set_description">Diçka shkoi keq gjatë ruajtjes së përshkrimit të ri.</string>
     <string formatted="false" name="error_set_notes_and_credits">Diçka shkoi keq gjatë ruajtjes së shënimeve dhe meritave të reja.</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp nuk është i instaluar</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Ky skript nuk mund të shtohet në një projekt Chromecast.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1980,16 +1850,8 @@
     <string formatted="false" name="deletion_alert_title">Të fshihet?</string>
     <string formatted="false" name="deletion_alert_text">Fshirja e një variable ose liste që është ende në përdorim mund të shkaktojë gabime. Këtë nuk mund ta zhbësh!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">Projekti yt ngarkohet në faqen e ndarjes së aplikacionit, ku të tjerët mund ta përdorin dhe ta shkarkojnë. Mund ta shkarkosh projektin tënd edhe si aplikacion më vete.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">Po përpunohet në server…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Ngarkimi dështoi. Funksioni i ngarkimit nuk është i disponueshëm për momentin. Provo përsëri më vonë.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Shfaq projektin</string>
-    <string name="upload_progress_percent">%1$d%%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Projekti që po përpiqesh të ngarkosh ekziston tashmë në platformën e komunitetit saktësisht në të njëjtën formë. Ndryshoje projektin, mundësisht duke e përmirësuar, përpara se ta ngarkosh si remiks.</string>
-    <string formatted="false" name="unchanged_upload_info">Mendo të shtosh disa fjalë të mira për autorin origjinal te seksioni i meritave në faqen e komunitetit ose te opsionet e projektit. Ki parasysh që përdoruesi do të marrë një njoftim pasi ngarkimi yt të ketë sukses.</string>
-    <string formatted="false" name="unchanged_upload_url">Për të mësuar më shumë rreth remikseve, vizito %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">E kuptova</string>
@@ -2015,7 +1877,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">Nuk ka lidhje me internetin. Sigurohu që Wi-Fi ose të dhënat celulare janë të aktivizuara.</string>
     <string formatted="false" name="edit">Modifiko</string>
     <string formatted="false" name="data_value">Vlera</string>
     <string formatted="false" name="category_recently_used">Të përdorura së fundi</string>

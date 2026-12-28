@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Далее</string>
     <string formatted="false" name="ok">ОК</string>
     <string formatted="false" name="done">Готово</string>
-    <string formatted="false" name="close">Закрыть</string>
     <string formatted="false" name="assistant">Помощник</string>
     <string formatted="false" name="yes">Да</string>
     <string formatted="false" name="no">Нет</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Снять выделение</string>
     <string formatted="false" name="skip">пропустить</string>
     <string formatted="false" name="warning">Предупреждение</string>
-    <string formatted="false" name="loading">Загрузка…</string>
     <string formatted="false" name="search_hint">Поиск</string>
     <string formatted="false" name="backpack_add">Положить в портфель</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">Проект, который вы скачали, прослушивает ваш голос в фоновом режиме, а также отправляет данные в интернет. Это может быть безвредным и необходимым для его работы. Однако, пожалуйста, убедитесь, что все, что вы говорите во время работы проекта, безопасно. В случае сомнений удалите скачанный проект. Если вы уверены, что проект вредоносный, вы также можете пожаловаться на него на его странице на платформе сообщества Catrobat.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Выложить без изменений</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Выложить с замененными ключами</string>
-    <string formatted="false" name="api_replacement_dialog_warning">Проект содержит блоки, которые обращаются к интернету, а также, похоже, содержит ключи API. Пожалуйста, посмотрите %1s, почему выкладывать эти ключи может быть опасно.</string>
-    <string formatted="false" name="api_replacement">вставьте сюда ключ API</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">Выход выполнен</string>
     <string formatted="false" name="degrees">градусов</string>
     <string formatted="false" name="background">Фон</string>
     <string formatted="false" name="landscape">горизонтальный</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Новый проект</string>
     <string formatted="false" name="main_menu_programs">Проекты</string>
     <string formatted="false" name="main_menu_help">Помощь</string>
-    <string formatted="false" name="explore_share">Познакомьтесь с нашим сообществом</string>
-    <string formatted="false" name="main_menu_upload">Выложить проект</string>
     <string formatted="false" name="main_menu_play">Запустить проект</string>
     <string formatted="false" name="main_menu_rate_app">Оцените нас!</string>
     <string formatted="false" name="main_menu_terms_of_use">Условия использования</string>
     <string formatted="false" name="main_menu_privacy_policy">Политика конфиденциальности</string>
     <string formatted="false" name="main_menu_about">Об этом приложении</string>
-    <string formatted="false" name="main_menu_login">Войти в аккаунт</string>
-    <string formatted="false" name="main_menu_logout">Выйти из аккаунта</string>
-    <string formatted="false" name="main_menu_scratch_converter">Конвертер Scratch</string>
     <string formatted="false" name="main_menu_play_store_not_installed">Магазин приложений не найден</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">Сделано в</string>
-    <string formatted="false" name="marketing_app_details">Сведения об этом приложении</string>
-    <string formatted="false" name="marketing_more_on_google_play">Другие приложения в магазине приложений</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Ой! Не удалось открыть Huawei AppGallery, пожалуйста, повторите попытку позже.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Маркет</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">NFC-метки</string>
     <!-- Settings activity -->
@@ -211,66 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Расширение для тестирования</string>
     <string formatted="false" name="preference_description_test_bricks">Позволяет создавать тесты</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">БЕТА</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Ой! Проект, похоже, исчез или вы могли потерять доступ к нему.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Ой! Некоторые части проекта, похоже, пропали, пожалуйста, повторите попытку позже.</string>
-    <string formatted="false" name="error_request_timeout">Ой! Наш сервер не ответил вовремя, пожалуйста, повторите попытку позже.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Ой! Не удалось конвертировать проект, пожалуйста, повторите попытку позже.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Ой! Не удалось конвертировать %1$s, пожалуйста, повторите попытку позже.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">Ваша версия этого приложения устарела. Наш конвертер Scratch работает только с последней версией. Пожалуйста, обновите приложение.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Невозможно открыть этот проект Scratch. Похоже, вы отменили конвертацию или скачивание проекта Scratch либо за это время переименовали или удалили проект.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Вы еще не можете открыть проект. Пожалуйста, дождитесь его скачивания.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Вы еще не можете открыть проект. Пожалуйста, сначала скачайте его и затем откройте.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">Невозможно конвертировать %1$s. Похоже, это старый проект Scratch, созданный до %2$s. Пожалуйста, попробуйте другой.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">Нельзя конвертировать одновременно более %d проекта. Пожалуйста, дождитесь завершения текущих конвертаций.</item>
-        <item quantity="few">Нельзя конвертировать одновременно более %d проектов. Пожалуйста, дождитесь завершения текущих конвертаций.</item>
-        <item quantity="many">Нельзя конвертировать одновременно более %d проектов. Пожалуйста, дождитесь завершения текущих конвертаций.</item>
-        <item quantity="other">Нельзя конвертировать одновременно более %d проектов. Пожалуйста, дождитесь завершения текущих конвертаций.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">Не удается открыть проект, потому что он был конвертирован неправильно. Пожалуйста, попробуйте конвертировать его снова.</string>
-    <string formatted="false" name="search_failed">Ничего не найдено, повторите попытку позже.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">Соединение с сервером прервано.</string>
-    <string formatted="false" name="connection_failed">Мы не можем подключиться к серверу прямо сейчас, пожалуйста, повторите попытку позже.</string>
-    <string formatted="false" name="authentication_failed">Похоже, возникла проблема с подключением к сервису. Пожалуйста, свяжитесь с командой Catrobat.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">%d проект Scratch добавлен в очередь…</item>
-        <item quantity="few">%d проекта Scratch добавлено в очередь…</item>
-        <item quantity="many">%d проектов Scratch добавлено в очередь…</item>
-        <item quantity="other">%d проектов Scratch добавлено в очередь…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Конвертация проекта Scratch запущена…</string>
-    <string formatted="false" name="convert">Конвертировать</string>
-    <string formatted="false" name="converting">Конвертация…</string>
-    <string formatted="false" name="status_scheduled">Запланировано</string>
-    <string formatted="false" name="status_waiting_for_worker">Ищем свободный обработчик… Пожалуйста, подождите…</string>
-    <string formatted="false" name="status_started">Запущено…</string>
-    <string formatted="false" name="status_conversion_finished">Конвертация завершена</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">В процессе: %d задача</item>
-        <item quantity="few">В процессе: %d задачи</item>
-        <item quantity="many">В процессе: %d задач</item>
-        <item quantity="other">В процессе: %d задач</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">Завершено: %d задача</item>
-        <item quantity="few">Завершено: %d задачи</item>
-        <item quantity="many">Завершено: %d задач</item>
-        <item quantity="other">Завершено: %d задач</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Конвертация не удалась!</string>
-    <string formatted="false" name="status_downloading">Скачивание…</string>
-    <string formatted="false" name="status_download_finished">Скачивание завершено.</string>
-    <string formatted="false" name="status_download_canceled">Скачивание отменено!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">В процессе</string>
-    <string formatted="false" name="scratch_programs_finished_title">Сконвертированные проекты</string>
-    <string formatted="false" name="by_x">автор: %1$s</string>
-    <string formatted="false" name="warning_program_visibility">ВНИМАНИЕ:\nПохоже, это приватный проект. Вы можете попробовать конвертировать его, но это может не сработать.</string>
-    <string formatted="false" name="instructions">Инструкции</string>
-    <string formatted="false" name="notes_and_credits">Примечания и авторы</string>
-    <string formatted="false" name="shared_at_x">Опубликовано: %1$s</string>
-    <string formatted="false" name="modified_at_x">Изменено: %1$s</string>
-    <string formatted="false" name="remixes">Ремиксы</string>
     <!--  -->
     <string formatted="false" name="author">Автор:</string>
     <string formatted="false" name="screen_size">Размер сцены:</string>
@@ -303,7 +224,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">Чтобы пользоваться нашим приложением, необходимо принять наши Условия использования. Если вы не хотите этого делать, вы можете воспользоваться нашими бесплатными веб-сервисами на</string>
     <string formatted="false" name="wtf_error">Произошла непредвиденная ошибка: не удалось восстановить пример проекта.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Произошла ошибка при копировании проекта</string>
@@ -320,7 +240,6 @@
     <string formatted="false" name="am_copy">Скопировать</string>
     <string formatted="false" name="am_delete">Удалить</string>
     <string formatted="false" name="am_rename">Переименовать</string>
-    <string formatted="false" name="am_convert">Конвертировать</string>
     <string formatted="false" name="am_merge">Объединить</string>
     <string formatted="false" name="dialog_confirm_delete">Вы не сможете это отменить!</string>
     <string formatted="false" name="list_headline_sprites">Актеры и объекты</string>
@@ -682,11 +601,6 @@
     <string formatted="false" name="note_picker_title">Выбор нот</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">Оценить приложение</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Если вам нравится это приложение, пожалуйста, оцените нас в магазине приложений.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Сейчас</string>
-    <string formatted="false" name="rating_dialog_rate_later">Позже</string>
-    <string formatted="false" name="rating_dialog_rate_never">Никогда</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Условия использования</string>
@@ -708,12 +622,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Отсутствует подключение к интернету</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Выложить проект</string>
-    <string formatted="false" name="upload_description">Описание:</string>
-    <string formatted="false" name="upload_notes_and_credits">Примечания и авторы:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Как вы создали этот проект? Вы использовали идеи, скрипты или работы других людей? Поблагодарите их здесь.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Пожалуйста, выберите до трех категорий</string>
-    <string formatted="false" name="upload_tags_maximum_error">Выбор более 3 категорий невозможен.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Экспортировать проект</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -752,29 +660,8 @@
     <string formatted="false" name="play_scene_dialog_current">Текущий эпизод (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Имя пользователя</string>
-    <string formatted="false" name="password">Пароль</string>
-    <string formatted="false" name="reset_password">Сбросить пароль</string>
-    <string formatted="false" name="register_terms">Регистрируясь, вы соглашаетесь с нашими</string>
-    <string formatted="false" name="register_code_terms_of_use_text">Условиями использования</string>
-    <string formatted="false" name="login">Войти</string>
-    <string formatted="false" name="register">Зарегистрироваться</string>
-    <string formatted="false" name="sign_in_or">или</string>
-    <string formatted="false" name="show_password">Показать пароль</string>
-    <string formatted="false" name="sign_in_error">Что-то пошло не так при входе в аккаунт.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Неверное имя пользователя или пароль.</string>
-    <string formatted="false" name="sign_in_account_suspended">Ваш аккаунт заблокирован, поэтому сейчас вы не можете войти.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Ошибка входа в аккаунт Google. Статус: %s</string>
-    <string formatted="false" name="error_register_empty_username">Пустое имя пользователя</string>
-    <string formatted="false" name="error_register_invalid_username">Имя пользователя может содержать только буквы (a–z), цифры (0–9), дефисы (-), подчеркивания (_) и точки (.).</string>
-    <string formatted="false" name="error_register_empty_password">Не заполнено поле \"Пароль\"</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Пароль должен содержать не менее 6 символов</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">Проект уже существует.</string>
-    <string formatted="false" name="overwrite_text">Проект с таким названием уже существует.</string>
-    <string formatted="false" name="overwrite_replace">Перезаписать проект</string>
-    <string formatted="false" name="overwrite_rename">Выберите новое имя</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Песня без названия</string>
@@ -1303,35 +1190,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Превью сохранено</string>
-    <string formatted="false" name="notification_download_project_cancel">Отменить скачивание проекта</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Скачивание или повторная конвертация проекта отменены</string>
-    <string formatted="false" name="notification_upload_title_pending">"Выкладывается"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Посмотреть"</string>
-    <string formatted="false" name="notification_upload_pending">Выкладывание в процессе</string>
-    <string formatted="false" name="notification_upload_finished">Проект успешно выложен</string>
-    <string formatted="false" name="notification_upload_rejected">Выложенный проект отклонен</string>
-    <string formatted="false" name="notification_upload_retry">Повторить</string>
-    <string formatted="false" name="notification_open_play_store">Открыть магазин приложений</string>
-    <string formatted="false" name="notification_download_title_pending">"Скачивание"</string>
-    <string formatted="false" name="notification_download_pending">Скачивание в процессе</string>
     <string formatted="false" name="notification_download_finished">Скачивание успешно завершено</string>
-    <string formatted="false" name="notification_title_open">"Открыть"</string>
-    <string formatted="false" name="size_of_project">Размер проекта:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Этому приложению для правильной работы нужны запрошенные разрешения. Например, блоку камеры нужен доступ к камере устройства, элементу формулы \"местоположение\" нужен доступ к датчику геолокации устройства, а для импорта и экспорта проектов в локальную память приложению нужен доступ к ней на чтение и запись. Вы всегда можете изменить разрешения в настройках устройства.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Что-то пошло не так во время выкладывания проекта.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Слишком много попыток выложить проект. Пожалуйста, подождите несколько минут и повторите попытку.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Пожалуйста, подтвердите адрес электронной почты, прежде чем делиться проектом. Мы отправили вам ссылку для подтверждения.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">Ваш аккаунт заблокирован, поэтому сейчас вы не можете делиться проектами.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Прежде чем вы сможете делиться проектами, ваши родители должны подтвердить ваш аккаунт.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Пожалуйста, завершите регистрацию, прежде чем делиться проектом.</string>
-    <string formatted="false" name="error_project_upload_login_required">Срок действия сеанса истёк. Пожалуйста, войдите снова и повторите попытку выложить проект.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">Размер проекта (%1$s) превышает лимит в %2$s МБ. Пожалуйста, уменьшите размер проекта, прежде чем делиться им.</string>
-    <string formatted="false" name="error_project_download">Что-то пошло не так при скачивании проекта.</string>
-    <string formatted="false" name="error_project_already_in_queue">"Проект %s уже в очереди."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Не удалось начать скачивание: похоже, возникла проблема с нашим сервером."</string>
     <string formatted="false" name="error_new_project">Произошла ошибка при создании нового проекта.</string>
     <string formatted="false" name="error_rename_scene">Что-то пошло не так при переименовании эпизода.</string>
     <string formatted="false" name="error_load_project">Что-то пошло не так при загрузке проекта.</string>
@@ -1339,7 +1203,6 @@
     <string formatted="false" name="error_internet_connection">Произошла неизвестная ошибка. Проверьте подключение к интернету.</string>
     <string formatted="false" name="error_project_compatibility">Проект несовместим с этой версией приложения.</string>
     <string formatted="false" name="error_outdated_version">Эта версия приложения устарела. Обновить ее прямо сейчас?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">Вы не можете выложить проект с именем \"%s\". Пожалуйста, переименуйте проект.</string>
     <string formatted="false" name="error_upload_default_project">Вы не можете выложить неизмененный пример проекта. Пожалуйста, измените что-то и повторите попытку.</string>
     <string formatted="false" name="error_adding_brick">Что-то пошло не так при добавлении этого блока.</string>
     <string formatted="false" name="error_copying_brick">Что-то пошло не так при копировании этого блока.</string>
@@ -1352,7 +1215,6 @@
     <string formatted="false" name="error_gps_not_available">Данные местоположения недоступны.</string>
     <string formatted="false" name="error_set_description">Что-то пошло не так при сохранении нового описания.</string>
     <string formatted="false" name="error_set_notes_and_credits">Что-то пошло не так при сохранении новых примечаний и авторов.</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp не установлен</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Этот скрипт нельзя добавить в проект Chromecast.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -2070,16 +1932,8 @@
     <string formatted="false" name="deletion_alert_title">Удалить?</string>
     <string formatted="false" name="deletion_alert_text">Удаление переменной или списка, которые все еще используются, может вызвать ошибки. Это действие нельзя отменить!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">Ваш проект выкладывается на сайт приложения, где другие смогут использовать и скачивать его. Вы также можете скачать свой проект как отдельное приложение.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">Обработка на сервере…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Не удалось выложить проект. Функция выкладывания сейчас недоступна. Пожалуйста, повторите попытку позже.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Показать проект</string>
-    <string name="upload_progress_percent">%1$d %%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Проект, который вы пытаетесь выложить, уже есть на платформе сообщества точно в таком же виде. Пожалуйста, измените свой проект, а лучше улучшите его, прежде чем выкладывать свой ремикс.</string>
-    <string formatted="false" name="unchanged_upload_info">Пожалуйста, напишите несколько добрых слов автору оригинала в разделе «Примечания и авторы» на сайте сообщества или в параметрах проекта. Обратите внимание, что этот пользователь получит уведомление после успешного выкладывания.</string>
-    <string formatted="false" name="unchanged_upload_url">Чтобы узнать больше о ремиксах, посетите %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Понятно</string>
@@ -2105,7 +1959,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">Гц</string>
-    <string formatted="false" name="no_internet_connection">Нет подключения к интернету. Убедитесь, что включены Wi-Fi или передача данных по мобильной сети.</string>
     <string formatted="false" name="edit">Изменить</string>
     <string formatted="false" name="data_value">Значение</string>
     <string formatted="false" name="category_recently_used">Недавно использованные</string>

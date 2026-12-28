@@ -85,6 +85,7 @@
         <item name="actionOverflowButtonStyle">@style/Widget.Catroid.ActionButton.Overflow</item>
         <item name="actionModeCloseDrawable">@drawable/ic_close</item>
 
+        <item name="android:windowAnimationStyle">@style/Animation.Catroid.Screen</item>
         <item name="android:listDivider">@null</item>
         <item name="materialAlertDialogTheme">@style/ThemeOverlay.Catroid.AlertDialog</item>
         <item name="textInputStyle">@style/Widget.Catroid.TextInputLayout</item>
@@ -889,7 +890,25 @@
         <item name="tint">@color/md_on_primary</item>
     </style>
 
+    <style name="Animation.Catroid.Screen" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/screen_open_enter</item>
+        <item name="android:activityOpenExitAnimation">@anim/screen_open_exit</item>
+        <item name="android:activityCloseEnterAnimation">@anim/screen_close_enter</item>
+        <item name="android:activityCloseExitAnimation">@anim/screen_close_exit</item>
+    </style>
+
+    <style name="Animation.Catroid.Dialog" parent="@android:style/Animation.Dialog">
+        <item name="android:windowEnterAnimation">@anim/dialog_enter</item>
+        <item name="android:windowExitAnimation">@anim/dialog_exit</item>
+    </style>
+
+    <!-- Projects run full screen, but open like the other screens -->
+    <style name="StageTheme" parent="@android:style/Theme.Light.NoTitleBar.Fullscreen">
+        <item name="android:windowAnimationStyle">@style/Animation.Catroid.Screen</item>
+    </style>
+
     <style name="ThemeOverlay.Catroid.AlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="android:windowAnimationStyle">@style/Animation.Catroid.Dialog</item>
         <item name="materialAlertDialogTitleTextStyle">@style/MaterialAlertDialog.Catroid.Title.Text</item>
     </style>
 
@@ -907,6 +926,7 @@
         <item name="cardCornerRadius">20dp</item>
         <item name="cardElevation">0dp</item>
         <item name="strokeWidth">0dp</item>
+        <item name="android:stateListAnimator">@animator/press_squish</item>
     </style>
 
     <style name="Widget.Catroid.SectionHeader" parent="">
@@ -936,6 +956,10 @@
     </style>
 
     <style name="Widget.Catroid.BrickSpinner" parent="Widget.AppCompat.Spinner">
+        <item name="android:background">@drawable/block_spinner</item>
+        <item name="android:paddingStart">4dp</item>
+        <item name="android:paddingEnd">48dp</item>
+        <item name="android:minHeight">44dp</item>
         <item name="popupTheme">@style/ThemeOverlay.Catroid.BrickPopup</item>
         <item name="android:popupTheme">@style/ThemeOverlay.Catroid.BrickPopup</item>
         <item name="android:popupBackground">@drawable/popup_background</item>

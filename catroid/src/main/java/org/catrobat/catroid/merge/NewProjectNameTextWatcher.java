@@ -23,13 +23,13 @@
 package org.catrobat.catroid.merge;
 
 import org.catrobat.catroid.common.Nameable;
-import org.catrobat.catroid.ui.recyclerview.dialog.ReplaceExistingProjectDialogFragment;
+import org.catrobat.catroid.utils.FileMetaDataExtractor;
 import org.catrobat.catroid.ui.recyclerview.dialog.textwatcher.InputWatcher;
 
 public class NewProjectNameTextWatcher<T extends Nameable> extends InputWatcher.TextWatcher {
 
 	@Override
 	protected boolean isNameUnique(String name) {
-		return !ReplaceExistingProjectDialogFragment.projectExistsInDirectory(name);
+		return !FileMetaDataExtractor.projectExistsInDirectory(name);
 	}
 }

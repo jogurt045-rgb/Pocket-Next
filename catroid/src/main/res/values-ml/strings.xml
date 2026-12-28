@@ -39,7 +39,6 @@
     <string formatted="false" name="next">അടുത്തത്</string>
     <string formatted="false" name="ok">ശരി</string>
     <string formatted="false" name="done">പൂർത്തിയായി</string>
-    <string formatted="false" name="close">അടയ്‌ക്കുക</string>
     <string formatted="false" name="assistant">സഹായി</string>
     <string formatted="false" name="yes">അതെ</string>
     <string formatted="false" name="no">അല്ല</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">എല്ലാം തിരഞ്ഞെടുത്തത് മാറ്റുക</string>
     <string formatted="false" name="skip">ഒഴിവാക്കുക</string>
     <string formatted="false" name="warning">മുന്നറിയിപ്പ്</string>
-    <string formatted="false" name="loading">ലോഡ് ചെയ്യുന്നു…</string>
     <string formatted="false" name="search_hint">തിരയുക</string>
     <string formatted="false" name="backpack_add">ബാക്ക്പാക്കിൽ ഇടുക</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">നിങ്ങൾ ഡൗൺലോഡ് ചെയ്ത പ്രോജക്റ്റ് പശ്ചാത്തലത്തിൽ നിങ്ങളുടെ ശബ്ദം കേൾക്കുകയും ഇന്റർനെറ്റിലേക്ക് ഡാറ്റ അയയ്ക്കുകയും ചെയ്യുന്നു. ഇത് ദോഷകരമല്ലാത്തതും പ്രോജക്റ്റിന്റെ ഉദ്ദേശിച്ച പ്രവർത്തനത്തിന് ആവശ്യമുള്ളതും ആകാം. എങ്കിലും, പ്രോജക്റ്റ് പ്രവർത്തിക്കുമ്പോൾ നിങ്ങൾ പറയുന്നത് സുരക്ഷിതമാണെന്ന് ഉറപ്പാക്കുക. സംശയമുണ്ടെങ്കിൽ, ഡൗൺലോഡ് ചെയ്ത പ്രോജക്റ്റ് ഇല്ലാതാക്കുക. പ്രോജക്റ്റ് ദോഷകരമാണെന്ന് ഉറപ്പുണ്ടെങ്കിൽ, Catrobat കമ്മ്യൂണിറ്റി പ്ലാറ്റ്‌ഫോമിലെ അതിന്റെ പേജിൽ നിങ്ങൾക്ക് അത് റിപ്പോർട്ട് ചെയ്യാനും കഴിയും.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">മാറ്റമില്ലാതെ അപ്‌ലോഡ് ചെയ്യുക</string>
-    <string formatted="false" name="api_replacement_dialog_accept">കീകൾ മാറ്റിസ്ഥാപിച്ച് അപ്‌ലോഡ് ചെയ്യുക</string>
-    <string formatted="false" name="api_replacement_dialog_warning">ഈ പ്രോജക്റ്റിൽ വെബ് ഉപയോഗിക്കുന്ന ബ്ലോക്കുകൾ ഉണ്ട്, കൂടാതെ API കീകളും ഉള്ളതായി തോന്നുന്നു. ഈ കീകൾ അപ്‌ലോഡ് ചെയ്യുന്നത് അപകടകരമാകുന്നത് എന്തുകൊണ്ടെന്ന് അറിയാൻ %1s കാണുക.</string>
-    <string formatted="false" name="api_replacement">API കീ ഇവിടെ ചേർക്കുക</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">ലോഗൗട്ട് ചെയ്തു</string>
     <string formatted="false" name="degrees">ഡിഗ്രി</string>
     <string formatted="false" name="background">പശ്ചാത്തലം</string>
     <string formatted="false" name="landscape">ലാൻഡ്‌സ്‌കേപ്പ്</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">പുതിയ പ്രോജക്റ്റ്</string>
     <string formatted="false" name="main_menu_programs">പ്രോജക്റ്റുകൾ</string>
     <string formatted="false" name="main_menu_help">സഹായം</string>
-    <string formatted="false" name="explore_share">ഞങ്ങളുടെ കമ്മ്യൂണിറ്റി പര്യവേക്ഷണം ചെയ്യുക</string>
-    <string formatted="false" name="main_menu_upload">പ്രോജക്റ്റ് അപ്‌ലോഡ് ചെയ്യുക</string>
     <string formatted="false" name="main_menu_play">പ്രോജക്റ്റ് പ്ലേ ചെയ്യുക</string>
     <string formatted="false" name="main_menu_rate_app">ഞങ്ങളെ റേറ്റ് ചെയ്യൂ!</string>
     <string formatted="false" name="main_menu_terms_of_use">ഉപയോഗ, സേവന നിബന്ധനകൾ</string>
     <string formatted="false" name="main_menu_privacy_policy">സ്വകാര്യതാ നയം</string>
     <string formatted="false" name="main_menu_about">ഈ ആപ്പിനെക്കുറിച്ച്</string>
-    <string formatted="false" name="main_menu_login">ലോഗിൻ</string>
-    <string formatted="false" name="main_menu_logout">ലോഗൗട്ട്</string>
-    <string formatted="false" name="main_menu_scratch_converter">Scratch കൺവെർട്ടർ</string>
     <string formatted="false" name="main_menu_play_store_not_installed">ആപ്പ് സ്റ്റോർ കണ്ടെത്തിയില്ല</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">ഇതുപയോഗിച്ച് നിർമ്മിച്ചത്</string>
-    <string formatted="false" name="marketing_app_details">ഈ ആപ്പിനെക്കുറിച്ചുള്ള വിശദാംശങ്ങൾ</string>
-    <string formatted="false" name="marketing_more_on_google_play">ആപ്പ് സ്റ്റോറിൽ കൂടുതൽ ആപ്പുകൾ</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">ക്ഷമിക്കണം! Huawei AppGallery തുറക്കാനായില്ല, പിന്നീട് വീണ്ടും ശ്രമിക്കുക.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">NFC ടാഗുകൾ</string>
     <!-- Settings activity -->
@@ -211,58 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">ടെസ്റ്റിംഗ് എക്സ്റ്റൻഷൻ</string>
     <string formatted="false" name="preference_description_test_bricks">ടെസ്റ്റുകൾ സൃഷ്ടിക്കാൻ അനുവദിക്കുന്നു</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">ക്ഷമിക്കണം! പ്രോജക്റ്റ് അപ്രത്യക്ഷമായതായി തോന്നുന്നു, അല്ലെങ്കിൽ നിങ്ങൾക്ക് അതിലേക്കുള്ള ആക്‌സസ് നഷ്ടമായിരിക്കാം.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">ക്ഷമിക്കണം! പ്രോജക്റ്റിന്റെ ചില ഭാഗങ്ങൾ കാണുന്നില്ലെന്ന് തോന്നുന്നു, പിന്നീട് വീണ്ടും ശ്രമിക്കുക.</string>
-    <string formatted="false" name="error_request_timeout">ക്ഷമിക്കണം! ഞങ്ങളുടെ സെർവർ സമയത്ത് പ്രതികരിച്ചില്ല, പിന്നീട് വീണ്ടും ശ്രമിക്കുക.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">ക്ഷമിക്കണം! പ്രോജക്റ്റ് കൺവെർട്ട് ചെയ്യാനായില്ല, പിന്നീട് വീണ്ടും ശ്രമിക്കുക.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">ക്ഷമിക്കണം! %1$s കൺവെർട്ട് ചെയ്യാനായില്ല, പിന്നീട് വീണ്ടും ശ്രമിക്കുക.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">ഈ ആപ്പിന്റെ നിങ്ങളുടെ പതിപ്പ് പഴയതാണ്. ഞങ്ങളുടെ Scratch കൺവെർട്ടർ ഏറ്റവും പുതിയ പതിപ്പിൽ മാത്രമേ പ്രവർത്തിക്കൂ. ആപ്പ് അപ്ഡേറ്റ് ചെയ്യുക.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">ഈ Scratch പ്രോജക്റ്റ് തുറക്കാനായില്ല. നിങ്ങൾ Scratch പ്രോജക്റ്റിന്റെ കൺവെർഷൻ/ഡൗൺലോഡ് റദ്ദാക്കിയതായോ, അതിനിടയിൽ പ്രോജക്റ്റിന്റെ പേരുമാറ്റുകയോ അത് ഇല്ലാതാക്കുകയോ ചെയ്തതായോ തോന്നുന്നു.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">നിങ്ങൾക്ക് ഇപ്പോൾ പ്രോജക്റ്റ് തുറക്കാനാകില്ല. അത് ഡൗൺലോഡ് ആകുന്നതുവരെ കാത്തിരിക്കുക.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">നിങ്ങൾക്ക് ഇപ്പോൾ പ്രോജക്റ്റ് തുറക്കാനാകില്ല. ആദ്യം അത് ഡൗൺലോഡ് ചെയ്ത ശേഷം തുറക്കുക.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">%1$s കൺവെർട്ട് ചെയ്യാനായില്ല. ഇത് %2$s-ന് മുമ്പുള്ള ഒരു പഴയ Scratch പ്രോജക്റ്റ് ആണെന്ന് തോന്നുന്നു. ദയവായി മറ്റൊന്ന് പരീക്ഷിക്കുക.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">ഒരേ സമയം %d-ൽ കൂടുതൽ പ്രോജക്റ്റ് കൺവെർട്ട് ചെയ്യാനാകില്ല. ആദ്യം നടന്നുകൊണ്ടിരിക്കുന്ന കൺവെർഷനുകൾ പൂർത്തിയാകുന്നതുവരെ കാത്തിരിക്കുക.</item>
-        <item quantity="other">ഒരേ സമയം %d-ൽ കൂടുതൽ പ്രോജക്റ്റുകൾ കൺവെർട്ട് ചെയ്യാനാകില്ല. ആദ്യം നടന്നുകൊണ്ടിരിക്കുന്ന കൺവെർഷനുകൾ പൂർത്തിയാകുന്നതുവരെ കാത്തിരിക്കുക.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">പ്രോജക്റ്റ് ശരിയായി കൺവെർട്ട് ചെയ്യാത്തതിനാൽ അത് തുറക്കാനാകില്ല. അത് വീണ്ടും കൺവെർട്ട് ചെയ്യാൻ ശ്രമിക്കുക.</string>
-    <string formatted="false" name="search_failed">ഒന്നും കണ്ടെത്തിയില്ല, പിന്നീട് വീണ്ടും ശ്രമിക്കുക.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">സെർവർ കണക്ഷൻ നഷ്ടമായി.</string>
-    <string formatted="false" name="connection_failed">ഇപ്പോൾ നിങ്ങളെ സെർവറുമായി ബന്ധിപ്പിക്കാനാകുന്നില്ല, പിന്നീട് വീണ്ടും ശ്രമിക്കുക.</string>
-    <string formatted="false" name="authentication_failed">സേവനവുമായുള്ള നിങ്ങളുടെ കണക്ഷനിൽ ഒരു പ്രശ്നമുള്ളതായി തോന്നുന്നു. Catrobat ടീമിനെ ബന്ധപ്പെടുക.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">%d Scratch പ്രോജക്റ്റ് ക്യൂവിൽ ചേർത്തു…</item>
-        <item quantity="other">%d Scratch പ്രോജക്റ്റുകൾ ക്യൂവിൽ ചേർത്തു…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Scratch പ്രോജക്റ്റ് കൺവെർട്ട് ചെയ്യാൻ തുടങ്ങി…</string>
-    <string formatted="false" name="convert">കൺവെർട്ട് ചെയ്യുക</string>
-    <string formatted="false" name="converting">കൺവെർട്ട് ചെയ്യുന്നു…</string>
-    <string formatted="false" name="status_scheduled">ഷെഡ്യൂൾ ചെയ്തു</string>
-    <string formatted="false" name="status_waiting_for_worker">ഒഴിവുള്ള ഒരു വർക്കറെ തിരയുന്നു… ദയവായി കാത്തിരിക്കുക…</string>
-    <string formatted="false" name="status_started">ആരംഭിച്ചു…</string>
-    <string formatted="false" name="status_conversion_finished">കൺവെർഷൻ പൂർത്തിയായി</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">പുരോഗതിയിൽ: %d ജോലി</item>
-        <item quantity="other">പുരോഗതിയിൽ: %d ജോലികൾ</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">പൂർത്തിയായത്: %d ജോലി</item>
-        <item quantity="other">പൂർത്തിയായത്: %d ജോലികൾ</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">കൺവെർഷൻ പരാജയപ്പെട്ടു!</string>
-    <string formatted="false" name="status_downloading">ഡൗൺലോഡ് ചെയ്യുന്നു…</string>
-    <string formatted="false" name="status_download_finished">ഡൗൺലോഡ് പൂർത്തിയായി.</string>
-    <string formatted="false" name="status_download_canceled">ഡൗൺലോഡ് റദ്ദാക്കി!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">പുരോഗതിയിൽ</string>
-    <string formatted="false" name="scratch_programs_finished_title">കൺവെർട്ട് ചെയ്ത പ്രോജക്റ്റുകൾ</string>
-    <string formatted="false" name="by_x">%1$s നിർമ്മിച്ചത്</string>
-    <string formatted="false" name="warning_program_visibility">മുന്നറിയിപ്പ്:\nഇതൊരു സ്വകാര്യ പ്രോജക്റ്റ് ആണെന്ന് തോന്നുന്നു. നിങ്ങൾക്ക് ഇത് കൺവെർട്ട് ചെയ്യാൻ ശ്രമിക്കാം, പക്ഷേ അത് പ്രവർത്തിച്ചേക്കില്ല.</string>
-    <string formatted="false" name="instructions">നിർദ്ദേശങ്ങൾ</string>
-    <string formatted="false" name="notes_and_credits">കുറിപ്പുകളും കടപ്പാടുകളും</string>
-    <string formatted="false" name="shared_at_x">പങ്കിട്ടത്: %1$s</string>
-    <string formatted="false" name="modified_at_x">പരിഷ്കരിച്ചത്: %1$s</string>
-    <string formatted="false" name="remixes">റീമിക്സുകൾ</string>
     <!--  -->
     <string formatted="false" name="author">രചയിതാവ്:</string>
     <string formatted="false" name="screen_size">വേദിയുടെ വലുപ്പം:</string>
@@ -289,7 +218,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">ഞങ്ങളുടെ ആപ്പ് ഉപയോഗിക്കാൻ, ഞങ്ങളുടെ ഉപയോഗ, സേവന നിബന്ധനകൾ അംഗീകരിക്കേണ്ടത് ആവശ്യമാണ്. എന്നാൽ അങ്ങനെ ചെയ്യാൻ നിങ്ങൾക്ക് താൽപ്പര്യമില്ലെങ്കിൽ, ഞങ്ങളുടെ സൗജന്യ വെബ് സേവനങ്ങൾ ഇവിടെ ഉപയോഗിക്കാം:</string>
     <string formatted="false" name="wtf_error">അപ്രതീക്ഷിതമായ ഒരു പിശക് സംഭവിച്ചു: സാമ്പിൾ പ്രോജക്റ്റ് പുനഃസ്ഥാപിക്കാനായില്ല.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">പ്രോജക്റ്റ് പകർത്തുമ്പോൾ ഒരു പിശക് സംഭവിച്ചു</string>
@@ -306,7 +234,6 @@
     <string formatted="false" name="am_copy">പകർത്തുക</string>
     <string formatted="false" name="am_delete">ഇല്ലാതാക്കുക</string>
     <string formatted="false" name="am_rename">പേരുമാറ്റുക</string>
-    <string formatted="false" name="am_convert">കൺവെർട്ട് ചെയ്യുക</string>
     <string formatted="false" name="am_merge">ലയിപ്പിക്കുക</string>
     <string formatted="false" name="dialog_confirm_delete">ഇത് പഴയപടിയാക്കാനാകില്ല!</string>
     <string formatted="false" name="list_headline_sprites">കഥാപാത്രങ്ങളും വസ്തുക്കളും</string>
@@ -606,11 +533,6 @@
     <string formatted="false" name="note_picker_title">സ്വരം തിരഞ്ഞെടുക്കൽ</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">ആപ്പ് റേറ്റ് ചെയ്യുക</string>
-    <string formatted="false" name="rating_google_play_dialog_text">ഈ ആപ്പ് നിങ്ങൾക്ക് ഇഷ്ടമായെങ്കിൽ, ആപ്പ് സ്റ്റോറിൽ ഞങ്ങളെ റേറ്റ് ചെയ്യുക.</string>
-    <string formatted="false" name="rating_dialog_rate_now">ഇപ്പോൾ</string>
-    <string formatted="false" name="rating_dialog_rate_later">പിന്നീട്</string>
-    <string formatted="false" name="rating_dialog_rate_never">ഒരിക്കലുമില്ല</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">ഉപയോഗ, സേവന നിബന്ധനകൾ</string>
@@ -632,12 +554,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">നെറ്റ്‌വർക്ക് ഇല്ല</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">പ്രോജക്റ്റ് അപ്‌ലോഡ് ചെയ്യുക</string>
-    <string formatted="false" name="upload_description">വിവരണം:</string>
-    <string formatted="false" name="upload_notes_and_credits">കുറിപ്പുകളും കടപ്പാടുകളും:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">നിങ്ങൾ ഈ പ്രോജക്റ്റ് എങ്ങനെയാണ് സൃഷ്ടിച്ചത്? മറ്റുള്ളവരുടെ ആശയങ്ങളോ സ്ക്രിപ്റ്റുകളോ ചിത്രങ്ങളോ ഉപയോഗിച്ചോ? അവർക്ക് ഇവിടെ നന്ദി പറയുക.</string>
-    <string formatted="false" name="upload_tag_dialog_title">പരമാവധി മൂന്ന് വിഭാഗങ്ങൾ തിരഞ്ഞെടുക്കുക</string>
-    <string formatted="false" name="upload_tags_maximum_error">3-ൽ കൂടുതൽ ടാഗുകൾ തിരഞ്ഞെടുക്കാനാകില്ല.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">പ്രോജക്റ്റ് എക്സ്പോർട്ട് ചെയ്യുക</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -676,29 +592,8 @@
     <string formatted="false" name="play_scene_dialog_current">നിലവിലെ രംഗം (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">ഉപയോക്തൃനാമം</string>
-    <string formatted="false" name="password">പാസ്‌വേഡ്</string>
-    <string formatted="false" name="reset_password">പാസ്‌വേഡ് റീസെറ്റ് ചെയ്യുക</string>
-    <string formatted="false" name="register_terms">രജിസ്റ്റർ ചെയ്യുന്നതിലൂടെ നിങ്ങൾ ഇത് അംഗീകരിക്കുന്നു:</string>
-    <string formatted="false" name="register_code_terms_of_use_text">ഉപയോഗ, സേവന നിബന്ധനകൾ</string>
-    <string formatted="false" name="login">ലോഗിൻ</string>
-    <string formatted="false" name="register">രജിസ്റ്റർ ചെയ്യുക</string>
-    <string formatted="false" name="sign_in_or">അല്ലെങ്കിൽ</string>
-    <string formatted="false" name="show_password">പാസ്‌വേഡ് കാണിക്കുക</string>
-    <string formatted="false" name="sign_in_error">സൈൻ ഇൻ ചെയ്യുമ്പോൾ എന്തോ പിശക് സംഭവിച്ചു.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">ഉപയോക്തൃനാമമോ പാസ്‌വേഡോ തെറ്റാണ്.</string>
-    <string formatted="false" name="sign_in_account_suspended">നിങ്ങളുടെ അക്കൗണ്ട് താൽക്കാലികമായി നിർത്തിവച്ചിരിക്കുന്നു, അതിനാൽ ഇപ്പോൾ നിങ്ങൾക്ക് സൈൻ ഇൻ ചെയ്യാൻ കഴിയില്ല.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Google സൈൻ ഇൻ പിശക്. നില: %s</string>
-    <string formatted="false" name="error_register_empty_username">ഉപയോക്തൃനാമം ശൂന്യമാണ്</string>
-    <string formatted="false" name="error_register_invalid_username">ഉപയോക്തൃനാമത്തിൽ അക്ഷരങ്ങൾ (a–z), അക്കങ്ങൾ (0–9), ഡാഷുകൾ (-), അണ്ടർസ്കോറുകൾ (_), പൂർണ്ണവിരാമങ്ങൾ (.) എന്നിവ മാത്രമേ പാടുള്ളൂ.</string>
-    <string formatted="false" name="error_register_empty_password">പാസ്‌വേഡ് ഫീൽഡ് ശൂന്യമാണ്</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">പാസ്‌വേഡിൽ കുറഞ്ഞത് 6 അക്ഷരങ്ങൾ ഉണ്ടായിരിക്കണം</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">പ്രോജക്റ്റ് നിലവിലുണ്ട്.</string>
-    <string formatted="false" name="overwrite_text">ഈ പേരിൽ ഒരു പ്രോജക്റ്റ് ഇതിനകം നിലവിലുണ്ട്.</string>
-    <string formatted="false" name="overwrite_replace">പ്രോജക്റ്റ് മാറ്റിയെഴുതുക</string>
-    <string formatted="false" name="overwrite_rename">പുതിയ പേര് തിരഞ്ഞെടുക്കുക</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">പേരില്ലാത്ത പാട്ട്</string>
@@ -1213,35 +1108,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">പ്രിവ്യൂ ചിത്രം സംരക്ഷിച്ചു</string>
-    <string formatted="false" name="notification_download_project_cancel">പ്രോജക്റ്റ് ഡൗൺലോഡ് റദ്ദാക്കുക</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">പ്രോജക്റ്റിന്റെ ഡൗൺലോഡ്/വീണ്ടും കൺവെർട്ട് ചെയ്യൽ റദ്ദാക്കി</string>
-    <string formatted="false" name="notification_upload_title_pending">"അപ്‌ലോഡ് ചെയ്യുന്നു"</string>
-    <string formatted="false" name="notification_upload_title_finished">"ഇത് കാണുക:"</string>
-    <string formatted="false" name="notification_upload_pending">അപ്‌ലോഡ് പുരോഗമിക്കുന്നു</string>
-    <string formatted="false" name="notification_upload_finished">അപ്‌ലോഡ് വിജയിച്ചു</string>
-    <string formatted="false" name="notification_upload_rejected">അപ്‌ലോഡ് ചെയ്ത പ്രോജക്റ്റ് നിരസിച്ചു</string>
-    <string formatted="false" name="notification_upload_retry">വീണ്ടും ശ്രമിക്കുക</string>
-    <string formatted="false" name="notification_open_play_store">ആപ്പ് സ്റ്റോർ തുറക്കുക</string>
-    <string formatted="false" name="notification_download_title_pending">"ഡൗൺലോഡ് ചെയ്യുന്നു"</string>
-    <string formatted="false" name="notification_download_pending">ഡൗൺലോഡ് പുരോഗമിക്കുന്നു</string>
     <string formatted="false" name="notification_download_finished">ഡൗൺലോഡ് വിജയിച്ചു</string>
-    <string formatted="false" name="notification_title_open">"തുറക്കുക"</string>
-    <string formatted="false" name="size_of_project">വലുപ്പം:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">ശരിയായി പ്രവർത്തിക്കാൻ ഈ ആപ്പിന് ആവശ്യപ്പെട്ട അനുമതികൾ വേണം. ഉദാഹരണത്തിന്, ക്യാമറ ബ്ലോക്കിന് ഉപകരണത്തിന്റെ ക്യാമറയിലേക്കും, \"സ്ഥാനം\" എന്ന സൂത്രവാക്യ ഘടകത്തിന് ഉപകരണത്തിന്റെ ഭൂസ്ഥാന സെൻസറിലേക്കും ആക്‌സസ് വേണം. ഉപകരണത്തിന്റെ മെമ്മറിയിലേക്ക് പ്രോജക്റ്റുകൾ എക്സ്പോർട്ട് ചെയ്യാനും അവിടെ നിന്ന് ഇമ്പോർട്ട് ചെയ്യാനും ആപ്പിന് അതിൽ വായിക്കാനും എഴുതാനുമുള്ള ആക്‌സസ് വേണം. ഉപകരണത്തിന്റെ ക്രമീകരണങ്ങളിൽ നിങ്ങൾക്ക് എപ്പോൾ വേണമെങ്കിലും അനുമതികൾ മാറ്റാം.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">പ്രോജക്റ്റ് അപ്‌ലോഡ് ചെയ്യുമ്പോൾ എന്തോ പിശക് സംഭവിച്ചു.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">വളരെയധികം അപ്‌ലോഡുകൾ. കുറച്ച് മിനിറ്റ് കാത്തിരുന്ന ശേഷം വീണ്ടും ശ്രമിക്കുക.</string>
-    <string formatted="false" name="error_project_upload_verify_email">പ്രോജക്റ്റ് പങ്കിടുന്നതിന് മുമ്പ് നിങ്ങളുടെ ഇ-മെയിൽ വിലാസം സ്ഥിരീകരിക്കുക. ഞങ്ങൾ നിങ്ങൾക്ക് ഒരു സ്ഥിരീകരണ ലിങ്ക് അയച്ചിട്ടുണ്ട്.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">നിങ്ങളുടെ അക്കൗണ്ട് താൽക്കാലികമായി നിർത്തിവച്ചിരിക്കുന്നു, അതിനാൽ ഇപ്പോൾ നിങ്ങൾക്ക് പ്രോജക്റ്റുകൾ പങ്കിടാൻ കഴിയില്ല.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">നിങ്ങൾക്ക് പ്രോജക്റ്റുകൾ പങ്കിടാൻ കഴിയുന്നതിന് മുമ്പ് നിങ്ങളുടെ മാതാപിതാക്കൾ ഇനിയും നിങ്ങളുടെ അക്കൗണ്ട് സ്ഥിരീകരിക്കേണ്ടതുണ്ട്.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">പ്രോജക്റ്റ് പങ്കിടുന്നതിന് മുമ്പ് നിങ്ങളുടെ രജിസ്ട്രേഷൻ പൂർത്തിയാക്കുക.</string>
-    <string formatted="false" name="error_project_upload_login_required">നിങ്ങളുടെ സെഷൻ കാലഹരണപ്പെട്ടു. വീണ്ടും ലോഗിൻ ചെയ്ത് അപ്‌ലോഡ് വീണ്ടും ശ്രമിക്കുക.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">പ്രോജക്റ്റിന്റെ വലുപ്പം %1$s ആണ്, ഇത് %2$s MB അപ്‌ലോഡ് പരിധി കവിയുന്നു. പങ്കിടുന്നതിന് മുമ്പ് പ്രോജക്റ്റിന്റെ വലുപ്പം കുറയ്ക്കുക.</string>
-    <string formatted="false" name="error_project_download">പ്രോജക്റ്റ് ഡൗൺലോഡ് ചെയ്യുമ്പോൾ എന്തോ പിശക് സംഭവിച്ചു.</string>
-    <string formatted="false" name="error_project_already_in_queue">"%s എന്ന പ്രോജക്റ്റ് ഇതിനകം ക്യൂവിലുണ്ട്."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"നിങ്ങളുടെ ഡൗൺലോഡ് തുടങ്ങാനായില്ല, ഞങ്ങളുടെ സെർവറിൽ ഒരു പ്രശ്നമുള്ളതായി തോന്നുന്നു."</string>
     <string formatted="false" name="error_new_project">പുതിയ പ്രോജക്റ്റ് സൃഷ്ടിക്കുമ്പോൾ എന്തോ പിശക് സംഭവിച്ചു.</string>
     <string formatted="false" name="error_rename_scene">രംഗത്തിന്റെ പേരുമാറ്റുമ്പോൾ എന്തോ പിശക് സംഭവിച്ചു.</string>
     <string formatted="false" name="error_load_project">പ്രോജക്റ്റ് ലോഡ് ചെയ്യുമ്പോൾ എന്തോ പിശക് സംഭവിച്ചു.</string>
@@ -1249,7 +1121,6 @@
     <string formatted="false" name="error_internet_connection">അജ്ഞാതമായ ഒരു പിശക് സംഭവിച്ചു. നിങ്ങളുടെ ഇന്റർനെറ്റ് കണക്ഷൻ പരിശോധിക്കുക.</string>
     <string formatted="false" name="error_project_compatibility">ഈ പ്രോജക്റ്റ് ആപ്പിന്റെ ഈ പതിപ്പുമായി പൊരുത്തപ്പെടുന്നില്ല.</string>
     <string formatted="false" name="error_outdated_version">ആപ്പിന്റെ ഈ പതിപ്പ് പഴയതാണ്. ഇപ്പോൾ അപ്ഡേറ്റ് ചെയ്യണോ?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">\"%s\" എന്ന പേരുള്ള പ്രോജക്റ്റ് അപ്‌ലോഡ് ചെയ്യാനാകില്ല. ദയവായി പ്രോജക്റ്റിന്റെ പേരുമാറ്റുക.</string>
     <string formatted="false" name="error_upload_default_project">മാറ്റം വരുത്താത്ത ഉദാഹരണ പ്രോജക്റ്റ് അപ്‌ലോഡ് ചെയ്യാനാകില്ല. എന്തെങ്കിലും മാറ്റം വരുത്തിയ ശേഷം വീണ്ടും ശ്രമിക്കുക.</string>
     <string formatted="false" name="error_adding_brick">ഈ ബ്ലോക്ക് ചേർക്കുമ്പോൾ എന്തോ പിശക് സംഭവിച്ചു.</string>
     <string formatted="false" name="error_copying_brick">ഈ ബ്ലോക്ക് പകർത്തുമ്പോൾ എന്തോ പിശക് സംഭവിച്ചു.</string>
@@ -1262,7 +1133,6 @@
     <string formatted="false" name="error_gps_not_available">ഭൂസ്ഥാന ഡാറ്റ ലഭ്യമല്ല.</string>
     <string formatted="false" name="error_set_description">പുതിയ വിവരണം സംരക്ഷിക്കുമ്പോൾ എന്തോ പിശക് സംഭവിച്ചു.</string>
     <string formatted="false" name="error_set_notes_and_credits">പുതിയ കുറിപ്പുകളും കടപ്പാടുകളും സംരക്ഷിക്കുമ്പോൾ എന്തോ പിശക് സംഭവിച്ചു.</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp ഇൻസ്റ്റാൾ ചെയ്തിട്ടില്ല</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">ഈ സ്ക്രിപ്റ്റ് ഒരു Chromecast പ്രോജക്റ്റിലേക്ക് ചേർക്കാനാകില്ല.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1980,16 +1850,8 @@
     <string formatted="false" name="deletion_alert_title">ഇല്ലാതാക്കണോ?</string>
     <string formatted="false" name="deletion_alert_text">ഇപ്പോഴും ഉപയോഗത്തിലുള്ള ഒരു വേരിയബിളോ ലിസ്റ്റോ ഇല്ലാതാക്കുന്നത് പിശകുകൾക്ക് കാരണമാകാം. ഇത് പഴയപടിയാക്കാനാകില്ല!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">നിങ്ങളുടെ പ്രോജക്റ്റ് ആപ്പിന്റെ പങ്കിടൽ സൈറ്റിലേക്ക് അപ്‌ലോഡ് ചെയ്യുന്നു, അവിടെ മറ്റുള്ളവർക്ക് അത് ഉപയോഗിക്കാനും ഡൗൺലോഡ് ചെയ്യാനും കഴിയും. നിങ്ങളുടെ പ്രോജക്റ്റ് ഒരു സ്വതന്ത്ര ആപ്പായും ഡൗൺലോഡ് ചെയ്യാം.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">സെർവറിൽ പ്രോസസ്സ് ചെയ്യുന്നു…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">അപ്‌ലോഡ് പരാജയപ്പെട്ടു. അപ്‌ലോഡ് സവിശേഷത ഇപ്പോൾ ലഭ്യമല്ല. പിന്നീട് വീണ്ടും ശ്രമിക്കുക.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">പ്രോജക്റ്റ് കാണിക്കുക</string>
-    <string name="upload_progress_percent">%1$d%%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">നിങ്ങൾ അപ്‌ലോഡ് ചെയ്യാൻ ശ്രമിക്കുന്ന പ്രോജക്റ്റ് ഇതേ രൂപത്തിൽ കമ്മ്യൂണിറ്റി പ്ലാറ്റ്‌ഫോമിൽ ഇതിനകം നിലവിലുണ്ട്. നിങ്ങളുടെ റീമിക്സ് ചെയ്ത പ്രോജക്റ്റ് അപ്‌ലോഡ് ചെയ്യുന്നതിന് മുമ്പ് അതിൽ മാറ്റം വരുത്തുക, കഴിയുമെങ്കിൽ അത് മെച്ചപ്പെടുത്തുക.</string>
-    <string formatted="false" name="unchanged_upload_info">കമ്മ്യൂണിറ്റി സൈറ്റിലെ കടപ്പാടുകൾ എന്ന ഭാഗത്തോ പ്രോജക്റ്റ് ഓപ്ഷനുകളിലോ യഥാർത്ഥ രചയിതാവിനെക്കുറിച്ച് നല്ല വാക്കുകൾ ചേർക്കുന്നത് പരിഗണിക്കുക. നിങ്ങളുടെ അപ്‌ലോഡ് വിജയിച്ച ശേഷം ആ ഉപയോക്താവിന് ഒരു അറിയിപ്പ് ലഭിക്കും.</string>
-    <string formatted="false" name="unchanged_upload_url">റീമിക്സുകളെക്കുറിച്ച് കൂടുതൽ അറിയാൻ %1s സന്ദർശിക്കുക.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">മനസ്സിലായി</string>
@@ -2015,7 +1877,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">ഇന്റർനെറ്റ് കണക്ഷൻ ഇല്ല. Wi-Fi അല്ലെങ്കിൽ മൊബൈൽ ഡാറ്റ ഓണാണെന്ന് ഉറപ്പാക്കുക.</string>
     <string formatted="false" name="edit">എഡിറ്റ് ചെയ്യുക</string>
     <string formatted="false" name="data_value">മൂല്യം</string>
     <string formatted="false" name="category_recently_used">അടുത്തിടെ ഉപയോഗിച്ചവ</string>

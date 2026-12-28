@@ -39,7 +39,6 @@
     <string formatted="false" name="next">ถัดไป</string>
     <string formatted="false" name="ok">ตกลง</string>
     <string formatted="false" name="done">เสร็จแล้ว</string>
-    <string formatted="false" name="close">ปิด</string>
     <string formatted="false" name="assistant">ผู้ช่วย</string>
     <string formatted="false" name="yes">ใช่</string>
     <string formatted="false" name="no">ไม่ใช่</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">ไม่เลือกทั้งหมด</string>
     <string formatted="false" name="skip">ข้าม</string>
     <string formatted="false" name="warning">คำเตือน</string>
-    <string formatted="false" name="loading">กำลังโหลด…</string>
     <string formatted="false" name="search_hint">ค้นหา</string>
     <string formatted="false" name="backpack_add">เพิ่มลงในกระเป๋าเป้</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">โปรเจกต์ที่คุณดาวน์โหลดมาจะฟังเสียงของคุณอยู่เบื้องหลังและส่งข้อมูลไปยังอินเทอร์เน็ตด้วย ซึ่งอาจไม่เป็นอันตรายและจำเป็นต่อการทำงานตามที่ตั้งใจไว้ อย่างไรก็ตาม โปรดตรวจสอบให้แน่ใจว่าสิ่งที่คุณพูดขณะที่โปรเจกต์ทำงานอยู่นั้นปลอดภัย หากไม่แน่ใจ โปรดลบโปรเจกต์ที่ดาวน์โหลดมา และหากคุณมั่นใจว่าโปรเจกต์นี้เป็นอันตราย คุณสามารถรายงานโปรเจกต์ได้ที่หน้าของโปรเจกต์บนแพลตฟอร์มชุมชน Catrobat</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">อัปโหลดโดยไม่มีการเปลี่ยนแปลง</string>
-    <string formatted="false" name="api_replacement_dialog_accept">อัปโหลดโดยแทนที่คีย์</string>
-    <string formatted="false" name="api_replacement_dialog_warning">โปรเจกต์นี้มีบล็อกที่เข้าถึงเว็บ และดูเหมือนว่าจะมีคีย์ API อยู่ด้วย โปรดดู %1s ว่าทำไมการอัปโหลดคีย์เหล่านี้จึงอาจเป็นอันตราย</string>
-    <string formatted="false" name="api_replacement">ใส่คีย์ API ที่นี่</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">ออกจากระบบสำเร็จ</string>
     <string formatted="false" name="degrees">องศา</string>
     <string formatted="false" name="background">พื้นหลัง</string>
     <string formatted="false" name="landscape">แนวนอน</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">โปรเจกต์ใหม่</string>
     <string formatted="false" name="main_menu_programs">โปรเจกต์</string>
     <string formatted="false" name="main_menu_help">ช่วยเหลือ</string>
-    <string formatted="false" name="explore_share">สำรวจชุมชนของเรา</string>
-    <string formatted="false" name="main_menu_upload">อัปโหลดโปรเจกต์</string>
     <string formatted="false" name="main_menu_play">เล่นโปรเจกต์</string>
     <string formatted="false" name="main_menu_rate_app">ให้คะแนนเรา!</string>
     <string formatted="false" name="main_menu_terms_of_use">ข้อกำหนดการใช้งานและบริการ</string>
     <string formatted="false" name="main_menu_privacy_policy">นโยบายความเป็นส่วนตัว</string>
     <string formatted="false" name="main_menu_about">เกี่ยวกับแอปนี้</string>
-    <string formatted="false" name="main_menu_login">เข้าสู่ระบบ</string>
-    <string formatted="false" name="main_menu_logout">ออกจากระบบ</string>
-    <string formatted="false" name="main_menu_scratch_converter">ตัวแปลง Scratch</string>
     <string formatted="false" name="main_menu_play_store_not_installed">ไม่พบร้านค้าแอป</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">สร้างด้วย</string>
-    <string formatted="false" name="marketing_app_details">รายละเอียดเกี่ยวกับแอปนี้</string>
-    <string formatted="false" name="marketing_more_on_google_play">แอปเพิ่มเติมในร้านค้าแอป</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">อ๊ะ! เปิด Huawei AppGallery ไม่สำเร็จ โปรดลองอีกครั้งในภายหลัง</string>
-    <string formatted="false" name="google_play_store_logo">Google Play สโตร์</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">แท็ก NFC</string>
     <!-- Settings activity -->
@@ -211,54 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">ส่วนขยายการทดสอบ</string>
     <string formatted="false" name="preference_description_test_bricks">อนุญาตให้สร้างการทดสอบ</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">เบต้า</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">อ๊ะ! ดูเหมือนว่าโปรเจกต์จะหายไป หรือคุณอาจไม่มีสิทธิ์เข้าถึงแล้ว</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">อ๊ะ! ดูเหมือนว่าบางส่วนของโปรเจกต์จะหายไป โปรดลองอีกครั้งในภายหลัง</string>
-    <string formatted="false" name="error_request_timeout">อ๊ะ! เซิร์ฟเวอร์ของเราไม่ตอบสนองภายในเวลาที่กำหนด โปรดลองอีกครั้งในภายหลัง</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">อ๊ะ! แปลงโปรเจกต์ไม่สำเร็จ โปรดลองอีกครั้งในภายหลัง</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">อ๊ะ! แปลง %1$s ไม่สำเร็จ โปรดลองอีกครั้งในภายหลัง</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">แอปเวอร์ชันของคุณล้าสมัยแล้ว ตัวแปลง Scratch ของเราใช้งานได้กับเวอร์ชันล่าสุดเท่านั้น โปรดอัปเดตแอป</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">ไม่สามารถเปิดโปรเจกต์ Scratch นี้ได้ ดูเหมือนว่าคุณได้ยกเลิกการแปลง/ดาวน์โหลดโปรเจกต์ Scratch นี้ หรือได้เปลี่ยนชื่อ/ลบโปรเจกต์ไปแล้วในระหว่างนั้น</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">คุณยังเปิดโปรเจกต์นี้ไม่ได้ โปรดรอจนกว่าจะดาวน์โหลดเสร็จ</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">คุณยังเปิดโปรเจกต์นี้ไม่ได้ โปรดดาวน์โหลดก่อนแล้วจึงเปิด</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">ไม่สามารถแปลง %1$s ได้ ดูเหมือนว่าจะเป็นโปรเจกต์ Scratch เก่าจากก่อน %2$s โปรดลองโปรเจกต์อื่น</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="other">คุณไม่สามารถแปลงโปรเจกต์มากกว่า %d โปรเจกต์ในเวลาเดียวกันได้ โปรดรอให้การแปลงที่กำลังดำเนินอยู่เสร็จสิ้นก่อน</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">คุณไม่สามารถเปิดโปรเจกต์นี้ได้ เนื่องจากการแปลงไม่ถูกต้อง โปรดลองแปลงอีกครั้ง</string>
-    <string formatted="false" name="search_failed">ไม่พบผลลัพธ์ โปรดลองอีกครั้งในภายหลัง</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">การเชื่อมต่อเซิร์ฟเวอร์ขาดหาย</string>
-    <string formatted="false" name="connection_failed">ขณะนี้เราไม่สามารถเชื่อมต่อคุณกับเซิร์ฟเวอร์ได้ โปรดลองอีกครั้งในภายหลัง</string>
-    <string formatted="false" name="authentication_failed">ดูเหมือนว่าการเชื่อมต่อกับบริการของคุณจะมีปัญหา โปรดติดต่อทีม Catrobat</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="other">เพิ่มโปรเจกต์ Scratch %d โปรเจกต์ลงในคิวแล้ว…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">เริ่มแปลงโปรเจกต์ Scratch แล้ว…</string>
-    <string formatted="false" name="convert">แปลง</string>
-    <string formatted="false" name="converting">กำลังแปลง…</string>
-    <string formatted="false" name="status_scheduled">อยู่ในคิว</string>
-    <string formatted="false" name="status_waiting_for_worker">กำลังค้นหาตัวประมวลผลที่ว่าง… โปรดรอสักครู่…</string>
-    <string formatted="false" name="status_started">เริ่มแล้ว…</string>
-    <string formatted="false" name="status_conversion_finished">การแปลงเสร็จสิ้น</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="other">กำลังดำเนินการ: %d งาน</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="other">เสร็จสิ้น: %d งาน</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">การแปลงล้มเหลว!</string>
-    <string formatted="false" name="status_downloading">กำลังดาวน์โหลด…</string>
-    <string formatted="false" name="status_download_finished">ดาวน์โหลดเสร็จสิ้น</string>
-    <string formatted="false" name="status_download_canceled">ยกเลิกการดาวน์โหลดแล้ว!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">กำลังดำเนินการ</string>
-    <string formatted="false" name="scratch_programs_finished_title">โปรเจกต์ที่แปลงแล้ว</string>
-    <string formatted="false" name="by_x">โดย %1$s</string>
-    <string formatted="false" name="warning_program_visibility">คำเตือน:\nดูเหมือนว่านี่จะเป็นโปรเจกต์ส่วนตัว คุณสามารถลองแปลงได้ แต่อาจใช้งานไม่ได้</string>
-    <string formatted="false" name="instructions">คำแนะนำ</string>
-    <string formatted="false" name="notes_and_credits">หมายเหตุและเครดิต</string>
-    <string formatted="false" name="shared_at_x">แชร์เมื่อ: %1$s</string>
-    <string formatted="false" name="modified_at_x">แก้ไขเมื่อ: %1$s</string>
-    <string formatted="false" name="remixes">รีมิกซ์</string>
     <!--  -->
     <string formatted="false" name="author">ผู้สร้าง:</string>
     <string formatted="false" name="screen_size">ขนาดเวที:</string>
@@ -282,7 +215,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">หากต้องการใช้แอปของเรา คุณจำเป็นต้องยอมรับข้อกำหนดการใช้งานและบริการของเรา อย่างไรก็ตาม หากคุณไม่สะดวกใจที่จะยอมรับ คุณสามารถใช้บริการบนเว็บฟรีของเราได้ที่</string>
     <string formatted="false" name="wtf_error">เกิดข้อผิดพลาดที่ไม่คาดคิด: ไม่สามารถกู้คืนโปรเจกต์ตัวอย่างได้</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">เกิดข้อผิดพลาดขณะคัดลอกโปรเจกต์</string>
@@ -299,7 +231,6 @@
     <string formatted="false" name="am_copy">คัดลอก</string>
     <string formatted="false" name="am_delete">ลบ</string>
     <string formatted="false" name="am_rename">เปลี่ยนชื่อ</string>
-    <string formatted="false" name="am_convert">แปลง</string>
     <string formatted="false" name="am_merge">รวม</string>
     <string formatted="false" name="dialog_confirm_delete">คุณไม่สามารถเลิกทำสิ่งนี้ได้!</string>
     <string formatted="false" name="list_headline_sprites">ตัวละครและวัตถุ</string>
@@ -568,11 +499,6 @@
     <string formatted="false" name="note_picker_title">ตัวเลือกโน้ต</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">ให้คะแนนแอป</string>
-    <string formatted="false" name="rating_google_play_dialog_text">หากคุณชอบแอปนี้ โปรดให้คะแนนเราในร้านค้าแอป</string>
-    <string formatted="false" name="rating_dialog_rate_now">ตอนนี้</string>
-    <string formatted="false" name="rating_dialog_rate_later">ในภายหลัง</string>
-    <string formatted="false" name="rating_dialog_rate_never">ไม่ต้องถามอีก</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">ข้อกำหนดการใช้งานและบริการ</string>
@@ -594,12 +520,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">ไม่มีเครือข่าย</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">อัปโหลดโปรเจกต์</string>
-    <string formatted="false" name="upload_description">คำอธิบาย:</string>
-    <string formatted="false" name="upload_notes_and_credits">หมายเหตุและเครดิต:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">คุณสร้างโปรเจกต์นี้อย่างไร คุณใช้ไอเดีย สคริปต์ หรือผลงานศิลปะจากคนอื่นหรือไม่ ขอบคุณพวกเขาได้ที่นี่</string>
-    <string formatted="false" name="upload_tag_dialog_title">โปรดเลือกได้สูงสุดสามหมวดหมู่</string>
-    <string formatted="false" name="upload_tags_maximum_error">ไม่สามารถเลือกแท็กมากกว่า 3 แท็กได้</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">ส่งออกโปรเจกต์</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -638,29 +558,8 @@
     <string formatted="false" name="play_scene_dialog_current">ฉากปัจจุบัน (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">ชื่อผู้ใช้</string>
-    <string formatted="false" name="password">รหัสผ่าน</string>
-    <string formatted="false" name="reset_password">รีเซ็ตรหัสผ่าน</string>
-    <string formatted="false" name="register_terms">การลงทะเบียนถือว่าคุณยอมรับ</string>
-    <string formatted="false" name="register_code_terms_of_use_text">ข้อกำหนดการใช้งานและบริการ</string>
-    <string formatted="false" name="login">เข้าสู่ระบบ</string>
-    <string formatted="false" name="register">สมัครสมาชิก</string>
-    <string formatted="false" name="sign_in_or">หรือ</string>
-    <string formatted="false" name="show_password">แสดงรหัสผ่าน</string>
-    <string formatted="false" name="sign_in_error">เกิดข้อผิดพลาดระหว่างการเข้าสู่ระบบ</string>
-    <string formatted="false" name="sign_in_wrong_credentials">ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง</string>
-    <string formatted="false" name="sign_in_account_suspended">บัญชีของคุณถูกระงับ คุณจึงไม่สามารถเข้าสู่ระบบได้ในขณะนี้</string>
-    <string formatted="false" name="error_google_plus_sign_in">เกิดข้อผิดพลาดในการเข้าสู่ระบบ Google สถานะ: %s</string>
-    <string formatted="false" name="error_register_empty_username">ชื่อผู้ใช้ว่างเปล่า</string>
-    <string formatted="false" name="error_register_invalid_username">ชื่อผู้ใช้ควรประกอบด้วยตัวอักษร (a–z), ตัวเลข (0–9), ขีดกลาง (-), ขีดล่าง (_) และจุด (.) เท่านั้น</string>
-    <string formatted="false" name="error_register_empty_password">ช่องรหัสผ่านว่างเปล่า</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">รหัสผ่านควรมีอย่างน้อย 6 ตัวอักษร</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">มีโปรเจกต์นี้อยู่แล้ว</string>
-    <string formatted="false" name="overwrite_text">มีโปรเจกต์ชื่อนี้อยู่แล้ว</string>
-    <string formatted="false" name="overwrite_replace">เขียนทับโปรเจกต์</string>
-    <string formatted="false" name="overwrite_rename">เลือกชื่อใหม่</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">เพลงไม่มีชื่อ</string>
@@ -1168,35 +1067,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">บันทึกภาพตัวอย่างแล้ว</string>
-    <string formatted="false" name="notification_download_project_cancel">ยกเลิกการดาวน์โหลดโปรเจกต์</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">ยกเลิกการดาวน์โหลด/แปลงโปรเจกต์ใหม่แล้ว</string>
-    <string formatted="false" name="notification_upload_title_pending">"กำลังอัปโหลด"</string>
-    <string formatted="false" name="notification_upload_title_finished">"ดูที่"</string>
-    <string formatted="false" name="notification_upload_pending">กำลังอัปโหลด</string>
-    <string formatted="false" name="notification_upload_finished">อัปโหลดสำเร็จ</string>
-    <string formatted="false" name="notification_upload_rejected">โปรเจกต์ที่อัปโหลดถูกปฏิเสธ</string>
-    <string formatted="false" name="notification_upload_retry">ลองอีกครั้ง</string>
-    <string formatted="false" name="notification_open_play_store">เปิดร้านค้าแอป</string>
-    <string formatted="false" name="notification_download_title_pending">"กำลังดาวน์โหลด"</string>
-    <string formatted="false" name="notification_download_pending">กำลังดาวน์โหลด</string>
     <string formatted="false" name="notification_download_finished">ดาวน์โหลดสำเร็จ</string>
-    <string formatted="false" name="notification_title_open">"เปิด"</string>
-    <string formatted="false" name="size_of_project">ขนาด:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">แอปนี้ต้องได้รับสิทธิ์ที่ขอเพื่อให้ทำงานได้อย่างถูกต้อง เช่น บล็อกกล้องต้องเข้าถึงกล้องของอุปกรณ์ องค์ประกอบสูตร \"ตำแหน่ง\" ต้องเข้าถึงเซ็นเซอร์ตำแหน่งทางภูมิศาสตร์ของอุปกรณ์ และเพื่อนำเข้าและส่งออกโปรเจกต์จากและไปยังหน่วยความจำในเครื่อง แอปต้องมีสิทธิ์อ่านและเขียนหน่วยความจำนั้น คุณสามารถเปลี่ยนสิทธิ์ได้ทุกเมื่อผ่านการตั้งค่าของอุปกรณ์</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">เกิดข้อผิดพลาดขณะอัปโหลดโปรเจกต์</string>
-    <string formatted="false" name="error_project_upload_rate_limit">อัปโหลดบ่อยเกินไป โปรดรอสองสามนาทีแล้วลองอีกครั้ง</string>
-    <string formatted="false" name="error_project_upload_verify_email">โปรดยืนยันที่อยู่อีเมลของคุณก่อนแชร์โปรเจกต์ เราได้ส่งลิงก์ยืนยันไปให้คุณแล้ว</string>
-    <string formatted="false" name="error_project_upload_account_suspended">บัญชีของคุณถูกระงับ คุณจึงไม่สามารถแชร์โปรเจกต์ได้ในขณะนี้</string>
-    <string formatted="false" name="error_project_upload_parental_consent">ผู้ปกครองของคุณยังต้องยืนยันบัญชีของคุณก่อน คุณจึงจะแชร์โปรเจกต์ได้</string>
-    <string formatted="false" name="error_project_upload_complete_registration">โปรดลงทะเบียนให้เสร็จสมบูรณ์ก่อนแชร์โปรเจกต์</string>
-    <string formatted="false" name="error_project_upload_login_required">เซสชันของคุณหมดอายุแล้ว โปรดเข้าสู่ระบบอีกครั้งแล้วลองอัปโหลดใหม่</string>
-    <string formatted="false" name="error_project_too_large_for_upload">ขนาดโปรเจกต์ %1$s เกินขีดจำกัดการอัปโหลด %2$s MB โปรดลดขนาดโปรเจกต์ก่อนแชร์</string>
-    <string formatted="false" name="error_project_download">เกิดข้อผิดพลาดขณะดาวน์โหลดโปรเจกต์</string>
-    <string formatted="false" name="error_project_already_in_queue">"โปรเจกต์ %s อยู่ในคิวแล้ว"</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"ไม่สามารถเริ่มการดาวน์โหลดได้ ดูเหมือนว่าเซิร์ฟเวอร์ของเราจะมีปัญหา"</string>
     <string formatted="false" name="error_new_project">เกิดข้อผิดพลาดขณะสร้างโปรเจกต์ใหม่</string>
     <string formatted="false" name="error_rename_scene">เกิดข้อผิดพลาดขณะเปลี่ยนชื่อฉาก</string>
     <string formatted="false" name="error_load_project">เกิดข้อผิดพลาดขณะโหลดโปรเจกต์</string>
@@ -1204,7 +1080,6 @@
     <string formatted="false" name="error_internet_connection">เกิดข้อผิดพลาดที่ไม่ทราบสาเหตุ โปรดตรวจสอบการเชื่อมต่ออินเทอร์เน็ต</string>
     <string formatted="false" name="error_project_compatibility">โปรเจกต์นี้ใช้งานร่วมกับแอปเวอร์ชันนี้ไม่ได้</string>
     <string formatted="false" name="error_outdated_version">แอปเวอร์ชันนี้ล้าสมัยแล้ว อัปเดตตอนนี้หรือไม่</string>
-    <string formatted="false" name="error_upload_project_with_default_name">คุณไม่สามารถอัปโหลดโปรเจกต์ที่มีชื่อ \"%s\" ได้ โปรดเปลี่ยนชื่อโปรเจกต์</string>
     <string formatted="false" name="error_upload_default_project">คุณไม่สามารถอัปโหลดโปรเจกต์ตัวอย่างที่ยังไม่ได้แก้ไขได้ โปรดเปลี่ยนแปลงบางอย่างแล้วลองอีกครั้ง</string>
     <string formatted="false" name="error_adding_brick">เกิดข้อผิดพลาดขณะเพิ่มบล็อกนี้</string>
     <string formatted="false" name="error_copying_brick">เกิดข้อผิดพลาดขณะคัดลอกบล็อกนี้</string>
@@ -1217,7 +1092,6 @@
     <string formatted="false" name="error_gps_not_available">ไม่มีข้อมูลตำแหน่งทางภูมิศาสตร์</string>
     <string formatted="false" name="error_set_description">เกิดข้อผิดพลาดขณะบันทึกคำอธิบายใหม่</string>
     <string formatted="false" name="error_set_notes_and_credits">เกิดข้อผิดพลาดขณะบันทึกหมายเหตุและเครดิตใหม่</string>
-    <string formatted="false" name="error_no_whatsapp">ไม่ได้ติดตั้ง WhatsApp</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">ไม่สามารถเพิ่มสคริปต์นี้ลงในโปรเจกต์ Chromecast ได้</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1935,16 +1809,8 @@
     <string formatted="false" name="deletion_alert_title">ลบหรือไม่</string>
     <string formatted="false" name="deletion_alert_text">การลบตัวแปรหรือลิสต์ที่ยังใช้งานอยู่อาจทำให้เกิดข้อผิดพลาด คุณไม่สามารถเลิกทำสิ่งนี้ได้!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">โปรเจกต์ของคุณจะถูกอัปโหลดไปยังเว็บไซต์แชร์ของแอป ซึ่งผู้อื่นสามารถใช้และดาวน์โหลดได้ คุณยังสามารถดาวน์โหลดโปรเจกต์ของคุณเป็นแอปแบบสแตนด์อโลนได้ด้วย</string>
-    <string formatted="false" name="progress_upload_dialog_processing">กำลังประมวลผลบนเซิร์ฟเวอร์…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">อัปโหลดไม่สำเร็จ ขณะนี้ฟีเจอร์อัปโหลดไม่พร้อมใช้งาน โปรดลองอีกครั้งในภายหลัง</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">แสดงโปรเจกต์</string>
-    <string name="upload_progress_percent">%1$d%%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">โปรเจกต์ที่คุณพยายามอัปโหลดมีอยู่แล้วบนแพลตฟอร์มชุมชนในรูปแบบเดียวกันทุกประการ โปรดเปลี่ยนแปลงโปรเจกต์ของคุณ โดยควรปรับปรุงให้ดีขึ้น ก่อนอัปโหลดโปรเจกต์รีมิกซ์ของคุณ</string>
-    <string formatted="false" name="unchanged_upload_info">โปรดพิจารณาเขียนคำขอบคุณถึงผู้สร้างต้นฉบับในส่วนเครดิตบนเว็บไซต์ชุมชนหรือในตัวเลือกโปรเจกต์ โปรดทราบว่าผู้ใช้รายนั้นจะได้รับการแจ้งเตือนหลังจากที่คุณอัปโหลดสำเร็จ</string>
-    <string formatted="false" name="unchanged_upload_url">หากต้องการเรียนรู้เพิ่มเติมเกี่ยวกับรีมิกซ์ โปรดไปที่ %1s</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">เข้าใจแล้ว</string>
@@ -1970,7 +1836,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">ไม่มีการเชื่อมต่ออินเทอร์เน็ต โปรดตรวจสอบว่าเปิด Wi-Fi หรืออินเทอร์เน็ตมือถืออยู่</string>
     <string formatted="false" name="edit">แก้ไข</string>
     <string formatted="false" name="data_value">ค่า</string>
     <string formatted="false" name="category_recently_used">ใช้ล่าสุด</string>

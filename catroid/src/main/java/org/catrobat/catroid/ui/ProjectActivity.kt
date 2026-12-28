@@ -59,6 +59,7 @@ import org.catrobat.catroid.stage.TestResult
 import org.catrobat.catroid.ui.BottomBar.showBottomBar
 import org.catrobat.catroid.ui.controller.BackpackListManager
 import org.catrobat.catroid.ui.controller.ActorsAndObjectsManager
+import org.catrobat.catroid.ui.animation.ConfettiView
 import org.catrobat.catroid.ui.dialogs.LegoSensorConfigInfoDialog
 import org.catrobat.catroid.ui.fragment.ProjectOptionsFragment
 import org.catrobat.catroid.ui.recyclerview.backpack.ActorAndObjectActivity
@@ -95,6 +96,7 @@ class ProjectActivity : BaseCastActivity() {
         const val SPRITE_CAMERA = 3
         const val SPRITE_OBJECT = 4
         const val SPRITE_FROM_LOCAL = 5
+        const val EXTRA_IS_NEW_PROJECT = "isNewProject"
     }
 
     private lateinit var binding: ActivityRecyclerBinding
@@ -129,6 +131,9 @@ class ProjectActivity : BaseCastActivity() {
             }
         }
         projectManager.currentProject.checkIfSpriteNameEqualBackground(this)
+        if (savedInstanceState == null && intent.getBooleanExtra(EXTRA_IS_NEW_PROJECT, false)) {
+            ConfettiView.celebrate(this)
+        }
     }
 
     private fun loadFragment(fragmentPosition: Int) {

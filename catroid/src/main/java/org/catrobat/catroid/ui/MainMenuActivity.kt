@@ -23,17 +23,13 @@
 package org.catrobat.catroid.ui
 
 import android.content.ActivityNotFoundException
-import android.content.DialogInterface
 import android.content.Intent
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
 import android.preference.PreferenceManager
 import android.text.Html
-import android.text.Spannable
-import android.text.SpannableString
 import android.text.method.LinkMovementMethod
-import android.text.style.ForegroundColorSpan
 import android.util.Log
 import android.view.KeyEvent
 import android.view.Menu
@@ -48,10 +44,8 @@ import org.catrobat.catroid.common.Constants
 import org.catrobat.catroid.common.FlavoredConstants
 import org.catrobat.catroid.common.FlavoredConstants.CATROBAT_HELP_URL
 import org.catrobat.catroid.common.SharedPreferenceKeys
-import org.catrobat.catroid.common.Survey
 import org.catrobat.catroid.databinding.ActivityMainMenuBinding
 import org.catrobat.catroid.databinding.ActivityMainMenuSplashscreenBinding
-import org.catrobat.catroid.databinding.DeclinedTermsOfUseAndServiceAlertViewBinding
 import org.catrobat.catroid.databinding.PrivacyPolicyViewBinding
 import org.catrobat.catroid.databinding.ProgressBarBinding
 import org.catrobat.catroid.io.ZipArchiver
@@ -77,7 +71,6 @@ private const val SDK_VERSION = 24
 class MainMenuActivity : BaseCastActivity(), ProjectLoadListener {
 
     private lateinit var privacyPolicyBinding: PrivacyPolicyViewBinding
-    private lateinit var declinedTermsOfUseViewBinding: DeclinedTermsOfUseAndServiceAlertViewBinding
     private lateinit var mainMenuBinding: ActivityMainMenuBinding
     private val projectManager: ProjectManager by inject()
     private var oldPrivacyPolicy = 0
@@ -100,9 +93,6 @@ class MainMenuActivity : BaseCastActivity(), ProjectLoadListener {
         if (oldPrivacyPolicy != Constants.CATROBAT_TERMS_OF_USE_ACCEPTED) {
             showTermsOfUseDialog()
         }
-
-        surveyCampaign = Survey(this)
-        surveyCampaign?.showSurvey(this)
     }
 
     private fun showTermsOfUseDialog() {
@@ -128,7 +118,7 @@ class MainMenuActivity : BaseCastActivity(), ProjectLoadListener {
         }
 
         MaterialAlertDialogBuilder(this)
-            .setNegativeButton(R.string.decline) { _, _ -> handleDeclinedPrivacyPolicyButton() }
+            .setNegativeButton(R.string.decline) { _, _ -> finish() }
             .setPositiveButton(R.string.accept) { _, _ -> handleAgreedToPrivacyPolicyButton() }
             .setCancelable(false)
             .setOnKeyListener { _, keyCode: Int, _ ->
@@ -153,40 +143,6 @@ class MainMenuActivity : BaseCastActivity(), ProjectLoadListener {
         if (BuildConfig.FEATURE_APK_GENERATOR_ENABLED) {
             prepareStandaloneProject()
         }
-    }
-
-    fun handleDeclinedPrivacyPolicyButton() {
-        declinedTermsOfUseViewBinding =
-            DeclinedTermsOfUseAndServiceAlertViewBinding.inflate(layoutInflater)
-        val dialogView = declinedTermsOfUseViewBinding.root
-
-        val linkString = getString(
-            R.string.about_link_template,
-            Constants.BASE_APP_URL_HTTPS,
-            getString(R.string.share_website_text)
-        )
-
-        val linkTextView = declinedTermsOfUseViewBinding.shareWebsiteView
-        linkTextView.movementMethod = LinkMovementMethod.getInstance()
-        linkTextView.text = if (Build.VERSION.SDK_INT >= SDK_VERSION) {
-            Html.fromHtml(linkString, HtmlCompat.FROM_HTML_MODE_LEGACY)
-        } else {
-            Html.fromHtml(linkString)
-        }
-
-        MaterialAlertDialogBuilder(this)
-            .setView(dialogView)
-            .setPositiveButton(R.string.ok) { _, _ -> showTermsOfUseDialog() }
-            .setCancelable(false)
-            .setOnKeyListener { dialog: DialogInterface, keyCode: Int, _ ->
-                if (keyCode == KeyEvent.KEYCODE_BACK) {
-                    dialog.cancel()
-                    showTermsOfUseDialog()
-                    return@setOnKeyListener true
-                }
-                false
-            }
-            .show()
     }
 
     private fun loadContent() {
@@ -221,16 +177,6 @@ class MainMenuActivity : BaseCastActivity(), ProjectLoadListener {
             )
             .commit()
         setShowProgressBar(false)
-
-        val intent = intent
-        if (intent.action != null && intent.action == "android.intent.action.VIEW" && intent.data != null) {
-            val shareUri = intent.data
-            val webIntent = Intent(this, WebViewActivity::class.java)
-            val shareUrl = shareUri.toString()
-                .replaceFirst(Constants.LEGACY_SHARE_URL_HTTPS, Constants.MAIN_URL_HTTPS)
-            webIntent.putExtra(WebViewActivity.INTENT_PARAMETER_URL, shareUrl)
-            startActivity(webIntent)
-        }
     }
 
     private fun setShowProgressBar(show: Boolean) {
@@ -250,17 +196,6 @@ class MainMenuActivity : BaseCastActivity(), ProjectLoadListener {
 
     override fun onCreateOptionsMenu(menu: Menu): Boolean {
         menuInflater.inflate(R.menu.menu_main_menu, menu)
-        val scratchConverter = getString(R.string.main_menu_scratch_converter)
-        val scratchConverterBeta = SpannableString(
-            scratchConverter + " " + getString(R.string.beta)
-        )
-
-        scratchConverterBeta.setSpan(
-            ForegroundColorSpan(resources.getColor(R.color.beta_label_color, theme)),
-            scratchConverter.length, scratchConverterBeta.length,
-            Spannable.SPAN_EXCLUSIVE_EXCLUSIVE
-        )
-        menu.findItem(R.id.menu_scratch_converter).title = scratchConverterBeta
         return super.onCreateOptionsMenu(menu)
     }
 
@@ -294,13 +229,6 @@ class MainMenuActivity : BaseCastActivity(), ProjectLoadListener {
                 supportFragmentManager,
                 AboutDialogFragment.TAG
             )
-            R.id.menu_scratch_converter -> if (Utils.checkIsNetworkAvailableAndShowErrorMessage(this)) {
-                // Share converts Scratch projects now; the old converter server is gone.
-                startActivity(
-                    Intent(this, WebViewActivity::class.java)
-                        .putExtra(WebViewActivity.INTENT_PARAMETER_URL, Constants.BASE_APP_URL_HTTPS + "search/")
-                )
-            }
             R.id.settings -> startActivity(Intent(this, SettingsActivity::class.java))
             R.id.menu_help -> startActivity(
                 Intent(
@@ -352,8 +280,5 @@ class MainMenuActivity : BaseCastActivity(), ProjectLoadListener {
 
     companion object {
         val TAG = MainMenuActivity::class.java.simpleName
-
-        @JvmField
-        var surveyCampaign: Survey? = null
     }
 }

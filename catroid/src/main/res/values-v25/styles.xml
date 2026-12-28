@@ -48,7 +48,9 @@
 
     <style name="BrickEditText" parent="Widget.AppCompat.EditText">
         <item name="android:textSize">?attr/large</item>
-        <item name="backgroundTint">@color/solid_white</item>
+        <item name="android:background">@drawable/block_field</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/solid_white</item>
         <item name="android:focusable">false</item>
         <item name="android:focusableInTouchMode">false</item>
         <item name="android:clickable">false</item>
@@ -61,8 +63,10 @@
         <item name="android:ellipsize">end</item>
         <item name="layout_editText">true</item>
         <item name="layout_horizontalSpacing">@dimen/material_design_spacing_small</item>
-        <item name="android:paddingTop">0dp</item>
-        <item name="android:paddingBottom">@dimen/edit_text_baseline_spacing</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingTop">3dp</item>
+        <item name="android:paddingBottom">3dp</item>
     </style>
 
     <style name="BrickContainer">
@@ -70,7 +74,8 @@
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:paddingTop">@dimen/brick_space_padding</item>
-        <item name="android:paddingBottom">@dimen/brick_space_padding</item>
+        <item name="android:paddingBottom">@dimen/brick_bottom_space_padding</item>
+        <item name="android:stateListAnimator">@animator/press_squish</item>
         <item name="android:gravity">center_horizontal</item>
         <item name="android:descendantFocusability">blocksDescendants</item>
         <item name="android:layout_marginTop">?attr/element_spacing</item>
@@ -453,6 +458,7 @@
         <item name="android:minHeight">@dimen/brick_category_height</item>
         <item name="android:paddingStart">36dp</item>
         <item name="android:gravity">start|center_vertical</item>
+        <item name="android:stateListAnimator">@animator/press_squish</item>
     </style>
 
     <style name="BrickCategoryText">

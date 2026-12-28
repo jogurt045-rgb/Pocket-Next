@@ -39,6 +39,7 @@ import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import org.catrobat.catroid.R;
 import org.catrobat.catroid.common.Nameable;
 import org.catrobat.catroid.merge.NewProjectNameTextWatcher;
+import org.catrobat.catroid.ui.animation.Motion;
 import org.catrobat.catroid.ui.BottomBar;
 import org.catrobat.catroid.ui.controller.BackpackListManager;
 import org.catrobat.catroid.ui.recyclerview.adapter.ExtendedRVAdapter;
@@ -239,6 +240,7 @@ public abstract class RecyclerViewFragment<T extends Nameable> extends Fragment 
 		parentView = inflater.inflate(R.layout.fragment_list_view, container, false);
 		recyclerView = parentView.findViewById(R.id.recycler_view);
 		emptyView = parentView.findViewById(R.id.empty_view);
+		Motion.animateList(recyclerView);
 		setShowProgressBar(true);
 		setHasOptionsMenu(true);
 		return parentView;
@@ -269,6 +271,7 @@ public abstract class RecyclerViewFragment<T extends Nameable> extends Fragment 
 
 		adapter.registerAdapterDataObserver(observer);
 		notifyDataSetChanged();
+		recyclerView.scheduleLayoutAnimation();
 		setShowEmptyView(shouldShowEmptyView());
 		setShowProgressBar(false);
 	}

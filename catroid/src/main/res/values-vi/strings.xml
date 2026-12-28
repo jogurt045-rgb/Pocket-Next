@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Tiếp</string>
     <string formatted="false" name="ok">OK</string>
     <string formatted="false" name="done">Xong</string>
-    <string formatted="false" name="close">Đóng</string>
     <string formatted="false" name="assistant">Trợ lý</string>
     <string formatted="false" name="yes">Có</string>
     <string formatted="false" name="no">Không</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Bỏ chọn tất cả</string>
     <string formatted="false" name="skip">bỏ qua</string>
     <string formatted="false" name="warning">Cảnh báo</string>
-    <string formatted="false" name="loading">Đang tải…</string>
     <string formatted="false" name="search_hint">Tìm kiếm</string>
     <string formatted="false" name="backpack_add">Thêm vào ba lô</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">Dự án bạn vừa tải xuống sẽ nghe giọng nói của bạn khi chạy ngầm và còn gửi dữ liệu lên internet. Điều này có thể vô hại và cần thiết để dự án hoạt động đúng như dự định. Tuy nhiên, hãy chắc chắn rằng những gì bạn nói trong lúc dự án đang chạy là an toàn. Nếu còn nghi ngờ, hãy xóa dự án đã tải xuống. Nếu bạn chắc chắn rằng dự án có hại, bạn cũng có thể báo cáo dự án trên trang của nó tại nền tảng cộng đồng Catrobat.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Tải lên không thay đổi</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Tải lên với khóa đã thay thế</string>
-    <string formatted="false" name="api_replacement_dialog_warning">Dự án chứa các khối lệnh truy cập web và có vẻ cũng chứa khóa API. Hãy xem %1s để biết vì sao tải lên các khóa này có thể nguy hiểm.</string>
-    <string formatted="false" name="api_replacement">chèn khóa API vào đây</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">Đăng xuất thành công</string>
     <string formatted="false" name="degrees">độ</string>
     <string formatted="false" name="background">Phông nền</string>
     <string formatted="false" name="landscape">ngang</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Dự án mới</string>
     <string formatted="false" name="main_menu_programs">Dự án</string>
     <string formatted="false" name="main_menu_help">Trợ giúp</string>
-    <string formatted="false" name="explore_share">Khám phá cộng đồng của chúng tôi</string>
-    <string formatted="false" name="main_menu_upload">Tải lên dự án</string>
     <string formatted="false" name="main_menu_play">Chạy dự án</string>
     <string formatted="false" name="main_menu_rate_app">Đánh giá chúng tôi!</string>
     <string formatted="false" name="main_menu_terms_of_use">Điều khoản sử dụng và dịch vụ</string>
     <string formatted="false" name="main_menu_privacy_policy">Chính sách quyền riêng tư</string>
     <string formatted="false" name="main_menu_about">Giới thiệu ứng dụng</string>
-    <string formatted="false" name="main_menu_login">Đăng nhập</string>
-    <string formatted="false" name="main_menu_logout">Đăng xuất</string>
-    <string formatted="false" name="main_menu_scratch_converter">Trình chuyển đổi Scratch</string>
     <string formatted="false" name="main_menu_play_store_not_installed">Không tìm thấy cửa hàng ứng dụng</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">Được tạo bằng</string>
-    <string formatted="false" name="marketing_app_details">Chi tiết về ứng dụng này</string>
-    <string formatted="false" name="marketing_more_on_google_play">Thêm ứng dụng trên cửa hàng ứng dụng</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Ối! Không mở được Huawei AppGallery, vui lòng thử lại sau.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">Thẻ NFC</string>
     <!-- Settings activity -->
@@ -211,54 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Tiện ích mở rộng kiểm thử</string>
     <string formatted="false" name="preference_description_test_bricks">Cho phép tạo bài kiểm thử</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Ối! Dự án dường như đã biến mất hoặc bạn không còn quyền truy cập vào nó.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Ối! Một số phần của dự án dường như bị thiếu, vui lòng thử lại sau.</string>
-    <string formatted="false" name="error_request_timeout">Ối! Máy chủ của chúng tôi không phản hồi kịp, vui lòng thử lại sau.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Ối! Không chuyển đổi được dự án, vui lòng thử lại sau.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Ối! Không chuyển đổi được %1$s, vui lòng thử lại sau.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">Phiên bản ứng dụng của bạn đã cũ. Trình chuyển đổi Scratch chỉ hoạt động với phiên bản mới nhất. Vui lòng cập nhật ứng dụng.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Không thể mở dự án Scratch này. Có vẻ bạn đã hủy việc chuyển đổi/tải xuống dự án Scratch, hoặc đã đổi tên/xóa dự án trong lúc đó.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Bạn chưa thể mở dự án. Vui lòng đợi đến khi tải xuống xong.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Bạn chưa thể mở dự án. Vui lòng tải xuống trước rồi mở.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">Không thể chuyển đổi %1$s. Đây có vẻ là một dự án Scratch cũ từ trước %2$s. Vui lòng thử dự án khác.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="other">Bạn không thể chuyển đổi quá %d dự án cùng lúc. Vui lòng đợi các lượt chuyển đổi đang chạy hoàn tất trước.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">Bạn không thể mở dự án vì nó chưa được chuyển đổi đúng cách. Vui lòng thử chuyển đổi lại.</string>
-    <string formatted="false" name="search_failed">Không tìm thấy gì, vui lòng thử lại sau.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">Mất kết nối với máy chủ.</string>
-    <string formatted="false" name="connection_failed">Hiện chưa thể kết nối bạn với máy chủ, vui lòng thử lại sau.</string>
-    <string formatted="false" name="authentication_failed">Có vẻ kết nối của bạn với dịch vụ đang gặp sự cố. Vui lòng liên hệ nhóm Catrobat.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="other">Đã thêm %d dự án Scratch vào hàng đợi…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Đã bắt đầu chuyển đổi dự án Scratch…</string>
-    <string formatted="false" name="convert">Chuyển đổi</string>
-    <string formatted="false" name="converting">Đang chuyển đổi…</string>
-    <string formatted="false" name="status_scheduled">Đã lên lịch</string>
-    <string formatted="false" name="status_waiting_for_worker">Đang tìm máy xử lý trống… Vui lòng đợi…</string>
-    <string formatted="false" name="status_started">Đã bắt đầu…</string>
-    <string formatted="false" name="status_conversion_finished">Chuyển đổi hoàn tất</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="other">Đang xử lý: %d tác vụ</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="other">Đã hoàn tất: %d tác vụ</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Chuyển đổi thất bại!</string>
-    <string formatted="false" name="status_downloading">Đang tải xuống…</string>
-    <string formatted="false" name="status_download_finished">Đã tải xuống xong.</string>
-    <string formatted="false" name="status_download_canceled">Đã hủy tải xuống!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">Đang xử lý</string>
-    <string formatted="false" name="scratch_programs_finished_title">Dự án đã chuyển đổi</string>
-    <string formatted="false" name="by_x">bởi %1$s</string>
-    <string formatted="false" name="warning_program_visibility">CẢNH BÁO:\nĐây có vẻ là một dự án riêng tư. Bạn có thể thử chuyển đổi nhưng có thể sẽ không thành công.</string>
-    <string formatted="false" name="instructions">Hướng dẫn</string>
-    <string formatted="false" name="notes_and_credits">Ghi chú và ghi công</string>
-    <string formatted="false" name="shared_at_x">Đã chia sẻ: %1$s</string>
-    <string formatted="false" name="modified_at_x">Đã sửa: %1$s</string>
-    <string formatted="false" name="remixes">Bản phối lại</string>
     <!--  -->
     <string formatted="false" name="author">Tác giả:</string>
     <string formatted="false" name="screen_size">Kích thước sân khấu:</string>
@@ -282,7 +215,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">Để dùng ứng dụng, bạn cần chấp nhận Điều khoản sử dụng và dịch vụ của chúng tôi. Tuy nhiên, nếu bạn không muốn làm vậy, bạn có thể dùng các dịch vụ web miễn phí của chúng tôi tại</string>
     <string formatted="false" name="wtf_error">Đã xảy ra lỗi không mong muốn: không thể khôi phục dự án mẫu.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Đã xảy ra lỗi khi sao chép dự án</string>
@@ -299,7 +231,6 @@
     <string formatted="false" name="am_copy">Sao chép</string>
     <string formatted="false" name="am_delete">Xóa</string>
     <string formatted="false" name="am_rename">Đổi tên</string>
-    <string formatted="false" name="am_convert">Chuyển đổi</string>
     <string formatted="false" name="am_merge">Gộp</string>
     <string formatted="false" name="dialog_confirm_delete">Bạn không thể hoàn tác thao tác này!</string>
     <string formatted="false" name="list_headline_sprites">Nhân vật và đối tượng</string>
@@ -568,11 +499,6 @@
     <string formatted="false" name="note_picker_title">Chọn nốt nhạc</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">Đánh giá ứng dụng</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Nếu bạn thích ứng dụng này, hãy đánh giá chúng tôi trên cửa hàng ứng dụng.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Ngay</string>
-    <string formatted="false" name="rating_dialog_rate_later">Để sau</string>
-    <string formatted="false" name="rating_dialog_rate_never">Không bao giờ</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Điều khoản sử dụng và dịch vụ</string>
@@ -594,12 +520,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Không có mạng</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Tải lên dự án</string>
-    <string formatted="false" name="upload_description">Mô tả:</string>
-    <string formatted="false" name="upload_notes_and_credits">Ghi chú và ghi công:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Bạn đã tạo dự án này như thế nào? Bạn có dùng ý tưởng, kịch bản hay hình vẽ của người khác không? Hãy cảm ơn họ ở đây.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Vui lòng chọn tối đa ba danh mục</string>
-    <string formatted="false" name="upload_tags_maximum_error">Không thể chọn quá 3 thẻ.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Xuất dự án</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -638,29 +558,8 @@
     <string formatted="false" name="play_scene_dialog_current">Cảnh hiện tại (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Tên người dùng</string>
-    <string formatted="false" name="password">Mật khẩu</string>
-    <string formatted="false" name="reset_password">Đặt lại mật khẩu</string>
-    <string formatted="false" name="register_terms">Khi đăng ký, bạn đồng ý với</string>
-    <string formatted="false" name="register_code_terms_of_use_text">Điều khoản sử dụng và dịch vụ</string>
-    <string formatted="false" name="login">Đăng nhập</string>
-    <string formatted="false" name="register">Đăng ký</string>
-    <string formatted="false" name="sign_in_or">hoặc</string>
-    <string formatted="false" name="show_password">Hiện mật khẩu</string>
-    <string formatted="false" name="sign_in_error">Đã xảy ra lỗi khi đăng nhập.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Sai tên người dùng hoặc mật khẩu.</string>
-    <string formatted="false" name="sign_in_account_suspended">Tài khoản của bạn đã bị tạm ngưng, vì vậy hiện tại bạn không thể đăng nhập.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Lỗi đăng nhập Google. Trạng thái: %s</string>
-    <string formatted="false" name="error_register_empty_username">Tên người dùng trống</string>
-    <string formatted="false" name="error_register_invalid_username">Tên người dùng chỉ được chứa chữ cái (a–z), chữ số (0–9), dấu gạch ngang (-), dấu gạch dưới (_) và dấu chấm (.).</string>
-    <string formatted="false" name="error_register_empty_password">Ô mật khẩu đang trống</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Mật khẩu phải có ít nhất 6 ký tự</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">Dự án đã tồn tại.</string>
-    <string formatted="false" name="overwrite_text">Đã có một dự án trùng tên.</string>
-    <string formatted="false" name="overwrite_replace">Ghi đè dự án</string>
-    <string formatted="false" name="overwrite_rename">Chọn tên mới</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Bài hát chưa đặt tên</string>
@@ -1168,35 +1067,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Đã lưu ảnh xem trước</string>
-    <string formatted="false" name="notification_download_project_cancel">Hủy tải xuống dự án</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Đã hủy tải xuống/chuyển đổi lại dự án</string>
-    <string formatted="false" name="notification_upload_title_pending">"Đang tải lên"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Xem"</string>
-    <string formatted="false" name="notification_upload_pending">Đang tải lên</string>
-    <string formatted="false" name="notification_upload_finished">Tải lên thành công</string>
-    <string formatted="false" name="notification_upload_rejected">Dự án đã tải lên bị từ chối</string>
-    <string formatted="false" name="notification_upload_retry">Thử lại</string>
-    <string formatted="false" name="notification_open_play_store">Mở cửa hàng ứng dụng</string>
-    <string formatted="false" name="notification_download_title_pending">"Đang tải xuống"</string>
-    <string formatted="false" name="notification_download_pending">Đang tải xuống</string>
     <string formatted="false" name="notification_download_finished">Tải xuống thành công</string>
-    <string formatted="false" name="notification_title_open">"Mở"</string>
-    <string formatted="false" name="size_of_project">Kích thước:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Ứng dụng cần các quyền được yêu cầu để hoạt động đúng. Ví dụ: khối lệnh Máy ảnh cần truy cập máy ảnh của thiết bị, phần tử công thức \"vị trí\" cần truy cập cảm biến định vị của thiết bị, và để nhập và xuất dự án từ và vào bộ nhớ trong, ứng dụng cần quyền đọc và ghi bộ nhớ đó. Bạn luôn có thể thay đổi quyền trong phần cài đặt của thiết bị.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Đã xảy ra lỗi khi tải lên dự án.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Bạn đã tải lên quá nhiều lần. Vui lòng đợi vài phút rồi thử lại.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Vui lòng xác nhận địa chỉ e-mail của bạn trước khi chia sẻ dự án. Chúng tôi đã gửi cho bạn một liên kết xác nhận.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">Tài khoản của bạn đã bị tạm ngưng, vì vậy hiện tại bạn không thể chia sẻ dự án.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Bố mẹ bạn vẫn cần xác nhận tài khoản của bạn trước khi bạn có thể chia sẻ dự án.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Vui lòng hoàn tất đăng ký trước khi chia sẻ dự án.</string>
-    <string formatted="false" name="error_project_upload_login_required">Phiên đăng nhập của bạn đã hết hạn. Vui lòng đăng nhập lại và thử tải lên lần nữa.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">Kích thước dự án %1$s vượt quá giới hạn tải lên %2$s MB. Vui lòng giảm kích thước dự án trước khi chia sẻ.</string>
-    <string formatted="false" name="error_project_download">Đã xảy ra lỗi khi tải xuống dự án.</string>
-    <string formatted="false" name="error_project_already_in_queue">"Dự án %s đã có trong hàng đợi."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Không thể bắt đầu tải xuống, có vẻ máy chủ của chúng tôi đang gặp sự cố."</string>
     <string formatted="false" name="error_new_project">Đã xảy ra lỗi khi tạo dự án mới.</string>
     <string formatted="false" name="error_rename_scene">Đã xảy ra lỗi khi đổi tên cảnh.</string>
     <string formatted="false" name="error_load_project">Đã xảy ra lỗi khi tải dự án.</string>
@@ -1204,7 +1080,6 @@
     <string formatted="false" name="error_internet_connection">Đã xảy ra lỗi không xác định. Hãy kiểm tra kết nối Internet của bạn.</string>
     <string formatted="false" name="error_project_compatibility">Dự án không tương thích với phiên bản ứng dụng này.</string>
     <string formatted="false" name="error_outdated_version">Phiên bản ứng dụng này đã cũ. Cập nhật ngay?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">Bạn không thể tải lên dự án có tên \"%s\". Vui lòng đổi tên dự án.</string>
     <string formatted="false" name="error_upload_default_project">Bạn không thể tải lên dự án mẫu chưa được chỉnh sửa. Hãy thay đổi gì đó rồi thử lại.</string>
     <string formatted="false" name="error_adding_brick">Đã xảy ra lỗi khi thêm khối lệnh này.</string>
     <string formatted="false" name="error_copying_brick">Đã xảy ra lỗi khi sao chép khối lệnh này.</string>
@@ -1217,7 +1092,6 @@
     <string formatted="false" name="error_gps_not_available">Dữ liệu định vị không khả dụng.</string>
     <string formatted="false" name="error_set_description">Đã xảy ra lỗi khi lưu mô tả mới.</string>
     <string formatted="false" name="error_set_notes_and_credits">Đã xảy ra lỗi khi lưu ghi chú và ghi công mới.</string>
-    <string formatted="false" name="error_no_whatsapp">Chưa cài đặt WhatsApp</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Không thể thêm kịch bản này vào dự án Chromecast.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1935,16 +1809,8 @@
     <string formatted="false" name="deletion_alert_title">Xóa?</string>
     <string formatted="false" name="deletion_alert_text">Xóa một biến hoặc danh sách vẫn đang được dùng có thể gây lỗi. Bạn không thể hoàn tác thao tác này!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">Dự án của bạn đang được tải lên trang chia sẻ của ứng dụng, nơi người khác có thể dùng và tải xuống. Bạn cũng có thể tải dự án của mình xuống dưới dạng một ứng dụng độc lập.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">Đang xử lý trên máy chủ…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Tải lên thất bại. Tính năng tải lên hiện không khả dụng. Vui lòng thử lại sau.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Xem dự án</string>
-    <string name="upload_progress_percent">%1$d%%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Dự án bạn đang cố tải lên đã có trên nền tảng cộng đồng với nội dung giống hệt. Vui lòng thay đổi dự án, tốt nhất là cải tiến nó, trước khi tải lên bản phối lại của bạn.</string>
-    <string formatted="false" name="unchanged_upload_info">Hãy cân nhắc gửi vài lời cảm ơn đến tác giả gốc trong mục ghi công trên trang cộng đồng hoặc trong tùy chọn dự án. Lưu ý rằng người đó sẽ nhận được thông báo sau khi bạn tải lên thành công.</string>
-    <string formatted="false" name="unchanged_upload_url">Để tìm hiểu thêm về bản phối lại, vui lòng truy cập %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Đã hiểu</string>
@@ -1970,7 +1836,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">Không có kết nối internet. Hãy chắc chắn rằng Wi-Fi hoặc dữ liệu di động đang bật.</string>
     <string formatted="false" name="edit">Sửa</string>
     <string formatted="false" name="data_value">Giá trị</string>
     <string formatted="false" name="category_recently_used">Dùng gần đây</string>

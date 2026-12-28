@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Tó kàn</string>
     <string formatted="false" name="ok">OK</string>
     <string formatted="false" name="done">Ó ti parí</string>
-    <string formatted="false" name="close">Pa á dé</string>
     <string formatted="false" name="assistant">Olùrànlọ́wọ́</string>
     <string formatted="false" name="yes">Bẹ́ẹ̀ ni</string>
     <string formatted="false" name="no">Bẹ́ẹ̀ kọ́</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Má yan ọ̀kankan</string>
     <string formatted="false" name="skip">fò ó</string>
     <string formatted="false" name="warning">Ìkìlọ̀</string>
-    <string formatted="false" name="loading">Ó ń ṣí…</string>
     <string formatted="false" name="search_hint">Wá</string>
     <string formatted="false" name="backpack_add">Fi sínú àpò ẹ̀yìn</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">Iṣẹ́ àkànṣe tí o gbà sílẹ̀ ń tẹ́tí sí ohùn rẹ ní abẹ́lẹ̀, ó sì ń fi dátà ránṣẹ́ sí íńtánẹ́ẹ̀tì. Èyí lè má léwu, ó sì lè jẹ́ dandan fún iṣẹ́ rẹ̀. Síbẹ̀, jọ̀wọ́ rí i dájú pé ohun tí ò ń sọ nígbà tí iṣẹ́ àkànṣe náà ń ṣiṣẹ́ kò léwu. Tí o bá ṣiyèméjì, jọ̀wọ́ pa iṣẹ́ àkànṣe tí o gbà sílẹ̀ náà rẹ́. O tún lè fi ẹjọ́ iṣẹ́ àkànṣe náà sùn lójú ìwé rẹ̀ lórí pèpéle àwùjọ Catrobat tí o bá dá ọ lójú pé ó léwu.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Gbé e sókè láìyí nǹkan padà</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Gbé e sókè pẹ̀lú àwọn kọ́kọ́rọ́ tí a ti rọ́pò</string>
-    <string formatted="false" name="api_replacement_dialog_warning">Iṣẹ́ àkànṣe yìí ní àwọn búlọ́ọ̀kù tí ń lo íńtánẹ́ẹ̀tì, ó sì dà bí ẹni pé ó ní àwọn kọ́kọ́rọ́ API. Jọ̀wọ́ wo %1s láti mọ ìdí tí gbígbé àwọn kọ́kọ́rọ́ wọ̀nyí sókè fi lè léwu.</string>
-    <string formatted="false" name="api_replacement">fi kọ́kọ́rọ́ API síbí</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">O ti jáde ní àṣeyọrí</string>
     <string formatted="false" name="degrees">dígírì</string>
     <string formatted="false" name="background">Àwòrán ẹ̀yìn</string>
     <string formatted="false" name="landscape">ìbú</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Iṣẹ́ àkànṣe tuntun</string>
     <string formatted="false" name="main_menu_programs">Àwọn iṣẹ́ àkànṣe</string>
     <string formatted="false" name="main_menu_help">Ìrànlọ́wọ́</string>
-    <string formatted="false" name="explore_share">Ṣàwárí àwùjọ wa</string>
-    <string formatted="false" name="main_menu_upload">Gbé iṣẹ́ àkànṣe sókè</string>
     <string formatted="false" name="main_menu_play">Ṣeré iṣẹ́ àkànṣe</string>
     <string formatted="false" name="main_menu_rate_app">Fún wa ní máàkì!</string>
     <string formatted="false" name="main_menu_terms_of_use">Àwọn òfin ìlò</string>
     <string formatted="false" name="main_menu_privacy_policy">Ìlànà àṣírí</string>
     <string formatted="false" name="main_menu_about">Nípa áàpù yìí</string>
-    <string formatted="false" name="main_menu_login">Wọlé</string>
-    <string formatted="false" name="main_menu_logout">Jáde</string>
-    <string formatted="false" name="main_menu_scratch_converter">Olùyípadà Scratch</string>
     <string formatted="false" name="main_menu_play_store_not_installed">A kò rí ilé ìtajà áàpù</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">A ṣẹ̀dá rẹ̀ pẹ̀lú</string>
-    <string formatted="false" name="marketing_app_details">Àlàyé nípa áàpù yìí</string>
-    <string formatted="false" name="marketing_more_on_google_play">Àwọn áàpù míràn lórí ilé ìtajà áàpù</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Háà! A kò lè ṣí Huawei AppGallery, jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i nígbà míràn.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">Àwọn àmì NFC</string>
     <!-- Settings activity -->
@@ -211,54 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Àfikún ìdánwò</string>
     <string formatted="false" name="preference_description_test_bricks">Jẹ́ kí o ṣẹ̀dá àwọn ìdánwò</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Háà! Ó dà bí ẹni pé iṣẹ́ àkànṣe náà ti pòórá tàbí o kò ní ìráyèsí sí i mọ́.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Háà! Ó dà bí ẹni pé àwọn apá kan nínú iṣẹ́ àkànṣe náà kò sí, jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i nígbà míràn.</string>
-    <string formatted="false" name="error_request_timeout">Háà! Sáfà wa kò dáhùn lásìkò, jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i nígbà míràn.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Háà! A kò lè yí iṣẹ́ àkànṣe náà padà, jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i nígbà míràn.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Háà! A kò lè yí %1$s padà, jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i nígbà míràn.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">Ẹ̀dà áàpù yìí tí o ní ti di àtijọ́. Olùyípadà Scratch wa ń ṣiṣẹ́ lórí ẹ̀dà tuntun jùlọ nìkan. Jọ̀wọ́ ṣe àfikún-ọjọ́ áàpù náà.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Mi ò lè ṣí iṣẹ́ àkànṣe Scratch yìí. Ó dà bí ẹni pé o ti fagilé yíyípadà/gbígbà sílẹ̀ iṣẹ́ àkànṣe Scratch náà, tàbí o ti yí orúkọ rẹ̀ padà/pa á rẹ́ ní àkókò yìí.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">O kò tíì lè ṣí iṣẹ́ àkànṣe náà. Jọ̀wọ́ dúró títí a ó fi gbà á sílẹ̀ tán.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">O kò tíì lè ṣí iṣẹ́ àkànṣe náà. Jọ̀wọ́ kọ́kọ́ gbà á sílẹ̀, lẹ́yìn náà ṣí i.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">Mi ò lè yí %1$s padà. Ó dà bí iṣẹ́ àkànṣe Scratch àtijọ́ láti ìgbà ṣáájú %2$s. Jọ̀wọ́ gbìyànjú òmíràn.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="other">O kò lè yí iṣẹ́ àkànṣe tó ju %d lọ padà ní àkókò kan náà. Jọ̀wọ́ kọ́kọ́ dúró kí àwọn yíyípadà tó ń lọ lọ́wọ́ parí.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">O kò lè ṣí iṣẹ́ àkànṣe náà nítorí pé a kò yí i padà dáadáa. Jọ̀wọ́ gbìyànjú láti yí i padà lẹ́ẹ̀kan sí i.</string>
-    <string formatted="false" name="search_failed">A kò rí nǹkan kan, jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i nígbà míràn.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">Ìsopọ̀ sáfà ti já.</string>
-    <string formatted="false" name="connection_failed">A kò lè so ọ́ pọ̀ mọ́ sáfà báyìí, jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i nígbà míràn.</string>
-    <string formatted="false" name="authentication_failed">Ó dà bí ẹni pé ìṣòro wà pẹ̀lú ìsopọ̀ rẹ sí iṣẹ́ náà. Jọ̀wọ́ kàn sí ẹgbẹ́ Catrobat.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="other">A ti fi iṣẹ́ àkànṣe Scratch %d kún ìlà ìdúró…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">A ti bẹ̀rẹ̀ sí í yí iṣẹ́ àkànṣe Scratch padà…</string>
-    <string formatted="false" name="convert">Yí padà</string>
-    <string formatted="false" name="converting">Ó ń yí i padà…</string>
-    <string formatted="false" name="status_scheduled">A ti ṣètò rẹ̀</string>
-    <string formatted="false" name="status_waiting_for_worker">Ó ń wá òṣìṣẹ́ tí kò ní iṣẹ́ lọ́wọ́… Jọ̀wọ́ dúró…</string>
-    <string formatted="false" name="status_started">Ó ti bẹ̀rẹ̀…</string>
-    <string formatted="false" name="status_conversion_finished">Yíyípadà ti parí</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="other">Ó ń lọ lọ́wọ́: iṣẹ́ %d</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="other">Ó ti parí: iṣẹ́ %d</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Yíyípadà kùnà!</string>
-    <string formatted="false" name="status_downloading">Ó ń gbà á sílẹ̀…</string>
-    <string formatted="false" name="status_download_finished">Gbígbà sílẹ̀ ti parí.</string>
-    <string formatted="false" name="status_download_canceled">A ti fagilé gbígbà sílẹ̀!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">Ó ń lọ lọ́wọ́</string>
-    <string formatted="false" name="scratch_programs_finished_title">Àwọn iṣẹ́ àkànṣe tí a ti yí padà</string>
-    <string formatted="false" name="by_x">láti ọwọ́ %1$s</string>
-    <string formatted="false" name="warning_program_visibility">ÌKÌLỌ̀:\nÓ dà bí iṣẹ́ àkànṣe àdáni. O lè gbìyànjú láti yí i padà ṣùgbọ́n ó lè má ṣiṣẹ́.</string>
-    <string formatted="false" name="instructions">Ìtọ́sọ́nà</string>
-    <string formatted="false" name="notes_and_credits">Àkíyèsí àti ìdúpẹ́</string>
-    <string formatted="false" name="shared_at_x">Ọjọ́ pínpín: %1$s</string>
-    <string formatted="false" name="modified_at_x">Ọjọ́ àtúnṣe: %1$s</string>
-    <string formatted="false" name="remixes">Àwọn àtúndá</string>
     <!--  -->
     <string formatted="false" name="author">Òǹkọ̀wé:</string>
     <string formatted="false" name="screen_size">Ìwọ̀n ìtàgé:</string>
@@ -282,7 +215,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">Láti lo áàpù wa, o gbọ́dọ̀ gba Àwọn òfin ìlò wa. Ṣùgbọ́n tí èyí kò bá tẹ́ ọ lọ́rùn, o lè lo àwọn iṣẹ́ wẹ́ẹ̀bù ọ̀fẹ́ wa lórí</string>
     <string formatted="false" name="wtf_error">Àṣìṣe àìròtẹ́lẹ̀ kan ṣẹlẹ̀: mi ò lè dá iṣẹ́ àkànṣe àpẹẹrẹ padà.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Àṣìṣe kan ṣẹlẹ̀ nígbà tí a ń ṣe ẹ̀dà iṣẹ́ àkànṣe</string>
@@ -299,7 +231,6 @@
     <string formatted="false" name="am_copy">Ṣe ẹ̀dà</string>
     <string formatted="false" name="am_delete">Pa rẹ́</string>
     <string formatted="false" name="am_rename">Yí orúkọ padà</string>
-    <string formatted="false" name="am_convert">Yí padà</string>
     <string formatted="false" name="am_merge">Dà pọ̀</string>
     <string formatted="false" name="dialog_confirm_delete">O kò lè dá èyí padà!</string>
     <string formatted="false" name="list_headline_sprites">Àwọn òṣèré àti nǹkan</string>
@@ -568,11 +499,6 @@
     <string formatted="false" name="note_picker_title">Ayan nóòtù orin</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">Fún áàpù ní máàkì</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Tí áàpù yìí bá wù ọ́, jọ̀wọ́ fún wa ní máàkì lórí ilé ìtajà áàpù.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Báyìí</string>
-    <string formatted="false" name="rating_dialog_rate_later">Nígbà míràn</string>
-    <string formatted="false" name="rating_dialog_rate_never">Láéláé</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Àwọn òfin ìlò</string>
@@ -594,12 +520,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Kò sí nẹ́tíwọ̀ọ̀kì</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Gbé iṣẹ́ àkànṣe sókè</string>
-    <string formatted="false" name="upload_description">Àpèjúwe:</string>
-    <string formatted="false" name="upload_notes_and_credits">Àkíyèsí àti ìdúpẹ́:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Báwo ni o ṣe ṣẹ̀dá iṣẹ́ àkànṣe yìí? Ṣé o lo èrò, àkọsílẹ̀ tàbí iṣẹ́ ọnà àwọn ẹlòmíràn? Dúpẹ́ lọ́wọ́ wọn níbí.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Jọ̀wọ́ yan ẹ̀ka tí kò ju mẹ́ta lọ</string>
-    <string formatted="false" name="upload_tags_maximum_error">O kò lè yan àmì ẹ̀ka tó ju 3 lọ.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Kó iṣẹ́ àkànṣe jáde</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -638,29 +558,8 @@
     <string formatted="false" name="play_scene_dialog_current">Ìran lọ́wọ́lọ́wọ́ (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Orúkọ oníṣe</string>
-    <string formatted="false" name="password">Ọ̀rọ̀ aṣínà</string>
-    <string formatted="false" name="reset_password">Tún ọ̀rọ̀ aṣínà ṣe</string>
-    <string formatted="false" name="register_terms">Nípa fífi orúkọ sílẹ̀, o gbà</string>
-    <string formatted="false" name="register_code_terms_of_use_text">Àwọn òfin ìlò</string>
-    <string formatted="false" name="login">Wọlé</string>
-    <string formatted="false" name="register">Forúkọ sílẹ̀</string>
-    <string formatted="false" name="sign_in_or">tàbí</string>
-    <string formatted="false" name="show_password">Fi ọ̀rọ̀ aṣínà hàn</string>
-    <string formatted="false" name="sign_in_error">Nǹkan kan ṣẹlẹ̀ nígbà ìwọlé.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Orúkọ oníṣe tàbí ọ̀rọ̀ aṣínà kò tọ̀nà.</string>
-    <string formatted="false" name="sign_in_account_suspended">A ti dá àkáǹtì rẹ dúró, nítorí náà o kò lè wọlé báyìí.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Àṣìṣe ìwọlé Google. Ipò: %s</string>
-    <string formatted="false" name="error_register_empty_username">Orúkọ oníṣe ṣófo</string>
-    <string formatted="false" name="error_register_invalid_username">Orúkọ oníṣe gbọdọ̀ ní lẹ́tà (a–z), nọ́ńbà (0–9), ìlà kékeré (-), ìlà ìsàlẹ̀ (_) àti àmì ìdúró (.) nìkan.</string>
-    <string formatted="false" name="error_register_empty_password">Àpótí ọ̀rọ̀ aṣínà ṣófo</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Ọ̀rọ̀ aṣínà gbọdọ̀ ní ó kéré tán àmì 6</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">Iṣẹ́ àkànṣe náà ti wà.</string>
-    <string formatted="false" name="overwrite_text">Iṣẹ́ àkànṣe tó ní orúkọ yìí ti wà tẹ́lẹ̀.</string>
-    <string formatted="false" name="overwrite_replace">Kọ ọ́ lé iṣẹ́ àkànṣe náà</string>
-    <string formatted="false" name="overwrite_rename">Yan orúkọ tuntun</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Orin aláìlórúkọ</string>
@@ -1168,35 +1067,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">A ti fi àwòrán àwòtẹ́lẹ̀ pamọ́</string>
-    <string formatted="false" name="notification_download_project_cancel">Fagilé gbígba iṣẹ́ àkànṣe sílẹ̀</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">A ti fagilé gbígbà sílẹ̀/àtúnyípadà iṣẹ́ àkànṣe</string>
-    <string formatted="false" name="notification_upload_title_pending">"Ó ń gbé e sókè"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Wo"</string>
-    <string formatted="false" name="notification_upload_pending">Gbígbé sókè ń lọ lọ́wọ́</string>
-    <string formatted="false" name="notification_upload_finished">Gbígbé sókè ṣàṣeyọrí</string>
-    <string formatted="false" name="notification_upload_rejected">A kọ iṣẹ́ àkànṣe tí o gbé sókè</string>
-    <string formatted="false" name="notification_upload_retry">Gbìyànjú lẹ́ẹ̀kan sí i</string>
-    <string formatted="false" name="notification_open_play_store">Ṣí ilé ìtajà áàpù</string>
-    <string formatted="false" name="notification_download_title_pending">"Ó ń gbà á sílẹ̀"</string>
-    <string formatted="false" name="notification_download_pending">Gbígbà sílẹ̀ ń lọ lọ́wọ́</string>
     <string formatted="false" name="notification_download_finished">Gbígbà sílẹ̀ ṣàṣeyọrí</string>
-    <string formatted="false" name="notification_title_open">"Ṣí i"</string>
-    <string formatted="false" name="size_of_project">Ìwọ̀n:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Áàpù yìí nílò àwọn àṣẹ tí ó béèrè kí ó lè ṣiṣẹ́ dáadáa. Fún àpẹẹrẹ, búlọ́ọ̀kù Kámẹ́rà nílò ìráyèsí sí kámẹ́rà ẹ̀rọ, ohun àgbekalẹ̀ \"ibùdó\" nílò ìráyèsí sí sẹ́ńsọ̀ ibùdó ẹ̀rọ, àti láti mú iṣẹ́ àkànṣe wọlé àti láti kó o jáde sí ibi ìpamọ́ ẹ̀rọ, áàpù nílò àṣẹ láti kà á àti láti kọ sí i. O lè yí àwọn àṣẹ padà nígbàkúùgbà nínú ètò ẹ̀rọ rẹ.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń gbé iṣẹ́ àkànṣe náà sókè.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Gbígbé sókè ti pọ̀ jù. Jọ̀wọ́ dúró fún ìṣẹ́jú díẹ̀ kí o sì gbìyànjú lẹ́ẹ̀kan sí i.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Jọ̀wọ́ fìdí àdírẹ́sì ímeèlì rẹ múlẹ̀ kí o tó pín iṣẹ́ àkànṣe. A ti fi ìjápọ̀ ìfìdímúlẹ̀ ránṣẹ́ sí ọ.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">A ti dá àkáǹtì rẹ dúró, nítorí náà o kò lè pín àwọn iṣẹ́ àkànṣe báyìí.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Àwọn òbí rẹ ṣì ní láti fìdí àkáǹtì rẹ múlẹ̀ kí o tó lè pín àwọn iṣẹ́ àkànṣe.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Jọ̀wọ́ parí ìforúkọsílẹ̀ rẹ kí o tó pín iṣẹ́ àkànṣe.</string>
-    <string formatted="false" name="error_project_upload_login_required">Àkókò ìwọlé rẹ ti parí. Jọ̀wọ́ wọlé lẹ́ẹ̀kan sí i kí o sì tún gbìyànjú gbígbé sókè.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">Ìwọ̀n iṣẹ́ àkànṣe náà jẹ́ %1$s, ó ju ààlà gbígbé sókè %2$s MB lọ. Jọ̀wọ́ dín ìwọ̀n iṣẹ́ àkànṣe náà kù kí o tó pín in.</string>
-    <string formatted="false" name="error_project_download">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń gba iṣẹ́ àkànṣe náà sílẹ̀.</string>
-    <string formatted="false" name="error_project_already_in_queue">"Iṣẹ́ àkànṣe %s ti wà nínú ìlà ìdúró."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"A kò lè bẹ̀rẹ̀ gbígbà sílẹ̀ rẹ, ó dà bí ẹni pé ìṣòro wà pẹ̀lú sáfà wa."</string>
     <string formatted="false" name="error_new_project">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń ṣẹ̀dá iṣẹ́ àkànṣe tuntun.</string>
     <string formatted="false" name="error_rename_scene">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń yí orúkọ ìran padà.</string>
     <string formatted="false" name="error_load_project">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń ṣí iṣẹ́ àkànṣe náà.</string>
@@ -1204,7 +1080,6 @@
     <string formatted="false" name="error_internet_connection">Àṣìṣe àìmọ̀ kan ṣẹlẹ̀. Ṣàyẹ̀wò ìsopọ̀ íńtánẹ́ẹ̀tì rẹ.</string>
     <string formatted="false" name="error_project_compatibility">Iṣẹ́ àkànṣe náà kò bá ẹ̀dà áàpù yìí mu.</string>
     <string formatted="false" name="error_outdated_version">Ẹ̀dà áàpù yìí ti di àtijọ́. Ṣé kí a ṣe àfikún-ọjọ́ rẹ̀ báyìí?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">O kò lè gbé iṣẹ́ àkànṣe tó ní orúkọ \"%s\" sókè. Jọ̀wọ́ yí orúkọ iṣẹ́ àkànṣe náà padà.</string>
     <string formatted="false" name="error_upload_default_project">O kò lè gbé iṣẹ́ àkànṣe àpẹẹrẹ tí o kò yí padà sókè. Jọ̀wọ́ yí nǹkan kan padà kí o sì gbìyànjú lẹ́ẹ̀kan sí i.</string>
     <string formatted="false" name="error_adding_brick">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń fi búlọ́ọ̀kù yìí kún un.</string>
     <string formatted="false" name="error_copying_brick">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń ṣe ẹ̀dà búlọ́ọ̀kù yìí.</string>
@@ -1217,7 +1092,6 @@
     <string formatted="false" name="error_gps_not_available">Dátà ibùdó kò sí.</string>
     <string formatted="false" name="error_set_description">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń fi àpèjúwe tuntun pamọ́.</string>
     <string formatted="false" name="error_set_notes_and_credits">Nǹkan kan ṣẹlẹ̀ nígbà tí a ń fi àkíyèsí àti ìdúpẹ́ tuntun pamọ́.</string>
-    <string formatted="false" name="error_no_whatsapp">A kò fi WhatsApp sórí ẹ̀rọ</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">A kò lè fi àkọsílẹ̀ yìí kún iṣẹ́ àkànṣe Chromecast.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1935,16 +1809,8 @@
     <string formatted="false" name="deletion_alert_title">Pa á rẹ́?</string>
     <string formatted="false" name="deletion_alert_text">Pípa àyípadà tàbí àkójọ tí a ṣì ń lò rẹ́ lè fa àṣìṣe. O kò lè dá èyí padà!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">A ń gbé iṣẹ́ àkànṣe rẹ sókè sí ojú-òpó ìpínpín áàpù, níbi tí àwọn ẹlòmíràn ti lè lò ó kí wọ́n sì gbà á sílẹ̀. O tún lè gba iṣẹ́ àkànṣe rẹ sílẹ̀ gẹ́gẹ́ bí áàpù tó dá dúró.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">À ń ṣiṣẹ́ lórí rẹ̀ lórí sáfà…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Gbígbé sókè kùnà. Ẹ̀yà gbígbé sókè kò sí lọ́wọ́lọ́wọ́. Jọ̀wọ́ gbìyànjú lẹ́ẹ̀kan sí i nígbà míràn.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Fi iṣẹ́ àkànṣe hàn</string>
-    <string name="upload_progress_percent">%1$d%%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Iṣẹ́ àkànṣe tí o ń gbìyànjú láti gbé sókè ti wà lórí pèpéle àwùjọ ní ọ̀nà kan náà gẹ́lẹ́. Jọ̀wọ́ yí iṣẹ́ àkànṣe rẹ padà, pàápàá nípa mímú un dára sí i, kí o tó gbé àtúndá rẹ sókè.</string>
-    <string formatted="false" name="unchanged_upload_info">Jọ̀wọ́ ronú nípa kíkọ ọ̀rọ̀ rere díẹ̀ sí òǹkọ̀wé àkọ́kọ́ ní apá Ìdúpẹ́ lórí ojú-òpó àwùjọ tàbí nínú àwọn àṣàyàn iṣẹ́ àkànṣe. Jọ̀wọ́ ṣàkíyèsí pé oníṣe náà yóò gba ìfitónilétí lẹ́yìn tí o bá gbé e sókè ní àṣeyọrí.</string>
-    <string formatted="false" name="unchanged_upload_url">Láti mọ̀ sí i nípa àwọn àtúndá, jọ̀wọ́ ṣàbẹ̀wò sí %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Ó yé mi</string>
@@ -1970,7 +1836,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">Kò sí ìsopọ̀ íńtánẹ́ẹ̀tì. Rí i dájú pé Wi-Fi tàbí dátà fóònù ti wà ní títàn.</string>
     <string formatted="false" name="edit">Ṣàtúnṣe</string>
     <string formatted="false" name="data_value">Iye</string>
     <string formatted="false" name="category_recently_used">Èyí tí o lò láìpẹ́</string>

@@ -337,10 +337,6 @@ public class BrickLayout extends ViewGroup {
 				if (elementData.view != null) {
 					int centerVerticallyWithinLine = 0;
 
-					if (elementData.editText && elementData.view instanceof TextView) {
-						TextView editText = (TextView) elementData.view;
-						centerVerticallyWithinLine = Math.round(editText.getPaddingBottom() * 0.5f);
-					}
 					if (elementData.height < lineData.height) {
 						centerVerticallyWithinLine = Math.round((lineData.height - elementData.height) * 0.5f);
 					}

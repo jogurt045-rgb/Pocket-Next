@@ -57,7 +57,5 @@
     <string formatted="false" name="preference_approved_list_file_key" translatable="false">
         security_warning_approved_projects</string>
 
-    <string formatted="false" name="featured_project_image" translatable="false">featured project image</string>
-    <string formatted="false" name="no_internet_image" translatable="false">no internet image</string>
 
 </resources>

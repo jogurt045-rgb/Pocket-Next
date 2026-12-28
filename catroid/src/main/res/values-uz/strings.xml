@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Keyingi</string>
     <string formatted="false" name="ok">OK</string>
     <string formatted="false" name="done">Tayyor</string>
-    <string formatted="false" name="close">Yopish</string>
     <string formatted="false" name="assistant">Yordamchi</string>
     <string formatted="false" name="yes">Ha</string>
     <string formatted="false" name="no">Yoʻq</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Tanlovni bekor qilish</string>
     <string formatted="false" name="skip">oʻtkazib yuborish</string>
     <string formatted="false" name="warning">Ogohlantirish</string>
-    <string formatted="false" name="loading">Yuklanmoqda…</string>
     <string formatted="false" name="search_hint">Qidirish</string>
     <string formatted="false" name="backpack_add">Ryukzakka qoʻshish</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">Siz yuklab olgan loyiha fonda ovozingizni tinglaydi va internetga maʼlumot yuboradi. Bu zararsiz va loyihaning moʻljallangan ishlashi uchun zarur boʻlishi mumkin. Biroq loyiha ishlayotgan paytda aytayotgan gaplaringiz xavfsiz ekanligiga ishonch hosil qiling. Shubha boʻlsa, yuklab olingan loyihani oʻchirib tashlang. Agar loyiha zararli ekaniga amin boʻlsangiz, Catrobat hamjamiyati platformasidagi loyiha sahifasida u haqida xabar berishingiz ham mumkin.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Oʻzgartirmasdan yuklash</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Kalitlarni almashtirib yuklash</string>
-    <string formatted="false" name="api_replacement_dialog_warning">Loyihada internetga murojaat qiladigan bloklar bor va unda API kalitlari ham borga oʻxshaydi. Bu kalitlarni yuklash nima uchun xavfli boʻlishi mumkinligini %1s sahifasida koʻring.</string>
-    <string formatted="false" name="api_replacement">API kalitini shu yerga kiriting</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">Hisobdan chiqildi</string>
     <string formatted="false" name="degrees">daraja</string>
     <string formatted="false" name="background">Fon</string>
     <string formatted="false" name="landscape">albom</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Yangi loyiha</string>
     <string formatted="false" name="main_menu_programs">Loyihalar</string>
     <string formatted="false" name="main_menu_help">Yordam</string>
-    <string formatted="false" name="explore_share">Hamjamiyatimizni kashf eting</string>
-    <string formatted="false" name="main_menu_upload">Loyihani yuklash</string>
     <string formatted="false" name="main_menu_play">Loyihani ishga tushirish</string>
     <string formatted="false" name="main_menu_rate_app">Bizni baholang!</string>
     <string formatted="false" name="main_menu_terms_of_use">Foydalanish shartlari</string>
     <string formatted="false" name="main_menu_privacy_policy">Maxfiylik siyosati</string>
     <string formatted="false" name="main_menu_about">Ilova haqida</string>
-    <string formatted="false" name="main_menu_login">Kirish</string>
-    <string formatted="false" name="main_menu_logout">Chiqish</string>
-    <string formatted="false" name="main_menu_scratch_converter">Scratch konvertori</string>
     <string formatted="false" name="main_menu_play_store_not_installed">Ilovalar doʻkoni topilmadi</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">Yaratilgan dastur:</string>
-    <string formatted="false" name="marketing_app_details">Ilova haqida batafsil</string>
-    <string formatted="false" name="marketing_more_on_google_play">Ilovalar doʻkonidagi boshqa ilovalar</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Voy! Huawei AppGallery ochilmadi, keyinroq qayta urinib koʻring.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei App Gallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">NFC metkalari</string>
     <!-- Settings activity -->
@@ -211,58 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Test kengaytmasi</string>
     <string formatted="false" name="preference_description_test_bricks">Testlar yaratish imkonini beradi</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Voy! Loyiha yoʻqolganga oʻxshaydi yoki unga kirish huquqingizni yoʻqotgan boʻlishingiz mumkin.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Voy! Loyihaning baʼzi qismlari yetishmayotganga oʻxshaydi, keyinroq qayta urinib koʻring.</string>
-    <string formatted="false" name="error_request_timeout">Voy! Serverimiz oʻz vaqtida javob bermadi, keyinroq qayta urinib koʻring.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Voy! Loyihani konvertatsiya qilib boʻlmadi, keyinroq qayta urinib koʻring.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Voy! %1$s konvertatsiya qilinmadi, keyinroq qayta urinib koʻring.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">Ilovangiz versiyasi eskirgan. Scratch konvertorimiz faqat eng soʻnggi versiyada ishlaydi. Ilovani yangilang.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Bu Scratch loyihasini ochib boʻlmadi. Scratch loyihasini konvertatsiya qilish/yuklab olishni bekor qilgansiz yoki shu orada loyiha nomini oʻzgartirgansiz/uni oʻchirib tashlagansiz shekilli.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Loyihani hozircha ocha olmaysiz. U yuklab olinguncha kuting.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Loyihani hozircha ocha olmaysiz. Avval uni yuklab oling, keyin oching.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">%1$s konvertatsiya qilinmadi. Bu %2$s dan oldingi eski Scratch loyihasiga oʻxshaydi. Boshqa loyihani sinab koʻring.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="one">Bir vaqtning oʻzida %d tadan ortiq loyihani konvertatsiya qila olmaysiz. Avval joriy konvertatsiyalar tugashini kuting.</item>
-        <item quantity="other">Bir vaqtning oʻzida %d tadan ortiq loyihani konvertatsiya qila olmaysiz. Avval joriy konvertatsiyalar tugashini kuting.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">Loyihani ocha olmaysiz, chunki u toʻgʻri konvertatsiya qilinmagan. Uni qayta konvertatsiya qilib koʻring.</string>
-    <string formatted="false" name="search_failed">Hech narsa topilmadi, keyinroq qayta urinib koʻring.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">Server bilan aloqa uzildi.</string>
-    <string formatted="false" name="connection_failed">Hozir sizni serverga ulay olmayapmiz, keyinroq qayta urinib koʻring.</string>
-    <string formatted="false" name="authentication_failed">Xizmatga ulanishingizda muammo borga oʻxshaydi. Catrobat jamoasiga murojaat qiling.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="one">Navbatga %d ta Scratch loyihasi qoʻshildi…</item>
-        <item quantity="other">Navbatga %d ta Scratch loyihasi qoʻshildi…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Scratch loyihasini konvertatsiya qilish boshlandi…</string>
-    <string formatted="false" name="convert">Konvertatsiya qilish</string>
-    <string formatted="false" name="converting">Konvertatsiya qilinmoqda…</string>
-    <string formatted="false" name="status_scheduled">Rejalashtirildi</string>
-    <string formatted="false" name="status_waiting_for_worker">Boʻsh ishlovchi qidirilmoqda… Iltimos, kuting…</string>
-    <string formatted="false" name="status_started">Boshlandi…</string>
-    <string formatted="false" name="status_conversion_finished">Konvertatsiya tugadi</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="one">Bajarilmoqda: %d ta vazifa</item>
-        <item quantity="other">Bajarilmoqda: %d ta vazifa</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="one">Bajarildi: %d ta vazifa</item>
-        <item quantity="other">Bajarildi: %d ta vazifa</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Konvertatsiya amalga oshmadi!</string>
-    <string formatted="false" name="status_downloading">Yuklab olinmoqda…</string>
-    <string formatted="false" name="status_download_finished">Yuklab olish tugadi.</string>
-    <string formatted="false" name="status_download_canceled">Yuklab olish bekor qilindi!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">Bajarilmoqda</string>
-    <string formatted="false" name="scratch_programs_finished_title">Konvertatsiya qilingan loyihalar</string>
-    <string formatted="false" name="by_x">muallif: %1$s</string>
-    <string formatted="false" name="warning_program_visibility">OGOHLANTIRISH:\nBu shaxsiy loyihaga oʻxshaydi. Uni konvertatsiya qilishga urinib koʻrishingiz mumkin, lekin natija chiqmasligi mumkin.</string>
-    <string formatted="false" name="instructions">Koʻrsatmalar</string>
-    <string formatted="false" name="notes_and_credits">Izohlar va mualliflar</string>
-    <string formatted="false" name="shared_at_x">Ulashilgan: %1$s</string>
-    <string formatted="false" name="modified_at_x">Oʻzgartirilgan: %1$s</string>
-    <string formatted="false" name="remixes">Remikslar</string>
     <!--  -->
     <string formatted="false" name="author">Muallif:</string>
     <string formatted="false" name="screen_size">Sahna oʻlchami:</string>
@@ -289,7 +218,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">Ilovamizdan foydalanish uchun Foydalanish shartlarini qabul qilishingiz kerak. Agar buni istamasangiz, quyidagi manzildagi bepul veb-xizmatlarimizdan foydalanishingiz mumkin:</string>
     <string formatted="false" name="wtf_error">Kutilmagan xato yuz berdi: namuna loyihani tiklab boʻlmadi.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Loyihadan nusxa olishda xato yuz berdi</string>
@@ -306,7 +234,6 @@
     <string formatted="false" name="am_copy">Nusxalash</string>
     <string formatted="false" name="am_delete">Oʻchirish</string>
     <string formatted="false" name="am_rename">Nomini oʻzgartirish</string>
-    <string formatted="false" name="am_convert">Konvertatsiya qilish</string>
     <string formatted="false" name="am_merge">Birlashtirish</string>
     <string formatted="false" name="dialog_confirm_delete">Buni ortga qaytarib boʻlmaydi!</string>
     <string formatted="false" name="list_headline_sprites">Personajlar va obyektlar</string>
@@ -606,11 +533,6 @@
     <string formatted="false" name="note_picker_title">Nota tanlash</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">Ilovani baholash</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Ilova sizga yoqqan boʻlsa, bizni ilovalar doʻkonida baholang.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Hozir</string>
-    <string formatted="false" name="rating_dialog_rate_later">Keyinroq</string>
-    <string formatted="false" name="rating_dialog_rate_never">Hech qachon</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Foydalanish shartlari</string>
@@ -632,12 +554,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Tarmoq yoʻq</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Loyihani yuklash</string>
-    <string formatted="false" name="upload_description">Tavsif:</string>
-    <string formatted="false" name="upload_notes_and_credits">Izohlar va mualliflar:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Bu loyihani qanday yaratdingiz? Boshqalarning gʻoyalari, skriptlari yoki rasmlaridan foydalandingizmi? Ularga shu yerda minnatdorchilik bildiring.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Uchtagacha kategoriya tanlang</string>
-    <string formatted="false" name="upload_tags_maximum_error">3 tadan ortiq teg tanlab boʻlmaydi.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Loyihani eksport qilish</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -676,29 +592,8 @@
     <string formatted="false" name="play_scene_dialog_current">Joriy koʻrinish (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Foydalanuvchi nomi</string>
-    <string formatted="false" name="password">Parol</string>
-    <string formatted="false" name="reset_password">Parolni tiklash</string>
-    <string formatted="false" name="register_terms">Roʻyxatdan oʻtish orqali siz quyidagilarga rozilik bildirasiz:</string>
-    <string formatted="false" name="register_code_terms_of_use_text">Foydalanish va xizmat koʻrsatish shartlari</string>
-    <string formatted="false" name="login">Kirish</string>
-    <string formatted="false" name="register">Roʻyxatdan oʻtish</string>
-    <string formatted="false" name="sign_in_or">yoki</string>
-    <string formatted="false" name="show_password">Parolni koʻrsatish</string>
-    <string formatted="false" name="sign_in_error">Kirishda xatolik yuz berdi.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Foydalanuvchi nomi yoki parol notoʻgʻri.</string>
-    <string formatted="false" name="sign_in_account_suspended">Hisobingiz toʻxtatilgan, shuning uchun hozircha tizimga kira olmaysiz.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Google orqali kirishda xato. Holat: %s</string>
-    <string formatted="false" name="error_register_empty_username">Foydalanuvchi nomi boʻsh</string>
-    <string formatted="false" name="error_register_invalid_username">Foydalanuvchi nomida faqat harflar (a–z), raqamlar (0–9), chiziqcha (-), pastki chiziq (_) va nuqta (.) boʻlishi mumkin.</string>
-    <string formatted="false" name="error_register_empty_password">Parol maydoni boʻsh</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Parol kamida 6 ta belgidan iborat boʻlishi kerak</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">Loyiha mavjud.</string>
-    <string formatted="false" name="overwrite_text">Bu nomli loyiha allaqachon mavjud.</string>
-    <string formatted="false" name="overwrite_replace">Loyihani almashtirish</string>
-    <string formatted="false" name="overwrite_rename">Yangi nom tanlash</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Nomsiz qoʻshiq</string>
@@ -1213,35 +1108,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Prevyu rasmi saqlandi</string>
-    <string formatted="false" name="notification_download_project_cancel">Loyihani yuklab olishni bekor qilish</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Loyihani yuklab olish/qayta konvertatsiya qilish bekor qilindi</string>
-    <string formatted="false" name="notification_upload_title_pending">"Yuklanmoqda"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Koʻrish"</string>
-    <string formatted="false" name="notification_upload_pending">Yuklash davom etmoqda</string>
-    <string formatted="false" name="notification_upload_finished">Muvaffaqiyatli yuklandi</string>
-    <string formatted="false" name="notification_upload_rejected">Yuklangan loyiha rad etildi</string>
-    <string formatted="false" name="notification_upload_retry">Qayta urinish</string>
-    <string formatted="false" name="notification_open_play_store">Ilovalar doʻkonini ochish</string>
-    <string formatted="false" name="notification_download_title_pending">"Yuklab olinmoqda"</string>
-    <string formatted="false" name="notification_download_pending">Yuklab olish davom etmoqda</string>
     <string formatted="false" name="notification_download_finished">Muvaffaqiyatli yuklab olindi</string>
-    <string formatted="false" name="notification_title_open">"Ochish"</string>
-    <string formatted="false" name="size_of_project">Hajmi:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Ilova toʻgʻri ishlashi uchun soʻralgan ruxsatlar kerak. Masalan, Kamera bloki qurilma kamerasiga, \"joylashuv\" formula elementi qurilmaning geolokatsiya sensoriga kirishi kerak, loyihalarni qurilma xotirasiga eksport va undan import qilish uchun esa ilova xotirani oʻqish va unga yozish huquqiga ega boʻlishi kerak. Ruxsatlarni istalgan vaqtda qurilma sozlamalarida oʻzgartirishingiz mumkin.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Loyihani yuklashda xatolik yuz berdi.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Juda koʻp yuklash. Iltimos, bir necha daqiqa kutib, qayta urinib koʻring.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Loyihani ulashishdan oldin elektron pochta manzilingizni tasdiqlang. Sizga tasdiqlash havolasini yubordik.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">Hisobingiz toʻxtatilgan, shuning uchun hozircha loyihalarni ulasha olmaysiz.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Loyihalarni ulasha olishingiz uchun ota-onangiz hali hisobingizni tasdiqlashi kerak.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Loyihani ulashishdan oldin roʻyxatdan oʻtishni yakunlang.</string>
-    <string formatted="false" name="error_project_upload_login_required">Seansingiz muddati tugadi. Iltimos, qayta kiring va yuklashni yana urinib koʻring.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">Loyiha hajmi (%1$s) %2$s MB yuklash chegarasidan oshib ketdi. Ulashishdan oldin loyiha hajmini kamaytiring.</string>
-    <string formatted="false" name="error_project_download">Loyihani yuklab olishda xatolik yuz berdi.</string>
-    <string formatted="false" name="error_project_already_in_queue">"%s loyihasi allaqachon navbatda."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Yuklab olishni boshlab boʻlmadi, serverimizda muammo borga oʻxshaydi."</string>
     <string formatted="false" name="error_new_project">Yangi loyiha yaratishda xatolik yuz berdi.</string>
     <string formatted="false" name="error_rename_scene">Koʻrinish nomini oʻzgartirishda xatolik yuz berdi.</string>
     <string formatted="false" name="error_load_project">Loyihani yuklashda xatolik yuz berdi.</string>
@@ -1249,7 +1121,6 @@
     <string formatted="false" name="error_internet_connection">Nomaʼlum xato yuz berdi. Internet aloqasini tekshiring.</string>
     <string formatted="false" name="error_project_compatibility">Loyiha ilovaning bu versiyasiga mos emas.</string>
     <string formatted="false" name="error_outdated_version">Ilovaning bu versiyasi eskirgan. Hozir yangilansinmi?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">\"%s\" nomli loyihani yuklab boʻlmaydi. Loyiha nomini oʻzgartiring.</string>
     <string formatted="false" name="error_upload_default_project">Oʻzgartirilmagan namuna loyihani yuklab boʻlmaydi. Biror narsani oʻzgartirib, qayta urinib koʻring.</string>
     <string formatted="false" name="error_adding_brick">Bu blokni qoʻshishda xatolik yuz berdi.</string>
     <string formatted="false" name="error_copying_brick">Bu blokni nusxalashda xatolik yuz berdi.</string>
@@ -1262,7 +1133,6 @@
     <string formatted="false" name="error_gps_not_available">Geolokatsiya maʼlumotlari mavjud emas.</string>
     <string formatted="false" name="error_set_description">Yangi tavsifni saqlashda xatolik yuz berdi.</string>
     <string formatted="false" name="error_set_notes_and_credits">Yangi izohlar va mualliflarni saqlashda xatolik yuz berdi.</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp oʻrnatilmagan</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Bu skriptni Chromecast loyihasiga qoʻshib boʻlmaydi.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1980,16 +1850,8 @@
     <string formatted="false" name="deletion_alert_title">Oʻchirilsinmi?</string>
     <string formatted="false" name="deletion_alert_text">Hali ishlatilayotgan oʻzgaruvchi yoki roʻyxatni oʻchirish xatolarga olib kelishi mumkin. Buni ortga qaytarib boʻlmaydi!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">Loyihangiz ilovaning ulashish saytiga yuklanadi, u yerda boshqalar undan foydalanishi va uni yuklab olishi mumkin. Loyihangizni alohida ilova sifatida ham yuklab olishingiz mumkin.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">Serverda qayta ishlanmoqda…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Yuklab boʻlmadi. Yuklash funksiyasi hozircha ishlamayapti. Keyinroq qayta urinib koʻring.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Loyihani koʻrsatish</string>
-    <string name="upload_progress_percent">%1$d%%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Siz yuklamoqchi boʻlgan loyiha hamjamiyat platformasida aynan shu koʻrinishda allaqachon mavjud. Remiks qilingan loyihangizni yuklashdan oldin uni oʻzgartiring, eng yaxshisi — takomillashtiring.</string>
-    <string formatted="false" name="unchanged_upload_info">Hamjamiyat saytidagi «Mualliflar» boʻlimida yoki loyiha parametrlarida asl muallifga bir necha iliq soʻz yozib qoʻyishni unutmang. Yuklash muvaffaqiyatli tugagach, asl muallif bildirishnoma oladi.</string>
-    <string formatted="false" name="unchanged_upload_url">Remikslar haqida batafsil bilish uchun %1s sahifasiga kiring.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Tushunarli</string>
@@ -2015,7 +1877,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">Internet aloqasi yoʻq. Wi-Fi yoki mobil internet yoqilganiga ishonch hosil qiling.</string>
     <string formatted="false" name="edit">Tahrirlash</string>
     <string formatted="false" name="data_value">Qiymat</string>
     <string formatted="false" name="category_recently_used">Yaqinda ishlatilgan</string>

@@ -39,7 +39,6 @@
     <string formatted="false" name="next">Lanjut</string>
     <string formatted="false" name="ok">Oke</string>
     <string formatted="false" name="done">Selesai</string>
-    <string formatted="false" name="close">Tutup</string>
     <string formatted="false" name="assistant">Asisten</string>
     <string formatted="false" name="yes">Ya</string>
     <string formatted="false" name="no">Tidak</string>
@@ -53,20 +52,13 @@
     <string formatted="false" name="deselect_all">Batalkan semua pilihan</string>
     <string formatted="false" name="skip">Lewati</string>
     <string formatted="false" name="warning">Peringatan</string>
-    <string formatted="false" name="loading">Memuat…</string>
     <string formatted="false" name="search_hint">Cari</string>
     <string formatted="false" name="backpack_add">Tambahkan ke ransel</string>
-    <string formatted="false" name="share_website_text">share.catrobat.org</string>
     <!-- Security warning dialog -->
     <string formatted="false" name="security_warning_dialog_msg">Proyek yang Anda unduh mendengarkan suara Anda di latar belakang dan juga mengirim data ke internet. Hal ini mungkin tidak berbahaya dan memang diperlukan agar proyek berfungsi sebagaimana mestinya. Namun, pastikan apa yang Anda ucapkan selama proyek berjalan aman. Jika ragu, hapus proyek yang diunduh. Anda juga dapat melaporkan proyek di halamannya pada platform komunitas Catrobat jika Anda yakin proyek itu berbahaya.</string>
     <!-- Replace Api dialog -->
-    <string formatted="false" name="api_replacement_dialog_neutral">Unggah tanpa perubahan</string>
-    <string formatted="false" name="api_replacement_dialog_accept">Unggah dengan kunci diganti</string>
-    <string formatted="false" name="api_replacement_dialog_warning">Proyek ini berisi blok yang mengakses web dan tampaknya juga berisi kunci API. Lihat %1s mengapa mengunggah kunci ini bisa berbahaya.</string>
-    <string formatted="false" name="api_replacement">masukkan kunci API di sini</string>
     <!-- -->
     <!-- Login/Logout Mechanism -->
-    <string formatted="false" name="logout_successful">Berhasil keluar</string>
     <string formatted="false" name="degrees">derajat</string>
     <string formatted="false" name="background">Latar belakang</string>
     <string formatted="false" name="landscape">mendatar</string>
@@ -79,25 +71,14 @@
     <string formatted="false" name="main_menu_new">Proyek baru</string>
     <string formatted="false" name="main_menu_programs">Proyek</string>
     <string formatted="false" name="main_menu_help">Bantuan</string>
-    <string formatted="false" name="explore_share">Jelajahi komunitas kami</string>
-    <string formatted="false" name="main_menu_upload">Unggah proyek</string>
     <string formatted="false" name="main_menu_play">Mainkan proyek</string>
     <string formatted="false" name="main_menu_rate_app">Nilai kami!</string>
     <string formatted="false" name="main_menu_terms_of_use">Ketentuan Penggunaan dan Layanan</string>
     <string formatted="false" name="main_menu_privacy_policy">Kebijakan Privasi</string>
     <string formatted="false" name="main_menu_about">Tentang aplikasi ini</string>
-    <string formatted="false" name="main_menu_login">Masuk</string>
-    <string formatted="false" name="main_menu_logout">Keluar</string>
-    <string formatted="false" name="main_menu_scratch_converter">Konverter Scratch</string>
     <string formatted="false" name="main_menu_play_store_not_installed">Toko aplikasi tidak ditemukan</string>
     <!--  -->
     <!-- Marketing activity -->
-    <string formatted="false" name="marketing_created_with">Dibuat dengan</string>
-    <string formatted="false" name="marketing_app_details">Rincian tentang aplikasi ini</string>
-    <string formatted="false" name="marketing_more_on_google_play">Aplikasi lainnya di toko aplikasi</string>
-    <string formatted="false" name="error_cannot_open_huawei_app_gallery">Ups! Gagal membuka Huawei AppGallery, silakan coba lagi nanti.</string>
-    <string formatted="false" name="google_play_store_logo">Google Play Store</string>
-    <string formatted="false" name="huawei_app_gallery">Huawei AppGallery</string>
     <!-- NFC activity -->
     <string formatted="false" name="nfc_activity_title">Tag NFC</string>
     <!-- Settings activity -->
@@ -211,54 +192,6 @@
     <string formatted="false" name="preference_title_enable_test_bricks">Ekstensi pengujian</string>
     <string formatted="false" name="preference_description_test_bricks">Memungkinkan pembuatan pengujian</string>
     <!-- Scratch Converter activity -->
-    <string formatted="false" name="beta">BETA</string>
-    <string formatted="false" name="error_scratch_program_not_accessible_any_more">Ups! Proyek tersebut sepertinya telah hilang atau Anda mungkin tidak lagi memiliki akses ke proyek itu.</string>
-    <string formatted="false" name="error_scratch_project_data_not_available">Ups! Beberapa bagian proyek tampaknya hilang, silakan coba lagi nanti.</string>
-    <string formatted="false" name="error_request_timeout">Ups! Server kami tidak merespons tepat waktu, silakan coba lagi nanti.</string>
-    <string formatted="false" name="error_scratch_program_conversion_failed">Ups! Gagal mengonversi proyek, silakan coba lagi nanti.</string>
-    <string formatted="false" name="error_specific_scratch_program_conversion_failed_x">Ups! Gagal mengonversi %1$s, silakan coba lagi nanti.</string>
-    <string formatted="false" name="error_scratch_converter_outdated_app_version">Versi aplikasi Anda sudah usang. Konverter Scratch kami hanya berfungsi pada versi terbaru. Silakan perbarui aplikasi.</string>
-    <string formatted="false" name="error_cannot_open_not_existing_scratch_program">Proyek Scratch ini tidak dapat dibuka. Sepertinya Anda telah membatalkan konversi/unduhan proyek Scratch, atau Anda telah mengganti nama/menghapus proyek tersebut sementara itu.</string>
-    <string formatted="false" name="error_cannot_open_currently_downloading_scratch_program">Anda belum dapat membuka proyek. Mohon tunggu sampai proyek selesai diunduh.</string>
-    <string formatted="false" name="error_cannot_open_not_yet_downloaded_scratch_program">Anda belum dapat membuka proyek. Unduh proyek terlebih dahulu, lalu buka.</string>
-    <string formatted="false" name="error_cannot_convert_deprecated_scratch_program_x_x">%1$s tidak dapat dikonversi. Tampaknya ini adalah proyek Scratch lama dari sebelum %2$s. Silakan coba proyek lain.</string>
-    <plurals name="error_cannot_convert_more_than_x_programs">
-        <item quantity="other">Anda tidak dapat mengonversi lebih dari %d proyek sekaligus. Mohon tunggu sampai konversi yang sedang berjalan selesai.</item>
-    </plurals>
-    <string formatted="false" name="error_cannot_open_failed_scratch_program">Anda tidak dapat membuka proyek karena proyek tidak dikonversi dengan benar. Silakan coba konversi lagi.</string>
-    <string formatted="false" name="search_failed">Tidak ada yang ditemukan, coba lagi nanti.</string>
-    <string formatted="false" name="connection_lost_or_closed_by_server">Sambungan ke server terputus.</string>
-    <string formatted="false" name="connection_failed">Kami tidak dapat menghubungkan Anda ke server saat ini, silakan coba lagi nanti.</string>
-    <string formatted="false" name="authentication_failed">Sepertinya ada masalah dengan sambungan Anda ke layanan. Silakan hubungi tim Catrobat.</string>
-    <plurals name="scratch_conversion_scheduled_x">
-        <item quantity="other">Menambahkan %d proyek Scratch ke antrean…</item>
-    </plurals>
-    <string formatted="false" name="scratch_conversion_started">Mulai mengonversi proyek Scratch…</string>
-    <string formatted="false" name="convert">Konversi</string>
-    <string formatted="false" name="converting">Mengonversi…</string>
-    <string formatted="false" name="status_scheduled">Dijadwalkan</string>
-    <string formatted="false" name="status_waiting_for_worker">Mencari pemroses yang tersedia… Mohon tunggu…</string>
-    <string formatted="false" name="status_started">Dimulai…</string>
-    <string formatted="false" name="status_conversion_finished">Konversi selesai</string>
-    <plurals name="status_in_progress_x_jobs">
-        <item quantity="other">Sedang diproses: %d pekerjaan</item>
-    </plurals>
-    <plurals name="status_completed_x_jobs">
-        <item quantity="other">Selesai: %d pekerjaan</item>
-    </plurals>
-    <string formatted="false" name="status_conversion_failed">Konversi gagal!</string>
-    <string formatted="false" name="status_downloading">Mengunduh…</string>
-    <string formatted="false" name="status_download_finished">Unduhan selesai.</string>
-    <string formatted="false" name="status_download_canceled">Unduhan dibatalkan!</string>
-    <string formatted="false" name="scratch_programs_in_progress_title">Sedang berlangsung</string>
-    <string formatted="false" name="scratch_programs_finished_title">Proyek yang telah dikonversi</string>
-    <string formatted="false" name="by_x">oleh %1$s</string>
-    <string formatted="false" name="warning_program_visibility">PERINGATAN:\nTampaknya ini adalah proyek pribadi. Anda bisa mencoba mengonversinya tetapi mungkin tidak berhasil.</string>
-    <string formatted="false" name="instructions">Instruksi</string>
-    <string formatted="false" name="notes_and_credits">Catatan dan Kredit</string>
-    <string formatted="false" name="shared_at_x">Dibagikan: %1$s</string>
-    <string formatted="false" name="modified_at_x">Diubah: %1$s</string>
-    <string formatted="false" name="remixes">Remix</string>
     <!--  -->
     <string formatted="false" name="author">Penulis:</string>
     <string formatted="false" name="screen_size">Ukuran panggung:</string>
@@ -282,7 +215,6 @@
     <!--  -->
     <!-- ERRORS -->
     <!-- Terms of Use and Service Error -->
-    <string formatted="false" name="declined_terms_of_use_and_service_alert">Untuk menggunakan aplikasi kami, Anda perlu menerima Ketentuan Penggunaan dan Layanan kami. Namun, jika Anda merasa tidak nyaman melakukannya, Anda dapat menggunakan layanan web gratis kami di</string>
     <string formatted="false" name="wtf_error">Terjadi kesalahan tak terduga: proyek contoh tidak dapat dipulihkan.</string>
     <!-- Project Handling Errors -->
     <string formatted="false" name="error_copy_project">Terjadi kesalahan saat menyalin proyek</string>
@@ -299,7 +231,6 @@
     <string formatted="false" name="am_copy">Salin</string>
     <string formatted="false" name="am_delete">Hapus</string>
     <string formatted="false" name="am_rename">Ganti nama</string>
-    <string formatted="false" name="am_convert">Konversi</string>
     <string formatted="false" name="am_merge">Gabungkan</string>
     <string formatted="false" name="dialog_confirm_delete">Tindakan ini tidak dapat diurungkan!</string>
     <string formatted="false" name="list_headline_sprites">Aktor dan objek</string>
@@ -568,11 +499,6 @@
     <string formatted="false" name="note_picker_title">Pemilih nada</string>
     <!--  -->
     <!-- Rating Dialog -->
-    <string formatted="false" name="rating_dialog_title">Beri nilai aplikasi</string>
-    <string formatted="false" name="rating_google_play_dialog_text">Jika Anda menyukai aplikasi ini, silakan beri kami nilai di toko aplikasi.</string>
-    <string formatted="false" name="rating_dialog_rate_now">Sekarang</string>
-    <string formatted="false" name="rating_dialog_rate_later">Lain kali</string>
-    <string formatted="false" name="rating_dialog_rate_never">Tidak pernah</string>
     <!--  -->
     <!-- Terms of Use Dialog -->
     <string formatted="false" name="dialog_terms_of_use_title">Ketentuan Penggunaan dan Layanan</string>
@@ -594,12 +520,6 @@
     <!-- NetworkAlertDialog -->
     <string formatted="false" name="error_no_network_title">Tidak ada jaringan</string>
     <!-- UploadProjectDialog -->
-    <string formatted="false" name="upload_project_dialog_title">Unggah proyek</string>
-    <string formatted="false" name="upload_description">Deskripsi:</string>
-    <string formatted="false" name="upload_notes_and_credits">Catatan dan kredit:</string>
-    <string formatted="false" name="upload_notes_and_credits_explanation">Bagaimana Anda membuat proyek ini? Apakah Anda menggunakan ide, skrip, atau karya seni dari orang lain? Ucapkan terima kasih kepada mereka di sini.</string>
-    <string formatted="false" name="upload_tag_dialog_title">Pilih hingga tiga kategori</string>
-    <string formatted="false" name="upload_tags_maximum_error">Tidak dapat memilih lebih dari 3 tag.</string>
     <!-- Save Project to External Storage -->
     <string formatted="false" name="save_to_external_storage_button">Ekspor proyek</string>
     <string formatted="false" name="notification_save_project_to_external_storage_title_pending">" "</string>
@@ -638,29 +558,8 @@
     <string formatted="false" name="play_scene_dialog_current">Adegan saat ini (%1$s)</string>
     <!--  -->
     <!-- Sign In dialogs -->
-    <string formatted="false" name="username">Nama pengguna</string>
-    <string formatted="false" name="password">Kata sandi</string>
-    <string formatted="false" name="reset_password">Setel ulang kata sandi</string>
-    <string formatted="false" name="register_terms">Dengan mendaftar, Anda menyetujui</string>
-    <string formatted="false" name="register_code_terms_of_use_text">Ketentuan Penggunaan dan Layanan</string>
-    <string formatted="false" name="login">Masuk</string>
-    <string formatted="false" name="register">Daftar</string>
-    <string formatted="false" name="sign_in_or">atau</string>
-    <string formatted="false" name="show_password">Tampilkan kata sandi</string>
-    <string formatted="false" name="sign_in_error">Terjadi kesalahan saat masuk.</string>
-    <string formatted="false" name="sign_in_wrong_credentials">Nama pengguna atau kata sandi salah.</string>
-    <string formatted="false" name="sign_in_account_suspended">Akun Anda ditangguhkan, sehingga Anda tidak dapat masuk saat ini.</string>
-    <string formatted="false" name="error_google_plus_sign_in">Kesalahan masuk Google. Status: %s</string>
-    <string formatted="false" name="error_register_empty_username">Nama pengguna kosong</string>
-    <string formatted="false" name="error_register_invalid_username">Nama pengguna hanya boleh berisi huruf (a–z), angka (0–9), tanda hubung (-), garis bawah (_), dan titik (.).</string>
-    <string formatted="false" name="error_register_empty_password">Kolom kata sandi kosong</string>
-    <string formatted="false" name="error_register_password_at_least_6_characters">Kata sandi minimal 6 karakter</string>
     <!--  -->
     <!-- OverwriteRenameDialog Strings -->
-    <string formatted="false" name="overwrite_title">Proyek sudah ada.</string>
-    <string formatted="false" name="overwrite_text">Proyek dengan nama ini sudah ada.</string>
-    <string formatted="false" name="overwrite_replace">Timpa proyek</string>
-    <string formatted="false" name="overwrite_rename">Pilih nama baru</string>
     <!--  -->
     <!-- Music activity -->
     <string formatted="false" name="pocket_music_default_project_name">Lagu tanpa judul</string>
@@ -1168,35 +1067,12 @@
     <!--  -->
     <!-- Notifications -->
     <string formatted="false" name="notification_screenshot_ok">Gambar pratinjau disimpan</string>
-    <string formatted="false" name="notification_download_project_cancel">Batalkan pengunduhan proyek</string>
     <string formatted="false" name="notification_reconvert_download_program_cancel">Pengunduhan/konversi ulang proyek dibatalkan</string>
-    <string formatted="false" name="notification_upload_title_pending">"Mengunggah"</string>
-    <string formatted="false" name="notification_upload_title_finished">"Lihat"</string>
-    <string formatted="false" name="notification_upload_pending">Sedang mengunggah</string>
-    <string formatted="false" name="notification_upload_finished">Unggahan berhasil</string>
-    <string formatted="false" name="notification_upload_rejected">Proyek yang diunggah ditolak</string>
-    <string formatted="false" name="notification_upload_retry">Coba lagi</string>
-    <string formatted="false" name="notification_open_play_store">Buka toko aplikasi</string>
-    <string formatted="false" name="notification_download_title_pending">"Mengunduh"</string>
-    <string formatted="false" name="notification_download_pending">Sedang mengunduh</string>
     <string formatted="false" name="notification_download_finished">Berhasil mengunduh</string>
-    <string formatted="false" name="notification_title_open">"Buka"</string>
-    <string formatted="false" name="size_of_project">Ukuran:</string>
     <!--  -->
     <!-- Runtime permission messages -->
     <string formatted="false" name="runtime_permission_general">Aplikasi ini membutuhkan izin yang diminta agar dapat berfungsi dengan baik. Misalnya, blok Kamera memerlukan akses ke kamera perangkat, elemen rumus \"lokasi\" memerlukan akses ke sensor geolokasi perangkat, dan untuk mengimpor dan mengekspor proyek dari dan ke memori lokal, aplikasi membutuhkan akses baca dan tulis ke memori tersebut. Anda selalu dapat mengubah izin melalui pengaturan perangkat Anda.</string>
     <!-- Error messages -->
-    <string formatted="false" name="error_project_upload">Terjadi kesalahan saat mengunggah proyek.</string>
-    <string formatted="false" name="error_project_upload_rate_limit">Terlalu banyak unggahan. Silakan tunggu beberapa menit, lalu coba lagi.</string>
-    <string formatted="false" name="error_project_upload_verify_email">Konfirmasi alamat email Anda sebelum membagikan proyek. Kami telah mengirimkan tautan konfirmasi kepada Anda.</string>
-    <string formatted="false" name="error_project_upload_account_suspended">Akun Anda ditangguhkan, sehingga Anda tidak dapat membagikan proyek saat ini.</string>
-    <string formatted="false" name="error_project_upload_parental_consent">Orang tua Anda masih perlu mengonfirmasi akun Anda sebelum Anda dapat membagikan proyek.</string>
-    <string formatted="false" name="error_project_upload_complete_registration">Selesaikan pendaftaran Anda sebelum membagikan proyek.</string>
-    <string formatted="false" name="error_project_upload_login_required">Sesi Anda telah berakhir. Silakan masuk lagi dan coba unggah ulang.</string>
-    <string formatted="false" name="error_project_too_large_for_upload">Ukuran proyek %1$s melebihi batas unggah %2$s MB. Kurangi ukuran proyek sebelum membagikannya.</string>
-    <string formatted="false" name="error_project_download">Terjadi kesalahan saat mengunduh proyek.</string>
-    <string formatted="false" name="error_project_already_in_queue">"Proyek %s sudah dalam antrean."</string>
-    <string formatted="false" name="error_could_not_decode_project_name_from_url">"Unduhan Anda tidak dapat dimulai, sepertinya ada masalah dengan server kami."</string>
     <string formatted="false" name="error_new_project">Terjadi kesalahan saat membuat proyek baru.</string>
     <string formatted="false" name="error_rename_scene">Terjadi kesalahan saat mengganti nama adegan.</string>
     <string formatted="false" name="error_load_project">Terjadi kesalahan saat memuat proyek.</string>
@@ -1204,7 +1080,6 @@
     <string formatted="false" name="error_internet_connection">Terjadi kesalahan yang tidak diketahui. Periksa sambungan internet Anda.</string>
     <string formatted="false" name="error_project_compatibility">Proyek tidak kompatibel dengan versi aplikasi ini.</string>
     <string formatted="false" name="error_outdated_version">Versi aplikasi ini sudah usang. Perbarui sekarang?</string>
-    <string formatted="false" name="error_upload_project_with_default_name">Anda tidak dapat mengunggah proyek dengan nama \"%s\". Silakan ganti nama proyek.</string>
     <string formatted="false" name="error_upload_default_project">Anda tidak dapat mengunggah proyek contoh yang belum diubah. Silakan ubah sesuatu dan coba lagi.</string>
     <string formatted="false" name="error_adding_brick">Terjadi kesalahan saat menambahkan blok ini.</string>
     <string formatted="false" name="error_copying_brick">Terjadi kesalahan saat menyalin blok ini.</string>
@@ -1217,7 +1092,6 @@
     <string formatted="false" name="error_gps_not_available">Data geolokasi tidak tersedia.</string>
     <string formatted="false" name="error_set_description">Terjadi kesalahan saat menyimpan deskripsi baru.</string>
     <string formatted="false" name="error_set_notes_and_credits">Terjadi kesalahan saat menyimpan catatan dan kredit yang baru.</string>
-    <string formatted="false" name="error_no_whatsapp">WhatsApp tidak terpasang</string>
     <string formatted="false" name="error_unsupported_bricks_chromecast">Skrip ini tidak dapat ditambahkan ke proyek Chromecast.</string>
     <!--  -->
     <!-- Bluetooth Connection Strings -->
@@ -1935,16 +1809,8 @@
     <string formatted="false" name="deletion_alert_title">Hapus?</string>
     <string formatted="false" name="deletion_alert_text">Menghapus variabel atau daftar yang masih digunakan dapat menyebabkan kesalahan. Tindakan ini tidak dapat diurungkan!</string>
     <!-- Upload progress dialog -->
-    <string formatted="false" name="progress_upload_dialog_message">Proyek Anda diunggah ke situs berbagi aplikasi, tempat orang lain dapat menggunakan dan mengunduhnya. Anda juga dapat mengunduh proyek Anda sebagai aplikasi mandiri.</string>
-    <string formatted="false" name="progress_upload_dialog_processing">Memproses di server…</string>
-    <string formatted="false" name="progress_upload_dialog_failed">Gagal mengunggah. Fitur unggah saat ini tidak tersedia. Silakan coba lagi nanti.</string>
-    <string formatted="false" name="progress_upload_dialog_show_program">Tampilkan proyek</string>
-    <string name="upload_progress_percent">%1$d%%</string>
     <!--  -->
     <!-- unchanged upload dialog -->
-    <string formatted="false" name="unchanged_upload_warning">Proyek yang ingin Anda unggah sudah ada di platform komunitas dalam bentuk yang persis sama. Silakan ubah proyek Anda, sebaiknya dengan menyempurnakannya, sebelum mengunggah proyek remix Anda.</string>
-    <string formatted="false" name="unchanged_upload_info">Pertimbangkan untuk menambahkan beberapa kata baik untuk pembuat aslinya di bagian Kredit di situs komunitas atau di opsi proyek. Perlu diketahui bahwa pengguna tersebut akan mendapat notifikasi setelah Anda berhasil mengunggah.</string>
-    <string formatted="false" name="unchanged_upload_url">Untuk mempelajari lebih lanjut tentang remix, kunjungi %1s.</string>
     <!-- -->
     <!-- Snackbar hints -->
     <string formatted="false" name="got_it">Mengerti</string>
@@ -1970,7 +1836,6 @@
     <!-- Symbols -->
     <string formatted="false" name="percent_symbol">%</string>
     <string formatted="false" name="hertz_symbol">㎐</string>
-    <string formatted="false" name="no_internet_connection">Tidak ada sambungan internet. Pastikan Wi-Fi atau data seluler aktif.</string>
     <string formatted="false" name="edit">Edit</string>
     <string formatted="false" name="data_value">Nilai</string>
     <string formatted="false" name="category_recently_used">Baru digunakan</string>

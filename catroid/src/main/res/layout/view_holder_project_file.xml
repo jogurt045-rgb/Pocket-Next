@@ -28,6 +28,7 @@
     android:layout_marginTop="?attr/element_spacing"
     android:layout_marginBottom="?attr/element_spacing"
     android:background="@drawable/button_background_selector"
+    android:stateListAnimator="@animator/press_squish"
     android:gravity="center_vertical"
     android:minHeight="@dimen/view_holder_height"
     android:orientation="horizontal"

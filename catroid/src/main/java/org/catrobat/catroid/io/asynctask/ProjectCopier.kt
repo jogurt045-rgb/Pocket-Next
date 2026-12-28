@@ -34,7 +34,6 @@ import org.catrobat.catroid.io.StorageOperations.copyDir
 import org.catrobat.catroid.io.StorageOperations.deleteDir
 import org.catrobat.catroid.io.XstreamSerializer.renameProject
 import org.catrobat.catroid.utils.FileMetaDataExtractor.encodeSpecialCharsForFileSystem
-import org.catrobat.catroid.utils.ProjectIdUtils
 import java.io.File
 import java.io.IOException
 
@@ -64,7 +63,6 @@ class ProjectCopier(
         )
         return try {
             copyDir(sourceDir, destinationDir)
-            ProjectIdUtils.markAsNewProject(destinationDir)
             renameProject(File(destinationDir, Constants.CODE_XML_FILE_NAME), destinationName)
             ProjectManager.getInstance().addNewDownloadedProject(destinationName)
             true

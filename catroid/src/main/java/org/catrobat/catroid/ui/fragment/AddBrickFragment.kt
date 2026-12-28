@@ -35,6 +35,7 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.AdapterView
 import android.widget.LinearLayout
+import android.widget.ListView
 import androidx.appcompat.app.AppCompatActivity
 import androidx.fragment.app.FragmentManager
 import androidx.fragment.app.ListFragment
@@ -45,6 +46,7 @@ import org.catrobat.catroid.content.bricks.Brick
 import org.catrobat.catroid.ui.EdgeToEdge
 import org.catrobat.catroid.ui.SpriteActivity
 import org.catrobat.catroid.ui.adapter.PrototypeBrickAdapter
+import org.catrobat.catroid.ui.animation.Motion
 import org.catrobat.catroid.ui.settingsfragments.AccessibilityProfile
 import org.catrobat.catroid.utils.SnackbarUtil
 import org.catrobat.catroid.utils.ToastUtil
@@ -62,6 +64,7 @@ class AddBrickFragment : ListFragment() {
         previousActionBarTitle = (activity as? AppCompatActivity)?.supportActionBar?.title
         (activity as? AppCompatActivity)?.supportActionBar?.title = arguments?.getString(BUNDLE_ARGUMENTS_SELECTED_CATEGORY)
         setupSelectedBrickCategory()
+        view.findViewById<ListView>(android.R.id.list)?.let { Motion.animateList(it) }
         return view
     }
 

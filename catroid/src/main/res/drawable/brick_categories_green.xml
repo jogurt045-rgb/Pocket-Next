@@ -21,11 +21,7 @@
   ~ You should have received a copy of the GNU Affero General Public License
   ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
   -->
-<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item android:left="12dp" android:right="12dp" android:top="4dp" android:bottom="4dp">
-        <shape android:shape="rectangle">
-            <solid android:color="@color/brick_color_green" />
-            <corners android:radius="28dp" />
-        </shape>
-    </item>
-</layer-list>
+<drawable xmlns:app="http://schemas.android.com/apk/res-auto"
+    class="org.catrobat.catroid.ui.BlockDrawable"
+    app:blockColor="@color/brick_color_green"
+    app:blockShape="category" />

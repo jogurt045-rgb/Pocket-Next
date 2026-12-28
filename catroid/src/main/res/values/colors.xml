@@ -138,10 +138,6 @@
      <color name="brick_color_raspberry">#aa274e</color>
      <color name="miui_warning_text">@color/md_on_surface_variant</color>
 
-    <!-- Paint editor: system tone 40, so that its white icons stay readable -->
-    <color name="pocketpaint_colorPrimary" tools:ignore="UnusedResources">@color/paint_primary</color>
-    <color name="pocketpaint_colorPrimaryDark" tools:ignore="UnusedResources">@color/paint_primary</color>
-    <color name="pocketpaint_colorAccent" tools:ignore="UnusedResources">@color/paint_primary</color>
-    <color name="pocketpaint_main_bottom_bar_selected" tools:ignore="UnusedResources">@color/paint_primary</color>
+    <!-- Bar of the color pipette: system tone 40, so that its white icons stay readable -->
     <color name="paint_primary">#00687A</color>
 </resources>

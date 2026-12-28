@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingBottom="8dp">
+
+    <RelativeLayout
+        android:id="@+id/pocketpaint_smudge_top_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_marginStart="@dimen/paint_margin"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="@dimen/paint_margin"
+            android:background="@drawable/paint_panel"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="8dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/pocketpaint_stroke_width_width_text"
+                style="@style/PaintValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:imeOptions="actionDone"
+                android:importantForAutofill="no"
+                android:inputType="number"
+                android:layoutDirection="ltr"
+                android:saveEnabled="false"
+                tools:ignore="LabelFor" />
+            <SeekBar
+                android:id="@+id/pocketpaint_stroke_width_seek_bar"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:max="100" />
+        </LinearLayout>
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/pocketpaint_smudge_bottom_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="@dimen/paint_margin"
+        android:layout_marginEnd="@dimen/paint_margin"
+        android:background="@drawable/paint_panel"
+        android:orientation="vertical"
+        android:padding="12dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/pocketpaint_stroke_types"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layoutDirection="ltr"
+                app:singleLine="true"
+                app:singleSelection="true">
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/pocketpaint_stroke_ibtn_circle"
+                    style="@style/ChipTheme"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="true"
+                    android:checked="true"
+                    app:chipIcon="@drawable/ic_pocketpaint_tool_circle" />
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/pocketpaint_stroke_ibtn_rect"
+                    style="@style/ChipTheme"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="true"
+                    app:chipIcon="@drawable/ic_pocketpaint_tool_square" />
+            </com.google.android.material.chip.ChipGroup>
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1" />
+            <org.catrobat.catroid.ui.paint.StrokePreviewView
+                android:id="@+id/pocketpaint_brush_tool_preview"
+                android:layout_width="176dp"
+                android:layout_height="52dp" />
+        </LinearLayout>
+        <TextView
+            android:id="@+id/pocketpaint_smudge_tool_dialog_pressure_input_text_view"
+            style="@style/PocketPaintToolSubtitle"
+            android:text="@string/smudge_tool_dialog_pressure_title" />
+        <LinearLayout
+            style="@style/PocketPaintToolSection"
+            android:orientation="horizontal">
+            <SeekBar
+                android:id="@+id/pocketpaint_pressure_seek_bar"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:max="100" />
+            <Space
+                android:layout_width="8dp"
+                android:layout_height="wrap_content" />
+            <EditText
+                android:id="@+id/pocketpaint_smudge_tool_dialog_pressure_input"
+                style="@style/PaintValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:imeOptions="actionDone"
+                android:importantForAutofill="no"
+                android:inputType="number"
+                android:layoutDirection="ltr"
+                android:saveEnabled="false"
+                tools:ignore="LabelFor" />
+        </LinearLayout>
+        <TextView
+            android:id="@+id/pocketpaint_smudge_tool_dialog_drag_input_text_view"
+            style="@style/PocketPaintToolSubtitle"
+            android:text="@string/smudge_tool_dialog_drag_title" />
+        <LinearLayout
+            style="@style/PocketPaintToolSection"
+            android:orientation="horizontal">
+            <SeekBar
+                android:id="@+id/pocketpaint_drag_seek_bar"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:max="100" />
+            <Space
+                android:layout_width="8dp"
+                android:layout_height="wrap_content" />
+            <EditText
+                android:id="@+id/pocketpaint_smudge_tool_dialog_drag_input"
+                style="@style/PaintValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:imeOptions="actionDone"
+                android:importantForAutofill="no"
+                android:inputType="number"
+                android:layoutDirection="ltr"
+                android:saveEnabled="false"
+                tools:ignore="LabelFor" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

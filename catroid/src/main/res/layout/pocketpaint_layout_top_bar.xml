@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<com.google.android.material.appbar.AppBarLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/pocketpaint_layout_top_bar"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/paint_top_bar"
+    app:elevation="0dp"
+    app:liftOnScroll="false">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/pocketpaint_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/pocketpaint_main_top_bar_height"
+        app:title="@string/pocketpaint_app_name"
+        app:titleTextAppearance="@style/TextAppearance.Material3.TitleLarge.Emphasized"
+        app:titleTextColor="@color/md_on_surface">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end|center_vertical"
+            android:layout_marginEnd="8dp"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/pocketpaint_btn_top_undo"
+                style="@style/PaintTopButton"
+                android:contentDescription="@string/button_undo"
+                android:src="@drawable/ic_pocketpaint_undo_selector" />
+
+            <ImageButton
+                android:id="@+id/pocketpaint_btn_top_redo"
+                style="@style/PaintTopButton"
+                android:contentDescription="@string/button_redo"
+                android:src="@drawable/ic_pocketpaint_redo_selector" />
+
+            <ImageButton
+                android:id="@+id/pocketpaint_btn_top_plus"
+                style="@style/PaintTopButton"
+                android:background="@drawable/paint_confirm_button"
+                android:contentDescription="@string/button_checkmark"
+                android:src="@drawable/ic_pocketpaint_plus_enabled"
+                android:tint="@color/md_on_primary"
+                android:visibility="gone" />
+
+            <ImageButton
+                android:id="@+id/pocketpaint_btn_top_checkmark"
+                style="@style/PaintTopButton"
+                android:background="@drawable/paint_confirm_button"
+                android:contentDescription="@string/button_checkmark"
+                android:src="@drawable/ic_pocketpaint_checkmark"
+                android:tint="@color/md_on_primary"
+                android:visibility="gone" />
+        </LinearLayout>
+    </androidx.appcompat.widget.Toolbar>
+</com.google.android.material.appbar.AppBarLayout>

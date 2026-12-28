@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <!-- Joystick category -->
+    <string formatted="false" name="category_joystick">ਜੌਇਸਟਿੱਕ</string>
+    <string formatted="false" name="brick_move_with_joystick">ਜੌਇਸਟਿੱਕ ਨਾਲ ਚੱਲੋ</string>
+    <string formatted="false" name="brick_move_with_joystick_speed">ਗਤੀ</string>
+    <string formatted="false" name="brick_move_with_joystick_speed_unit">ਕਦਮ/ਸਕਿੰਟ</string>
+    <string formatted="false" name="brick_move_with_joystick_turn">ਅਤੇ ਇਸਦੀ ਦਿਸ਼ਾ ਵੱਲ ਮੁੜੋ</string>
+    <string formatted="false" name="brick_move_with_joystick_keep">ਮੁੜੇ ਬਿਨਾਂ</string>
+    <string formatted="false" name="brick_stop_moving_with_joystick">ਜੌਇਸਟਿੱਕ ਨਾਲ ਚੱਲਣਾ ਰੋਕੋ</string>
+    <string formatted="false" name="brick_show_joystick">ਜੌਇਸਟਿੱਕ ਦਿਖਾਓ</string>
+    <string formatted="false" name="brick_place_joystick">ਜੌਇਸਟਿੱਕ ਰੱਖੋ</string>
+    <string formatted="false" name="brick_place_joystick_size">ਆਕਾਰ</string>
+    <string formatted="false" name="brick_hide_joystick">ਜੌਇਸਟਿੱਕ ਲੁਕਾਓ</string>
+</resources>

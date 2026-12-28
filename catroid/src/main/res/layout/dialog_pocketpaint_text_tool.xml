@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingBottom="8dp">
+
+    <RelativeLayout
+        android:id="@+id/pocketpaint_text_top_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_marginStart="@dimen/paint_margin"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="@dimen/paint_margin"
+            android:background="@drawable/paint_panel"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="8dp">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/pocketpaint_font_size_text"
+                style="@style/PaintValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:imeOptions="actionDone"
+                android:importantForAutofill="no"
+                android:inputType="number"
+                android:layoutDirection="ltr"
+                android:saveEnabled="false"
+                tools:ignore="LabelFor" />
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1" />
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp">
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/pocketpaint_text_tool_dialog_toggle_underlined"
+                    style="@style/CircularToggleButtonStyle"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:text="@string/text_tool_dialog_underline_shortcut"
+                    android:textSize="20sp" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp">
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/pocketpaint_text_tool_dialog_toggle_italic"
+                    style="@style/CircularToggleButtonStyle"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:text="@string/text_tool_dialog_italic_shortcut"
+                    android:textSize="20sp"
+                    android:textStyle="italic" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+            <com.google.android.material.button.MaterialButtonToggleGroup
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp">
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/pocketpaint_text_tool_dialog_toggle_bold"
+                    style="@style/CircularToggleButtonStyle"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:text="@string/text_tool_dialog_bold_shortcut"
+                    android:textSize="20sp"
+                    android:textStyle="bold" />
+            </com.google.android.material.button.MaterialButtonToggleGroup>
+        </LinearLayout>
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/pocketpaint_text_bottom_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="@dimen/paint_margin"
+        android:layout_marginEnd="@dimen/paint_margin"
+        android:background="@drawable/paint_panel"
+        android:orientation="vertical"
+        android:paddingTop="8dp"
+        android:paddingBottom="12dp">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/pocketpaint_text_tool_dialog_list_font"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipToPadding="false"
+            android:orientation="horizontal"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp" />
+        <LinearLayout
+            android:id="@+id/pocketpaint_text_tool_dialog_input_text_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp">
+            <EditText
+                android:id="@+id/pocketpaint_text_tool_dialog_input_text"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/paint_value"
+                android:hint="@string/text_tool_dialog_input_hint"
+                android:imeOptions="flagNoExtractUi"
+                android:importantForAutofill="no"
+                android:inputType="textMultiLine"
+                android:maxLines="5"
+                android:minHeight="52dp"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textColor="@color/md_on_secondary_container" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

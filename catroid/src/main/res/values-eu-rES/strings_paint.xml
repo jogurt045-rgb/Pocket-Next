@@ -24,15 +24,15 @@
 <!-- Names the bundled paint editor library -->
 <resources xmlns:tools="http://schemas.android.com/tools"
     tools:ignore="MissingTranslation,UnusedResources,ExtraTranslation">
-    <string name="pocketpaint_about_content">Pocket Next Paint irudiak editatzeko liburutegi bat da. Hau Catrobat proiektuaren parte da.\n\nCatrobat programazio bisualerako hizkuntza bat da, eta baita sormenerako tresna sorta bat zure mugikorrean.\n\nPocket Next Painten iturburu kodea %s lizentziapean dago gehien bat.\nLizentziari buruzko xehetasun gehiagotarako begitatu azpiko esteka.</string>
-    <string name="pocketpaint_about_url_license_description">Pocket Next Painten iturburu kodearen lizentzia</string>
-    <string name="enjoy_pocket_paint">Dena argi. Gozatu Pocket Next Paint!</string>
-    <string name="intro_landscape_text">Pocket Next Paintekin mugikorra etzanda horizontalean marraztu daiteke, bakoitzaren nahien arabera</string>
-    <string name="intro_welcome_text">Pocket Next Paintekin zure sormenak ez dauka mugarik. Iritsi berria bazara hasi sarrerako gida, lehenagotik ezaguna baduzu berriz, segi zuzenean aurrera.</string>
-    <string name="pocketpaint_app_name">Pocket Next Paint</string>
-    <string name="pocketpaint_catrobat_message_dialog">Pocket Next Painten berezko formatua. Formato honek komando eta geruzak oroitzen ditu.</string>
-    <string name="pocketpaint_like_us">Gustatzen al zaizu Pocket Next Paint?</string>
-    <string name="pocketpaint_rate_us">Eman nahi al diozu nota Pocket Next Painti?</string>
-    <string name="pocketpaint_rate_us_title">Jarri nota Pocket Next Painti</string>
-    <string name="welcome_to_pocket_paint">Ongi etorri Pocket Next Paintera</string>
+    <string name="pocketpaint_about_content">Next Paint irudiak editatzeko liburutegi bat da. Hau Catrobat proiektuaren parte da.\n\nCatrobat programazio bisualerako hizkuntza bat da, eta baita sormenerako tresna sorta bat zure mugikorrean.\n\nNext Painten iturburu kodea %s lizentziapean dago gehien bat.\nLizentziari buruzko xehetasun gehiagotarako begitatu azpiko esteka.</string>
+    <string name="pocketpaint_about_url_license_description">Next Painten iturburu kodearen lizentzia</string>
+    <string name="enjoy_pocket_paint">Dena argi. Gozatu Next Paint!</string>
+    <string name="intro_landscape_text">Next Paintekin mugikorra etzanda horizontalean marraztu daiteke, bakoitzaren nahien arabera</string>
+    <string name="intro_welcome_text">Next Paintekin zure sormenak ez dauka mugarik. Iritsi berria bazara hasi sarrerako gida, lehenagotik ezaguna baduzu berriz, segi zuzenean aurrera.</string>
+    <string name="pocketpaint_app_name">Next Paint</string>
+    <string name="pocketpaint_catrobat_message_dialog">Next Painten berezko formatua. Formato honek komando eta geruzak oroitzen ditu.</string>
+    <string name="pocketpaint_like_us">Gustatzen al zaizu Next Paint?</string>
+    <string name="pocketpaint_rate_us">Eman nahi al diozu nota Next Painti?</string>
+    <string name="pocketpaint_rate_us_title">Jarri nota Next Painti</string>
+    <string name="welcome_to_pocket_paint">Ongi etorri Next Paintera</string>
 </resources>

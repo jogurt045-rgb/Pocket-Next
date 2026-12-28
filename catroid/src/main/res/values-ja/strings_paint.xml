@@ -24,15 +24,15 @@
 <!-- Names the bundled paint editor library -->
 <resources xmlns:tools="http://schemas.android.com/tools"
     tools:ignore="MissingTranslation,UnusedResources,ExtraTranslation">
-    <string name="pocketpaint_about_content">Pocket Next Paintは、キャットロバット プロジェクトの画像エディターのひとつです。\n\nカットロバットは、視覚的なプログラミング言語とスマート フォンのための創造のツールのセットです。\n\nPocket Next Paintのソース コードは主に、%sの下でライセンスされています。\nライセンスの正確な詳細は下のリンクを参照してください。</string>
-    <string name="pocketpaint_about_url_license_description">Pocket Next Paintソースコードライセンス</string>
-    <string name="enjoy_pocket_paint">すべて設定されています。Pocket Next Paintをお楽しみください。</string>
-    <string name="intro_landscape_text">Pocket Next Paintは最高のペイント体験を得るためにランドスケープモード (横長モード) の描画もサポートします。</string>
-    <string name="intro_welcome_text">Pocket Next Paintを使うとあなたの創造性に限界はありません。新しく使用する場合は紹介を開始してください。また、すでにPocket Next Paintを使っている場合はスキップしてください。</string>
-    <string name="pocketpaint_app_name">Pocket Next Paint</string>
-    <string name="pocketpaint_catrobat_message_dialog">Pocket Next Paintのネイティブ画像フォーマット。このフォーマットはコマンドとレイヤーを記憶します。</string>
-    <string name="pocketpaint_like_us">Pocket Next Paintは好きですか。</string>
-    <string name="pocketpaint_rate_us">Pocket Next Paintを評価しますか？</string>
-    <string name="pocketpaint_rate_us_title">Pocket Next Paintを評価</string>
-    <string name="welcome_to_pocket_paint">Pocket Next Paintへようこそ</string>
+    <string name="pocketpaint_about_content">Next Paintは、キャットロバット プロジェクトの画像エディターのひとつです。\n\nカットロバットは、視覚的なプログラミング言語とスマート フォンのための創造のツールのセットです。\n\nNext Paintのソース コードは主に、%sの下でライセンスされています。\nライセンスの正確な詳細は下のリンクを参照してください。</string>
+    <string name="pocketpaint_about_url_license_description">Next Paintソースコードライセンス</string>
+    <string name="enjoy_pocket_paint">すべて設定されています。Next Paintをお楽しみください。</string>
+    <string name="intro_landscape_text">Next Paintは最高のペイント体験を得るためにランドスケープモード (横長モード) の描画もサポートします。</string>
+    <string name="intro_welcome_text">Next Paintを使うとあなたの創造性に限界はありません。新しく使用する場合は紹介を開始してください。また、すでにNext Paintを使っている場合はスキップしてください。</string>
+    <string name="pocketpaint_app_name">Next Paint</string>
+    <string name="pocketpaint_catrobat_message_dialog">Next Paintのネイティブ画像フォーマット。このフォーマットはコマンドとレイヤーを記憶します。</string>
+    <string name="pocketpaint_like_us">Next Paintは好きですか。</string>
+    <string name="pocketpaint_rate_us">Next Paintを評価しますか？</string>
+    <string name="pocketpaint_rate_us_title">Next Paintを評価</string>
+    <string name="welcome_to_pocket_paint">Next Paintへようこそ</string>
 </resources>

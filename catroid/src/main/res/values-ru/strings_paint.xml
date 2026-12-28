@@ -24,15 +24,15 @@
 <!-- Names the bundled paint editor library -->
 <resources xmlns:tools="http://schemas.android.com/tools"
     tools:ignore="MissingTranslation,UnusedResources,ExtraTranslation">
-    <string name="pocketpaint_about_content">Pocket Next Paint – это библиотека для редактирования изображений, являющаяся частью проекта Catrobat.\n\nCatrobat является визуальным языком программирования и набором креативных инструментов для смартфонов.\n\nИсходный код Pocket Next Paint в основном лицензирован под %s.\nПодробнее о лицензии можно узнать перейдя по ссылке ниже.</string>
-    <string name="pocketpaint_about_url_license_description">Лицензия исходного кода Pocket Next Paint</string>
-    <string name="enjoy_pocket_paint">Все готово. Наслаждайтесь Pocket Next Paint.</string>
-    <string name="intro_landscape_text">Pocket Next Paint также поддерживает рисование в горизонтальном режиме, чтобы дать вам наилучшую возможность для творчества.</string>
-    <string name="intro_welcome_text">С Pocket Next Paint нет ограничений для вашего творчества. Если вы новичок, посмотрите вступление, или пропустите его, если вы уже пользовались нашим приложением.</string>
-    <string name="pocketpaint_app_name">Pocket Next Paint</string>
-    <string name="pocketpaint_catrobat_message_dialog">Родной формат изображений Pocket Next Paint. Этот формат запоминает команды и слои.</string>
-    <string name="pocketpaint_like_us">Вам нравится Pocket Next Paint?</string>
-    <string name="pocketpaint_rate_us">Хотите оценить приложение Pocket Next Paint?</string>
-    <string name="pocketpaint_rate_us_title">Оценить Pocket Next Paint</string>
-    <string name="welcome_to_pocket_paint">Добро пожаловать в Pocket Next Paint</string>
+    <string name="pocketpaint_about_content">Next Paint – это библиотека для редактирования изображений, являющаяся частью проекта Catrobat.\n\nCatrobat является визуальным языком программирования и набором креативных инструментов для смартфонов.\n\nИсходный код Next Paint в основном лицензирован под %s.\nПодробнее о лицензии можно узнать перейдя по ссылке ниже.</string>
+    <string name="pocketpaint_about_url_license_description">Лицензия исходного кода Next Paint</string>
+    <string name="enjoy_pocket_paint">Все готово. Наслаждайтесь Next Paint.</string>
+    <string name="intro_landscape_text">Next Paint также поддерживает рисование в горизонтальном режиме, чтобы дать вам наилучшую возможность для творчества.</string>
+    <string name="intro_welcome_text">С Next Paint нет ограничений для вашего творчества. Если вы новичок, посмотрите вступление, или пропустите его, если вы уже пользовались нашим приложением.</string>
+    <string name="pocketpaint_app_name">Next Paint</string>
+    <string name="pocketpaint_catrobat_message_dialog">Родной формат изображений Next Paint. Этот формат запоминает команды и слои.</string>
+    <string name="pocketpaint_like_us">Вам нравится Next Paint?</string>
+    <string name="pocketpaint_rate_us">Хотите оценить приложение Next Paint?</string>
+    <string name="pocketpaint_rate_us_title">Оценить Next Paint</string>
+    <string name="welcome_to_pocket_paint">Добро пожаловать в Next Paint</string>
 </resources>

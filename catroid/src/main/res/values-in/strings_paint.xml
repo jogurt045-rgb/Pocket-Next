@@ -24,15 +24,15 @@
 <!-- Names the bundled paint editor library -->
 <resources xmlns:tools="http://schemas.android.com/tools"
     tools:ignore="MissingTranslation,UnusedResources,ExtraTranslation">
-    <string name="pocketpaint_about_content">Pocket Next Paint adalah pustaka pengeditan gambar yang merupakan bagian dari proyek Catrobat.\n\nCatrobat adalah bahasa pemrograman visual dan sekumpulan alat kreativitas untuk smartphone.\n\nKode sumber Pocket Next Paint sebagian besar dilisensikan di bawah %s. \nUntuk detail lengkap dari lisensi, lihat tautan di bawah ini.</string>
-    <string name="pocketpaint_about_url_license_description">Lisensi kode sumber Pocket Next Paint</string>
-    <string name="enjoy_pocket_paint">Anda sudah siap. Nikmatilah Pocket Next Paint.</string>
-    <string name="intro_landscape_text">Pocket Next Paint juga mendukung menggambar dalam mode lanskap untuk memberi Anda pengalaman melukis terbaik.</string>
-    <string name="intro_welcome_text">Dengan Pocket Next Paint tidak ada batasan untuk kreativitas anda. Jika anda baru, mulailah intro atau lewati saja jika anda sudah familiar dengan Pocket Next Paint.</string>
-    <string name="pocketpaint_app_name">Pocket Next Paint</string>
-    <string name="pocketpaint_catrobat_message_dialog">Format gambar asli Pocket Next Paint. Format ini mengingat perintah dan lapisan.</string>
-    <string name="pocketpaint_like_us">Apakah Anda suka Pocket Next Paint?</string>
-    <string name="pocketpaint_rate_us">Apakah Anda ingin menilai Pocket Next Paint?</string>
-    <string name="pocketpaint_rate_us_title">Nilai Pocket Next Paint</string>
-    <string name="welcome_to_pocket_paint">Selamat datang di Pocket Next Paint</string>
+    <string name="pocketpaint_about_content">Next Paint adalah pustaka pengeditan gambar yang merupakan bagian dari proyek Catrobat.\n\nCatrobat adalah bahasa pemrograman visual dan sekumpulan alat kreativitas untuk smartphone.\n\nKode sumber Next Paint sebagian besar dilisensikan di bawah %s. \nUntuk detail lengkap dari lisensi, lihat tautan di bawah ini.</string>
+    <string name="pocketpaint_about_url_license_description">Lisensi kode sumber Next Paint</string>
+    <string name="enjoy_pocket_paint">Anda sudah siap. Nikmatilah Next Paint.</string>
+    <string name="intro_landscape_text">Next Paint juga mendukung menggambar dalam mode lanskap untuk memberi Anda pengalaman melukis terbaik.</string>
+    <string name="intro_welcome_text">Dengan Next Paint tidak ada batasan untuk kreativitas anda. Jika anda baru, mulailah intro atau lewati saja jika anda sudah familiar dengan Next Paint.</string>
+    <string name="pocketpaint_app_name">Next Paint</string>
+    <string name="pocketpaint_catrobat_message_dialog">Format gambar asli Next Paint. Format ini mengingat perintah dan lapisan.</string>
+    <string name="pocketpaint_like_us">Apakah Anda suka Next Paint?</string>
+    <string name="pocketpaint_rate_us">Apakah Anda ingin menilai Next Paint?</string>
+    <string name="pocketpaint_rate_us_title">Nilai Next Paint</string>
+    <string name="welcome_to_pocket_paint">Selamat datang di Next Paint</string>
 </resources>

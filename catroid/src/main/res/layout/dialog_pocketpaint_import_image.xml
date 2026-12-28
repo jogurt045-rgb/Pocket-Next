@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clickable="true"
+    android:focusable="true"
+    android:orientation="horizontal"
+    android:padding="21dp">
+    <LinearLayout
+        android:id="@+id/pocketpaint_dialog_import_gallery"
+        style="@style/PocketPaintToolSelectionButton.Draw"
+        android:layout_height="112dp"
+        tools:ignore="UseCompoundDrawables">
+        <ImageView
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="@string/gallery"
+            android:src="@drawable/ic_pocketpaint_tool_import"
+            app:tint="@color/md_on_surface" />
+        <TextView
+            style="@style/PocketPaintToolSelectionButtonTextView"
+            android:text="@string/gallery" />
+    </LinearLayout>
+    <LinearLayout
+        android:id="@+id/pocketpaint_dialog_import_stickers"
+        style="@style/PocketPaintToolSelectionButton.Insert"
+        android:layout_height="112dp"
+        tools:ignore="UseCompoundDrawables">
+        <ImageView
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="@string/stickers"
+            android:src="@drawable/ic_catrobat_logo_black"
+            app:tint="@color/md_on_surface" />
+        <TextView
+            style="@style/PocketPaintToolSelectionButtonTextView"
+            android:text="@string/stickers" />
+    </LinearLayout>
+</LinearLayout>

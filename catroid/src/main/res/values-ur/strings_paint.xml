@@ -24,15 +24,15 @@
 <!-- Names the bundled paint editor library -->
 <resources xmlns:tools="http://schemas.android.com/tools"
     tools:ignore="MissingTranslation,UnusedResources,ExtraTranslation">
-    <string name="pocketpaint_about_content">Pocket Next Paint ایک تصویر ایڈیٹنگ لائبریری ہے جو Catrobat منصوبے کا حصہ ہے.\n\n Catrobat ایک بصری پروگرامنگ زبان ہے اور اسمارٹ فونز کے لئے تخلیقی صلاحیتوں کے اوزار کا سیٹ ہے.\n\n  Pocket Next Paint کا ذریعہ کوڈ بنیادی طور پر %s کے تحت لائسنس یافتہ ہے. \n لائسنس کے عین مطابق تفصیلات کے لئے ذیل میں لنک ملاحظہ کریں.</string>
-    <string name="pocketpaint_about_url_license_description">Pocket Next Paint سورس کوڈ لائسنس</string>
-    <string name="enjoy_pocket_paint">آپ نے مقرر کیا. Pocket Next Paint کا لطف اٹھائیں.</string>
-    <string name="intro_landscape_text">Pocket Next Paint بھی آپ کا بہترین پینٹنگ کا تجربہ دینے کے لئے افقی انداز موڈ میں ڈرائنگ کی حمایت کرتا ہے ۔</string>
-    <string name="intro_welcome_text">Pocket Next Paint کے ساتھ آپ کی تخلیقی صلاحیت کے لیے کوئی حدود ہیں ۔ اگر آپ نئے ہیں تعارف شروع کریں یا اگر آپ پہلے ہی Pocket Next Paint سے واقف ہیں تو صرف اسے چھوڑ دیں ۔</string>
-    <string name="pocketpaint_app_name">Pocket Next Paint</string>
-    <string name="pocketpaint_catrobat_message_dialog">Pocket Next Paint کی مقامی تصویر کی شکل. یہ شکل حکم دیتا ہے اور تہوں کو یاد کرتا ہے.</string>
-    <string name="pocketpaint_like_us">کیا آپ Pocket Next Paint پسند کرتے ہیں؟</string>
-    <string name="pocketpaint_rate_us">کیا آپ Pocket Next Paint کی درجہ بندی کرنا چاہتے ہیں؟</string>
-    <string name="pocketpaint_rate_us_title">Pocket Next Paint کو نمبر دیں</string>
-    <string name="welcome_to_pocket_paint">Pocket Next Paint میں خوش آمدید</string>
+    <string name="pocketpaint_about_content">Next Paint ایک تصویر ایڈیٹنگ لائبریری ہے جو Catrobat منصوبے کا حصہ ہے.\n\n Catrobat ایک بصری پروگرامنگ زبان ہے اور اسمارٹ فونز کے لئے تخلیقی صلاحیتوں کے اوزار کا سیٹ ہے.\n\n  Next Paint کا ذریعہ کوڈ بنیادی طور پر %s کے تحت لائسنس یافتہ ہے. \n لائسنس کے عین مطابق تفصیلات کے لئے ذیل میں لنک ملاحظہ کریں.</string>
+    <string name="pocketpaint_about_url_license_description">Next Paint سورس کوڈ لائسنس</string>
+    <string name="enjoy_pocket_paint">آپ نے مقرر کیا. Next Paint کا لطف اٹھائیں.</string>
+    <string name="intro_landscape_text">Next Paint بھی آپ کا بہترین پینٹنگ کا تجربہ دینے کے لئے افقی انداز موڈ میں ڈرائنگ کی حمایت کرتا ہے ۔</string>
+    <string name="intro_welcome_text">Next Paint کے ساتھ آپ کی تخلیقی صلاحیت کے لیے کوئی حدود ہیں ۔ اگر آپ نئے ہیں تعارف شروع کریں یا اگر آپ پہلے ہی Next Paint سے واقف ہیں تو صرف اسے چھوڑ دیں ۔</string>
+    <string name="pocketpaint_app_name">Next Paint</string>
+    <string name="pocketpaint_catrobat_message_dialog">Next Paint کی مقامی تصویر کی شکل. یہ شکل حکم دیتا ہے اور تہوں کو یاد کرتا ہے.</string>
+    <string name="pocketpaint_like_us">کیا آپ Next Paint پسند کرتے ہیں؟</string>
+    <string name="pocketpaint_rate_us">کیا آپ Next Paint کی درجہ بندی کرنا چاہتے ہیں؟</string>
+    <string name="pocketpaint_rate_us_title">Next Paint کو نمبر دیں</string>
+    <string name="welcome_to_pocket_paint">Next Paint میں خوش آمدید</string>
 </resources>

@@ -24,15 +24,15 @@
 <!-- Names the bundled paint editor library -->
 <resources xmlns:tools="http://schemas.android.com/tools"
     tools:ignore="MissingTranslation,UnusedResources,ExtraTranslation">
-    <string name="pocketpaint_about_content">Pocket Next Paint என்பது பட எடிட்டிங் நூலகம், இது கேட்ரோபாட் திட்டத்தின் ஒரு பகுதியாகும்.\n\n கேட்ரோபாட் ஒரு காட்சி நிரலாக்க மொழி மற்றும் ஸ்மார்ட்போன்களுக்கான படைப்பாற்றல் கருவிகளின் தொகுப்பாகும்.\n\nPocket Next Paint மூல குறியீடு முக்கியமாக கீழ் உரிமம் பெற்றது%s.\n உரிமத்தின் துல்லியமான விவரங்களுக்கு கீழே உள்ள இணைப்பைப் பார்க்கவும்.</string>
-    <string name="pocketpaint_about_url_license_description">Pocket Next Paint மூல குறியீடு உரிமம்</string>
-    <string name="enjoy_pocket_paint">நீங்கள் எல்லாம் தயாராகிவிட்டீர்கள். Pocket Next Paint அனுபவிக்கவும்.</string>
-    <string name="intro_landscape_text">சிறந்த ஓவிய அனுபவத்தை உங்களுக்கு வழங்க Pocket Next Paint இயற்கை முறையில் வரைவதை ஆதரிக்கிறது.</string>
-    <string name="intro_welcome_text">Pocket Next Paint மூலம் உங்கள் படைப்பாற்றலுக்கு வரம்புகள் இல்லை. நீங்கள் புதியவராக இருந்தால் அறிமுகத்தைத் தொடங்கவும் அல்லது Pocket Next Paint உங்களுக்கு ஏற்கனவே தெரிந்திருந்தால் அதைத் தவிர்க்கவும்.</string>
-    <string name="pocketpaint_app_name">Pocket Next Paint</string>
-    <string name="pocketpaint_catrobat_message_dialog">Pocket Next Paint சொந்த பட வடிவம்.  இந்த வடிவம் கட்டளைகளையும் அடுக்குகளையும் நினைவில் கொள்கிறது.</string>
-    <string name="pocketpaint_like_us">உங்களுக்கு Pocket Next Paint பிடிக்குமா?</string>
-    <string name="pocketpaint_rate_us">நீங்கள் Pocket Next Paint மதிப்பிட விரும்புகிறீர்களா?</string>
-    <string name="pocketpaint_rate_us_title">ரேட் Pocket Next Paint</string>
-    <string name="welcome_to_pocket_paint">Pocket Next Paint வருக</string>
+    <string name="pocketpaint_about_content">Next Paint என்பது பட எடிட்டிங் நூலகம், இது கேட்ரோபாட் திட்டத்தின் ஒரு பகுதியாகும்.\n\n கேட்ரோபாட் ஒரு காட்சி நிரலாக்க மொழி மற்றும் ஸ்மார்ட்போன்களுக்கான படைப்பாற்றல் கருவிகளின் தொகுப்பாகும்.\n\nNext Paint மூல குறியீடு முக்கியமாக கீழ் உரிமம் பெற்றது%s.\n உரிமத்தின் துல்லியமான விவரங்களுக்கு கீழே உள்ள இணைப்பைப் பார்க்கவும்.</string>
+    <string name="pocketpaint_about_url_license_description">Next Paint மூல குறியீடு உரிமம்</string>
+    <string name="enjoy_pocket_paint">நீங்கள் எல்லாம் தயாராகிவிட்டீர்கள். Next Paint அனுபவிக்கவும்.</string>
+    <string name="intro_landscape_text">சிறந்த ஓவிய அனுபவத்தை உங்களுக்கு வழங்க Next Paint இயற்கை முறையில் வரைவதை ஆதரிக்கிறது.</string>
+    <string name="intro_welcome_text">Next Paint மூலம் உங்கள் படைப்பாற்றலுக்கு வரம்புகள் இல்லை. நீங்கள் புதியவராக இருந்தால் அறிமுகத்தைத் தொடங்கவும் அல்லது Next Paint உங்களுக்கு ஏற்கனவே தெரிந்திருந்தால் அதைத் தவிர்க்கவும்.</string>
+    <string name="pocketpaint_app_name">Next Paint</string>
+    <string name="pocketpaint_catrobat_message_dialog">Next Paint சொந்த பட வடிவம்.  இந்த வடிவம் கட்டளைகளையும் அடுக்குகளையும் நினைவில் கொள்கிறது.</string>
+    <string name="pocketpaint_like_us">உங்களுக்கு Next Paint பிடிக்குமா?</string>
+    <string name="pocketpaint_rate_us">நீங்கள் Next Paint மதிப்பிட விரும்புகிறீர்களா?</string>
+    <string name="pocketpaint_rate_us_title">ரேட் Next Paint</string>
+    <string name="welcome_to_pocket_paint">Next Paint வருக</string>
 </resources>

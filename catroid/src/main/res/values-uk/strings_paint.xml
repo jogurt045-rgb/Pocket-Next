@@ -24,15 +24,15 @@
 <!-- Names the bundled paint editor library -->
 <resources xmlns:tools="http://schemas.android.com/tools"
     tools:ignore="MissingTranslation,UnusedResources,ExtraTranslation">
-    <string name="pocketpaint_about_content">Pocket Next Paint — бібліотека редагування зображень, частина проєкту Catrobat.\n\nCatrobat — візуальна мова програмування й набір засобів творчості на смартфонах.\n\nВихідний код Pocket Next Paint переважно доступний на умовах %s.\nДокладніше про ліцензію йдеться за посиланням унизу.</string>
-    <string name="pocketpaint_about_url_license_description">Ліцензія вихідного коду Pocket Next Paint</string>
-    <string name="enjoy_pocket_paint">Pocket Next Paint готовий. Творіть!</string>
-    <string name="intro_landscape_text">Pocket Next Paint також підтримує малювання в альбомному режимі, щоб вам було зручніше.</string>
-    <string name="intro_welcome_text">Із Pocket Next Paint вашій творчості немає меж. Радимо пройти вступ. Якщо ви вже знайомі з Pocket Next Paint, можете його пропустити.</string>
-    <string name="pocketpaint_app_name">Pocket Next Paint</string>
-    <string name="pocketpaint_catrobat_message_dialog">Рідний формат зображень Pocket Next Paint. Зберігає команди й шари.</string>
-    <string name="pocketpaint_like_us">Вам до вподоби Pocket Next Paint?</string>
-    <string name="pocketpaint_rate_us">Бажаєте оцінити Pocket Next Paint?</string>
-    <string name="pocketpaint_rate_us_title">Оцініть Pocket Next Paint</string>
-    <string name="welcome_to_pocket_paint">Ласкаво просимо в Pocket Next Paint</string>
+    <string name="pocketpaint_about_content">Next Paint — бібліотека редагування зображень, частина проєкту Catrobat.\n\nCatrobat — візуальна мова програмування й набір засобів творчості на смартфонах.\n\nВихідний код Next Paint переважно доступний на умовах %s.\nДокладніше про ліцензію йдеться за посиланням унизу.</string>
+    <string name="pocketpaint_about_url_license_description">Ліцензія вихідного коду Next Paint</string>
+    <string name="enjoy_pocket_paint">Next Paint готовий. Творіть!</string>
+    <string name="intro_landscape_text">Next Paint також підтримує малювання в альбомному режимі, щоб вам було зручніше.</string>
+    <string name="intro_welcome_text">Із Next Paint вашій творчості немає меж. Радимо пройти вступ. Якщо ви вже знайомі з Next Paint, можете його пропустити.</string>
+    <string name="pocketpaint_app_name">Next Paint</string>
+    <string name="pocketpaint_catrobat_message_dialog">Рідний формат зображень Next Paint. Зберігає команди й шари.</string>
+    <string name="pocketpaint_like_us">Вам до вподоби Next Paint?</string>
+    <string name="pocketpaint_rate_us">Бажаєте оцінити Next Paint?</string>
+    <string name="pocketpaint_rate_us_title">Оцініть Next Paint</string>
+    <string name="welcome_to_pocket_paint">Ласкаво просимо в Next Paint</string>
 </resources>

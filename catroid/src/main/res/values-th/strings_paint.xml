@@ -24,15 +24,15 @@
 <!-- Names the bundled paint editor library -->
 <resources xmlns:tools="http://schemas.android.com/tools"
     tools:ignore="MissingTranslation,UnusedResources,ExtraTranslation">
-    <string name="pocketpaint_about_content">Pocket Next Paint เป็นห้องสมุดแก้ไขรูปภาพที่เป็นส่วนหนึ่งของโครงการ Catrobat \n \n Catrobat เป็นภาษาโปรแกรมภาพและชุดเครื่องมือความคิดสร้างสรรค์สำหรับสมาร์ทโฟน \n \n ซอร์สโค้ดของ Pocket Next Paint ได้รับอนุญาตภายใต้ %s \n สำหรับรายละเอียดที่ถูกต้องของใบอนุญาตโปรดดูที่ลิงก์ด้านล่าง</string>
-    <string name="pocketpaint_about_url_license_description">สัญญาอนุญาตของรหัสต้นฉบับโปรแกรม Pocket Next Paint</string>
-    <string name="enjoy_pocket_paint">คุณพร้อมแล้ว เพลิดเพลินไปกับ Pocket Next Paint</string>
-    <string name="intro_landscape_text">Pocket Next Paint ยังรองรับการวาดในโหมดแนวนอนเพื่อให้ประสบการณ์การวาดภาพที่ดีที่สุด</string>
-    <string name="intro_welcome_text">ด้วย Pocket Next Paint ไม่มีข้อ จำกัด ในการสร้างสรรค์ของคุณ หากคุณเพิ่งเริ่มใช้งานอินโทรหรือแค่ข้ามมันไปถ้าคุณคุ้นเคยกับ Pocket Next Paint</string>
-    <string name="pocketpaint_app_name">Pocket Next Paint</string>
-    <string name="pocketpaint_catrobat_message_dialog">รูปแบบรูปภาพดั้งเดิมของ Pocket Next Paint รูปแบบนี้จดจำคำสั่งและเลเยอร์</string>
-    <string name="pocketpaint_like_us">คุณชอบ Pocket Next Paint ไหม?</string>
-    <string name="pocketpaint_rate_us">คุณต้องการให้คะแนน Pocket Next Paint หรือไม่</string>
-    <string name="pocketpaint_rate_us_title">ให้คะแนน Pocket Next Paint</string>
-    <string name="welcome_to_pocket_paint">ยินดีต้อนรับสู่ Pocket Next Paint</string>
+    <string name="pocketpaint_about_content">Next Paint เป็นห้องสมุดแก้ไขรูปภาพที่เป็นส่วนหนึ่งของโครงการ Catrobat \n \n Catrobat เป็นภาษาโปรแกรมภาพและชุดเครื่องมือความคิดสร้างสรรค์สำหรับสมาร์ทโฟน \n \n ซอร์สโค้ดของ Next Paint ได้รับอนุญาตภายใต้ %s \n สำหรับรายละเอียดที่ถูกต้องของใบอนุญาตโปรดดูที่ลิงก์ด้านล่าง</string>
+    <string name="pocketpaint_about_url_license_description">สัญญาอนุญาตของรหัสต้นฉบับโปรแกรม Next Paint</string>
+    <string name="enjoy_pocket_paint">คุณพร้อมแล้ว เพลิดเพลินไปกับ Next Paint</string>
+    <string name="intro_landscape_text">Next Paint ยังรองรับการวาดในโหมดแนวนอนเพื่อให้ประสบการณ์การวาดภาพที่ดีที่สุด</string>
+    <string name="intro_welcome_text">ด้วย Next Paint ไม่มีข้อ จำกัด ในการสร้างสรรค์ของคุณ หากคุณเพิ่งเริ่มใช้งานอินโทรหรือแค่ข้ามมันไปถ้าคุณคุ้นเคยกับ Next Paint</string>
+    <string name="pocketpaint_app_name">Next Paint</string>
+    <string name="pocketpaint_catrobat_message_dialog">รูปแบบรูปภาพดั้งเดิมของ Next Paint รูปแบบนี้จดจำคำสั่งและเลเยอร์</string>
+    <string name="pocketpaint_like_us">คุณชอบ Next Paint ไหม?</string>
+    <string name="pocketpaint_rate_us">คุณต้องการให้คะแนน Next Paint หรือไม่</string>
+    <string name="pocketpaint_rate_us_title">ให้คะแนน Next Paint</string>
+    <string name="welcome_to_pocket_paint">ยินดีต้อนรับสู่ Next Paint</string>
 </resources>

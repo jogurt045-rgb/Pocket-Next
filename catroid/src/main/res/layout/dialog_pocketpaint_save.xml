@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+    <TextView
+        android:id="@+id/pocketpaint_save_info_title"
+        style="@style/PocketPaintToolSubtitle"
+        android:text="@string/dialog_save_image_name" />
+    <EditText
+        android:id="@+id/pocketpaint_image_name_save_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/paint_value"
+        android:importantForAutofill="no"
+        android:inputType="text"
+        android:minHeight="52dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:textColor="@color/md_on_secondary_container"
+        android:textSize="16sp"
+        tools:ignore="LabelFor" />
+    <TextView
+        android:id="@+id/pocketpaint_image_format_title"
+        style="@style/PocketPaintToolSubtitle"
+        android:text="@string/dialog_save_image_format" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+        <Spinner
+            android:id="@+id/pocketpaint_save_dialog_spinner"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_weight="1"
+            android:background="@drawable/paint_spinner"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:popupBackground="@drawable/paint_value"
+            android:spinnerMode="dropdown" />
+        <ImageButton
+            android:id="@+id/pocketpaint_btn_save_info"
+            style="@style/PaintTopButton"
+            android:contentDescription="@string/button_info"
+            android:src="@drawable/ic_pocketpaint_save_info" />
+    </LinearLayout>
+    <RelativeLayout
+        android:id="@+id/pocketpaint_save_format_specific_options"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clipChildren="false"
+        android:clipToPadding="false" />
+</LinearLayout>

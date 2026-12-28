@@ -24,15 +24,15 @@
 <!-- Names the bundled paint editor library -->
 <resources xmlns:tools="http://schemas.android.com/tools"
     tools:ignore="MissingTranslation,UnusedResources,ExtraTranslation">
-    <string name="pocketpaint_about_content">Pocket Next Paint je biblioteka za uređivanje slika koja je deo Catrobat projekta.\n\nCatrobat je vizuelni programski jezik i skup alata za kreativnost za pametne telefone.\n\nIzvorni kod Pocket Next Paint-a je uglavnom licenciran pod %s.\nZa precizne detalje licence pogledajte vezu ispod.</string>
-    <string name="pocketpaint_about_url_license_description">Pocket Next Paint licenca izvornog koda</string>
-    <string name="enjoy_pocket_paint">Spremni ste. Uživajte u Pocket Next Paint.</string>
-    <string name="intro_landscape_text">Pocket Next Paint takođe podržava crtanje u pejzažnom režimu kako bi vam pružio najbolje slikarsko iskustvo.</string>
-    <string name="intro_welcome_text">Sa Pocket Next Paint nema ograničenja za vašu kreativnost. Ako ste novi, pokrenite uvod ili ga jednostavno preskočite ako ste već upoznati sa Pocket Next Paint.</string>
-    <string name="pocketpaint_app_name">Pocket Next Paint</string>
-    <string name="pocketpaint_catrobat_message_dialog">Izvorni format slike Pocket Next Paint-a. Ovaj format pamti komande i slojeve.</string>
-    <string name="pocketpaint_like_us">Da li vam se sviđa Pocket Next Paint?</string>
-    <string name="pocketpaint_rate_us">Da li želite da ocenite Pocket Next Paint?</string>
-    <string name="pocketpaint_rate_us_title">Oceni Pocket Next Paint</string>
-    <string name="welcome_to_pocket_paint">Dobrodošli u Pocket Next Paint</string>
+    <string name="pocketpaint_about_content">Next Paint je biblioteka za uređivanje slika koja je deo Catrobat projekta.\n\nCatrobat je vizuelni programski jezik i skup alata za kreativnost za pametne telefone.\n\nIzvorni kod Next Paint-a je uglavnom licenciran pod %s.\nZa precizne detalje licence pogledajte vezu ispod.</string>
+    <string name="pocketpaint_about_url_license_description">Next Paint licenca izvornog koda</string>
+    <string name="enjoy_pocket_paint">Spremni ste. Uživajte u Next Paint.</string>
+    <string name="intro_landscape_text">Next Paint takođe podržava crtanje u pejzažnom režimu kako bi vam pružio najbolje slikarsko iskustvo.</string>
+    <string name="intro_welcome_text">Sa Next Paint nema ograničenja za vašu kreativnost. Ako ste novi, pokrenite uvod ili ga jednostavno preskočite ako ste već upoznati sa Next Paint.</string>
+    <string name="pocketpaint_app_name">Next Paint</string>
+    <string name="pocketpaint_catrobat_message_dialog">Izvorni format slike Next Paint-a. Ovaj format pamti komande i slojeve.</string>
+    <string name="pocketpaint_like_us">Da li vam se sviđa Next Paint?</string>
+    <string name="pocketpaint_rate_us">Da li želite da ocenite Next Paint?</string>
+    <string name="pocketpaint_rate_us_title">Oceni Next Paint</string>
+    <string name="welcome_to_pocket_paint">Dobrodošli u Next Paint</string>
 </resources>

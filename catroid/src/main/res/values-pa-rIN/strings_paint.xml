@@ -24,15 +24,15 @@
 <!-- Names the bundled paint editor library -->
 <resources xmlns:tools="http://schemas.android.com/tools"
     tools:ignore="MissingTranslation,UnusedResources,ExtraTranslation">
-    <string name="pocketpaint_about_content">Pocket Next Paint ਇੱਕ ਤਸਵੀਰ ਸੰਪਾਦਨ ਲਾਇਬ੍ਰੇਰੀ ਹੈ ਜੋ ਕੈਟ੍ਰੋਬੈਟ ਪ੍ਰੋਜੈਕਟ ਦਾ ਹਿੱਸਾ ਹੈ. \n\n ਗਿੱਟ੍ਰੋਬੈਟ ਇੱਕ ਵਿਜ਼ੂਅਲ ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ ਹੈ ਅਤੇ ਸਮਾਰਟਫੋਨਜ਼ ਲਈ ਸਿਰਜਣਾਤਮਕ ਟੂਲ ਦਾ ਸੈਟ ਹੈ. \n\n Pocket Next Paint ਦਾ ਸਰੋਤ ਕੋਡ ਮੁੱਖ ਤੌਰ ਤੇ%s ਦੇ ਅਧੀਨ ਲਾਇਸੈਂਸਸ਼ੁਦਾ ਹੈ. \n ਲਾਇਸੈਂਸ ਦੇ ਸਹੀ ਵੇਰਵਿਆਂ ਲਈ ਹੇਠਾਂ ਦਿੱਤਾ ਲਿੰਕ ਵੇਖੋ.</string>
-    <string name="pocketpaint_about_url_license_description">Pocket Next Paint ਸਰੋਤ ਕੋਡ ਲਾਇਸੈਂਸ</string>
-    <string name="enjoy_pocket_paint">ਤੁਸੀਂ ਸਾਰੇ ਤਿਆਰ ਹੋ ਗਏ ਹੋ. Pocket Next Paint ਦਾ ਅਨੰਦ ਲਓ.</string>
-    <string name="intro_landscape_text">Pocket Next Paint ਤੁਹਾਨੂੰ ਵਧੀਆ ਪੇਂਟਿੰਗ ਦਾ ਤਜ਼ੁਰਬਾ ਦੇਣ ਲਈ ਲੈਂਡਸਕੇਪ ਮੋਡ ਵਿਚ ਡਰਾਇੰਗ ਦਾ ਵੀ ਸਮਰਥਨ ਕਰਦਾ ਹੈ.</string>
-    <string name="intro_welcome_text">Pocket Next Paint ਨਾਲ ਤੁਹਾਡੀ ਰਚਨਾਤਮਕਤਾ ਦੀ ਕੋਈ ਸੀਮਾ ਨਹੀਂ ਹੈ. ਜੇ ਤੁਸੀਂ ਨਵੇਂ ਹੋ, ਤਾਂ ਜਾਣ-ਪਛਾਣ ਸ਼ੁਰੂ ਕਰੋ, ਜਾਂ ਇਸ ਨੂੰ ਛੱਡ ਦਿਓ ਜੇ ਤੁਸੀਂ ਪਹਿਲਾਂ ਤੋਂ Pocket Next Paint ਨਾਲ ਜਾਣੂ ਹੋ.</string>
-    <string name="pocketpaint_app_name">Pocket Next Paint</string>
-    <string name="pocketpaint_catrobat_message_dialog">Pocket Next Paint ਦਾ ਜੱਦੀ ਚਿੱਤਰ ਫਾਰਮੈਟ. ਇਹ ਫਾਰਮੈਟ ਕਮਾਂਡਾਂ ਅਤੇ ਲੇਅਰਾਂ ਨੂੰ ਯਾਦ ਰੱਖਦਾ ਹੈ.</string>
-    <string name="pocketpaint_like_us">ਕੀ ਤੁਹਾਨੂੰ Pocket Next Paint ਪਸੰਦ ਹੈ?</string>
-    <string name="pocketpaint_rate_us">ਕੀ ਤੁਸੀਂ Pocket Next Paint ਨੂੰ ਦਰਜਾ ਦੇਣਾ ਚਾਹੁੰਦੇ ਹੋ?</string>
-    <string name="pocketpaint_rate_us_title">ਰੇਟ Pocket Next Paint</string>
-    <string name="welcome_to_pocket_paint">Pocket Next Paint ਵਿਚ ਤੁਹਾਡਾ ਸਵਾਗਤ ਹੈ</string>
+    <string name="pocketpaint_about_content">Next Paint ਇੱਕ ਤਸਵੀਰ ਸੰਪਾਦਨ ਲਾਇਬ੍ਰੇਰੀ ਹੈ ਜੋ ਕੈਟ੍ਰੋਬੈਟ ਪ੍ਰੋਜੈਕਟ ਦਾ ਹਿੱਸਾ ਹੈ. \n\n ਗਿੱਟ੍ਰੋਬੈਟ ਇੱਕ ਵਿਜ਼ੂਅਲ ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾ ਹੈ ਅਤੇ ਸਮਾਰਟਫੋਨਜ਼ ਲਈ ਸਿਰਜਣਾਤਮਕ ਟੂਲ ਦਾ ਸੈਟ ਹੈ. \n\n Next Paint ਦਾ ਸਰੋਤ ਕੋਡ ਮੁੱਖ ਤੌਰ ਤੇ%s ਦੇ ਅਧੀਨ ਲਾਇਸੈਂਸਸ਼ੁਦਾ ਹੈ. \n ਲਾਇਸੈਂਸ ਦੇ ਸਹੀ ਵੇਰਵਿਆਂ ਲਈ ਹੇਠਾਂ ਦਿੱਤਾ ਲਿੰਕ ਵੇਖੋ.</string>
+    <string name="pocketpaint_about_url_license_description">Next Paint ਸਰੋਤ ਕੋਡ ਲਾਇਸੈਂਸ</string>
+    <string name="enjoy_pocket_paint">ਤੁਸੀਂ ਸਾਰੇ ਤਿਆਰ ਹੋ ਗਏ ਹੋ. Next Paint ਦਾ ਅਨੰਦ ਲਓ.</string>
+    <string name="intro_landscape_text">Next Paint ਤੁਹਾਨੂੰ ਵਧੀਆ ਪੇਂਟਿੰਗ ਦਾ ਤਜ਼ੁਰਬਾ ਦੇਣ ਲਈ ਲੈਂਡਸਕੇਪ ਮੋਡ ਵਿਚ ਡਰਾਇੰਗ ਦਾ ਵੀ ਸਮਰਥਨ ਕਰਦਾ ਹੈ.</string>
+    <string name="intro_welcome_text">Next Paint ਨਾਲ ਤੁਹਾਡੀ ਰਚਨਾਤਮਕਤਾ ਦੀ ਕੋਈ ਸੀਮਾ ਨਹੀਂ ਹੈ. ਜੇ ਤੁਸੀਂ ਨਵੇਂ ਹੋ, ਤਾਂ ਜਾਣ-ਪਛਾਣ ਸ਼ੁਰੂ ਕਰੋ, ਜਾਂ ਇਸ ਨੂੰ ਛੱਡ ਦਿਓ ਜੇ ਤੁਸੀਂ ਪਹਿਲਾਂ ਤੋਂ Next Paint ਨਾਲ ਜਾਣੂ ਹੋ.</string>
+    <string name="pocketpaint_app_name">Next Paint</string>
+    <string name="pocketpaint_catrobat_message_dialog">Next Paint ਦਾ ਜੱਦੀ ਚਿੱਤਰ ਫਾਰਮੈਟ. ਇਹ ਫਾਰਮੈਟ ਕਮਾਂਡਾਂ ਅਤੇ ਲੇਅਰਾਂ ਨੂੰ ਯਾਦ ਰੱਖਦਾ ਹੈ.</string>
+    <string name="pocketpaint_like_us">ਕੀ ਤੁਹਾਨੂੰ Next Paint ਪਸੰਦ ਹੈ?</string>
+    <string name="pocketpaint_rate_us">ਕੀ ਤੁਸੀਂ Next Paint ਨੂੰ ਦਰਜਾ ਦੇਣਾ ਚਾਹੁੰਦੇ ਹੋ?</string>
+    <string name="pocketpaint_rate_us_title">ਰੇਟ Next Paint</string>
+    <string name="welcome_to_pocket_paint">Next Paint ਵਿਚ ਤੁਹਾਡਾ ਸਵਾਗਤ ਹੈ</string>
 </resources>

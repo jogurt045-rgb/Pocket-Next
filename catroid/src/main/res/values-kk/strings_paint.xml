@@ -24,15 +24,15 @@
 <!-- Names the bundled paint editor library -->
 <resources xmlns:tools="http://schemas.android.com/tools"
     tools:ignore="MissingTranslation,UnusedResources,ExtraTranslation">
-    <string name="pocketpaint_about_content">Pocket Next Paint — Catrobat жобасының бөлігі болып табылатын суретті өңдеу кітапханасы.\n\nCatrobat — смартфондарға арналған визуалды бағдарламалау тілі және шығармашылық құралдарының жинағы.\n\nPocket Next Paint қолданбасының бастапқы коды негізінен %s лицензияға сәйкес лицензияланған.\nЛицензияның нақты мәліметтерін төмендегі сілтемені қараңыз.</string>
-    <string name="pocketpaint_about_url_license_description">Pocket Next Paint бастапқы код лицензиясы</string>
-    <string name="enjoy_pocket_paint">Барлығы дайын. Pocket Next Paint қолданбасын пайдаланыңыз.</string>
-    <string name="intro_landscape_text">Pocket Next Paint сонымен қатар ең жақсы кескіндеме тәжірибесін беру үшін ландшафт режимінде сурет салуды қолдайды.</string>
-    <string name="intro_welcome_text">Pocket Next Paint қолданбасымен шығармашылықта шек жоқ. Егер сіз жаңа болсаңыз, кіріспені бастаңыз немесе Pocket Next Paint қолданбасымен бұрыннан таныс болсаңыз, оны өткізіп жіберіңіз.</string>
-    <string name="pocketpaint_app_name">Pocket Next Paint</string>
-    <string name="pocketpaint_catrobat_message_dialog">Pocket Next Paint қолданбасының түпнұсқа кескін пішімі. Бұл пішім пәрмендер мен қабаттарды есте сақтайды.</string>
-    <string name="pocketpaint_like_us">Сізге Pocket Next Paint ұнайды ма?</string>
-    <string name="pocketpaint_rate_us">Pocket Next Paint қолданбасын бағалағыңыз келе ме?</string>
-    <string name="pocketpaint_rate_us_title">Pocket Next Paint бағалаңыз</string>
-    <string name="welcome_to_pocket_paint">Pocket Next Paint қолданбасына қош келдіңіз</string>
+    <string name="pocketpaint_about_content">Next Paint — Catrobat жобасының бөлігі болып табылатын суретті өңдеу кітапханасы.\n\nCatrobat — смартфондарға арналған визуалды бағдарламалау тілі және шығармашылық құралдарының жинағы.\n\nNext Paint қолданбасының бастапқы коды негізінен %s лицензияға сәйкес лицензияланған.\nЛицензияның нақты мәліметтерін төмендегі сілтемені қараңыз.</string>
+    <string name="pocketpaint_about_url_license_description">Next Paint бастапқы код лицензиясы</string>
+    <string name="enjoy_pocket_paint">Барлығы дайын. Next Paint қолданбасын пайдаланыңыз.</string>
+    <string name="intro_landscape_text">Next Paint сонымен қатар ең жақсы кескіндеме тәжірибесін беру үшін ландшафт режимінде сурет салуды қолдайды.</string>
+    <string name="intro_welcome_text">Next Paint қолданбасымен шығармашылықта шек жоқ. Егер сіз жаңа болсаңыз, кіріспені бастаңыз немесе Next Paint қолданбасымен бұрыннан таныс болсаңыз, оны өткізіп жіберіңіз.</string>
+    <string name="pocketpaint_app_name">Next Paint</string>
+    <string name="pocketpaint_catrobat_message_dialog">Next Paint қолданбасының түпнұсқа кескін пішімі. Бұл пішім пәрмендер мен қабаттарды есте сақтайды.</string>
+    <string name="pocketpaint_like_us">Сізге Next Paint ұнайды ма?</string>
+    <string name="pocketpaint_rate_us">Next Paint қолданбасын бағалағыңыз келе ме?</string>
+    <string name="pocketpaint_rate_us_title">Next Paint бағалаңыз</string>
+    <string name="welcome_to_pocket_paint">Next Paint қолданбасына қош келдіңіз</string>
 </resources>

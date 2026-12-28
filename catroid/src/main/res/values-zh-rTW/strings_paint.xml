@@ -24,15 +24,15 @@
 <!-- Names the bundled paint editor library -->
 <resources xmlns:tools="http://schemas.android.com/tools"
     tools:ignore="MissingTranslation,UnusedResources,ExtraTranslation">
-    <string name="pocketpaint_about_content">Pocket Next Paint是圖片編輯庫，是Catrobat項目的一部分。\n\nCatrobat是一種可視化編程語言，是一套用於智能手機的創意工具。\n\nPocket Next Paint的源代碼主要在 %s下獲得許可。\n有關許可證的詳細信息，請參見下面的鏈接。</string>
-    <string name="pocketpaint_about_url_license_description">Pocket Next Paint源代碼許可</string>
-    <string name="enjoy_pocket_paint">你們都準備好了。享受Pocket Next Paint。</string>
-    <string name="intro_landscape_text">Pocket Next Paint還支持以橫向模式進行繪製，以為您提供最佳的繪畫體驗。</string>
-    <string name="intro_welcome_text">有了Pocket Next Paint，您的創造力將不受限制。如果您是新手，請開始介紹，如果您已經熟悉Pocket Next Paint，則跳過它。</string>
-    <string name="pocketpaint_app_name">Pocket Next Paint</string>
-    <string name="pocketpaint_catrobat_message_dialog">Pocket Next Paint 的原生圖像格式。這種格式記住命令和層。</string>
-    <string name="pocketpaint_like_us">你喜歡Pocket Next Paint嗎？</string>
-    <string name="pocketpaint_rate_us">您想對Pocket Next Paint評分嗎？</string>
-    <string name="pocketpaint_rate_us_title">評價Pocket Next Paint</string>
-    <string name="welcome_to_pocket_paint">歡迎來到Pocket Next Paint</string>
+    <string name="pocketpaint_about_content">Next Paint是圖片編輯庫，是Catrobat項目的一部分。\n\nCatrobat是一種可視化編程語言，是一套用於智能手機的創意工具。\n\nNext Paint的源代碼主要在 %s下獲得許可。\n有關許可證的詳細信息，請參見下面的鏈接。</string>
+    <string name="pocketpaint_about_url_license_description">Next Paint源代碼許可</string>
+    <string name="enjoy_pocket_paint">你們都準備好了。享受Next Paint。</string>
+    <string name="intro_landscape_text">Next Paint還支持以橫向模式進行繪製，以為您提供最佳的繪畫體驗。</string>
+    <string name="intro_welcome_text">有了Next Paint，您的創造力將不受限制。如果您是新手，請開始介紹，如果您已經熟悉Next Paint，則跳過它。</string>
+    <string name="pocketpaint_app_name">Next Paint</string>
+    <string name="pocketpaint_catrobat_message_dialog">Next Paint 的原生圖像格式。這種格式記住命令和層。</string>
+    <string name="pocketpaint_like_us">你喜歡Next Paint嗎？</string>
+    <string name="pocketpaint_rate_us">您想對Next Paint評分嗎？</string>
+    <string name="pocketpaint_rate_us_title">評價Next Paint</string>
+    <string name="welcome_to_pocket_paint">歡迎來到Next Paint</string>
 </resources>

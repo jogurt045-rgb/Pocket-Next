@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Next Paint: colors, sizes and styles that replace the ones of the paint editor library -->
+    <color name="pocketpaint_colorPrimary" tools:ignore="UnusedResources">@color/md_primary</color>
+    <color name="pocketpaint_colorPrimaryDark" tools:ignore="UnusedResources">@color/md_primary</color>
+    <color name="pocketpaint_colorAccent" tools:ignore="UnusedResources">@color/md_primary</color>
+    <color name="pocketpaint_main_bottom_bar_selected" tools:ignore="UnusedResources">@color/md_primary_container</color>
+    <color name="pocketpaint_main_drawing_surface_background" tools:ignore="UnusedResources">@color/md_surface_dim</color>
+    <color name="pocketpaint_main_rectangle_tool_accent_color" tools:ignore="UnusedResources">#CC6552E8</color>
+    <color name="pocketpaint_main_rectangle_tool_highlight_color" tools:ignore="UnusedResources">#CCFF8A5C</color>
+    <color name="pocketpaint_color_merge_layer" tools:ignore="UnusedResources">@color/md_tertiary</color>
+    <color name="pocketpaint_lighter_gray" tools:ignore="UnusedResources">@color/md_surface_container_highest</color>
+    <color name="pocketpaint_text_color_link" tools:ignore="UnusedResources">@color/md_primary</color>
+    <color name="pocketpaint_chip_selected_background_color" tools:ignore="UnusedResources">@color/md_secondary_container</color>
+    <!-- Dots of the introduction and labels of the bottom bar in landscape -->
+    <color name="pocketpaint_welcome_dot_active" tools:ignore="UnusedResources">@color/md_primary</color>
+    <color name="pocketpaint_welcome_dot_inactive" tools:ignore="UnusedResources">@color/md_outline_variant</color>
+    <color name="paint_intro_scrim">@color/md_surface</color>
+    <color name="pocketpaint_color_picker_surface_background" tools:ignore="UnusedResources">@color/md_surface_dim</color>
+    <color name="pocketpaint_color_picker_hex_black" tools:ignore="UnusedResources">@color/md_on_surface</color>
+    <color name="pocketpaint_color_picker_hex_correct_black" tools:ignore="UnusedResources">@color/md_on_surface</color>
+    <color name="pocketpaint_color_picker_hex_wrong_value_red" tools:ignore="UnusedResources">@color/md_error</color>
+    <color name="pocketpaint_color_picker_rgb_red" tools:ignore="UnusedResources">#DA3D0E</color>
+    <color name="pocketpaint_color_picker_rgb_green" tools:ignore="UnusedResources">#138913</color>
+    <color name="pocketpaint_color_picker_rgb_blue" tools:ignore="UnusedResources">#0C78CB</color>
+    <color name="pocketpaint_color_picker_separation_color" tools:ignore="UnusedResources">@color/md_outline_variant</color>
+
+    <dimen name="pocketpaint_main_bottom_bar_height" tools:ignore="UnusedResources">72dp</dimen>
+    <dimen name="pocketpaint_main_top_bar_height" tools:ignore="UnusedResources">64dp</dimen>
+    <dimen name="pocketpaint_welcome_margin_side" tools:ignore="UnusedResources">28dp</dimen>
+    <dimen name="pocketpaint_welcome_margin_top" tools:ignore="UnusedResources">56dp</dimen>
+    <dimen name="pocketpaint_welcome_margin_top_text" tools:ignore="UnusedResources">12dp</dimen>
+    <dimen name="pocketpaint_welcome_navigation_height" tools:ignore="UnusedResources">72dp</dimen>
+    <dimen name="pocketpaint_zoom_window_diameter" tools:ignore="UnusedResources">104dp</dimen>
+    <dimen name="paint_margin">12dp</dimen>
+
+    <style name="PocketPaintTheme" parent="Catroid">
+        <item name="android:windowBackground">@color/md_surface_dim</item>
+        <item name="android:windowContentTransitions">true</item>
+        <item name="dialogTheme">@style/PocketPaintAlertDialog</item>
+        <item name="alertDialogTheme">@style/PocketPaintAlertDialog</item>
+        <item name="colorControlActivated">?attr/colorPrimary</item>
+        <item name="seekBarStyle">@style/PaintSeekBar</item>
+        <item name="android:seekBarStyle">@style/PaintSeekBar</item>
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+    </style>
+
+    <style name="PocketPaintSplashTheme" parent="PocketPaintTheme" tools:ignore="UnusedResources">
+        <item name="android:windowBackground">@drawable/pocketpaint_splash</item>
+    </style>
+
+    <style name="PocketPaintWelcomeActivityTheme" parent="PocketPaintTheme" tools:ignore="UnusedResources">
+        <item name="android:windowBackground">@color/md_surface</item>
+    </style>
+
+    <style name="PocketPaintHighlightColorTheme" parent="" tools:ignore="UnusedResources" />
+
+    <style name="PocketPaintAlertDialog" parent="ThemeOverlay.Material3.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/paint_dialog</item>
+        <item name="android:windowTitleStyle">@style/PaintDialogTitle</item>
+        <item name="android:textColorLink">@color/md_primary</item>
+    </style>
+
+    <style name="PaintDialogTitle" parent="TextAppearance.Material3.HeadlineSmall.Emphasized">
+        <item name="android:maxLines">2</item>
+        <item name="android:textColor">@color/md_on_surface</item>
+    </style>
+
+    <!-- Slider with a thick track and a bar as handle -->
+    <style name="PaintSeekBar" parent="Widget.AppCompat.SeekBar">
+        <item name="android:progressDrawable">@drawable/paint_slider_track</item>
+        <item name="android:thumb">@drawable/paint_slider_thumb</item>
+        <item name="android:splitTrack">false</item>
+        <item name="android:background">@null</item>
+    </style>
+
+    <style name="PocketPaintProgressDialog" parent="PocketPaintAlertDialog" tools:ignore="UnusedResources">
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowMinWidthMajor">0%</item>
+        <item name="android:windowMinWidthMinor">0%</item>
+    </style>
+
+    <style name="CustomSwitchTheme" parent="" tools:ignore="UnusedResources" />
+
+    <style name="CustomTextViewStyle" parent="Widget.AppCompat.TextView" tools:ignore="UnusedResources">
+        <item name="android:textColor">@color/md_on_surface</item>
+    </style>
+
+    <style name="PocketpaintSpinnerTheme" parent="Widget.AppCompat.Spinner.Underlined" tools:ignore="UnusedResources" />
+
+    <!-- Tools: one tile for each tool, colored by what the tool is for -->
+    <style name="PocketPaintToolSelectionButton">
+        <item name="android:background">@drawable/paint_tile_edit</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">68dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">3dp</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:gravity">center</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="PocketPaintToolSelectionButton.Draw">
+        <item name="android:background">@drawable/paint_tile_draw</item>
+    </style>
+
+    <style name="PocketPaintToolSelectionButton.Insert">
+        <item name="android:background">@drawable/paint_tile_insert</item>
+    </style>
+
+    <style name="PocketPaintToolSelectionButtonImageView">
+        <item name="android:layout_width">28dp</item>
+        <item name="android:layout_height">28dp</item>
+        <item name="android:tint">@color/md_on_surface</item>
+    </style>
+
+    <style name="PocketPaintToolSelectionButtonTextView">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">18dp</item>
+        <item name="android:layout_marginTop">4dp</item>
+        <item name="android:paddingStart">2dp</item>
+        <item name="android:paddingEnd">2dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:autoSizeTextType">uniform</item>
+        <item name="android:autoSizeMinTextSize">8sp</item>
+        <item name="android:autoSizeMaxTextSize">12sp</item>
+        <item name="android:autoSizeStepGranularity">0.5sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">@color/md_on_surface</item>
+        <item name="android:textAppearance">@style/TextAppearance.Material3.LabelMedium.Emphasized</item>
+    </style>
+
+    <!-- Tool options -->
+    <style name="PocketPaintToolSubtitle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">8dp</item>
+        <item name="android:layout_marginEnd">8dp</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:layout_marginBottom">4dp</item>
+        <item name="android:textColor">@color/md_primary</item>
+        <item name="android:textAppearance">@style/TextAppearance.Material3.TitleSmall.Emphasized</item>
+    </style>
+
+    <style name="PocketPaintToolSection">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginStart">4dp</item>
+        <item name="android:layout_marginEnd">4dp</item>
+        <item name="android:layout_marginBottom">4dp</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+
+    <style name="PaintValue">
+        <item name="android:background">@drawable/paint_value</item>
+        <item name="android:gravity">center</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:minWidth">64dp</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/md_on_secondary_container</item>
+    </style>
+
+    <style name="PocketPaintSelectableButton">
+        <item name="android:background">@drawable/pocketpaint_selectable_button_bg</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:tint">@color/md_on_surface</item>
+    </style>
+
+    <style name="PaintAction">
+        <item name="android:background">@drawable/paint_tile_draw</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:tint">@color/md_on_primary_container</item>
+    </style>
+
+    <style name="ChipTheme" parent="Widget.Material3.Chip.Filter" tools:ignore="UnusedResources">
+        <item name="chipBackgroundColor">@color/background_color_chip_state_list</item>
+        <item name="android:textColor">@color/textcolor_togglebutton</item>
+        <item name="chipIconVisible">true</item>
+        <item name="chipIconTint">@color/textcolor_togglebutton</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="chipMinHeight">40dp</item>
+        <item name="chipIconSize">22dp</item>
+        <item name="chipCornerRadius">20dp</item>
+        <item name="chipStartPadding">14dp</item>
+        <item name="chipEndPadding">14dp</item>
+        <item name="textStartPadding">0dp</item>
+        <item name="textEndPadding">0dp</item>
+    </style>
+
+    <style name="PaintClipboardChip" parent="Widget.Material3.Chip.Assist">
+        <item name="chipBackgroundColor">@color/md_secondary_container</item>
+        <item name="chipStrokeWidth">0dp</item>
+        <item name="chipMinHeight">48dp</item>
+        <item name="chipCornerRadius">20dp</item>
+        <item name="chipIconSize">22dp</item>
+        <item name="chipIconTint">@color/paint_top_icon</item>
+        <item name="chipStartPadding">12dp</item>
+        <item name="chipEndPadding">12dp</item>
+        <item name="android:textColor">@color/paint_top_icon</item>
+    </style>
+
+    <style name="CircularToggleButtonStyle" parent="Widget.Material3Expressive.Button.TonalButton" tools:ignore="UnusedResources">
+        <item name="android:insetLeft">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetRight">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:paddingStart">0dp</item>
+        <item name="android:paddingEnd">0dp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">@color/textcolor_togglebutton</item>
+        <item name="backgroundTint">@color/background_togglebutton</item>
+        <item name="cornerRadius">22dp</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="PaintTopButton">
+        <item name="android:layout_width">44dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:layout_marginStart">6dp</item>
+        <item name="android:background">@drawable/paint_round_button</item>
+        <item name="android:scaleType">center</item>
+        <item name="android:tint">@color/paint_top_icon</item>
+    </style>
+
+    <style name="PaintLayerButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginStart">3dp</item>
+        <item name="android:layout_marginEnd">3dp</item>
+        <item name="android:background">@drawable/paint_round_button</item>
+        <item name="android:scaleType">center</item>
+        <item name="android:tint">@color/paint_top_icon</item>
+    </style>
+
+    <style name="BottomNavigationViewLabel" parent="TextAppearance.Material3.LabelMedium.Emphasized" tools:ignore="UnusedResources" />
+
+    <!-- Introduction -->
+    <style name="PocketPaintWelcomeHeader" parent="TextAppearance.Material3.HeadlineLarge.Emphasized">
+        <item name="android:textColor">@color/md_on_surface</item>
+    </style>
+
+    <style name="PocketPaintWelcomeText" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textColor">@color/md_on_surface_variant</item>
+    </style>
+</resources>

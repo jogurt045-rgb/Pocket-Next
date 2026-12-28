@@ -62,6 +62,7 @@ import org.catrobat.catroid.ui.ProjectRenameHelper
 import org.catrobat.catroid.ui.runtimepermissions.RequiresPermissionTask
 import org.catrobat.catroid.utils.ToastUtil
 import org.catrobat.catroid.utils.notifications.StatusBarNotificationManager
+import org.catrobat.catroid.utils.setVisibleOrGone
 import org.koin.android.ext.android.inject
 import java.io.File
 import java.io.IOException
@@ -95,6 +96,7 @@ class ProjectOptionsFragment : Fragment() {
         setupDescriptionInputLayout()
         setupNotesAndCreditsInputLayout()
         addTags()
+        setupProjectOrientation()
         setupProjectAspectRatio()
         setupProjectSaveExternal()
         setupProjectBuildApk()
@@ -142,6 +144,20 @@ class ProjectOptionsFragment : Fragment() {
             chip.text = tag
             chip.isClickable = false
             binding.chipGroupTags.addView(chip)
+        }
+    }
+
+    private fun setupProjectOrientation() {
+        val header = project?.xmlHeader ?: return
+        binding.projectOptionsOrientation.apply {
+            // A TV cannot be turned.
+            setVisibleOrGone(!header.isCastProject)
+            check(if (header.islandscapeMode()) R.id.project_options_landscape else R.id.project_options_portrait)
+            addOnButtonCheckedListener { _, id, isChecked ->
+                if (isChecked) {
+                    project?.changeOrientation(id == R.id.project_options_landscape)
+                }
+            }
         }
     }
 

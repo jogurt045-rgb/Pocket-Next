@@ -139,6 +139,39 @@
            android:layout_height="wrap_content"
            android:orientation="vertical">
 
+           <com.google.android.material.button.MaterialButtonToggleGroup
+               android:id="@+id/project_options_orientation"
+               android:layout_width="match_parent"
+               android:layout_height="wrap_content"
+               android:layout_marginStart="@dimen/material_design_spacing_x_large"
+               android:layout_marginTop="@dimen/material_design_spacing_x_large"
+               android:layout_marginEnd="@dimen/material_design_spacing_x_large"
+               app:selectionRequired="true"
+               app:singleSelection="true">
+
+               <com.google.android.material.button.MaterialButton
+                   android:id="@+id/project_options_portrait"
+                   style="@style/Widget.Material3Expressive.Button.TonalButton"
+                   android:layout_width="0dp"
+                   android:layout_height="56dp"
+                   android:layout_weight="1"
+                   android:ellipsize="end"
+                   android:maxLines="1"
+                   android:text="@string/new_project_dialog_portrait"
+                   app:icon="@drawable/ic_smartphone_dialog_orientation_portrait" />
+
+               <com.google.android.material.button.MaterialButton
+                   android:id="@+id/project_options_landscape"
+                   style="@style/Widget.Material3Expressive.Button.TonalButton"
+                   android:layout_width="0dp"
+                   android:layout_height="56dp"
+                   android:layout_weight="1"
+                   android:ellipsize="end"
+                   android:maxLines="1"
+                   android:text="@string/new_project_dialog_landscape"
+                   app:icon="@drawable/ic_smartphone_dialog_orientation_landscape" />
+           </com.google.android.material.button.MaterialButtonToggleGroup>
+
            <com.google.android.material.materialswitch.MaterialSwitch
                android:id="@+id/project_options_aspect_ratio"
                android:layout_width="match_parent"

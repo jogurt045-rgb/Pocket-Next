@@ -394,6 +394,15 @@ public class Project implements Serializable {
 		xmlHeader.setNotesAndCredits(notesAndCredits);
 	}
 
+	/** Turns the screen of the project. Everything keeps its position, seen from the center. */
+	public void changeOrientation(boolean landscapeMode) {
+		int longSide = Math.max(xmlHeader.virtualScreenWidth, xmlHeader.virtualScreenHeight);
+		int shortSide = Math.min(xmlHeader.virtualScreenWidth, xmlHeader.virtualScreenHeight);
+		xmlHeader.virtualScreenWidth = landscapeMode ? longSide : shortSide;
+		xmlHeader.virtualScreenHeight = landscapeMode ? shortSide : longSide;
+		xmlHeader.setlandscapeMode(landscapeMode);
+	}
+
 	public ScreenModes getScreenMode() {
 		return xmlHeader.getScreenMode();
 	}

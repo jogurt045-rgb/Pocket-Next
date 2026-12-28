@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Otoč sa joystickom</string>
+    <string name="brick_drive_with_joystick">Jazdi joystickom</string>
+    <string name="joystick_turn_speed">rýchlosť otáčania</string>
+    <string name="brick_glide_with_joystick">Kĺž sa joystickom</string>
+    <string name="joystick_acceleration">zrýchlenie</string>
+    <string name="brick_move_along_axis_with_joystick">Pohybuj sa len v jednej osi joystickom</string>
+    <string name="brick_move_steps_with_joystick">Posuň sa raz joystickom</string>
+    <string name="joystick_steps">krokov</string>
+    <string name="brick_set_joystick_speed">Nastav rýchlosť joysticku</string>
+    <string name="brick_change_joystick_speed">Zmeň rýchlosť joysticku</string>
+    <string name="brick_set_joystick_edge">Na okraji sa pohyb joystickom</string>
+    <string name="joystick_edge_stop">zastaví</string>
+    <string name="joystick_edge_wrap">vráti z druhej strany</string>
+    <string name="joystick_edge_leave">nepreruší</string>
+    <string name="brick_wait_until_joystick">Čakaj, kým joystick</string>
+    <string name="joystick_state_touched">nie je stlačený</string>
+    <string name="joystick_state_moved">nie je v pohybe</string>
+    <string name="joystick_state_released">nie je pustený</string>
+    <string name="brick_store_joystick_value">Ulož hodnotu joysticku</string>
+    <string name="joystick_value_x">vodorovná poloha</string>
+    <string name="joystick_value_y">zvislá poloha</string>
+    <string name="joystick_value_direction">smer</string>
+    <string name="joystick_value_strength">sila</string>
+    <string name="joystick_in_variable">do premennej</string>
+    <string name="brick_set_joystick_placement">Pri dotyku joystick</string>
+    <string name="joystick_placement_floating">skočí k prstu</string>
+    <string name="joystick_placement_following">sleduje prst</string>
+    <string name="joystick_placement_fixed">zostane na mieste</string>
+    <string name="brick_set_joystick_release">Po pustení páčka joysticku</string>
+    <string name="joystick_release_stay">zostane, kde je</string>
+    <string name="joystick_release_center">vráti sa do stredu</string>
+    <string name="brick_set_joystick_directions">Povoľ pre joystick</string>
+    <string name="joystick_directions_all">všetky smery</string>
+    <string name="joystick_directions_eight">8 smerov</string>
+    <string name="joystick_directions_four">4 smery</string>
+    <string name="joystick_directions_horizontal">len doľava a doprava</string>
+    <string name="joystick_directions_vertical">len hore a dole</string>
+    <string name="brick_set_joystick_dead_zone">Nastav mŕtvu zónu joysticku</string>
+    <string name="brick_set_joystick_sensitivity">Nastav citlivosť joysticku</string>
+    <string name="brick_set_joystick_enabled">Ovládanie joystickom</string>
+    <string name="brick_set_joystick_vibration">Vibrácia joysticku</string>
+    <string name="brick_move_joystick_knob">Posuň páčku joysticku</string>
+    <string name="brick_set_joystick_size">Nastav veľkosť joysticku</string>
+    <string name="brick_set_joystick_transparency">Nastav priehľadnosť joysticku</string>
+    <string name="brick_set_joystick_color">Nastav farbu joysticku</string>
+    <string name="brick_set_joystick_knob_color">Nastav farbu páčky joysticku</string>
+    <string name="brick_set_joystick_style">Nastav vzhľad joysticku</string>
+    <string name="joystick_style_arrows">so šípkami</string>
+    <string name="joystick_style_plain">bez šípok</string>
+    <string name="joystick_style_ring">len kruh</string>
+    <string name="joystick_style_knob">len páčka</string>
+    <string name="brick_reset_joystick">Obnov joystick</string>
+    <string name="brick_hide_all_joysticks">Skry všetky joysticky</string>
+    <string name="category_video">Video</string>
+    <string name="brick_play_video">Prehraj video</string>
+    <string name="brick_stop_video">Zastav video</string>
+    <string name="brick_pause_video">Pozastav video</string>
+    <string name="brick_resume_video">Pokračuj vo videu</string>
+    <string name="brick_stop_all_videos">Zastav všetky videá</string>
+    <string name="brick_place_video">Umiestni video</string>
+    <string name="brick_set_video_layer">Zobraz video</string>
+    <string name="video_layer_front">pred objektmi</string>
+    <string name="video_layer_back">za objektmi</string>
+    <string name="brick_set_video_transparency">Nastav priehľadnosť videa</string>
+    <string name="brick_set_video_volume">Nastav hlasitosť videa</string>
+    <string name="brick_set_video_speed">Nastav rýchlosť videa</string>
+    <string name="brick_set_video_repeat">Opakuj video</string>
+    <string name="brick_jump_in_video">Skoč vo videu</string>
+    <string name="brick_store_video_value">Ulož hodnotu videa</string>
+    <string name="video_value_position">poloha v sekundách</string>
+    <string name="video_value_length">dĺžka v sekundách</string>
+    <string name="video_value_playing">či sa prehráva</string>
+    <string name="video_missing">Video s ID „%1$s“ neexistuje. Pridajte ho do súborov projektu.</string>
+    <string name="video_unplayable">Video s ID „%1$s“ sa nedá prehrať.</string>
+    <string name="project_files">Súbory projektu</string>
+    <string name="project_files_add">Pridať súbor</string>
+    <string name="project_files_hint">Pridajte sem videá alebo iné súbory a dajte každému súboru ID. Bloky nájdu súbor podľa jeho ID.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Zmeniť ID</string>
+    <string name="project_files_copy_id">Kopírovať ID</string>
+    <string name="project_files_replace">Nahradiť súbor</string>
+    <string name="project_files_delete">Odstrániť súbor s ID „%1$s“?</string>
+    <string name="project_files_delete_message">Bloky s týmto ID už súbor nenájdu.</string>
+    <string name="project_files_error">Súbor sa nepodarilo uložiť.</string>
+</resources>

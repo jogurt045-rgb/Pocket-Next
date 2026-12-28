@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Point with joystick</string>
+    <string name="brick_drive_with_joystick">Drive with joystick</string>
+    <string name="joystick_turn_speed">turn speed</string>
+    <string name="brick_glide_with_joystick">Glide with joystick</string>
+    <string name="joystick_acceleration">acceleration</string>
+    <string name="brick_move_along_axis_with_joystick">Move only one way with joystick</string>
+    <string name="brick_move_steps_with_joystick">Move once with joystick</string>
+    <string name="joystick_steps">steps</string>
+    <string name="brick_set_joystick_speed">Set joystick speed</string>
+    <string name="brick_change_joystick_speed">Change joystick speed</string>
+    <string name="brick_set_joystick_edge">At the edge, joystick movement</string>
+    <string name="joystick_edge_stop">stops</string>
+    <string name="joystick_edge_wrap">comes back on the other side</string>
+    <string name="joystick_edge_leave">goes on</string>
+    <string name="brick_wait_until_joystick">Wait until joystick</string>
+    <string name="joystick_state_touched">is touched</string>
+    <string name="joystick_state_moved">is moved</string>
+    <string name="joystick_state_released">is released</string>
+    <string name="brick_store_joystick_value">Store value of joystick</string>
+    <string name="joystick_value_x">horizontal position</string>
+    <string name="joystick_value_y">vertical position</string>
+    <string name="joystick_value_direction">direction</string>
+    <string name="joystick_value_strength">strength</string>
+    <string name="joystick_in_variable">in variable</string>
+    <string name="brick_set_joystick_placement">When touched, joystick</string>
+    <string name="joystick_placement_floating">jumps to the finger</string>
+    <string name="joystick_placement_following">follows the finger</string>
+    <string name="joystick_placement_fixed">stays in its place</string>
+    <string name="brick_set_joystick_release">When released, knob of joystick</string>
+    <string name="joystick_release_stay">stays where it is</string>
+    <string name="joystick_release_center">returns to the center</string>
+    <string name="brick_set_joystick_directions">Allow for joystick</string>
+    <string name="joystick_directions_all">all directions</string>
+    <string name="joystick_directions_eight">8 directions</string>
+    <string name="joystick_directions_four">4 directions</string>
+    <string name="joystick_directions_horizontal">only left and right</string>
+    <string name="joystick_directions_vertical">only up and down</string>
+    <string name="brick_set_joystick_dead_zone">Set dead zone of joystick</string>
+    <string name="brick_set_joystick_sensitivity">Set sensitivity of joystick</string>
+    <string name="brick_set_joystick_enabled">Control by joystick</string>
+    <string name="brick_set_joystick_vibration">Vibration of joystick</string>
+    <string name="brick_move_joystick_knob">Move knob of joystick</string>
+    <string name="brick_set_joystick_size">Set size of joystick</string>
+    <string name="brick_set_joystick_transparency">Set transparency of joystick</string>
+    <string name="brick_set_joystick_color">Set color of joystick</string>
+    <string name="brick_set_joystick_knob_color">Set knob color of joystick</string>
+    <string name="brick_set_joystick_style">Set look of joystick</string>
+    <string name="joystick_style_arrows">with arrows</string>
+    <string name="joystick_style_plain">without arrows</string>
+    <string name="joystick_style_ring">ring only</string>
+    <string name="joystick_style_knob">knob only</string>
+    <string name="brick_reset_joystick">Reset joystick</string>
+    <string name="brick_hide_all_joysticks">Hide all joysticks</string>
+    <string name="category_video">Video</string>
+    <string name="brick_play_video">Play video</string>
+    <string name="brick_stop_video">Stop video</string>
+    <string name="brick_pause_video">Pause video</string>
+    <string name="brick_resume_video">Continue video</string>
+    <string name="brick_stop_all_videos">Stop all videos</string>
+    <string name="brick_place_video">Place video</string>
+    <string name="brick_set_video_layer">Show video</string>
+    <string name="video_layer_front">in front of the objects</string>
+    <string name="video_layer_back">behind the objects</string>
+    <string name="brick_set_video_transparency">Set video transparency</string>
+    <string name="brick_set_video_volume">Set video volume</string>
+    <string name="brick_set_video_speed">Set video speed</string>
+    <string name="brick_set_video_repeat">Repeat video</string>
+    <string name="brick_jump_in_video">Jump in video</string>
+    <string name="brick_store_video_value">Store value of video</string>
+    <string name="video_value_position">position in seconds</string>
+    <string name="video_value_length">length in seconds</string>
+    <string name="video_value_playing">whether it is playing</string>
+    <string name="video_missing">There is no video with the ID “%1$s”. Add it to the project files.</string>
+    <string name="video_unplayable">The video with the ID “%1$s” cannot be played.</string>
+    <string name="project_files">Project files</string>
+    <string name="project_files_add">Add file</string>
+    <string name="project_files_hint">Add videos or other files here and give each file an ID. Blocks find the file by its ID.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Change ID</string>
+    <string name="project_files_copy_id">Copy ID</string>
+    <string name="project_files_replace">Replace file</string>
+    <string name="project_files_delete">Delete the file with the ID “%1$s”?</string>
+    <string name="project_files_delete_message">Blocks with this ID will no longer find the file.</string>
+    <string name="project_files_error">The file could not be saved.</string>
+</resources>

@@ -25,8 +25,12 @@ package org.catrobat.catroid.stage.joystick
 
 import org.catrobat.catroid.content.Project
 import org.catrobat.catroid.content.bricks.Brick
+import org.catrobat.catroid.content.bricks.DriveWithJoystickBrick
+import org.catrobat.catroid.content.bricks.GlideWithJoystickBrick
+import org.catrobat.catroid.content.bricks.MoveAlongAxisWithJoystickBrick
 import org.catrobat.catroid.content.bricks.MoveWithJoystickBrick
 import org.catrobat.catroid.content.bricks.PlaceJoystickBrick
+import org.catrobat.catroid.content.bricks.PointWithJoystickBrick
 import org.catrobat.catroid.content.bricks.ShowJoystickBrick
 
 /** Whether a brick of [project] shows an on-screen joystick, whose position the sticks report. */
@@ -35,4 +39,15 @@ fun usesOnScreenJoystick(project: Project?): Boolean =
         .flatMap { scene -> scene.spriteList }
         .flatMap { sprite -> sprite.scriptList }
         .flatMap { script -> mutableListOf<Brick>().also { script.addToFlatList(it) } }
-        .any { it is ShowJoystickBrick || it is PlaceJoystickBrick || it is MoveWithJoystickBrick }
+        .any(::showsJoystick)
+
+private fun showsJoystick(brick: Brick): Boolean = when (brick) {
+    is DriveWithJoystickBrick,
+    is GlideWithJoystickBrick,
+    is MoveAlongAxisWithJoystickBrick,
+    is MoveWithJoystickBrick,
+    is PlaceJoystickBrick,
+    is PointWithJoystickBrick,
+    is ShowJoystickBrick -> true
+    else -> false
+}

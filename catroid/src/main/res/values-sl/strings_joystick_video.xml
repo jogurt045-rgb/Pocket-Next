@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Usmeri se z igralno palico</string>
+    <string name="brick_drive_with_joystick">Vozi z igralno palico</string>
+    <string name="joystick_turn_speed">hitrost obračanja</string>
+    <string name="brick_glide_with_joystick">Drsi z igralno palico</string>
+    <string name="joystick_acceleration">pospešek</string>
+    <string name="brick_move_along_axis_with_joystick">Premikaj se le po eni osi z igralno palico</string>
+    <string name="brick_move_steps_with_joystick">Premakni se enkrat z igralno palico</string>
+    <string name="joystick_steps">korakov</string>
+    <string name="brick_set_joystick_speed">Nastavi hitrost igralne palice</string>
+    <string name="brick_change_joystick_speed">Spremeni hitrost igralne palice</string>
+    <string name="brick_set_joystick_edge">Na robu se premikanje z igralno palico</string>
+    <string name="joystick_edge_stop">ustavi</string>
+    <string name="joystick_edge_wrap">vrne z druge strani</string>
+    <string name="joystick_edge_leave">nadaljuje</string>
+    <string name="brick_wait_until_joystick">Čakaj, dokler igralna palica</string>
+    <string name="joystick_state_touched">ni dotaknjena</string>
+    <string name="joystick_state_moved">ni premaknjena</string>
+    <string name="joystick_state_released">ni spuščena</string>
+    <string name="brick_store_joystick_value">Shrani vrednost igralne palice</string>
+    <string name="joystick_value_x">vodoravni položaj</string>
+    <string name="joystick_value_y">navpični položaj</string>
+    <string name="joystick_value_direction">smer</string>
+    <string name="joystick_value_strength">moč</string>
+    <string name="joystick_in_variable">v spremenljivko</string>
+    <string name="brick_set_joystick_placement">Ob dotiku igralna palica</string>
+    <string name="joystick_placement_floating">skoči k prstu</string>
+    <string name="joystick_placement_following">sledi prstu</string>
+    <string name="joystick_placement_fixed">ostane na mestu</string>
+    <string name="brick_set_joystick_release">Ko jo spustiš, ročica igralne palice</string>
+    <string name="joystick_release_stay">ostane, kjer je</string>
+    <string name="joystick_release_center">se vrne na sredino</string>
+    <string name="brick_set_joystick_directions">Dovoli za igralno palico</string>
+    <string name="joystick_directions_all">vse smeri</string>
+    <string name="joystick_directions_eight">8 smeri</string>
+    <string name="joystick_directions_four">4 smeri</string>
+    <string name="joystick_directions_horizontal">samo levo in desno</string>
+    <string name="joystick_directions_vertical">samo gor in dol</string>
+    <string name="brick_set_joystick_dead_zone">Nastavi mrtvo območje igralne palice</string>
+    <string name="brick_set_joystick_sensitivity">Nastavi občutljivost igralne palice</string>
+    <string name="brick_set_joystick_enabled">Upravljanje z igralno palico</string>
+    <string name="brick_set_joystick_vibration">Vibriranje igralne palice</string>
+    <string name="brick_move_joystick_knob">Premakni ročico igralne palice</string>
+    <string name="brick_set_joystick_size">Nastavi velikost igralne palice</string>
+    <string name="brick_set_joystick_transparency">Nastavi prosojnost igralne palice</string>
+    <string name="brick_set_joystick_color">Nastavi barvo igralne palice</string>
+    <string name="brick_set_joystick_knob_color">Nastavi barvo ročice igralne palice</string>
+    <string name="brick_set_joystick_style">Nastavi videz igralne palice</string>
+    <string name="joystick_style_arrows">s puščicami</string>
+    <string name="joystick_style_plain">brez puščic</string>
+    <string name="joystick_style_ring">samo obroč</string>
+    <string name="joystick_style_knob">samo ročica</string>
+    <string name="brick_reset_joystick">Ponastavi igralno palico</string>
+    <string name="brick_hide_all_joysticks">Skrij vse igralne palice</string>
+    <string name="category_video">Video</string>
+    <string name="brick_play_video">Predvajaj video</string>
+    <string name="brick_stop_video">Ustavi video</string>
+    <string name="brick_pause_video">Začasno ustavi video</string>
+    <string name="brick_resume_video">Nadaljuj video</string>
+    <string name="brick_stop_all_videos">Ustavi vse videe</string>
+    <string name="brick_place_video">Postavi video</string>
+    <string name="brick_set_video_layer">Pokaži video</string>
+    <string name="video_layer_front">pred predmeti</string>
+    <string name="video_layer_back">za predmeti</string>
+    <string name="brick_set_video_transparency">Nastavi prosojnost videa</string>
+    <string name="brick_set_video_volume">Nastavi glasnost videa</string>
+    <string name="brick_set_video_speed">Nastavi hitrost videa</string>
+    <string name="brick_set_video_repeat">Ponavljaj video</string>
+    <string name="brick_jump_in_video">Skoči v videu</string>
+    <string name="brick_store_video_value">Shrani vrednost videa</string>
+    <string name="video_value_position">položaj v sekundah</string>
+    <string name="video_value_length">dolžina v sekundah</string>
+    <string name="video_value_playing">ali se predvaja</string>
+    <string name="video_missing">Videa z ID-jem »%1$s« ni. Dodajte ga med datoteke projekta.</string>
+    <string name="video_unplayable">Videa z ID-jem »%1$s« ni mogoče predvajati.</string>
+    <string name="project_files">Datoteke projekta</string>
+    <string name="project_files_add">Dodaj datoteko</string>
+    <string name="project_files_hint">Tukaj dodajte videe ali druge datoteke in vsaki datoteki dajte ID. Bloki najdejo datoteko po njenem ID-ju.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Spremeni ID</string>
+    <string name="project_files_copy_id">Kopiraj ID</string>
+    <string name="project_files_replace">Zamenjaj datoteko</string>
+    <string name="project_files_delete">Želite izbrisati datoteko z ID-jem »%1$s«?</string>
+    <string name="project_files_delete_message">Bloki s tem ID-jem datoteke ne bodo več našli.</string>
+    <string name="project_files_error">Datoteke ni bilo mogoče shraniti.</string>
+</resources>

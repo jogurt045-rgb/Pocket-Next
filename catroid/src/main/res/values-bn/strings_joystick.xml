@@ -26,7 +26,7 @@
     <string formatted="false" name="category_joystick">জয়স্টিক</string>
     <string formatted="false" name="brick_move_with_joystick">জয়স্টিক দিয়ে চলুন</string>
     <string formatted="false" name="brick_move_with_joystick_speed">গতি</string>
-    <string formatted="false" name="brick_move_with_joystick_speed_unit">ধাপ/সেকেন্ড</string>
+    <string formatted="false" name="brick_move_with_joystick_speed_unit">ধাপ/সে.</string>
     <string formatted="false" name="brick_move_with_joystick_turn">এবং এর দিকে ঘুরুন</string>
     <string formatted="false" name="brick_move_with_joystick_keep">না ঘুরে</string>
     <string formatted="false" name="brick_stop_moving_with_joystick">জয়স্টিক দিয়ে চলা বন্ধ করুন</string>

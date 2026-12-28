@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Nuna da sandar sarrafawa</string>
+    <string name="brick_drive_with_joystick">Tuƙa da sandar sarrafawa</string>
+    <string name="joystick_turn_speed">gudun juyawa</string>
+    <string name="brick_glide_with_joystick">Zame da sandar sarrafawa</string>
+    <string name="joystick_acceleration">ƙarin gudu</string>
+    <string name="brick_move_along_axis_with_joystick">Yi motsi a hanya ɗaya da sandar sarrafawa</string>
+    <string name="brick_move_steps_with_joystick">Yi motsi sau ɗaya da sandar sarrafawa</string>
+    <string name="joystick_steps">matakai</string>
+    <string name="brick_set_joystick_speed">Saita gudun sandar sarrafawa</string>
+    <string name="brick_change_joystick_speed">Canja gudun sandar sarrafawa</string>
+    <string name="brick_set_joystick_edge">A gefe, motsin sandar sarrafawa</string>
+    <string name="joystick_edge_stop">yana tsayawa</string>
+    <string name="joystick_edge_wrap">yana dawowa daga ɗaya gefen</string>
+    <string name="joystick_edge_leave">yana ci gaba</string>
+    <string name="brick_wait_until_joystick">Jira har sai sandar sarrafawa</string>
+    <string name="joystick_state_touched">an taɓa ta</string>
+    <string name="joystick_state_moved">an motsa ta</string>
+    <string name="joystick_state_released">an sake ta</string>
+    <string name="brick_store_joystick_value">Adana ƙimar sandar sarrafawa</string>
+    <string name="joystick_value_x">matsayin kwance</string>
+    <string name="joystick_value_y">matsayin tsaye</string>
+    <string name="joystick_value_direction">alkibla</string>
+    <string name="joystick_value_strength">ƙarfi</string>
+    <string name="joystick_in_variable">a cikin variable</string>
+    <string name="brick_set_joystick_placement">Idan an taɓa, sandar sarrafawa</string>
+    <string name="joystick_placement_floating">tana tsalle zuwa yatsa</string>
+    <string name="joystick_placement_following">tana bin yatsa</string>
+    <string name="joystick_placement_fixed">tana tsayawa a wurinta</string>
+    <string name="brick_set_joystick_release">Idan an saki, kan sandar sarrafawa</string>
+    <string name="joystick_release_stay">yana tsayawa inda yake</string>
+    <string name="joystick_release_center">yana komawa tsakiya</string>
+    <string name="brick_set_joystick_directions">Ba da izini ga sandar sarrafawa</string>
+    <string name="joystick_directions_all">duk alkibloli</string>
+    <string name="joystick_directions_eight">alkibloli 8</string>
+    <string name="joystick_directions_four">alkibloli 4</string>
+    <string name="joystick_directions_horizontal">hagu da dama kawai</string>
+    <string name="joystick_directions_vertical">sama da ƙasa kawai</string>
+    <string name="brick_set_joystick_dead_zone">Saita wurin da ba ya aiki na sandar sarrafawa</string>
+    <string name="brick_set_joystick_sensitivity">Saita jin taɓawar sandar sarrafawa</string>
+    <string name="brick_set_joystick_enabled">Sarrafawa da sanda</string>
+    <string name="brick_set_joystick_vibration">Girgizar sandar sarrafawa</string>
+    <string name="brick_move_joystick_knob">Motsa kan sandar sarrafawa</string>
+    <string name="brick_set_joystick_size">Saita girman sandar sarrafawa</string>
+    <string name="brick_set_joystick_transparency">Saita bayyanar sandar sarrafawa</string>
+    <string name="brick_set_joystick_color">Saita launin sandar sarrafawa</string>
+    <string name="brick_set_joystick_knob_color">Saita launin kan sandar sarrafawa</string>
+    <string name="brick_set_joystick_style">Saita kamannin sandar sarrafawa</string>
+    <string name="joystick_style_arrows">tare da kibiyoyi</string>
+    <string name="joystick_style_plain">ba tare da kibiyoyi ba</string>
+    <string name="joystick_style_ring">zobe kawai</string>
+    <string name="joystick_style_knob">kai kawai</string>
+    <string name="brick_reset_joystick">Sake saita sandar sarrafawa</string>
+    <string name="brick_hide_all_joysticks">Ɓoye duk sandunan sarrafawa</string>
+    <string name="category_video">Bidiyo</string>
+    <string name="brick_play_video">Kunna bidiyo</string>
+    <string name="brick_stop_video">Tsayar da bidiyo</string>
+    <string name="brick_pause_video">Dakatar da bidiyo</string>
+    <string name="brick_resume_video">Ci gaba da bidiyo</string>
+    <string name="brick_stop_all_videos">Tsayar da duk bidiyoyi</string>
+    <string name="brick_place_video">Ajiye bidiyo</string>
+    <string name="brick_set_video_layer">Nuna bidiyo</string>
+    <string name="video_layer_front">a gaban abubuwa</string>
+    <string name="video_layer_back">a bayan abubuwa</string>
+    <string name="brick_set_video_transparency">Saita bayyanar bidiyo</string>
+    <string name="brick_set_video_volume">Saita ƙarar bidiyo</string>
+    <string name="brick_set_video_speed">Saita gudun bidiyo</string>
+    <string name="brick_set_video_repeat">Maimaita bidiyo</string>
+    <string name="brick_jump_in_video">Yi tsalle a bidiyo</string>
+    <string name="brick_store_video_value">Adana ƙimar bidiyo</string>
+    <string name="video_value_position">matsayi a daƙiƙoƙi</string>
+    <string name="video_value_length">tsawo a daƙiƙoƙi</string>
+    <string name="video_value_playing">ko yana gudana</string>
+    <string name="video_missing">Babu bidiyo mai ID “%1$s”. Ƙara shi cikin fayilolin aikin.</string>
+    <string name="video_unplayable">Ba za a iya kunna bidiyo mai ID “%1$s” ba.</string>
+    <string name="project_files">Fayilolin aiki</string>
+    <string name="project_files_add">Ƙara fayil</string>
+    <string name="project_files_hint">Ƙara bidiyoyi ko wasu fayiloli a nan kuma ba kowane fayil ID. Tubalai suna nemo fayil ta ID ɗinsa.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Canja ID</string>
+    <string name="project_files_copy_id">Kwafi ID</string>
+    <string name="project_files_replace">Maye gurbin fayil</string>
+    <string name="project_files_delete">Goge fayil mai ID “%1$s”?</string>
+    <string name="project_files_delete_message">Tubalai masu wannan ID ba za su ƙara samun fayil ɗin ba.</string>
+    <string name="project_files_error">Ba a iya adana fayil ɗin ba.</string>
+</resources>

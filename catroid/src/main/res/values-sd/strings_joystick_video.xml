@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">جوائس اسٽڪ سان رخ بدلايو</string>
+    <string name="brick_drive_with_joystick">جوائس اسٽڪ سان گاڏي هلايو</string>
+    <string name="joystick_turn_speed">مڙڻ جي رفتار</string>
+    <string name="brick_glide_with_joystick">جوائس اسٽڪ سان ترڪو</string>
+    <string name="joystick_acceleration">تيزي</string>
+    <string name="brick_move_along_axis_with_joystick">جوائس اسٽڪ سان صرف هڪ طرف هلو</string>
+    <string name="brick_move_steps_with_joystick">جوائس اسٽڪ سان هڪ ڀيرو هلو</string>
+    <string name="joystick_steps">قدم</string>
+    <string name="brick_set_joystick_speed">جوائس اسٽڪ جي رفتار مقرر ڪريو</string>
+    <string name="brick_change_joystick_speed">جوائس اسٽڪ جي رفتار بدلايو</string>
+    <string name="brick_set_joystick_edge">ڪناري تي جوائس اسٽڪ جي حرڪت</string>
+    <string name="joystick_edge_stop">بيهي ٿي</string>
+    <string name="joystick_edge_wrap">ٻئي پاسي کان موٽي ٿي</string>
+    <string name="joystick_edge_leave">جاري رهي ٿي</string>
+    <string name="brick_wait_until_joystick">انتظار ڪريو جيستائين جوائس اسٽڪ</string>
+    <string name="joystick_state_touched">ڇهي نه وڃي</string>
+    <string name="joystick_state_moved">هلائي نه وڃي</string>
+    <string name="joystick_state_released">ڇڏي نه وڃي</string>
+    <string name="brick_store_joystick_value">جوائس اسٽڪ جو قدر محفوظ ڪريو</string>
+    <string name="joystick_value_x">افقي جڳهه</string>
+    <string name="joystick_value_y">عمودي جڳهه</string>
+    <string name="joystick_value_direction">طرف</string>
+    <string name="joystick_value_strength">طاقت</string>
+    <string name="joystick_in_variable">متغير ۾</string>
+    <string name="brick_set_joystick_placement">ڇهڻ تي جوائس اسٽڪ</string>
+    <string name="joystick_placement_floating">آڱر ڏانهن ٽپو ڏئي ٿي</string>
+    <string name="joystick_placement_following">آڱر جي پٺيان هلي ٿي</string>
+    <string name="joystick_placement_fixed">پنهنجي جڳهه تي رهي ٿي</string>
+    <string name="brick_set_joystick_release">ڇڏڻ تي جوائس اسٽڪ جو هٿيو</string>
+    <string name="joystick_release_stay">اتي ئي رهي ٿو</string>
+    <string name="joystick_release_center">مرڪز ڏانهن موٽي ٿو</string>
+    <string name="brick_set_joystick_directions">جوائس اسٽڪ لاءِ اجازت ڏيو</string>
+    <string name="joystick_directions_all">سڀ طرف</string>
+    <string name="joystick_directions_eight">8 طرف</string>
+    <string name="joystick_directions_four">4 طرف</string>
+    <string name="joystick_directions_horizontal">صرف کاٻو ۽ ساڄو</string>
+    <string name="joystick_directions_vertical">صرف مٿي ۽ هيٺ</string>
+    <string name="brick_set_joystick_dead_zone">جوائس اسٽڪ جو بي اثر علائقو مقرر ڪريو</string>
+    <string name="brick_set_joystick_sensitivity">جوائس اسٽڪ جي حساسيت مقرر ڪريو</string>
+    <string name="brick_set_joystick_enabled">جوائس اسٽڪ سان ڪنٽرول</string>
+    <string name="brick_set_joystick_vibration">جوائس اسٽڪ جي ڌٻڌٻي</string>
+    <string name="brick_move_joystick_knob">جوائس اسٽڪ جو هٿيو هلايو</string>
+    <string name="brick_set_joystick_size">جوائس اسٽڪ جي سائيز مقرر ڪريو</string>
+    <string name="brick_set_joystick_transparency">جوائس اسٽڪ جي شفافيت مقرر ڪريو</string>
+    <string name="brick_set_joystick_color">جوائس اسٽڪ جو رنگ مقرر ڪريو</string>
+    <string name="brick_set_joystick_knob_color">جوائس اسٽڪ جي هٿئي جو رنگ مقرر ڪريو</string>
+    <string name="brick_set_joystick_style">جوائس اسٽڪ جي شڪل مقرر ڪريو</string>
+    <string name="joystick_style_arrows">تيرن سان</string>
+    <string name="joystick_style_plain">تيرن کانسواءِ</string>
+    <string name="joystick_style_ring">صرف ڇلو</string>
+    <string name="joystick_style_knob">صرف هٿيو</string>
+    <string name="brick_reset_joystick">جوائس اسٽڪ ري سيٽ ڪريو</string>
+    <string name="brick_hide_all_joysticks">سڀ جوائس اسٽڪون لڪايو</string>
+    <string name="category_video">وڊيو</string>
+    <string name="brick_play_video">وڊيو هلايو</string>
+    <string name="brick_stop_video">وڊيو بند ڪريو</string>
+    <string name="brick_pause_video">وڊيو روڪيو</string>
+    <string name="brick_resume_video">وڊيو جاري رکو</string>
+    <string name="brick_stop_all_videos">سڀ وڊيوز بند ڪريو</string>
+    <string name="brick_place_video">وڊيو رکو</string>
+    <string name="brick_set_video_layer">وڊيو ڏيکاريو</string>
+    <string name="video_layer_front">شين جي اڳيان</string>
+    <string name="video_layer_back">شين جي پويان</string>
+    <string name="brick_set_video_transparency">وڊيو جي شفافيت مقرر ڪريو</string>
+    <string name="brick_set_video_volume">وڊيو جو آواز مقرر ڪريو</string>
+    <string name="brick_set_video_speed">وڊيو جي رفتار مقرر ڪريو</string>
+    <string name="brick_set_video_repeat">وڊيو ورجايو</string>
+    <string name="brick_jump_in_video">وڊيو ۾ ٽپو ڏيو</string>
+    <string name="brick_store_video_value">وڊيو جو قدر محفوظ ڪريو</string>
+    <string name="video_value_position">جڳهه سيڪنڊن ۾</string>
+    <string name="video_value_length">ڊيگهه سيڪنڊن ۾</string>
+    <string name="video_value_playing">ڇا اها هلي رهي آهي</string>
+    <string name="video_missing">ID ”%1$s“ واري ڪا وڊيو ناهي. ان کي پروجيڪٽ فائلن ۾ شامل ڪريو.</string>
+    <string name="video_unplayable">ID ”%1$s“ واري وڊيو هلي نٿي سگهي.</string>
+    <string name="project_files">پروجيڪٽ فائلون</string>
+    <string name="project_files_add">فائل شامل ڪريو</string>
+    <string name="project_files_hint">هتي وڊيوز يا ٻيون فائلون شامل ڪريو ۽ هر فائل کي ID ڏيو. بلاڪ فائل کي ان جي ID سان ڳولين ٿا.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">ID بدلايو</string>
+    <string name="project_files_copy_id">ID ڪاپي ڪريو</string>
+    <string name="project_files_replace">فائل مٽايو</string>
+    <string name="project_files_delete">ID ”%1$s“ واري فائل ڊليٽ ڪجي؟</string>
+    <string name="project_files_delete_message">هن ID وارا بلاڪ فائل وڌيڪ نه ڳولي سگهندا.</string>
+    <string name="project_files_error">فائل محفوظ نه ٿي سگهي.</string>
+</resources>

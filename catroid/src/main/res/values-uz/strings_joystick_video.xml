@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Joystik bilan yoʻnal</string>
+    <string name="brick_drive_with_joystick">Joystik bilan haydash</string>
+    <string name="joystick_turn_speed">burilish tezligi</string>
+    <string name="brick_glide_with_joystick">Joystik bilan sirpan</string>
+    <string name="joystick_acceleration">tezlanish</string>
+    <string name="brick_move_along_axis_with_joystick">Joystik bilan faqat bir yoʻnalishda harakatlan</string>
+    <string name="brick_move_steps_with_joystick">Joystik bilan bir marta harakatlan</string>
+    <string name="joystick_steps">qadam</string>
+    <string name="brick_set_joystick_speed">Joystik tezligini oʻrnat</string>
+    <string name="brick_change_joystick_speed">Joystik tezligini oʻzgartir</string>
+    <string name="brick_set_joystick_edge">Chekkada joystik harakati</string>
+    <string name="joystick_edge_stop">toʻxtaydi</string>
+    <string name="joystick_edge_wrap">boshqa tomondan qaytadi</string>
+    <string name="joystick_edge_leave">davom etadi</string>
+    <string name="brick_wait_until_joystick">Kut: joystik</string>
+    <string name="joystick_state_touched">tegilguncha</string>
+    <string name="joystick_state_moved">siljitilguncha</string>
+    <string name="joystick_state_released">qoʻyib yuborilguncha</string>
+    <string name="brick_store_joystick_value">Joystik qiymatini saqla</string>
+    <string name="joystick_value_x">gorizontal joylashuv</string>
+    <string name="joystick_value_y">vertikal joylashuv</string>
+    <string name="joystick_value_direction">yoʻnalish</string>
+    <string name="joystick_value_strength">kuch</string>
+    <string name="joystick_in_variable">oʻzgaruvchida</string>
+    <string name="brick_set_joystick_placement">Tegilganda joystik</string>
+    <string name="joystick_placement_floating">barmoqqa sakraydi</string>
+    <string name="joystick_placement_following">barmoqqa ergashadi</string>
+    <string name="joystick_placement_fixed">joyida qoladi</string>
+    <string name="brick_set_joystick_release">Qoʻyib yuborilganda joystik dastagi</string>
+    <string name="joystick_release_stay">turgan joyida qoladi</string>
+    <string name="joystick_release_center">markazga qaytadi</string>
+    <string name="brick_set_joystick_directions">Joystik uchun ruxsat ber</string>
+    <string name="joystick_directions_all">barcha yoʻnalishlar</string>
+    <string name="joystick_directions_eight">8 yoʻnalish</string>
+    <string name="joystick_directions_four">4 yoʻnalish</string>
+    <string name="joystick_directions_horizontal">faqat chapga va oʻngga</string>
+    <string name="joystick_directions_vertical">faqat yuqoriga va pastga</string>
+    <string name="brick_set_joystick_dead_zone">Joystikning oʻlik zonasini oʻrnat</string>
+    <string name="brick_set_joystick_sensitivity">Joystik sezgirligini oʻrnat</string>
+    <string name="brick_set_joystick_enabled">Joystik bilan boshqarish</string>
+    <string name="brick_set_joystick_vibration">Joystik tebranishi</string>
+    <string name="brick_move_joystick_knob">Joystik dastagini siljit</string>
+    <string name="brick_set_joystick_size">Joystik oʻlchamini oʻrnat</string>
+    <string name="brick_set_joystick_transparency">Joystik shaffofligini oʻrnat</string>
+    <string name="brick_set_joystick_color">Joystik rangini oʻrnat</string>
+    <string name="brick_set_joystick_knob_color">Joystik dastagi rangini oʻrnat</string>
+    <string name="brick_set_joystick_style">Joystik koʻrinishini oʻrnat</string>
+    <string name="joystick_style_arrows">strelkalar bilan</string>
+    <string name="joystick_style_plain">strelkalarsiz</string>
+    <string name="joystick_style_ring">faqat halqa</string>
+    <string name="joystick_style_knob">faqat dastak</string>
+    <string name="brick_reset_joystick">Joystikni asliga qaytar</string>
+    <string name="brick_hide_all_joysticks">Barcha joystiklarni yashir</string>
+    <string name="category_video">Video</string>
+    <string name="brick_play_video">Videoni ijro et</string>
+    <string name="brick_stop_video">Videoni toʻxtat</string>
+    <string name="brick_pause_video">Videoni pauza qil</string>
+    <string name="brick_resume_video">Videoni davom ettir</string>
+    <string name="brick_stop_all_videos">Barcha videolarni toʻxtat</string>
+    <string name="brick_place_video">Videoni joylashtir</string>
+    <string name="brick_set_video_layer">Videoni koʻrsat</string>
+    <string name="video_layer_front">obyektlar oldida</string>
+    <string name="video_layer_back">obyektlar ortida</string>
+    <string name="brick_set_video_transparency">Video shaffofligini oʻrnat</string>
+    <string name="brick_set_video_volume">Video ovozini oʻrnat</string>
+    <string name="brick_set_video_speed">Video tezligini oʻrnat</string>
+    <string name="brick_set_video_repeat">Videoni takrorla</string>
+    <string name="brick_jump_in_video">Videoda sakra</string>
+    <string name="brick_store_video_value">Video qiymatini saqla</string>
+    <string name="video_value_position">joylashuv (soniyada)</string>
+    <string name="video_value_length">uzunlik (soniyada)</string>
+    <string name="video_value_playing">ijro etilayotgani</string>
+    <string name="video_missing">ID si “%1$s” boʻlgan video yoʻq. Uni loyiha fayllariga qoʻshing.</string>
+    <string name="video_unplayable">ID si “%1$s” boʻlgan videoni ijro etib boʻlmaydi.</string>
+    <string name="project_files">Loyiha fayllari</string>
+    <string name="project_files_add">Fayl qoʻshish</string>
+    <string name="project_files_hint">Bu yerga videolar yoki boshqa fayllarni qoʻshing va har bir faylga ID bering. Bloklar faylni ID si orqali topadi.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">ID ni oʻzgartirish</string>
+    <string name="project_files_copy_id">ID ni nusxalash</string>
+    <string name="project_files_replace">Faylni almashtirish</string>
+    <string name="project_files_delete">ID si “%1$s” boʻlgan fayl oʻchirilsinmi?</string>
+    <string name="project_files_delete_message">Bu ID li bloklar faylni endi topa olmaydi.</string>
+    <string name="project_files_error">Faylni saqlab boʻlmadi.</string>
+</resources>

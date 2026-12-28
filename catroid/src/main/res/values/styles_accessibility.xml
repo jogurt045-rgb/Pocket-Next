@@ -90,6 +90,7 @@
         <item name="icon_data">@drawable/ic_data_neg</item>
         <item name="icon_motion">@drawable/ic_motion_neg</item>
         <item name="icon_joystick">@drawable/ic_joystick_neg</item>
+        <item name="icon_video">@drawable/ic_video_neg</item>
         <item name="icon_sound">@drawable/ic_sound_neg</item>
         <item name="icon_arduino">@drawable/ic_arduino_neg</item>
         <item name="icon_event">@drawable/ic_event_neg</item>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">หันตามจอยสติ๊ก</string>
+    <string name="brick_drive_with_joystick">ขับด้วยจอยสติ๊ก</string>
+    <string name="joystick_turn_speed">ความเร็วในการเลี้ยว</string>
+    <string name="brick_glide_with_joystick">ร่อนด้วยจอยสติ๊ก</string>
+    <string name="joystick_acceleration">ความเร่ง</string>
+    <string name="brick_move_along_axis_with_joystick">เคลื่อนที่แกนเดียวด้วยจอยสติ๊ก</string>
+    <string name="brick_move_steps_with_joystick">เคลื่อนที่หนึ่งครั้งด้วยจอยสติ๊ก</string>
+    <string name="joystick_steps">ก้าว</string>
+    <string name="brick_set_joystick_speed">ตั้งความเร็วจอยสติ๊ก</string>
+    <string name="brick_change_joystick_speed">เปลี่ยนความเร็วจอยสติ๊ก</string>
+    <string name="brick_set_joystick_edge">ที่ขอบ การเคลื่อนที่ด้วยจอยสติ๊ก</string>
+    <string name="joystick_edge_stop">หยุด</string>
+    <string name="joystick_edge_wrap">กลับมาจากอีกด้าน</string>
+    <string name="joystick_edge_leave">ไปต่อ</string>
+    <string name="brick_wait_until_joystick">รอจนกว่าจอยสติ๊ก</string>
+    <string name="joystick_state_touched">ถูกแตะ</string>
+    <string name="joystick_state_moved">ถูกขยับ</string>
+    <string name="joystick_state_released">ถูกปล่อย</string>
+    <string name="brick_store_joystick_value">เก็บค่าของจอยสติ๊ก</string>
+    <string name="joystick_value_x">ตำแหน่งแนวนอน</string>
+    <string name="joystick_value_y">ตำแหน่งแนวตั้ง</string>
+    <string name="joystick_value_direction">ทิศทาง</string>
+    <string name="joystick_value_strength">ความแรง</string>
+    <string name="joystick_in_variable">ในตัวแปร</string>
+    <string name="brick_set_joystick_placement">เมื่อแตะ จอยสติ๊ก</string>
+    <string name="joystick_placement_floating">กระโดดไปที่นิ้ว</string>
+    <string name="joystick_placement_following">ตามนิ้ว</string>
+    <string name="joystick_placement_fixed">อยู่ที่เดิม</string>
+    <string name="brick_set_joystick_release">เมื่อปล่อย ปุ่มของจอยสติ๊ก</string>
+    <string name="joystick_release_stay">อยู่ตรงที่เดิม</string>
+    <string name="joystick_release_center">กลับไปตรงกลาง</string>
+    <string name="brick_set_joystick_directions">อนุญาตสำหรับจอยสติ๊ก</string>
+    <string name="joystick_directions_all">ทุกทิศทาง</string>
+    <string name="joystick_directions_eight">8 ทิศทาง</string>
+    <string name="joystick_directions_four">4 ทิศทาง</string>
+    <string name="joystick_directions_horizontal">ซ้ายและขวาเท่านั้น</string>
+    <string name="joystick_directions_vertical">ขึ้นและลงเท่านั้น</string>
+    <string name="brick_set_joystick_dead_zone">ตั้งเขตไม่ตอบสนองของจอยสติ๊ก</string>
+    <string name="brick_set_joystick_sensitivity">ตั้งความไวของจอยสติ๊ก</string>
+    <string name="brick_set_joystick_enabled">การควบคุมด้วยจอยสติ๊ก</string>
+    <string name="brick_set_joystick_vibration">การสั่นของจอยสติ๊ก</string>
+    <string name="brick_move_joystick_knob">ขยับปุ่มของจอยสติ๊ก</string>
+    <string name="brick_set_joystick_size">ตั้งขนาดของจอยสติ๊ก</string>
+    <string name="brick_set_joystick_transparency">ตั้งความโปร่งใสของจอยสติ๊ก</string>
+    <string name="brick_set_joystick_color">ตั้งสีของจอยสติ๊ก</string>
+    <string name="brick_set_joystick_knob_color">ตั้งสีปุ่มของจอยสติ๊ก</string>
+    <string name="brick_set_joystick_style">ตั้งรูปลักษณ์ของจอยสติ๊ก</string>
+    <string name="joystick_style_arrows">มีลูกศร</string>
+    <string name="joystick_style_plain">ไม่มีลูกศร</string>
+    <string name="joystick_style_ring">เฉพาะวงแหวน</string>
+    <string name="joystick_style_knob">เฉพาะปุ่ม</string>
+    <string name="brick_reset_joystick">รีเซ็ตจอยสติ๊ก</string>
+    <string name="brick_hide_all_joysticks">ซ่อนจอยสติ๊กทั้งหมด</string>
+    <string name="category_video">วิดีโอ</string>
+    <string name="brick_play_video">เล่นวิดีโอ</string>
+    <string name="brick_stop_video">หยุดวิดีโอ</string>
+    <string name="brick_pause_video">หยุดวิดีโอชั่วคราว</string>
+    <string name="brick_resume_video">เล่นวิดีโอต่อ</string>
+    <string name="brick_stop_all_videos">หยุดวิดีโอทั้งหมด</string>
+    <string name="brick_place_video">วางวิดีโอ</string>
+    <string name="brick_set_video_layer">แสดงวิดีโอ</string>
+    <string name="video_layer_front">หน้าวัตถุ</string>
+    <string name="video_layer_back">หลังวัตถุ</string>
+    <string name="brick_set_video_transparency">ตั้งความโปร่งใสของวิดีโอ</string>
+    <string name="brick_set_video_volume">ตั้งระดับเสียงของวิดีโอ</string>
+    <string name="brick_set_video_speed">ตั้งความเร็วของวิดีโอ</string>
+    <string name="brick_set_video_repeat">เล่นวิดีโอซ้ำ</string>
+    <string name="brick_jump_in_video">ข้ามไปในวิดีโอ</string>
+    <string name="brick_store_video_value">เก็บค่าของวิดีโอ</string>
+    <string name="video_value_position">ตำแหน่งเป็นวินาที</string>
+    <string name="video_value_length">ความยาวเป็นวินาที</string>
+    <string name="video_value_playing">กำลังเล่นอยู่หรือไม่</string>
+    <string name="video_missing">ไม่มีวิดีโอที่มี ID “%1$s” โปรดเพิ่มลงในไฟล์โปรเจกต์</string>
+    <string name="video_unplayable">เล่นวิดีโอที่มี ID “%1$s” ไม่ได้</string>
+    <string name="project_files">ไฟล์โปรเจกต์</string>
+    <string name="project_files_add">เพิ่มไฟล์</string>
+    <string name="project_files_hint">เพิ่มวิดีโอหรือไฟล์อื่นที่นี่ แล้วตั้ง ID ให้แต่ละไฟล์ บล็อกจะค้นหาไฟล์จาก ID</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">เปลี่ยน ID</string>
+    <string name="project_files_copy_id">คัดลอก ID</string>
+    <string name="project_files_replace">แทนที่ไฟล์</string>
+    <string name="project_files_delete">ลบไฟล์ที่มี ID “%1$s” หรือไม่</string>
+    <string name="project_files_delete_message">บล็อกที่ใช้ ID นี้จะหาไฟล์ไม่พบอีกต่อไป</string>
+    <string name="project_files_error">บันทึกไฟล์ไม่ได้</string>
+</resources>

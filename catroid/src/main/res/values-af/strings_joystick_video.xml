@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Wys met stuurstok</string>
+    <string name="brick_drive_with_joystick">Bestuur met stuurstok</string>
+    <string name="joystick_turn_speed">draaispoed</string>
+    <string name="brick_glide_with_joystick">Gly met stuurstok</string>
+    <string name="joystick_acceleration">versnelling</string>
+    <string name="brick_move_along_axis_with_joystick">Beweeg net een rigting met stuurstok</string>
+    <string name="brick_move_steps_with_joystick">Beweeg een keer met stuurstok</string>
+    <string name="joystick_steps">stappe</string>
+    <string name="brick_set_joystick_speed">Stel stuurstokspoed</string>
+    <string name="brick_change_joystick_speed">Verander stuurstokspoed</string>
+    <string name="brick_set_joystick_edge">By die rand: stuurstokbeweging</string>
+    <string name="joystick_edge_stop">stop</string>
+    <string name="joystick_edge_wrap">kom aan die ander kant terug</string>
+    <string name="joystick_edge_leave">gaan voort</string>
+    <string name="brick_wait_until_joystick">Wag totdat stuurstok</string>
+    <string name="joystick_state_touched">aangeraak word</string>
+    <string name="joystick_state_moved">beweeg word</string>
+    <string name="joystick_state_released">gelos is</string>
+    <string name="brick_store_joystick_value">Stoor waarde van stuurstok</string>
+    <string name="joystick_value_x">horisontale posisie</string>
+    <string name="joystick_value_y">vertikale posisie</string>
+    <string name="joystick_value_direction">rigting</string>
+    <string name="joystick_value_strength">krag</string>
+    <string name="joystick_in_variable">in veranderlike</string>
+    <string name="brick_set_joystick_placement">By aanraking: stuurstok</string>
+    <string name="joystick_placement_floating">spring na die vinger</string>
+    <string name="joystick_placement_following">volg die vinger</string>
+    <string name="joystick_placement_fixed">bly op sy plek</string>
+    <string name="brick_set_joystick_release">By los: knop van stuurstok</string>
+    <string name="joystick_release_stay">bly waar dit is</string>
+    <string name="joystick_release_center">keer terug na die middel</string>
+    <string name="brick_set_joystick_directions">Laat toe vir stuurstok</string>
+    <string name="joystick_directions_all">alle rigtings</string>
+    <string name="joystick_directions_eight">8 rigtings</string>
+    <string name="joystick_directions_four">4 rigtings</string>
+    <string name="joystick_directions_horizontal">net links en regs</string>
+    <string name="joystick_directions_vertical">net op en af</string>
+    <string name="brick_set_joystick_dead_zone">Stel dooie sone van stuurstok</string>
+    <string name="brick_set_joystick_sensitivity">Stel sensitiwiteit van stuurstok</string>
+    <string name="brick_set_joystick_enabled">Beheer met stuurstok</string>
+    <string name="brick_set_joystick_vibration">Vibrasie van stuurstok</string>
+    <string name="brick_move_joystick_knob">Beweeg knop van stuurstok</string>
+    <string name="brick_set_joystick_size">Stel grootte van stuurstok</string>
+    <string name="brick_set_joystick_transparency">Stel deursigtigheid van stuurstok</string>
+    <string name="brick_set_joystick_color">Stel kleur van stuurstok</string>
+    <string name="brick_set_joystick_knob_color">Stel knopkleur van stuurstok</string>
+    <string name="brick_set_joystick_style">Stel voorkoms van stuurstok</string>
+    <string name="joystick_style_arrows">met pyle</string>
+    <string name="joystick_style_plain">sonder pyle</string>
+    <string name="joystick_style_ring">net ring</string>
+    <string name="joystick_style_knob">net knop</string>
+    <string name="brick_reset_joystick">Herstel stuurstok</string>
+    <string name="brick_hide_all_joysticks">Versteek alle stuurstokke</string>
+    <string name="category_video">Video</string>
+    <string name="brick_play_video">Speel video</string>
+    <string name="brick_stop_video">Stop video</string>
+    <string name="brick_pause_video">Onderbreek video</string>
+    <string name="brick_resume_video">Gaan voort met video</string>
+    <string name="brick_stop_all_videos">Stop alle video’s</string>
+    <string name="brick_place_video">Plaas video</string>
+    <string name="brick_set_video_layer">Wys video</string>
+    <string name="video_layer_front">voor die voorwerpe</string>
+    <string name="video_layer_back">agter die voorwerpe</string>
+    <string name="brick_set_video_transparency">Stel videodeursigtigheid</string>
+    <string name="brick_set_video_volume">Stel videovolume</string>
+    <string name="brick_set_video_speed">Stel videospoed</string>
+    <string name="brick_set_video_repeat">Herhaal video</string>
+    <string name="brick_jump_in_video">Spring in video</string>
+    <string name="brick_store_video_value">Stoor waarde van video</string>
+    <string name="video_value_position">posisie in sekondes</string>
+    <string name="video_value_length">lengte in sekondes</string>
+    <string name="video_value_playing">of dit speel</string>
+    <string name="video_missing">Daar is geen video met die ID “%1$s” nie. Voeg dit by die projeklêers.</string>
+    <string name="video_unplayable">Die video met die ID “%1$s” kan nie gespeel word nie.</string>
+    <string name="project_files">Projeklêers</string>
+    <string name="project_files_add">Voeg lêer by</string>
+    <string name="project_files_hint">Voeg video’s of ander lêers hier by en gee elke lêer ’n ID. Blokke vind die lêer deur sy ID.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Verander ID</string>
+    <string name="project_files_copy_id">Kopieer ID</string>
+    <string name="project_files_replace">Vervang lêer</string>
+    <string name="project_files_delete">Skrap die lêer met die ID “%1$s”?</string>
+    <string name="project_files_delete_message">Blokke met hierdie ID sal nie meer die lêer vind nie.</string>
+    <string name="project_files_error">Die lêer kon nie gestoor word nie.</string>
+</resources>

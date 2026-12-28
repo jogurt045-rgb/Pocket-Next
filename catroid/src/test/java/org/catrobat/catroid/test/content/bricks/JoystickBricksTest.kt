@@ -30,10 +30,12 @@ import org.catrobat.catroid.content.bricks.FormulaBrick
 import org.catrobat.catroid.content.bricks.HideJoystickBrick
 import org.catrobat.catroid.content.bricks.MoveWithJoystickBrick
 import org.catrobat.catroid.content.bricks.PlaceJoystickBrick
+import org.catrobat.catroid.content.bricks.PlayVideoBrick
 import org.catrobat.catroid.content.bricks.ShowJoystickBrick
 import org.catrobat.catroid.content.bricks.StopMovingWithJoystickBrick
 import org.catrobat.catroid.formulaeditor.Formula
 import org.catrobat.catroid.io.XstreamSerializer
+import org.catrobat.catroid.ui.fragment.CategoryBricksFactory
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -76,6 +78,32 @@ class JoystickBricksTest {
         saveAndLoad(StopMovingWithJoystickBrick())
     }
 
+    @Test
+    fun `new joystick and video blocks are saved and loaded with their settings`() {
+        val bricks = CategoryBricksFactory().run {
+            setupJoystickCategoryList() + setupVideoCategoryList("intro")
+        }
+        assertEquals(JOYSTICK_BLOCKS + VIDEO_BLOCKS, bricks.map { it.javaClass }.distinct().size)
+        bricks.forEach { brick ->
+            val xml = xstream.toXML(brick)
+            assertTrue(xml, xml.startsWith("<brick type=\"${brick.javaClass.simpleName}\">"))
+            val loaded = xstream.unmarshal(DomDriver().createReader(StringReader(xml)))
+            assertEquals(brick.javaClass, loaded.javaClass)
+            assertEquals(xml, xstream.toXML(loaded))
+        }
+    }
+
+    @Test
+    fun `video blocks of the menu start with the ID of the project file`() {
+        val bricks = CategoryBricksFactory().setupVideoCategoryList("intro").filterIsInstance<FormulaBrick>()
+        assertEquals(VIDEO_BLOCKS - 1, bricks.size)
+        bricks.forEach { assertEquals("intro", it.videoId()) }
+        assertEquals("video", PlayVideoBrick().videoId())
+    }
+
+    private fun FormulaBrick.videoId(): String =
+        getFormulaWithBrickField(BrickField.VIDEO_ID).interpretString(null)
+
     private fun FormulaBrick.valueOf(field: BrickField): Float =
         getFormulaWithBrickField(field).interpretFloat(null)
 
@@ -83,5 +111,10 @@ class JoystickBricksTest {
         val xml = xstream.toXML(brick)
         assertTrue(xml, xml.startsWith("<brick type=\"${T::class.java.simpleName}\">"))
         return xstream.unmarshal(DomDriver().createReader(StringReader(xml))) as T
+    }
+
+    private companion object {
+        const val JOYSTICK_BLOCKS = 30
+        const val VIDEO_BLOCKS = 14
     }
 }

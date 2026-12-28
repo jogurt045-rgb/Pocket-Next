@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Fa akwankyerɛ dua no kyerɛ kwan</string>
+    <string name="brick_drive_with_joystick">Fa akwankyerɛ dua no ka kar</string>
+    <string name="joystick_turn_speed">ahoɔhare a wɔde dane</string>
+    <string name="brick_glide_with_joystick">Fa akwankyerɛ dua no twerɛ</string>
+    <string name="joystick_acceleration">ahoɔhare nkɔsoɔ</string>
+    <string name="brick_move_along_axis_with_joystick">Fa akwankyerɛ dua no kɔ baabi baako pɛ</string>
+    <string name="brick_move_steps_with_joystick">Fa akwankyerɛ dua no kɔ prɛko</string>
+    <string name="joystick_steps">anammɔn</string>
+    <string name="brick_set_joystick_speed">Hyehyɛ akwankyerɛ dua no ahoɔhare</string>
+    <string name="brick_change_joystick_speed">Sesa akwankyerɛ dua no ahoɔhare</string>
+    <string name="brick_set_joystick_edge">Wɔ ano no, akwankyerɛ dua no kɔ</string>
+    <string name="joystick_edge_stop">gyina</string>
+    <string name="joystick_edge_wrap">firi ɔfa baako no ba</string>
+    <string name="joystick_edge_leave">kɔ so</string>
+    <string name="brick_wait_until_joystick">Twɛn kɔsi sɛ akwankyerɛ dua no</string>
+    <string name="joystick_state_touched">wɔaka</string>
+    <string name="joystick_state_moved">wɔatutu</string>
+    <string name="joystick_state_released">wɔagyaa mu</string>
+    <string name="brick_store_joystick_value">Kora akwankyerɛ dua no boɔ</string>
+    <string name="joystick_value_x">gyinabea a ɛda hɔ</string>
+    <string name="joystick_value_y">gyinabea a ɛgyina hɔ</string>
+    <string name="joystick_value_direction">kwankyerɛ</string>
+    <string name="joystick_value_strength">ahoɔden</string>
+    <string name="joystick_in_variable">wɔ variable mu</string>
+    <string name="brick_set_joystick_placement">Sɛ wɔka a, akwankyerɛ dua no</string>
+    <string name="joystick_placement_floating">huri kɔ nsateaa ho</string>
+    <string name="joystick_placement_following">di nsateaa akyi</string>
+    <string name="joystick_placement_fixed">tena ne baabi</string>
+    <string name="brick_set_joystick_release">Sɛ wɔgyaa mu a, akwankyerɛ dua no ti</string>
+    <string name="joystick_release_stay">tena baabi a ɛwɔ</string>
+    <string name="joystick_release_center">san kɔ mfimfini</string>
+    <string name="brick_set_joystick_directions">Ma akwankyerɛ dua no kwan</string>
+    <string name="joystick_directions_all">akwan nyinaa</string>
+    <string name="joystick_directions_eight">akwan 8</string>
+    <string name="joystick_directions_four">akwan 4</string>
+    <string name="joystick_directions_horizontal">benkum ne nifa nko ara</string>
+    <string name="joystick_directions_vertical">soro ne fam nko ara</string>
+    <string name="brick_set_joystick_dead_zone">Hyehyɛ akwankyerɛ dua no baabi a ɛnyɛ adwuma</string>
+    <string name="brick_set_joystick_sensitivity">Hyehyɛ akwankyerɛ dua no ntɛmyɛ</string>
+    <string name="brick_set_joystick_enabled">Fa akwankyerɛ dua no di so</string>
+    <string name="brick_set_joystick_vibration">Akwankyerɛ dua no wosoɔ</string>
+    <string name="brick_move_joystick_knob">Tutu akwankyerɛ dua no ti</string>
+    <string name="brick_set_joystick_size">Hyehyɛ akwankyerɛ dua no kɛseɛ</string>
+    <string name="brick_set_joystick_transparency">Hyehyɛ akwankyerɛ dua no mu hann</string>
+    <string name="brick_set_joystick_color">Hyehyɛ akwankyerɛ dua no ahosuo</string>
+    <string name="brick_set_joystick_knob_color">Hyehyɛ akwankyerɛ dua no ti ahosuo</string>
+    <string name="brick_set_joystick_style">Hyehyɛ akwankyerɛ dua no tebea</string>
+    <string name="joystick_style_arrows">agyan ka ho</string>
+    <string name="joystick_style_plain">agyan nka ho</string>
+    <string name="joystick_style_ring">kawa nko ara</string>
+    <string name="joystick_style_knob">ti nko ara</string>
+    <string name="brick_reset_joystick">San hyehyɛ akwankyerɛ dua no</string>
+    <string name="brick_hide_all_joysticks">Fa akwankyerɛ nnua nyinaa hinta</string>
+    <string name="category_video">Video</string>
+    <string name="brick_play_video">Bɔ video no</string>
+    <string name="brick_stop_video">Gyae video no</string>
+    <string name="brick_pause_video">Gyina video no so kakra</string>
+    <string name="brick_resume_video">Toa video no so</string>
+    <string name="brick_stop_all_videos">Gyae video nyinaa</string>
+    <string name="brick_place_video">Fa video no si</string>
+    <string name="brick_set_video_layer">Da video no adi</string>
+    <string name="video_layer_front">nneɛma no anim</string>
+    <string name="video_layer_back">nneɛma no akyi</string>
+    <string name="brick_set_video_transparency">Hyehyɛ video no mu hann</string>
+    <string name="brick_set_video_volume">Hyehyɛ video no nne</string>
+    <string name="brick_set_video_speed">Hyehyɛ video no ahoɔhare</string>
+    <string name="brick_set_video_repeat">Ti video no mu</string>
+    <string name="brick_jump_in_video">Huri wɔ video no mu</string>
+    <string name="brick_store_video_value">Kora video no boɔ</string>
+    <string name="video_value_position">gyinabea wɔ sekan mu</string>
+    <string name="video_value_length">tenten wɔ sekan mu</string>
+    <string name="video_value_playing">sɛ ɛrebɔ anaa</string>
+    <string name="video_missing">Video biara nni hɔ a ne ID yɛ “%1$s”. Fa ka adwuma no fael ho.</string>
+    <string name="video_unplayable">Video a ne ID yɛ “%1$s” no ntumi mmɔ.</string>
+    <string name="project_files">Adwuma no fael</string>
+    <string name="project_files_add">Fa fael ka ho</string>
+    <string name="project_files_hint">Fa video anaa fael foforɔ ka ho wɔ ha na ma fael biara ID. Blɔk no nam ID so hunu fael no.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Sesa ID</string>
+    <string name="project_files_copy_id">Kɔpi ID</string>
+    <string name="project_files_replace">Fa fael foforɔ si anan</string>
+    <string name="project_files_delete">Popa fael a ne ID yɛ “%1$s” no?</string>
+    <string name="project_files_delete_message">Blɔk a ɛwɔ ID yi renhunu fael no bio.</string>
+    <string name="project_files_error">Wɔantumi ankora fael no.</string>
+</resources>

@@ -47,24 +47,49 @@ import org.catrobat.catroid.content.bricks.BroadcastReceiverBrick;
 import org.catrobat.catroid.content.bricks.ChangeVariableBrick;
 import org.catrobat.catroid.content.bricks.CloneBrick;
 import org.catrobat.catroid.content.bricks.DeleteItemOfUserListBrick;
+import org.catrobat.catroid.content.bricks.DriveWithJoystickBrick;
+import org.catrobat.catroid.content.bricks.GlideWithJoystickBrick;
 import org.catrobat.catroid.content.bricks.HideJoystickBrick;
 import org.catrobat.catroid.content.bricks.HideTextBrick;
 import org.catrobat.catroid.content.bricks.InsertItemIntoUserListBrick;
+import org.catrobat.catroid.content.bricks.MoveAlongAxisWithJoystickBrick;
+import org.catrobat.catroid.content.bricks.MoveJoystickKnobBrick;
+import org.catrobat.catroid.content.bricks.MoveStepsWithJoystickBrick;
 import org.catrobat.catroid.content.bricks.MoveWithJoystickBrick;
 import org.catrobat.catroid.content.bricks.PlaceJoystickBrick;
 import org.catrobat.catroid.content.bricks.PlaySoundAndWaitBrick;
 import org.catrobat.catroid.content.bricks.PlaySoundBrick;
+import org.catrobat.catroid.content.bricks.PointWithJoystickBrick;
 import org.catrobat.catroid.content.bricks.ReplaceItemInUserListBrick;
+import org.catrobat.catroid.content.bricks.ResetJoystickBrick;
 import org.catrobat.catroid.content.bricks.SceneStartBrick;
 import org.catrobat.catroid.content.bricks.SceneTransitionBrick;
 import org.catrobat.catroid.content.bricks.SetBackgroundAndWaitBrick;
 import org.catrobat.catroid.content.bricks.SetBackgroundBrick;
+import org.catrobat.catroid.content.bricks.SetJoystickColorBrick;
+import org.catrobat.catroid.content.bricks.SetJoystickDeadZoneBrick;
+import org.catrobat.catroid.content.bricks.SetJoystickDirectionsBrick;
+import org.catrobat.catroid.content.bricks.SetJoystickEdgeBrick;
+import org.catrobat.catroid.content.bricks.SetJoystickEnabledBrick;
+import org.catrobat.catroid.content.bricks.SetJoystickKnobColorBrick;
+import org.catrobat.catroid.content.bricks.SetJoystickPlacementBrick;
+import org.catrobat.catroid.content.bricks.SetJoystickReleaseBrick;
+import org.catrobat.catroid.content.bricks.SetJoystickSensitivityBrick;
+import org.catrobat.catroid.content.bricks.SetJoystickSizeBrick;
+import org.catrobat.catroid.content.bricks.SetJoystickStyleBrick;
+import org.catrobat.catroid.content.bricks.SetJoystickTransparencyBrick;
+import org.catrobat.catroid.content.bricks.SetJoystickVibrationBrick;
 import org.catrobat.catroid.content.bricks.SetLookBrick;
 import org.catrobat.catroid.content.bricks.SetVariableBrick;
+import org.catrobat.catroid.content.bricks.SetVideoLayerBrick;
+import org.catrobat.catroid.content.bricks.SetVideoRepeatBrick;
 import org.catrobat.catroid.content.bricks.SetXBrick;
 import org.catrobat.catroid.content.bricks.ShowJoystickBrick;
 import org.catrobat.catroid.content.bricks.ShowTextBrick;
 import org.catrobat.catroid.content.bricks.SimulateGamepadButtonBrick;
+import org.catrobat.catroid.content.bricks.StoreJoystickValueBrick;
+import org.catrobat.catroid.content.bricks.StoreVideoValueBrick;
+import org.catrobat.catroid.content.bricks.WaitUntilJoystickBrick;
 import org.catrobat.catroid.content.bricks.WhenBackgroundChangesBrick;
 import org.catrobat.catroid.content.bricks.WhenBounceOffBrick;
 import org.catrobat.catroid.content.bricks.WhenGamepadButtonPressedBrick;
@@ -136,6 +161,43 @@ public class BrickSpinnerDefaultValueTest {
 				{"ShowJoystickBrick - R.id.brick_show_joystick_spinner", "Joystick", ShowJoystickBrick.class, R.id.brick_show_joystick_spinner, "Left"},
 				{"PlaceJoystickBrick - R.id.brick_place_joystick_spinner", "Joystick", PlaceJoystickBrick.class, R.id.brick_place_joystick_spinner, "Left"},
 				{"HideJoystickBrick - R.id.brick_hide_joystick_spinner", "Joystick", HideJoystickBrick.class, R.id.brick_hide_joystick_spinner, "Left"},
+				{"PointWithJoystickBrick - R.id.brick_point_with_joystick_spinner", "Joystick", PointWithJoystickBrick.class, R.id.brick_point_with_joystick_spinner, "Left"},
+				{"DriveWithJoystickBrick - R.id.brick_drive_with_joystick_spinner", "Joystick", DriveWithJoystickBrick.class, R.id.brick_drive_with_joystick_spinner, "Left"},
+				{"GlideWithJoystickBrick - R.id.brick_glide_with_joystick_spinner", "Joystick", GlideWithJoystickBrick.class, R.id.brick_glide_with_joystick_spinner, "Left"},
+				{"GlideWithJoystickBrick - R.id.brick_glide_with_joystick_spinner_direction", "Joystick", GlideWithJoystickBrick.class, R.id.brick_glide_with_joystick_spinner_direction, "and turn to its direction"},
+				{"MoveAlongAxisWithJoystickBrick - R.id.brick_move_along_axis_with_joystick_spinner", "Joystick", MoveAlongAxisWithJoystickBrick.class, R.id.brick_move_along_axis_with_joystick_spinner, "Left"},
+				{"MoveAlongAxisWithJoystickBrick - R.id.brick_move_along_axis_with_joystick_spinner_axis", "Joystick", MoveAlongAxisWithJoystickBrick.class, R.id.brick_move_along_axis_with_joystick_spinner_axis, "only left and right"},
+				{"MoveStepsWithJoystickBrick - R.id.brick_move_steps_with_joystick_spinner", "Joystick", MoveStepsWithJoystickBrick.class, R.id.brick_move_steps_with_joystick_spinner, "Left"},
+				{"SetJoystickEdgeBrick - R.id.brick_set_joystick_edge_spinner_edge", "Joystick", SetJoystickEdgeBrick.class, R.id.brick_set_joystick_edge_spinner_edge, "stops"},
+				{"WaitUntilJoystickBrick - R.id.brick_wait_until_joystick_spinner", "Joystick", WaitUntilJoystickBrick.class, R.id.brick_wait_until_joystick_spinner, "Left"},
+				{"WaitUntilJoystickBrick - R.id.brick_wait_until_joystick_spinner_state", "Joystick", WaitUntilJoystickBrick.class, R.id.brick_wait_until_joystick_spinner_state, "is touched"},
+				{"StoreJoystickValueBrick - R.id.brick_store_joystick_value_spinner", "Joystick", StoreJoystickValueBrick.class, R.id.brick_store_joystick_value_spinner, "Left"},
+				{"StoreJoystickValueBrick - R.id.brick_store_joystick_value_spinner_value", "Joystick", StoreJoystickValueBrick.class, R.id.brick_store_joystick_value_spinner_value, "horizontal position"},
+				{"StoreJoystickValueBrick - R.id.brick_store_joystick_value_spinner_variable", "Joystick", StoreJoystickValueBrick.class, R.id.brick_store_joystick_value_spinner_variable, "new…"},
+				{"SetJoystickPlacementBrick - R.id.brick_set_joystick_placement_spinner", "Joystick", SetJoystickPlacementBrick.class, R.id.brick_set_joystick_placement_spinner, "Left"},
+				{"SetJoystickPlacementBrick - R.id.brick_set_joystick_placement_spinner_placement", "Joystick", SetJoystickPlacementBrick.class, R.id.brick_set_joystick_placement_spinner_placement, "jumps to the finger"},
+				{"SetJoystickReleaseBrick - R.id.brick_set_joystick_release_spinner", "Joystick", SetJoystickReleaseBrick.class, R.id.brick_set_joystick_release_spinner, "Left"},
+				{"SetJoystickReleaseBrick - R.id.brick_set_joystick_release_spinner_knob", "Joystick", SetJoystickReleaseBrick.class, R.id.brick_set_joystick_release_spinner_knob, "stays where it is"},
+				{"SetJoystickDirectionsBrick - R.id.brick_set_joystick_directions_spinner", "Joystick", SetJoystickDirectionsBrick.class, R.id.brick_set_joystick_directions_spinner, "Left"},
+				{"SetJoystickDirectionsBrick - R.id.brick_set_joystick_directions_spinner_directions", "Joystick", SetJoystickDirectionsBrick.class, R.id.brick_set_joystick_directions_spinner_directions, "all directions"},
+				{"SetJoystickDeadZoneBrick - R.id.brick_set_joystick_dead_zone_spinner", "Joystick", SetJoystickDeadZoneBrick.class, R.id.brick_set_joystick_dead_zone_spinner, "Left"},
+				{"SetJoystickSensitivityBrick - R.id.brick_set_joystick_sensitivity_spinner", "Joystick", SetJoystickSensitivityBrick.class, R.id.brick_set_joystick_sensitivity_spinner, "Left"},
+				{"SetJoystickEnabledBrick - R.id.brick_set_joystick_enabled_spinner", "Joystick", SetJoystickEnabledBrick.class, R.id.brick_set_joystick_enabled_spinner, "Left"},
+				{"SetJoystickEnabledBrick - R.id.brick_set_joystick_enabled_spinner_state", "Joystick", SetJoystickEnabledBrick.class, R.id.brick_set_joystick_enabled_spinner_state, "on"},
+				{"SetJoystickVibrationBrick - R.id.brick_set_joystick_vibration_spinner", "Joystick", SetJoystickVibrationBrick.class, R.id.brick_set_joystick_vibration_spinner, "Left"},
+				{"SetJoystickVibrationBrick - R.id.brick_set_joystick_vibration_spinner_state", "Joystick", SetJoystickVibrationBrick.class, R.id.brick_set_joystick_vibration_spinner_state, "on"},
+				{"MoveJoystickKnobBrick - R.id.brick_move_joystick_knob_spinner", "Joystick", MoveJoystickKnobBrick.class, R.id.brick_move_joystick_knob_spinner, "Left"},
+				{"SetJoystickSizeBrick - R.id.brick_set_joystick_size_spinner", "Joystick", SetJoystickSizeBrick.class, R.id.brick_set_joystick_size_spinner, "Left"},
+				{"SetJoystickTransparencyBrick - R.id.brick_set_joystick_transparency_spinner", "Joystick", SetJoystickTransparencyBrick.class, R.id.brick_set_joystick_transparency_spinner, "Left"},
+				{"SetJoystickColorBrick - R.id.brick_set_joystick_color_spinner", "Joystick", SetJoystickColorBrick.class, R.id.brick_set_joystick_color_spinner, "Left"},
+				{"SetJoystickKnobColorBrick - R.id.brick_set_joystick_knob_color_spinner", "Joystick", SetJoystickKnobColorBrick.class, R.id.brick_set_joystick_knob_color_spinner, "Left"},
+				{"SetJoystickStyleBrick - R.id.brick_set_joystick_style_spinner", "Joystick", SetJoystickStyleBrick.class, R.id.brick_set_joystick_style_spinner, "Left"},
+				{"SetJoystickStyleBrick - R.id.brick_set_joystick_style_spinner_style", "Joystick", SetJoystickStyleBrick.class, R.id.brick_set_joystick_style_spinner_style, "with arrows"},
+				{"ResetJoystickBrick - R.id.brick_reset_joystick_spinner", "Joystick", ResetJoystickBrick.class, R.id.brick_reset_joystick_spinner, "Left"},
+				{"SetVideoLayerBrick - R.id.brick_set_video_layer_spinner_layer", "Video", SetVideoLayerBrick.class, R.id.brick_set_video_layer_spinner_layer, "in front of the objects"},
+				{"SetVideoRepeatBrick - R.id.brick_set_video_repeat_spinner_state", "Video", SetVideoRepeatBrick.class, R.id.brick_set_video_repeat_spinner_state, "on"},
+				{"StoreVideoValueBrick - R.id.brick_store_video_value_spinner_value", "Video", StoreVideoValueBrick.class, R.id.brick_store_video_value_spinner_value, "position in seconds"},
+				{"StoreVideoValueBrick - R.id.brick_store_video_value_spinner_variable", "Video", StoreVideoValueBrick.class, R.id.brick_store_video_value_spinner_variable, "new…"},
 				{"SimulateGamepadButtonBrick - R.id.brick_simulate_gamepad_button_spinner", "Testing", SimulateGamepadButtonBrick.class, R.id.brick_simulate_gamepad_button_spinner, "A"},
 				{"SimulateGamepadButtonBrick - R.id.brick_simulate_gamepad_button_state_spinner", "Testing", SimulateGamepadButtonBrick.class, R.id.brick_simulate_gamepad_button_state_spinner, "pressed"},
 		});

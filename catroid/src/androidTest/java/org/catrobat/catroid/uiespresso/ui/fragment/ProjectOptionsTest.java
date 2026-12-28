@@ -65,7 +65,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4;
 import androidx.test.platform.app.InstrumentationRegistry;
 
 import static org.catrobat.catroid.R.id.tab_layout;
-import static org.catrobat.catroid.common.Constants.CATROBAT_EXTENSION;
+import static org.catrobat.catroid.common.Constants.NEXTTROBAT_EXTENSION;
 import static org.catrobat.catroid.common.Constants.DOWNLOAD_DIRECTORY;
 import static org.catrobat.catroid.common.FlavoredConstants.DEFAULT_ROOT_DIRECTORY;
 import static org.catrobat.catroid.uiespresso.ui.fragment.rvutils.RecyclerViewInteractionWrapper.onRecyclerView;
@@ -306,7 +306,7 @@ public class ProjectOptionsTest {
 			String pendingToastText =
 					context.getString(R.string.notification_save_project_to_external_storage_pending);
 			File externalProjectZip = new File(DOWNLOAD_DIRECTORY,
-					project.getDirectory().getName() + CATROBAT_EXTENSION);
+					project.getDirectory().getName() + NEXTTROBAT_EXTENSION);
 			if (externalProjectZip.exists()) {
 				StorageOperations.deleteFile(externalProjectZip);
 			}

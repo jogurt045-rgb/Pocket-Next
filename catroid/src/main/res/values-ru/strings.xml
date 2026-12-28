@@ -583,7 +583,7 @@
     <string formatted="false" name="export_project">Экспортировать проект</string>
     <string formatted="false" name="error_import_project">Что-то пошло не так при импорте проектов.</string>
     <string formatted="false" name="no_projects_selected">Проекты для импорта не выбраны</string>
-    <string formatted="false" name="only_select_catrobat_files">Выберите файл проекта с расширением .catrobat</string>
+    <string formatted="false" name="only_select_catrobat_files">Выберите файл проекта с расширением .nexttrobat или .catrobat</string>
     <string formatted="false" name="error_no_files_found">Файлы проекта не найдены.</string>
     <string formatted="false" name="import_sprite_from_project_launcher">Импорт объекта из локального проекта</string>
     <!-- ProjectOptionsFragment -->

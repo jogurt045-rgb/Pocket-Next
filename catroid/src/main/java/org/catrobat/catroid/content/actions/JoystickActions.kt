@@ -24,6 +24,8 @@
 package org.catrobat.catroid.content.actions
 
 import android.util.Log
+import com.badlogic.gdx.graphics.Color
+import com.badlogic.gdx.scenes.scene2d.Action
 import com.badlogic.gdx.scenes.scene2d.actions.TemporalAction
 import org.catrobat.catroid.content.Scope
 import org.catrobat.catroid.formulaeditor.Formula
@@ -31,6 +33,8 @@ import org.catrobat.catroid.formulaeditor.InterpretationException
 import org.catrobat.catroid.gamepad.GamepadStick
 import org.catrobat.catroid.stage.StageActivity
 import org.catrobat.catroid.stage.joystick.JoystickController
+import org.catrobat.catroid.stage.joystick.JoystickState
+import org.catrobat.catroid.utils.ShowTextUtils
 
 /** An action on the on-screen joystick whose stable ID is [stick], see [GamepadStick.fromId]. */
 abstract class JoystickAction : TemporalAction() {
@@ -87,5 +91,40 @@ class StopMovingWithJoystickAction : TemporalAction() {
     override fun update(percent: Float) {
         val sprite = scope?.sprite ?: return
         StageActivity.stageListener?.joystickController?.stopMoving(sprite)
+    }
+}
+
+/** What a joystick brick does. */
+fun interface JoystickCommand {
+    fun JoystickCall.run()
+}
+
+/** What a [JoystickCommand] works with when its brick runs. */
+class JoystickCall(val controller: JoystickController, val stick: GamepadStick, private val scope: Scope?) {
+    fun number(formula: Formula): Float = formula.interpretFloat(scope)
+
+    /** The color that [formula] names like "#FF0000", or `null` if it names none. */
+    fun color(formula: Formula): Color? = formula.interpretString(scope)
+        ?.takeIf { ShowTextUtils.isValidColorString(it) }
+        ?.let { Color.valueOf(it) }
+}
+
+/** Runs the command of a joystick brick. */
+class JoystickCommandAction : JoystickAction() {
+    var command: JoystickCommand? = null
+
+    override fun run(controller: JoystickController, gamepadStick: GamepadStick) {
+        command?.run { JoystickCall(controller, gamepadStick, scope).run() }
+    }
+}
+
+class WaitUntilJoystickAction : Action() {
+    var stick: String? = null
+    var state = JoystickState.TOUCHED
+
+    override fun act(delta: Float): Boolean {
+        val gamepadStick = GamepadStick.fromId(stick) ?: return true
+        val controller = StageActivity.stageListener?.joystickController ?: return true
+        return controller.isIn(gamepadStick, state)
     }
 }

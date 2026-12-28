@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">ജോയ്സ്റ്റിക്ക് കൊണ്ട് ദിശ മാറ്റുക</string>
+    <string name="brick_drive_with_joystick">ജോയ്സ്റ്റിക്ക് കൊണ്ട് ഓടിക്കുക</string>
+    <string name="joystick_turn_speed">തിരിയൽ</string>
+    <string name="brick_glide_with_joystick">ജോയ്സ്റ്റിക്ക് കൊണ്ട് തെന്നി നീങ്ങുക</string>
+    <string name="joystick_acceleration">ത്വരണം</string>
+    <string name="brick_move_along_axis_with_joystick">ജോയ്സ്റ്റിക്ക് കൊണ്ട് ഒരു ദിശയിൽ മാത്രം നീങ്ങുക</string>
+    <string name="brick_move_steps_with_joystick">ജോയ്സ്റ്റിക്ക് കൊണ്ട് ഒരു തവണ നീങ്ങുക</string>
+    <string name="joystick_steps">ചുവടുകൾ</string>
+    <string name="brick_set_joystick_speed">ജോയ്സ്റ്റിക്കിന്റെ വേഗത സജ്ജമാക്കുക</string>
+    <string name="brick_change_joystick_speed">ജോയ്സ്റ്റിക്കിന്റെ വേഗത മാറ്റുക</string>
+    <string name="brick_set_joystick_edge">അരികിൽ ജോയ്സ്റ്റിക്ക് ചലനം</string>
+    <string name="joystick_edge_stop">നിൽക്കുന്നു</string>
+    <string name="joystick_edge_wrap">മറുവശത്തുനിന്ന് തിരിച്ചുവരുന്നു</string>
+    <string name="joystick_edge_leave">തുടരുന്നു</string>
+    <string name="brick_wait_until_joystick">കാത്തിരിക്കുക: ജോയ്സ്റ്റിക്ക്</string>
+    <string name="joystick_state_touched">തൊടുന്നതുവരെ</string>
+    <string name="joystick_state_moved">നീക്കുന്നതുവരെ</string>
+    <string name="joystick_state_released">വിടുന്നതുവരെ</string>
+    <string name="brick_store_joystick_value">ജോയ്സ്റ്റിക്കിന്റെ മൂല്യം സൂക്ഷിക്കുക</string>
+    <string name="joystick_value_x">തിരശ്ചീന സ്ഥാനം</string>
+    <string name="joystick_value_y">ലംബ സ്ഥാനം</string>
+    <string name="joystick_value_direction">ദിശ</string>
+    <string name="joystick_value_strength">ശക്തി</string>
+    <string name="joystick_in_variable">വേരിയബിളിൽ</string>
+    <string name="brick_set_joystick_placement">തൊടുമ്പോൾ ജോയ്സ്റ്റിക്ക്</string>
+    <string name="joystick_placement_floating">വിരലിലേക്ക് ചാടുന്നു</string>
+    <string name="joystick_placement_following">വിരലിനെ പിന്തുടരുന്നു</string>
+    <string name="joystick_placement_fixed">അതിന്റെ സ്ഥാനത്ത് നിൽക്കുന്നു</string>
+    <string name="brick_set_joystick_release">വിടുമ്പോൾ ജോയ്സ്റ്റിക്കിന്റെ പിടി</string>
+    <string name="joystick_release_stay">ഉള്ളിടത്ത് നിൽക്കുന്നു</string>
+    <string name="joystick_release_center">നടുവിലേക്ക് മടങ്ങുന്നു</string>
+    <string name="brick_set_joystick_directions">ജോയ്സ്റ്റിക്കിന് അനുവദിക്കുക</string>
+    <string name="joystick_directions_all">എല്ലാ ദിശകളും</string>
+    <string name="joystick_directions_eight">8 ദിശകൾ</string>
+    <string name="joystick_directions_four">4 ദിശകൾ</string>
+    <string name="joystick_directions_horizontal">ഇടത്തും വലത്തും മാത്രം</string>
+    <string name="joystick_directions_vertical">മുകളിലും താഴെയും മാത്രം</string>
+    <string name="brick_set_joystick_dead_zone">ജോയ്സ്റ്റിക്കിന്റെ നിഷ്ക്രിയ മേഖല സജ്ജമാക്കുക</string>
+    <string name="brick_set_joystick_sensitivity">ജോയ്സ്റ്റിക്കിന്റെ സംവേദനക്ഷമത സജ്ജമാക്കുക</string>
+    <string name="brick_set_joystick_enabled">ജോയ്സ്റ്റിക്ക് കൊണ്ടുള്ള നിയന്ത്രണം</string>
+    <string name="brick_set_joystick_vibration">ജോയ്സ്റ്റിക്കിന്റെ കമ്പനം</string>
+    <string name="brick_move_joystick_knob">ജോയ്സ്റ്റിക്കിന്റെ പിടി നീക്കുക</string>
+    <string name="brick_set_joystick_size">ജോയ്സ്റ്റിക്കിന്റെ വലുപ്പം സജ്ജമാക്കുക</string>
+    <string name="brick_set_joystick_transparency">ജോയ്സ്റ്റിക്കിന്റെ സുതാര്യത സജ്ജമാക്കുക</string>
+    <string name="brick_set_joystick_color">ജോയ്സ്റ്റിക്കിന്റെ നിറം സജ്ജമാക്കുക</string>
+    <string name="brick_set_joystick_knob_color">ജോയ്സ്റ്റിക്ക് പിടിയുടെ നിറം സജ്ജമാക്കുക</string>
+    <string name="brick_set_joystick_style">ജോയ്സ്റ്റിക്കിന്റെ രൂപം സജ്ജമാക്കുക</string>
+    <string name="joystick_style_arrows">അമ്പടയാളങ്ങളോടെ</string>
+    <string name="joystick_style_plain">അമ്പടയാളങ്ങളില്ലാതെ</string>
+    <string name="joystick_style_ring">വളയം മാത്രം</string>
+    <string name="joystick_style_knob">പിടി മാത്രം</string>
+    <string name="brick_reset_joystick">ജോയ്സ്റ്റിക്ക് പുനഃസജ്ജമാക്കുക</string>
+    <string name="brick_hide_all_joysticks">എല്ലാ ജോയ്സ്റ്റിക്കുകളും മറയ്ക്കുക</string>
+    <string name="category_video">വീഡിയോ</string>
+    <string name="brick_play_video">വീഡിയോ പ്ലേ ചെയ്യുക</string>
+    <string name="brick_stop_video">വീഡിയോ നിർത്തുക</string>
+    <string name="brick_pause_video">വീഡിയോ പോസ് ചെയ്യുക</string>
+    <string name="brick_resume_video">വീഡിയോ തുടരുക</string>
+    <string name="brick_stop_all_videos">എല്ലാ വീഡിയോകളും നിർത്തുക</string>
+    <string name="brick_place_video">വീഡിയോ വയ്ക്കുക</string>
+    <string name="brick_set_video_layer">വീഡിയോ കാണിക്കുക</string>
+    <string name="video_layer_front">വസ്തുക്കൾക്ക് മുന്നിൽ</string>
+    <string name="video_layer_back">വസ്തുക്കൾക്ക് പിന്നിൽ</string>
+    <string name="brick_set_video_transparency">വീഡിയോയുടെ സുതാര്യത സജ്ജമാക്കുക</string>
+    <string name="brick_set_video_volume">വീഡിയോയുടെ ശബ്ദം സജ്ജമാക്കുക</string>
+    <string name="brick_set_video_speed">വീഡിയോയുടെ വേഗത സജ്ജമാക്കുക</string>
+    <string name="brick_set_video_repeat">വീഡിയോ ആവർത്തിക്കുക</string>
+    <string name="brick_jump_in_video">വീഡിയോയിൽ ചാടുക</string>
+    <string name="brick_store_video_value">വീഡിയോ മൂല്യം സൂക്ഷിക്കുക</string>
+    <string name="video_value_position">സ്ഥാനം (സെക്കൻഡിൽ)</string>
+    <string name="video_value_length">ദൈർഘ്യം (സെക്കൻഡിൽ)</string>
+    <string name="video_value_playing">അത് പ്ലേ ചെയ്യുന്നുണ്ടോ</string>
+    <string name="video_missing">“%1$s” എന്ന ID ഉള്ള വീഡിയോ ഇല്ല. അത് പ്രോജക്റ്റ് ഫയലുകളിൽ ചേർക്കുക.</string>
+    <string name="video_unplayable">“%1$s” എന്ന ID ഉള്ള വീഡിയോ പ്ലേ ചെയ്യാനാവില്ല.</string>
+    <string name="project_files">പ്രോജക്റ്റ് ഫയലുകൾ</string>
+    <string name="project_files_add">ഫയൽ ചേർക്കുക</string>
+    <string name="project_files_hint">ഇവിടെ വീഡിയോകളോ മറ്റ് ഫയലുകളോ ചേർത്ത് ഓരോ ഫയലിനും ഒരു ID നൽകുക. ബ്ലോക്കുകൾ ID ഉപയോഗിച്ച് ഫയൽ കണ്ടെത്തുന്നു.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">ID മാറ്റുക</string>
+    <string name="project_files_copy_id">ID പകർത്തുക</string>
+    <string name="project_files_replace">ഫയൽ മാറ്റിസ്ഥാപിക്കുക</string>
+    <string name="project_files_delete">“%1$s” എന്ന ID ഉള്ള ഫയൽ ഇല്ലാതാക്കണോ?</string>
+    <string name="project_files_delete_message">ഈ ID ഉള്ള ബ്ലോക്കുകൾക്ക് ഇനി ഫയൽ കണ്ടെത്താനാവില്ല.</string>
+    <string name="project_files_error">ഫയൽ സംരക്ഷിക്കാനായില്ല.</string>
+</resources>

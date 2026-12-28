@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Mga brush</string>
+    <string name="brush_group_all">Lahat</string>
+    <string name="brush_group_basic">Batayan</string>
+    <string name="brush_group_sketch">Pag-sketch</string>
+    <string name="brush_group_ink">Tinta</string>
+    <string name="brush_group_paint">Pintura</string>
+    <string name="brush_group_air">Airbrush</string>
+    <string name="brush_group_light">Liwanag</string>
+    <string name="brush_group_nature">Kalikasan</string>
+    <string name="brush_group_pattern">Mga disenyo</string>
+    <string name="brush_group_stamp">Mga selyo</string>
+    <string name="brush_pen">Panulat</string>
+    <string name="brush_fineliner">Fineliner</string>
+    <string name="brush_ballpoint">Bolpen</string>
+    <string name="brush_felt_tip">Felt-tip pen</string>
+    <string name="brush_marker">Marker</string>
+    <string name="brush_highlighter">Highlighter</string>
+    <string name="brush_pencil">Lapis</string>
+    <string name="brush_mechanical_pencil">Mechanical pencil</string>
+    <string name="brush_soft_pencil">Malambot na lapis</string>
+    <string name="brush_graphite">Grapayt</string>
+    <string name="brush_charcoal">Uling</string>
+    <string name="brush_chalk">Tisa</string>
+    <string name="brush_crayon">Krayola</string>
+    <string name="brush_pastel">Pastel</string>
+    <string name="brush_ink_pen">Panulat na may tinta</string>
+    <string name="brush_comic">Tinta ng komiks</string>
+    <string name="brush_brush_pen">Brush pen</string>
+    <string name="brush_calligraphy">Kaligrapiya</string>
+    <string name="brush_broad_nib">Malapad na dulo</string>
+    <string name="brush_quill">Panulat na balahibo</string>
+    <string name="brush_dry_ink">Tuyong tinta</string>
+    <string name="brush_ink_drops">Patak ng tinta</string>
+    <string name="brush_oil">Pinturang langis</string>
+    <string name="brush_acrylic">Akrilik</string>
+    <string name="brush_gouache">Gouache</string>
+    <string name="brush_wash">Malabnaw na pintura</string>
+    <string name="brush_dry_brush">Tuyong brush</string>
+    <string name="brush_bristles">Mga hibla</string>
+    <string name="brush_fan">Pamaypay na brush</string>
+    <string name="brush_sponge">Espongha</string>
+    <string name="brush_palette_knife">Palette knife</string>
+    <string name="brush_roller">Roller</string>
+    <string name="brush_airbrush">Airbrush</string>
+    <string name="brush_soft_round">Malambot na bilog</string>
+    <string name="brush_spray_paint">Spray paint</string>
+    <string name="brush_splatter">Tilamsik</string>
+    <string name="brush_smoke">Usok</string>
+    <string name="brush_clouds">Mga ulap</string>
+    <string name="brush_mist">Ambon</string>
+    <string name="brush_neon">Neon</string>
+    <string name="brush_glow">Ningning</string>
+    <string name="brush_laser">Laser</string>
+    <string name="brush_lightning">Kidlat</string>
+    <string name="brush_fire">Apoy</string>
+    <string name="brush_sparkles">Mga kislap</string>
+    <string name="brush_stardust">Alikabok ng bituin</string>
+    <string name="brush_rainbow">Bahaghari</string>
+    <string name="brush_galaxy">Galaksiya</string>
+    <string name="brush_grass">Damo</string>
+    <string name="brush_leaves">Mga dahon</string>
+    <string name="brush_vine">Baging</string>
+    <string name="brush_flowers">Mga bulaklak</string>
+    <string name="brush_petals">Mga talulot</string>
+    <string name="brush_butterflies">Mga paruparo</string>
+    <string name="brush_snow">Niyebe</string>
+    <string name="brush_rain">Ulan</string>
+    <string name="brush_bubbles">Mga bula</string>
+    <string name="brush_fur">Balahibo</string>
+    <string name="brush_dashes">Mga gitling</string>
+    <string name="brush_dots">Mga tuldok</string>
+    <string name="brush_double_line">Dobleng linya</string>
+    <string name="brush_wave">Alon</string>
+    <string name="brush_zigzag">Sigsag</string>
+    <string name="brush_braid">Tirintas</string>
+    <string name="brush_spring">Spring</string>
+    <string name="brush_chain">Kadena</string>
+    <string name="brush_stitches">Mga tahi</string>
+    <string name="brush_rails">Riles</string>
+    <string name="brush_arrows">Mga arrow</string>
+    <string name="brush_rings">Mga singsing</string>
+    <string name="brush_hearts">Mga puso</string>
+    <string name="brush_stars">Mga bituin</string>
+    <string name="brush_confetti">Confetti</string>
+    <string name="brush_paws">Mga bakas ng paa</string>
+    <string name="brush_notes">Mga nota</string>
+    <string name="brush_pixels">Mga pixel</string>
+    <string name="brush_triangles">Mga tatsulok</string>
+    <string name="button_vector">Vector</string>
+    <string name="vector_select">Pumili ng mga hugis</string>
+    <string name="vector_nodes">I-edit ang mga punto</string>
+    <string name="vector_pen">Panulat: mag-tap para magdagdag ng punto</string>
+    <string name="vector_pencil">Malayang gumuhit</string>
+    <string name="vector_line">Linya</string>
+    <string name="vector_rectangle">Parihaba</string>
+    <string name="vector_ellipse">Ellipse</string>
+    <string name="vector_triangle">Tatsulok</string>
+    <string name="vector_star">Bituin</string>
+    <string name="vector_heart">Puso</string>
+    <string name="vector_fill">Punan</string>
+    <string name="vector_stroke">Balangkas</string>
+    <string name="vector_width">Lapad ng balangkas</string>
+    <string name="vector_finish">Tapusin ang path</string>
+    <string name="vector_corner">Gawing sulok</string>
+    <string name="vector_smooth">Pakinisin</string>
+    <string name="vector_close_path">Isara ang path</string>
+    <string name="vector_open_path">Buksan ang path</string>
+    <string name="vector_front">Dalhin sa harap</string>
+    <string name="vector_back">Ipadala sa likod</string>
+    <string name="vector_group">Pagsamahin</string>
+    <string name="vector_ungroup">Paghiwalayin</string>
+    <string name="vector_duplicate">Doblehin</string>
+    <string name="vector_delete">Burahin</string>
+    <string name="svg_import">Mag-import ng SVG</string>
+    <string name="svg_export">Mag-export ng SVG</string>
+    <string name="svg_exported">Na-save ang SVG file</string>
+    <string name="svg_error">Hindi mabuksan ang SVG file na ito</string>
+    <string name="svg_export_error">Hindi ma-save ang SVG file</string>
+    <string name="svg_incomplete">Hindi isinama ang ilang bahagi ng SVG file, halimbawa ang mga teksto o epekto</string>
+</resources>

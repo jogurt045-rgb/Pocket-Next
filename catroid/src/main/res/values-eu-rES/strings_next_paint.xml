@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Pintzelak</string>
+    <string name="brush_group_all">Guztiak</string>
+    <string name="brush_group_basic">Oinarrizkoak</string>
+    <string name="brush_group_sketch">Zirriborroa</string>
+    <string name="brush_group_ink">Tinta</string>
+    <string name="brush_group_paint">Pintura</string>
+    <string name="brush_group_air">Aerografoa</string>
+    <string name="brush_group_light">Argia</string>
+    <string name="brush_group_nature">Natura</string>
+    <string name="brush_group_pattern">Ereduak</string>
+    <string name="brush_group_stamp">Zigiluak</string>
+    <string name="brush_pen">Luma</string>
+    <string name="brush_fineliner">Errotuladore fina</string>
+    <string name="brush_ballpoint">Boligrafoa</string>
+    <string name="brush_felt_tip">Errotuladorea</string>
+    <string name="brush_marker">Markatzailea</string>
+    <string name="brush_highlighter">Nabarmentzekoa</string>
+    <string name="brush_pencil">Arkatza</string>
+    <string name="brush_mechanical_pencil">Arkatz mekanikoa</string>
+    <string name="brush_soft_pencil">Arkatz biguna</string>
+    <string name="brush_graphite">Grafitoa</string>
+    <string name="brush_charcoal">Ikatz-ziria</string>
+    <string name="brush_chalk">Klariona</string>
+    <string name="brush_crayon">Argizari-margoa</string>
+    <string name="brush_pastel">Pastela</string>
+    <string name="brush_ink_pen">Tinta-luma</string>
+    <string name="brush_comic">Komiki-tinta</string>
+    <string name="brush_brush_pen">Pintzel-luma</string>
+    <string name="brush_calligraphy">Kaligrafia</string>
+    <string name="brush_broad_nib">Punta zabala</string>
+    <string name="brush_quill">Hegazti-luma</string>
+    <string name="brush_dry_ink">Tinta lehorra</string>
+    <string name="brush_ink_drops">Tinta tantak</string>
+    <string name="brush_oil">Olio-pintura</string>
+    <string name="brush_acrylic">Akrilikoa</string>
+    <string name="brush_gouache">Gouachea</string>
+    <string name="brush_wash">Tinta urtua</string>
+    <string name="brush_dry_brush">Pintzel lehorra</string>
+    <string name="brush_bristles">Zurdak</string>
+    <string name="brush_fan">Haizemaile-pintzela</string>
+    <string name="brush_sponge">Belakia</string>
+    <string name="brush_palette_knife">Espatula</string>
+    <string name="brush_roller">Arrabola</string>
+    <string name="brush_airbrush">Aerografoa</string>
+    <string name="brush_soft_round">Biribil leuna</string>
+    <string name="brush_spray_paint">Spray-pintura</string>
+    <string name="brush_splatter">Zipriztinak</string>
+    <string name="brush_smoke">Kea</string>
+    <string name="brush_clouds">Hodeiak</string>
+    <string name="brush_mist">Lainoa</string>
+    <string name="brush_neon">Neona</string>
+    <string name="brush_glow">Distira</string>
+    <string name="brush_laser">Laserra</string>
+    <string name="brush_lightning">Tximista</string>
+    <string name="brush_fire">Sua</string>
+    <string name="brush_sparkles">Txinpartak</string>
+    <string name="brush_stardust">Izar-hautsa</string>
+    <string name="brush_rainbow">Ortzadarra</string>
+    <string name="brush_galaxy">Galaxia</string>
+    <string name="brush_grass">Belarra</string>
+    <string name="brush_leaves">Hostoak</string>
+    <string name="brush_vine">Igokaria</string>
+    <string name="brush_flowers">Loreak</string>
+    <string name="brush_petals">Petaloak</string>
+    <string name="brush_butterflies">Tximeletak</string>
+    <string name="brush_snow">Elurra</string>
+    <string name="brush_rain">Euria</string>
+    <string name="brush_bubbles">Burbuilak</string>
+    <string name="brush_fur">Larrua</string>
+    <string name="brush_dashes">Marratxoak</string>
+    <string name="brush_dots">Puntuak</string>
+    <string name="brush_double_line">Lerro bikoitza</string>
+    <string name="brush_wave">Uhina</string>
+    <string name="brush_zigzag">Sigi-saga</string>
+    <string name="brush_braid">Txirikorda</string>
+    <string name="brush_spring">Malgukia</string>
+    <string name="brush_chain">Katea</string>
+    <string name="brush_stitches">Puntadak</string>
+    <string name="brush_rails">Errailak</string>
+    <string name="brush_arrows">Geziak</string>
+    <string name="brush_rings">Eraztunak</string>
+    <string name="brush_hearts">Bihotzak</string>
+    <string name="brush_stars">Izarrak</string>
+    <string name="brush_confetti">Konfetia</string>
+    <string name="brush_paws">Hankak</string>
+    <string name="brush_notes">Notak</string>
+    <string name="brush_pixels">Pixelak</string>
+    <string name="brush_triangles">Triangeluak</string>
+    <string name="button_vector">Bektorea</string>
+    <string name="vector_select">Hautatu formak</string>
+    <string name="vector_nodes">Editatu puntuak</string>
+    <string name="vector_pen">Luma: sakatu puntuak gehitzeko</string>
+    <string name="vector_pencil">Marraztu askatasunez</string>
+    <string name="vector_line">Lerroa</string>
+    <string name="vector_rectangle">Laukizuzena</string>
+    <string name="vector_ellipse">Elipsea</string>
+    <string name="vector_triangle">Triangelua</string>
+    <string name="vector_star">Izarra</string>
+    <string name="vector_heart">Bihotza</string>
+    <string name="vector_fill">Betegarria</string>
+    <string name="vector_stroke">Ertza</string>
+    <string name="vector_width">Ertzaren zabalera</string>
+    <string name="vector_finish">Amaitu bidea</string>
+    <string name="vector_corner">Egin izkina</string>
+    <string name="vector_smooth">Leundu</string>
+    <string name="vector_close_path">Itxi bidea</string>
+    <string name="vector_open_path">Ireki bidea</string>
+    <string name="vector_front">Ekarri aurrera</string>
+    <string name="vector_back">Bidali atzera</string>
+    <string name="vector_group">Taldekatu</string>
+    <string name="vector_ungroup">Banandu taldea</string>
+    <string name="vector_duplicate">Bikoiztu</string>
+    <string name="vector_delete">Ezabatu</string>
+    <string name="svg_import">Inportatu SVG</string>
+    <string name="svg_export">Esportatu SVG</string>
+    <string name="svg_exported">SVG fitxategia gorde da</string>
+    <string name="svg_error">Ezin izan da SVG fitxategi hau ireki</string>
+    <string name="svg_export_error">Ezin izan da SVG fitxategia gorde</string>
+    <string name="svg_incomplete">SVG fitxategiaren zati batzuk, adibidez testuak edo efektuak, kanpoan utzi dira</string>
+</resources>

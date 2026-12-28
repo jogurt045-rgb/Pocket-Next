@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Peg med joystick</string>
+    <string name="brick_drive_with_joystick">Kør med joystick</string>
+    <string name="joystick_turn_speed">drejehastighed</string>
+    <string name="brick_glide_with_joystick">Glid med joystick</string>
+    <string name="joystick_acceleration">acceleration</string>
+    <string name="brick_move_along_axis_with_joystick">Bevæg kun i én retning med joystick</string>
+    <string name="brick_move_steps_with_joystick">Bevæg én gang med joystick</string>
+    <string name="joystick_steps">trin</string>
+    <string name="brick_set_joystick_speed">Indstil joystickfart</string>
+    <string name="brick_change_joystick_speed">Ændr joystickfart</string>
+    <string name="brick_set_joystick_edge">Ved kanten: joystickbevægelse</string>
+    <string name="joystick_edge_stop">stopper</string>
+    <string name="joystick_edge_wrap">kommer tilbage på den anden side</string>
+    <string name="joystick_edge_leave">fortsætter</string>
+    <string name="brick_wait_until_joystick">Vent, til joystick</string>
+    <string name="joystick_state_touched">røres</string>
+    <string name="joystick_state_moved">bevæges</string>
+    <string name="joystick_state_released">slippes</string>
+    <string name="brick_store_joystick_value">Gem værdi af joystick</string>
+    <string name="joystick_value_x">vandret position</string>
+    <string name="joystick_value_y">lodret position</string>
+    <string name="joystick_value_direction">retning</string>
+    <string name="joystick_value_strength">styrke</string>
+    <string name="joystick_in_variable">i variabel</string>
+    <string name="brick_set_joystick_placement">Ved berøring: joystick</string>
+    <string name="joystick_placement_floating">hopper til fingeren</string>
+    <string name="joystick_placement_following">følger fingeren</string>
+    <string name="joystick_placement_fixed">bliver på sin plads</string>
+    <string name="brick_set_joystick_release">Når den slippes: knap på joystick</string>
+    <string name="joystick_release_stay">bliver, hvor den er</string>
+    <string name="joystick_release_center">vender tilbage til midten</string>
+    <string name="brick_set_joystick_directions">Tillad for joystick</string>
+    <string name="joystick_directions_all">alle retninger</string>
+    <string name="joystick_directions_eight">8 retninger</string>
+    <string name="joystick_directions_four">4 retninger</string>
+    <string name="joystick_directions_horizontal">kun venstre og højre</string>
+    <string name="joystick_directions_vertical">kun op og ned</string>
+    <string name="brick_set_joystick_dead_zone">Indstil dødzone for joystick</string>
+    <string name="brick_set_joystick_sensitivity">Indstil følsomhed for joystick</string>
+    <string name="brick_set_joystick_enabled">Styring med joystick</string>
+    <string name="brick_set_joystick_vibration">Vibration for joystick</string>
+    <string name="brick_move_joystick_knob">Bevæg knap på joystick</string>
+    <string name="brick_set_joystick_size">Indstil størrelse på joystick</string>
+    <string name="brick_set_joystick_transparency">Indstil gennemsigtighed for joystick</string>
+    <string name="brick_set_joystick_color">Indstil farve på joystick</string>
+    <string name="brick_set_joystick_knob_color">Indstil knapfarve på joystick</string>
+    <string name="brick_set_joystick_style">Indstil udseende af joystick</string>
+    <string name="joystick_style_arrows">med pile</string>
+    <string name="joystick_style_plain">uden pile</string>
+    <string name="joystick_style_ring">kun ring</string>
+    <string name="joystick_style_knob">kun knap</string>
+    <string name="brick_reset_joystick">Nulstil joystick</string>
+    <string name="brick_hide_all_joysticks">Skjul alle joysticks</string>
+    <string name="category_video">Video</string>
+    <string name="brick_play_video">Afspil video</string>
+    <string name="brick_stop_video">Stop video</string>
+    <string name="brick_pause_video">Sæt video på pause</string>
+    <string name="brick_resume_video">Fortsæt video</string>
+    <string name="brick_stop_all_videos">Stop alle videoer</string>
+    <string name="brick_place_video">Placér video</string>
+    <string name="brick_set_video_layer">Vis video</string>
+    <string name="video_layer_front">foran objekterne</string>
+    <string name="video_layer_back">bag objekterne</string>
+    <string name="brick_set_video_transparency">Indstil videoens gennemsigtighed</string>
+    <string name="brick_set_video_volume">Indstil videoens lydstyrke</string>
+    <string name="brick_set_video_speed">Indstil videoens fart</string>
+    <string name="brick_set_video_repeat">Gentag video</string>
+    <string name="brick_jump_in_video">Spring i video</string>
+    <string name="brick_store_video_value">Gem værdi af video</string>
+    <string name="video_value_position">position i sekunder</string>
+    <string name="video_value_length">længde i sekunder</string>
+    <string name="video_value_playing">om den afspilles</string>
+    <string name="video_missing">Der er ingen video med ID’et “%1$s”. Føj den til projektfilerne.</string>
+    <string name="video_unplayable">Videoen med ID’et “%1$s” kan ikke afspilles.</string>
+    <string name="project_files">Projektfiler</string>
+    <string name="project_files_add">Tilføj fil</string>
+    <string name="project_files_hint">Tilføj videoer eller andre filer her, og giv hver fil et ID. Blokke finder filen ved hjælp af dens ID.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Skift ID</string>
+    <string name="project_files_copy_id">Kopiér ID</string>
+    <string name="project_files_replace">Erstat fil</string>
+    <string name="project_files_delete">Slet filen med ID’et “%1$s”?</string>
+    <string name="project_files_delete_message">Blokke med dette ID vil ikke længere kunne finde filen.</string>
+    <string name="project_files_error">Filen kunne ikke gemmes.</string>
+</resources>

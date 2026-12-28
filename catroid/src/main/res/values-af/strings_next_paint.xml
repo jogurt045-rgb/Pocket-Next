@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Kwaste</string>
+    <string name="brush_group_all">Alles</string>
+    <string name="brush_group_basic">Basies</string>
+    <string name="brush_group_sketch">Skets</string>
+    <string name="brush_group_ink">Ink</string>
+    <string name="brush_group_paint">Verf</string>
+    <string name="brush_group_air">Lugkwas</string>
+    <string name="brush_group_light">Lig</string>
+    <string name="brush_group_nature">Natuur</string>
+    <string name="brush_group_pattern">Patrone</string>
+    <string name="brush_group_stamp">Stempels</string>
+    <string name="brush_pen">Pen</string>
+    <string name="brush_fineliner">Fynpuntpen</string>
+    <string name="brush_ballpoint">Balpuntpen</string>
+    <string name="brush_felt_tip">Viltpen</string>
+    <string name="brush_marker">Merker</string>
+    <string name="brush_highlighter">Glimpen</string>
+    <string name="brush_pencil">Potlood</string>
+    <string name="brush_mechanical_pencil">Drukpotlood</string>
+    <string name="brush_soft_pencil">Sagte potlood</string>
+    <string name="brush_graphite">Grafiet</string>
+    <string name="brush_charcoal">Houtskool</string>
+    <string name="brush_chalk">Kryt</string>
+    <string name="brush_crayon">Waskryt</string>
+    <string name="brush_pastel">Pastel</string>
+    <string name="brush_ink_pen">Inkpen</string>
+    <string name="brush_comic">Strokiesink</string>
+    <string name="brush_brush_pen">Kwaspen</string>
+    <string name="brush_calligraphy">Kalligrafie</string>
+    <string name="brush_broad_nib">Breë punt</string>
+    <string name="brush_quill">Veerpen</string>
+    <string name="brush_dry_ink">Droë ink</string>
+    <string name="brush_ink_drops">Inkdruppels</string>
+    <string name="brush_oil">Olieverf</string>
+    <string name="brush_acrylic">Akriel</string>
+    <string name="brush_gouache">Gouache</string>
+    <string name="brush_wash">Wassing</string>
+    <string name="brush_dry_brush">Droë kwas</string>
+    <string name="brush_bristles">Borsels</string>
+    <string name="brush_fan">Waaierkwas</string>
+    <string name="brush_sponge">Spons</string>
+    <string name="brush_palette_knife">Paletmes</string>
+    <string name="brush_roller">Verfroller</string>
+    <string name="brush_airbrush">Lugkwas</string>
+    <string name="brush_soft_round">Sag en rond</string>
+    <string name="brush_spray_paint">Spuitverf</string>
+    <string name="brush_splatter">Spatsels</string>
+    <string name="brush_smoke">Rook</string>
+    <string name="brush_clouds">Wolke</string>
+    <string name="brush_mist">Mis</string>
+    <string name="brush_neon">Neon</string>
+    <string name="brush_glow">Gloed</string>
+    <string name="brush_laser">Laser</string>
+    <string name="brush_lightning">Weerlig</string>
+    <string name="brush_fire">Vuur</string>
+    <string name="brush_sparkles">Vonkels</string>
+    <string name="brush_stardust">Sterrestof</string>
+    <string name="brush_rainbow">Reënboog</string>
+    <string name="brush_galaxy">Sterrestelsel</string>
+    <string name="brush_grass">Gras</string>
+    <string name="brush_leaves">Blare</string>
+    <string name="brush_vine">Rank</string>
+    <string name="brush_flowers">Blomme</string>
+    <string name="brush_petals">Blomblare</string>
+    <string name="brush_butterflies">Skoenlappers</string>
+    <string name="brush_snow">Sneeu</string>
+    <string name="brush_rain">Reën</string>
+    <string name="brush_bubbles">Borrels</string>
+    <string name="brush_fur">Pels</string>
+    <string name="brush_dashes">Strepies</string>
+    <string name="brush_dots">Kolletjies</string>
+    <string name="brush_double_line">Dubbele lyn</string>
+    <string name="brush_wave">Golf</string>
+    <string name="brush_zigzag">Sigsag</string>
+    <string name="brush_braid">Vlegsel</string>
+    <string name="brush_spring">Springveer</string>
+    <string name="brush_chain">Ketting</string>
+    <string name="brush_stitches">Steke</string>
+    <string name="brush_rails">Spoorlyn</string>
+    <string name="brush_arrows">Pyle</string>
+    <string name="brush_rings">Ringe</string>
+    <string name="brush_hearts">Harte</string>
+    <string name="brush_stars">Sterre</string>
+    <string name="brush_confetti">Konfetti</string>
+    <string name="brush_paws">Pote</string>
+    <string name="brush_notes">Note</string>
+    <string name="brush_pixels">Pixels</string>
+    <string name="brush_triangles">Driehoeke</string>
+    <string name="button_vector">Vektor</string>
+    <string name="vector_select">Kies vorms</string>
+    <string name="vector_nodes">Wysig punte</string>
+    <string name="vector_pen">Pen: tik om punte by te voeg</string>
+    <string name="vector_pencil">Teken vry</string>
+    <string name="vector_line">Lyn</string>
+    <string name="vector_rectangle">Reghoek</string>
+    <string name="vector_ellipse">Ellips</string>
+    <string name="vector_triangle">Driehoek</string>
+    <string name="vector_star">Ster</string>
+    <string name="vector_heart">Hart</string>
+    <string name="vector_fill">Vulling</string>
+    <string name="vector_stroke">Buitelyn</string>
+    <string name="vector_width">Buitelynwydte</string>
+    <string name="vector_finish">Voltooi pad</string>
+    <string name="vector_corner">Maak hoek</string>
+    <string name="vector_smooth">Maak glad</string>
+    <string name="vector_close_path">Sluit pad</string>
+    <string name="vector_open_path">Maak pad oop</string>
+    <string name="vector_front">Bring na voor</string>
+    <string name="vector_back">Stuur na agter</string>
+    <string name="vector_group">Groepeer</string>
+    <string name="vector_ungroup">Ontgroepeer</string>
+    <string name="vector_duplicate">Dupliseer</string>
+    <string name="vector_delete">Skrap</string>
+    <string name="svg_import">Voer SVG in</string>
+    <string name="svg_export">Voer SVG uit</string>
+    <string name="svg_exported">SVG-lêer gestoor</string>
+    <string name="svg_error">Hierdie SVG-lêer kon nie oopgemaak word nie</string>
+    <string name="svg_export_error">Die SVG-lêer kon nie gestoor word nie</string>
+    <string name="svg_incomplete">Sommige dele van die SVG-lêer, byvoorbeeld tekste of effekte, is weggelaat</string>
+</resources>

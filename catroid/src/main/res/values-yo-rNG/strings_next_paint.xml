@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Àwọn búrọ́ọ̀ṣì</string>
+    <string name="brush_group_all">Gbogbo rẹ̀</string>
+    <string name="brush_group_basic">Ìpìlẹ̀</string>
+    <string name="brush_group_sketch">Àwòrán àkọ́kọ́</string>
+    <string name="brush_group_ink">Yíǹkì</string>
+    <string name="brush_group_paint">Ọ̀dà</string>
+    <string name="brush_group_air">Búrọ́ọ̀ṣì afẹ́fẹ́</string>
+    <string name="brush_group_light">Ìmọ́lẹ̀</string>
+    <string name="brush_group_nature">Ìṣẹ̀dá</string>
+    <string name="brush_group_pattern">Àwọn bátànì</string>
+    <string name="brush_group_stamp">Òǹtẹ̀</string>
+    <string name="brush_pen">Kálàmù</string>
+    <string name="brush_fineliner">Kálàmù tínrín</string>
+    <string name="brush_ballpoint">Báírò</string>
+    <string name="brush_felt_tip">Kálàmù onífẹ́lítì</string>
+    <string name="brush_marker">Máákà</string>
+    <string name="brush_highlighter">Máákà ìtàn-án</string>
+    <string name="brush_pencil">Pẹ́ńsùlù</string>
+    <string name="brush_mechanical_pencil">Pẹ́ńsùlù ẹ̀rọ</string>
+    <string name="brush_soft_pencil">Pẹ́ńsùlù rírọ̀</string>
+    <string name="brush_graphite">Gíráfáìtì</string>
+    <string name="brush_charcoal">Èédú</string>
+    <string name="brush_chalk">Ṣọ́ọ̀kì</string>
+    <string name="brush_crayon">Kíráyọ́nù</string>
+    <string name="brush_pastel">Pásítẹ́lì</string>
+    <string name="brush_ink_pen">Kálàmù yíǹkì</string>
+    <string name="brush_comic">Yíǹkì kọ́míìkì</string>
+    <string name="brush_brush_pen">Kálàmù búrọ́ọ̀ṣì</string>
+    <string name="brush_calligraphy">Ìkọ̀wé ẹlẹ́wà</string>
+    <string name="brush_broad_nib">Ẹnu fífẹ̀</string>
+    <string name="brush_quill">Kálàmù ìyẹ́</string>
+    <string name="brush_dry_ink">Yíǹkì gbígbẹ</string>
+    <string name="brush_ink_drops">Ẹ̀kán yíǹkì</string>
+    <string name="brush_oil">Ọ̀dà olóròóró</string>
+    <string name="brush_acrylic">Ákírílíìkì</string>
+    <string name="brush_gouache">Gúáàṣì</string>
+    <string name="brush_wash">Ọ̀dà fífẹ́lẹ́</string>
+    <string name="brush_dry_brush">Búrọ́ọ̀ṣì gbígbẹ</string>
+    <string name="brush_bristles">Irun búrọ́ọ̀ṣì</string>
+    <string name="brush_fan">Búrọ́ọ̀ṣì abẹ̀bẹ̀</string>
+    <string name="brush_sponge">Kànrìnkàn</string>
+    <string name="brush_palette_knife">Ọ̀bẹ ọ̀dà</string>
+    <string name="brush_roller">Rólà</string>
+    <string name="brush_airbrush">Búrọ́ọ̀ṣì afẹ́fẹ́</string>
+    <string name="brush_soft_round">Róbótó rírọ̀</string>
+    <string name="brush_spray_paint">Ọ̀dà fífọ́n</string>
+    <string name="brush_splatter">Ìtàsánsán</string>
+    <string name="brush_smoke">Èéfín</string>
+    <string name="brush_clouds">Àwọsánmà</string>
+    <string name="brush_mist">Ìkúùkù</string>
+    <string name="brush_neon">Níọ́nù</string>
+    <string name="brush_glow">Dídán</string>
+    <string name="brush_laser">Lésà</string>
+    <string name="brush_lightning">Mọ̀nàmọ́ná</string>
+    <string name="brush_fire">Iná</string>
+    <string name="brush_sparkles">Ìtànṣán</string>
+    <string name="brush_stardust">Eruku ìràwọ̀</string>
+    <string name="brush_rainbow">Òṣùmàrè</string>
+    <string name="brush_galaxy">Ìṣùpọ̀ ìràwọ̀</string>
+    <string name="brush_grass">Koríko</string>
+    <string name="brush_leaves">Ewé</string>
+    <string name="brush_vine">Ìtàkùn</string>
+    <string name="brush_flowers">Òdòdó</string>
+    <string name="brush_petals">Ewé òdòdó</string>
+    <string name="brush_butterflies">Labalábá</string>
+    <string name="brush_snow">Yìnyín</string>
+    <string name="brush_rain">Òjò</string>
+    <string name="brush_bubbles">Ìfófò</string>
+    <string name="brush_fur">Irun ẹranko</string>
+    <string name="brush_dashes">Ìlà kéékèèké</string>
+    <string name="brush_dots">Àmì tó-tò-tó</string>
+    <string name="brush_double_line">Ìlà méjì</string>
+    <string name="brush_wave">Ìgbì</string>
+    <string name="brush_zigzag">Wọ́gọwọ̀gọ</string>
+    <string name="brush_braid">Dídì</string>
+    <string name="brush_spring">Sípíríǹgì</string>
+    <string name="brush_chain">Ẹ̀wọ̀n</string>
+    <string name="brush_stitches">Ìránṣọ</string>
+    <string name="brush_rails">Ojú irin</string>
+    <string name="brush_arrows">Ọfà</string>
+    <string name="brush_rings">Òrùka</string>
+    <string name="brush_hearts">Ọkàn</string>
+    <string name="brush_stars">Ìràwọ̀</string>
+    <string name="brush_confetti">Kọ̀nfẹ́tì</string>
+    <string name="brush_paws">Àtẹ́lẹsẹ̀ ẹranko</string>
+    <string name="brush_notes">Àmì orin</string>
+    <string name="brush_pixels">Píkísẹ́lì</string>
+    <string name="brush_triangles">Onígun mẹ́ta</string>
+    <string name="button_vector">Fẹ́kítọ̀</string>
+    <string name="vector_select">Yan àwọn ìrísí</string>
+    <string name="vector_nodes">Ṣàtúnṣe àwọn ojúàmì</string>
+    <string name="vector_pen">Kálàmù: tẹ̀ láti fi ojúàmì kún un</string>
+    <string name="vector_pencil">Yàwòrán ní òmìnira</string>
+    <string name="vector_line">Ìlà</string>
+    <string name="vector_rectangle">Onígun mẹ́rin gígùn</string>
+    <string name="vector_ellipse">Ẹlíìpù</string>
+    <string name="vector_triangle">Onígun mẹ́ta</string>
+    <string name="vector_star">Ìràwọ̀</string>
+    <string name="vector_heart">Ọkàn</string>
+    <string name="vector_fill">Ìkún</string>
+    <string name="vector_stroke">Ìlà etí</string>
+    <string name="vector_width">Fífẹ̀ ìlà etí</string>
+    <string name="vector_finish">Parí ipa ọ̀nà</string>
+    <string name="vector_corner">Sọ ọ́ di igun</string>
+    <string name="vector_smooth">Mú un jọ̀lọ̀</string>
+    <string name="vector_close_path">Ti ipa ọ̀nà</string>
+    <string name="vector_open_path">Ṣí ipa ọ̀nà</string>
+    <string name="vector_front">Mú wá síwájú</string>
+    <string name="vector_back">Fi ránṣẹ́ sẹ́yìn</string>
+    <string name="vector_group">Kó jọ</string>
+    <string name="vector_ungroup">Tú ká</string>
+    <string name="vector_duplicate">Ṣe ẹ̀dà</string>
+    <string name="vector_delete">Pa rẹ́</string>
+    <string name="svg_import">Kó SVG wọlé</string>
+    <string name="svg_export">Kó SVG jáde</string>
+    <string name="svg_exported">A ti fi fáìlì SVG pamọ́</string>
+    <string name="svg_error">A kò lè ṣí fáìlì SVG yìí</string>
+    <string name="svg_export_error">A kò lè fi fáìlì SVG náà pamọ́</string>
+    <string name="svg_incomplete">A yọ àwọn apá kan fáìlì SVG sílẹ̀, bí àpẹẹrẹ ọ̀rọ̀ tàbí ipa àrà</string>
+</resources>

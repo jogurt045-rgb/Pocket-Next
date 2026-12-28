@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Orientatu joystickarekin</string>
+    <string name="brick_drive_with_joystick">Gidatu joystickarekin</string>
+    <string name="joystick_turn_speed">biratze-abiadura</string>
+    <string name="brick_glide_with_joystick">Irristatu joystickarekin</string>
+    <string name="joystick_acceleration">azelerazioa</string>
+    <string name="brick_move_along_axis_with_joystick">Mugitu ardatz bakarrean joystickarekin</string>
+    <string name="brick_move_steps_with_joystick">Mugitu behin joystickarekin</string>
+    <string name="joystick_steps">urrats</string>
+    <string name="brick_set_joystick_speed">Ezarri joystickaren abiadura</string>
+    <string name="brick_change_joystick_speed">Aldatu joystickaren abiadura</string>
+    <string name="brick_set_joystick_edge">Ertzean, joystick bidezko mugimendua</string>
+    <string name="joystick_edge_stop">gelditzen da</string>
+    <string name="joystick_edge_wrap">beste aldetik itzultzen da</string>
+    <string name="joystick_edge_leave">jarraitzen du</string>
+    <string name="brick_wait_until_joystick">Itxaron joysticka</string>
+    <string name="joystick_state_touched">ukitu arte</string>
+    <string name="joystick_state_moved">mugitu arte</string>
+    <string name="joystick_state_released">askatu arte</string>
+    <string name="brick_store_joystick_value">Gorde joystickaren balioa</string>
+    <string name="joystick_value_x">posizio horizontala</string>
+    <string name="joystick_value_y">posizio bertikala</string>
+    <string name="joystick_value_direction">norabidea</string>
+    <string name="joystick_value_strength">indarra</string>
+    <string name="joystick_in_variable">aldagaian</string>
+    <string name="brick_set_joystick_placement">Ukitzean, joysticka</string>
+    <string name="joystick_placement_floating">hatzera joaten da</string>
+    <string name="joystick_placement_following">hatzari jarraitzen dio</string>
+    <string name="joystick_placement_fixed">bere lekuan geratzen da</string>
+    <string name="brick_set_joystick_release">Askatzean, joystickaren heldulekua</string>
+    <string name="joystick_release_stay">dagoen lekuan geratzen da</string>
+    <string name="joystick_release_center">erdira itzultzen da</string>
+    <string name="brick_set_joystick_directions">Baimendu joystickarentzat</string>
+    <string name="joystick_directions_all">norabide guztiak</string>
+    <string name="joystick_directions_eight">8 norabide</string>
+    <string name="joystick_directions_four">4 norabide</string>
+    <string name="joystick_directions_horizontal">ezker-eskuin soilik</string>
+    <string name="joystick_directions_vertical">gora-behera soilik</string>
+    <string name="brick_set_joystick_dead_zone">Ezarri joystickaren eremu hila</string>
+    <string name="brick_set_joystick_sensitivity">Ezarri joystickaren sentikortasuna</string>
+    <string name="brick_set_joystick_enabled">Joystick bidezko kontrola</string>
+    <string name="brick_set_joystick_vibration">Joystickaren bibrazioa</string>
+    <string name="brick_move_joystick_knob">Mugitu joystickaren heldulekua</string>
+    <string name="brick_set_joystick_size">Ezarri joystickaren tamaina</string>
+    <string name="brick_set_joystick_transparency">Ezarri joystickaren gardentasuna</string>
+    <string name="brick_set_joystick_color">Ezarri joystickaren kolorea</string>
+    <string name="brick_set_joystick_knob_color">Ezarri joystickaren heldulekuaren kolorea</string>
+    <string name="brick_set_joystick_style">Ezarri joystickaren itxura</string>
+    <string name="joystick_style_arrows">geziekin</string>
+    <string name="joystick_style_plain">gezirik gabe</string>
+    <string name="joystick_style_ring">eraztuna soilik</string>
+    <string name="joystick_style_knob">heldulekua soilik</string>
+    <string name="brick_reset_joystick">Berrezarri joysticka</string>
+    <string name="brick_hide_all_joysticks">Ezkutatu joystick guztiak</string>
+    <string name="category_video">Bideoa</string>
+    <string name="brick_play_video">Erreproduzitu bideoa</string>
+    <string name="brick_stop_video">Gelditu bideoa</string>
+    <string name="brick_pause_video">Pausatu bideoa</string>
+    <string name="brick_resume_video">Jarraitu bideoa</string>
+    <string name="brick_stop_all_videos">Gelditu bideo guztiak</string>
+    <string name="brick_place_video">Kokatu bideoa</string>
+    <string name="brick_set_video_layer">Erakutsi bideoa</string>
+    <string name="video_layer_front">objektuen aurrean</string>
+    <string name="video_layer_back">objektuen atzean</string>
+    <string name="brick_set_video_transparency">Ezarri bideoaren gardentasuna</string>
+    <string name="brick_set_video_volume">Ezarri bideoaren bolumena</string>
+    <string name="brick_set_video_speed">Ezarri bideoaren abiadura</string>
+    <string name="brick_set_video_repeat">Errepikatu bideoa</string>
+    <string name="brick_jump_in_video">Egin jauzi bideoan</string>
+    <string name="brick_store_video_value">Gorde bideoaren balioa</string>
+    <string name="video_value_position">posizioa segundotan</string>
+    <string name="video_value_length">iraupena segundotan</string>
+    <string name="video_value_playing">erreproduzitzen ari den</string>
+    <string name="video_missing">Ez dago «%1$s» IDa duen bideorik. Gehitu proiektuko fitxategietara.</string>
+    <string name="video_unplayable">Ezin da «%1$s» IDa duen bideoa erreproduzitu.</string>
+    <string name="project_files">Proiektuko fitxategiak</string>
+    <string name="project_files_add">Gehitu fitxategia</string>
+    <string name="project_files_hint">Gehitu hemen bideoak edo beste fitxategi batzuk, eta eman ID bat bakoitzari. Blokeek IDaren bidez aurkitzen dute fitxategia.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Aldatu IDa</string>
+    <string name="project_files_copy_id">Kopiatu IDa</string>
+    <string name="project_files_replace">Ordeztu fitxategia</string>
+    <string name="project_files_delete">«%1$s» IDa duen fitxategia ezabatu?</string>
+    <string name="project_files_delete_message">ID hau duten blokeek ez dute fitxategia aurkituko.</string>
+    <string name="project_files_error">Ezin izan da fitxategia gorde.</string>
+</resources>

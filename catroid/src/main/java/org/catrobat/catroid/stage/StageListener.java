@@ -80,6 +80,10 @@ import org.catrobat.catroid.stage.gamepad.GamepadUsage;
 import org.catrobat.catroid.stage.joystick.JoystickController;
 import org.catrobat.catroid.stage.joystick.JoystickInputProcessor;
 import org.catrobat.catroid.stage.joystick.JoystickRenderer;
+import org.catrobat.catroid.stage.video.StageVideos;
+import org.catrobat.catroid.stage.video.VideoController;
+import org.catrobat.catroid.stage.video.VideoLayer;
+import org.catrobat.catroid.stage.video.VideoRenderer;
 import org.catrobat.catroid.io.SoundManager;
 import org.catrobat.catroid.physics.PhysicsDebugSettings;
 import org.catrobat.catroid.physics.PhysicsLook;
@@ -103,6 +107,7 @@ import java.util.Objects;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.VisibleForTesting;
+import kotlin.Unit;
 import kotlinx.coroutines.GlobalScope;
 
 import static org.catrobat.catroid.common.Constants.SCREENSHOT_AUTOMATIC_FILE_NAME;
@@ -175,6 +180,9 @@ public class StageListener implements ApplicationListener {
 	public boolean axesOn = false;
 	private static final Color AXIS_COLOR = new Color(0xff000cff);
 
+	private static final long JOYSTICK_VIBRATION_MILLISECONDS = 25;
+
+	private static final int Z_LAYER_VIDEO = 1;
 	private static final int Z_LAYER_PEN_ACTOR = 1;
 	private static final int Z_LAYER_EMBROIDERY_ACTOR = 2;
 	private static final int Z_LAYER_PLOT_ACTOR = 3;
@@ -190,8 +198,11 @@ public class StageListener implements ApplicationListener {
 
 	private final GamepadInput gamepadInput = new GamepadInput();
 	private volatile GamepadUsage gamepadUsage;
-	private final JoystickController joystickController = new JoystickController(gamepadInput);
+	private final JoystickController joystickController = new JoystickController(gamepadInput,
+			StageListener::vibrateForJoystick);
 	private final JoystickRenderer joystickRenderer = new JoystickRenderer();
+	private final VideoController videoController = StageVideos.createController();
+	private final VideoRenderer videoRenderer = new VideoRenderer(videoController);
 	private final StageExitController stageExitController = new StageExitController(() -> project,
 			this::getGamepadUsage);
 
@@ -218,6 +229,7 @@ public class StageListener implements ApplicationListener {
 			stage.getRoot().clear();
 		}
 		joystickController.startScene(scene.getName(), virtualWidth, virtualHeight);
+		videoController.startScene(scene.getName());
 		initScreenMode();
 		initStageInputListener();
 		screenshotSaver = new ScreenshotSaver(Gdx.files, getScreenshotPath(), screenshotWidth,
@@ -320,6 +332,10 @@ public class StageListener implements ApplicationListener {
 		EmbroideryActor embroideryActor = new EmbroideryActor(screenRatio, embroideryPatternManager, shapeRenderer);
 		stage.addActor(embroideryActor);
 		embroideryActor.setZIndex(Z_LAYER_EMBROIDERY_ACTOR);
+
+		VideoLayer videoLayer = new VideoLayer(videoRenderer, virtualWidth, virtualHeight);
+		stage.addActor(videoLayer);
+		videoLayer.setZIndex(Z_LAYER_VIDEO);
 	}
 
 	public void cloneSpriteAndAddToStage(Sprite cloneMe) {
@@ -353,7 +369,7 @@ public class StageListener implements ApplicationListener {
 		}
 		boolean removedSprite = sprites.remove(sprite);
 		if (removedSprite) {
-			joystickController.stopMoving(sprite);
+			joystickController.remove(sprite);
 			sprite.look.remove();
 			sprite.invalidate();
 		}
@@ -462,6 +478,7 @@ public class StageListener implements ApplicationListener {
 			create();
 		} else {
 			joystickController.continueScene(scene.getName());
+			videoController.continueScene(scene.getName());
 			resume();
 		}
 		initInputProcessor();
@@ -594,6 +611,7 @@ public class StageListener implements ApplicationListener {
 			SoundManager.getInstance().clear();
 			gamepadInput.reset();
 			joystickController.reset();
+			videoController.reset();
 
 			physicsWorld = scene.resetPhysicsWorld();
 
@@ -636,6 +654,7 @@ public class StageListener implements ApplicationListener {
 
 			float deltaTime = Gdx.graphics.getDeltaTime();
 			joystickController.onFrame(deltaTime);
+			videoController.onFrame();
 
 			float optimizedDeltaTime = deltaTime / deltaActionTimeDivisor;
 			long timeBeforeActionsUpdate = SystemClock.uptimeMillis();
@@ -658,6 +677,7 @@ public class StageListener implements ApplicationListener {
 
 		if (!finished) {
 			stage.draw();
+			videoRenderer.draw(true, camera, virtualWidth, virtualHeight);
 			joystickRenderer.draw(joystickController.getVisibleJoysticks(), camera);
 			firstFrameDrawn = true;
 		}
@@ -771,6 +791,8 @@ public class StageListener implements ApplicationListener {
 		font.dispose();
 		axes.dispose();
 		joystickRenderer.dispose();
+		videoController.reset();
+		videoRenderer.dispose();
 
 		disposeTextures();
 		disposeClonedSprites();
@@ -913,9 +935,22 @@ public class StageListener implements ApplicationListener {
 		return gamepadInput;
 	}
 
+	private static Unit vibrateForJoystick() {
+		VibrationManager vibrationManager = StageActivity.getActiveVibrationManager();
+		if (vibrationManager != null) {
+			vibrationManager.vibrateFor(JOYSTICK_VIBRATION_MILLISECONDS);
+		}
+		return Unit.INSTANCE;
+	}
+
 	@NonNull
 	public JoystickController getJoystickController() {
 		return joystickController;
+	}
+
+	@NonNull
+	public VideoController getVideoController() {
+		return videoController;
 	}
 
 	/** The gamepad elements of the running project, which do not change while the stage runs. */

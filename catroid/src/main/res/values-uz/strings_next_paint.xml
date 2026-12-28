@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Moʻyqalamlar</string>
+    <string name="brush_group_all">Barchasi</string>
+    <string name="brush_group_basic">Asosiy</string>
+    <string name="brush_group_sketch">Eskiz</string>
+    <string name="brush_group_ink">Siyoh</string>
+    <string name="brush_group_paint">Boʻyoq</string>
+    <string name="brush_group_air">Aerograf</string>
+    <string name="brush_group_light">Yorugʻlik</string>
+    <string name="brush_group_nature">Tabiat</string>
+    <string name="brush_group_pattern">Naqshlar</string>
+    <string name="brush_group_stamp">Muhrlar</string>
+    <string name="brush_pen">Ruchka</string>
+    <string name="brush_fineliner">Ingichka ruchka</string>
+    <string name="brush_ballpoint">Sharikli ruchka</string>
+    <string name="brush_felt_tip">Flomaster</string>
+    <string name="brush_marker">Marker</string>
+    <string name="brush_highlighter">Matn markeri</string>
+    <string name="brush_pencil">Qalam</string>
+    <string name="brush_mechanical_pencil">Mexanik qalam</string>
+    <string name="brush_soft_pencil">Yumshoq qalam</string>
+    <string name="brush_graphite">Grafit</string>
+    <string name="brush_charcoal">Koʻmir</string>
+    <string name="brush_chalk">Boʻr</string>
+    <string name="brush_crayon">Mum qalam</string>
+    <string name="brush_pastel">Pastel</string>
+    <string name="brush_ink_pen">Siyohli ruchka</string>
+    <string name="brush_comic">Komiks siyohi</string>
+    <string name="brush_brush_pen">Moʻyqalam-ruchka</string>
+    <string name="brush_calligraphy">Xattotlik</string>
+    <string name="brush_broad_nib">Keng uch</string>
+    <string name="brush_quill">Pat qalam</string>
+    <string name="brush_dry_ink">Quruq siyoh</string>
+    <string name="brush_ink_drops">Siyoh tomchilari</string>
+    <string name="brush_oil">Moyboʻyoq</string>
+    <string name="brush_acrylic">Akril</string>
+    <string name="brush_gouache">Guash</string>
+    <string name="brush_wash">Suyuq boʻyoq</string>
+    <string name="brush_dry_brush">Quruq moʻyqalam</string>
+    <string name="brush_bristles">Tuklar</string>
+    <string name="brush_fan">Yelpigʻich moʻyqalam</string>
+    <string name="brush_sponge">Shimgich</string>
+    <string name="brush_palette_knife">Palitra pichogʻi</string>
+    <string name="brush_roller">Valik</string>
+    <string name="brush_airbrush">Aerograf</string>
+    <string name="brush_soft_round">Yumshoq dumaloq</string>
+    <string name="brush_spray_paint">Purkagich boʻyoq</string>
+    <string name="brush_splatter">Sachratqi</string>
+    <string name="brush_smoke">Tutun</string>
+    <string name="brush_clouds">Bulutlar</string>
+    <string name="brush_mist">Tuman</string>
+    <string name="brush_neon">Neon</string>
+    <string name="brush_glow">Shuʼla</string>
+    <string name="brush_laser">Lazer</string>
+    <string name="brush_lightning">Chaqmoq</string>
+    <string name="brush_fire">Olov</string>
+    <string name="brush_sparkles">Uchqunlar</string>
+    <string name="brush_stardust">Yulduz changi</string>
+    <string name="brush_rainbow">Kamalak</string>
+    <string name="brush_galaxy">Galaktika</string>
+    <string name="brush_grass">Oʻt</string>
+    <string name="brush_leaves">Barglar</string>
+    <string name="brush_vine">Tok novdasi</string>
+    <string name="brush_flowers">Gullar</string>
+    <string name="brush_petals">Gulbarglar</string>
+    <string name="brush_butterflies">Kapalaklar</string>
+    <string name="brush_snow">Qor</string>
+    <string name="brush_rain">Yomgʻir</string>
+    <string name="brush_bubbles">Pufakchalar</string>
+    <string name="brush_fur">Moʻyna</string>
+    <string name="brush_dashes">Chiziqchalar</string>
+    <string name="brush_dots">Nuqtalar</string>
+    <string name="brush_double_line">Qoʻsh chiziq</string>
+    <string name="brush_wave">Toʻlqin</string>
+    <string name="brush_zigzag">Zigzag</string>
+    <string name="brush_braid">Oʻrim</string>
+    <string name="brush_spring">Prujina</string>
+    <string name="brush_chain">Zanjir</string>
+    <string name="brush_stitches">Choklar</string>
+    <string name="brush_rails">Relslar</string>
+    <string name="brush_arrows">Strelkalar</string>
+    <string name="brush_rings">Halqalar</string>
+    <string name="brush_hearts">Yuraklar</string>
+    <string name="brush_stars">Yulduzlar</string>
+    <string name="brush_confetti">Konfetti</string>
+    <string name="brush_paws">Panjalar</string>
+    <string name="brush_notes">Notalar</string>
+    <string name="brush_pixels">Piksellar</string>
+    <string name="brush_triangles">Uchburchaklar</string>
+    <string name="button_vector">Vektor</string>
+    <string name="vector_select">Shakllarni tanlash</string>
+    <string name="vector_nodes">Nuqtalarni tahrirlash</string>
+    <string name="vector_pen">Ruchka: nuqta qoʻshish uchun bosing</string>
+    <string name="vector_pencil">Erkin chizish</string>
+    <string name="vector_line">Chiziq</string>
+    <string name="vector_rectangle">Toʻgʻri toʻrtburchak</string>
+    <string name="vector_ellipse">Ellips</string>
+    <string name="vector_triangle">Uchburchak</string>
+    <string name="vector_star">Yulduz</string>
+    <string name="vector_heart">Yurak</string>
+    <string name="vector_fill">Toʻldirish</string>
+    <string name="vector_stroke">Kontur</string>
+    <string name="vector_width">Kontur kengligi</string>
+    <string name="vector_finish">Yoʻlni yakunlash</string>
+    <string name="vector_corner">Burchak qilish</string>
+    <string name="vector_smooth">Silliqlash</string>
+    <string name="vector_close_path">Yoʻlni yopish</string>
+    <string name="vector_open_path">Yoʻlni ochish</string>
+    <string name="vector_front">Oldinga chiqarish</string>
+    <string name="vector_back">Orqaga yuborish</string>
+    <string name="vector_group">Guruhlash</string>
+    <string name="vector_ungroup">Guruhdan chiqarish</string>
+    <string name="vector_duplicate">Nusxalash</string>
+    <string name="vector_delete">Oʻchirish</string>
+    <string name="svg_import">SVG import qilish</string>
+    <string name="svg_export">SVG eksport qilish</string>
+    <string name="svg_exported">SVG fayl saqlandi</string>
+    <string name="svg_error">Bu SVG faylni ochib boʻlmadi</string>
+    <string name="svg_export_error">SVG faylni saqlab boʻlmadi</string>
+    <string name="svg_incomplete">SVG faylning ayrim qismlari, masalan matnlar yoki effektlar, tashlab ketildi</string>
+</resources>

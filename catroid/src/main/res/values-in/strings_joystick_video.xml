@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Menghadap dengan joystick</string>
+    <string name="brick_drive_with_joystick">Mengemudi dengan joystick</string>
+    <string name="joystick_turn_speed">kecepatan putar</string>
+    <string name="brick_glide_with_joystick">Meluncur dengan joystick</string>
+    <string name="joystick_acceleration">percepatan</string>
+    <string name="brick_move_along_axis_with_joystick">Bergerak satu arah saja dengan joystick</string>
+    <string name="brick_move_steps_with_joystick">Bergerak sekali dengan joystick</string>
+    <string name="joystick_steps">langkah</string>
+    <string name="brick_set_joystick_speed">Atur kecepatan joystick</string>
+    <string name="brick_change_joystick_speed">Ubah kecepatan joystick</string>
+    <string name="brick_set_joystick_edge">Di tepi, gerakan joystick</string>
+    <string name="joystick_edge_stop">berhenti</string>
+    <string name="joystick_edge_wrap">kembali dari sisi lain</string>
+    <string name="joystick_edge_leave">berlanjut</string>
+    <string name="brick_wait_until_joystick">Tunggu sampai joystick</string>
+    <string name="joystick_state_touched">disentuh</string>
+    <string name="joystick_state_moved">digerakkan</string>
+    <string name="joystick_state_released">dilepas</string>
+    <string name="brick_store_joystick_value">Simpan nilai joystick</string>
+    <string name="joystick_value_x">posisi horizontal</string>
+    <string name="joystick_value_y">posisi vertikal</string>
+    <string name="joystick_value_direction">arah</string>
+    <string name="joystick_value_strength">kekuatan</string>
+    <string name="joystick_in_variable">dalam variabel</string>
+    <string name="brick_set_joystick_placement">Saat disentuh, joystick</string>
+    <string name="joystick_placement_floating">melompat ke jari</string>
+    <string name="joystick_placement_following">mengikuti jari</string>
+    <string name="joystick_placement_fixed">tetap di tempatnya</string>
+    <string name="brick_set_joystick_release">Saat dilepas, tuas joystick</string>
+    <string name="joystick_release_stay">tetap di tempatnya</string>
+    <string name="joystick_release_center">kembali ke tengah</string>
+    <string name="brick_set_joystick_directions">Izinkan untuk joystick</string>
+    <string name="joystick_directions_all">semua arah</string>
+    <string name="joystick_directions_eight">8 arah</string>
+    <string name="joystick_directions_four">4 arah</string>
+    <string name="joystick_directions_horizontal">hanya kiri dan kanan</string>
+    <string name="joystick_directions_vertical">hanya atas dan bawah</string>
+    <string name="brick_set_joystick_dead_zone">Atur zona mati joystick</string>
+    <string name="brick_set_joystick_sensitivity">Atur kepekaan joystick</string>
+    <string name="brick_set_joystick_enabled">Kontrol dengan joystick</string>
+    <string name="brick_set_joystick_vibration">Getaran joystick</string>
+    <string name="brick_move_joystick_knob">Gerakkan tuas joystick</string>
+    <string name="brick_set_joystick_size">Atur ukuran joystick</string>
+    <string name="brick_set_joystick_transparency">Atur transparansi joystick</string>
+    <string name="brick_set_joystick_color">Atur warna joystick</string>
+    <string name="brick_set_joystick_knob_color">Atur warna tuas joystick</string>
+    <string name="brick_set_joystick_style">Atur tampilan joystick</string>
+    <string name="joystick_style_arrows">dengan panah</string>
+    <string name="joystick_style_plain">tanpa panah</string>
+    <string name="joystick_style_ring">hanya cincin</string>
+    <string name="joystick_style_knob">hanya tuas</string>
+    <string name="brick_reset_joystick">Atur ulang joystick</string>
+    <string name="brick_hide_all_joysticks">Sembunyikan semua joystick</string>
+    <string name="category_video">Video</string>
+    <string name="brick_play_video">Putar video</string>
+    <string name="brick_stop_video">Hentikan video</string>
+    <string name="brick_pause_video">Jeda video</string>
+    <string name="brick_resume_video">Lanjutkan video</string>
+    <string name="brick_stop_all_videos">Hentikan semua video</string>
+    <string name="brick_place_video">Tempatkan video</string>
+    <string name="brick_set_video_layer">Tampilkan video</string>
+    <string name="video_layer_front">di depan objek</string>
+    <string name="video_layer_back">di belakang objek</string>
+    <string name="brick_set_video_transparency">Atur transparansi video</string>
+    <string name="brick_set_video_volume">Atur volume video</string>
+    <string name="brick_set_video_speed">Atur kecepatan video</string>
+    <string name="brick_set_video_repeat">Ulangi video</string>
+    <string name="brick_jump_in_video">Lompat di video</string>
+    <string name="brick_store_video_value">Simpan nilai video</string>
+    <string name="video_value_position">posisi dalam detik</string>
+    <string name="video_value_length">durasi dalam detik</string>
+    <string name="video_value_playing">apakah sedang diputar</string>
+    <string name="video_missing">Tidak ada video dengan ID “%1$s”. Tambahkan ke berkas proyek.</string>
+    <string name="video_unplayable">Video dengan ID “%1$s” tidak dapat diputar.</string>
+    <string name="project_files">Berkas proyek</string>
+    <string name="project_files_add">Tambah berkas</string>
+    <string name="project_files_hint">Tambahkan video atau berkas lain di sini dan beri setiap berkas sebuah ID. Blok menemukan berkas lewat ID-nya.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Ubah ID</string>
+    <string name="project_files_copy_id">Salin ID</string>
+    <string name="project_files_replace">Ganti berkas</string>
+    <string name="project_files_delete">Hapus berkas dengan ID “%1$s”?</string>
+    <string name="project_files_delete_message">Blok dengan ID ini tidak akan menemukan berkas lagi.</string>
+    <string name="project_files_error">Berkas tidak dapat disimpan.</string>
+</resources>

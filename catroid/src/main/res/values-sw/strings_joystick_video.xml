@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Elekea kwa kijiti cha kuongoza</string>
+    <string name="brick_drive_with_joystick">Endesha kwa kijiti cha kuongoza</string>
+    <string name="joystick_turn_speed">kasi ya kugeuka</string>
+    <string name="brick_glide_with_joystick">Teleza kwa kijiti cha kuongoza</string>
+    <string name="joystick_acceleration">mchapuko</string>
+    <string name="brick_move_along_axis_with_joystick">Songa upande mmoja tu kwa kijiti cha kuongoza</string>
+    <string name="brick_move_steps_with_joystick">Songa mara moja kwa kijiti cha kuongoza</string>
+    <string name="joystick_steps">hatua</string>
+    <string name="brick_set_joystick_speed">Weka kasi ya kijiti cha kuongoza</string>
+    <string name="brick_change_joystick_speed">Badilisha kasi ya kijiti cha kuongoza</string>
+    <string name="brick_set_joystick_edge">Ukingoni, mwendo wa kijiti cha kuongoza</string>
+    <string name="joystick_edge_stop">husimama</string>
+    <string name="joystick_edge_wrap">hurudi kutoka upande mwingine</string>
+    <string name="joystick_edge_leave">huendelea</string>
+    <string name="brick_wait_until_joystick">Subiri hadi kijiti cha kuongoza</string>
+    <string name="joystick_state_touched">kiguswe</string>
+    <string name="joystick_state_moved">kisogezwe</string>
+    <string name="joystick_state_released">kiachwe</string>
+    <string name="brick_store_joystick_value">Hifadhi thamani ya kijiti cha kuongoza</string>
+    <string name="joystick_value_x">nafasi ya mlalo</string>
+    <string name="joystick_value_y">nafasi ya wima</string>
+    <string name="joystick_value_direction">mwelekeo</string>
+    <string name="joystick_value_strength">nguvu</string>
+    <string name="joystick_in_variable">katika kigeu</string>
+    <string name="brick_set_joystick_placement">Kikiguswa, kijiti cha kuongoza</string>
+    <string name="joystick_placement_floating">huruka hadi kwenye kidole</string>
+    <string name="joystick_placement_following">hufuata kidole</string>
+    <string name="joystick_placement_fixed">hubaki mahali pake</string>
+    <string name="brick_set_joystick_release">Kikiachwa, kitufe cha kijiti cha kuongoza</string>
+    <string name="joystick_release_stay">hubaki kilipo</string>
+    <string name="joystick_release_center">hurudi katikati</string>
+    <string name="brick_set_joystick_directions">Ruhusu kwa kijiti cha kuongoza</string>
+    <string name="joystick_directions_all">pande zote</string>
+    <string name="joystick_directions_eight">pande 8</string>
+    <string name="joystick_directions_four">pande 4</string>
+    <string name="joystick_directions_horizontal">kushoto na kulia tu</string>
+    <string name="joystick_directions_vertical">juu na chini tu</string>
+    <string name="brick_set_joystick_dead_zone">Weka eneo tulivu la kijiti cha kuongoza</string>
+    <string name="brick_set_joystick_sensitivity">Weka wepesi wa kijiti cha kuongoza</string>
+    <string name="brick_set_joystick_enabled">Udhibiti kwa kijiti cha kuongoza</string>
+    <string name="brick_set_joystick_vibration">Mtetemo wa kijiti cha kuongoza</string>
+    <string name="brick_move_joystick_knob">Sogeza kitufe cha kijiti cha kuongoza</string>
+    <string name="brick_set_joystick_size">Weka ukubwa wa kijiti cha kuongoza</string>
+    <string name="brick_set_joystick_transparency">Weka uwazi wa kijiti cha kuongoza</string>
+    <string name="brick_set_joystick_color">Weka rangi ya kijiti cha kuongoza</string>
+    <string name="brick_set_joystick_knob_color">Weka rangi ya kitufe cha kijiti cha kuongoza</string>
+    <string name="brick_set_joystick_style">Weka mwonekano wa kijiti cha kuongoza</string>
+    <string name="joystick_style_arrows">na mishale</string>
+    <string name="joystick_style_plain">bila mishale</string>
+    <string name="joystick_style_ring">pete tu</string>
+    <string name="joystick_style_knob">kitufe tu</string>
+    <string name="brick_reset_joystick">Weka upya kijiti cha kuongoza</string>
+    <string name="brick_hide_all_joysticks">Ficha vijiti vyote vya kuongoza</string>
+    <string name="category_video">Video</string>
+    <string name="brick_play_video">Cheza video</string>
+    <string name="brick_stop_video">Simamisha video</string>
+    <string name="brick_pause_video">Sitisha video</string>
+    <string name="brick_resume_video">Endelea na video</string>
+    <string name="brick_stop_all_videos">Simamisha video zote</string>
+    <string name="brick_place_video">Weka video</string>
+    <string name="brick_set_video_layer">Onyesha video</string>
+    <string name="video_layer_front">mbele ya vitu</string>
+    <string name="video_layer_back">nyuma ya vitu</string>
+    <string name="brick_set_video_transparency">Weka uwazi wa video</string>
+    <string name="brick_set_video_volume">Weka sauti ya video</string>
+    <string name="brick_set_video_speed">Weka kasi ya video</string>
+    <string name="brick_set_video_repeat">Rudia video</string>
+    <string name="brick_jump_in_video">Ruka katika video</string>
+    <string name="brick_store_video_value">Hifadhi thamani ya video</string>
+    <string name="video_value_position">nafasi kwa sekunde</string>
+    <string name="video_value_length">urefu kwa sekunde</string>
+    <string name="video_value_playing">kama inacheza</string>
+    <string name="video_missing">Hakuna video yenye ID “%1$s”. Iongeze kwenye faili za mradi.</string>
+    <string name="video_unplayable">Video yenye ID “%1$s” haiwezi kuchezwa.</string>
+    <string name="project_files">Faili za mradi</string>
+    <string name="project_files_add">Ongeza faili</string>
+    <string name="project_files_hint">Ongeza video au faili nyingine hapa na upe kila faili ID. Bloku hupata faili kwa ID yake.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Badilisha ID</string>
+    <string name="project_files_copy_id">Nakili ID</string>
+    <string name="project_files_replace">Badilisha faili</string>
+    <string name="project_files_delete">Futa faili yenye ID “%1$s”?</string>
+    <string name="project_files_delete_message">Bloku zenye ID hii hazitapata tena faili.</string>
+    <string name="project_files_error">Faili haikuweza kuhifadhiwa.</string>
+</resources>

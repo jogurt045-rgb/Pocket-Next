@@ -178,17 +178,18 @@
             android:windowSoftInputMode="adjustNothing">
             <intent-filter
                 android:icon="${appIcon}"
-                android:label="Import Catrobat Project">
+                android:label="Import project">
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
                 <data android:scheme="content" />
                 <data android:host="*" />
                 <data android:mimeType="*/*" />
+                <data android:pathPattern=".*\\.nexttrobat" />
                 <data android:pathPattern=".*\\.catrobat" />
             </intent-filter>
             <intent-filter
                 android:icon="${appIcon}"
-                android:label="Import Catrobat Project">
+                android:label="Import project">
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
                 <data android:scheme="content" />
@@ -200,6 +201,11 @@
 
         <activity
             android:name=".ui.ProjectActivity"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustNothing" />
+
+        <activity
+            android:name=".ui.ProjectFilesActivity"
             android:screenOrientation="portrait"
             android:windowSoftInputMode="adjustNothing" />
 

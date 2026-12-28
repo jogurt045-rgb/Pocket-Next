@@ -362,6 +362,13 @@ public class StageActivity extends AndroidApplication implements PermissionHandl
 		return null;
 	}
 
+	/** Asks other apps to stop their sound, because the stage plays the sound of a video. */
+	public void requestAudioFocus() {
+		if (stageAudioFocus != null) {
+			stageAudioFocus.requestAudioFocus();
+		}
+	}
+
 	public boolean hasAudioFocus() {
 		return stageAudioFocus.isAudioFocusGranted();
 	}

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">แปรง</string>
+    <string name="brush_group_all">ทั้งหมด</string>
+    <string name="brush_group_basic">พื้นฐาน</string>
+    <string name="brush_group_sketch">ร่างภาพ</string>
+    <string name="brush_group_ink">หมึก</string>
+    <string name="brush_group_paint">สี</string>
+    <string name="brush_group_air">แอร์บรัช</string>
+    <string name="brush_group_light">แสง</string>
+    <string name="brush_group_nature">ธรรมชาติ</string>
+    <string name="brush_group_pattern">ลวดลาย</string>
+    <string name="brush_group_stamp">ตราประทับ</string>
+    <string name="brush_pen">ปากกา</string>
+    <string name="brush_fineliner">ปากกาหัวเข็ม</string>
+    <string name="brush_ballpoint">ปากกาลูกลื่น</string>
+    <string name="brush_felt_tip">ปากกาเมจิก</string>
+    <string name="brush_marker">มาร์กเกอร์</string>
+    <string name="brush_highlighter">ปากกาเน้นข้อความ</string>
+    <string name="brush_pencil">ดินสอ</string>
+    <string name="brush_mechanical_pencil">ดินสอกด</string>
+    <string name="brush_soft_pencil">ดินสอนุ่ม</string>
+    <string name="brush_graphite">แกรไฟต์</string>
+    <string name="brush_charcoal">ถ่าน</string>
+    <string name="brush_chalk">ชอล์ก</string>
+    <string name="brush_crayon">สีเทียน</string>
+    <string name="brush_pastel">พาสเทล</string>
+    <string name="brush_ink_pen">ปากกาหมึก</string>
+    <string name="brush_comic">หมึกการ์ตูน</string>
+    <string name="brush_brush_pen">ปากกาพู่กัน</string>
+    <string name="brush_calligraphy">อักษรวิจิตร</string>
+    <string name="brush_broad_nib">หัวปากกากว้าง</string>
+    <string name="brush_quill">ปากกาขนนก</string>
+    <string name="brush_dry_ink">หมึกแห้ง</string>
+    <string name="brush_ink_drops">หยดหมึก</string>
+    <string name="brush_oil">สีน้ำมัน</string>
+    <string name="brush_acrylic">อะคริลิก</string>
+    <string name="brush_gouache">กวอช</string>
+    <string name="brush_wash">สีล้าง</string>
+    <string name="brush_dry_brush">แปรงแห้ง</string>
+    <string name="brush_bristles">ขนแปรง</string>
+    <string name="brush_fan">แปรงพัด</string>
+    <string name="brush_sponge">ฟองน้ำ</string>
+    <string name="brush_palette_knife">เกรียงผสมสี</string>
+    <string name="brush_roller">ลูกกลิ้ง</string>
+    <string name="brush_airbrush">แอร์บรัช</string>
+    <string name="brush_soft_round">กลมนุ่ม</string>
+    <string name="brush_spray_paint">สีสเปรย์</string>
+    <string name="brush_splatter">สีกระเซ็น</string>
+    <string name="brush_smoke">ควัน</string>
+    <string name="brush_clouds">เมฆ</string>
+    <string name="brush_mist">หมอก</string>
+    <string name="brush_neon">นีออน</string>
+    <string name="brush_glow">เรืองแสง</string>
+    <string name="brush_laser">เลเซอร์</string>
+    <string name="brush_lightning">สายฟ้า</string>
+    <string name="brush_fire">ไฟ</string>
+    <string name="brush_sparkles">ประกาย</string>
+    <string name="brush_stardust">ละอองดาว</string>
+    <string name="brush_rainbow">รุ้ง</string>
+    <string name="brush_galaxy">กาแล็กซี</string>
+    <string name="brush_grass">หญ้า</string>
+    <string name="brush_leaves">ใบไม้</string>
+    <string name="brush_vine">เถาวัลย์</string>
+    <string name="brush_flowers">ดอกไม้</string>
+    <string name="brush_petals">กลีบดอก</string>
+    <string name="brush_butterflies">ผีเสื้อ</string>
+    <string name="brush_snow">หิมะ</string>
+    <string name="brush_rain">ฝน</string>
+    <string name="brush_bubbles">ฟอง</string>
+    <string name="brush_fur">ขนสัตว์</string>
+    <string name="brush_dashes">เส้นประ</string>
+    <string name="brush_dots">จุด</string>
+    <string name="brush_double_line">เส้นคู่</string>
+    <string name="brush_wave">คลื่น</string>
+    <string name="brush_zigzag">ซิกแซก</string>
+    <string name="brush_braid">เปีย</string>
+    <string name="brush_spring">สปริง</string>
+    <string name="brush_chain">โซ่</string>
+    <string name="brush_stitches">รอยเย็บ</string>
+    <string name="brush_rails">รางรถไฟ</string>
+    <string name="brush_arrows">ลูกศร</string>
+    <string name="brush_rings">วงแหวน</string>
+    <string name="brush_hearts">หัวใจ</string>
+    <string name="brush_stars">ดาว</string>
+    <string name="brush_confetti">กระดาษสี</string>
+    <string name="brush_paws">อุ้งเท้า</string>
+    <string name="brush_notes">โน้ต</string>
+    <string name="brush_pixels">พิกเซล</string>
+    <string name="brush_triangles">สามเหลี่ยม</string>
+    <string name="button_vector">เวกเตอร์</string>
+    <string name="vector_select">เลือกรูปร่าง</string>
+    <string name="vector_nodes">แก้ไขจุด</string>
+    <string name="vector_pen">ปากกา: แตะเพื่อเพิ่มจุด</string>
+    <string name="vector_pencil">วาดอิสระ</string>
+    <string name="vector_line">เส้น</string>
+    <string name="vector_rectangle">สี่เหลี่ยมผืนผ้า</string>
+    <string name="vector_ellipse">วงรี</string>
+    <string name="vector_triangle">สามเหลี่ยม</string>
+    <string name="vector_star">ดาว</string>
+    <string name="vector_heart">หัวใจ</string>
+    <string name="vector_fill">สีพื้น</string>
+    <string name="vector_stroke">เส้นขอบ</string>
+    <string name="vector_width">ความกว้างเส้นขอบ</string>
+    <string name="vector_finish">จบเส้นทาง</string>
+    <string name="vector_corner">ทำเป็นมุม</string>
+    <string name="vector_smooth">ทำให้เรียบ</string>
+    <string name="vector_close_path">ปิดเส้นทาง</string>
+    <string name="vector_open_path">เปิดเส้นทาง</string>
+    <string name="vector_front">นำมาไว้หน้าสุด</string>
+    <string name="vector_back">ย้ายไปหลังสุด</string>
+    <string name="vector_group">จัดกลุ่ม</string>
+    <string name="vector_ungroup">ยกเลิกกลุ่ม</string>
+    <string name="vector_duplicate">ทำซ้ำ</string>
+    <string name="vector_delete">ลบ</string>
+    <string name="svg_import">นำเข้า SVG</string>
+    <string name="svg_export">ส่งออก SVG</string>
+    <string name="svg_exported">บันทึกไฟล์ SVG แล้ว</string>
+    <string name="svg_error">เปิดไฟล์ SVG นี้ไม่ได้</string>
+    <string name="svg_export_error">บันทึกไฟล์ SVG ไม่ได้</string>
+    <string name="svg_incomplete">บางส่วนของไฟล์ SVG เช่น ข้อความหรือเอฟเฟกต์ ถูกละไว้</string>
+</resources>

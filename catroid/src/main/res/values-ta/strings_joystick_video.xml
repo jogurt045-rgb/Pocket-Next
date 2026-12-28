@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">ஜாய்ஸ்டிக்கால் திசை திரும்பு</string>
+    <string name="brick_drive_with_joystick">ஜாய்ஸ்டிக்கால் ஓட்டு</string>
+    <string name="joystick_turn_speed">திருப்பம்</string>
+    <string name="brick_glide_with_joystick">ஜாய்ஸ்டிக்கால் சறுக்கு</string>
+    <string name="joystick_acceleration">முடுக்கம்</string>
+    <string name="brick_move_along_axis_with_joystick">ஜாய்ஸ்டிக்கால் ஒரே திசையில் மட்டும் நகர்</string>
+    <string name="brick_move_steps_with_joystick">ஜாய்ஸ்டிக்கால் ஒருமுறை நகர்</string>
+    <string name="joystick_steps">படிகள்</string>
+    <string name="brick_set_joystick_speed">ஜாய்ஸ்டிக் வேகத்தை அமை</string>
+    <string name="brick_change_joystick_speed">ஜாய்ஸ்டிக் வேகத்தை மாற்று</string>
+    <string name="brick_set_joystick_edge">விளிம்பில் ஜாய்ஸ்டிக் நகர்வு</string>
+    <string name="joystick_edge_stop">நிற்கும்</string>
+    <string name="joystick_edge_wrap">மறுபக்கத்திலிருந்து திரும்பும்</string>
+    <string name="joystick_edge_leave">தொடரும்</string>
+    <string name="brick_wait_until_joystick">காத்திரு: ஜாய்ஸ்டிக்</string>
+    <string name="joystick_state_touched">தொடப்படும் வரை</string>
+    <string name="joystick_state_moved">நகர்த்தப்படும் வரை</string>
+    <string name="joystick_state_released">விடப்படும் வரை</string>
+    <string name="brick_store_joystick_value">ஜாய்ஸ்டிக் மதிப்பைச் சேமி</string>
+    <string name="joystick_value_x">கிடைமட்ட நிலை</string>
+    <string name="joystick_value_y">செங்குத்து நிலை</string>
+    <string name="joystick_value_direction">திசை</string>
+    <string name="joystick_value_strength">விசை</string>
+    <string name="joystick_in_variable">மாறியில்</string>
+    <string name="brick_set_joystick_placement">தொடும்போது ஜாய்ஸ்டிக்</string>
+    <string name="joystick_placement_floating">விரலுக்குத் தாவும்</string>
+    <string name="joystick_placement_following">விரலைப் பின்தொடரும்</string>
+    <string name="joystick_placement_fixed">தன் இடத்தில் இருக்கும்</string>
+    <string name="brick_set_joystick_release">விடும்போது ஜாய்ஸ்டிக் குமிழ்</string>
+    <string name="joystick_release_stay">இருக்கும் இடத்தில் நிற்கும்</string>
+    <string name="joystick_release_center">மையத்திற்குத் திரும்பும்</string>
+    <string name="brick_set_joystick_directions">ஜாய்ஸ்டிக்குக்கு அனுமதி</string>
+    <string name="joystick_directions_all">எல்லா திசைகளும்</string>
+    <string name="joystick_directions_eight">8 திசைகள்</string>
+    <string name="joystick_directions_four">4 திசைகள்</string>
+    <string name="joystick_directions_horizontal">இடது மற்றும் வலது மட்டும்</string>
+    <string name="joystick_directions_vertical">மேல் மற்றும் கீழ் மட்டும்</string>
+    <string name="brick_set_joystick_dead_zone">ஜாய்ஸ்டிக் செயலற்ற பகுதியை அமை</string>
+    <string name="brick_set_joystick_sensitivity">ஜாய்ஸ்டிக் உணர்திறனை அமை</string>
+    <string name="brick_set_joystick_enabled">ஜாய்ஸ்டிக் கட்டுப்பாடு</string>
+    <string name="brick_set_joystick_vibration">ஜாய்ஸ்டிக் அதிர்வு</string>
+    <string name="brick_move_joystick_knob">ஜாய்ஸ்டிக் குமிழை நகர்த்து</string>
+    <string name="brick_set_joystick_size">ஜாய்ஸ்டிக் அளவை அமை</string>
+    <string name="brick_set_joystick_transparency">ஜாய்ஸ்டிக் ஒளிபுகுதன்மையை அமை</string>
+    <string name="brick_set_joystick_color">ஜாய்ஸ்டிக் நிறத்தை அமை</string>
+    <string name="brick_set_joystick_knob_color">ஜாய்ஸ்டிக் குமிழ் நிறத்தை அமை</string>
+    <string name="brick_set_joystick_style">ஜாய்ஸ்டிக் தோற்றத்தை அமை</string>
+    <string name="joystick_style_arrows">அம்புகளுடன்</string>
+    <string name="joystick_style_plain">அம்புகள் இல்லாமல்</string>
+    <string name="joystick_style_ring">வளையம் மட்டும்</string>
+    <string name="joystick_style_knob">குமிழ் மட்டும்</string>
+    <string name="brick_reset_joystick">ஜாய்ஸ்டிக்கை மீட்டமை</string>
+    <string name="brick_hide_all_joysticks">எல்லா ஜாய்ஸ்டிக்குகளையும் மறை</string>
+    <string name="category_video">வீடியோ</string>
+    <string name="brick_play_video">வீடியோவை இயக்கு</string>
+    <string name="brick_stop_video">வீடியோவை நிறுத்து</string>
+    <string name="brick_pause_video">வீடியோவை இடைநிறுத்து</string>
+    <string name="brick_resume_video">வீடியோவைத் தொடர்</string>
+    <string name="brick_stop_all_videos">எல்லா வீடியோக்களையும் நிறுத்து</string>
+    <string name="brick_place_video">வீடியோவை வை</string>
+    <string name="brick_set_video_layer">வீடியோவைக் காட்டு</string>
+    <string name="video_layer_front">பொருள்களுக்கு முன்னால்</string>
+    <string name="video_layer_back">பொருள்களுக்குப் பின்னால்</string>
+    <string name="brick_set_video_transparency">வீடியோ ஒளிபுகுதன்மையை அமை</string>
+    <string name="brick_set_video_volume">வீடியோ ஒலியளவை அமை</string>
+    <string name="brick_set_video_speed">வீடியோ வேகத்தை அமை</string>
+    <string name="brick_set_video_repeat">வீடியோ மீளியக்கம்</string>
+    <string name="brick_jump_in_video">வீடியோவில் தாவு</string>
+    <string name="brick_store_video_value">வீடியோ மதிப்பைச் சேமி</string>
+    <string name="video_value_position">நிலை (வினாடிகளில்)</string>
+    <string name="video_value_length">நீளம் (வினாடிகளில்)</string>
+    <string name="video_value_playing">அது இயங்குகிறதா</string>
+    <string name="video_missing">“%1$s” என்ற ID உடைய வீடியோ இல்லை. அதைத் திட்டக் கோப்புகளில் சேர்க்கவும்.</string>
+    <string name="video_unplayable">“%1$s” என்ற ID உடைய வீடியோவை இயக்க முடியாது.</string>
+    <string name="project_files">திட்டக் கோப்புகள்</string>
+    <string name="project_files_add">கோப்பைச் சேர்</string>
+    <string name="project_files_hint">வீடியோக்கள் அல்லது பிற கோப்புகளை இங்கே சேர்த்து, ஒவ்வொரு கோப்புக்கும் ஒரு ID கொடுங்கள். தொகுதிகள் கோப்பை அதன் ID மூலம் கண்டறியும்.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">ID ஐ மாற்று</string>
+    <string name="project_files_copy_id">ID ஐ நகலெடு</string>
+    <string name="project_files_replace">கோப்பை மாற்று</string>
+    <string name="project_files_delete">“%1$s” என்ற ID உடைய கோப்பை நீக்கவா?</string>
+    <string name="project_files_delete_message">இந்த ID உடைய தொகுதிகளால் இனி கோப்பைக் கண்டறிய முடியாது.</string>
+    <string name="project_files_error">கோப்பைச் சேமிக்க முடியவில்லை.</string>
+</resources>

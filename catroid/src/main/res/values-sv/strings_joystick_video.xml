@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Peka med styrspak</string>
+    <string name="brick_drive_with_joystick">Kör med styrspak</string>
+    <string name="joystick_turn_speed">svänghastighet</string>
+    <string name="brick_glide_with_joystick">Glid med styrspak</string>
+    <string name="joystick_acceleration">acceleration</string>
+    <string name="brick_move_along_axis_with_joystick">Rör dig bara i en riktning med styrspak</string>
+    <string name="brick_move_steps_with_joystick">Rör dig en gång med styrspak</string>
+    <string name="joystick_steps">steg</string>
+    <string name="brick_set_joystick_speed">Sätt styrspakens fart</string>
+    <string name="brick_change_joystick_speed">Ändra styrspakens fart</string>
+    <string name="brick_set_joystick_edge">Vid kanten: styrspakens rörelse</string>
+    <string name="joystick_edge_stop">stannar</string>
+    <string name="joystick_edge_wrap">kommer tillbaka på andra sidan</string>
+    <string name="joystick_edge_leave">fortsätter</string>
+    <string name="brick_wait_until_joystick">Vänta tills styrspaken</string>
+    <string name="joystick_state_touched">vidrörs</string>
+    <string name="joystick_state_moved">rörs</string>
+    <string name="joystick_state_released">släpps</string>
+    <string name="brick_store_joystick_value">Spara styrspakens värde</string>
+    <string name="joystick_value_x">vågrät position</string>
+    <string name="joystick_value_y">lodrät position</string>
+    <string name="joystick_value_direction">riktning</string>
+    <string name="joystick_value_strength">styrka</string>
+    <string name="joystick_in_variable">i variabel</string>
+    <string name="brick_set_joystick_placement">Vid beröring: styrspaken</string>
+    <string name="joystick_placement_floating">hoppar till fingret</string>
+    <string name="joystick_placement_following">följer fingret</string>
+    <string name="joystick_placement_fixed">stannar på sin plats</string>
+    <string name="brick_set_joystick_release">När den släpps: styrspakens knopp</string>
+    <string name="joystick_release_stay">stannar där den är</string>
+    <string name="joystick_release_center">återgår till mitten</string>
+    <string name="brick_set_joystick_directions">Tillåt för styrspaken</string>
+    <string name="joystick_directions_all">alla riktningar</string>
+    <string name="joystick_directions_eight">8 riktningar</string>
+    <string name="joystick_directions_four">4 riktningar</string>
+    <string name="joystick_directions_horizontal">bara vänster och höger</string>
+    <string name="joystick_directions_vertical">bara upp och ner</string>
+    <string name="brick_set_joystick_dead_zone">Sätt styrspakens dödzon</string>
+    <string name="brick_set_joystick_sensitivity">Sätt styrspakens känslighet</string>
+    <string name="brick_set_joystick_enabled">Styrning med styrspak</string>
+    <string name="brick_set_joystick_vibration">Styrspakens vibration</string>
+    <string name="brick_move_joystick_knob">Flytta styrspakens knopp</string>
+    <string name="brick_set_joystick_size">Sätt styrspakens storlek</string>
+    <string name="brick_set_joystick_transparency">Sätt styrspakens genomskinlighet</string>
+    <string name="brick_set_joystick_color">Sätt styrspakens färg</string>
+    <string name="brick_set_joystick_knob_color">Sätt styrspakens knoppfärg</string>
+    <string name="brick_set_joystick_style">Sätt styrspakens utseende</string>
+    <string name="joystick_style_arrows">med pilar</string>
+    <string name="joystick_style_plain">utan pilar</string>
+    <string name="joystick_style_ring">bara ring</string>
+    <string name="joystick_style_knob">bara knopp</string>
+    <string name="brick_reset_joystick">Återställ styrspaken</string>
+    <string name="brick_hide_all_joysticks">Göm alla styrspakar</string>
+    <string name="category_video">Video</string>
+    <string name="brick_play_video">Spela video</string>
+    <string name="brick_stop_video">Stoppa video</string>
+    <string name="brick_pause_video">Pausa video</string>
+    <string name="brick_resume_video">Fortsätt video</string>
+    <string name="brick_stop_all_videos">Stoppa alla videor</string>
+    <string name="brick_place_video">Placera video</string>
+    <string name="brick_set_video_layer">Visa video</string>
+    <string name="video_layer_front">framför objekten</string>
+    <string name="video_layer_back">bakom objekten</string>
+    <string name="brick_set_video_transparency">Sätt videons genomskinlighet</string>
+    <string name="brick_set_video_volume">Sätt videons volym</string>
+    <string name="brick_set_video_speed">Sätt videons hastighet</string>
+    <string name="brick_set_video_repeat">Upprepa video</string>
+    <string name="brick_jump_in_video">Hoppa i video</string>
+    <string name="brick_store_video_value">Spara videons värde</string>
+    <string name="video_value_position">position i sekunder</string>
+    <string name="video_value_length">längd i sekunder</string>
+    <string name="video_value_playing">om den spelas</string>
+    <string name="video_missing">Det finns ingen video med ID ”%1$s”. Lägg till den i projektfilerna.</string>
+    <string name="video_unplayable">Videon med ID ”%1$s” kan inte spelas.</string>
+    <string name="project_files">Projektfiler</string>
+    <string name="project_files_add">Lägg till fil</string>
+    <string name="project_files_hint">Lägg till videor eller andra filer här och ge varje fil ett ID. Block hittar filen med hjälp av dess ID.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Ändra ID</string>
+    <string name="project_files_copy_id">Kopiera ID</string>
+    <string name="project_files_replace">Ersätt fil</string>
+    <string name="project_files_delete">Ta bort filen med ID ”%1$s”?</string>
+    <string name="project_files_delete_message">Block med detta ID kommer inte längre att hitta filen.</string>
+    <string name="project_files_error">Filen kunde inte sparas.</string>
+</resources>

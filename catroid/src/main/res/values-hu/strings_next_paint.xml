@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Ecsetek</string>
+    <string name="brush_group_all">Mind</string>
+    <string name="brush_group_basic">Alap</string>
+    <string name="brush_group_sketch">Vázlat</string>
+    <string name="brush_group_ink">Tinta</string>
+    <string name="brush_group_paint">Festék</string>
+    <string name="brush_group_air">Festékszóró</string>
+    <string name="brush_group_light">Fény</string>
+    <string name="brush_group_nature">Természet</string>
+    <string name="brush_group_pattern">Minták</string>
+    <string name="brush_group_stamp">Bélyegzők</string>
+    <string name="brush_pen">Toll</string>
+    <string name="brush_fineliner">Tűfilc</string>
+    <string name="brush_ballpoint">Golyóstoll</string>
+    <string name="brush_felt_tip">Filctoll</string>
+    <string name="brush_marker">Marker</string>
+    <string name="brush_highlighter">Szövegkiemelő</string>
+    <string name="brush_pencil">Ceruza</string>
+    <string name="brush_mechanical_pencil">Töltőceruza</string>
+    <string name="brush_soft_pencil">Puha ceruza</string>
+    <string name="brush_graphite">Grafit</string>
+    <string name="brush_charcoal">Szén</string>
+    <string name="brush_chalk">Kréta</string>
+    <string name="brush_crayon">Zsírkréta</string>
+    <string name="brush_pastel">Pasztell</string>
+    <string name="brush_ink_pen">Tintatoll</string>
+    <string name="brush_comic">Képregénytinta</string>
+    <string name="brush_brush_pen">Ecsettoll</string>
+    <string name="brush_calligraphy">Kalligráfia</string>
+    <string name="brush_broad_nib">Széles hegy</string>
+    <string name="brush_quill">Lúdtoll</string>
+    <string name="brush_dry_ink">Száraz tinta</string>
+    <string name="brush_ink_drops">Tintacseppek</string>
+    <string name="brush_oil">Olajfesték</string>
+    <string name="brush_acrylic">Akril</string>
+    <string name="brush_gouache">Gouache</string>
+    <string name="brush_wash">Lavírozás</string>
+    <string name="brush_dry_brush">Száraz ecset</string>
+    <string name="brush_bristles">Sörték</string>
+    <string name="brush_fan">Legyezőecset</string>
+    <string name="brush_sponge">Szivacs</string>
+    <string name="brush_palette_knife">Festőkés</string>
+    <string name="brush_roller">Henger</string>
+    <string name="brush_airbrush">Festékszóró</string>
+    <string name="brush_soft_round">Puha kerek</string>
+    <string name="brush_spray_paint">Festékspray</string>
+    <string name="brush_splatter">Fröccs</string>
+    <string name="brush_smoke">Füst</string>
+    <string name="brush_clouds">Felhők</string>
+    <string name="brush_mist">Köd</string>
+    <string name="brush_neon">Neon</string>
+    <string name="brush_glow">Ragyogás</string>
+    <string name="brush_laser">Lézer</string>
+    <string name="brush_lightning">Villám</string>
+    <string name="brush_fire">Tűz</string>
+    <string name="brush_sparkles">Csillogás</string>
+    <string name="brush_stardust">Csillagpor</string>
+    <string name="brush_rainbow">Szivárvány</string>
+    <string name="brush_galaxy">Galaxis</string>
+    <string name="brush_grass">Fű</string>
+    <string name="brush_leaves">Levelek</string>
+    <string name="brush_vine">Inda</string>
+    <string name="brush_flowers">Virágok</string>
+    <string name="brush_petals">Szirmok</string>
+    <string name="brush_butterflies">Pillangók</string>
+    <string name="brush_snow">Hó</string>
+    <string name="brush_rain">Eső</string>
+    <string name="brush_bubbles">Buborékok</string>
+    <string name="brush_fur">Szőr</string>
+    <string name="brush_dashes">Szaggatott</string>
+    <string name="brush_dots">Pontok</string>
+    <string name="brush_double_line">Dupla vonal</string>
+    <string name="brush_wave">Hullám</string>
+    <string name="brush_zigzag">Cikcakk</string>
+    <string name="brush_braid">Fonat</string>
+    <string name="brush_spring">Rugó</string>
+    <string name="brush_chain">Lánc</string>
+    <string name="brush_stitches">Öltések</string>
+    <string name="brush_rails">Sínek</string>
+    <string name="brush_arrows">Nyilak</string>
+    <string name="brush_rings">Gyűrűk</string>
+    <string name="brush_hearts">Szívek</string>
+    <string name="brush_stars">Csillagok</string>
+    <string name="brush_confetti">Konfetti</string>
+    <string name="brush_paws">Mancsok</string>
+    <string name="brush_notes">Hangjegyek</string>
+    <string name="brush_pixels">Pixelek</string>
+    <string name="brush_triangles">Háromszögek</string>
+    <string name="button_vector">Vektor</string>
+    <string name="vector_select">Alakzatok kijelölése</string>
+    <string name="vector_nodes">Pontok szerkesztése</string>
+    <string name="vector_pen">Toll: koppints pontok hozzáadásához</string>
+    <string name="vector_pencil">Szabad rajzolás</string>
+    <string name="vector_line">Vonal</string>
+    <string name="vector_rectangle">Téglalap</string>
+    <string name="vector_ellipse">Ellipszis</string>
+    <string name="vector_triangle">Háromszög</string>
+    <string name="vector_star">Csillag</string>
+    <string name="vector_heart">Szív</string>
+    <string name="vector_fill">Kitöltés</string>
+    <string name="vector_stroke">Körvonal</string>
+    <string name="vector_width">Körvonal vastagsága</string>
+    <string name="vector_finish">Útvonal befejezése</string>
+    <string name="vector_corner">Sarok készítése</string>
+    <string name="vector_smooth">Simítás</string>
+    <string name="vector_close_path">Útvonal lezárása</string>
+    <string name="vector_open_path">Útvonal megnyitása</string>
+    <string name="vector_front">Előre hozás</string>
+    <string name="vector_back">Hátra küldés</string>
+    <string name="vector_group">Csoportosítás</string>
+    <string name="vector_ungroup">Csoport bontása</string>
+    <string name="vector_duplicate">Kettőzés</string>
+    <string name="vector_delete">Törlés</string>
+    <string name="svg_import">SVG importálása</string>
+    <string name="svg_export">SVG exportálása</string>
+    <string name="svg_exported">SVG-fájl mentve</string>
+    <string name="svg_error">Ezt az SVG-fájlt nem sikerült megnyitni</string>
+    <string name="svg_export_error">Az SVG-fájlt nem sikerült menteni</string>
+    <string name="svg_incomplete">Az SVG-fájl néhány része, például szövegek vagy effektek, kimaradt</string>
+</resources>

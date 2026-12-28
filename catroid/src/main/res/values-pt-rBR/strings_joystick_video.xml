@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Apontar com o joystick</string>
+    <string name="brick_drive_with_joystick">Dirigir com o joystick</string>
+    <string name="joystick_turn_speed">velocidade de giro</string>
+    <string name="brick_glide_with_joystick">Deslizar com o joystick</string>
+    <string name="joystick_acceleration">aceleração</string>
+    <string name="brick_move_along_axis_with_joystick">Mover em um só eixo com o joystick</string>
+    <string name="brick_move_steps_with_joystick">Mover uma vez com o joystick</string>
+    <string name="joystick_steps">passos</string>
+    <string name="brick_set_joystick_speed">Definir velocidade do joystick</string>
+    <string name="brick_change_joystick_speed">Alterar velocidade do joystick</string>
+    <string name="brick_set_joystick_edge">Na borda, o movimento com joystick</string>
+    <string name="joystick_edge_stop">para</string>
+    <string name="joystick_edge_wrap">volta do outro lado</string>
+    <string name="joystick_edge_leave">continua</string>
+    <string name="brick_wait_until_joystick">Esperar até o joystick</string>
+    <string name="joystick_state_touched">ser tocado</string>
+    <string name="joystick_state_moved">ser movido</string>
+    <string name="joystick_state_released">ser solto</string>
+    <string name="brick_store_joystick_value">Salvar valor do joystick</string>
+    <string name="joystick_value_x">posição horizontal</string>
+    <string name="joystick_value_y">posição vertical</string>
+    <string name="joystick_value_direction">direção</string>
+    <string name="joystick_value_strength">força</string>
+    <string name="joystick_in_variable">na variável</string>
+    <string name="brick_set_joystick_placement">Ao tocar, o joystick</string>
+    <string name="joystick_placement_floating">pula para o dedo</string>
+    <string name="joystick_placement_following">segue o dedo</string>
+    <string name="joystick_placement_fixed">fica no lugar</string>
+    <string name="brick_set_joystick_release">Ao soltar, a alavanca do joystick</string>
+    <string name="joystick_release_stay">fica onde está</string>
+    <string name="joystick_release_center">volta ao centro</string>
+    <string name="brick_set_joystick_directions">Permitir para o joystick</string>
+    <string name="joystick_directions_all">todas as direções</string>
+    <string name="joystick_directions_eight">8 direções</string>
+    <string name="joystick_directions_four">4 direções</string>
+    <string name="joystick_directions_horizontal">só esquerda e direita</string>
+    <string name="joystick_directions_vertical">só para cima e para baixo</string>
+    <string name="brick_set_joystick_dead_zone">Definir zona morta do joystick</string>
+    <string name="brick_set_joystick_sensitivity">Definir sensibilidade do joystick</string>
+    <string name="brick_set_joystick_enabled">Controle com o joystick</string>
+    <string name="brick_set_joystick_vibration">Vibração do joystick</string>
+    <string name="brick_move_joystick_knob">Mover a alavanca do joystick</string>
+    <string name="brick_set_joystick_size">Definir tamanho do joystick</string>
+    <string name="brick_set_joystick_transparency">Definir transparência do joystick</string>
+    <string name="brick_set_joystick_color">Definir cor do joystick</string>
+    <string name="brick_set_joystick_knob_color">Definir cor da alavanca do joystick</string>
+    <string name="brick_set_joystick_style">Definir aparência do joystick</string>
+    <string name="joystick_style_arrows">com setas</string>
+    <string name="joystick_style_plain">sem setas</string>
+    <string name="joystick_style_ring">só o anel</string>
+    <string name="joystick_style_knob">só a alavanca</string>
+    <string name="brick_reset_joystick">Redefinir joystick</string>
+    <string name="brick_hide_all_joysticks">Ocultar todos os joysticks</string>
+    <string name="category_video">Vídeo</string>
+    <string name="brick_play_video">Reproduzir vídeo</string>
+    <string name="brick_stop_video">Parar vídeo</string>
+    <string name="brick_pause_video">Pausar vídeo</string>
+    <string name="brick_resume_video">Continuar vídeo</string>
+    <string name="brick_stop_all_videos">Parar todos os vídeos</string>
+    <string name="brick_place_video">Posicionar vídeo</string>
+    <string name="brick_set_video_layer">Mostrar vídeo</string>
+    <string name="video_layer_front">na frente dos objetos</string>
+    <string name="video_layer_back">atrás dos objetos</string>
+    <string name="brick_set_video_transparency">Definir transparência do vídeo</string>
+    <string name="brick_set_video_volume">Definir volume do vídeo</string>
+    <string name="brick_set_video_speed">Definir velocidade do vídeo</string>
+    <string name="brick_set_video_repeat">Repetir vídeo</string>
+    <string name="brick_jump_in_video">Pular no vídeo</string>
+    <string name="brick_store_video_value">Salvar valor do vídeo</string>
+    <string name="video_value_position">posição em segundos</string>
+    <string name="video_value_length">duração em segundos</string>
+    <string name="video_value_playing">se está sendo reproduzido</string>
+    <string name="video_missing">Não há vídeo com o ID “%1$s”. Adicione-o aos arquivos do projeto.</string>
+    <string name="video_unplayable">Não é possível reproduzir o vídeo com o ID “%1$s”.</string>
+    <string name="project_files">Arquivos do projeto</string>
+    <string name="project_files_add">Adicionar arquivo</string>
+    <string name="project_files_hint">Adicione aqui vídeos ou outros arquivos e dê um ID a cada um. Os blocos encontram o arquivo pelo ID.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Alterar ID</string>
+    <string name="project_files_copy_id">Copiar ID</string>
+    <string name="project_files_replace">Substituir arquivo</string>
+    <string name="project_files_delete">Excluir o arquivo com o ID “%1$s”?</string>
+    <string name="project_files_delete_message">Os blocos com este ID não encontrarão mais o arquivo.</string>
+    <string name="project_files_error">Não foi possível salvar o arquivo.</string>
+</resources>

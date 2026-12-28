@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Penslar</string>
+    <string name="brush_group_all">Alla</string>
+    <string name="brush_group_basic">Grundläggande</string>
+    <string name="brush_group_sketch">Skiss</string>
+    <string name="brush_group_ink">Bläck</string>
+    <string name="brush_group_paint">Färg</string>
+    <string name="brush_group_air">Airbrush</string>
+    <string name="brush_group_light">Ljus</string>
+    <string name="brush_group_nature">Natur</string>
+    <string name="brush_group_pattern">Mönster</string>
+    <string name="brush_group_stamp">Stämplar</string>
+    <string name="brush_pen">Penna</string>
+    <string name="brush_fineliner">Fineliner</string>
+    <string name="brush_ballpoint">Kulspetspenna</string>
+    <string name="brush_felt_tip">Tuschpenna</string>
+    <string name="brush_marker">Märkpenna</string>
+    <string name="brush_highlighter">Överstrykningspenna</string>
+    <string name="brush_pencil">Blyertspenna</string>
+    <string name="brush_mechanical_pencil">Stiftpenna</string>
+    <string name="brush_soft_pencil">Mjuk blyertspenna</string>
+    <string name="brush_graphite">Grafit</string>
+    <string name="brush_charcoal">Kol</string>
+    <string name="brush_chalk">Krita</string>
+    <string name="brush_crayon">Vaxkrita</string>
+    <string name="brush_pastel">Pastell</string>
+    <string name="brush_ink_pen">Bläckpenna</string>
+    <string name="brush_comic">Serietusch</string>
+    <string name="brush_brush_pen">Penselpenna</string>
+    <string name="brush_calligraphy">Kalligrafi</string>
+    <string name="brush_broad_nib">Bred spets</string>
+    <string name="brush_quill">Fjäderpenna</string>
+    <string name="brush_dry_ink">Torrt bläck</string>
+    <string name="brush_ink_drops">Bläckdroppar</string>
+    <string name="brush_oil">Oljefärg</string>
+    <string name="brush_acrylic">Akryl</string>
+    <string name="brush_gouache">Gouache</string>
+    <string name="brush_wash">Lavering</string>
+    <string name="brush_dry_brush">Torr pensel</string>
+    <string name="brush_bristles">Borst</string>
+    <string name="brush_fan">Solfjäderspensel</string>
+    <string name="brush_sponge">Svamp</string>
+    <string name="brush_palette_knife">Palettkniv</string>
+    <string name="brush_roller">Roller</string>
+    <string name="brush_airbrush">Airbrush</string>
+    <string name="brush_soft_round">Mjuk rund</string>
+    <string name="brush_spray_paint">Sprejfärg</string>
+    <string name="brush_splatter">Stänk</string>
+    <string name="brush_smoke">Rök</string>
+    <string name="brush_clouds">Moln</string>
+    <string name="brush_mist">Dimma</string>
+    <string name="brush_neon">Neon</string>
+    <string name="brush_glow">Glöd</string>
+    <string name="brush_laser">Laser</string>
+    <string name="brush_lightning">Blixt</string>
+    <string name="brush_fire">Eld</string>
+    <string name="brush_sparkles">Glitter</string>
+    <string name="brush_stardust">Stjärnstoft</string>
+    <string name="brush_rainbow">Regnbåge</string>
+    <string name="brush_galaxy">Galax</string>
+    <string name="brush_grass">Gräs</string>
+    <string name="brush_leaves">Löv</string>
+    <string name="brush_vine">Klätterväxt</string>
+    <string name="brush_flowers">Blommor</string>
+    <string name="brush_petals">Kronblad</string>
+    <string name="brush_butterflies">Fjärilar</string>
+    <string name="brush_snow">Snö</string>
+    <string name="brush_rain">Regn</string>
+    <string name="brush_bubbles">Bubblor</string>
+    <string name="brush_fur">Päls</string>
+    <string name="brush_dashes">Streck</string>
+    <string name="brush_dots">Prickar</string>
+    <string name="brush_double_line">Dubbel linje</string>
+    <string name="brush_wave">Våg</string>
+    <string name="brush_zigzag">Sicksack</string>
+    <string name="brush_braid">Fläta</string>
+    <string name="brush_spring">Fjäder</string>
+    <string name="brush_chain">Kedja</string>
+    <string name="brush_stitches">Stygn</string>
+    <string name="brush_rails">Räls</string>
+    <string name="brush_arrows">Pilar</string>
+    <string name="brush_rings">Ringar</string>
+    <string name="brush_hearts">Hjärtan</string>
+    <string name="brush_stars">Stjärnor</string>
+    <string name="brush_confetti">Konfetti</string>
+    <string name="brush_paws">Tassar</string>
+    <string name="brush_notes">Noter</string>
+    <string name="brush_pixels">Pixlar</string>
+    <string name="brush_triangles">Trianglar</string>
+    <string name="button_vector">Vektor</string>
+    <string name="vector_select">Välj former</string>
+    <string name="vector_nodes">Redigera punkter</string>
+    <string name="vector_pen">Penna: tryck för att lägga till punkter</string>
+    <string name="vector_pencil">Rita fritt</string>
+    <string name="vector_line">Linje</string>
+    <string name="vector_rectangle">Rektangel</string>
+    <string name="vector_ellipse">Ellips</string>
+    <string name="vector_triangle">Triangel</string>
+    <string name="vector_star">Stjärna</string>
+    <string name="vector_heart">Hjärta</string>
+    <string name="vector_fill">Fyllning</string>
+    <string name="vector_stroke">Kontur</string>
+    <string name="vector_width">Konturbredd</string>
+    <string name="vector_finish">Avsluta bana</string>
+    <string name="vector_corner">Gör till hörn</string>
+    <string name="vector_smooth">Jämna ut</string>
+    <string name="vector_close_path">Stäng bana</string>
+    <string name="vector_open_path">Öppna bana</string>
+    <string name="vector_front">Placera längst fram</string>
+    <string name="vector_back">Placera längst bak</string>
+    <string name="vector_group">Gruppera</string>
+    <string name="vector_ungroup">Dela upp grupp</string>
+    <string name="vector_duplicate">Duplicera</string>
+    <string name="vector_delete">Ta bort</string>
+    <string name="svg_import">Importera SVG</string>
+    <string name="svg_export">Exportera SVG</string>
+    <string name="svg_exported">SVG-fil sparad</string>
+    <string name="svg_error">Den här SVG-filen kunde inte öppnas</string>
+    <string name="svg_export_error">SVG-filen kunde inte sparas</string>
+    <string name="svg_incomplete">Vissa delar av SVG-filen, till exempel texter eller effekter, utelämnades</string>
+</resources>

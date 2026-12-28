@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Apunta amb el joystick</string>
+    <string name="brick_drive_with_joystick">Condueix amb el joystick</string>
+    <string name="joystick_turn_speed">velocitat de gir</string>
+    <string name="brick_glide_with_joystick">Llisca amb el joystick</string>
+    <string name="joystick_acceleration">acceleració</string>
+    <string name="brick_move_along_axis_with_joystick">Mou-te només en un eix amb el joystick</string>
+    <string name="brick_move_steps_with_joystick">Mou-te una vegada amb el joystick</string>
+    <string name="joystick_steps">passos</string>
+    <string name="brick_set_joystick_speed">Fixa la velocitat del joystick</string>
+    <string name="brick_change_joystick_speed">Canvia la velocitat del joystick</string>
+    <string name="brick_set_joystick_edge">A la vora, el moviment amb joystick</string>
+    <string name="joystick_edge_stop">s’atura</string>
+    <string name="joystick_edge_wrap">torna per l’altre costat</string>
+    <string name="joystick_edge_leave">continua</string>
+    <string name="brick_wait_until_joystick">Espera fins que el joystick</string>
+    <string name="joystick_state_touched">es toqui</string>
+    <string name="joystick_state_moved">es mogui</string>
+    <string name="joystick_state_released">es deixi anar</string>
+    <string name="brick_store_joystick_value">Desa el valor del joystick</string>
+    <string name="joystick_value_x">posició horitzontal</string>
+    <string name="joystick_value_y">posició vertical</string>
+    <string name="joystick_value_direction">direcció</string>
+    <string name="joystick_value_strength">força</string>
+    <string name="joystick_in_variable">a la variable</string>
+    <string name="brick_set_joystick_placement">En tocar-lo, el joystick</string>
+    <string name="joystick_placement_floating">salta al dit</string>
+    <string name="joystick_placement_following">segueix el dit</string>
+    <string name="joystick_placement_fixed">es queda al seu lloc</string>
+    <string name="brick_set_joystick_release">En deixar-la anar, la palanca del joystick</string>
+    <string name="joystick_release_stay">es queda on és</string>
+    <string name="joystick_release_center">torna al centre</string>
+    <string name="brick_set_joystick_directions">Permet per al joystick</string>
+    <string name="joystick_directions_all">totes les direccions</string>
+    <string name="joystick_directions_eight">8 direccions</string>
+    <string name="joystick_directions_four">4 direccions</string>
+    <string name="joystick_directions_horizontal">només esquerra i dreta</string>
+    <string name="joystick_directions_vertical">només amunt i avall</string>
+    <string name="brick_set_joystick_dead_zone">Fixa la zona morta del joystick</string>
+    <string name="brick_set_joystick_sensitivity">Fixa la sensibilitat del joystick</string>
+    <string name="brick_set_joystick_enabled">Control amb el joystick</string>
+    <string name="brick_set_joystick_vibration">Vibració del joystick</string>
+    <string name="brick_move_joystick_knob">Mou la palanca del joystick</string>
+    <string name="brick_set_joystick_size">Fixa la mida del joystick</string>
+    <string name="brick_set_joystick_transparency">Fixa la transparència del joystick</string>
+    <string name="brick_set_joystick_color">Fixa el color del joystick</string>
+    <string name="brick_set_joystick_knob_color">Fixa el color de la palanca del joystick</string>
+    <string name="brick_set_joystick_style">Fixa l’aspecte del joystick</string>
+    <string name="joystick_style_arrows">amb fletxes</string>
+    <string name="joystick_style_plain">sense fletxes</string>
+    <string name="joystick_style_ring">només l’anell</string>
+    <string name="joystick_style_knob">només la palanca</string>
+    <string name="brick_reset_joystick">Restableix el joystick</string>
+    <string name="brick_hide_all_joysticks">Amaga tots els joysticks</string>
+    <string name="category_video">Vídeo</string>
+    <string name="brick_play_video">Reprodueix el vídeo</string>
+    <string name="brick_stop_video">Atura el vídeo</string>
+    <string name="brick_pause_video">Posa en pausa el vídeo</string>
+    <string name="brick_resume_video">Continua el vídeo</string>
+    <string name="brick_stop_all_videos">Atura tots els vídeos</string>
+    <string name="brick_place_video">Col·loca el vídeo</string>
+    <string name="brick_set_video_layer">Mostra el vídeo</string>
+    <string name="video_layer_front">davant dels objectes</string>
+    <string name="video_layer_back">darrere dels objectes</string>
+    <string name="brick_set_video_transparency">Fixa la transparència del vídeo</string>
+    <string name="brick_set_video_volume">Fixa el volum del vídeo</string>
+    <string name="brick_set_video_speed">Fixa la velocitat del vídeo</string>
+    <string name="brick_set_video_repeat">Repeteix el vídeo</string>
+    <string name="brick_jump_in_video">Salta dins del vídeo</string>
+    <string name="brick_store_video_value">Desa el valor del vídeo</string>
+    <string name="video_value_position">posició en segons</string>
+    <string name="video_value_length">durada en segons</string>
+    <string name="video_value_playing">si s’està reproduint</string>
+    <string name="video_missing">No hi ha cap vídeo amb l’ID «%1$s». Afegiu-lo als fitxers del projecte.</string>
+    <string name="video_unplayable">No es pot reproduir el vídeo amb l’ID «%1$s».</string>
+    <string name="project_files">Fitxers del projecte</string>
+    <string name="project_files_add">Afegeix un fitxer</string>
+    <string name="project_files_hint">Afegiu aquí vídeos o altres fitxers i doneu un ID a cada fitxer. Els blocs troben el fitxer pel seu ID.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Canvia l’ID</string>
+    <string name="project_files_copy_id">Copia l’ID</string>
+    <string name="project_files_replace">Substitueix el fitxer</string>
+    <string name="project_files_delete">Voleu suprimir el fitxer amb l’ID «%1$s»?</string>
+    <string name="project_files_delete_message">Els blocs amb aquest ID ja no trobaran el fitxer.</string>
+    <string name="project_files_error">No s’ha pogut desar el fitxer.</string>
+</resources>

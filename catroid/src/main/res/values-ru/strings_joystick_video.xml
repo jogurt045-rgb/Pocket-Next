@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Повернуться по джойстику</string>
+    <string name="brick_drive_with_joystick">Ехать с джойстиком</string>
+    <string name="joystick_turn_speed">поворот</string>
+    <string name="brick_glide_with_joystick">Скользить с джойстиком</string>
+    <string name="joystick_acceleration">ускорение</string>
+    <string name="brick_move_along_axis_with_joystick">Двигаться джойстиком в одном направлении</string>
+    <string name="brick_move_steps_with_joystick">Сдвинуться один раз джойстиком</string>
+    <string name="joystick_steps">шагов</string>
+    <string name="brick_set_joystick_speed">Задать скорость джойстика</string>
+    <string name="brick_change_joystick_speed">Изменить скорость джойстика</string>
+    <string name="brick_set_joystick_edge">У края движение джойстиком</string>
+    <string name="joystick_edge_stop">останавливается</string>
+    <string name="joystick_edge_wrap">возвращается с другой стороны</string>
+    <string name="joystick_edge_leave">продолжается</string>
+    <string name="brick_wait_until_joystick">Ждать, пока джойстик</string>
+    <string name="joystick_state_touched">нажат</string>
+    <string name="joystick_state_moved">сдвинут</string>
+    <string name="joystick_state_released">отпущен</string>
+    <string name="brick_store_joystick_value">Сохранить значение джойстика</string>
+    <string name="joystick_value_x">положение по горизонтали</string>
+    <string name="joystick_value_y">положение по вертикали</string>
+    <string name="joystick_value_direction">направление</string>
+    <string name="joystick_value_strength">сила</string>
+    <string name="joystick_in_variable">в переменной</string>
+    <string name="brick_set_joystick_placement">При касании джойстик</string>
+    <string name="joystick_placement_floating">прыгает к пальцу</string>
+    <string name="joystick_placement_following">следует за пальцем</string>
+    <string name="joystick_placement_fixed">остаётся на месте</string>
+    <string name="brick_set_joystick_release">После отпускания ручка джойстика</string>
+    <string name="joystick_release_stay">остаётся на месте</string>
+    <string name="joystick_release_center">возвращается в центр</string>
+    <string name="brick_set_joystick_directions">Разрешить для джойстика</string>
+    <string name="joystick_directions_all">все направления</string>
+    <string name="joystick_directions_eight">8 направлений</string>
+    <string name="joystick_directions_four">4 направления</string>
+    <string name="joystick_directions_horizontal">только влево и вправо</string>
+    <string name="joystick_directions_vertical">только вверх и вниз</string>
+    <string name="brick_set_joystick_dead_zone">Задать мёртвую зону джойстика</string>
+    <string name="brick_set_joystick_sensitivity">Задать чувствительность джойстика</string>
+    <string name="brick_set_joystick_enabled">Управление джойстиком</string>
+    <string name="brick_set_joystick_vibration">Вибрация джойстика</string>
+    <string name="brick_move_joystick_knob">Сдвинуть ручку джойстика</string>
+    <string name="brick_set_joystick_size">Задать размер джойстика</string>
+    <string name="brick_set_joystick_transparency">Задать прозрачность джойстика</string>
+    <string name="brick_set_joystick_color">Задать цвет джойстика</string>
+    <string name="brick_set_joystick_knob_color">Задать цвет ручки джойстика</string>
+    <string name="brick_set_joystick_style">Задать вид джойстика</string>
+    <string name="joystick_style_arrows">со стрелками</string>
+    <string name="joystick_style_plain">без стрелок</string>
+    <string name="joystick_style_ring">только кольцо</string>
+    <string name="joystick_style_knob">только ручка</string>
+    <string name="brick_reset_joystick">Сбросить джойстик</string>
+    <string name="brick_hide_all_joysticks">Скрыть все джойстики</string>
+    <string name="category_video">Видео</string>
+    <string name="brick_play_video">Воспроизвести видео</string>
+    <string name="brick_stop_video">Остановить видео</string>
+    <string name="brick_pause_video">Приостановить видео</string>
+    <string name="brick_resume_video">Продолжить видео</string>
+    <string name="brick_stop_all_videos">Остановить все видео</string>
+    <string name="brick_place_video">Разместить видео</string>
+    <string name="brick_set_video_layer">Показать видео</string>
+    <string name="video_layer_front">перед объектами</string>
+    <string name="video_layer_back">за объектами</string>
+    <string name="brick_set_video_transparency">Задать прозрачность видео</string>
+    <string name="brick_set_video_volume">Задать громкость видео</string>
+    <string name="brick_set_video_speed">Задать скорость видео</string>
+    <string name="brick_set_video_repeat">Повторять видео</string>
+    <string name="brick_jump_in_video">Перейти в видео</string>
+    <string name="brick_store_video_value">Сохранить значение видео</string>
+    <string name="video_value_position">положение в секундах</string>
+    <string name="video_value_length">длина в секундах</string>
+    <string name="video_value_playing">воспроизводится ли оно</string>
+    <string name="video_missing">Нет видео с ID «%1$s». Добавьте его в файлы проекта.</string>
+    <string name="video_unplayable">Видео с ID «%1$s» не удаётся воспроизвести.</string>
+    <string name="project_files">Файлы проекта</string>
+    <string name="project_files_add">Добавить файл</string>
+    <string name="project_files_hint">Добавьте сюда видео или другие файлы и дайте каждому файлу ID. Блоки находят файл по его ID.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Изменить ID</string>
+    <string name="project_files_copy_id">Копировать ID</string>
+    <string name="project_files_replace">Заменить файл</string>
+    <string name="project_files_delete">Удалить файл с ID «%1$s»?</string>
+    <string name="project_files_delete_message">Блоки с этим ID больше не найдут файл.</string>
+    <string name="project_files_error">Не удалось сохранить файл.</string>
+</resources>

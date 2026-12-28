@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Humarap gamit ang joystick</string>
+    <string name="brick_drive_with_joystick">Magmaneho gamit ang joystick</string>
+    <string name="joystick_turn_speed">bilis ng pagliko</string>
+    <string name="brick_glide_with_joystick">Dumausdos gamit ang joystick</string>
+    <string name="joystick_acceleration">pagbilis</string>
+    <string name="brick_move_along_axis_with_joystick">Gumalaw sa isang direksyon lang gamit ang joystick</string>
+    <string name="brick_move_steps_with_joystick">Gumalaw nang isang beses gamit ang joystick</string>
+    <string name="joystick_steps">hakbang</string>
+    <string name="brick_set_joystick_speed">Itakda ang bilis ng joystick</string>
+    <string name="brick_change_joystick_speed">Baguhin ang bilis ng joystick</string>
+    <string name="brick_set_joystick_edge">Sa gilid, ang paggalaw gamit ang joystick ay</string>
+    <string name="joystick_edge_stop">humihinto</string>
+    <string name="joystick_edge_wrap">bumabalik mula sa kabilang panig</string>
+    <string name="joystick_edge_leave">nagpapatuloy</string>
+    <string name="brick_wait_until_joystick">Maghintay hanggang ang joystick ay</string>
+    <string name="joystick_state_touched">mahawakan</string>
+    <string name="joystick_state_moved">magalaw</string>
+    <string name="joystick_state_released">mabitawan</string>
+    <string name="brick_store_joystick_value">I-save ang halaga ng joystick</string>
+    <string name="joystick_value_x">pahalang na posisyon</string>
+    <string name="joystick_value_y">patayong posisyon</string>
+    <string name="joystick_value_direction">direksyon</string>
+    <string name="joystick_value_strength">lakas</string>
+    <string name="joystick_in_variable">sa variable</string>
+    <string name="brick_set_joystick_placement">Kapag hinawakan, ang joystick ay</string>
+    <string name="joystick_placement_floating">tumatalon sa daliri</string>
+    <string name="joystick_placement_following">sumusunod sa daliri</string>
+    <string name="joystick_placement_fixed">nananatili sa lugar nito</string>
+    <string name="brick_set_joystick_release">Kapag binitawan, ang knob ng joystick ay</string>
+    <string name="joystick_release_stay">nananatili kung nasaan ito</string>
+    <string name="joystick_release_center">bumabalik sa gitna</string>
+    <string name="brick_set_joystick_directions">Payagan para sa joystick</string>
+    <string name="joystick_directions_all">lahat ng direksyon</string>
+    <string name="joystick_directions_eight">8 direksyon</string>
+    <string name="joystick_directions_four">4 na direksyon</string>
+    <string name="joystick_directions_horizontal">kaliwa at kanan lang</string>
+    <string name="joystick_directions_vertical">taas at baba lang</string>
+    <string name="brick_set_joystick_dead_zone">Itakda ang dead zone ng joystick</string>
+    <string name="brick_set_joystick_sensitivity">Itakda ang sensitivity ng joystick</string>
+    <string name="brick_set_joystick_enabled">Kontrol gamit ang joystick</string>
+    <string name="brick_set_joystick_vibration">Pag-vibrate ng joystick</string>
+    <string name="brick_move_joystick_knob">Igalaw ang knob ng joystick</string>
+    <string name="brick_set_joystick_size">Itakda ang laki ng joystick</string>
+    <string name="brick_set_joystick_transparency">Itakda ang transparency ng joystick</string>
+    <string name="brick_set_joystick_color">Itakda ang kulay ng joystick</string>
+    <string name="brick_set_joystick_knob_color">Itakda ang kulay ng knob ng joystick</string>
+    <string name="brick_set_joystick_style">Itakda ang itsura ng joystick</string>
+    <string name="joystick_style_arrows">may mga arrow</string>
+    <string name="joystick_style_plain">walang arrow</string>
+    <string name="joystick_style_ring">singsing lang</string>
+    <string name="joystick_style_knob">knob lang</string>
+    <string name="brick_reset_joystick">I-reset ang joystick</string>
+    <string name="brick_hide_all_joysticks">Itago ang lahat ng joystick</string>
+    <string name="category_video">Video</string>
+    <string name="brick_play_video">I-play ang video</string>
+    <string name="brick_stop_video">Ihinto ang video</string>
+    <string name="brick_pause_video">I-pause ang video</string>
+    <string name="brick_resume_video">Ituloy ang video</string>
+    <string name="brick_stop_all_videos">Ihinto ang lahat ng video</string>
+    <string name="brick_place_video">Ilagay ang video</string>
+    <string name="brick_set_video_layer">Ipakita ang video</string>
+    <string name="video_layer_front">sa harap ng mga bagay</string>
+    <string name="video_layer_back">sa likod ng mga bagay</string>
+    <string name="brick_set_video_transparency">Itakda ang transparency ng video</string>
+    <string name="brick_set_video_volume">Itakda ang lakas ng tunog ng video</string>
+    <string name="brick_set_video_speed">Itakda ang bilis ng video</string>
+    <string name="brick_set_video_repeat">Ulitin ang video</string>
+    <string name="brick_jump_in_video">Tumalon sa video</string>
+    <string name="brick_store_video_value">I-save ang halaga ng video</string>
+    <string name="video_value_position">posisyon sa segundo</string>
+    <string name="video_value_length">haba sa segundo</string>
+    <string name="video_value_playing">kung tumutugtog ito</string>
+    <string name="video_missing">Walang video na may ID na “%1$s”. Idagdag ito sa mga file ng proyekto.</string>
+    <string name="video_unplayable">Hindi ma-play ang video na may ID na “%1$s”.</string>
+    <string name="project_files">Mga file ng proyekto</string>
+    <string name="project_files_add">Magdagdag ng file</string>
+    <string name="project_files_hint">Magdagdag dito ng mga video o ibang file at bigyan ng ID ang bawat isa. Hinahanap ng mga block ang file ayon sa ID nito.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Palitan ang ID</string>
+    <string name="project_files_copy_id">Kopyahin ang ID</string>
+    <string name="project_files_replace">Palitan ang file</string>
+    <string name="project_files_delete">Burahin ang file na may ID na “%1$s”?</string>
+    <string name="project_files_delete_message">Hindi na mahahanap ng mga block na may ganitong ID ang file.</string>
+    <string name="project_files_error">Hindi ma-save ang file.</string>
+</resources>

@@ -29,6 +29,9 @@ import com.badlogic.gdx.graphics.Color
 import com.badlogic.gdx.graphics.GL20
 import com.badlogic.gdx.graphics.glutils.ShapeRenderer
 import com.badlogic.gdx.utils.Disposable
+import kotlin.math.PI
+import kotlin.math.cos
+import kotlin.math.sin
 
 /** Draws the joysticks above everything else on the stage. */
 class JoystickRenderer : Disposable {
@@ -52,18 +55,56 @@ class JoystickRenderer : Disposable {
         val x = joystick.centerX + cameraX
         val y = joystick.centerY + cameraY
         val radius = joystick.radius
-        renderer.color = RING_COLOR
-        renderer.circle(x, y, radius, SEGMENTS)
-        renderer.color = BASE_COLOR
-        renderer.circle(x, y, radius * BASE_SIZE, SEGMENTS)
-        renderer.color = ARROW_COLOR
-        drawArrows(renderer, x, y, radius)
+        val opacity = joystick.opacity * if (joystick.isEnabled) 1f else DISABLED_OPACITY
+        when (joystick.style) {
+            JoystickStyle.ARROWS, JoystickStyle.PLAIN -> {
+                renderer.use(RING_COLOR, opacity)
+                renderer.circle(x, y, radius, SEGMENTS)
+                renderer.use(joystick.color?.withAlphaOf(BASE_COLOR) ?: BASE_COLOR, opacity)
+                renderer.circle(x, y, radius * BASE_SIZE, SEGMENTS)
+            }
+            JoystickStyle.RING -> {
+                renderer.use(joystick.color?.withAlphaOf(ARROW_COLOR) ?: ARROW_COLOR, opacity)
+                drawRing(renderer, x, y, radius)
+            }
+            JoystickStyle.KNOB -> Unit
+        }
+        if (joystick.style == JoystickStyle.ARROWS) {
+            renderer.use(ARROW_COLOR, opacity)
+            drawArrows(renderer, x, y, radius)
+        }
         val knobX = x + joystick.knobX * KNOB_TRAVEL
         val knobY = y + joystick.knobY * KNOB_TRAVEL
-        renderer.color = KNOB_EDGE_COLOR
+        renderer.use(KNOB_EDGE_COLOR, opacity)
         renderer.circle(knobX, knobY, radius * KNOB_SIZE, SEGMENTS)
-        renderer.color = if (joystick.pointer == null) KNOB_COLOR else HELD_KNOB_COLOR
+        renderer.use(if (joystick.pointer == null) joystick.knobColor ?: KNOB_COLOR else HELD_KNOB_COLOR, opacity)
         renderer.circle(knobX, knobY, radius * KNOB_SIZE * KNOB_FACE_SIZE, SEGMENTS)
+    }
+
+    private fun ShapeRenderer.use(color: Color, opacity: Float) =
+        setColor(color.r, color.g, color.b, color.a * opacity)
+
+    private fun Color.withAlphaOf(other: Color) = Color(r, g, b, other.a)
+
+    private fun drawRing(renderer: ShapeRenderer, x: Float, y: Float, radius: Float) {
+        val inner = radius * RING_INNER_SIZE
+        var cos = 1f
+        var sin = 0f
+        for (segment in 1..SEGMENTS) {
+            val angle = segment * 2 * PI / SEGMENTS
+            val nextCos = cos(angle).toFloat()
+            val nextSin = sin(angle).toFloat()
+            renderer.triangle(
+                x + cos * inner, y + sin * inner, x + cos * radius, y + sin * radius,
+                x + nextCos * radius, y + nextSin * radius
+            )
+            renderer.triangle(
+                x + cos * inner, y + sin * inner, x + nextCos * radius, y + nextSin * radius,
+                x + nextCos * inner, y + nextSin * inner
+            )
+            cos = nextCos
+            sin = nextSin
+        }
     }
 
     private fun drawArrows(renderer: ShapeRenderer, x: Float, y: Float, radius: Float) {
@@ -83,6 +124,8 @@ class JoystickRenderer : Disposable {
 
     private companion object {
         const val SEGMENTS = 64
+        const val DISABLED_OPACITY = 0.4f
+        const val RING_INNER_SIZE = 0.92f
         const val BASE_SIZE = 0.95f
         const val KNOB_TRAVEL = 0.6f
         const val KNOB_SIZE = 0.44f

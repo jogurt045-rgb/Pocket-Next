@@ -26,7 +26,7 @@
     <string formatted="false" name="category_joystick">జాయ్‌స్టిక్</string>
     <string formatted="false" name="brick_move_with_joystick">జాయ్‌స్టిక్‌తో కదులు</string>
     <string formatted="false" name="brick_move_with_joystick_speed">వేగం</string>
-    <string formatted="false" name="brick_move_with_joystick_speed_unit">అడుగులు/సెకను</string>
+    <string formatted="false" name="brick_move_with_joystick_speed_unit">అడుగులు/సె.</string>
     <string formatted="false" name="brick_move_with_joystick_turn">దాని దిశలో తిరుగు</string>
     <string formatted="false" name="brick_move_with_joystick_keep">తిరగకుండా</string>
     <string formatted="false" name="brick_stop_moving_with_joystick">జాయ్‌స్టిక్‌తో కదలడం ఆపు</string>

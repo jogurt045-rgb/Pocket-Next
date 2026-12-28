@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Fi ọ̀pá ìdarí tọ́ka</string>
+    <string name="brick_drive_with_joystick">Fi ọ̀pá ìdarí wakọ̀</string>
+    <string name="joystick_turn_speed">ìyára yíyí</string>
+    <string name="brick_glide_with_joystick">Fi ọ̀pá ìdarí yọ̀</string>
+    <string name="joystick_acceleration">ìyárasí</string>
+    <string name="brick_move_along_axis_with_joystick">Fi ọ̀pá ìdarí rìn ní ìhà kan ṣoṣo</string>
+    <string name="brick_move_steps_with_joystick">Fi ọ̀pá ìdarí rìn lẹ́ẹ̀kan</string>
+    <string name="joystick_steps">ìgbésẹ̀</string>
+    <string name="brick_set_joystick_speed">Ṣètò ìyára ọ̀pá ìdarí</string>
+    <string name="brick_change_joystick_speed">Yí ìyára ọ̀pá ìdarí padà</string>
+    <string name="brick_set_joystick_edge">Ní etí, ìrìn ọ̀pá ìdarí</string>
+    <string name="joystick_edge_stop">dúró</string>
+    <string name="joystick_edge_wrap">padà láti ìhà kejì</string>
+    <string name="joystick_edge_leave">tẹ̀síwájú</string>
+    <string name="brick_wait_until_joystick">Dúró títí ọ̀pá ìdarí</string>
+    <string name="joystick_state_touched">yóò fi jẹ́ fífọwọ́kàn</string>
+    <string name="joystick_state_moved">yóò fi jẹ́ gbígbé</string>
+    <string name="joystick_state_released">yóò fi jẹ́ jíjọ̀wọ́</string>
+    <string name="brick_store_joystick_value">Fi iye ọ̀pá ìdarí pamọ́</string>
+    <string name="joystick_value_x">ipò ìbú</string>
+    <string name="joystick_value_y">ipò òró</string>
+    <string name="joystick_value_direction">ìhà</string>
+    <string name="joystick_value_strength">agbára</string>
+    <string name="joystick_in_variable">nínú variable</string>
+    <string name="brick_set_joystick_placement">Tí a bá fọwọ́ kàn án, ọ̀pá ìdarí</string>
+    <string name="joystick_placement_floating">fò sí ìka</string>
+    <string name="joystick_placement_following">tẹ̀lé ìka</string>
+    <string name="joystick_placement_fixed">dúró sí ààyè rẹ̀</string>
+    <string name="brick_set_joystick_release">Tí a bá jọ̀wọ́ rẹ̀, orí ọ̀pá ìdarí</string>
+    <string name="joystick_release_stay">dúró sí ibi tí ó wà</string>
+    <string name="joystick_release_center">padà sí àárín</string>
+    <string name="brick_set_joystick_directions">Gba ọ̀pá ìdarí láàyè</string>
+    <string name="joystick_directions_all">gbogbo ìhà</string>
+    <string name="joystick_directions_eight">ìhà 8</string>
+    <string name="joystick_directions_four">ìhà 4</string>
+    <string name="joystick_directions_horizontal">òsì àti ọ̀tún nìkan</string>
+    <string name="joystick_directions_vertical">òkè àti ìsàlẹ̀ nìkan</string>
+    <string name="brick_set_joystick_dead_zone">Ṣètò agbègbè aláìṣiṣẹ́ ọ̀pá ìdarí</string>
+    <string name="brick_set_joystick_sensitivity">Ṣètò ìfura ọ̀pá ìdarí</string>
+    <string name="brick_set_joystick_enabled">Ìdarí pẹ̀lú ọ̀pá</string>
+    <string name="brick_set_joystick_vibration">Gbígbọ̀n ọ̀pá ìdarí</string>
+    <string name="brick_move_joystick_knob">Gbé orí ọ̀pá ìdarí</string>
+    <string name="brick_set_joystick_size">Ṣètò ìwọ̀n ọ̀pá ìdarí</string>
+    <string name="brick_set_joystick_transparency">Ṣètò ìhàngbangba ọ̀pá ìdarí</string>
+    <string name="brick_set_joystick_color">Ṣètò àwọ̀ ọ̀pá ìdarí</string>
+    <string name="brick_set_joystick_knob_color">Ṣètò àwọ̀ orí ọ̀pá ìdarí</string>
+    <string name="brick_set_joystick_style">Ṣètò ìrísí ọ̀pá ìdarí</string>
+    <string name="joystick_style_arrows">pẹ̀lú ọfà</string>
+    <string name="joystick_style_plain">láìsí ọfà</string>
+    <string name="joystick_style_ring">òrùka nìkan</string>
+    <string name="joystick_style_knob">orí nìkan</string>
+    <string name="brick_reset_joystick">Tún ọ̀pá ìdarí tò</string>
+    <string name="brick_hide_all_joysticks">Fi gbogbo ọ̀pá ìdarí pamọ́</string>
+    <string name="category_video">Fídíò</string>
+    <string name="brick_play_video">Mú fídíò ṣiṣẹ́</string>
+    <string name="brick_stop_video">Dá fídíò dúró</string>
+    <string name="brick_pause_video">Dá fídíò dúró díẹ̀</string>
+    <string name="brick_resume_video">Tẹ̀síwájú fídíò</string>
+    <string name="brick_stop_all_videos">Dá gbogbo fídíò dúró</string>
+    <string name="brick_place_video">Gbé fídíò kalẹ̀</string>
+    <string name="brick_set_video_layer">Fi fídíò hàn</string>
+    <string name="video_layer_front">níwájú àwọn nǹkan</string>
+    <string name="video_layer_back">lẹ́yìn àwọn nǹkan</string>
+    <string name="brick_set_video_transparency">Ṣètò ìhàngbangba fídíò</string>
+    <string name="brick_set_video_volume">Ṣètò ohùn fídíò</string>
+    <string name="brick_set_video_speed">Ṣètò ìyára fídíò</string>
+    <string name="brick_set_video_repeat">Tún fídíò ṣe</string>
+    <string name="brick_jump_in_video">Fò nínú fídíò</string>
+    <string name="brick_store_video_value">Fi iye fídíò pamọ́</string>
+    <string name="video_value_position">ipò ní ìṣẹ́jú-àáyá</string>
+    <string name="video_value_length">gígùn ní ìṣẹ́jú-àáyá</string>
+    <string name="video_value_playing">bóyá ó ń ṣiṣẹ́</string>
+    <string name="video_missing">Kò sí fídíò tí ID rẹ̀ jẹ́ “%1$s”. Fi kún àwọn fáìlì iṣẹ́ náà.</string>
+    <string name="video_unplayable">Fídíò tí ID rẹ̀ jẹ́ “%1$s” kò lè ṣiṣẹ́.</string>
+    <string name="project_files">Àwọn fáìlì iṣẹ́</string>
+    <string name="project_files_add">Fi fáìlì kún un</string>
+    <string name="project_files_hint">Fi fídíò tàbí àwọn fáìlì mìíràn kún ibí, kí o sì fún fáìlì kọ̀ọ̀kan ní ID. Àwọn búlọ́ọ̀kù ń fi ID rí fáìlì.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Yí ID padà</string>
+    <string name="project_files_copy_id">Da ID kọ</string>
+    <string name="project_files_replace">Rọ́pò fáìlì</string>
+    <string name="project_files_delete">Pa fáìlì tí ID rẹ̀ jẹ́ “%1$s” rẹ́?</string>
+    <string name="project_files_delete_message">Àwọn búlọ́ọ̀kù pẹ̀lú ID yìí kò ní rí fáìlì náà mọ́.</string>
+    <string name="project_files_error">A kò lè fi fáìlì náà pamọ́.</string>
+</resources>

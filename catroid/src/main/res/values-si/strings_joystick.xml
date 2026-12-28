@@ -26,7 +26,7 @@
     <string formatted="false" name="category_joystick">ජොයිස්ටික්</string>
     <string formatted="false" name="brick_move_with_joystick">ජොයිස්ටික් මගින් චලනය වන්න</string>
     <string formatted="false" name="brick_move_with_joystick_speed">වේගය</string>
-    <string formatted="false" name="brick_move_with_joystick_speed_unit">පියවර/තත්පර</string>
+    <string formatted="false" name="brick_move_with_joystick_speed_unit">පියවර/තත්.</string>
     <string formatted="false" name="brick_move_with_joystick_turn">සහ එහි දිශාවට හැරෙන්න</string>
     <string formatted="false" name="brick_move_with_joystick_keep">හැරීමකින් තොරව</string>
     <string formatted="false" name="brick_stop_moving_with_joystick">ජොයිස්ටික් මගින් චලනය වීම නවත්වන්න</string>

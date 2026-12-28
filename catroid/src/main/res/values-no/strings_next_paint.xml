@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Pensler</string>
+    <string name="brush_group_all">Alle</string>
+    <string name="brush_group_basic">Grunnleggende</string>
+    <string name="brush_group_sketch">Skisse</string>
+    <string name="brush_group_ink">Blekk</string>
+    <string name="brush_group_paint">Maling</string>
+    <string name="brush_group_air">Airbrush</string>
+    <string name="brush_group_light">Lys</string>
+    <string name="brush_group_nature">Natur</string>
+    <string name="brush_group_pattern">Mønstre</string>
+    <string name="brush_group_stamp">Stempler</string>
+    <string name="brush_pen">Penn</string>
+    <string name="brush_fineliner">Tynn tusj</string>
+    <string name="brush_ballpoint">Kulepenn</string>
+    <string name="brush_felt_tip">Filtpenn</string>
+    <string name="brush_marker">Tusj</string>
+    <string name="brush_highlighter">Merkepenn</string>
+    <string name="brush_pencil">Blyant</string>
+    <string name="brush_mechanical_pencil">Trykkblyant</string>
+    <string name="brush_soft_pencil">Myk blyant</string>
+    <string name="brush_graphite">Grafitt</string>
+    <string name="brush_charcoal">Kull</string>
+    <string name="brush_chalk">Kritt</string>
+    <string name="brush_crayon">Fargestift</string>
+    <string name="brush_pastel">Pastell</string>
+    <string name="brush_ink_pen">Blekkpenn</string>
+    <string name="brush_comic">Tegneserieblekk</string>
+    <string name="brush_brush_pen">Penselpenn</string>
+    <string name="brush_calligraphy">Kalligrafi</string>
+    <string name="brush_broad_nib">Bred spiss</string>
+    <string name="brush_quill">Fjærpenn</string>
+    <string name="brush_dry_ink">Tørt blekk</string>
+    <string name="brush_ink_drops">Blekkdråper</string>
+    <string name="brush_oil">Oljemaling</string>
+    <string name="brush_acrylic">Akryl</string>
+    <string name="brush_gouache">Gouache</string>
+    <string name="brush_wash">Lavering</string>
+    <string name="brush_dry_brush">Tørr pensel</string>
+    <string name="brush_bristles">Bust</string>
+    <string name="brush_fan">Viftepensel</string>
+    <string name="brush_sponge">Svamp</string>
+    <string name="brush_palette_knife">Palettkniv</string>
+    <string name="brush_roller">Malerull</string>
+    <string name="brush_airbrush">Airbrush</string>
+    <string name="brush_soft_round">Myk rund</string>
+    <string name="brush_spray_paint">Spraymaling</string>
+    <string name="brush_splatter">Sprut</string>
+    <string name="brush_smoke">Røyk</string>
+    <string name="brush_clouds">Skyer</string>
+    <string name="brush_mist">Tåke</string>
+    <string name="brush_neon">Neon</string>
+    <string name="brush_glow">Glød</string>
+    <string name="brush_laser">Laser</string>
+    <string name="brush_lightning">Lyn</string>
+    <string name="brush_fire">Ild</string>
+    <string name="brush_sparkles">Glitter</string>
+    <string name="brush_stardust">Stjernestøv</string>
+    <string name="brush_rainbow">Regnbue</string>
+    <string name="brush_galaxy">Galakse</string>
+    <string name="brush_grass">Gress</string>
+    <string name="brush_leaves">Blader</string>
+    <string name="brush_vine">Slyngplante</string>
+    <string name="brush_flowers">Blomster</string>
+    <string name="brush_petals">Kronblader</string>
+    <string name="brush_butterflies">Sommerfugler</string>
+    <string name="brush_snow">Snø</string>
+    <string name="brush_rain">Regn</string>
+    <string name="brush_bubbles">Bobler</string>
+    <string name="brush_fur">Pels</string>
+    <string name="brush_dashes">Streker</string>
+    <string name="brush_dots">Prikker</string>
+    <string name="brush_double_line">Dobbel linje</string>
+    <string name="brush_wave">Bølge</string>
+    <string name="brush_zigzag">Sikksakk</string>
+    <string name="brush_braid">Flette</string>
+    <string name="brush_spring">Fjær</string>
+    <string name="brush_chain">Kjede</string>
+    <string name="brush_stitches">Sting</string>
+    <string name="brush_rails">Skinner</string>
+    <string name="brush_arrows">Piler</string>
+    <string name="brush_rings">Ringer</string>
+    <string name="brush_hearts">Hjerter</string>
+    <string name="brush_stars">Stjerner</string>
+    <string name="brush_confetti">Konfetti</string>
+    <string name="brush_paws">Poter</string>
+    <string name="brush_notes">Noter</string>
+    <string name="brush_pixels">Piksler</string>
+    <string name="brush_triangles">Trekanter</string>
+    <string name="button_vector">Vektor</string>
+    <string name="vector_select">Velg former</string>
+    <string name="vector_nodes">Rediger punkter</string>
+    <string name="vector_pen">Penn: trykk for å legge til punkter</string>
+    <string name="vector_pencil">Tegn fritt</string>
+    <string name="vector_line">Linje</string>
+    <string name="vector_rectangle">Rektangel</string>
+    <string name="vector_ellipse">Ellipse</string>
+    <string name="vector_triangle">Trekant</string>
+    <string name="vector_star">Stjerne</string>
+    <string name="vector_heart">Hjerte</string>
+    <string name="vector_fill">Fyll</string>
+    <string name="vector_stroke">Omriss</string>
+    <string name="vector_width">Omrissbredde</string>
+    <string name="vector_finish">Fullfør bane</string>
+    <string name="vector_corner">Lag hjørne</string>
+    <string name="vector_smooth">Jevn ut</string>
+    <string name="vector_close_path">Lukk bane</string>
+    <string name="vector_open_path">Åpne bane</string>
+    <string name="vector_front">Flytt fremst</string>
+    <string name="vector_back">Flytt bakerst</string>
+    <string name="vector_group">Grupper</string>
+    <string name="vector_ungroup">Del opp gruppe</string>
+    <string name="vector_duplicate">Dupliser</string>
+    <string name="vector_delete">Slett</string>
+    <string name="svg_import">Importer SVG</string>
+    <string name="svg_export">Eksporter SVG</string>
+    <string name="svg_exported">SVG-fil lagret</string>
+    <string name="svg_error">Denne SVG-filen kunne ikke åpnes</string>
+    <string name="svg_export_error">SVG-filen kunne ikke lagres</string>
+    <string name="svg_incomplete">Noen deler av SVG-filen, for eksempel tekster eller effekter, ble utelatt</string>
+</resources>

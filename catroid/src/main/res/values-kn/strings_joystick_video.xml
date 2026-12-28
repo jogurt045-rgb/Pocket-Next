@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">ಜಾಯ್‌ಸ್ಟಿಕ್‌ನಿಂದ ದಿಕ್ಕು ಬದಲಿಸಿ</string>
+    <string name="brick_drive_with_joystick">ಜಾಯ್‌ಸ್ಟಿಕ್‌ನಿಂದ ವಾಹನ ಚಲಾಯಿಸಿ</string>
+    <string name="joystick_turn_speed">ತಿರುಗುವ ವೇಗ</string>
+    <string name="brick_glide_with_joystick">ಜಾಯ್‌ಸ್ಟಿಕ್‌ನಿಂದ ಜಾರಿ</string>
+    <string name="joystick_acceleration">ವೇಗವರ್ಧನೆ</string>
+    <string name="brick_move_along_axis_with_joystick">ಜಾಯ್‌ಸ್ಟಿಕ್‌ನಿಂದ ಒಂದೇ ದಿಕ್ಕಿನಲ್ಲಿ ಚಲಿಸಿ</string>
+    <string name="brick_move_steps_with_joystick">ಜಾಯ್‌ಸ್ಟಿಕ್‌ನಿಂದ ಒಮ್ಮೆ ಚಲಿಸಿ</string>
+    <string name="joystick_steps">ಹೆಜ್ಜೆಗಳು</string>
+    <string name="brick_set_joystick_speed">ಜಾಯ್‌ಸ್ಟಿಕ್ ವೇಗ ಹೊಂದಿಸಿ</string>
+    <string name="brick_change_joystick_speed">ಜಾಯ್‌ಸ್ಟಿಕ್ ವೇಗ ಬದಲಿಸಿ</string>
+    <string name="brick_set_joystick_edge">ಅಂಚಿನಲ್ಲಿ ಜಾಯ್‌ಸ್ಟಿಕ್ ಚಲನೆ</string>
+    <string name="joystick_edge_stop">ನಿಲ್ಲುತ್ತದೆ</string>
+    <string name="joystick_edge_wrap">ಇನ್ನೊಂದು ಬದಿಯಿಂದ ಮರಳುತ್ತದೆ</string>
+    <string name="joystick_edge_leave">ಮುಂದುವರಿಯುತ್ತದೆ</string>
+    <string name="brick_wait_until_joystick">ಕಾಯಿರಿ: ಜಾಯ್‌ಸ್ಟಿಕ್ ಅನ್ನು</string>
+    <string name="joystick_state_touched">ಮುಟ್ಟುವವರೆಗೆ</string>
+    <string name="joystick_state_moved">ಚಲಿಸುವವರೆಗೆ</string>
+    <string name="joystick_state_released">ಬಿಡುವವರೆಗೆ</string>
+    <string name="brick_store_joystick_value">ಜಾಯ್‌ಸ್ಟಿಕ್ ಮೌಲ್ಯ ಉಳಿಸಿ</string>
+    <string name="joystick_value_x">ಅಡ್ಡ ಸ್ಥಾನ</string>
+    <string name="joystick_value_y">ಲಂಬ ಸ್ಥಾನ</string>
+    <string name="joystick_value_direction">ದಿಕ್ಕು</string>
+    <string name="joystick_value_strength">ಬಲ</string>
+    <string name="joystick_in_variable">ಚರಾಂಶದಲ್ಲಿ</string>
+    <string name="brick_set_joystick_placement">ಮುಟ್ಟಿದಾಗ ಜಾಯ್‌ಸ್ಟಿಕ್</string>
+    <string name="joystick_placement_floating">ಬೆರಳಿಗೆ ಜಿಗಿಯುತ್ತದೆ</string>
+    <string name="joystick_placement_following">ಬೆರಳನ್ನು ಹಿಂಬಾಲಿಸುತ್ತದೆ</string>
+    <string name="joystick_placement_fixed">ತನ್ನ ಜಾಗದಲ್ಲೇ ಇರುತ್ತದೆ</string>
+    <string name="brick_set_joystick_release">ಬಿಟ್ಟಾಗ ಜಾಯ್‌ಸ್ಟಿಕ್ ಹಿಡಿ</string>
+    <string name="joystick_release_stay">ಇದ್ದಲ್ಲೇ ಇರುತ್ತದೆ</string>
+    <string name="joystick_release_center">ಮಧ್ಯಕ್ಕೆ ಮರಳುತ್ತದೆ</string>
+    <string name="brick_set_joystick_directions">ಜಾಯ್‌ಸ್ಟಿಕ್‌ಗೆ ಅನುಮತಿಸಿ</string>
+    <string name="joystick_directions_all">ಎಲ್ಲಾ ದಿಕ್ಕುಗಳು</string>
+    <string name="joystick_directions_eight">8 ದಿಕ್ಕುಗಳು</string>
+    <string name="joystick_directions_four">4 ದಿಕ್ಕುಗಳು</string>
+    <string name="joystick_directions_horizontal">ಎಡ ಮತ್ತು ಬಲ ಮಾತ್ರ</string>
+    <string name="joystick_directions_vertical">ಮೇಲೆ ಮತ್ತು ಕೆಳಗೆ ಮಾತ್ರ</string>
+    <string name="brick_set_joystick_dead_zone">ಜಾಯ್‌ಸ್ಟಿಕ್ ನಿಷ್ಕ್ರಿಯ ವಲಯ ಹೊಂದಿಸಿ</string>
+    <string name="brick_set_joystick_sensitivity">ಜಾಯ್‌ಸ್ಟಿಕ್ ಸೂಕ್ಷ್ಮತೆ ಹೊಂದಿಸಿ</string>
+    <string name="brick_set_joystick_enabled">ಜಾಯ್‌ಸ್ಟಿಕ್‌ನಿಂದ ನಿಯಂತ್ರಣ</string>
+    <string name="brick_set_joystick_vibration">ಜಾಯ್‌ಸ್ಟಿಕ್ ಕಂಪನ</string>
+    <string name="brick_move_joystick_knob">ಜಾಯ್‌ಸ್ಟಿಕ್ ಹಿಡಿ ಚಲಿಸಿ</string>
+    <string name="brick_set_joystick_size">ಜಾಯ್‌ಸ್ಟಿಕ್ ಗಾತ್ರ ಹೊಂದಿಸಿ</string>
+    <string name="brick_set_joystick_transparency">ಜಾಯ್‌ಸ್ಟಿಕ್ ಪಾರದರ್ಶಕತೆ ಹೊಂದಿಸಿ</string>
+    <string name="brick_set_joystick_color">ಜಾಯ್‌ಸ್ಟಿಕ್ ಬಣ್ಣ ಹೊಂದಿಸಿ</string>
+    <string name="brick_set_joystick_knob_color">ಜಾಯ್‌ಸ್ಟಿಕ್ ಹಿಡಿಯ ಬಣ್ಣ ಹೊಂದಿಸಿ</string>
+    <string name="brick_set_joystick_style">ಜಾಯ್‌ಸ್ಟಿಕ್ ನೋಟ ಹೊಂದಿಸಿ</string>
+    <string name="joystick_style_arrows">ಬಾಣಗಳೊಂದಿಗೆ</string>
+    <string name="joystick_style_plain">ಬಾಣಗಳಿಲ್ಲದೆ</string>
+    <string name="joystick_style_ring">ಉಂಗುರ ಮಾತ್ರ</string>
+    <string name="joystick_style_knob">ಹಿಡಿ ಮಾತ್ರ</string>
+    <string name="brick_reset_joystick">ಜಾಯ್‌ಸ್ಟಿಕ್ ಮರುಹೊಂದಿಸಿ</string>
+    <string name="brick_hide_all_joysticks">ಎಲ್ಲಾ ಜಾಯ್‌ಸ್ಟಿಕ್‌ಗಳನ್ನು ಮರೆಮಾಡಿ</string>
+    <string name="category_video">ವೀಡಿಯೊ</string>
+    <string name="brick_play_video">ವೀಡಿಯೊ ಪ್ಲೇ ಮಾಡಿ</string>
+    <string name="brick_stop_video">ವೀಡಿಯೊ ನಿಲ್ಲಿಸಿ</string>
+    <string name="brick_pause_video">ವೀಡಿಯೊ ವಿರಾಮಗೊಳಿಸಿ</string>
+    <string name="brick_resume_video">ವೀಡಿಯೊ ಮುಂದುವರಿಸಿ</string>
+    <string name="brick_stop_all_videos">ಎಲ್ಲಾ ವೀಡಿಯೊಗಳನ್ನು ನಿಲ್ಲಿಸಿ</string>
+    <string name="brick_place_video">ವೀಡಿಯೊ ಇರಿಸಿ</string>
+    <string name="brick_set_video_layer">ವೀಡಿಯೊ ತೋರಿಸಿ</string>
+    <string name="video_layer_front">ವಸ್ತುಗಳ ಮುಂದೆ</string>
+    <string name="video_layer_back">ವಸ್ತುಗಳ ಹಿಂದೆ</string>
+    <string name="brick_set_video_transparency">ವೀಡಿಯೊ ಪಾರದರ್ಶಕತೆ ಹೊಂದಿಸಿ</string>
+    <string name="brick_set_video_volume">ವೀಡಿಯೊ ಧ್ವನಿ ಹೊಂದಿಸಿ</string>
+    <string name="brick_set_video_speed">ವೀಡಿಯೊ ವೇಗ ಹೊಂದಿಸಿ</string>
+    <string name="brick_set_video_repeat">ವೀಡಿಯೊ ಪುನರಾವರ್ತಿಸಿ</string>
+    <string name="brick_jump_in_video">ವೀಡಿಯೊದಲ್ಲಿ ಜಿಗಿಯಿರಿ</string>
+    <string name="brick_store_video_value">ವೀಡಿಯೊ ಮೌಲ್ಯ ಉಳಿಸಿ</string>
+    <string name="video_value_position">ಸ್ಥಾನ (ಸೆಕೆಂಡುಗಳಲ್ಲಿ)</string>
+    <string name="video_value_length">ಉದ್ದ (ಸೆಕೆಂಡುಗಳಲ್ಲಿ)</string>
+    <string name="video_value_playing">ಅದು ಪ್ಲೇ ಆಗುತ್ತಿದೆಯೇ</string>
+    <string name="video_missing">“%1$s” ID ಇರುವ ವೀಡಿಯೊ ಇಲ್ಲ. ಅದನ್ನು ಯೋಜನೆಯ ಫೈಲ್‌ಗಳಿಗೆ ಸೇರಿಸಿ.</string>
+    <string name="video_unplayable">“%1$s” ID ಇರುವ ವೀಡಿಯೊ ಪ್ಲೇ ಮಾಡಲಾಗುವುದಿಲ್ಲ.</string>
+    <string name="project_files">ಯೋಜನೆಯ ಫೈಲ್‌ಗಳು</string>
+    <string name="project_files_add">ಫೈಲ್ ಸೇರಿಸಿ</string>
+    <string name="project_files_hint">ಇಲ್ಲಿ ವೀಡಿಯೊ ಅಥವಾ ಇತರ ಫೈಲ್‌ಗಳನ್ನು ಸೇರಿಸಿ, ಪ್ರತಿ ಫೈಲ್‌ಗೆ ID ನೀಡಿ. ಬ್ಲಾಕ್‌ಗಳು ಫೈಲ್ ಅನ್ನು ಅದರ ID ಮೂಲಕ ಹುಡುಕುತ್ತವೆ.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">ID ಬದಲಿಸಿ</string>
+    <string name="project_files_copy_id">ID ನಕಲಿಸಿ</string>
+    <string name="project_files_replace">ಫೈಲ್ ಬದಲಿಸಿ</string>
+    <string name="project_files_delete">“%1$s” ID ಇರುವ ಫೈಲ್ ಅಳಿಸಬೇಕೇ?</string>
+    <string name="project_files_delete_message">ಈ ID ಇರುವ ಬ್ಲಾಕ್‌ಗಳಿಗೆ ಇನ್ನು ಫೈಲ್ ಸಿಗುವುದಿಲ್ಲ.</string>
+    <string name="project_files_error">ಫೈಲ್ ಉಳಿಸಲಾಗಲಿಲ್ಲ.</string>
+</resources>

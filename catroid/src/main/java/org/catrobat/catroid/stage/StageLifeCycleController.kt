@@ -153,6 +153,7 @@ object StageLifeCycleController {
         FaceNameDetector.onStagePaused()
         SoundManager.getInstance().pause()
         MidiSoundManager.getInstance().pause()
+        StageActivity.stageListener?.videoController?.pause()
         StageActivity.stageListener?.menuPause()
         stageActivity.stageAudioFocus?.releaseAudioFocus()
         stageActivity.cameraManager?.pause()
@@ -174,7 +175,8 @@ object StageLifeCycleController {
 
         SensorHandler.startSensorListener(stageActivity)
         val playingSprites = projectManager.currentlyPlayingScene?.spriteList.orEmpty()
-        if (playingSprites.any { sprite -> sprite.playSoundBricks.isNotEmpty() }) {
+        val hasPlayingVideos = StageActivity.stageListener?.videoController?.hasPlayingVideos == true
+        if (hasPlayingVideos || playingSprites.any { sprite -> sprite.playSoundBricks.isNotEmpty() }) {
             stageActivity.stageAudioFocus?.requestAudioFocus()
         }
         spritesOnStage(stageActivity).forEach { sprite -> sprite.look.resumeParticleEffect() }
@@ -184,6 +186,7 @@ object StageLifeCycleController {
         }
         SoundManager.getInstance().resume()
         MidiSoundManager.getInstance().resume()
+        StageActivity.stageListener?.videoController?.resume()
         if (stageActivity.stageResourceHolder?.initFinished() == true) {
             StageActivity.stageListener?.menuResume()
         }

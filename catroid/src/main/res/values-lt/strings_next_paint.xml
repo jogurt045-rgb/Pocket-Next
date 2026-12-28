@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Teptukai</string>
+    <string name="brush_group_all">Visi</string>
+    <string name="brush_group_basic">Pagrindiniai</string>
+    <string name="brush_group_sketch">Eskizai</string>
+    <string name="brush_group_ink">Rašalas</string>
+    <string name="brush_group_paint">Dažai</string>
+    <string name="brush_group_air">Aerografas</string>
+    <string name="brush_group_light">Šviesa</string>
+    <string name="brush_group_nature">Gamta</string>
+    <string name="brush_group_pattern">Raštai</string>
+    <string name="brush_group_stamp">Antspaudai</string>
+    <string name="brush_pen">Rašiklis</string>
+    <string name="brush_fineliner">Plonas rašiklis</string>
+    <string name="brush_ballpoint">Tušinukas</string>
+    <string name="brush_felt_tip">Flomasteris</string>
+    <string name="brush_marker">Žymeklis</string>
+    <string name="brush_highlighter">Teksto žymeklis</string>
+    <string name="brush_pencil">Pieštukas</string>
+    <string name="brush_mechanical_pencil">Automatinis pieštukas</string>
+    <string name="brush_soft_pencil">Minkštas pieštukas</string>
+    <string name="brush_graphite">Grafitas</string>
+    <string name="brush_charcoal">Anglis</string>
+    <string name="brush_chalk">Kreida</string>
+    <string name="brush_crayon">Vaškinė kreidelė</string>
+    <string name="brush_pastel">Pastelė</string>
+    <string name="brush_ink_pen">Rašalinis rašiklis</string>
+    <string name="brush_comic">Komiksų rašalas</string>
+    <string name="brush_brush_pen">Teptukas-rašiklis</string>
+    <string name="brush_calligraphy">Kaligrafija</string>
+    <string name="brush_broad_nib">Plati plunksna</string>
+    <string name="brush_quill">Žąsies plunksna</string>
+    <string name="brush_dry_ink">Sausas rašalas</string>
+    <string name="brush_ink_drops">Rašalo lašai</string>
+    <string name="brush_oil">Aliejiniai dažai</string>
+    <string name="brush_acrylic">Akrilas</string>
+    <string name="brush_gouache">Guašas</string>
+    <string name="brush_wash">Lavavimas</string>
+    <string name="brush_dry_brush">Sausas teptukas</string>
+    <string name="brush_bristles">Šereliai</string>
+    <string name="brush_fan">Vėduoklinis teptukas</string>
+    <string name="brush_sponge">Kempinė</string>
+    <string name="brush_palette_knife">Mentelė</string>
+    <string name="brush_roller">Volelis</string>
+    <string name="brush_airbrush">Aerografas</string>
+    <string name="brush_soft_round">Minkštas apvalus</string>
+    <string name="brush_spray_paint">Purškiami dažai</string>
+    <string name="brush_splatter">Purslai</string>
+    <string name="brush_smoke">Dūmai</string>
+    <string name="brush_clouds">Debesys</string>
+    <string name="brush_mist">Rūkas</string>
+    <string name="brush_neon">Neonas</string>
+    <string name="brush_glow">Švytėjimas</string>
+    <string name="brush_laser">Lazeris</string>
+    <string name="brush_lightning">Žaibas</string>
+    <string name="brush_fire">Ugnis</string>
+    <string name="brush_sparkles">Kibirkštys</string>
+    <string name="brush_stardust">Žvaigždžių dulkės</string>
+    <string name="brush_rainbow">Vaivorykštė</string>
+    <string name="brush_galaxy">Galaktika</string>
+    <string name="brush_grass">Žolė</string>
+    <string name="brush_leaves">Lapai</string>
+    <string name="brush_vine">Vijoklis</string>
+    <string name="brush_flowers">Gėlės</string>
+    <string name="brush_petals">Žiedlapiai</string>
+    <string name="brush_butterflies">Drugeliai</string>
+    <string name="brush_snow">Sniegas</string>
+    <string name="brush_rain">Lietus</string>
+    <string name="brush_bubbles">Burbulai</string>
+    <string name="brush_fur">Kailis</string>
+    <string name="brush_dashes">Brūkšneliai</string>
+    <string name="brush_dots">Taškai</string>
+    <string name="brush_double_line">Dviguba linija</string>
+    <string name="brush_wave">Banga</string>
+    <string name="brush_zigzag">Zigzagas</string>
+    <string name="brush_braid">Kasa</string>
+    <string name="brush_spring">Spyruoklė</string>
+    <string name="brush_chain">Grandinė</string>
+    <string name="brush_stitches">Siūlės</string>
+    <string name="brush_rails">Bėgiai</string>
+    <string name="brush_arrows">Rodyklės</string>
+    <string name="brush_rings">Žiedai</string>
+    <string name="brush_hearts">Širdys</string>
+    <string name="brush_stars">Žvaigždės</string>
+    <string name="brush_confetti">Konfeti</string>
+    <string name="brush_paws">Letenos</string>
+    <string name="brush_notes">Natos</string>
+    <string name="brush_pixels">Pikseliai</string>
+    <string name="brush_triangles">Trikampiai</string>
+    <string name="button_vector">Vektorius</string>
+    <string name="vector_select">Pasirinkti figūras</string>
+    <string name="vector_nodes">Redaguoti taškus</string>
+    <string name="vector_pen">Rašiklis: bakstelėkite taškams pridėti</string>
+    <string name="vector_pencil">Piešti laisvai</string>
+    <string name="vector_line">Linija</string>
+    <string name="vector_rectangle">Stačiakampis</string>
+    <string name="vector_ellipse">Elipsė</string>
+    <string name="vector_triangle">Trikampis</string>
+    <string name="vector_star">Žvaigždė</string>
+    <string name="vector_heart">Širdis</string>
+    <string name="vector_fill">Užpildas</string>
+    <string name="vector_stroke">Kontūras</string>
+    <string name="vector_width">Kontūro plotis</string>
+    <string name="vector_finish">Užbaigti kelią</string>
+    <string name="vector_corner">Padaryti kampą</string>
+    <string name="vector_smooth">Suglotninti</string>
+    <string name="vector_close_path">Uždaryti kelią</string>
+    <string name="vector_open_path">Atidaryti kelią</string>
+    <string name="vector_front">Perkelti į priekį</string>
+    <string name="vector_back">Perkelti į galą</string>
+    <string name="vector_group">Grupuoti</string>
+    <string name="vector_ungroup">Išgrupuoti</string>
+    <string name="vector_duplicate">Dubliuoti</string>
+    <string name="vector_delete">Ištrinti</string>
+    <string name="svg_import">Importuoti SVG</string>
+    <string name="svg_export">Eksportuoti SVG</string>
+    <string name="svg_exported">SVG failas išsaugotas</string>
+    <string name="svg_error">Šio SVG failo nepavyko atidaryti</string>
+    <string name="svg_export_error">SVG failo nepavyko išsaugoti</string>
+    <string name="svg_incomplete">Kai kurios SVG failo dalys, pavyzdžiui, tekstai ar efektai, praleistos</string>
+</resources>

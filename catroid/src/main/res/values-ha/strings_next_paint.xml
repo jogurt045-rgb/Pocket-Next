@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Burusai</string>
+    <string name="brush_group_all">Duka</string>
+    <string name="brush_group_basic">Na asali</string>
+    <string name="brush_group_sketch">Zanen farko</string>
+    <string name="brush_group_ink">Tawada</string>
+    <string name="brush_group_paint">Fenti</string>
+    <string name="brush_group_air">Burushin iska</string>
+    <string name="brush_group_light">Haske</string>
+    <string name="brush_group_nature">Yanayi</string>
+    <string name="brush_group_pattern">Tsari</string>
+    <string name="brush_group_stamp">Tambari</string>
+    <string name="brush_pen">Alƙalami</string>
+    <string name="brush_fineliner">Siririn alƙalami</string>
+    <string name="brush_ballpoint">Biro</string>
+    <string name="brush_felt_tip">Alƙalamin auduga</string>
+    <string name="brush_marker">Marka</string>
+    <string name="brush_highlighter">Alkalamin haskakawa</string>
+    <string name="brush_pencil">Fensir</string>
+    <string name="brush_mechanical_pencil">Fensirin inji</string>
+    <string name="brush_soft_pencil">Fensir mai laushi</string>
+    <string name="brush_graphite">Graphite</string>
+    <string name="brush_charcoal">Gawayi</string>
+    <string name="brush_chalk">Alli</string>
+    <string name="brush_crayon">Kirayon</string>
+    <string name="brush_pastel">Pastel</string>
+    <string name="brush_ink_pen">Alƙalamin tawada</string>
+    <string name="brush_comic">Tawadar kwamik</string>
+    <string name="brush_brush_pen">Alƙalamin burushi</string>
+    <string name="brush_calligraphy">Rubutun ado</string>
+    <string name="brush_broad_nib">Faffaɗan baki</string>
+    <string name="brush_quill">Alƙalamin gashin tsuntsu</string>
+    <string name="brush_dry_ink">Busasshen tawada</string>
+    <string name="brush_ink_drops">Ɗigon tawada</string>
+    <string name="brush_oil">Fentin mai</string>
+    <string name="brush_acrylic">Acrylic</string>
+    <string name="brush_gouache">Gouache</string>
+    <string name="brush_wash">Siririn fenti</string>
+    <string name="brush_dry_brush">Busasshen burushi</string>
+    <string name="brush_bristles">Gashin burushi</string>
+    <string name="brush_fan">Burushin fanka</string>
+    <string name="brush_sponge">Soso</string>
+    <string name="brush_palette_knife">Wuƙar fenti</string>
+    <string name="brush_roller">Rola</string>
+    <string name="brush_airbrush">Burushin iska</string>
+    <string name="brush_soft_round">Zagaye mai laushi</string>
+    <string name="brush_spray_paint">Fentin feshi</string>
+    <string name="brush_splatter">Fantsama</string>
+    <string name="brush_smoke">Hayaƙi</string>
+    <string name="brush_clouds">Gajimare</string>
+    <string name="brush_mist">Hazo</string>
+    <string name="brush_neon">Neon</string>
+    <string name="brush_glow">Kyalli</string>
+    <string name="brush_laser">Laser</string>
+    <string name="brush_lightning">Walƙiya</string>
+    <string name="brush_fire">Wuta</string>
+    <string name="brush_sparkles">Tartsatsi</string>
+    <string name="brush_stardust">Ƙurar taurari</string>
+    <string name="brush_rainbow">Bakan gizo</string>
+    <string name="brush_galaxy">Damin taurari</string>
+    <string name="brush_grass">Ciyawa</string>
+    <string name="brush_leaves">Ganye</string>
+    <string name="brush_vine">Yaɗo</string>
+    <string name="brush_flowers">Furanni</string>
+    <string name="brush_petals">Fetal</string>
+    <string name="brush_butterflies">Malam buɗe ido</string>
+    <string name="brush_snow">Dusar ƙanƙara</string>
+    <string name="brush_rain">Ruwan sama</string>
+    <string name="brush_bubbles">Kumfa</string>
+    <string name="brush_fur">Gashi</string>
+    <string name="brush_dashes">Ƙananan layi</string>
+    <string name="brush_dots">Ɗigo</string>
+    <string name="brush_double_line">Layi biyu</string>
+    <string name="brush_wave">Raƙuman ruwa</string>
+    <string name="brush_zigzag">Karkace</string>
+    <string name="brush_braid">Kitso</string>
+    <string name="brush_spring">Sifirin</string>
+    <string name="brush_chain">Sarƙa</string>
+    <string name="brush_stitches">Ɗinki</string>
+    <string name="brush_rails">Layin dogo</string>
+    <string name="brush_arrows">Kibiyoyi</string>
+    <string name="brush_rings">Zobba</string>
+    <string name="brush_hearts">Zukata</string>
+    <string name="brush_stars">Taurari</string>
+    <string name="brush_confetti">Takardun biki</string>
+    <string name="brush_paws">Tafin dabbobi</string>
+    <string name="brush_notes">Alamun kiɗa</string>
+    <string name="brush_pixels">Pixel</string>
+    <string name="brush_triangles">Alwatika</string>
+    <string name="button_vector">Vector</string>
+    <string name="vector_select">Zaɓi siffofi</string>
+    <string name="vector_nodes">Gyara wurare</string>
+    <string name="vector_pen">Alƙalami: taɓa don ƙara wurare</string>
+    <string name="vector_pencil">Zana da kanka</string>
+    <string name="vector_line">Layi</string>
+    <string name="vector_rectangle">Murabba’i mai tsawo</string>
+    <string name="vector_ellipse">Oval</string>
+    <string name="vector_triangle">Alwatika</string>
+    <string name="vector_star">Tauraro</string>
+    <string name="vector_heart">Zuciya</string>
+    <string name="vector_fill">Cikawa</string>
+    <string name="vector_stroke">Gefe</string>
+    <string name="vector_width">Faɗin gefe</string>
+    <string name="vector_finish">Gama hanya</string>
+    <string name="vector_corner">Yi kusurwa</string>
+    <string name="vector_smooth">Yi laushi</string>
+    <string name="vector_close_path">Rufe hanya</string>
+    <string name="vector_open_path">Buɗe hanya</string>
+    <string name="vector_front">Kawo gaba</string>
+    <string name="vector_back">Tura baya</string>
+    <string name="vector_group">Haɗa rukuni</string>
+    <string name="vector_ungroup">Raba rukuni</string>
+    <string name="vector_duplicate">Kwafi</string>
+    <string name="vector_delete">Goge</string>
+    <string name="svg_import">Shigo da SVG</string>
+    <string name="svg_export">Fitar da SVG</string>
+    <string name="svg_exported">An adana fayil ɗin SVG</string>
+    <string name="svg_error">Ba a iya buɗe wannan fayil ɗin SVG ba</string>
+    <string name="svg_export_error">Ba a iya adana fayil ɗin SVG ba</string>
+    <string name="svg_incomplete">An bar wasu sassan fayil ɗin SVG, misali rubutu ko tasiri</string>
+</resources>

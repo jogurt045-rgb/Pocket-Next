@@ -26,7 +26,7 @@
     <string formatted="false" name="category_joystick">ജോയ്സ്റ്റിക്ക്</string>
     <string formatted="false" name="brick_move_with_joystick">ജോയ്സ്റ്റിക്ക് കൊണ്ട് നീങ്ങുക</string>
     <string formatted="false" name="brick_move_with_joystick_speed">വേഗത</string>
-    <string formatted="false" name="brick_move_with_joystick_speed_unit">ചുവട്/സെക്കൻഡ്</string>
+    <string formatted="false" name="brick_move_with_joystick_speed_unit">ചുവട്/സെ.</string>
     <string formatted="false" name="brick_move_with_joystick_turn">അതിന്റെ ദിശയിലേക്ക് തിരിയുക</string>
     <string formatted="false" name="brick_move_with_joystick_keep">തിരിയാതെ</string>
     <string formatted="false" name="brick_stop_moving_with_joystick">ജോയ്സ്റ്റിക്ക് കൊണ്ടുള്ള നീക്കം നിർത്തുക</string>

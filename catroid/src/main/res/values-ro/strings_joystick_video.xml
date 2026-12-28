@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Orientează-te cu joystickul</string>
+    <string name="brick_drive_with_joystick">Condu cu joystickul</string>
+    <string name="joystick_turn_speed">viteza de rotire</string>
+    <string name="brick_glide_with_joystick">Alunecă cu joystickul</string>
+    <string name="joystick_acceleration">accelerație</string>
+    <string name="brick_move_along_axis_with_joystick">Mișcă-te pe o singură axă cu joystickul</string>
+    <string name="brick_move_steps_with_joystick">Mișcă-te o dată cu joystickul</string>
+    <string name="joystick_steps">pași</string>
+    <string name="brick_set_joystick_speed">Setează viteza joystickului</string>
+    <string name="brick_change_joystick_speed">Schimbă viteza joystickului</string>
+    <string name="brick_set_joystick_edge">La margine, mișcarea cu joystickul</string>
+    <string name="joystick_edge_stop">se oprește</string>
+    <string name="joystick_edge_wrap">revine din partea cealaltă</string>
+    <string name="joystick_edge_leave">continuă</string>
+    <string name="brick_wait_until_joystick">Așteaptă până când joystickul</string>
+    <string name="joystick_state_touched">este atins</string>
+    <string name="joystick_state_moved">este mișcat</string>
+    <string name="joystick_state_released">este eliberat</string>
+    <string name="brick_store_joystick_value">Salvează valoarea joystickului</string>
+    <string name="joystick_value_x">poziția orizontală</string>
+    <string name="joystick_value_y">poziția verticală</string>
+    <string name="joystick_value_direction">direcția</string>
+    <string name="joystick_value_strength">forța</string>
+    <string name="joystick_in_variable">în variabila</string>
+    <string name="brick_set_joystick_placement">La atingere, joystickul</string>
+    <string name="joystick_placement_floating">sare la deget</string>
+    <string name="joystick_placement_following">urmează degetul</string>
+    <string name="joystick_placement_fixed">rămâne la locul lui</string>
+    <string name="brick_set_joystick_release">La eliberare, maneta joystickului</string>
+    <string name="joystick_release_stay">rămâne unde este</string>
+    <string name="joystick_release_center">revine în centru</string>
+    <string name="brick_set_joystick_directions">Permite pentru joystick</string>
+    <string name="joystick_directions_all">toate direcțiile</string>
+    <string name="joystick_directions_eight">8 direcții</string>
+    <string name="joystick_directions_four">4 direcții</string>
+    <string name="joystick_directions_horizontal">doar stânga și dreapta</string>
+    <string name="joystick_directions_vertical">doar sus și jos</string>
+    <string name="brick_set_joystick_dead_zone">Setează zona moartă a joystickului</string>
+    <string name="brick_set_joystick_sensitivity">Setează sensibilitatea joystickului</string>
+    <string name="brick_set_joystick_enabled">Control cu joystickul</string>
+    <string name="brick_set_joystick_vibration">Vibrația joystickului</string>
+    <string name="brick_move_joystick_knob">Mișcă maneta joystickului</string>
+    <string name="brick_set_joystick_size">Setează dimensiunea joystickului</string>
+    <string name="brick_set_joystick_transparency">Setează transparența joystickului</string>
+    <string name="brick_set_joystick_color">Setează culoarea joystickului</string>
+    <string name="brick_set_joystick_knob_color">Setează culoarea manetei joystickului</string>
+    <string name="brick_set_joystick_style">Setează aspectul joystickului</string>
+    <string name="joystick_style_arrows">cu săgeți</string>
+    <string name="joystick_style_plain">fără săgeți</string>
+    <string name="joystick_style_ring">doar inelul</string>
+    <string name="joystick_style_knob">doar maneta</string>
+    <string name="brick_reset_joystick">Resetează joystickul</string>
+    <string name="brick_hide_all_joysticks">Ascunde toate joystickurile</string>
+    <string name="category_video">Video</string>
+    <string name="brick_play_video">Redă videoclipul</string>
+    <string name="brick_stop_video">Oprește videoclipul</string>
+    <string name="brick_pause_video">Pune pe pauză videoclipul</string>
+    <string name="brick_resume_video">Continuă videoclipul</string>
+    <string name="brick_stop_all_videos">Oprește toate videoclipurile</string>
+    <string name="brick_place_video">Plasează videoclipul</string>
+    <string name="brick_set_video_layer">Arată videoclipul</string>
+    <string name="video_layer_front">în fața obiectelor</string>
+    <string name="video_layer_back">în spatele obiectelor</string>
+    <string name="brick_set_video_transparency">Setează transparența videoclipului</string>
+    <string name="brick_set_video_volume">Setează volumul videoclipului</string>
+    <string name="brick_set_video_speed">Setează viteza videoclipului</string>
+    <string name="brick_set_video_repeat">Repetă videoclipul</string>
+    <string name="brick_jump_in_video">Sari în videoclip</string>
+    <string name="brick_store_video_value">Salvează valoarea videoclipului</string>
+    <string name="video_value_position">poziția în secunde</string>
+    <string name="video_value_length">durata în secunde</string>
+    <string name="video_value_playing">dacă este redat</string>
+    <string name="video_missing">Nu există niciun videoclip cu ID-ul „%1$s”. Adaugă-l la fișierele proiectului.</string>
+    <string name="video_unplayable">Videoclipul cu ID-ul „%1$s” nu poate fi redat.</string>
+    <string name="project_files">Fișierele proiectului</string>
+    <string name="project_files_add">Adaugă fișier</string>
+    <string name="project_files_hint">Adaugă aici videoclipuri sau alte fișiere și dă fiecăruia un ID. Blocurile găsesc fișierul după ID.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Schimbă ID-ul</string>
+    <string name="project_files_copy_id">Copiază ID-ul</string>
+    <string name="project_files_replace">Înlocuiește fișierul</string>
+    <string name="project_files_delete">Ștergi fișierul cu ID-ul „%1$s”?</string>
+    <string name="project_files_delete_message">Blocurile cu acest ID nu vor mai găsi fișierul.</string>
+    <string name="project_files_error">Fișierul nu a putut fi salvat.</string>
+</resources>

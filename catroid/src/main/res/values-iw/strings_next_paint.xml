@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">מברשות</string>
+    <string name="brush_group_all">הכול</string>
+    <string name="brush_group_basic">בסיסי</string>
+    <string name="brush_group_sketch">סקיצה</string>
+    <string name="brush_group_ink">דיו</string>
+    <string name="brush_group_paint">צבע</string>
+    <string name="brush_group_air">מרסס אוויר</string>
+    <string name="brush_group_light">אור</string>
+    <string name="brush_group_nature">טבע</string>
+    <string name="brush_group_pattern">דוגמאות</string>
+    <string name="brush_group_stamp">חותמות</string>
+    <string name="brush_pen">עט</string>
+    <string name="brush_fineliner">עט דק</string>
+    <string name="brush_ballpoint">עט כדורי</string>
+    <string name="brush_felt_tip">עט לבד</string>
+    <string name="brush_marker">טוש</string>
+    <string name="brush_highlighter">מרקר</string>
+    <string name="brush_pencil">עיפרון</string>
+    <string name="brush_mechanical_pencil">עיפרון מכני</string>
+    <string name="brush_soft_pencil">עיפרון רך</string>
+    <string name="brush_graphite">גרפיט</string>
+    <string name="brush_charcoal">פחם</string>
+    <string name="brush_chalk">גיר</string>
+    <string name="brush_crayon">צבע שעווה</string>
+    <string name="brush_pastel">פסטל</string>
+    <string name="brush_ink_pen">עט דיו</string>
+    <string name="brush_comic">דיו קומיקס</string>
+    <string name="brush_brush_pen">עט מברשת</string>
+    <string name="brush_calligraphy">קליגרפיה</string>
+    <string name="brush_broad_nib">ציפורן רחבה</string>
+    <string name="brush_quill">נוצה</string>
+    <string name="brush_dry_ink">דיו יבש</string>
+    <string name="brush_ink_drops">טיפות דיו</string>
+    <string name="brush_oil">צבע שמן</string>
+    <string name="brush_acrylic">אקריליק</string>
+    <string name="brush_gouache">גואש</string>
+    <string name="brush_wash">שטיפה</string>
+    <string name="brush_dry_brush">מברשת יבשה</string>
+    <string name="brush_bristles">זיפים</string>
+    <string name="brush_fan">מברשת מניפה</string>
+    <string name="brush_sponge">ספוג</string>
+    <string name="brush_palette_knife">סכין צבע</string>
+    <string name="brush_roller">רולר</string>
+    <string name="brush_airbrush">מרסס אוויר</string>
+    <string name="brush_soft_round">עגול רך</string>
+    <string name="brush_spray_paint">תרסיס צבע</string>
+    <string name="brush_splatter">התזה</string>
+    <string name="brush_smoke">עשן</string>
+    <string name="brush_clouds">עננים</string>
+    <string name="brush_mist">ערפל</string>
+    <string name="brush_neon">ניאון</string>
+    <string name="brush_glow">זוהר</string>
+    <string name="brush_laser">לייזר</string>
+    <string name="brush_lightning">ברק</string>
+    <string name="brush_fire">אש</string>
+    <string name="brush_sparkles">נצנוצים</string>
+    <string name="brush_stardust">אבק כוכבים</string>
+    <string name="brush_rainbow">קשת בענן</string>
+    <string name="brush_galaxy">גלקסיה</string>
+    <string name="brush_grass">דשא</string>
+    <string name="brush_leaves">עלים</string>
+    <string name="brush_vine">צמח מטפס</string>
+    <string name="brush_flowers">פרחים</string>
+    <string name="brush_petals">עלי כותרת</string>
+    <string name="brush_butterflies">פרפרים</string>
+    <string name="brush_snow">שלג</string>
+    <string name="brush_rain">גשם</string>
+    <string name="brush_bubbles">בועות</string>
+    <string name="brush_fur">פרווה</string>
+    <string name="brush_dashes">מקפים</string>
+    <string name="brush_dots">נקודות</string>
+    <string name="brush_double_line">קו כפול</string>
+    <string name="brush_wave">גל</string>
+    <string name="brush_zigzag">זיגזג</string>
+    <string name="brush_braid">צמה</string>
+    <string name="brush_spring">קפיץ</string>
+    <string name="brush_chain">שרשרת</string>
+    <string name="brush_stitches">תפרים</string>
+    <string name="brush_rails">מסילה</string>
+    <string name="brush_arrows">חצים</string>
+    <string name="brush_rings">טבעות</string>
+    <string name="brush_hearts">לבבות</string>
+    <string name="brush_stars">כוכבים</string>
+    <string name="brush_confetti">קונפטי</string>
+    <string name="brush_paws">כפות</string>
+    <string name="brush_notes">תווים</string>
+    <string name="brush_pixels">פיקסלים</string>
+    <string name="brush_triangles">משולשים</string>
+    <string name="button_vector">וקטור</string>
+    <string name="vector_select">בחר צורות</string>
+    <string name="vector_nodes">ערוך נקודות</string>
+    <string name="vector_pen">עט: הקש כדי להוסיף נקודות</string>
+    <string name="vector_pencil">צייר חופשי</string>
+    <string name="vector_line">קו</string>
+    <string name="vector_rectangle">מלבן</string>
+    <string name="vector_ellipse">אליפסה</string>
+    <string name="vector_triangle">משולש</string>
+    <string name="vector_star">כוכב</string>
+    <string name="vector_heart">לב</string>
+    <string name="vector_fill">מילוי</string>
+    <string name="vector_stroke">קו מתאר</string>
+    <string name="vector_width">עובי קו המתאר</string>
+    <string name="vector_finish">סיים נתיב</string>
+    <string name="vector_corner">הפוך לפינה</string>
+    <string name="vector_smooth">החלק</string>
+    <string name="vector_close_path">סגור נתיב</string>
+    <string name="vector_open_path">פתח נתיב</string>
+    <string name="vector_front">הבא לחזית</string>
+    <string name="vector_back">שלח לאחור</string>
+    <string name="vector_group">קבץ</string>
+    <string name="vector_ungroup">בטל קיבוץ</string>
+    <string name="vector_duplicate">שכפל</string>
+    <string name="vector_delete">מחק</string>
+    <string name="svg_import">ייבא SVG</string>
+    <string name="svg_export">ייצא SVG</string>
+    <string name="svg_exported">קובץ SVG נשמר</string>
+    <string name="svg_error">לא ניתן היה לפתוח את קובץ ה-SVG</string>
+    <string name="svg_export_error">לא ניתן היה לשמור את קובץ ה-SVG</string>
+    <string name="svg_incomplete">חלקים מקובץ ה-SVG, למשל טקסטים או אפקטים, הושמטו</string>
+</resources>

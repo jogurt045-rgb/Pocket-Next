@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Pinzells</string>
+    <string name="brush_group_all">Tots</string>
+    <string name="brush_group_basic">Bàsics</string>
+    <string name="brush_group_sketch">Esbós</string>
+    <string name="brush_group_ink">Tinta</string>
+    <string name="brush_group_paint">Pintura</string>
+    <string name="brush_group_air">Aerògraf</string>
+    <string name="brush_group_light">Llum</string>
+    <string name="brush_group_nature">Natura</string>
+    <string name="brush_group_pattern">Patrons</string>
+    <string name="brush_group_stamp">Segells</string>
+    <string name="brush_pen">Ploma</string>
+    <string name="brush_fineliner">Retolador fi</string>
+    <string name="brush_ballpoint">Bolígraf</string>
+    <string name="brush_felt_tip">Retolador</string>
+    <string name="brush_marker">Marcador</string>
+    <string name="brush_highlighter">Ressaltador</string>
+    <string name="brush_pencil">Llapis</string>
+    <string name="brush_mechanical_pencil">Portamines</string>
+    <string name="brush_soft_pencil">Llapis tou</string>
+    <string name="brush_graphite">Grafit</string>
+    <string name="brush_charcoal">Carbonet</string>
+    <string name="brush_chalk">Guix</string>
+    <string name="brush_crayon">Cera</string>
+    <string name="brush_pastel">Pastel</string>
+    <string name="brush_ink_pen">Ploma de tinta</string>
+    <string name="brush_comic">Tinta de còmic</string>
+    <string name="brush_brush_pen">Retolador pinzell</string>
+    <string name="brush_calligraphy">Cal·ligrafia</string>
+    <string name="brush_broad_nib">Plomí ample</string>
+    <string name="brush_quill">Ploma d’au</string>
+    <string name="brush_dry_ink">Tinta seca</string>
+    <string name="brush_ink_drops">Gotes de tinta</string>
+    <string name="brush_oil">Pintura a l’oli</string>
+    <string name="brush_acrylic">Acrílic</string>
+    <string name="brush_gouache">Guaix</string>
+    <string name="brush_wash">Aiguada</string>
+    <string name="brush_dry_brush">Pinzell sec</string>
+    <string name="brush_bristles">Cerres</string>
+    <string name="brush_fan">Pinzell de ventall</string>
+    <string name="brush_sponge">Esponja</string>
+    <string name="brush_palette_knife">Espàtula</string>
+    <string name="brush_roller">Corró</string>
+    <string name="brush_airbrush">Aerògraf</string>
+    <string name="brush_soft_round">Rodó suau</string>
+    <string name="brush_spray_paint">Pintura en esprai</string>
+    <string name="brush_splatter">Esquitxos</string>
+    <string name="brush_smoke">Fum</string>
+    <string name="brush_clouds">Núvols</string>
+    <string name="brush_mist">Boira</string>
+    <string name="brush_neon">Neó</string>
+    <string name="brush_glow">Resplendor</string>
+    <string name="brush_laser">Làser</string>
+    <string name="brush_lightning">Llamp</string>
+    <string name="brush_fire">Foc</string>
+    <string name="brush_sparkles">Espurnes</string>
+    <string name="brush_stardust">Pols d’estels</string>
+    <string name="brush_rainbow">Arc de Sant Martí</string>
+    <string name="brush_galaxy">Galàxia</string>
+    <string name="brush_grass">Herba</string>
+    <string name="brush_leaves">Fulles</string>
+    <string name="brush_vine">Enfiladissa</string>
+    <string name="brush_flowers">Flors</string>
+    <string name="brush_petals">Pètals</string>
+    <string name="brush_butterflies">Papallones</string>
+    <string name="brush_snow">Neu</string>
+    <string name="brush_rain">Pluja</string>
+    <string name="brush_bubbles">Bombolles</string>
+    <string name="brush_fur">Pelatge</string>
+    <string name="brush_dashes">Guions</string>
+    <string name="brush_dots">Punts</string>
+    <string name="brush_double_line">Línia doble</string>
+    <string name="brush_wave">Ona</string>
+    <string name="brush_zigzag">Ziga-zaga</string>
+    <string name="brush_braid">Trena</string>
+    <string name="brush_spring">Molla</string>
+    <string name="brush_chain">Cadena</string>
+    <string name="brush_stitches">Puntades</string>
+    <string name="brush_rails">Rails</string>
+    <string name="brush_arrows">Fletxes</string>
+    <string name="brush_rings">Anells</string>
+    <string name="brush_hearts">Cors</string>
+    <string name="brush_stars">Estels</string>
+    <string name="brush_confetti">Confeti</string>
+    <string name="brush_paws">Potes</string>
+    <string name="brush_notes">Notes</string>
+    <string name="brush_pixels">Píxels</string>
+    <string name="brush_triangles">Triangles</string>
+    <string name="button_vector">Vector</string>
+    <string name="vector_select">Selecciona formes</string>
+    <string name="vector_nodes">Edita punts</string>
+    <string name="vector_pen">Ploma: toca per afegir punts</string>
+    <string name="vector_pencil">Dibuixa lliurement</string>
+    <string name="vector_line">Línia</string>
+    <string name="vector_rectangle">Rectangle</string>
+    <string name="vector_ellipse">El·lipse</string>
+    <string name="vector_triangle">Triangle</string>
+    <string name="vector_star">Estel</string>
+    <string name="vector_heart">Cor</string>
+    <string name="vector_fill">Emplenament</string>
+    <string name="vector_stroke">Contorn</string>
+    <string name="vector_width">Gruix del contorn</string>
+    <string name="vector_finish">Acaba el camí</string>
+    <string name="vector_corner">Fes cantonada</string>
+    <string name="vector_smooth">Suavitza</string>
+    <string name="vector_close_path">Tanca el camí</string>
+    <string name="vector_open_path">Obre el camí</string>
+    <string name="vector_front">Porta al davant</string>
+    <string name="vector_back">Envia al darrere</string>
+    <string name="vector_group">Agrupa</string>
+    <string name="vector_ungroup">Desagrupa</string>
+    <string name="vector_duplicate">Duplica</string>
+    <string name="vector_delete">Suprimeix</string>
+    <string name="svg_import">Importa SVG</string>
+    <string name="svg_export">Exporta SVG</string>
+    <string name="svg_exported">Fitxer SVG desat</string>
+    <string name="svg_error">No s’ha pogut obrir aquest fitxer SVG</string>
+    <string name="svg_export_error">No s’ha pogut desar el fitxer SVG</string>
+    <string name="svg_incomplete">S’han omès algunes parts del fitxer SVG, per exemple textos o efectes</string>
+</resources>

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Қылқаламдар</string>
+    <string name="brush_group_all">Барлығы</string>
+    <string name="brush_group_basic">Негізгі</string>
+    <string name="brush_group_sketch">Нобай</string>
+    <string name="brush_group_ink">Сия</string>
+    <string name="brush_group_paint">Бояу</string>
+    <string name="brush_group_air">Аэрограф</string>
+    <string name="brush_group_light">Жарық</string>
+    <string name="brush_group_nature">Табиғат</string>
+    <string name="brush_group_pattern">Өрнектер</string>
+    <string name="brush_group_stamp">Мөрлер</string>
+    <string name="brush_pen">Қалам</string>
+    <string name="brush_fineliner">Жіңішке қалам</string>
+    <string name="brush_ballpoint">Шарикті қалам</string>
+    <string name="brush_felt_tip">Фломастер</string>
+    <string name="brush_marker">Маркер</string>
+    <string name="brush_highlighter">Мәтін маркері</string>
+    <string name="brush_pencil">Қарындаш</string>
+    <string name="brush_mechanical_pencil">Механикалық қарындаш</string>
+    <string name="brush_soft_pencil">Жұмсақ қарындаш</string>
+    <string name="brush_graphite">Графит</string>
+    <string name="brush_charcoal">Көмір</string>
+    <string name="brush_chalk">Бор</string>
+    <string name="brush_crayon">Балауыз қарындаш</string>
+    <string name="brush_pastel">Пастель</string>
+    <string name="brush_ink_pen">Сиялы қалам</string>
+    <string name="brush_comic">Комикс сиясы</string>
+    <string name="brush_brush_pen">Қылқалам-қалам</string>
+    <string name="brush_calligraphy">Каллиграфия</string>
+    <string name="brush_broad_nib">Жалпақ ұш</string>
+    <string name="brush_quill">Қауырсын</string>
+    <string name="brush_dry_ink">Құрғақ сия</string>
+    <string name="brush_ink_drops">Сия тамшылары</string>
+    <string name="brush_oil">Майлы бояу</string>
+    <string name="brush_acrylic">Акрил</string>
+    <string name="brush_gouache">Гуашь</string>
+    <string name="brush_wash">Сұйық бояу</string>
+    <string name="brush_dry_brush">Құрғақ қылқалам</string>
+    <string name="brush_bristles">Қылдар</string>
+    <string name="brush_fan">Желпуіш қылқалам</string>
+    <string name="brush_sponge">Губка</string>
+    <string name="brush_palette_knife">Палитра пышағы</string>
+    <string name="brush_roller">Білікше</string>
+    <string name="brush_airbrush">Аэрограф</string>
+    <string name="brush_soft_round">Жұмсақ дөңгелек</string>
+    <string name="brush_spray_paint">Бүріккіш бояу</string>
+    <string name="brush_splatter">Шашыранды</string>
+    <string name="brush_smoke">Түтін</string>
+    <string name="brush_clouds">Бұлттар</string>
+    <string name="brush_mist">Тұман</string>
+    <string name="brush_neon">Неон</string>
+    <string name="brush_glow">Жарқыл</string>
+    <string name="brush_laser">Лазер</string>
+    <string name="brush_lightning">Найзағай</string>
+    <string name="brush_fire">От</string>
+    <string name="brush_sparkles">Ұшқындар</string>
+    <string name="brush_stardust">Жұлдыз тозаңы</string>
+    <string name="brush_rainbow">Кемпірқосақ</string>
+    <string name="brush_galaxy">Галактика</string>
+    <string name="brush_grass">Шөп</string>
+    <string name="brush_leaves">Жапырақтар</string>
+    <string name="brush_vine">Шырмауық</string>
+    <string name="brush_flowers">Гүлдер</string>
+    <string name="brush_petals">Күлтелер</string>
+    <string name="brush_butterflies">Көбелектер</string>
+    <string name="brush_snow">Қар</string>
+    <string name="brush_rain">Жаңбыр</string>
+    <string name="brush_bubbles">Көпіршіктер</string>
+    <string name="brush_fur">Жүн</string>
+    <string name="brush_dashes">Сызықшалар</string>
+    <string name="brush_dots">Нүктелер</string>
+    <string name="brush_double_line">Қос сызық</string>
+    <string name="brush_wave">Толқын</string>
+    <string name="brush_zigzag">Ирек</string>
+    <string name="brush_braid">Өрім</string>
+    <string name="brush_spring">Серіппе</string>
+    <string name="brush_chain">Шынжыр</string>
+    <string name="brush_stitches">Тігістер</string>
+    <string name="brush_rails">Рельстер</string>
+    <string name="brush_arrows">Көрсеткілер</string>
+    <string name="brush_rings">Сақиналар</string>
+    <string name="brush_hearts">Жүректер</string>
+    <string name="brush_stars">Жұлдыздар</string>
+    <string name="brush_confetti">Конфетти</string>
+    <string name="brush_paws">Табандар</string>
+    <string name="brush_notes">Ноталар</string>
+    <string name="brush_pixels">Пиксельдер</string>
+    <string name="brush_triangles">Үшбұрыштар</string>
+    <string name="button_vector">Вектор</string>
+    <string name="vector_select">Пішіндерді таңдау</string>
+    <string name="vector_nodes">Нүктелерді өңдеу</string>
+    <string name="vector_pen">Қалам: нүкте қосу үшін түртіңіз</string>
+    <string name="vector_pencil">Еркін салу</string>
+    <string name="vector_line">Сызық</string>
+    <string name="vector_rectangle">Тіктөртбұрыш</string>
+    <string name="vector_ellipse">Эллипс</string>
+    <string name="vector_triangle">Үшбұрыш</string>
+    <string name="vector_star">Жұлдыз</string>
+    <string name="vector_heart">Жүрек</string>
+    <string name="vector_fill">Толтыру</string>
+    <string name="vector_stroke">Контур</string>
+    <string name="vector_width">Контур ені</string>
+    <string name="vector_finish">Жолды аяқтау</string>
+    <string name="vector_corner">Бұрыш жасау</string>
+    <string name="vector_smooth">Тегістеу</string>
+    <string name="vector_close_path">Жолды жабу</string>
+    <string name="vector_open_path">Жолды ашу</string>
+    <string name="vector_front">Алға шығару</string>
+    <string name="vector_back">Артқа жіберу</string>
+    <string name="vector_group">Топтау</string>
+    <string name="vector_ungroup">Топты тарату</string>
+    <string name="vector_duplicate">Көшірмелеу</string>
+    <string name="vector_delete">Жою</string>
+    <string name="svg_import">SVG импорттау</string>
+    <string name="svg_export">SVG экспорттау</string>
+    <string name="svg_exported">SVG файлы сақталды</string>
+    <string name="svg_error">Бұл SVG файлын ашу мүмкін болмады</string>
+    <string name="svg_export_error">SVG файлын сақтау мүмкін болмады</string>
+    <string name="svg_incomplete">SVG файлының кейбір бөліктері, мысалы мәтіндер немесе эффектілер, қалдырылды</string>
+</resources>

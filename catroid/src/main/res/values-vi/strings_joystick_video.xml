@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Quay theo cần điều khiển</string>
+    <string name="brick_drive_with_joystick">Lái bằng cần điều khiển</string>
+    <string name="joystick_turn_speed">tốc độ xoay</string>
+    <string name="brick_glide_with_joystick">Trượt bằng cần điều khiển</string>
+    <string name="joystick_acceleration">gia tốc</string>
+    <string name="brick_move_along_axis_with_joystick">Chỉ di chuyển theo một trục bằng cần điều khiển</string>
+    <string name="brick_move_steps_with_joystick">Di chuyển một lần bằng cần điều khiển</string>
+    <string name="joystick_steps">bước</string>
+    <string name="brick_set_joystick_speed">Đặt tốc độ cần điều khiển</string>
+    <string name="brick_change_joystick_speed">Thay đổi tốc độ cần điều khiển</string>
+    <string name="brick_set_joystick_edge">Ở rìa, chuyển động bằng cần điều khiển</string>
+    <string name="joystick_edge_stop">dừng lại</string>
+    <string name="joystick_edge_wrap">quay lại từ phía bên kia</string>
+    <string name="joystick_edge_leave">tiếp tục</string>
+    <string name="brick_wait_until_joystick">Chờ đến khi cần điều khiển</string>
+    <string name="joystick_state_touched">được chạm</string>
+    <string name="joystick_state_moved">được di chuyển</string>
+    <string name="joystick_state_released">được thả</string>
+    <string name="brick_store_joystick_value">Lưu giá trị của cần điều khiển</string>
+    <string name="joystick_value_x">vị trí ngang</string>
+    <string name="joystick_value_y">vị trí dọc</string>
+    <string name="joystick_value_direction">hướng</string>
+    <string name="joystick_value_strength">lực</string>
+    <string name="joystick_in_variable">vào biến</string>
+    <string name="brick_set_joystick_placement">Khi chạm, cần điều khiển</string>
+    <string name="joystick_placement_floating">nhảy tới ngón tay</string>
+    <string name="joystick_placement_following">đi theo ngón tay</string>
+    <string name="joystick_placement_fixed">ở nguyên chỗ</string>
+    <string name="brick_set_joystick_release">Khi thả, núm của cần điều khiển</string>
+    <string name="joystick_release_stay">ở nguyên chỗ</string>
+    <string name="joystick_release_center">trở về giữa</string>
+    <string name="brick_set_joystick_directions">Cho phép với cần điều khiển</string>
+    <string name="joystick_directions_all">mọi hướng</string>
+    <string name="joystick_directions_eight">8 hướng</string>
+    <string name="joystick_directions_four">4 hướng</string>
+    <string name="joystick_directions_horizontal">chỉ trái và phải</string>
+    <string name="joystick_directions_vertical">chỉ lên và xuống</string>
+    <string name="brick_set_joystick_dead_zone">Đặt vùng chết của cần điều khiển</string>
+    <string name="brick_set_joystick_sensitivity">Đặt độ nhạy của cần điều khiển</string>
+    <string name="brick_set_joystick_enabled">Điều khiển bằng cần</string>
+    <string name="brick_set_joystick_vibration">Rung của cần điều khiển</string>
+    <string name="brick_move_joystick_knob">Di chuyển núm của cần điều khiển</string>
+    <string name="brick_set_joystick_size">Đặt kích thước cần điều khiển</string>
+    <string name="brick_set_joystick_transparency">Đặt độ trong suốt cần điều khiển</string>
+    <string name="brick_set_joystick_color">Đặt màu cần điều khiển</string>
+    <string name="brick_set_joystick_knob_color">Đặt màu núm cần điều khiển</string>
+    <string name="brick_set_joystick_style">Đặt kiểu cần điều khiển</string>
+    <string name="joystick_style_arrows">có mũi tên</string>
+    <string name="joystick_style_plain">không mũi tên</string>
+    <string name="joystick_style_ring">chỉ vòng</string>
+    <string name="joystick_style_knob">chỉ núm</string>
+    <string name="brick_reset_joystick">Đặt lại cần điều khiển</string>
+    <string name="brick_hide_all_joysticks">Ẩn mọi cần điều khiển</string>
+    <string name="category_video">Video</string>
+    <string name="brick_play_video">Phát video</string>
+    <string name="brick_stop_video">Dừng video</string>
+    <string name="brick_pause_video">Tạm dừng video</string>
+    <string name="brick_resume_video">Tiếp tục video</string>
+    <string name="brick_stop_all_videos">Dừng mọi video</string>
+    <string name="brick_place_video">Đặt video</string>
+    <string name="brick_set_video_layer">Hiện video</string>
+    <string name="video_layer_front">phía trước các đối tượng</string>
+    <string name="video_layer_back">phía sau các đối tượng</string>
+    <string name="brick_set_video_transparency">Đặt độ trong suốt của video</string>
+    <string name="brick_set_video_volume">Đặt âm lượng của video</string>
+    <string name="brick_set_video_speed">Đặt tốc độ của video</string>
+    <string name="brick_set_video_repeat">Lặp lại video</string>
+    <string name="brick_jump_in_video">Nhảy trong video</string>
+    <string name="brick_store_video_value">Lưu giá trị của video</string>
+    <string name="video_value_position">vị trí tính bằng giây</string>
+    <string name="video_value_length">độ dài tính bằng giây</string>
+    <string name="video_value_playing">có đang phát hay không</string>
+    <string name="video_missing">Không có video với ID “%1$s”. Hãy thêm nó vào tệp dự án.</string>
+    <string name="video_unplayable">Không thể phát video với ID “%1$s”.</string>
+    <string name="project_files">Tệp dự án</string>
+    <string name="project_files_add">Thêm tệp</string>
+    <string name="project_files_hint">Thêm video hoặc tệp khác vào đây và đặt ID cho từng tệp. Các khối tìm tệp theo ID của nó.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Đổi ID</string>
+    <string name="project_files_copy_id">Sao chép ID</string>
+    <string name="project_files_replace">Thay thế tệp</string>
+    <string name="project_files_delete">Xóa tệp có ID “%1$s”?</string>
+    <string name="project_files_delete_message">Các khối có ID này sẽ không tìm thấy tệp nữa.</string>
+    <string name="project_files_error">Không thể lưu tệp.</string>
+</resources>

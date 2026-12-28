@@ -54,6 +54,7 @@ import org.catrobat.catroid.io.StorageOperations
 import org.catrobat.catroid.io.XstreamSerializer
 import org.catrobat.catroid.io.asynctask.ProjectExporter
 import org.catrobat.catroid.io.asynctask.saveProjectSerial
+import org.catrobat.catroid.io.exportFileName
 import org.catrobat.catroid.merge.NewProjectNameTextWatcher
 import org.catrobat.catroid.ui.BottomBar.hideBottomBar
 import org.catrobat.catroid.ui.PROJECT_DIR
@@ -295,7 +296,7 @@ class ProjectOptionsFragment : Fragment() {
 
     @RequiresApi(api = Build.VERSION_CODES.O)
     private fun exportUsingSystemFilePicker() {
-        val fileName = project?.name + Constants.CATROBAT_EXTENSION
+        val fileName = exportFileName(project?.name)
         val intent = Intent(Intent.ACTION_CREATE_DOCUMENT)
         intent.addCategory(Intent.CATEGORY_OPENABLE)
         intent.putExtra(Intent.EXTRA_TITLE, fileName)
@@ -312,7 +313,7 @@ class ProjectOptionsFragment : Fragment() {
             R.string.runtime_permission_general
         ) {
             override fun task() {
-                val fileName = project?.name + Constants.CATROBAT_EXTENSION
+                val fileName = exportFileName(project?.name)
                 val projectZip = File(Constants.DOWNLOAD_DIRECTORY, fileName)
                 Constants.DOWNLOAD_DIRECTORY.mkdirs()
                 if (!Constants.DOWNLOAD_DIRECTORY.isDirectory) {

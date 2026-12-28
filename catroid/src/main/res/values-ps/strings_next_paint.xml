@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">برسونه</string>
+    <string name="brush_group_all">ټول</string>
+    <string name="brush_group_basic">بنسټیز</string>
+    <string name="brush_group_sketch">سکېچ</string>
+    <string name="brush_group_ink">رنګ (سیاهي)</string>
+    <string name="brush_group_paint">رنګ</string>
+    <string name="brush_group_air">هوايي برس</string>
+    <string name="brush_group_light">رڼا</string>
+    <string name="brush_group_nature">طبیعت</string>
+    <string name="brush_group_pattern">بېلګې</string>
+    <string name="brush_group_stamp">مهرونه</string>
+    <string name="brush_pen">قلم</string>
+    <string name="brush_fineliner">نری قلم</string>
+    <string name="brush_ballpoint">بالپاین قلم</string>
+    <string name="brush_felt_tip">نمدي قلم</string>
+    <string name="brush_marker">مارکر</string>
+    <string name="brush_highlighter">هایلایټر</string>
+    <string name="brush_pencil">پنسل</string>
+    <string name="brush_mechanical_pencil">میخانیکي پنسل</string>
+    <string name="brush_soft_pencil">نرم پنسل</string>
+    <string name="brush_graphite">ګرافایټ</string>
+    <string name="brush_charcoal">سکاره</string>
+    <string name="brush_chalk">تباشیر</string>
+    <string name="brush_crayon">مومي قلم</string>
+    <string name="brush_pastel">پاسټل</string>
+    <string name="brush_ink_pen">سیاهي قلم</string>
+    <string name="brush_comic">د کامیک سیاهي</string>
+    <string name="brush_brush_pen">برس قلم</string>
+    <string name="brush_calligraphy">خطاطي</string>
+    <string name="brush_broad_nib">پلنه څوکه</string>
+    <string name="brush_quill">د بڼکې قلم</string>
+    <string name="brush_dry_ink">وچه سیاهي</string>
+    <string name="brush_ink_drops">د سیاهۍ څاڅکي</string>
+    <string name="brush_oil">غوړین رنګ</string>
+    <string name="brush_acrylic">اکریلیک</string>
+    <string name="brush_gouache">ګواش</string>
+    <string name="brush_wash">نری رنګ</string>
+    <string name="brush_dry_brush">وچ برس</string>
+    <string name="brush_bristles">وېښتان</string>
+    <string name="brush_fan">پکه برس</string>
+    <string name="brush_sponge">اسفنج</string>
+    <string name="brush_palette_knife">د رنګ چاړه</string>
+    <string name="brush_roller">رولر</string>
+    <string name="brush_airbrush">هوايي برس</string>
+    <string name="brush_soft_round">نرم ګردی</string>
+    <string name="brush_spray_paint">سپری رنګ</string>
+    <string name="brush_splatter">شیندل</string>
+    <string name="brush_smoke">لوګی</string>
+    <string name="brush_clouds">ورېځې</string>
+    <string name="brush_mist">لړه</string>
+    <string name="brush_neon">نیون</string>
+    <string name="brush_glow">ځلا</string>
+    <string name="brush_laser">لیزر</string>
+    <string name="brush_lightning">برېښنا</string>
+    <string name="brush_fire">اور</string>
+    <string name="brush_sparkles">بڅري</string>
+    <string name="brush_stardust">د ستورو دوړې</string>
+    <string name="brush_rainbow">شنه زرغونه</string>
+    <string name="brush_galaxy">کهکشان</string>
+    <string name="brush_grass">واښه</string>
+    <string name="brush_leaves">پاڼې</string>
+    <string name="brush_vine">زیله</string>
+    <string name="brush_flowers">ګلونه</string>
+    <string name="brush_petals">د ګل پاڼې</string>
+    <string name="brush_butterflies">پتنګان</string>
+    <string name="brush_snow">واوره</string>
+    <string name="brush_rain">باران</string>
+    <string name="brush_bubbles">بوګنۍ</string>
+    <string name="brush_fur">پشم</string>
+    <string name="brush_dashes">کرښکې</string>
+    <string name="brush_dots">ټکي</string>
+    <string name="brush_double_line">دوه‌ګونې کرښه</string>
+    <string name="brush_wave">څپه</string>
+    <string name="brush_zigzag">کږه وږه</string>
+    <string name="brush_braid">کمڅۍ</string>
+    <string name="brush_spring">فنر</string>
+    <string name="brush_chain">ځنځیر</string>
+    <string name="brush_stitches">ګنډلې</string>
+    <string name="brush_rails">پټلۍ</string>
+    <string name="brush_arrows">غشي</string>
+    <string name="brush_rings">کړۍ</string>
+    <string name="brush_hearts">زړونه</string>
+    <string name="brush_stars">ستوري</string>
+    <string name="brush_confetti">کانفېټي</string>
+    <string name="brush_paws">پنجې</string>
+    <string name="brush_notes">نوټونه</string>
+    <string name="brush_pixels">پکسلونه</string>
+    <string name="brush_triangles">مثلثونه</string>
+    <string name="button_vector">ویکتور</string>
+    <string name="vector_select">شکلونه وټاکئ</string>
+    <string name="vector_nodes">ټکي سم کړئ</string>
+    <string name="vector_pen">قلم: د ټکو زیاتولو لپاره ټک کړئ</string>
+    <string name="vector_pencil">په ازاده توګه رسم کړئ</string>
+    <string name="vector_line">کرښه</string>
+    <string name="vector_rectangle">مستطیل</string>
+    <string name="vector_ellipse">بیضوي</string>
+    <string name="vector_triangle">مثلث</string>
+    <string name="vector_star">ستوری</string>
+    <string name="vector_heart">زړه</string>
+    <string name="vector_fill">ډکول</string>
+    <string name="vector_stroke">بهرنۍ کرښه</string>
+    <string name="vector_width">د بهرنۍ کرښې پلنوالی</string>
+    <string name="vector_finish">لار پای ته ورسوئ</string>
+    <string name="vector_corner">ګوټ یې کړئ</string>
+    <string name="vector_smooth">ښوی یې کړئ</string>
+    <string name="vector_close_path">لار وتړئ</string>
+    <string name="vector_open_path">لار پرانیزئ</string>
+    <string name="vector_front">مخې ته راوړئ</string>
+    <string name="vector_back">شاته ولېږئ</string>
+    <string name="vector_group">ډله کړئ</string>
+    <string name="vector_ungroup">ډله ماته کړئ</string>
+    <string name="vector_duplicate">نقل یې کړئ</string>
+    <string name="vector_delete">ړنګ کړئ</string>
+    <string name="svg_import">SVG راوړئ</string>
+    <string name="svg_export">SVG بهر ولېږئ</string>
+    <string name="svg_exported">د SVG فایل خوندي شو</string>
+    <string name="svg_error">دا SVG فایل پرانیستل نه شو</string>
+    <string name="svg_export_error">د SVG فایل خوندي نه شو</string>
+    <string name="svg_incomplete">د SVG فایل ځینې برخې، لکه متنونه یا اغېزې، پرېښودل شوې</string>
+</resources>

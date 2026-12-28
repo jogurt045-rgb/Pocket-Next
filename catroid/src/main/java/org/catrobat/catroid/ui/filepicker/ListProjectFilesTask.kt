@@ -25,6 +25,7 @@ package org.catrobat.catroid.ui.filepicker
 import android.os.AsyncTask
 import org.catrobat.catroid.common.Constants
 import org.catrobat.catroid.common.FlavoredConstants
+import org.catrobat.catroid.io.endsWithProjectExtension
 import java.io.File
 import java.lang.ref.WeakReference
 import java.util.ArrayList
@@ -62,7 +63,7 @@ class ListProjectFilesTask(listener: OnListProjectFilesListener) :
                     if (file.isDirectory) {
                         findProjectFiles(file, projectFiles)
                     }
-                    if (file.name.endsWith(Constants.CATROBAT_EXTENSION)) {
+                    if (endsWithProjectExtension(file.name)) {
                         projectFiles.add(file)
                     }
                 }

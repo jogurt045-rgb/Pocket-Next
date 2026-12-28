@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">ジョイスティックの方を向く</string>
+    <string name="brick_drive_with_joystick">ジョイスティックで運転する</string>
+    <string name="joystick_turn_speed">回転の速さ</string>
+    <string name="brick_glide_with_joystick">ジョイスティックですべる</string>
+    <string name="joystick_acceleration">加速度</string>
+    <string name="brick_move_along_axis_with_joystick">ジョイスティックで一方向だけに動かす</string>
+    <string name="brick_move_steps_with_joystick">ジョイスティックで1回動かす</string>
+    <string name="joystick_steps">歩</string>
+    <string name="brick_set_joystick_speed">ジョイスティックの速さを決める</string>
+    <string name="brick_change_joystick_speed">ジョイスティックの速さを変える</string>
+    <string name="brick_set_joystick_edge">端に着いたら、ジョイスティックの動きは</string>
+    <string name="joystick_edge_stop">止まる</string>
+    <string name="joystick_edge_wrap">反対側から戻る</string>
+    <string name="joystick_edge_leave">続く</string>
+    <string name="brick_wait_until_joystick">待つ：ジョイスティックが</string>
+    <string name="joystick_state_touched">触られるまで</string>
+    <string name="joystick_state_moved">動かされるまで</string>
+    <string name="joystick_state_released">離されるまで</string>
+    <string name="brick_store_joystick_value">ジョイスティックの値を保存</string>
+    <string name="joystick_value_x">横の位置</string>
+    <string name="joystick_value_y">縦の位置</string>
+    <string name="joystick_value_direction">向き</string>
+    <string name="joystick_value_strength">強さ</string>
+    <string name="joystick_in_variable">変数に</string>
+    <string name="brick_set_joystick_placement">触ったとき、ジョイスティックは</string>
+    <string name="joystick_placement_floating">指に飛ぶ</string>
+    <string name="joystick_placement_following">指についていく</string>
+    <string name="joystick_placement_fixed">その場に留まる</string>
+    <string name="brick_set_joystick_release">離したとき、ジョイスティックのつまみは</string>
+    <string name="joystick_release_stay">その場に留まる</string>
+    <string name="joystick_release_center">中心に戻る</string>
+    <string name="brick_set_joystick_directions">ジョイスティックで許可する</string>
+    <string name="joystick_directions_all">すべての方向</string>
+    <string name="joystick_directions_eight">8方向</string>
+    <string name="joystick_directions_four">4方向</string>
+    <string name="joystick_directions_horizontal">左右だけ</string>
+    <string name="joystick_directions_vertical">上下だけ</string>
+    <string name="brick_set_joystick_dead_zone">ジョイスティックの遊びを決める</string>
+    <string name="brick_set_joystick_sensitivity">ジョイスティックの感度を決める</string>
+    <string name="brick_set_joystick_enabled">ジョイスティックでの操作</string>
+    <string name="brick_set_joystick_vibration">ジョイスティックの振動</string>
+    <string name="brick_move_joystick_knob">ジョイスティックのつまみを動かす</string>
+    <string name="brick_set_joystick_size">ジョイスティックの大きさを決める</string>
+    <string name="brick_set_joystick_transparency">ジョイスティックの透明度を決める</string>
+    <string name="brick_set_joystick_color">ジョイスティックの色を決める</string>
+    <string name="brick_set_joystick_knob_color">ジョイスティックのつまみの色を決める</string>
+    <string name="brick_set_joystick_style">ジョイスティックの見た目を決める</string>
+    <string name="joystick_style_arrows">矢印あり</string>
+    <string name="joystick_style_plain">矢印なし</string>
+    <string name="joystick_style_ring">輪だけ</string>
+    <string name="joystick_style_knob">つまみだけ</string>
+    <string name="brick_reset_joystick">ジョイスティックをリセット</string>
+    <string name="brick_hide_all_joysticks">すべてのジョイスティックを隠す</string>
+    <string name="category_video">動画</string>
+    <string name="brick_play_video">動画を再生</string>
+    <string name="brick_stop_video">動画を停止</string>
+    <string name="brick_pause_video">動画を一時停止</string>
+    <string name="brick_resume_video">動画を再開</string>
+    <string name="brick_stop_all_videos">すべての動画を停止</string>
+    <string name="brick_place_video">動画を置く</string>
+    <string name="brick_set_video_layer">動画を表示</string>
+    <string name="video_layer_front">オブジェクトの前</string>
+    <string name="video_layer_back">オブジェクトの後ろ</string>
+    <string name="brick_set_video_transparency">動画の透明度を決める</string>
+    <string name="brick_set_video_volume">動画の音量を決める</string>
+    <string name="brick_set_video_speed">動画の速さを決める</string>
+    <string name="brick_set_video_repeat">動画をくり返す</string>
+    <string name="brick_jump_in_video">動画の位置を移動</string>
+    <string name="brick_store_video_value">動画の値を保存</string>
+    <string name="video_value_position">位置（秒）</string>
+    <string name="video_value_length">長さ（秒）</string>
+    <string name="video_value_playing">再生中かどうか</string>
+    <string name="video_missing">IDが「%1$s」の動画はありません。プロジェクトファイルに追加してください。</string>
+    <string name="video_unplayable">IDが「%1$s」の動画は再生できません。</string>
+    <string name="project_files">プロジェクトファイル</string>
+    <string name="project_files_add">ファイルを追加</string>
+    <string name="project_files_hint">ここに動画などのファイルを追加し、それぞれにIDを付けます。ブロックはIDでファイルを見つけます。</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">IDを変更</string>
+    <string name="project_files_copy_id">IDをコピー</string>
+    <string name="project_files_replace">ファイルを置き換える</string>
+    <string name="project_files_delete">IDが「%1$s」のファイルを削除しますか？</string>
+    <string name="project_files_delete_message">このIDのブロックはファイルを見つけられなくなります。</string>
+    <string name="project_files_error">ファイルを保存できませんでした。</string>
+</resources>

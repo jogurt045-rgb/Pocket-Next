@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Brɔhye</string>
+    <string name="brush_group_all">Ne nyinaa</string>
+    <string name="brush_group_basic">Mfitiaseɛ</string>
+    <string name="brush_group_sketch">Mfonini a edi kan</string>
+    <string name="brush_group_ink">Inki</string>
+    <string name="brush_group_paint">Aduro</string>
+    <string name="brush_group_air">Mframa brɔhye</string>
+    <string name="brush_group_light">Hann</string>
+    <string name="brush_group_nature">Abɔdeɛ</string>
+    <string name="brush_group_pattern">Nhyehyɛeɛ</string>
+    <string name="brush_group_stamp">Stamp</string>
+    <string name="brush_pen">Twerɛdua</string>
+    <string name="brush_fineliner">Twerɛdua teateaa</string>
+    <string name="brush_ballpoint">Biro</string>
+    <string name="brush_felt_tip">Felt twerɛdua</string>
+    <string name="brush_marker">Maka</string>
+    <string name="brush_highlighter">Hann maka</string>
+    <string name="brush_pencil">Pɛnsere</string>
+    <string name="brush_mechanical_pencil">Mfiri pɛnsere</string>
+    <string name="brush_soft_pencil">Pɛnsere a ɛyɛ mmerɛ</string>
+    <string name="brush_graphite">Graphite</string>
+    <string name="brush_charcoal">Bidie</string>
+    <string name="brush_chalk">Kyɔɔk</string>
+    <string name="brush_crayon">Krayɔn</string>
+    <string name="brush_pastel">Pastel</string>
+    <string name="brush_ink_pen">Inki twerɛdua</string>
+    <string name="brush_comic">Komik inki</string>
+    <string name="brush_brush_pen">Brɔhye twerɛdua</string>
+    <string name="brush_calligraphy">Atwerɛ fɛfɛ</string>
+    <string name="brush_broad_nib">Ano tɛtrɛɛ</string>
+    <string name="brush_quill">Ntakra twerɛdua</string>
+    <string name="brush_dry_ink">Inki a awoɔ</string>
+    <string name="brush_ink_drops">Inki nsosɔeɛ</string>
+    <string name="brush_oil">Ngo aduro</string>
+    <string name="brush_acrylic">Acrylic</string>
+    <string name="brush_gouache">Gouache</string>
+    <string name="brush_wash">Aduro hahanaa</string>
+    <string name="brush_dry_brush">Brɔhye a awoɔ</string>
+    <string name="brush_bristles">Brɔhye nhwi</string>
+    <string name="brush_fan">Fan brɔhye</string>
+    <string name="brush_sponge">Sapɔ</string>
+    <string name="brush_palette_knife">Aduro sekan</string>
+    <string name="brush_roller">Rola</string>
+    <string name="brush_airbrush">Mframa brɔhye</string>
+    <string name="brush_soft_round">Kurukuruwa mmerɛ</string>
+    <string name="brush_spray_paint">Aduro a wɔpete</string>
+    <string name="brush_splatter">Mpeteeɛ</string>
+    <string name="brush_smoke">Wisie</string>
+    <string name="brush_clouds">Mununkum</string>
+    <string name="brush_mist">Ɛbɔ</string>
+    <string name="brush_neon">Neon</string>
+    <string name="brush_glow">Hyerɛn</string>
+    <string name="brush_laser">Laser</string>
+    <string name="brush_lightning">Anyinam</string>
+    <string name="brush_fire">Ogya</string>
+    <string name="brush_sparkles">Nsraman</string>
+    <string name="brush_stardust">Nsoromma mfuturo</string>
+    <string name="brush_rainbow">Nyankontɔn</string>
+    <string name="brush_galaxy">Nsoromma kuo</string>
+    <string name="brush_grass">Ɛserɛ</string>
+    <string name="brush_leaves">Nhaban</string>
+    <string name="brush_vine">Ahoma nhaban</string>
+    <string name="brush_flowers">Nhwiren</string>
+    <string name="brush_petals">Nhwiren nhaban</string>
+    <string name="brush_butterflies">Mfɛfɛm</string>
+    <string name="brush_snow">Sukyerɛmma</string>
+    <string name="brush_rain">Nsuo tɔ</string>
+    <string name="brush_bubbles">Ahuro</string>
+    <string name="brush_fur">Aboa nhwi</string>
+    <string name="brush_dashes">Nsensaneɛ nketewa</string>
+    <string name="brush_dots">Ntokuro</string>
+    <string name="brush_double_line">Nsensaneɛ mmienu</string>
+    <string name="brush_wave">Asorɔkye</string>
+    <string name="brush_zigzag">Kyeakyea</string>
+    <string name="brush_braid">Mpɛsɛ</string>
+    <string name="brush_spring">Spring</string>
+    <string name="brush_chain">Nkɔnsɔnkɔnsɔn</string>
+    <string name="brush_stitches">Pam</string>
+    <string name="brush_rails">Keteke kwan</string>
+    <string name="brush_arrows">Agyan</string>
+    <string name="brush_rings">Kawa</string>
+    <string name="brush_hearts">Akoma</string>
+    <string name="brush_stars">Nsoromma</string>
+    <string name="brush_confetti">Confetti</string>
+    <string name="brush_paws">Mmoa nan</string>
+    <string name="brush_notes">Nnwom nsɛnkyerɛnne</string>
+    <string name="brush_pixels">Pixel</string>
+    <string name="brush_triangles">Ahinasa</string>
+    <string name="button_vector">Vector</string>
+    <string name="vector_select">Yi nsɛsoɔ</string>
+    <string name="vector_nodes">Sesa nsensanho</string>
+    <string name="vector_pen">Twerɛdua: ka na fa nsensanho ka ho</string>
+    <string name="vector_pencil">Drɔ sɛdeɛ wopɛ</string>
+    <string name="vector_line">Nsensaneɛ</string>
+    <string name="vector_rectangle">Ahinanan tenten</string>
+    <string name="vector_ellipse">Kosua sɛso</string>
+    <string name="vector_triangle">Ahinasa</string>
+    <string name="vector_star">Nsoromma</string>
+    <string name="vector_heart">Akoma</string>
+    <string name="vector_fill">Hyɛ ma</string>
+    <string name="vector_stroke">Ano nsensaneɛ</string>
+    <string name="vector_width">Ano nsensaneɛ tɛtrɛtɛ</string>
+    <string name="vector_finish">Wie kwan no</string>
+    <string name="vector_corner">Yɛ no twɛtwɛwa</string>
+    <string name="vector_smooth">Yɛ no torotoro</string>
+    <string name="vector_close_path">To kwan no mu</string>
+    <string name="vector_open_path">Bue kwan no</string>
+    <string name="vector_front">Fa bra anim</string>
+    <string name="vector_back">Fa kɔ akyi</string>
+    <string name="vector_group">Ka bom</string>
+    <string name="vector_ungroup">Kyekyɛ mu</string>
+    <string name="vector_duplicate">Yɛ bi ka ho</string>
+    <string name="vector_delete">Popa</string>
+    <string name="svg_import">Fa SVG bra</string>
+    <string name="svg_export">Yi SVG kɔ</string>
+    <string name="svg_exported">Wɔakora SVG fael no</string>
+    <string name="svg_error">Wɔantumi ammue SVG fael yi</string>
+    <string name="svg_export_error">Wɔantumi ankora SVG fael no</string>
+    <string name="svg_incomplete">Wɔagya SVG fael no afã bi te sɛ atwerɛ anaa nsunsuansoɔ</string>
+</resources>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Drejtohu me levë</string>
+    <string name="brick_drive_with_joystick">Ngit me levë</string>
+    <string name="joystick_turn_speed">shpejtësia e kthimit</string>
+    <string name="brick_glide_with_joystick">Rrëshqit me levë</string>
+    <string name="joystick_acceleration">përshpejtimi</string>
+    <string name="brick_move_along_axis_with_joystick">Lëviz vetëm në një bosht me levë</string>
+    <string name="brick_move_steps_with_joystick">Lëviz një herë me levë</string>
+    <string name="joystick_steps">hapa</string>
+    <string name="brick_set_joystick_speed">Cakto shpejtësinë e levës</string>
+    <string name="brick_change_joystick_speed">Ndrysho shpejtësinë e levës</string>
+    <string name="brick_set_joystick_edge">Në skaj, lëvizja me levë</string>
+    <string name="joystick_edge_stop">ndalet</string>
+    <string name="joystick_edge_wrap">kthehet nga ana tjetër</string>
+    <string name="joystick_edge_leave">vazhdon</string>
+    <string name="brick_wait_until_joystick">Prit derisa leva</string>
+    <string name="joystick_state_touched">të preket</string>
+    <string name="joystick_state_moved">të lëvizet</string>
+    <string name="joystick_state_released">të lëshohet</string>
+    <string name="brick_store_joystick_value">Ruaj vlerën e levës</string>
+    <string name="joystick_value_x">pozicioni horizontal</string>
+    <string name="joystick_value_y">pozicioni vertikal</string>
+    <string name="joystick_value_direction">drejtimi</string>
+    <string name="joystick_value_strength">forca</string>
+    <string name="joystick_in_variable">në variablën</string>
+    <string name="brick_set_joystick_placement">Kur preket, leva</string>
+    <string name="joystick_placement_floating">kërcen te gishti</string>
+    <string name="joystick_placement_following">ndjek gishtin</string>
+    <string name="joystick_placement_fixed">qëndron në vend</string>
+    <string name="brick_set_joystick_release">Kur lëshohet, doreza e levës</string>
+    <string name="joystick_release_stay">qëndron ku është</string>
+    <string name="joystick_release_center">kthehet në qendër</string>
+    <string name="brick_set_joystick_directions">Lejo për levën</string>
+    <string name="joystick_directions_all">të gjitha drejtimet</string>
+    <string name="joystick_directions_eight">8 drejtime</string>
+    <string name="joystick_directions_four">4 drejtime</string>
+    <string name="joystick_directions_horizontal">vetëm majtas dhe djathtas</string>
+    <string name="joystick_directions_vertical">vetëm lart dhe poshtë</string>
+    <string name="brick_set_joystick_dead_zone">Cakto zonën e vdekur të levës</string>
+    <string name="brick_set_joystick_sensitivity">Cakto ndjeshmërinë e levës</string>
+    <string name="brick_set_joystick_enabled">Kontrolli me levë</string>
+    <string name="brick_set_joystick_vibration">Dridhja e levës</string>
+    <string name="brick_move_joystick_knob">Lëviz dorezën e levës</string>
+    <string name="brick_set_joystick_size">Cakto madhësinë e levës</string>
+    <string name="brick_set_joystick_transparency">Cakto tejdukshmërinë e levës</string>
+    <string name="brick_set_joystick_color">Cakto ngjyrën e levës</string>
+    <string name="brick_set_joystick_knob_color">Cakto ngjyrën e dorezës së levës</string>
+    <string name="brick_set_joystick_style">Cakto pamjen e levës</string>
+    <string name="joystick_style_arrows">me shigjeta</string>
+    <string name="joystick_style_plain">pa shigjeta</string>
+    <string name="joystick_style_ring">vetëm unaza</string>
+    <string name="joystick_style_knob">vetëm doreza</string>
+    <string name="brick_reset_joystick">Rivendos levën</string>
+    <string name="brick_hide_all_joysticks">Fshih të gjitha levat</string>
+    <string name="category_video">Video</string>
+    <string name="brick_play_video">Luaj videon</string>
+    <string name="brick_stop_video">Ndalo videon</string>
+    <string name="brick_pause_video">Vër videon në pauzë</string>
+    <string name="brick_resume_video">Vazhdo videon</string>
+    <string name="brick_stop_all_videos">Ndalo të gjitha videot</string>
+    <string name="brick_place_video">Vendos videon</string>
+    <string name="brick_set_video_layer">Shfaq videon</string>
+    <string name="video_layer_front">para objekteve</string>
+    <string name="video_layer_back">pas objekteve</string>
+    <string name="brick_set_video_transparency">Cakto tejdukshmërinë e videos</string>
+    <string name="brick_set_video_volume">Cakto volumin e videos</string>
+    <string name="brick_set_video_speed">Cakto shpejtësinë e videos</string>
+    <string name="brick_set_video_repeat">Përsërit videon</string>
+    <string name="brick_jump_in_video">Kërce në video</string>
+    <string name="brick_store_video_value">Ruaj vlerën e videos</string>
+    <string name="video_value_position">pozicioni në sekonda</string>
+    <string name="video_value_length">gjatësia në sekonda</string>
+    <string name="video_value_playing">nëse po luhet</string>
+    <string name="video_missing">Nuk ka video me ID “%1$s”. Shtojeni te skedarët e projektit.</string>
+    <string name="video_unplayable">Videoja me ID “%1$s” nuk mund të luhet.</string>
+    <string name="project_files">Skedarët e projektit</string>
+    <string name="project_files_add">Shto skedar</string>
+    <string name="project_files_hint">Shtoni këtu video ose skedarë të tjerë dhe jepini çdo skedari një ID. Blloqet e gjejnë skedarin me ID-në e tij.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Ndrysho ID-në</string>
+    <string name="project_files_copy_id">Kopjo ID-në</string>
+    <string name="project_files_replace">Zëvendëso skedarin</string>
+    <string name="project_files_delete">Të fshihet skedari me ID “%1$s”?</string>
+    <string name="project_files_delete_message">Blloqet me këtë ID nuk do ta gjejnë më skedarin.</string>
+    <string name="project_files_error">Skedari nuk mund të ruhej.</string>
+</resources>

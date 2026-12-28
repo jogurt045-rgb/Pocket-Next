@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">జాయ్‌స్టిక్‌తో దిశ మార్చు</string>
+    <string name="brick_drive_with_joystick">జాయ్‌స్టిక్‌తో నడుపు</string>
+    <string name="joystick_turn_speed">తిరిగే వేగం</string>
+    <string name="brick_glide_with_joystick">జాయ్‌స్టిక్‌తో జారు</string>
+    <string name="joystick_acceleration">త్వరణం</string>
+    <string name="brick_move_along_axis_with_joystick">జాయ్‌స్టిక్‌తో ఒకే దిశలో కదులు</string>
+    <string name="brick_move_steps_with_joystick">జాయ్‌స్టిక్‌తో ఒకసారి కదులు</string>
+    <string name="joystick_steps">అడుగులు</string>
+    <string name="brick_set_joystick_speed">జాయ్‌స్టిక్ వేగాన్ని సెట్ చేయి</string>
+    <string name="brick_change_joystick_speed">జాయ్‌స్టిక్ వేగాన్ని మార్చు</string>
+    <string name="brick_set_joystick_edge">అంచు వద్ద జాయ్‌స్టిక్ కదలిక</string>
+    <string name="joystick_edge_stop">ఆగుతుంది</string>
+    <string name="joystick_edge_wrap">మరో వైపు నుండి తిరిగి వస్తుంది</string>
+    <string name="joystick_edge_leave">కొనసాగుతుంది</string>
+    <string name="brick_wait_until_joystick">వేచి ఉండు: జాయ్‌స్టిక్‌ను</string>
+    <string name="joystick_state_touched">తాకే వరకు</string>
+    <string name="joystick_state_moved">కదిలించే వరకు</string>
+    <string name="joystick_state_released">వదిలే వరకు</string>
+    <string name="brick_store_joystick_value">జాయ్‌స్టిక్ విలువను భద్రపరచు</string>
+    <string name="joystick_value_x">అడ్డ స్థానం</string>
+    <string name="joystick_value_y">నిలువు స్థానం</string>
+    <string name="joystick_value_direction">దిశ</string>
+    <string name="joystick_value_strength">బలం</string>
+    <string name="joystick_in_variable">చరరాశిలో</string>
+    <string name="brick_set_joystick_placement">తాకినప్పుడు జాయ్‌స్టిక్</string>
+    <string name="joystick_placement_floating">వేలి దగ్గరకు దూకుతుంది</string>
+    <string name="joystick_placement_following">వేలిని అనుసరిస్తుంది</string>
+    <string name="joystick_placement_fixed">దాని స్థానంలోనే ఉంటుంది</string>
+    <string name="brick_set_joystick_release">వదిలినప్పుడు జాయ్‌స్టిక్ పిడి</string>
+    <string name="joystick_release_stay">ఉన్న చోటే ఉంటుంది</string>
+    <string name="joystick_release_center">మధ్యకు తిరిగి వస్తుంది</string>
+    <string name="brick_set_joystick_directions">జాయ్‌స్టిక్‌కు అనుమతించు</string>
+    <string name="joystick_directions_all">అన్ని దిశలు</string>
+    <string name="joystick_directions_eight">8 దిశలు</string>
+    <string name="joystick_directions_four">4 దిశలు</string>
+    <string name="joystick_directions_horizontal">ఎడమ మరియు కుడి మాత్రమే</string>
+    <string name="joystick_directions_vertical">పైకి మరియు కిందికి మాత్రమే</string>
+    <string name="brick_set_joystick_dead_zone">జాయ్‌స్టిక్ నిష్క్రియ ప్రాంతాన్ని సెట్ చేయి</string>
+    <string name="brick_set_joystick_sensitivity">జాయ్‌స్టిక్ సున్నితత్వాన్ని సెట్ చేయి</string>
+    <string name="brick_set_joystick_enabled">జాయ్‌స్టిక్‌తో నియంత్రణ</string>
+    <string name="brick_set_joystick_vibration">జాయ్‌స్టిక్ కంపనం</string>
+    <string name="brick_move_joystick_knob">జాయ్‌స్టిక్ పిడిని కదిలించు</string>
+    <string name="brick_set_joystick_size">జాయ్‌స్టిక్ పరిమాణాన్ని సెట్ చేయి</string>
+    <string name="brick_set_joystick_transparency">జాయ్‌స్టిక్ పారదర్శకతను సెట్ చేయి</string>
+    <string name="brick_set_joystick_color">జాయ్‌స్టిక్ రంగును సెట్ చేయి</string>
+    <string name="brick_set_joystick_knob_color">జాయ్‌స్టిక్ పిడి రంగును సెట్ చేయి</string>
+    <string name="brick_set_joystick_style">జాయ్‌స్టిక్ రూపాన్ని సెట్ చేయి</string>
+    <string name="joystick_style_arrows">బాణాలతో</string>
+    <string name="joystick_style_plain">బాణాలు లేకుండా</string>
+    <string name="joystick_style_ring">వలయం మాత్రమే</string>
+    <string name="joystick_style_knob">పిడి మాత్రమే</string>
+    <string name="brick_reset_joystick">జాయ్‌స్టిక్‌ను రీసెట్ చేయి</string>
+    <string name="brick_hide_all_joysticks">అన్ని జాయ్‌స్టిక్‌లను దాచు</string>
+    <string name="category_video">వీడియో</string>
+    <string name="brick_play_video">వీడియోను ప్లే చేయి</string>
+    <string name="brick_stop_video">వీడియోను ఆపు</string>
+    <string name="brick_pause_video">వీడియోను పాజ్ చేయి</string>
+    <string name="brick_resume_video">వీడియోను కొనసాగించు</string>
+    <string name="brick_stop_all_videos">అన్ని వీడియోలను ఆపు</string>
+    <string name="brick_place_video">వీడియోను ఉంచు</string>
+    <string name="brick_set_video_layer">వీడియోను చూపించు</string>
+    <string name="video_layer_front">వస్తువుల ముందు</string>
+    <string name="video_layer_back">వస్తువుల వెనుక</string>
+    <string name="brick_set_video_transparency">వీడియో పారదర్శకతను సెట్ చేయి</string>
+    <string name="brick_set_video_volume">వీడియో ధ్వనిని సెట్ చేయి</string>
+    <string name="brick_set_video_speed">వీడియో వేగాన్ని సెట్ చేయి</string>
+    <string name="brick_set_video_repeat">వీడియోను పునరావృతం చేయి</string>
+    <string name="brick_jump_in_video">వీడియోలో దూకు</string>
+    <string name="brick_store_video_value">వీడియో విలువను భద్రపరచు</string>
+    <string name="video_value_position">స్థానం (సెకన్లలో)</string>
+    <string name="video_value_length">నిడివి (సెకన్లలో)</string>
+    <string name="video_value_playing">అది ప్లే అవుతోందా</string>
+    <string name="video_missing">“%1$s” ID గల వీడియో లేదు. దాన్ని ప్రాజెక్ట్ ఫైళ్లకు జోడించండి.</string>
+    <string name="video_unplayable">“%1$s” ID గల వీడియోను ప్లే చేయడం సాధ్యం కాదు.</string>
+    <string name="project_files">ప్రాజెక్ట్ ఫైళ్లు</string>
+    <string name="project_files_add">ఫైల్‌ను జోడించు</string>
+    <string name="project_files_hint">ఇక్కడ వీడియోలు లేదా ఇతర ఫైళ్లను జోడించి ప్రతి ఫైల్‌కు ఒక ID ఇవ్వండి. బ్లాక్‌లు ఫైల్‌ను దాని ID తో కనుగొంటాయి.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">ID మార్చు</string>
+    <string name="project_files_copy_id">ID కాపీ చేయి</string>
+    <string name="project_files_replace">ఫైల్‌ను భర్తీ చేయి</string>
+    <string name="project_files_delete">“%1$s” ID గల ఫైల్‌ను తొలగించాలా?</string>
+    <string name="project_files_delete_message">ఈ ID గల బ్లాక్‌లు ఇకపై ఫైల్‌ను కనుగొనలేవు.</string>
+    <string name="project_files_error">ఫైల్‌ను భద్రపరచడం సాధ్యం కాలేదు.</string>
+</resources>

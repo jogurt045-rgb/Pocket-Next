@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Πινέλα</string>
+    <string name="brush_group_all">Όλα</string>
+    <string name="brush_group_basic">Βασικά</string>
+    <string name="brush_group_sketch">Σκίτσο</string>
+    <string name="brush_group_ink">Μελάνι</string>
+    <string name="brush_group_paint">Μπογιά</string>
+    <string name="brush_group_air">Αερογράφος</string>
+    <string name="brush_group_light">Φως</string>
+    <string name="brush_group_nature">Φύση</string>
+    <string name="brush_group_pattern">Μοτίβα</string>
+    <string name="brush_group_stamp">Σφραγίδες</string>
+    <string name="brush_pen">Πένα</string>
+    <string name="brush_fineliner">Λεπτός μαρκαδόρος</string>
+    <string name="brush_ballpoint">Στυλό</string>
+    <string name="brush_felt_tip">Μαρκαδόρος τσόχας</string>
+    <string name="brush_marker">Μαρκαδόρος</string>
+    <string name="brush_highlighter">Μαρκαδόρος υπογράμμισης</string>
+    <string name="brush_pencil">Μολύβι</string>
+    <string name="brush_mechanical_pencil">Μηχανικό μολύβι</string>
+    <string name="brush_soft_pencil">Μαλακό μολύβι</string>
+    <string name="brush_graphite">Γραφίτης</string>
+    <string name="brush_charcoal">Κάρβουνο</string>
+    <string name="brush_chalk">Κιμωλία</string>
+    <string name="brush_crayon">Κηρομπογιά</string>
+    <string name="brush_pastel">Παστέλ</string>
+    <string name="brush_ink_pen">Πένα μελανιού</string>
+    <string name="brush_comic">Μελάνι κόμικς</string>
+    <string name="brush_brush_pen">Πινελοπένα</string>
+    <string name="brush_calligraphy">Καλλιγραφία</string>
+    <string name="brush_broad_nib">Φαρδιά μύτη</string>
+    <string name="brush_quill">Φτερό γραφής</string>
+    <string name="brush_dry_ink">Στεγνό μελάνι</string>
+    <string name="brush_ink_drops">Σταγόνες μελανιού</string>
+    <string name="brush_oil">Λαδομπογιά</string>
+    <string name="brush_acrylic">Ακρυλικό</string>
+    <string name="brush_gouache">Γκουάς</string>
+    <string name="brush_wash">Αραιωμένο χρώμα</string>
+    <string name="brush_dry_brush">Στεγνό πινέλο</string>
+    <string name="brush_bristles">Τρίχες</string>
+    <string name="brush_fan">Πινέλο βεντάλια</string>
+    <string name="brush_sponge">Σφουγγάρι</string>
+    <string name="brush_palette_knife">Σπάτουλα</string>
+    <string name="brush_roller">Ρολό</string>
+    <string name="brush_airbrush">Αερογράφος</string>
+    <string name="brush_soft_round">Απαλό στρογγυλό</string>
+    <string name="brush_spray_paint">Σπρέι</string>
+    <string name="brush_splatter">Πιτσιλιές</string>
+    <string name="brush_smoke">Καπνός</string>
+    <string name="brush_clouds">Σύννεφα</string>
+    <string name="brush_mist">Ομίχλη</string>
+    <string name="brush_neon">Νέον</string>
+    <string name="brush_glow">Λάμψη</string>
+    <string name="brush_laser">Λέιζερ</string>
+    <string name="brush_lightning">Κεραυνός</string>
+    <string name="brush_fire">Φωτιά</string>
+    <string name="brush_sparkles">Σπίθες</string>
+    <string name="brush_stardust">Αστερόσκονη</string>
+    <string name="brush_rainbow">Ουράνιο τόξο</string>
+    <string name="brush_galaxy">Γαλαξίας</string>
+    <string name="brush_grass">Γρασίδι</string>
+    <string name="brush_leaves">Φύλλα</string>
+    <string name="brush_vine">Κληματίδα</string>
+    <string name="brush_flowers">Λουλούδια</string>
+    <string name="brush_petals">Πέταλα</string>
+    <string name="brush_butterflies">Πεταλούδες</string>
+    <string name="brush_snow">Χιόνι</string>
+    <string name="brush_rain">Βροχή</string>
+    <string name="brush_bubbles">Φυσαλίδες</string>
+    <string name="brush_fur">Γούνα</string>
+    <string name="brush_dashes">Παύλες</string>
+    <string name="brush_dots">Κουκκίδες</string>
+    <string name="brush_double_line">Διπλή γραμμή</string>
+    <string name="brush_wave">Κύμα</string>
+    <string name="brush_zigzag">Ζιγκ ζαγκ</string>
+    <string name="brush_braid">Πλεξούδα</string>
+    <string name="brush_spring">Ελατήριο</string>
+    <string name="brush_chain">Αλυσίδα</string>
+    <string name="brush_stitches">Βελονιές</string>
+    <string name="brush_rails">Ράγες</string>
+    <string name="brush_arrows">Βέλη</string>
+    <string name="brush_rings">Δαχτυλίδια</string>
+    <string name="brush_hearts">Καρδιές</string>
+    <string name="brush_stars">Αστέρια</string>
+    <string name="brush_confetti">Κομφετί</string>
+    <string name="brush_paws">Πατούσες</string>
+    <string name="brush_notes">Νότες</string>
+    <string name="brush_pixels">Εικονοστοιχεία</string>
+    <string name="brush_triangles">Τρίγωνα</string>
+    <string name="button_vector">Διάνυσμα</string>
+    <string name="vector_select">Επιλογή σχημάτων</string>
+    <string name="vector_nodes">Επεξεργασία σημείων</string>
+    <string name="vector_pen">Πένα: πατήστε για προσθήκη σημείων</string>
+    <string name="vector_pencil">Ελεύθερη σχεδίαση</string>
+    <string name="vector_line">Γραμμή</string>
+    <string name="vector_rectangle">Ορθογώνιο</string>
+    <string name="vector_ellipse">Έλλειψη</string>
+    <string name="vector_triangle">Τρίγωνο</string>
+    <string name="vector_star">Αστέρι</string>
+    <string name="vector_heart">Καρδιά</string>
+    <string name="vector_fill">Γέμισμα</string>
+    <string name="vector_stroke">Περίγραμμα</string>
+    <string name="vector_width">Πάχος περιγράμματος</string>
+    <string name="vector_finish">Ολοκλήρωση διαδρομής</string>
+    <string name="vector_corner">Δημιουργία γωνίας</string>
+    <string name="vector_smooth">Εξομάλυνση</string>
+    <string name="vector_close_path">Κλείσιμο διαδρομής</string>
+    <string name="vector_open_path">Άνοιγμα διαδρομής</string>
+    <string name="vector_front">Μεταφορά μπροστά</string>
+    <string name="vector_back">Μεταφορά πίσω</string>
+    <string name="vector_group">Ομαδοποίηση</string>
+    <string name="vector_ungroup">Κατάργηση ομάδας</string>
+    <string name="vector_duplicate">Διπλασιασμός</string>
+    <string name="vector_delete">Διαγραφή</string>
+    <string name="svg_import">Εισαγωγή SVG</string>
+    <string name="svg_export">Εξαγωγή SVG</string>
+    <string name="svg_exported">Το αρχείο SVG αποθηκεύτηκε</string>
+    <string name="svg_error">Δεν ήταν δυνατό το άνοιγμα αυτού του αρχείου SVG</string>
+    <string name="svg_export_error">Δεν ήταν δυνατή η αποθήκευση του αρχείου SVG</string>
+    <string name="svg_incomplete">Κάποια μέρη του αρχείου SVG, για παράδειγμα κείμενα ή εφέ, παραλείφθηκαν</string>
+</resources>

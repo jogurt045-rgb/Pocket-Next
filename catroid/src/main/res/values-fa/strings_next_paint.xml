@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">قلم‌موها</string>
+    <string name="brush_group_all">همه</string>
+    <string name="brush_group_basic">پایه</string>
+    <string name="brush_group_sketch">طراحی</string>
+    <string name="brush_group_ink">جوهر</string>
+    <string name="brush_group_paint">رنگ</string>
+    <string name="brush_group_air">ایربراش</string>
+    <string name="brush_group_light">نور</string>
+    <string name="brush_group_nature">طبیعت</string>
+    <string name="brush_group_pattern">الگوها</string>
+    <string name="brush_group_stamp">مهرها</string>
+    <string name="brush_pen">قلم</string>
+    <string name="brush_fineliner">روان‌نویس نازک</string>
+    <string name="brush_ballpoint">خودکار</string>
+    <string name="brush_felt_tip">ماژیک نمدی</string>
+    <string name="brush_marker">ماژیک</string>
+    <string name="brush_highlighter">ماژیک هایلایت</string>
+    <string name="brush_pencil">مداد</string>
+    <string name="brush_mechanical_pencil">مداد نوکی</string>
+    <string name="brush_soft_pencil">مداد نرم</string>
+    <string name="brush_graphite">گرافیت</string>
+    <string name="brush_charcoal">زغال</string>
+    <string name="brush_chalk">گچ</string>
+    <string name="brush_crayon">مداد شمعی</string>
+    <string name="brush_pastel">پاستل</string>
+    <string name="brush_ink_pen">قلم جوهری</string>
+    <string name="brush_comic">جوهر کمیک</string>
+    <string name="brush_brush_pen">قلم‌مویی</string>
+    <string name="brush_calligraphy">خوشنویسی</string>
+    <string name="brush_broad_nib">نوک پهن</string>
+    <string name="brush_quill">قلم پر</string>
+    <string name="brush_dry_ink">جوهر خشک</string>
+    <string name="brush_ink_drops">قطره‌های جوهر</string>
+    <string name="brush_oil">رنگ روغن</string>
+    <string name="brush_acrylic">آکریلیک</string>
+    <string name="brush_gouache">گواش</string>
+    <string name="brush_wash">آب‌مرکب</string>
+    <string name="brush_dry_brush">قلم‌موی خشک</string>
+    <string name="brush_bristles">موها</string>
+    <string name="brush_fan">قلم‌موی بادبزنی</string>
+    <string name="brush_sponge">اسفنج</string>
+    <string name="brush_palette_knife">کاردک</string>
+    <string name="brush_roller">غلتک</string>
+    <string name="brush_airbrush">ایربراش</string>
+    <string name="brush_soft_round">گرد نرم</string>
+    <string name="brush_spray_paint">اسپری رنگ</string>
+    <string name="brush_splatter">پاشیدن</string>
+    <string name="brush_smoke">دود</string>
+    <string name="brush_clouds">ابرها</string>
+    <string name="brush_mist">مه</string>
+    <string name="brush_neon">نئون</string>
+    <string name="brush_glow">درخشش</string>
+    <string name="brush_laser">لیزر</string>
+    <string name="brush_lightning">آذرخش</string>
+    <string name="brush_fire">آتش</string>
+    <string name="brush_sparkles">جرقه‌ها</string>
+    <string name="brush_stardust">غبار ستاره</string>
+    <string name="brush_rainbow">رنگین‌کمان</string>
+    <string name="brush_galaxy">کهکشان</string>
+    <string name="brush_grass">چمن</string>
+    <string name="brush_leaves">برگ‌ها</string>
+    <string name="brush_vine">پیچک</string>
+    <string name="brush_flowers">گل‌ها</string>
+    <string name="brush_petals">گلبرگ‌ها</string>
+    <string name="brush_butterflies">پروانه‌ها</string>
+    <string name="brush_snow">برف</string>
+    <string name="brush_rain">باران</string>
+    <string name="brush_bubbles">حباب‌ها</string>
+    <string name="brush_fur">خز</string>
+    <string name="brush_dashes">خط‌چین</string>
+    <string name="brush_dots">نقطه‌ها</string>
+    <string name="brush_double_line">خط دوتایی</string>
+    <string name="brush_wave">موج</string>
+    <string name="brush_zigzag">زیگزاگ</string>
+    <string name="brush_braid">بافت</string>
+    <string name="brush_spring">فنر</string>
+    <string name="brush_chain">زنجیر</string>
+    <string name="brush_stitches">کوک‌ها</string>
+    <string name="brush_rails">ریل</string>
+    <string name="brush_arrows">پیکان‌ها</string>
+    <string name="brush_rings">حلقه‌ها</string>
+    <string name="brush_hearts">قلب‌ها</string>
+    <string name="brush_stars">ستاره‌ها</string>
+    <string name="brush_confetti">کاغذ رنگی</string>
+    <string name="brush_paws">جای پنجه</string>
+    <string name="brush_notes">نت‌ها</string>
+    <string name="brush_pixels">پیکسل‌ها</string>
+    <string name="brush_triangles">مثلث‌ها</string>
+    <string name="button_vector">بردار</string>
+    <string name="vector_select">انتخاب شکل‌ها</string>
+    <string name="vector_nodes">ویرایش نقطه‌ها</string>
+    <string name="vector_pen">قلم: برای افزودن نقطه ضربه بزنید</string>
+    <string name="vector_pencil">ترسیم آزاد</string>
+    <string name="vector_line">خط</string>
+    <string name="vector_rectangle">مستطیل</string>
+    <string name="vector_ellipse">بیضی</string>
+    <string name="vector_triangle">مثلث</string>
+    <string name="vector_star">ستاره</string>
+    <string name="vector_heart">قلب</string>
+    <string name="vector_fill">پرکردن</string>
+    <string name="vector_stroke">خط دور</string>
+    <string name="vector_width">ضخامت خط دور</string>
+    <string name="vector_finish">پایان مسیر</string>
+    <string name="vector_corner">گوشه‌دار کردن</string>
+    <string name="vector_smooth">صاف کردن</string>
+    <string name="vector_close_path">بستن مسیر</string>
+    <string name="vector_open_path">باز کردن مسیر</string>
+    <string name="vector_front">آوردن به جلو</string>
+    <string name="vector_back">فرستادن به عقب</string>
+    <string name="vector_group">گروه‌بندی</string>
+    <string name="vector_ungroup">لغو گروه‌بندی</string>
+    <string name="vector_duplicate">تکثیر</string>
+    <string name="vector_delete">حذف</string>
+    <string name="svg_import">درون‌برد SVG</string>
+    <string name="svg_export">برون‌برد SVG</string>
+    <string name="svg_exported">پرونده SVG ذخیره شد</string>
+    <string name="svg_error">این پرونده SVG باز نشد</string>
+    <string name="svg_export_error">پرونده SVG ذخیره نشد</string>
+    <string name="svg_incomplete">برخی بخش‌های پرونده SVG، مانند متن‌ها یا جلوه‌ها، کنار گذاشته شدند</string>
+</resources>

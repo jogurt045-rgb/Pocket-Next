@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">用搖桿轉向</string>
+    <string name="brick_drive_with_joystick">用搖桿駕駛</string>
+    <string name="joystick_turn_speed">轉向速度</string>
+    <string name="brick_glide_with_joystick">用搖桿滑行</string>
+    <string name="joystick_acceleration">加速度</string>
+    <string name="brick_move_along_axis_with_joystick">用搖桿只沿一個軸移動</string>
+    <string name="brick_move_steps_with_joystick">用搖桿移動一次</string>
+    <string name="joystick_steps">步</string>
+    <string name="brick_set_joystick_speed">設定搖桿速度</string>
+    <string name="brick_change_joystick_speed">改變搖桿速度</string>
+    <string name="brick_set_joystick_edge">到達邊緣時，搖桿移動</string>
+    <string name="joystick_edge_stop">停止</string>
+    <string name="joystick_edge_wrap">從另一側返回</string>
+    <string name="joystick_edge_leave">繼續</string>
+    <string name="brick_wait_until_joystick">等待直到搖桿</string>
+    <string name="joystick_state_touched">被觸碰</string>
+    <string name="joystick_state_moved">被移動</string>
+    <string name="joystick_state_released">被放開</string>
+    <string name="brick_store_joystick_value">儲存搖桿的值</string>
+    <string name="joystick_value_x">水平位置</string>
+    <string name="joystick_value_y">垂直位置</string>
+    <string name="joystick_value_direction">方向</string>
+    <string name="joystick_value_strength">力度</string>
+    <string name="joystick_in_variable">到變數</string>
+    <string name="brick_set_joystick_placement">觸碰時，搖桿</string>
+    <string name="joystick_placement_floating">跳到手指處</string>
+    <string name="joystick_placement_following">跟隨手指</string>
+    <string name="joystick_placement_fixed">留在原位</string>
+    <string name="brick_set_joystick_release">放開時，搖桿頭</string>
+    <string name="joystick_release_stay">留在原處</string>
+    <string name="joystick_release_center">回到中心</string>
+    <string name="brick_set_joystick_directions">允許搖桿</string>
+    <string name="joystick_directions_all">所有方向</string>
+    <string name="joystick_directions_eight">8 個方向</string>
+    <string name="joystick_directions_four">4 個方向</string>
+    <string name="joystick_directions_horizontal">僅左右</string>
+    <string name="joystick_directions_vertical">僅上下</string>
+    <string name="brick_set_joystick_dead_zone">設定搖桿死區</string>
+    <string name="brick_set_joystick_sensitivity">設定搖桿靈敏度</string>
+    <string name="brick_set_joystick_enabled">用搖桿控制</string>
+    <string name="brick_set_joystick_vibration">搖桿震動</string>
+    <string name="brick_move_joystick_knob">移動搖桿頭</string>
+    <string name="brick_set_joystick_size">設定搖桿大小</string>
+    <string name="brick_set_joystick_transparency">設定搖桿透明度</string>
+    <string name="brick_set_joystick_color">設定搖桿顏色</string>
+    <string name="brick_set_joystick_knob_color">設定搖桿頭顏色</string>
+    <string name="brick_set_joystick_style">設定搖桿外觀</string>
+    <string name="joystick_style_arrows">有箭頭</string>
+    <string name="joystick_style_plain">沒有箭頭</string>
+    <string name="joystick_style_ring">僅圓環</string>
+    <string name="joystick_style_knob">僅搖桿頭</string>
+    <string name="brick_reset_joystick">重設搖桿</string>
+    <string name="brick_hide_all_joysticks">隱藏所有搖桿</string>
+    <string name="category_video">影片</string>
+    <string name="brick_play_video">播放影片</string>
+    <string name="brick_stop_video">停止影片</string>
+    <string name="brick_pause_video">暫停影片</string>
+    <string name="brick_resume_video">繼續影片</string>
+    <string name="brick_stop_all_videos">停止所有影片</string>
+    <string name="brick_place_video">放置影片</string>
+    <string name="brick_set_video_layer">顯示影片</string>
+    <string name="video_layer_front">在物件前面</string>
+    <string name="video_layer_back">在物件後面</string>
+    <string name="brick_set_video_transparency">設定影片透明度</string>
+    <string name="brick_set_video_volume">設定影片音量</string>
+    <string name="brick_set_video_speed">設定影片速度</string>
+    <string name="brick_set_video_repeat">重複影片</string>
+    <string name="brick_jump_in_video">跳轉影片</string>
+    <string name="brick_store_video_value">儲存影片的值</string>
+    <string name="video_value_position">位置（秒）</string>
+    <string name="video_value_length">長度（秒）</string>
+    <string name="video_value_playing">是否正在播放</string>
+    <string name="video_missing">沒有 ID 為「%1$s」的影片。請將它加入專案檔案。</string>
+    <string name="video_unplayable">無法播放 ID 為「%1$s」的影片。</string>
+    <string name="project_files">專案檔案</string>
+    <string name="project_files_add">新增檔案</string>
+    <string name="project_files_hint">在這裡新增影片或其他檔案，並給每個檔案一個 ID。積木會透過 ID 找到檔案。</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">更改 ID</string>
+    <string name="project_files_copy_id">複製 ID</string>
+    <string name="project_files_replace">取代檔案</string>
+    <string name="project_files_delete">刪除 ID 為「%1$s」的檔案？</string>
+    <string name="project_files_delete_message">使用此 ID 的積木將找不到該檔案。</string>
+    <string name="project_files_error">無法儲存檔案。</string>
+</resources>

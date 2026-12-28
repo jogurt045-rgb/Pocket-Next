@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Coystiklə istiqamətlən</string>
+    <string name="brick_drive_with_joystick">Coystiklə sür</string>
+    <string name="joystick_turn_speed">dönmə sürəti</string>
+    <string name="brick_glide_with_joystick">Coystiklə sürüş</string>
+    <string name="joystick_acceleration">təcil</string>
+    <string name="brick_move_along_axis_with_joystick">Coystiklə yalnız bir oxda hərəkət et</string>
+    <string name="brick_move_steps_with_joystick">Coystiklə bir dəfə hərəkət et</string>
+    <string name="joystick_steps">addım</string>
+    <string name="brick_set_joystick_speed">Coystik sürətini təyin et</string>
+    <string name="brick_change_joystick_speed">Coystik sürətini dəyiş</string>
+    <string name="brick_set_joystick_edge">Kənarda coystik hərəkəti</string>
+    <string name="joystick_edge_stop">dayanır</string>
+    <string name="joystick_edge_wrap">digər tərəfdən qayıdır</string>
+    <string name="joystick_edge_leave">davam edir</string>
+    <string name="brick_wait_until_joystick">Gözlə: coystik</string>
+    <string name="joystick_state_touched">toxunulana qədər</string>
+    <string name="joystick_state_moved">hərəkət edənə qədər</string>
+    <string name="joystick_state_released">buraxılana qədər</string>
+    <string name="brick_store_joystick_value">Coystikin qiymətini saxla</string>
+    <string name="joystick_value_x">üfüqi mövqe</string>
+    <string name="joystick_value_y">şaquli mövqe</string>
+    <string name="joystick_value_direction">istiqamət</string>
+    <string name="joystick_value_strength">güc</string>
+    <string name="joystick_in_variable">dəyişəndə</string>
+    <string name="brick_set_joystick_placement">Toxunanda coystik</string>
+    <string name="joystick_placement_floating">barmağa tullanır</string>
+    <string name="joystick_placement_following">barmağı izləyir</string>
+    <string name="joystick_placement_fixed">yerində qalır</string>
+    <string name="brick_set_joystick_release">Buraxanda coystikin dəstəyi</string>
+    <string name="joystick_release_stay">olduğu yerdə qalır</string>
+    <string name="joystick_release_center">mərkəzə qayıdır</string>
+    <string name="brick_set_joystick_directions">Coystik üçün icazə ver</string>
+    <string name="joystick_directions_all">bütün istiqamətlər</string>
+    <string name="joystick_directions_eight">8 istiqamət</string>
+    <string name="joystick_directions_four">4 istiqamət</string>
+    <string name="joystick_directions_horizontal">yalnız sol və sağ</string>
+    <string name="joystick_directions_vertical">yalnız yuxarı və aşağı</string>
+    <string name="brick_set_joystick_dead_zone">Coystikin ölü zonasını təyin et</string>
+    <string name="brick_set_joystick_sensitivity">Coystikin həssaslığını təyin et</string>
+    <string name="brick_set_joystick_enabled">Coystiklə idarə</string>
+    <string name="brick_set_joystick_vibration">Coystikin titrəməsi</string>
+    <string name="brick_move_joystick_knob">Coystikin dəstəyini hərəkət etdir</string>
+    <string name="brick_set_joystick_size">Coystikin ölçüsünü təyin et</string>
+    <string name="brick_set_joystick_transparency">Coystikin şəffaflığını təyin et</string>
+    <string name="brick_set_joystick_color">Coystikin rəngini təyin et</string>
+    <string name="brick_set_joystick_knob_color">Coystikin dəstək rəngini təyin et</string>
+    <string name="brick_set_joystick_style">Coystikin görünüşünü təyin et</string>
+    <string name="joystick_style_arrows">oxlarla</string>
+    <string name="joystick_style_plain">oxlarsız</string>
+    <string name="joystick_style_ring">yalnız halqa</string>
+    <string name="joystick_style_knob">yalnız dəstək</string>
+    <string name="brick_reset_joystick">Coystiki sıfırla</string>
+    <string name="brick_hide_all_joysticks">Bütün coystikləri gizlət</string>
+    <string name="category_video">Video</string>
+    <string name="brick_play_video">Videonu oynat</string>
+    <string name="brick_stop_video">Videonu dayandır</string>
+    <string name="brick_pause_video">Videoya fasilə ver</string>
+    <string name="brick_resume_video">Videonu davam etdir</string>
+    <string name="brick_stop_all_videos">Bütün videoları dayandır</string>
+    <string name="brick_place_video">Videonu yerləşdir</string>
+    <string name="brick_set_video_layer">Videonu göstər</string>
+    <string name="video_layer_front">obyektlərin önündə</string>
+    <string name="video_layer_back">obyektlərin arxasında</string>
+    <string name="brick_set_video_transparency">Videonun şəffaflığını təyin et</string>
+    <string name="brick_set_video_volume">Videonun səsini təyin et</string>
+    <string name="brick_set_video_speed">Videonun sürətini təyin et</string>
+    <string name="brick_set_video_repeat">Videonu təkrarla</string>
+    <string name="brick_jump_in_video">Videoda keç</string>
+    <string name="brick_store_video_value">Videonun qiymətini saxla</string>
+    <string name="video_value_position">saniyə ilə mövqe</string>
+    <string name="video_value_length">saniyə ilə uzunluq</string>
+    <string name="video_value_playing">oynadılıb-oynadılmadığı</string>
+    <string name="video_missing">ID-si “%1$s” olan video yoxdur. Onu layihə fayllarına əlavə edin.</string>
+    <string name="video_unplayable">ID-si “%1$s” olan video oynadıla bilmir.</string>
+    <string name="project_files">Layihə faylları</string>
+    <string name="project_files_add">Fayl əlavə et</string>
+    <string name="project_files_hint">Bura video və ya başqa fayllar əlavə edin və hər fayla ID verin. Bloklar faylı ID ilə tapır.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">ID-ni dəyiş</string>
+    <string name="project_files_copy_id">ID-ni kopyala</string>
+    <string name="project_files_replace">Faylı əvəz et</string>
+    <string name="project_files_delete">ID-si “%1$s” olan fayl silinsin?</string>
+    <string name="project_files_delete_message">Bu ID-li bloklar faylı daha tapmayacaq.</string>
+    <string name="project_files_error">Faylı saxlamaq mümkün olmadı.</string>
+</resources>

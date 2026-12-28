@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">با دسته حرکت جهت بگیر</string>
+    <string name="brick_drive_with_joystick">با دسته حرکت بران</string>
+    <string name="joystick_turn_speed">سرعت چرخش</string>
+    <string name="brick_glide_with_joystick">با دسته حرکت سر بخور</string>
+    <string name="joystick_acceleration">شتاب</string>
+    <string name="brick_move_along_axis_with_joystick">با دسته حرکت فقط در یک راستا جابه‌جا شو</string>
+    <string name="brick_move_steps_with_joystick">با دسته حرکت یک بار جابه‌جا شو</string>
+    <string name="joystick_steps">گام</string>
+    <string name="brick_set_joystick_speed">سرعت دسته حرکت را تنظیم کن</string>
+    <string name="brick_change_joystick_speed">سرعت دسته حرکت را تغییر بده</string>
+    <string name="brick_set_joystick_edge">در لبه، حرکت با دسته</string>
+    <string name="joystick_edge_stop">می‌ایستد</string>
+    <string name="joystick_edge_wrap">از طرف دیگر برمی‌گردد</string>
+    <string name="joystick_edge_leave">ادامه می‌یابد</string>
+    <string name="brick_wait_until_joystick">صبر کن تا دسته حرکت</string>
+    <string name="joystick_state_touched">لمس شود</string>
+    <string name="joystick_state_moved">حرکت داده شود</string>
+    <string name="joystick_state_released">رها شود</string>
+    <string name="brick_store_joystick_value">مقدار دسته حرکت را ذخیره کن</string>
+    <string name="joystick_value_x">موقعیت افقی</string>
+    <string name="joystick_value_y">موقعیت عمودی</string>
+    <string name="joystick_value_direction">جهت</string>
+    <string name="joystick_value_strength">نیرو</string>
+    <string name="joystick_in_variable">در متغیر</string>
+    <string name="brick_set_joystick_placement">هنگام لمس، دسته حرکت</string>
+    <string name="joystick_placement_floating">به سمت انگشت می‌پرد</string>
+    <string name="joystick_placement_following">انگشت را دنبال می‌کند</string>
+    <string name="joystick_placement_fixed">سر جایش می‌ماند</string>
+    <string name="brick_set_joystick_release">پس از رها شدن، اهرم دسته حرکت</string>
+    <string name="joystick_release_stay">همان‌جا می‌ماند</string>
+    <string name="joystick_release_center">به مرکز برمی‌گردد</string>
+    <string name="brick_set_joystick_directions">برای دسته حرکت مجاز کن</string>
+    <string name="joystick_directions_all">همه جهت‌ها</string>
+    <string name="joystick_directions_eight">۸ جهت</string>
+    <string name="joystick_directions_four">۴ جهت</string>
+    <string name="joystick_directions_horizontal">فقط چپ و راست</string>
+    <string name="joystick_directions_vertical">فقط بالا و پایین</string>
+    <string name="brick_set_joystick_dead_zone">ناحیه مرده دسته حرکت را تنظیم کن</string>
+    <string name="brick_set_joystick_sensitivity">حساسیت دسته حرکت را تنظیم کن</string>
+    <string name="brick_set_joystick_enabled">کنترل با دسته حرکت</string>
+    <string name="brick_set_joystick_vibration">لرزش دسته حرکت</string>
+    <string name="brick_move_joystick_knob">اهرم دسته حرکت را جابه‌جا کن</string>
+    <string name="brick_set_joystick_size">اندازه دسته حرکت را تنظیم کن</string>
+    <string name="brick_set_joystick_transparency">شفافیت دسته حرکت را تنظیم کن</string>
+    <string name="brick_set_joystick_color">رنگ دسته حرکت را تنظیم کن</string>
+    <string name="brick_set_joystick_knob_color">رنگ اهرم دسته حرکت را تنظیم کن</string>
+    <string name="brick_set_joystick_style">ظاهر دسته حرکت را تنظیم کن</string>
+    <string name="joystick_style_arrows">با پیکان</string>
+    <string name="joystick_style_plain">بدون پیکان</string>
+    <string name="joystick_style_ring">فقط حلقه</string>
+    <string name="joystick_style_knob">فقط اهرم</string>
+    <string name="brick_reset_joystick">دسته حرکت را بازنشانی کن</string>
+    <string name="brick_hide_all_joysticks">همه دسته‌های حرکت را پنهان کن</string>
+    <string name="category_video">ویدیو</string>
+    <string name="brick_play_video">ویدیو را پخش کن</string>
+    <string name="brick_stop_video">ویدیو را متوقف کن</string>
+    <string name="brick_pause_video">ویدیو را مکث کن</string>
+    <string name="brick_resume_video">ویدیو را ادامه بده</string>
+    <string name="brick_stop_all_videos">همه ویدیوها را متوقف کن</string>
+    <string name="brick_place_video">ویدیو را قرار بده</string>
+    <string name="brick_set_video_layer">ویدیو را نشان بده</string>
+    <string name="video_layer_front">جلوی اشیا</string>
+    <string name="video_layer_back">پشت اشیا</string>
+    <string name="brick_set_video_transparency">شفافیت ویدیو را تنظیم کن</string>
+    <string name="brick_set_video_volume">بلندی صدای ویدیو را تنظیم کن</string>
+    <string name="brick_set_video_speed">سرعت ویدیو را تنظیم کن</string>
+    <string name="brick_set_video_repeat">ویدیو را تکرار کن</string>
+    <string name="brick_jump_in_video">در ویدیو بپر</string>
+    <string name="brick_store_video_value">مقدار ویدیو را ذخیره کن</string>
+    <string name="video_value_position">موقعیت به ثانیه</string>
+    <string name="video_value_length">طول به ثانیه</string>
+    <string name="video_value_playing">آیا در حال پخش است</string>
+    <string name="video_missing">ویدیویی با شناسه «%1$s» وجود ندارد. آن را به پرونده‌های پروژه اضافه کنید.</string>
+    <string name="video_unplayable">ویدیو با شناسه «%1$s» قابل پخش نیست.</string>
+    <string name="project_files">پرونده‌های پروژه</string>
+    <string name="project_files_add">افزودن پرونده</string>
+    <string name="project_files_hint">ویدیو یا پرونده‌های دیگر را اینجا اضافه کنید و به هر پرونده یک شناسه بدهید. بلوک‌ها پرونده را با شناسه‌اش پیدا می‌کنند.</string>
+    <string name="project_files_id">شناسه</string>
+    <string name="project_files_change_id">تغییر شناسه</string>
+    <string name="project_files_copy_id">کپی شناسه</string>
+    <string name="project_files_replace">جایگزینی پرونده</string>
+    <string name="project_files_delete">پرونده با شناسه «%1$s» حذف شود؟</string>
+    <string name="project_files_delete_message">بلوک‌های دارای این شناسه دیگر پرونده را پیدا نخواهند کرد.</string>
+    <string name="project_files_error">پرونده ذخیره نشد.</string>
+</resources>

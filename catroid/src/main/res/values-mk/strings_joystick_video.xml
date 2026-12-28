@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Насочи се со џојстик</string>
+    <string name="brick_drive_with_joystick">Вози со џојстик</string>
+    <string name="joystick_turn_speed">вртење</string>
+    <string name="brick_glide_with_joystick">Лизгај се со џојстик</string>
+    <string name="joystick_acceleration">забрзување</string>
+    <string name="brick_move_along_axis_with_joystick">Движи се само по една оска со џојстик</string>
+    <string name="brick_move_steps_with_joystick">Помести се еднаш со џојстик</string>
+    <string name="joystick_steps">чекори</string>
+    <string name="brick_set_joystick_speed">Постави брзина на џојстикот</string>
+    <string name="brick_change_joystick_speed">Промени брзина на џојстикот</string>
+    <string name="brick_set_joystick_edge">На работ, движењето со џојстик</string>
+    <string name="joystick_edge_stop">запира</string>
+    <string name="joystick_edge_wrap">се враќа од другата страна</string>
+    <string name="joystick_edge_leave">продолжува</string>
+    <string name="brick_wait_until_joystick">Чекај додека џојстикот</string>
+    <string name="joystick_state_touched">не се допре</string>
+    <string name="joystick_state_moved">не се помести</string>
+    <string name="joystick_state_released">не се пушти</string>
+    <string name="brick_store_joystick_value">Зачувај вредност на џојстикот</string>
+    <string name="joystick_value_x">хоризонтална позиција</string>
+    <string name="joystick_value_y">вертикална позиција</string>
+    <string name="joystick_value_direction">насока</string>
+    <string name="joystick_value_strength">сила</string>
+    <string name="joystick_in_variable">во променлива</string>
+    <string name="brick_set_joystick_placement">При допир џојстикот</string>
+    <string name="joystick_placement_floating">скока до прстот</string>
+    <string name="joystick_placement_following">го следи прстот</string>
+    <string name="joystick_placement_fixed">останува на своето место</string>
+    <string name="brick_set_joystick_release">При пуштање рачката на џојстикот</string>
+    <string name="joystick_release_stay">останува каде што е</string>
+    <string name="joystick_release_center">се враќа во центарот</string>
+    <string name="brick_set_joystick_directions">Дозволи за џојстикот</string>
+    <string name="joystick_directions_all">сите насоки</string>
+    <string name="joystick_directions_eight">8 насоки</string>
+    <string name="joystick_directions_four">4 насоки</string>
+    <string name="joystick_directions_horizontal">само лево и десно</string>
+    <string name="joystick_directions_vertical">само горе и долу</string>
+    <string name="brick_set_joystick_dead_zone">Постави мртва зона на џојстикот</string>
+    <string name="brick_set_joystick_sensitivity">Постави чувствителност на џојстикот</string>
+    <string name="brick_set_joystick_enabled">Управување со џојстик</string>
+    <string name="brick_set_joystick_vibration">Вибрација на џојстикот</string>
+    <string name="brick_move_joystick_knob">Помести ја рачката на џојстикот</string>
+    <string name="brick_set_joystick_size">Постави големина на џојстикот</string>
+    <string name="brick_set_joystick_transparency">Постави проѕирност на џојстикот</string>
+    <string name="brick_set_joystick_color">Постави боја на џојстикот</string>
+    <string name="brick_set_joystick_knob_color">Постави боја на рачката на џојстикот</string>
+    <string name="brick_set_joystick_style">Постави изглед на џојстикот</string>
+    <string name="joystick_style_arrows">со стрелки</string>
+    <string name="joystick_style_plain">без стрелки</string>
+    <string name="joystick_style_ring">само прстен</string>
+    <string name="joystick_style_knob">само рачка</string>
+    <string name="brick_reset_joystick">Ресетирај го џојстикот</string>
+    <string name="brick_hide_all_joysticks">Скриј ги сите џојстици</string>
+    <string name="category_video">Видео</string>
+    <string name="brick_play_video">Пушти видео</string>
+    <string name="brick_stop_video">Запри видео</string>
+    <string name="brick_pause_video">Паузирај видео</string>
+    <string name="brick_resume_video">Продолжи видео</string>
+    <string name="brick_stop_all_videos">Запри ги сите видеа</string>
+    <string name="brick_place_video">Смести видео</string>
+    <string name="brick_set_video_layer">Покажи видео</string>
+    <string name="video_layer_front">пред објектите</string>
+    <string name="video_layer_back">зад објектите</string>
+    <string name="brick_set_video_transparency">Постави проѕирност на видеото</string>
+    <string name="brick_set_video_volume">Постави јачина на звук на видеото</string>
+    <string name="brick_set_video_speed">Постави брзина на видеото</string>
+    <string name="brick_set_video_repeat">Повторувај видео</string>
+    <string name="brick_jump_in_video">Скокни во видеото</string>
+    <string name="brick_store_video_value">Зачувај вредност на видеото</string>
+    <string name="video_value_position">позиција во секунди</string>
+    <string name="video_value_length">должина во секунди</string>
+    <string name="video_value_playing">дали се репродуцира</string>
+    <string name="video_missing">Нема видео со ID „%1$s“. Додајте го во датотеките на проектот.</string>
+    <string name="video_unplayable">Видеото со ID „%1$s“ не може да се репродуцира.</string>
+    <string name="project_files">Датотеки на проектот</string>
+    <string name="project_files_add">Додај датотека</string>
+    <string name="project_files_hint">Додајте тука видеа или други датотеки и дајте ID на секоја датотека. Блоковите ја наоѓаат датотеката според нејзиниот ID.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Промени ID</string>
+    <string name="project_files_copy_id">Копирај ID</string>
+    <string name="project_files_replace">Замени датотека</string>
+    <string name="project_files_delete">Да се избрише датотеката со ID „%1$s“?</string>
+    <string name="project_files_delete_message">Блоковите со овој ID веќе нема да ја наоѓаат датотеката.</string>
+    <string name="project_files_error">Датотеката не можеше да се зачува.</string>
+</resources>

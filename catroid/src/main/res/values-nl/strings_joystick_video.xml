@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Richt met joystick</string>
+    <string name="brick_drive_with_joystick">Rijd met joystick</string>
+    <string name="joystick_turn_speed">draaisnelheid</string>
+    <string name="brick_glide_with_joystick">Glijd met joystick</string>
+    <string name="joystick_acceleration">versnelling</string>
+    <string name="brick_move_along_axis_with_joystick">Beweeg langs één as met joystick</string>
+    <string name="brick_move_steps_with_joystick">Beweeg één keer met joystick</string>
+    <string name="joystick_steps">stappen</string>
+    <string name="brick_set_joystick_speed">Stel joysticksnelheid in</string>
+    <string name="brick_change_joystick_speed">Wijzig joysticksnelheid</string>
+    <string name="brick_set_joystick_edge">Aan de rand: joystickbeweging</string>
+    <string name="joystick_edge_stop">stopt</string>
+    <string name="joystick_edge_wrap">komt aan de andere kant terug</string>
+    <string name="joystick_edge_leave">gaat door</string>
+    <string name="brick_wait_until_joystick">Wacht tot joystick</string>
+    <string name="joystick_state_touched">wordt aangeraakt</string>
+    <string name="joystick_state_moved">wordt bewogen</string>
+    <string name="joystick_state_released">is losgelaten</string>
+    <string name="brick_store_joystick_value">Bewaar waarde van joystick</string>
+    <string name="joystick_value_x">horizontale positie</string>
+    <string name="joystick_value_y">verticale positie</string>
+    <string name="joystick_value_direction">richting</string>
+    <string name="joystick_value_strength">kracht</string>
+    <string name="joystick_in_variable">in variabele</string>
+    <string name="brick_set_joystick_placement">Bij aanraken: joystick</string>
+    <string name="joystick_placement_floating">springt naar de vinger</string>
+    <string name="joystick_placement_following">volgt de vinger</string>
+    <string name="joystick_placement_fixed">blijft op zijn plaats</string>
+    <string name="brick_set_joystick_release">Bij loslaten: knop van joystick</string>
+    <string name="joystick_release_stay">blijft waar hij is</string>
+    <string name="joystick_release_center">keert terug naar het midden</string>
+    <string name="brick_set_joystick_directions">Sta toe voor joystick</string>
+    <string name="joystick_directions_all">alle richtingen</string>
+    <string name="joystick_directions_eight">8 richtingen</string>
+    <string name="joystick_directions_four">4 richtingen</string>
+    <string name="joystick_directions_horizontal">alleen links en rechts</string>
+    <string name="joystick_directions_vertical">alleen omhoog en omlaag</string>
+    <string name="brick_set_joystick_dead_zone">Stel dode zone in van joystick</string>
+    <string name="brick_set_joystick_sensitivity">Stel gevoeligheid in van joystick</string>
+    <string name="brick_set_joystick_enabled">Besturing met joystick</string>
+    <string name="brick_set_joystick_vibration">Trilling van joystick</string>
+    <string name="brick_move_joystick_knob">Beweeg knop van joystick</string>
+    <string name="brick_set_joystick_size">Stel grootte in van joystick</string>
+    <string name="brick_set_joystick_transparency">Stel transparantie in van joystick</string>
+    <string name="brick_set_joystick_color">Stel kleur in van joystick</string>
+    <string name="brick_set_joystick_knob_color">Stel knopkleur in van joystick</string>
+    <string name="brick_set_joystick_style">Stel uiterlijk in van joystick</string>
+    <string name="joystick_style_arrows">met pijlen</string>
+    <string name="joystick_style_plain">zonder pijlen</string>
+    <string name="joystick_style_ring">alleen ring</string>
+    <string name="joystick_style_knob">alleen knop</string>
+    <string name="brick_reset_joystick">Herstel joystick</string>
+    <string name="brick_hide_all_joysticks">Verberg alle joysticks</string>
+    <string name="category_video">Video</string>
+    <string name="brick_play_video">Speel video af</string>
+    <string name="brick_stop_video">Stop video</string>
+    <string name="brick_pause_video">Pauzeer video</string>
+    <string name="brick_resume_video">Hervat video</string>
+    <string name="brick_stop_all_videos">Stop alle video’s</string>
+    <string name="brick_place_video">Plaats video</string>
+    <string name="brick_set_video_layer">Toon video</string>
+    <string name="video_layer_front">voor de objecten</string>
+    <string name="video_layer_back">achter de objecten</string>
+    <string name="brick_set_video_transparency">Stel videotransparantie in</string>
+    <string name="brick_set_video_volume">Stel videovolume in</string>
+    <string name="brick_set_video_speed">Stel videosnelheid in</string>
+    <string name="brick_set_video_repeat">Herhaal video</string>
+    <string name="brick_jump_in_video">Spring in video</string>
+    <string name="brick_store_video_value">Bewaar waarde van video</string>
+    <string name="video_value_position">positie in seconden</string>
+    <string name="video_value_length">lengte in seconden</string>
+    <string name="video_value_playing">of hij wordt afgespeeld</string>
+    <string name="video_missing">Er is geen video met de ID “%1$s”. Voeg deze toe aan de projectbestanden.</string>
+    <string name="video_unplayable">De video met de ID “%1$s” kan niet worden afgespeeld.</string>
+    <string name="project_files">Projectbestanden</string>
+    <string name="project_files_add">Bestand toevoegen</string>
+    <string name="project_files_hint">Voeg hier video’s of andere bestanden toe en geef elk bestand een ID. Blokken vinden het bestand via de ID.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">ID wijzigen</string>
+    <string name="project_files_copy_id">ID kopiëren</string>
+    <string name="project_files_replace">Bestand vervangen</string>
+    <string name="project_files_delete">Bestand met de ID “%1$s” verwijderen?</string>
+    <string name="project_files_delete_message">Blokken met deze ID vinden het bestand dan niet meer.</string>
+    <string name="project_files_error">Het bestand kon niet worden opgeslagen.</string>
+</resources>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">د جای‌سټیک په مرسته لوری وټاکئ</string>
+    <string name="brick_drive_with_joystick">د جای‌سټیک په مرسته موټر وچلوئ</string>
+    <string name="joystick_turn_speed">د ګرځېدو سرعت</string>
+    <string name="brick_glide_with_joystick">د جای‌سټیک په مرسته وښویېږئ</string>
+    <string name="joystick_acceleration">تعجیل</string>
+    <string name="brick_move_along_axis_with_joystick">د جای‌سټیک په مرسته یوازې یوې خوا ته وخوځېږئ</string>
+    <string name="brick_move_steps_with_joystick">د جای‌سټیک په مرسته یو ځل وخوځېږئ</string>
+    <string name="joystick_steps">ګامونه</string>
+    <string name="brick_set_joystick_speed">د جای‌سټیک سرعت وټاکئ</string>
+    <string name="brick_change_joystick_speed">د جای‌سټیک سرعت بدل کړئ</string>
+    <string name="brick_set_joystick_edge">په څنډه کې د جای‌سټیک خوځښت</string>
+    <string name="joystick_edge_stop">درېږي</string>
+    <string name="joystick_edge_wrap">له بلې خوا بېرته راځي</string>
+    <string name="joystick_edge_leave">دوام کوي</string>
+    <string name="brick_wait_until_joystick">انتظار وکړئ تر څو جای‌سټیک</string>
+    <string name="joystick_state_touched">لمس شي</string>
+    <string name="joystick_state_moved">وخوځول شي</string>
+    <string name="joystick_state_released">خوشې شي</string>
+    <string name="brick_store_joystick_value">د جای‌سټیک ارزښت خوندي کړئ</string>
+    <string name="joystick_value_x">افقي ځای</string>
+    <string name="joystick_value_y">عمودي ځای</string>
+    <string name="joystick_value_direction">لوری</string>
+    <string name="joystick_value_strength">ځواک</string>
+    <string name="joystick_in_variable">په متغیر کې</string>
+    <string name="brick_set_joystick_placement">د لمس پر مهال جای‌سټیک</string>
+    <string name="joystick_placement_floating">ګوتې ته ټوپ وهي</string>
+    <string name="joystick_placement_following">ګوته تعقیبوي</string>
+    <string name="joystick_placement_fixed">پر خپل ځای پاتې کېږي</string>
+    <string name="brick_set_joystick_release">د خوشې کېدو پر مهال د جای‌سټیک لاستی</string>
+    <string name="joystick_release_stay">هلته پاتې کېږي چې دی</string>
+    <string name="joystick_release_center">مرکز ته ستنېږي</string>
+    <string name="brick_set_joystick_directions">د جای‌سټیک لپاره اجازه ورکړئ</string>
+    <string name="joystick_directions_all">ټول لوري</string>
+    <string name="joystick_directions_eight">۸ لوري</string>
+    <string name="joystick_directions_four">۴ لوري</string>
+    <string name="joystick_directions_horizontal">یوازې کیڼ او ښي</string>
+    <string name="joystick_directions_vertical">یوازې پورته او ښکته</string>
+    <string name="brick_set_joystick_dead_zone">د جای‌سټیک مړه سیمه وټاکئ</string>
+    <string name="brick_set_joystick_sensitivity">د جای‌سټیک حساسیت وټاکئ</string>
+    <string name="brick_set_joystick_enabled">د جای‌سټیک په مرسته کنټرول</string>
+    <string name="brick_set_joystick_vibration">د جای‌سټیک رېږدېدا</string>
+    <string name="brick_move_joystick_knob">د جای‌سټیک لاستی وخوځوئ</string>
+    <string name="brick_set_joystick_size">د جای‌سټیک اندازه وټاکئ</string>
+    <string name="brick_set_joystick_transparency">د جای‌سټیک روڼوالی وټاکئ</string>
+    <string name="brick_set_joystick_color">د جای‌سټیک رنګ وټاکئ</string>
+    <string name="brick_set_joystick_knob_color">د جای‌سټیک د لاستي رنګ وټاکئ</string>
+    <string name="brick_set_joystick_style">د جای‌سټیک بڼه وټاکئ</string>
+    <string name="joystick_style_arrows">له غشو سره</string>
+    <string name="joystick_style_plain">پرته له غشو</string>
+    <string name="joystick_style_ring">یوازې کړۍ</string>
+    <string name="joystick_style_knob">یوازې لاستی</string>
+    <string name="brick_reset_joystick">جای‌سټیک بیا تنظیم کړئ</string>
+    <string name="brick_hide_all_joysticks">ټول جای‌سټیکونه پټ کړئ</string>
+    <string name="category_video">ویډیو</string>
+    <string name="brick_play_video">ویډیو وغږوئ</string>
+    <string name="brick_stop_video">ویډیو ودروئ</string>
+    <string name="brick_pause_video">ویډیو وځنډوئ</string>
+    <string name="brick_resume_video">ویډیو ته دوام ورکړئ</string>
+    <string name="brick_stop_all_videos">ټولې ویډیوګانې ودروئ</string>
+    <string name="brick_place_video">ویډیو کېږدئ</string>
+    <string name="brick_set_video_layer">ویډیو وښایاست</string>
+    <string name="video_layer_front">د شیانو مخې ته</string>
+    <string name="video_layer_back">د شیانو شاته</string>
+    <string name="brick_set_video_transparency">د ویډیو روڼوالی وټاکئ</string>
+    <string name="brick_set_video_volume">د ویډیو غږ وټاکئ</string>
+    <string name="brick_set_video_speed">د ویډیو سرعت وټاکئ</string>
+    <string name="brick_set_video_repeat">ویډیو تکرار کړئ</string>
+    <string name="brick_jump_in_video">په ویډیو کې ټوپ ووهئ</string>
+    <string name="brick_store_video_value">د ویډیو ارزښت خوندي کړئ</string>
+    <string name="video_value_position">ځای په ثانیو</string>
+    <string name="video_value_length">اوږدوالی په ثانیو</string>
+    <string name="video_value_playing">ایا غږېږي</string>
+    <string name="video_missing">د «%1$s» ID سره هېڅ ویډیو نشته. د پروژې فایلونو ته یې ورزیاته کړئ.</string>
+    <string name="video_unplayable">د «%1$s» ID ویډیو نه شي غږېدلی.</string>
+    <string name="project_files">د پروژې فایلونه</string>
+    <string name="project_files_add">فایل ورزیات کړئ</string>
+    <string name="project_files_hint">دلته ویډیوګانې یا نور فایلونه ورزیات کړئ او هر فایل ته ID ورکړئ. بلاکونه فایل د هغه په ID مومي.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">ID بدل کړئ</string>
+    <string name="project_files_copy_id">ID کاپي کړئ</string>
+    <string name="project_files_replace">فایل بدل کړئ</string>
+    <string name="project_files_delete">د «%1$s» ID فایل ړنګ شي؟</string>
+    <string name="project_files_delete_message">د دې ID بلاکونه به نور فایل ونه مومي.</string>
+    <string name="project_files_error">فایل خوندي نه شو.</string>
+</resources>

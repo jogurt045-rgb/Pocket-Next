@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">조이스틱 방향 보기</string>
+    <string name="brick_drive_with_joystick">조이스틱으로 운전하기</string>
+    <string name="joystick_turn_speed">회전 속도</string>
+    <string name="brick_glide_with_joystick">조이스틱으로 미끄러지기</string>
+    <string name="joystick_acceleration">가속도</string>
+    <string name="brick_move_along_axis_with_joystick">조이스틱으로 한 축으로만 움직이기</string>
+    <string name="brick_move_steps_with_joystick">조이스틱으로 한 번 움직이기</string>
+    <string name="joystick_steps">걸음</string>
+    <string name="brick_set_joystick_speed">조이스틱 속도 정하기</string>
+    <string name="brick_change_joystick_speed">조이스틱 속도 바꾸기</string>
+    <string name="brick_set_joystick_edge">가장자리에서 조이스틱 움직임은</string>
+    <string name="joystick_edge_stop">멈춤</string>
+    <string name="joystick_edge_wrap">반대쪽에서 돌아옴</string>
+    <string name="joystick_edge_leave">계속됨</string>
+    <string name="brick_wait_until_joystick">기다리기: 조이스틱을</string>
+    <string name="joystick_state_touched">만질 때까지</string>
+    <string name="joystick_state_moved">움직일 때까지</string>
+    <string name="joystick_state_released">놓을 때까지</string>
+    <string name="brick_store_joystick_value">조이스틱 값 저장</string>
+    <string name="joystick_value_x">가로 위치</string>
+    <string name="joystick_value_y">세로 위치</string>
+    <string name="joystick_value_direction">방향</string>
+    <string name="joystick_value_strength">세기</string>
+    <string name="joystick_in_variable">변수에</string>
+    <string name="brick_set_joystick_placement">만지면 조이스틱이</string>
+    <string name="joystick_placement_floating">손가락으로 이동</string>
+    <string name="joystick_placement_following">손가락을 따라감</string>
+    <string name="joystick_placement_fixed">제자리에 있음</string>
+    <string name="brick_set_joystick_release">놓으면 조이스틱 손잡이가</string>
+    <string name="joystick_release_stay">그 자리에 있음</string>
+    <string name="joystick_release_center">가운데로 돌아옴</string>
+    <string name="brick_set_joystick_directions">조이스틱에 허용</string>
+    <string name="joystick_directions_all">모든 방향</string>
+    <string name="joystick_directions_eight">8방향</string>
+    <string name="joystick_directions_four">4방향</string>
+    <string name="joystick_directions_horizontal">왼쪽과 오른쪽만</string>
+    <string name="joystick_directions_vertical">위와 아래만</string>
+    <string name="brick_set_joystick_dead_zone">조이스틱 데드 존 정하기</string>
+    <string name="brick_set_joystick_sensitivity">조이스틱 감도 정하기</string>
+    <string name="brick_set_joystick_enabled">조이스틱으로 조종</string>
+    <string name="brick_set_joystick_vibration">조이스틱 진동</string>
+    <string name="brick_move_joystick_knob">조이스틱 손잡이 움직이기</string>
+    <string name="brick_set_joystick_size">조이스틱 크기 정하기</string>
+    <string name="brick_set_joystick_transparency">조이스틱 투명도 정하기</string>
+    <string name="brick_set_joystick_color">조이스틱 색 정하기</string>
+    <string name="brick_set_joystick_knob_color">조이스틱 손잡이 색 정하기</string>
+    <string name="brick_set_joystick_style">조이스틱 모양 정하기</string>
+    <string name="joystick_style_arrows">화살표 있음</string>
+    <string name="joystick_style_plain">화살표 없음</string>
+    <string name="joystick_style_ring">고리만</string>
+    <string name="joystick_style_knob">손잡이만</string>
+    <string name="brick_reset_joystick">조이스틱 초기화</string>
+    <string name="brick_hide_all_joysticks">모든 조이스틱 숨기기</string>
+    <string name="category_video">동영상</string>
+    <string name="brick_play_video">동영상 재생</string>
+    <string name="brick_stop_video">동영상 정지</string>
+    <string name="brick_pause_video">동영상 일시정지</string>
+    <string name="brick_resume_video">동영상 계속</string>
+    <string name="brick_stop_all_videos">모든 동영상 정지</string>
+    <string name="brick_place_video">동영상 위치 정하기</string>
+    <string name="brick_set_video_layer">동영상 보이기</string>
+    <string name="video_layer_front">오브젝트 앞</string>
+    <string name="video_layer_back">오브젝트 뒤</string>
+    <string name="brick_set_video_transparency">동영상 투명도 정하기</string>
+    <string name="brick_set_video_volume">동영상 음량 정하기</string>
+    <string name="brick_set_video_speed">동영상 속도 정하기</string>
+    <string name="brick_set_video_repeat">동영상 반복</string>
+    <string name="brick_jump_in_video">동영상 이동</string>
+    <string name="brick_store_video_value">동영상 값 저장</string>
+    <string name="video_value_position">위치(초)</string>
+    <string name="video_value_length">길이(초)</string>
+    <string name="video_value_playing">재생 중인지</string>
+    <string name="video_missing">ID가 “%1$s”인 동영상이 없습니다. 프로젝트 파일에 추가하세요.</string>
+    <string name="video_unplayable">ID가 “%1$s”인 동영상을 재생할 수 없습니다.</string>
+    <string name="project_files">프로젝트 파일</string>
+    <string name="project_files_add">파일 추가</string>
+    <string name="project_files_hint">여기에 동영상이나 다른 파일을 추가하고 각 파일에 ID를 정하세요. 블록은 ID로 파일을 찾습니다.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">ID 변경</string>
+    <string name="project_files_copy_id">ID 복사</string>
+    <string name="project_files_replace">파일 바꾸기</string>
+    <string name="project_files_delete">ID가 “%1$s”인 파일을 삭제할까요?</string>
+    <string name="project_files_delete_message">이 ID를 쓰는 블록은 더 이상 파일을 찾지 못합니다.</string>
+    <string name="project_files_error">파일을 저장할 수 없습니다.</string>
+</resources>

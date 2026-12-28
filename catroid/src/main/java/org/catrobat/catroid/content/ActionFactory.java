@@ -79,6 +79,8 @@ import org.catrobat.catroid.content.actions.HideJoystickAction;
 import org.catrobat.catroid.content.actions.HideTextAction;
 import org.catrobat.catroid.content.actions.IfLogicAction;
 import org.catrobat.catroid.content.actions.InsertItemIntoUserListAction;
+import org.catrobat.catroid.content.actions.JoystickCommand;
+import org.catrobat.catroid.content.actions.JoystickCommandAction;
 import org.catrobat.catroid.content.actions.LegoEv3MotorMoveAction;
 import org.catrobat.catroid.content.actions.LegoEv3MotorStopAction;
 import org.catrobat.catroid.content.actions.LegoEv3MotorTurnAngleAction;
@@ -108,6 +110,7 @@ import org.catrobat.catroid.content.actions.PlayDrumForBeatsAction;
 import org.catrobat.catroid.content.actions.PlayNoteForBeatsAction;
 import org.catrobat.catroid.content.actions.PlaySoundAction;
 import org.catrobat.catroid.content.actions.PlaySoundAtAction;
+import org.catrobat.catroid.content.actions.PlayVideoAndWaitAction;
 import org.catrobat.catroid.content.actions.PointInDirectionAction;
 import org.catrobat.catroid.content.actions.PointToAction;
 import org.catrobat.catroid.content.actions.RaspiIfLogicAction;
@@ -187,11 +190,14 @@ import org.catrobat.catroid.content.actions.TurnLeftAction;
 import org.catrobat.catroid.content.actions.TurnRightAction;
 import org.catrobat.catroid.content.actions.UserDefinedBrickAction;
 import org.catrobat.catroid.content.actions.VibrateAction;
+import org.catrobat.catroid.content.actions.VideoCommand;
+import org.catrobat.catroid.content.actions.VideoCommandAction;
 import org.catrobat.catroid.content.actions.WaitAction;
 import org.catrobat.catroid.content.actions.WaitForBubbleBrickAction;
 import org.catrobat.catroid.content.actions.WaitForSoundAction;
 import org.catrobat.catroid.content.actions.WaitTillIdleAction;
 import org.catrobat.catroid.content.actions.WaitUntilAction;
+import org.catrobat.catroid.content.actions.WaitUntilJoystickAction;
 import org.catrobat.catroid.content.actions.WebRequestAction;
 import org.catrobat.catroid.content.actions.WriteEmbroideryToFileAction;
 import org.catrobat.catroid.content.actions.WriteUserDataOnDeviceAction;
@@ -225,6 +231,7 @@ import org.catrobat.catroid.physics.PhysicsLook;
 import org.catrobat.catroid.physics.PhysicsObject;
 import org.catrobat.catroid.stage.SpeechSynthesizer;
 import org.catrobat.catroid.stage.StageActivity;
+import org.catrobat.catroid.stage.joystick.JoystickState;
 import org.catrobat.catroid.userbrick.UserDefinedBrickInput;
 import org.catrobat.catroid.utils.MobileServiceAvailability;
 import org.catrobat.catroid.utils.ShowTextUtils.AndroidStringProvider;
@@ -1679,6 +1686,38 @@ public class ActionFactory extends Actions {
 	public Action createStopMovingWithJoystickAction(Sprite sprite, SequenceAction sequence) {
 		StopMovingWithJoystickAction action = action(StopMovingWithJoystickAction.class);
 		action.setScope(new Scope(ProjectManager.getInstance().getCurrentProject(), sprite, sequence));
+		return action;
+	}
+
+	public Action createJoystickCommandAction(Sprite sprite, SequenceAction sequence, String stick,
+			JoystickCommand command) {
+		JoystickCommandAction action = action(JoystickCommandAction.class);
+		action.setScope(new Scope(ProjectManager.getInstance().getCurrentProject(), sprite, sequence));
+		action.setStick(stick);
+		action.setCommand(command);
+		return action;
+	}
+
+	public Action createWaitUntilJoystickAction(String stick, JoystickState state) {
+		WaitUntilJoystickAction action = action(WaitUntilJoystickAction.class);
+		action.setStick(stick);
+		action.setState(state);
+		return action;
+	}
+
+	public Action createVideoCommandAction(Sprite sprite, SequenceAction sequence, @Nullable Formula videoId,
+			VideoCommand command) {
+		VideoCommandAction action = action(VideoCommandAction.class);
+		action.setScope(new Scope(ProjectManager.getInstance().getCurrentProject(), sprite, sequence));
+		action.setVideoId(videoId);
+		action.setCommand(command);
+		return action;
+	}
+
+	public Action createPlayVideoAndWaitAction(Sprite sprite, SequenceAction sequence, Formula videoId) {
+		PlayVideoAndWaitAction action = action(PlayVideoAndWaitAction.class);
+		action.setScope(new Scope(ProjectManager.getInstance().getCurrentProject(), sprite, sequence));
+		action.setVideoId(videoId);
 		return action;
 	}
 

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Siveltimet</string>
+    <string name="brush_group_all">Kaikki</string>
+    <string name="brush_group_basic">Perus</string>
+    <string name="brush_group_sketch">Luonnos</string>
+    <string name="brush_group_ink">Muste</string>
+    <string name="brush_group_paint">Maali</string>
+    <string name="brush_group_air">Ruiskumaalaus</string>
+    <string name="brush_group_light">Valo</string>
+    <string name="brush_group_nature">Luonto</string>
+    <string name="brush_group_pattern">Kuviot</string>
+    <string name="brush_group_stamp">Leimasimet</string>
+    <string name="brush_pen">Kynä</string>
+    <string name="brush_fineliner">Ohutkärkinen tussi</string>
+    <string name="brush_ballpoint">Kuulakärkikynä</string>
+    <string name="brush_felt_tip">Huopakynä</string>
+    <string name="brush_marker">Tussi</string>
+    <string name="brush_highlighter">Korostuskynä</string>
+    <string name="brush_pencil">Lyijykynä</string>
+    <string name="brush_mechanical_pencil">Lyijytäytekynä</string>
+    <string name="brush_soft_pencil">Pehmeä lyijykynä</string>
+    <string name="brush_graphite">Grafiitti</string>
+    <string name="brush_charcoal">Hiili</string>
+    <string name="brush_chalk">Liitu</string>
+    <string name="brush_crayon">Vahaliitu</string>
+    <string name="brush_pastel">Pastelli</string>
+    <string name="brush_ink_pen">Mustekynä</string>
+    <string name="brush_comic">Sarjakuvamuste</string>
+    <string name="brush_brush_pen">Sivellinkynä</string>
+    <string name="brush_calligraphy">Kalligrafia</string>
+    <string name="brush_broad_nib">Leveä kärki</string>
+    <string name="brush_quill">Sulkakynä</string>
+    <string name="brush_dry_ink">Kuiva muste</string>
+    <string name="brush_ink_drops">Mustepisarat</string>
+    <string name="brush_oil">Öljyväri</string>
+    <string name="brush_acrylic">Akryyli</string>
+    <string name="brush_gouache">Guassi</string>
+    <string name="brush_wash">Laveeraus</string>
+    <string name="brush_dry_brush">Kuiva sivellin</string>
+    <string name="brush_bristles">Harjakset</string>
+    <string name="brush_fan">Viuhkasivellin</string>
+    <string name="brush_sponge">Sieni</string>
+    <string name="brush_palette_knife">Palettiveitsi</string>
+    <string name="brush_roller">Tela</string>
+    <string name="brush_airbrush">Ruiskumaalaus</string>
+    <string name="brush_soft_round">Pehmeä pyöreä</string>
+    <string name="brush_spray_paint">Spraymaali</string>
+    <string name="brush_splatter">Roiskeet</string>
+    <string name="brush_smoke">Savu</string>
+    <string name="brush_clouds">Pilvet</string>
+    <string name="brush_mist">Usva</string>
+    <string name="brush_neon">Neon</string>
+    <string name="brush_glow">Hehku</string>
+    <string name="brush_laser">Laser</string>
+    <string name="brush_lightning">Salama</string>
+    <string name="brush_fire">Tuli</string>
+    <string name="brush_sparkles">Kimallus</string>
+    <string name="brush_stardust">Tähtipöly</string>
+    <string name="brush_rainbow">Sateenkaari</string>
+    <string name="brush_galaxy">Galaksi</string>
+    <string name="brush_grass">Ruoho</string>
+    <string name="brush_leaves">Lehdet</string>
+    <string name="brush_vine">Köynnös</string>
+    <string name="brush_flowers">Kukat</string>
+    <string name="brush_petals">Terälehdet</string>
+    <string name="brush_butterflies">Perhoset</string>
+    <string name="brush_snow">Lumi</string>
+    <string name="brush_rain">Sade</string>
+    <string name="brush_bubbles">Kuplat</string>
+    <string name="brush_fur">Turkki</string>
+    <string name="brush_dashes">Katkoviivat</string>
+    <string name="brush_dots">Pisteet</string>
+    <string name="brush_double_line">Kaksoisviiva</string>
+    <string name="brush_wave">Aalto</string>
+    <string name="brush_zigzag">Siksak</string>
+    <string name="brush_braid">Letti</string>
+    <string name="brush_spring">Jousi</string>
+    <string name="brush_chain">Ketju</string>
+    <string name="brush_stitches">Tikit</string>
+    <string name="brush_rails">Raiteet</string>
+    <string name="brush_arrows">Nuolet</string>
+    <string name="brush_rings">Renkaat</string>
+    <string name="brush_hearts">Sydämet</string>
+    <string name="brush_stars">Tähdet</string>
+    <string name="brush_confetti">Konfetti</string>
+    <string name="brush_paws">Tassut</string>
+    <string name="brush_notes">Nuotit</string>
+    <string name="brush_pixels">Pikselit</string>
+    <string name="brush_triangles">Kolmiot</string>
+    <string name="button_vector">Vektori</string>
+    <string name="vector_select">Valitse muotoja</string>
+    <string name="vector_nodes">Muokkaa pisteitä</string>
+    <string name="vector_pen">Kynä: lisää pisteitä napauttamalla</string>
+    <string name="vector_pencil">Piirrä vapaasti</string>
+    <string name="vector_line">Viiva</string>
+    <string name="vector_rectangle">Suorakulmio</string>
+    <string name="vector_ellipse">Ellipsi</string>
+    <string name="vector_triangle">Kolmio</string>
+    <string name="vector_star">Tähti</string>
+    <string name="vector_heart">Sydän</string>
+    <string name="vector_fill">Täyttö</string>
+    <string name="vector_stroke">Ääriviiva</string>
+    <string name="vector_width">Ääriviivan leveys</string>
+    <string name="vector_finish">Viimeistele polku</string>
+    <string name="vector_corner">Tee kulma</string>
+    <string name="vector_smooth">Tasoita</string>
+    <string name="vector_close_path">Sulje polku</string>
+    <string name="vector_open_path">Avaa polku</string>
+    <string name="vector_front">Tuo eteen</string>
+    <string name="vector_back">Vie taakse</string>
+    <string name="vector_group">Ryhmitä</string>
+    <string name="vector_ungroup">Pura ryhmä</string>
+    <string name="vector_duplicate">Monista</string>
+    <string name="vector_delete">Poista</string>
+    <string name="svg_import">Tuo SVG</string>
+    <string name="svg_export">Vie SVG</string>
+    <string name="svg_exported">SVG-tiedosto tallennettu</string>
+    <string name="svg_error">Tätä SVG-tiedostoa ei voitu avata</string>
+    <string name="svg_export_error">SVG-tiedostoa ei voitu tallentaa</string>
+    <string name="svg_incomplete">Joitakin SVG-tiedoston osia, esimerkiksi tekstejä tai tehosteita, jätettiin pois</string>
+</resources>

@@ -168,6 +168,7 @@ class ProjectActivity : BaseCastActivity() {
     override fun onOptionsItemSelected(item: MenuItem): Boolean {
         when (item.itemId) {
             R.id.new_scene -> handleAddSceneButton()
+            R.id.project_files -> startActivity(Intent(this, ProjectFilesActivity::class.java))
             R.id.project_options -> supportFragmentManager.beginTransaction().replace(
                 R.id.fragment_container, ProjectOptionsFragment(), ProjectOptionsFragment.TAG
             ).addToBackStack(ProjectOptionsFragment.TAG).commit()

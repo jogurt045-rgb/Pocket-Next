@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Furça</string>
+    <string name="brush_group_all">Të gjitha</string>
+    <string name="brush_group_basic">Bazë</string>
+    <string name="brush_group_sketch">Skicim</string>
+    <string name="brush_group_ink">Bojë shkrimi</string>
+    <string name="brush_group_paint">Bojë</string>
+    <string name="brush_group_air">Aerograf</string>
+    <string name="brush_group_light">Dritë</string>
+    <string name="brush_group_nature">Natyrë</string>
+    <string name="brush_group_pattern">Motive</string>
+    <string name="brush_group_stamp">Vula</string>
+    <string name="brush_pen">Penë</string>
+    <string name="brush_fineliner">Penë e hollë</string>
+    <string name="brush_ballpoint">Stilolaps</string>
+    <string name="brush_felt_tip">Stilolaps shami</string>
+    <string name="brush_marker">Marker</string>
+    <string name="brush_highlighter">Theksues</string>
+    <string name="brush_pencil">Laps</string>
+    <string name="brush_mechanical_pencil">Laps mekanik</string>
+    <string name="brush_soft_pencil">Laps i butë</string>
+    <string name="brush_graphite">Grafit</string>
+    <string name="brush_charcoal">Qymyr</string>
+    <string name="brush_chalk">Shkumës</string>
+    <string name="brush_crayon">Laps dylli</string>
+    <string name="brush_pastel">Pastel</string>
+    <string name="brush_ink_pen">Stilograf</string>
+    <string name="brush_comic">Bojë komiku</string>
+    <string name="brush_brush_pen">Penë-furçë</string>
+    <string name="brush_calligraphy">Kaligrafi</string>
+    <string name="brush_broad_nib">Majë e gjerë</string>
+    <string name="brush_quill">Pendë</string>
+    <string name="brush_dry_ink">Bojë e thatë</string>
+    <string name="brush_ink_drops">Pika boje</string>
+    <string name="brush_oil">Bojë vaji</string>
+    <string name="brush_acrylic">Akrilik</string>
+    <string name="brush_gouache">Guash</string>
+    <string name="brush_wash">Larje</string>
+    <string name="brush_dry_brush">Furçë e thatë</string>
+    <string name="brush_bristles">Qime</string>
+    <string name="brush_fan">Furçë freskore</string>
+    <string name="brush_sponge">Sfungjer</string>
+    <string name="brush_palette_knife">Thikë palete</string>
+    <string name="brush_roller">Rul</string>
+    <string name="brush_airbrush">Aerograf</string>
+    <string name="brush_soft_round">E rrumbullakët e butë</string>
+    <string name="brush_spray_paint">Sprej</string>
+    <string name="brush_splatter">Spërkatje</string>
+    <string name="brush_smoke">Tym</string>
+    <string name="brush_clouds">Re</string>
+    <string name="brush_mist">Mjegull</string>
+    <string name="brush_neon">Neon</string>
+    <string name="brush_glow">Shkëlqim</string>
+    <string name="brush_laser">Lazer</string>
+    <string name="brush_lightning">Vetëtimë</string>
+    <string name="brush_fire">Zjarr</string>
+    <string name="brush_sparkles">Xixa</string>
+    <string name="brush_stardust">Pluhur yjesh</string>
+    <string name="brush_rainbow">Ylber</string>
+    <string name="brush_galaxy">Galaktikë</string>
+    <string name="brush_grass">Bar</string>
+    <string name="brush_leaves">Gjethe</string>
+    <string name="brush_vine">Hardhi</string>
+    <string name="brush_flowers">Lule</string>
+    <string name="brush_petals">Petale</string>
+    <string name="brush_butterflies">Flutura</string>
+    <string name="brush_snow">Borë</string>
+    <string name="brush_rain">Shi</string>
+    <string name="brush_bubbles">Flluska</string>
+    <string name="brush_fur">Gëzof</string>
+    <string name="brush_dashes">Viza</string>
+    <string name="brush_dots">Pika</string>
+    <string name="brush_double_line">Vijë e dyfishtë</string>
+    <string name="brush_wave">Valë</string>
+    <string name="brush_zigzag">Zigzag</string>
+    <string name="brush_braid">Gërshet</string>
+    <string name="brush_spring">Sustë</string>
+    <string name="brush_chain">Zinxhir</string>
+    <string name="brush_stitches">Qepje</string>
+    <string name="brush_rails">Shina</string>
+    <string name="brush_arrows">Shigjeta</string>
+    <string name="brush_rings">Unaza</string>
+    <string name="brush_hearts">Zemra</string>
+    <string name="brush_stars">Yje</string>
+    <string name="brush_confetti">Konfeti</string>
+    <string name="brush_paws">Putra</string>
+    <string name="brush_notes">Nota</string>
+    <string name="brush_pixels">Pikselë</string>
+    <string name="brush_triangles">Trekëndësha</string>
+    <string name="button_vector">Vektor</string>
+    <string name="vector_select">Zgjidh format</string>
+    <string name="vector_nodes">Ndrysho pikat</string>
+    <string name="vector_pen">Penë: prek për të shtuar pika</string>
+    <string name="vector_pencil">Vizato lirshëm</string>
+    <string name="vector_line">Vijë</string>
+    <string name="vector_rectangle">Drejtkëndësh</string>
+    <string name="vector_ellipse">Elips</string>
+    <string name="vector_triangle">Trekëndësh</string>
+    <string name="vector_star">Yll</string>
+    <string name="vector_heart">Zemër</string>
+    <string name="vector_fill">Mbushje</string>
+    <string name="vector_stroke">Kontur</string>
+    <string name="vector_width">Gjerësia e konturit</string>
+    <string name="vector_finish">Përfundo shtegun</string>
+    <string name="vector_corner">Bëj kënd</string>
+    <string name="vector_smooth">Lëmo</string>
+    <string name="vector_close_path">Mbyll shtegun</string>
+    <string name="vector_open_path">Hap shtegun</string>
+    <string name="vector_front">Sill përpara</string>
+    <string name="vector_back">Dërgo prapa</string>
+    <string name="vector_group">Grupo</string>
+    <string name="vector_ungroup">Çgrupo</string>
+    <string name="vector_duplicate">Dyfisho</string>
+    <string name="vector_delete">Fshi</string>
+    <string name="svg_import">Importo SVG</string>
+    <string name="svg_export">Eksporto SVG</string>
+    <string name="svg_exported">Skedari SVG u ruajt</string>
+    <string name="svg_error">Ky skedar SVG nuk mund të hapej</string>
+    <string name="svg_export_error">Skedari SVG nuk mund të ruhej</string>
+    <string name="svg_incomplete">Disa pjesë të skedarit SVG, për shembull tekste ose efekte, u lanë jashtë</string>
+</resources>

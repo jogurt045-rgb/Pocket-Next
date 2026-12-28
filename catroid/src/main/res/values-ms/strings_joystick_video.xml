@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Menghala dengan kayu bedik</string>
+    <string name="brick_drive_with_joystick">Memandu dengan kayu bedik</string>
+    <string name="joystick_turn_speed">kelajuan pusingan</string>
+    <string name="brick_glide_with_joystick">Meluncur dengan kayu bedik</string>
+    <string name="joystick_acceleration">pecutan</string>
+    <string name="brick_move_along_axis_with_joystick">Bergerak satu arah sahaja dengan kayu bedik</string>
+    <string name="brick_move_steps_with_joystick">Bergerak sekali dengan kayu bedik</string>
+    <string name="joystick_steps">langkah</string>
+    <string name="brick_set_joystick_speed">Tetapkan kelajuan kayu bedik</string>
+    <string name="brick_change_joystick_speed">Ubah kelajuan kayu bedik</string>
+    <string name="brick_set_joystick_edge">Di tepi, pergerakan kayu bedik</string>
+    <string name="joystick_edge_stop">berhenti</string>
+    <string name="joystick_edge_wrap">kembali dari sebelah lain</string>
+    <string name="joystick_edge_leave">diteruskan</string>
+    <string name="brick_wait_until_joystick">Tunggu sehingga kayu bedik</string>
+    <string name="joystick_state_touched">disentuh</string>
+    <string name="joystick_state_moved">digerakkan</string>
+    <string name="joystick_state_released">dilepaskan</string>
+    <string name="brick_store_joystick_value">Simpan nilai kayu bedik</string>
+    <string name="joystick_value_x">kedudukan mendatar</string>
+    <string name="joystick_value_y">kedudukan menegak</string>
+    <string name="joystick_value_direction">arah</string>
+    <string name="joystick_value_strength">kekuatan</string>
+    <string name="joystick_in_variable">dalam pemboleh ubah</string>
+    <string name="brick_set_joystick_placement">Apabila disentuh, kayu bedik</string>
+    <string name="joystick_placement_floating">melompat ke jari</string>
+    <string name="joystick_placement_following">mengikuti jari</string>
+    <string name="joystick_placement_fixed">kekal di tempatnya</string>
+    <string name="brick_set_joystick_release">Apabila dilepaskan, tombol kayu bedik</string>
+    <string name="joystick_release_stay">kekal di tempatnya</string>
+    <string name="joystick_release_center">kembali ke tengah</string>
+    <string name="brick_set_joystick_directions">Benarkan untuk kayu bedik</string>
+    <string name="joystick_directions_all">semua arah</string>
+    <string name="joystick_directions_eight">8 arah</string>
+    <string name="joystick_directions_four">4 arah</string>
+    <string name="joystick_directions_horizontal">kiri dan kanan sahaja</string>
+    <string name="joystick_directions_vertical">atas dan bawah sahaja</string>
+    <string name="brick_set_joystick_dead_zone">Tetapkan zon mati kayu bedik</string>
+    <string name="brick_set_joystick_sensitivity">Tetapkan kepekaan kayu bedik</string>
+    <string name="brick_set_joystick_enabled">Kawalan dengan kayu bedik</string>
+    <string name="brick_set_joystick_vibration">Getaran kayu bedik</string>
+    <string name="brick_move_joystick_knob">Gerakkan tombol kayu bedik</string>
+    <string name="brick_set_joystick_size">Tetapkan saiz kayu bedik</string>
+    <string name="brick_set_joystick_transparency">Tetapkan ketelusan kayu bedik</string>
+    <string name="brick_set_joystick_color">Tetapkan warna kayu bedik</string>
+    <string name="brick_set_joystick_knob_color">Tetapkan warna tombol kayu bedik</string>
+    <string name="brick_set_joystick_style">Tetapkan rupa kayu bedik</string>
+    <string name="joystick_style_arrows">dengan anak panah</string>
+    <string name="joystick_style_plain">tanpa anak panah</string>
+    <string name="joystick_style_ring">gelang sahaja</string>
+    <string name="joystick_style_knob">tombol sahaja</string>
+    <string name="brick_reset_joystick">Tetapkan semula kayu bedik</string>
+    <string name="brick_hide_all_joysticks">Sembunyikan semua kayu bedik</string>
+    <string name="category_video">Video</string>
+    <string name="brick_play_video">Mainkan video</string>
+    <string name="brick_stop_video">Hentikan video</string>
+    <string name="brick_pause_video">Jeda video</string>
+    <string name="brick_resume_video">Teruskan video</string>
+    <string name="brick_stop_all_videos">Hentikan semua video</string>
+    <string name="brick_place_video">Letakkan video</string>
+    <string name="brick_set_video_layer">Tunjukkan video</string>
+    <string name="video_layer_front">di hadapan objek</string>
+    <string name="video_layer_back">di belakang objek</string>
+    <string name="brick_set_video_transparency">Tetapkan ketelusan video</string>
+    <string name="brick_set_video_volume">Tetapkan kelantangan video</string>
+    <string name="brick_set_video_speed">Tetapkan kelajuan video</string>
+    <string name="brick_set_video_repeat">Ulang video</string>
+    <string name="brick_jump_in_video">Lompat dalam video</string>
+    <string name="brick_store_video_value">Simpan nilai video</string>
+    <string name="video_value_position">kedudukan dalam saat</string>
+    <string name="video_value_length">tempoh dalam saat</string>
+    <string name="video_value_playing">sama ada sedang dimainkan</string>
+    <string name="video_missing">Tiada video dengan ID “%1$s”. Tambahkannya pada fail projek.</string>
+    <string name="video_unplayable">Video dengan ID “%1$s” tidak dapat dimainkan.</string>
+    <string name="project_files">Fail projek</string>
+    <string name="project_files_add">Tambah fail</string>
+    <string name="project_files_hint">Tambahkan video atau fail lain di sini dan berikan setiap fail satu ID. Blok mencari fail melalui IDnya.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Tukar ID</string>
+    <string name="project_files_copy_id">Salin ID</string>
+    <string name="project_files_replace">Gantikan fail</string>
+    <string name="project_files_delete">Padam fail dengan ID “%1$s”?</string>
+    <string name="project_files_delete_message">Blok dengan ID ini tidak akan menemui fail itu lagi.</string>
+    <string name="project_files_error">Fail tidak dapat disimpan.</string>
+</resources>

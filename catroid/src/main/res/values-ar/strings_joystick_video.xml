@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">توجّه بعصا التحكم</string>
+    <string name="brick_drive_with_joystick">قُد بعصا التحكم</string>
+    <string name="joystick_turn_speed">سرعة الدوران</string>
+    <string name="brick_glide_with_joystick">انزلق بعصا التحكم</string>
+    <string name="joystick_acceleration">التسارع</string>
+    <string name="brick_move_along_axis_with_joystick">تحرّك في اتجاه واحد فقط بعصا التحكم</string>
+    <string name="brick_move_steps_with_joystick">تحرّك مرة واحدة بعصا التحكم</string>
+    <string name="joystick_steps">خطوات</string>
+    <string name="brick_set_joystick_speed">اضبط سرعة عصا التحكم</string>
+    <string name="brick_change_joystick_speed">غيّر سرعة عصا التحكم</string>
+    <string name="brick_set_joystick_edge">عند الحافة، الحركة بعصا التحكم</string>
+    <string name="joystick_edge_stop">تتوقف</string>
+    <string name="joystick_edge_wrap">تعود من الجهة الأخرى</string>
+    <string name="joystick_edge_leave">تستمر</string>
+    <string name="brick_wait_until_joystick">انتظر حتى تكون عصا التحكم</string>
+    <string name="joystick_state_touched">ملموسة</string>
+    <string name="joystick_state_moved">متحركة</string>
+    <string name="joystick_state_released">متروكة</string>
+    <string name="brick_store_joystick_value">خزّن قيمة عصا التحكم</string>
+    <string name="joystick_value_x">الموضع الأفقي</string>
+    <string name="joystick_value_y">الموضع الرأسي</string>
+    <string name="joystick_value_direction">الاتجاه</string>
+    <string name="joystick_value_strength">القوة</string>
+    <string name="joystick_in_variable">في المتغير</string>
+    <string name="brick_set_joystick_placement">عند اللمس، عصا التحكم</string>
+    <string name="joystick_placement_floating">تقفز إلى الإصبع</string>
+    <string name="joystick_placement_following">تتبع الإصبع</string>
+    <string name="joystick_placement_fixed">تبقى في مكانها</string>
+    <string name="brick_set_joystick_release">عند الترك، مقبض عصا التحكم</string>
+    <string name="joystick_release_stay">يبقى حيث هو</string>
+    <string name="joystick_release_center">يعود إلى المركز</string>
+    <string name="brick_set_joystick_directions">اسمح لعصا التحكم</string>
+    <string name="joystick_directions_all">كل الاتجاهات</string>
+    <string name="joystick_directions_eight">8 اتجاهات</string>
+    <string name="joystick_directions_four">4 اتجاهات</string>
+    <string name="joystick_directions_horizontal">يسار ويمين فقط</string>
+    <string name="joystick_directions_vertical">أعلى وأسفل فقط</string>
+    <string name="brick_set_joystick_dead_zone">اضبط المنطقة الميتة لعصا التحكم</string>
+    <string name="brick_set_joystick_sensitivity">اضبط حساسية عصا التحكم</string>
+    <string name="brick_set_joystick_enabled">التحكم بالعصا</string>
+    <string name="brick_set_joystick_vibration">اهتزاز عصا التحكم</string>
+    <string name="brick_move_joystick_knob">حرّك مقبض عصا التحكم</string>
+    <string name="brick_set_joystick_size">اضبط حجم عصا التحكم</string>
+    <string name="brick_set_joystick_transparency">اضبط شفافية عصا التحكم</string>
+    <string name="brick_set_joystick_color">اضبط لون عصا التحكم</string>
+    <string name="brick_set_joystick_knob_color">اضبط لون مقبض عصا التحكم</string>
+    <string name="brick_set_joystick_style">اضبط مظهر عصا التحكم</string>
+    <string name="joystick_style_arrows">مع أسهم</string>
+    <string name="joystick_style_plain">بدون أسهم</string>
+    <string name="joystick_style_ring">الحلقة فقط</string>
+    <string name="joystick_style_knob">المقبض فقط</string>
+    <string name="brick_reset_joystick">أعد ضبط عصا التحكم</string>
+    <string name="brick_hide_all_joysticks">أخفِ كل عصي التحكم</string>
+    <string name="category_video">فيديو</string>
+    <string name="brick_play_video">شغّل الفيديو</string>
+    <string name="brick_stop_video">أوقف الفيديو</string>
+    <string name="brick_pause_video">أوقف الفيديو مؤقتًا</string>
+    <string name="brick_resume_video">تابع الفيديو</string>
+    <string name="brick_stop_all_videos">أوقف كل الفيديوهات</string>
+    <string name="brick_place_video">ضع الفيديو</string>
+    <string name="brick_set_video_layer">أظهر الفيديو</string>
+    <string name="video_layer_front">أمام الكائنات</string>
+    <string name="video_layer_back">خلف الكائنات</string>
+    <string name="brick_set_video_transparency">اضبط شفافية الفيديو</string>
+    <string name="brick_set_video_volume">اضبط صوت الفيديو</string>
+    <string name="brick_set_video_speed">اضبط سرعة الفيديو</string>
+    <string name="brick_set_video_repeat">كرّر الفيديو</string>
+    <string name="brick_jump_in_video">انتقل في الفيديو</string>
+    <string name="brick_store_video_value">خزّن قيمة الفيديو</string>
+    <string name="video_value_position">الموضع بالثواني</string>
+    <string name="video_value_length">الطول بالثواني</string>
+    <string name="video_value_playing">هل هو قيد التشغيل</string>
+    <string name="video_missing">لا يوجد فيديو بالمعرّف ”%1$s“. أضفه إلى ملفات المشروع.</string>
+    <string name="video_unplayable">لا يمكن تشغيل الفيديو بالمعرّف ”%1$s“.</string>
+    <string name="project_files">ملفات المشروع</string>
+    <string name="project_files_add">إضافة ملف</string>
+    <string name="project_files_hint">أضف هنا فيديوهات أو ملفات أخرى وأعطِ كل ملف معرّفًا. تجد اللبنات الملف بواسطة معرّفه.</string>
+    <string name="project_files_id">المعرّف</string>
+    <string name="project_files_change_id">تغيير المعرّف</string>
+    <string name="project_files_copy_id">نسخ المعرّف</string>
+    <string name="project_files_replace">استبدال الملف</string>
+    <string name="project_files_delete">هل تريد حذف الملف بالمعرّف ”%1$s“؟</string>
+    <string name="project_files_delete_message">لن تجد اللبنات بهذا المعرّف الملف بعد الآن.</string>
+    <string name="project_files_error">تعذّر حفظ الملف.</string>
+</resources>

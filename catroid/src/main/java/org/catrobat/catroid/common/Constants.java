@@ -71,6 +71,8 @@ public final class Constants {
 			Environment.getExternalStorageDirectory(), POCKET_CODE_EXTERNAL_EXPORT_STORAGE_DIRECTORY_NAME);
 	public static final File DOWNLOAD_DIRECTORY =
 			new File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS), "");
+	/** The project files that this app exports. It can also import {@link #CATROBAT_EXTENSION} files. */
+	public static final String NEXTTROBAT_EXTENSION = ".nexttrobat";
 	public static final String CATROBAT_EXTENSION = ".catrobat";
 	public static final String ZIP_EXTENSION = ".zip";
 	public static final String DEFAULT_IMAGE_EXTENSION = ".png";
@@ -292,8 +294,8 @@ public final class Constants {
 
 	public static final int Z_INDEX_BACKGROUND = 0;
 
-	// The plot, embroidery and pen actors that StageListener.initActors() puts above the background, in this order
-	public static final int Z_INDEX_NUMBER_VIRTUAL_LAYERS = 3;
+	// The video, plot, embroidery and pen actors that StageListener.initActors() puts above the background, in this order
+	public static final int Z_INDEX_NUMBER_VIRTUAL_LAYERS = 4;
 
 	public static final int Z_INDEX_FIRST_SPRITE = Z_INDEX_BACKGROUND + Z_INDEX_NUMBER_VIRTUAL_LAYERS + 1;
 

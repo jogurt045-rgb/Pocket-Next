@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">ජොයිස්ටික් මගින් දිශාව වෙනස් කරන්න</string>
+    <string name="brick_drive_with_joystick">ජොයිස්ටික් මගින් ධාවනය කරන්න</string>
+    <string name="joystick_turn_speed">හැරෙන වේගය</string>
+    <string name="brick_glide_with_joystick">ජොයිස්ටික් මගින් ලිස්සා යන්න</string>
+    <string name="joystick_acceleration">ත්වරණය</string>
+    <string name="brick_move_along_axis_with_joystick">ජොයිස්ටික් මගින් එක් දිශාවකට පමණක් චලනය වන්න</string>
+    <string name="brick_move_steps_with_joystick">ජොයිස්ටික් මගින් එක් වරක් චලනය වන්න</string>
+    <string name="joystick_steps">පියවර</string>
+    <string name="brick_set_joystick_speed">ජොයිස්ටික් වේගය සකසන්න</string>
+    <string name="brick_change_joystick_speed">ජොයිස්ටික් වේගය වෙනස් කරන්න</string>
+    <string name="brick_set_joystick_edge">කෙළවරේදී ජොයිස්ටික් චලනය</string>
+    <string name="joystick_edge_stop">නවතී</string>
+    <string name="joystick_edge_wrap">අනෙක් පැත්තෙන් ආපසු එයි</string>
+    <string name="joystick_edge_leave">දිගටම සිදු වේ</string>
+    <string name="brick_wait_until_joystick">රැඳී සිටින්න: ජොයිස්ටික්</string>
+    <string name="joystick_state_touched">ස්පර්ශ කරන තුරු</string>
+    <string name="joystick_state_moved">චලනය කරන තුරු</string>
+    <string name="joystick_state_released">මුදා හරින තුරු</string>
+    <string name="brick_store_joystick_value">ජොයිස්ටික් අගය සුරකින්න</string>
+    <string name="joystick_value_x">තිරස් පිහිටීම</string>
+    <string name="joystick_value_y">සිරස් පිහිටීම</string>
+    <string name="joystick_value_direction">දිශාව</string>
+    <string name="joystick_value_strength">ශක්තිය</string>
+    <string name="joystick_in_variable">විචල්‍යයේ</string>
+    <string name="brick_set_joystick_placement">ස්පර්ශ කළ විට ජොයිස්ටික්</string>
+    <string name="joystick_placement_floating">ඇඟිල්ලට පනියි</string>
+    <string name="joystick_placement_following">ඇඟිල්ල අනුගමනය කරයි</string>
+    <string name="joystick_placement_fixed">තම ස්ථානයේ සිටී</string>
+    <string name="brick_set_joystick_release">මුදා හළ විට ජොයිස්ටික් මිට</string>
+    <string name="joystick_release_stay">තිබෙන තැනම සිටී</string>
+    <string name="joystick_release_center">මැදට ආපසු යයි</string>
+    <string name="brick_set_joystick_directions">ජොයිස්ටික් සඳහා ඉඩ දෙන්න</string>
+    <string name="joystick_directions_all">සියලු දිශා</string>
+    <string name="joystick_directions_eight">දිශා 8</string>
+    <string name="joystick_directions_four">දිශා 4</string>
+    <string name="joystick_directions_horizontal">වමට සහ දකුණට පමණි</string>
+    <string name="joystick_directions_vertical">ඉහළට සහ පහළට පමණි</string>
+    <string name="brick_set_joystick_dead_zone">ජොයිස්ටික් අක්‍රිය කලාපය සකසන්න</string>
+    <string name="brick_set_joystick_sensitivity">ජොයිස්ටික් සංවේදීතාව සකසන්න</string>
+    <string name="brick_set_joystick_enabled">ජොයිස්ටික් මගින් පාලනය</string>
+    <string name="brick_set_joystick_vibration">ජොයිස්ටික් කම්පනය</string>
+    <string name="brick_move_joystick_knob">ජොයිස්ටික් මිට චලනය කරන්න</string>
+    <string name="brick_set_joystick_size">ජොයිස්ටික් ප්‍රමාණය සකසන්න</string>
+    <string name="brick_set_joystick_transparency">ජොයිස්ටික් විනිවිදභාවය සකසන්න</string>
+    <string name="brick_set_joystick_color">ජොයිස්ටික් වර්ණය සකසන්න</string>
+    <string name="brick_set_joystick_knob_color">ජොයිස්ටික් මිටේ වර්ණය සකසන්න</string>
+    <string name="brick_set_joystick_style">ජොයිස්ටික් පෙනුම සකසන්න</string>
+    <string name="joystick_style_arrows">ඊතල සහිතව</string>
+    <string name="joystick_style_plain">ඊතල රහිතව</string>
+    <string name="joystick_style_ring">මුදුව පමණි</string>
+    <string name="joystick_style_knob">මිට පමණි</string>
+    <string name="brick_reset_joystick">ජොයිස්ටික් යළි සකසන්න</string>
+    <string name="brick_hide_all_joysticks">සියලු ජොයිස්ටික් සඟවන්න</string>
+    <string name="category_video">වීඩියෝ</string>
+    <string name="brick_play_video">වීඩියෝව වාදනය කරන්න</string>
+    <string name="brick_stop_video">වීඩියෝව නවත්වන්න</string>
+    <string name="brick_pause_video">වීඩියෝව විරාම කරන්න</string>
+    <string name="brick_resume_video">වීඩියෝව දිගටම කරන්න</string>
+    <string name="brick_stop_all_videos">සියලු වීඩියෝ නවත්වන්න</string>
+    <string name="brick_place_video">වීඩියෝව තබන්න</string>
+    <string name="brick_set_video_layer">වීඩියෝව පෙන්වන්න</string>
+    <string name="video_layer_front">වස්තූන් ඉදිරියෙන්</string>
+    <string name="video_layer_back">වස්තූන් පිටුපසින්</string>
+    <string name="brick_set_video_transparency">වීඩියෝ විනිවිදභාවය සකසන්න</string>
+    <string name="brick_set_video_volume">වීඩියෝ හඬ සකසන්න</string>
+    <string name="brick_set_video_speed">වීඩියෝ වේගය සකසන්න</string>
+    <string name="brick_set_video_repeat">වීඩියෝව යළි වාදනය</string>
+    <string name="brick_jump_in_video">වීඩියෝවේ පනින්න</string>
+    <string name="brick_store_video_value">වීඩියෝ අගය සුරකින්න</string>
+    <string name="video_value_position">තත්පරවලින් පිහිටීම</string>
+    <string name="video_value_length">තත්පරවලින් දිග</string>
+    <string name="video_value_playing">එය වාදනය වේද</string>
+    <string name="video_missing">“%1$s” ID සහිත වීඩියෝවක් නැත. එය ව්‍යාපෘති ගොනුවලට එක් කරන්න.</string>
+    <string name="video_unplayable">“%1$s” ID සහිත වීඩියෝව වාදනය කළ නොහැක.</string>
+    <string name="project_files">ව්‍යාපෘති ගොනු</string>
+    <string name="project_files_add">ගොනුවක් එක් කරන්න</string>
+    <string name="project_files_hint">මෙහි වීඩියෝ හෝ වෙනත් ගොනු එක් කර සෑම ගොනුවකටම ID එකක් දෙන්න. බ්ලොක් ගොනුව එහි ID මගින් සොයා ගනී.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">ID වෙනස් කරන්න</string>
+    <string name="project_files_copy_id">ID පිටපත් කරන්න</string>
+    <string name="project_files_replace">ගොනුව ප්‍රතිස්ථාපනය කරන්න</string>
+    <string name="project_files_delete">“%1$s” ID සහිත ගොනුව මකන්නද?</string>
+    <string name="project_files_delete_message">මෙම ID සහිත බ්ලොක්වලට තවදුරටත් ගොනුව සොයාගත නොහැක.</string>
+    <string name="project_files_error">ගොනුව සුරැකිය නොහැකි විය.</string>
+</resources>

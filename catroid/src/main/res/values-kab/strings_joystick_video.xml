@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Welleh s ujeǧǧiḍ</string>
+    <string name="brick_drive_with_joystick">Nhel s ujeǧǧiḍ</string>
+    <string name="joystick_turn_speed">arured n tuzzya</string>
+    <string name="brick_glide_with_joystick">Cceḍ s ujeǧǧiḍ</string>
+    <string name="joystick_acceleration">asɣiwel</string>
+    <string name="brick_move_along_axis_with_joystick">Mbiwel ɣer yiwet n tnila kan s ujeǧǧiḍ</string>
+    <string name="brick_move_steps_with_joystick">Mbiwel yiwet n tikkelt s ujeǧǧiḍ</string>
+    <string name="joystick_steps">isurifen</string>
+    <string name="brick_set_joystick_speed">Sbadu arured n ujeǧǧiḍ</string>
+    <string name="brick_change_joystick_speed">Beddel arured n ujeǧǧiḍ</string>
+    <string name="brick_set_joystick_edge">Deg yiri, ambiwel s ujeǧǧiḍ</string>
+    <string name="joystick_edge_stop">ad yeḥbes</string>
+    <string name="joystick_edge_wrap">ad d-yuɣal seg tama nniḍen</string>
+    <string name="joystick_edge_leave">ad ikemmel</string>
+    <string name="brick_wait_until_joystick">Rǧu alamma ajeǧǧiḍ</string>
+    <string name="joystick_state_touched">yettwannal</string>
+    <string name="joystick_state_moved">yettwasmutti</string>
+    <string name="joystick_state_released">yettwaserreḥ</string>
+    <string name="brick_store_joystick_value">Sekles azal n ujeǧǧiḍ</string>
+    <string name="joystick_value_x">ideg aglawan</string>
+    <string name="joystick_value_y">ideg ubdid</string>
+    <string name="joystick_value_direction">tanila</string>
+    <string name="joystick_value_strength">tazmert</string>
+    <string name="joystick_in_variable">deg umutti</string>
+    <string name="brick_set_joystick_placement">Mi ara yettwannal, ajeǧǧiḍ</string>
+    <string name="joystick_placement_floating">ad yenneggez ɣer uḍad</string>
+    <string name="joystick_placement_following">ad yeḍfer aḍad</string>
+    <string name="joystick_placement_fixed">ad yeqqim deg umkan-is</string>
+    <string name="brick_set_joystick_release">Mi ara yettwaserreḥ, afus n ujeǧǧiḍ</string>
+    <string name="joystick_release_stay">ad yeqqim anda yella</string>
+    <string name="joystick_release_center">ad yuɣal ɣer tlemmast</string>
+    <string name="brick_set_joystick_directions">Sireg i ujeǧǧiḍ</string>
+    <string name="joystick_directions_all">akk tinila</string>
+    <string name="joystick_directions_eight">8 n tnila</string>
+    <string name="joystick_directions_four">4 n tnila</string>
+    <string name="joystick_directions_horizontal">zelmeḍ d yeffus kan</string>
+    <string name="joystick_directions_vertical">asawen d ukessar kan</string>
+    <string name="brick_set_joystick_dead_zone">Sbadu tamnaḍt yemmuten n ujeǧǧiḍ</string>
+    <string name="brick_set_joystick_sensitivity">Sbadu taḥulfit n ujeǧǧiḍ</string>
+    <string name="brick_set_joystick_enabled">Asenqed s ujeǧǧiḍ</string>
+    <string name="brick_set_joystick_vibration">Tergagayt n ujeǧǧiḍ</string>
+    <string name="brick_move_joystick_knob">Smutti afus n ujeǧǧiḍ</string>
+    <string name="brick_set_joystick_size">Sbadu tiddi n ujeǧǧiḍ</string>
+    <string name="brick_set_joystick_transparency">Sbadu tafrawant n ujeǧǧiḍ</string>
+    <string name="brick_set_joystick_color">Sbadu ini n ujeǧǧiḍ</string>
+    <string name="brick_set_joystick_knob_color">Sbadu ini n ufus n ujeǧǧiḍ</string>
+    <string name="brick_set_joystick_style">Sbadu udem n ujeǧǧiḍ</string>
+    <string name="joystick_style_arrows">s tneccabin</string>
+    <string name="joystick_style_plain">war tineccabin</string>
+    <string name="joystick_style_ring">taxatemt kan</string>
+    <string name="joystick_style_knob">afus kan</string>
+    <string name="brick_reset_joystick">Wennez ajeǧǧiḍ</string>
+    <string name="brick_hide_all_joysticks">Ffer akk ijeǧǧiḍen</string>
+    <string name="category_video">Tavidyut</string>
+    <string name="brick_play_video">Urar tavidyut</string>
+    <string name="brick_stop_video">Seḥbes tavidyut</string>
+    <string name="brick_pause_video">Serǧu tavidyut</string>
+    <string name="brick_resume_video">Kemmel tavidyut</string>
+    <string name="brick_stop_all_videos">Seḥbes akk tividyutin</string>
+    <string name="brick_place_video">Sers tavidyut</string>
+    <string name="brick_set_video_layer">Sken tavidyut</string>
+    <string name="video_layer_front">zdat tɣawsiwin</string>
+    <string name="video_layer_back">deffir tɣawsiwin</string>
+    <string name="brick_set_video_transparency">Sbadu tafrawant n tvidyut</string>
+    <string name="brick_set_video_volume">Sbadu ableɣ n tvidyut</string>
+    <string name="brick_set_video_speed">Sbadu arured n tvidyut</string>
+    <string name="brick_set_video_repeat">Ales tavidyut</string>
+    <string name="brick_jump_in_video">Neggez deg tvidyut</string>
+    <string name="brick_store_video_value">Sekles azal n tvidyut</string>
+    <string name="video_value_position">ideg s tsinin</string>
+    <string name="video_value_length">tiɣzi s tsinin</string>
+    <string name="video_value_playing">ma tettwurar</string>
+    <string name="video_missing">Ulac tavidyut s usulay “%1$s”. Rnu-tt ɣer yifuyla n usenfar.</string>
+    <string name="video_unplayable">Tavidyut s usulay “%1$s” ur tezmir ara ad tettwurar.</string>
+    <string name="project_files">Ifuyla n usenfar</string>
+    <string name="project_files_add">Rnu afaylu</string>
+    <string name="project_files_hint">Rnu dagi tividyutin neɣ ifuyla nniḍen, tefkeḍ i yal afaylu asulay. Iḥedran ttafen afaylu s usulay-is.</string>
+    <string name="project_files_id">Asulay</string>
+    <string name="project_files_change_id">Beddel asulay</string>
+    <string name="project_files_copy_id">Nɣel asulay</string>
+    <string name="project_files_replace">Semselsi afaylu</string>
+    <string name="project_files_delete">Kkes afaylu s usulay “%1$s”?</string>
+    <string name="project_files_delete_message">Iḥedran s usulay-a ur ttafen ara afaylu.</string>
+    <string name="project_files_error">Afaylu ur yezmir ara ad yettwasekles.</string>
+</resources>

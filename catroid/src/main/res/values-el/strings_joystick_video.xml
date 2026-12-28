@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Στρίψε με το χειριστήριο</string>
+    <string name="brick_drive_with_joystick">Οδήγησε με το χειριστήριο</string>
+    <string name="joystick_turn_speed">στροφή</string>
+    <string name="brick_glide_with_joystick">Γλίστρα με το χειριστήριο</string>
+    <string name="joystick_acceleration">επιτάχ.</string>
+    <string name="brick_move_along_axis_with_joystick">Κινήσου σε έναν μόνο άξονα με το χειριστήριο</string>
+    <string name="brick_move_steps_with_joystick">Κινήσου μία φορά με το χειριστήριο</string>
+    <string name="joystick_steps">βήματα</string>
+    <string name="brick_set_joystick_speed">Όρισε ταχύτητα χειριστηρίου</string>
+    <string name="brick_change_joystick_speed">Άλλαξε ταχύτητα χειριστηρίου</string>
+    <string name="brick_set_joystick_edge">Στην άκρη, η κίνηση με χειριστήριο</string>
+    <string name="joystick_edge_stop">σταματά</string>
+    <string name="joystick_edge_wrap">επιστρέφει από την άλλη πλευρά</string>
+    <string name="joystick_edge_leave">συνεχίζεται</string>
+    <string name="brick_wait_until_joystick">Περίμενε μέχρι το χειριστήριο</string>
+    <string name="joystick_state_touched">να αγγιχτεί</string>
+    <string name="joystick_state_moved">να κινηθεί</string>
+    <string name="joystick_state_released">να αφεθεί</string>
+    <string name="brick_store_joystick_value">Αποθήκευσε τιμή χειριστηρίου</string>
+    <string name="joystick_value_x">οριζόντια θέση</string>
+    <string name="joystick_value_y">κατακόρυφη θέση</string>
+    <string name="joystick_value_direction">κατεύθυνση</string>
+    <string name="joystick_value_strength">δύναμη</string>
+    <string name="joystick_in_variable">στη μεταβλητή</string>
+    <string name="brick_set_joystick_placement">Στο άγγιγμα, το χειριστήριο</string>
+    <string name="joystick_placement_floating">πηδά στο δάχτυλο</string>
+    <string name="joystick_placement_following">ακολουθεί το δάχτυλο</string>
+    <string name="joystick_placement_fixed">μένει στη θέση του</string>
+    <string name="brick_set_joystick_release">Όταν αφεθεί, ο μοχλός του χειριστηρίου</string>
+    <string name="joystick_release_stay">μένει εκεί που είναι</string>
+    <string name="joystick_release_center">επιστρέφει στο κέντρο</string>
+    <string name="brick_set_joystick_directions">Επίτρεψε για το χειριστήριο</string>
+    <string name="joystick_directions_all">όλες οι κατευθύνσεις</string>
+    <string name="joystick_directions_eight">8 κατευθύνσεις</string>
+    <string name="joystick_directions_four">4 κατευθύνσεις</string>
+    <string name="joystick_directions_horizontal">μόνο αριστερά και δεξιά</string>
+    <string name="joystick_directions_vertical">μόνο πάνω και κάτω</string>
+    <string name="brick_set_joystick_dead_zone">Όρισε νεκρή ζώνη χειριστηρίου</string>
+    <string name="brick_set_joystick_sensitivity">Όρισε ευαισθησία χειριστηρίου</string>
+    <string name="brick_set_joystick_enabled">Έλεγχος με χειριστήριο</string>
+    <string name="brick_set_joystick_vibration">Δόνηση χειριστηρίου</string>
+    <string name="brick_move_joystick_knob">Κίνησε τον μοχλό του χειριστηρίου</string>
+    <string name="brick_set_joystick_size">Όρισε μέγεθος χειριστηρίου</string>
+    <string name="brick_set_joystick_transparency">Όρισε διαφάνεια χειριστηρίου</string>
+    <string name="brick_set_joystick_color">Όρισε χρώμα χειριστηρίου</string>
+    <string name="brick_set_joystick_knob_color">Όρισε χρώμα μοχλού χειριστηρίου</string>
+    <string name="brick_set_joystick_style">Όρισε εμφάνιση χειριστηρίου</string>
+    <string name="joystick_style_arrows">με βέλη</string>
+    <string name="joystick_style_plain">χωρίς βέλη</string>
+    <string name="joystick_style_ring">μόνο δακτύλιος</string>
+    <string name="joystick_style_knob">μόνο μοχλός</string>
+    <string name="brick_reset_joystick">Επανάφερε το χειριστήριο</string>
+    <string name="brick_hide_all_joysticks">Κρύψε όλα τα χειριστήρια</string>
+    <string name="category_video">Βίντεο</string>
+    <string name="brick_play_video">Παίξε βίντεο</string>
+    <string name="brick_stop_video">Σταμάτησε βίντεο</string>
+    <string name="brick_pause_video">Κάνε παύση στο βίντεο</string>
+    <string name="brick_resume_video">Συνέχισε βίντεο</string>
+    <string name="brick_stop_all_videos">Σταμάτησε όλα τα βίντεο</string>
+    <string name="brick_place_video">Τοποθέτησε βίντεο</string>
+    <string name="brick_set_video_layer">Εμφάνισε βίντεο</string>
+    <string name="video_layer_front">μπροστά από τα αντικείμενα</string>
+    <string name="video_layer_back">πίσω από τα αντικείμενα</string>
+    <string name="brick_set_video_transparency">Όρισε διαφάνεια βίντεο</string>
+    <string name="brick_set_video_volume">Όρισε ένταση βίντεο</string>
+    <string name="brick_set_video_speed">Όρισε ταχύτητα βίντεο</string>
+    <string name="brick_set_video_repeat">Επανάλαβε βίντεο</string>
+    <string name="brick_jump_in_video">Πήγαινε μέσα στο βίντεο</string>
+    <string name="brick_store_video_value">Αποθήκευσε τιμή βίντεο</string>
+    <string name="video_value_position">θέση σε δευτερόλεπτα</string>
+    <string name="video_value_length">διάρκεια σε δευτερόλεπτα</string>
+    <string name="video_value_playing">αν παίζει</string>
+    <string name="video_missing">Δεν υπάρχει βίντεο με ID «%1$s». Προσθέστε το στα αρχεία του έργου.</string>
+    <string name="video_unplayable">Το βίντεο με ID «%1$s» δεν μπορεί να αναπαραχθεί.</string>
+    <string name="project_files">Αρχεία έργου</string>
+    <string name="project_files_add">Προσθήκη αρχείου</string>
+    <string name="project_files_hint">Προσθέστε εδώ βίντεο ή άλλα αρχεία και δώστε σε κάθε αρχείο ένα ID. Τα πλακίδια βρίσκουν το αρχείο με το ID του.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Αλλαγή ID</string>
+    <string name="project_files_copy_id">Αντιγραφή ID</string>
+    <string name="project_files_replace">Αντικατάσταση αρχείου</string>
+    <string name="project_files_delete">Διαγραφή του αρχείου με ID «%1$s»;</string>
+    <string name="project_files_delete_message">Τα πλακίδια με αυτό το ID δεν θα βρίσκουν πια το αρχείο.</string>
+    <string name="project_files_error">Δεν ήταν δυνατή η αποθήκευση του αρχείου.</string>
+</resources>

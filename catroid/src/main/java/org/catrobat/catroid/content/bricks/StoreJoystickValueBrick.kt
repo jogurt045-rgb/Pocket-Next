@@ -1,0 +1,70 @@
+/*
+ * Catroid: An on-device visual programming system for Android devices
+ * Copyright (C) 2010-2026 The Catrobat Team
+ * (<http://developer.catrobat.org/credits>)
+ *
+ * This program is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU Affero General Public License as
+ * published by the Free Software Foundation, either version 3 of the
+ * License, or (at your option) any later version.
+ *
+ * An additional term exception under section 7 of the GNU Affero
+ * General Public License, version 3, is available at
+ * http://developer.catrobat.org/license_additional_term
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ * GNU Affero General Public License for more details.
+ *
+ * You should have received a copy of the GNU Affero General Public License
+ * along with this program.  If not, see <http://www.gnu.org/licenses/>.
+ */
+
+package org.catrobat.catroid.content.bricks
+
+import android.content.Context
+import android.view.View
+import org.catrobat.catroid.R
+import org.catrobat.catroid.content.Sprite
+import org.catrobat.catroid.content.actions.ScriptSequenceAction
+import org.catrobat.catroid.content.bricks.brickspinner.joystickOptions
+import org.catrobat.catroid.content.bricks.brickspinner.setUpIdSpinner
+import org.catrobat.catroid.gamepad.GamepadStick
+import org.catrobat.catroid.stage.joystick.JoystickValue
+import org.catrobat.catroid.stage.joystick.optionOf
+
+/** Stores the position of a joystick in a variable. */
+class StoreJoystickValueBrick @JvmOverloads constructor(
+    var stick: String = GamepadStick.LEFT.name,
+    var value: String = JoystickValue.X.name
+) : UserVariableBrick() {
+
+    override fun getViewResource(): Int = R.layout.brick_store_joystick_value
+
+    override fun getSpinnerId(): Int = R.id.brick_store_joystick_value_spinner_variable
+
+    override fun getView(context: Context): View {
+        super.getView(context)
+        setUpIdSpinner(R.id.brick_store_joystick_value_spinner, view, joystickOptions(context), stick) { stick = it }
+        val valueOptions = linkedMapOf(
+            JoystickValue.X.name to context.getString(R.string.joystick_value_x),
+            JoystickValue.Y.name to context.getString(R.string.joystick_value_y),
+            JoystickValue.DIRECTION.name to context.getString(R.string.joystick_value_direction),
+            JoystickValue.STRENGTH.name to context.getString(R.string.joystick_value_strength)
+        )
+        setUpIdSpinner(R.id.brick_store_joystick_value_spinner_value, view, valueOptions, value) { value = it }
+        return view
+    }
+
+    override fun addActionToSequence(sprite: Sprite, sequence: ScriptSequenceAction) {
+        val variable = userVariable ?: return
+        sequence.addAction(sprite.actionFactory.createJoystickCommandAction(sprite, sequence, stick) {
+            variable.value = controller.valueOf(stick, optionOf(value))
+        })
+    }
+
+    companion object {
+        private const val serialVersionUID = 1L
+    }
+}

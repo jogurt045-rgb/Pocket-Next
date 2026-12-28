@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Joystick ile yönel</string>
+    <string name="brick_drive_with_joystick">Joystick ile sür</string>
+    <string name="joystick_turn_speed">dönüş hızı</string>
+    <string name="brick_glide_with_joystick">Joystick ile kay</string>
+    <string name="joystick_acceleration">ivme</string>
+    <string name="brick_move_along_axis_with_joystick">Joystick ile tek eksende hareket et</string>
+    <string name="brick_move_steps_with_joystick">Joystick ile bir kez hareket et</string>
+    <string name="joystick_steps">adım</string>
+    <string name="brick_set_joystick_speed">Joystick hızını ayarla</string>
+    <string name="brick_change_joystick_speed">Joystick hızını değiştir</string>
+    <string name="brick_set_joystick_edge">Kenarda joystick hareketi</string>
+    <string name="joystick_edge_stop">durur</string>
+    <string name="joystick_edge_wrap">diğer taraftan geri gelir</string>
+    <string name="joystick_edge_leave">devam eder</string>
+    <string name="brick_wait_until_joystick">Bekle: joystick</string>
+    <string name="joystick_state_touched">dokunulana kadar</string>
+    <string name="joystick_state_moved">hareket edene kadar</string>
+    <string name="joystick_state_released">bırakılana kadar</string>
+    <string name="brick_store_joystick_value">Joystick değerini sakla</string>
+    <string name="joystick_value_x">yatay konum</string>
+    <string name="joystick_value_y">dikey konum</string>
+    <string name="joystick_value_direction">yön</string>
+    <string name="joystick_value_strength">güç</string>
+    <string name="joystick_in_variable">değişkende</string>
+    <string name="brick_set_joystick_placement">Dokununca joystick</string>
+    <string name="joystick_placement_floating">parmağa atlar</string>
+    <string name="joystick_placement_following">parmağı izler</string>
+    <string name="joystick_placement_fixed">yerinde kalır</string>
+    <string name="brick_set_joystick_release">Bırakınca joystick topuzu</string>
+    <string name="joystick_release_stay">olduğu yerde kalır</string>
+    <string name="joystick_release_center">merkeze döner</string>
+    <string name="brick_set_joystick_directions">Joystick için izin ver</string>
+    <string name="joystick_directions_all">tüm yönler</string>
+    <string name="joystick_directions_eight">8 yön</string>
+    <string name="joystick_directions_four">4 yön</string>
+    <string name="joystick_directions_horizontal">yalnızca sol ve sağ</string>
+    <string name="joystick_directions_vertical">yalnızca yukarı ve aşağı</string>
+    <string name="brick_set_joystick_dead_zone">Joystick ölü bölgesini ayarla</string>
+    <string name="brick_set_joystick_sensitivity">Joystick hassasiyetini ayarla</string>
+    <string name="brick_set_joystick_enabled">Joystick ile kontrol</string>
+    <string name="brick_set_joystick_vibration">Joystick titreşimi</string>
+    <string name="brick_move_joystick_knob">Joystick topuzunu hareket ettir</string>
+    <string name="brick_set_joystick_size">Joystick boyutunu ayarla</string>
+    <string name="brick_set_joystick_transparency">Joystick saydamlığını ayarla</string>
+    <string name="brick_set_joystick_color">Joystick rengini ayarla</string>
+    <string name="brick_set_joystick_knob_color">Joystick topuz rengini ayarla</string>
+    <string name="brick_set_joystick_style">Joystick görünümünü ayarla</string>
+    <string name="joystick_style_arrows">oklu</string>
+    <string name="joystick_style_plain">oksuz</string>
+    <string name="joystick_style_ring">yalnızca halka</string>
+    <string name="joystick_style_knob">yalnızca topuz</string>
+    <string name="brick_reset_joystick">Joystick\'i sıfırla</string>
+    <string name="brick_hide_all_joysticks">Tüm joystickleri gizle</string>
+    <string name="category_video">Video</string>
+    <string name="brick_play_video">Videoyu oynat</string>
+    <string name="brick_stop_video">Videoyu durdur</string>
+    <string name="brick_pause_video">Videoyu duraklat</string>
+    <string name="brick_resume_video">Videoya devam et</string>
+    <string name="brick_stop_all_videos">Tüm videoları durdur</string>
+    <string name="brick_place_video">Videoyu yerleştir</string>
+    <string name="brick_set_video_layer">Videoyu göster</string>
+    <string name="video_layer_front">nesnelerin önünde</string>
+    <string name="video_layer_back">nesnelerin arkasında</string>
+    <string name="brick_set_video_transparency">Video saydamlığını ayarla</string>
+    <string name="brick_set_video_volume">Video ses düzeyini ayarla</string>
+    <string name="brick_set_video_speed">Video hızını ayarla</string>
+    <string name="brick_set_video_repeat">Videoyu tekrarla</string>
+    <string name="brick_jump_in_video">Videoda atla</string>
+    <string name="brick_store_video_value">Video değerini sakla</string>
+    <string name="video_value_position">saniye olarak konum</string>
+    <string name="video_value_length">saniye olarak uzunluk</string>
+    <string name="video_value_playing">oynatılıp oynatılmadığı</string>
+    <string name="video_missing">“%1$s” ID’li bir video yok. Onu proje dosyalarına ekleyin.</string>
+    <string name="video_unplayable">“%1$s” ID’li video oynatılamıyor.</string>
+    <string name="project_files">Proje dosyaları</string>
+    <string name="project_files_add">Dosya ekle</string>
+    <string name="project_files_hint">Buraya video veya başka dosyalar ekleyin ve her dosyaya bir ID verin. Bloklar dosyayı ID’sinden bulur.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">ID’yi değiştir</string>
+    <string name="project_files_copy_id">ID’yi kopyala</string>
+    <string name="project_files_replace">Dosyayı değiştir</string>
+    <string name="project_files_delete">“%1$s” ID’li dosya silinsin mi?</string>
+    <string name="project_files_delete_message">Bu ID’ye sahip bloklar dosyayı artık bulamaz.</string>
+    <string name="project_files_error">Dosya kaydedilemedi.</string>
+</resources>

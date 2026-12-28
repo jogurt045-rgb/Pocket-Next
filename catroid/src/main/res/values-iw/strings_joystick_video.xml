@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">פנה עם הג\'ויסטיק</string>
+    <string name="brick_drive_with_joystick">נהג עם הג\'ויסטיק</string>
+    <string name="joystick_turn_speed">מהירות פנייה</string>
+    <string name="brick_glide_with_joystick">החלק עם הג\'ויסטיק</string>
+    <string name="joystick_acceleration">תאוצה</string>
+    <string name="brick_move_along_axis_with_joystick">זוז רק בכיוון אחד עם הג\'ויסטיק</string>
+    <string name="brick_move_steps_with_joystick">זוז פעם אחת עם הג\'ויסטיק</string>
+    <string name="joystick_steps">צעדים</string>
+    <string name="brick_set_joystick_speed">קבע מהירות ג\'ויסטיק</string>
+    <string name="brick_change_joystick_speed">שנה מהירות ג\'ויסטיק</string>
+    <string name="brick_set_joystick_edge">בקצה, תנועת הג\'ויסטיק</string>
+    <string name="joystick_edge_stop">נעצרת</string>
+    <string name="joystick_edge_wrap">חוזרת מהצד השני</string>
+    <string name="joystick_edge_leave">ממשיכה</string>
+    <string name="brick_wait_until_joystick">חכה עד שהג\'ויסטיק</string>
+    <string name="joystick_state_touched">ייגע</string>
+    <string name="joystick_state_moved">יוזז</string>
+    <string name="joystick_state_released">ישוחרר</string>
+    <string name="brick_store_joystick_value">שמור ערך של ג\'ויסטיק</string>
+    <string name="joystick_value_x">מיקום אופקי</string>
+    <string name="joystick_value_y">מיקום אנכי</string>
+    <string name="joystick_value_direction">כיוון</string>
+    <string name="joystick_value_strength">עוצמה</string>
+    <string name="joystick_in_variable">במשתנה</string>
+    <string name="brick_set_joystick_placement">בנגיעה, הג\'ויסטיק</string>
+    <string name="joystick_placement_floating">קופץ אל האצבע</string>
+    <string name="joystick_placement_following">עוקב אחר האצבע</string>
+    <string name="joystick_placement_fixed">נשאר במקומו</string>
+    <string name="brick_set_joystick_release">בשחרור, ידית הג\'ויסטיק</string>
+    <string name="joystick_release_stay">נשארת במקומה</string>
+    <string name="joystick_release_center">חוזרת למרכז</string>
+    <string name="brick_set_joystick_directions">אפשר לג\'ויסטיק</string>
+    <string name="joystick_directions_all">כל הכיוונים</string>
+    <string name="joystick_directions_eight">8 כיוונים</string>
+    <string name="joystick_directions_four">4 כיוונים</string>
+    <string name="joystick_directions_horizontal">רק שמאלה וימינה</string>
+    <string name="joystick_directions_vertical">רק למעלה ולמטה</string>
+    <string name="brick_set_joystick_dead_zone">קבע אזור מת של ג\'ויסטיק</string>
+    <string name="brick_set_joystick_sensitivity">קבע רגישות של ג\'ויסטיק</string>
+    <string name="brick_set_joystick_enabled">שליטה עם ג\'ויסטיק</string>
+    <string name="brick_set_joystick_vibration">רטט של ג\'ויסטיק</string>
+    <string name="brick_move_joystick_knob">הזז את ידית הג\'ויסטיק</string>
+    <string name="brick_set_joystick_size">קבע גודל של ג\'ויסטיק</string>
+    <string name="brick_set_joystick_transparency">קבע שקיפות של ג\'ויסטיק</string>
+    <string name="brick_set_joystick_color">קבע צבע של ג\'ויסטיק</string>
+    <string name="brick_set_joystick_knob_color">קבע צבע ידית של ג\'ויסטיק</string>
+    <string name="brick_set_joystick_style">קבע מראה של ג\'ויסטיק</string>
+    <string name="joystick_style_arrows">עם חצים</string>
+    <string name="joystick_style_plain">בלי חצים</string>
+    <string name="joystick_style_ring">רק טבעת</string>
+    <string name="joystick_style_knob">רק ידית</string>
+    <string name="brick_reset_joystick">אפס ג\'ויסטיק</string>
+    <string name="brick_hide_all_joysticks">הסתר את כל הג\'ויסטיקים</string>
+    <string name="category_video">וידאו</string>
+    <string name="brick_play_video">נגן סרטון</string>
+    <string name="brick_stop_video">עצור סרטון</string>
+    <string name="brick_pause_video">השהה סרטון</string>
+    <string name="brick_resume_video">המשך סרטון</string>
+    <string name="brick_stop_all_videos">עצור את כל הסרטונים</string>
+    <string name="brick_place_video">מקם סרטון</string>
+    <string name="brick_set_video_layer">הצג סרטון</string>
+    <string name="video_layer_front">לפני העצמים</string>
+    <string name="video_layer_back">מאחורי העצמים</string>
+    <string name="brick_set_video_transparency">קבע שקיפות סרטון</string>
+    <string name="brick_set_video_volume">קבע עוצמת קול של סרטון</string>
+    <string name="brick_set_video_speed">קבע מהירות סרטון</string>
+    <string name="brick_set_video_repeat">חזור על סרטון</string>
+    <string name="brick_jump_in_video">קפוץ בסרטון</string>
+    <string name="brick_store_video_value">שמור ערך של סרטון</string>
+    <string name="video_value_position">מיקום בשניות</string>
+    <string name="video_value_length">אורך בשניות</string>
+    <string name="video_value_playing">האם הוא מתנגן</string>
+    <string name="video_missing">אין סרטון עם המזהה „%1$s”. הוסף אותו לקובצי הפרויקט.</string>
+    <string name="video_unplayable">לא ניתן לנגן את הסרטון עם המזהה „%1$s”.</string>
+    <string name="project_files">קובצי הפרויקט</string>
+    <string name="project_files_add">הוסף קובץ</string>
+    <string name="project_files_hint">הוסף כאן סרטונים או קבצים אחרים ותן לכל קובץ מזהה. הלבנים מוצאות את הקובץ לפי המזהה שלו.</string>
+    <string name="project_files_id">מזהה</string>
+    <string name="project_files_change_id">שנה מזהה</string>
+    <string name="project_files_copy_id">העתק מזהה</string>
+    <string name="project_files_replace">החלף קובץ</string>
+    <string name="project_files_delete">למחוק את הקובץ עם המזהה „%1$s”?</string>
+    <string name="project_files_delete_message">לבנים עם מזהה זה לא ימצאו עוד את הקובץ.</string>
+    <string name="project_files_error">לא ניתן היה לשמור את הקובץ.</string>
+</resources>

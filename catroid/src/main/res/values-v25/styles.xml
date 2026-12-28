@@ -170,7 +170,7 @@
         <item name="android:background">@drawable/brick_cyan_1h</item>
     </style>
 
-    <style name="BrickContainer.Joystick.Medium" tools:ignore="UnusedResources">
+    <style name="BrickContainer.Joystick.Medium">
         <item name="android:minHeight">@dimen/brick_height_medium</item>
         <item name="android:background">@drawable/brick_cyan_2h</item>
     </style>
@@ -178,6 +178,23 @@
     <style name="BrickContainer.Joystick.Big">
         <item name="android:minHeight">@dimen/brick_height_big</item>
         <item name="android:background">@drawable/brick_cyan_3h</item>
+    </style>
+
+    <style name="BrickContainer.Video" />
+
+    <style name="BrickContainer.Video.Small">
+        <item name="android:minHeight">@dimen/brick_height_small</item>
+        <item name="android:background">@drawable/brick_raspberry_1h</item>
+    </style>
+
+    <style name="BrickContainer.Video.Medium">
+        <item name="android:minHeight">@dimen/brick_height_medium</item>
+        <item name="android:background">@drawable/brick_raspberry_2h</item>
+    </style>
+
+    <style name="BrickContainer.Video.Big">
+        <item name="android:minHeight">@dimen/brick_height_big</item>
+        <item name="android:background">@drawable/brick_raspberry_3h</item>
     </style>
 
     <style name="BrickContainer.Embroidery" />
@@ -484,6 +501,10 @@
 
     <style name="BrickCategory.Joystick">
         <item name="android:background">@drawable/brick_categories_cyan</item>
+    </style>
+
+    <style name="BrickCategory.Video">
+        <item name="android:background">@drawable/brick_categories_raspberry</item>
     </style>
 
     <style name="BrickCategory.Pen">

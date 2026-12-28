@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">जॉयस्टिक से दिशा बदलें</string>
+    <string name="brick_drive_with_joystick">जॉयस्टिक से गाड़ी चलाएँ</string>
+    <string name="joystick_turn_speed">मुड़ने की गति</string>
+    <string name="brick_glide_with_joystick">जॉयस्टिक से फिसलें</string>
+    <string name="joystick_acceleration">त्वरण</string>
+    <string name="brick_move_along_axis_with_joystick">जॉयस्टिक से केवल एक दिशा में चलें</string>
+    <string name="brick_move_steps_with_joystick">जॉयस्टिक से एक बार चलें</string>
+    <string name="joystick_steps">कदम</string>
+    <string name="brick_set_joystick_speed">जॉयस्टिक की गति सेट करें</string>
+    <string name="brick_change_joystick_speed">जॉयस्टिक की गति बदलें</string>
+    <string name="brick_set_joystick_edge">किनारे पर जॉयस्टिक की चाल</string>
+    <string name="joystick_edge_stop">रुक जाती है</string>
+    <string name="joystick_edge_wrap">दूसरी ओर से लौटती है</string>
+    <string name="joystick_edge_leave">जारी रहती है</string>
+    <string name="brick_wait_until_joystick">प्रतीक्षा करें जब तक जॉयस्टिक</string>
+    <string name="joystick_state_touched">छुई न जाए</string>
+    <string name="joystick_state_moved">हिलाई न जाए</string>
+    <string name="joystick_state_released">छोड़ी न जाए</string>
+    <string name="brick_store_joystick_value">जॉयस्टिक का मान सहेजें</string>
+    <string name="joystick_value_x">क्षैतिज स्थिति</string>
+    <string name="joystick_value_y">ऊर्ध्वाधर स्थिति</string>
+    <string name="joystick_value_direction">दिशा</string>
+    <string name="joystick_value_strength">बल</string>
+    <string name="joystick_in_variable">वेरिएबल में</string>
+    <string name="brick_set_joystick_placement">छूने पर जॉयस्टिक</string>
+    <string name="joystick_placement_floating">उँगली पर आती है</string>
+    <string name="joystick_placement_following">उँगली के पीछे चलती है</string>
+    <string name="joystick_placement_fixed">अपनी जगह रहती है</string>
+    <string name="brick_set_joystick_release">छोड़ने पर जॉयस्टिक का हैंडल</string>
+    <string name="joystick_release_stay">वहीं रहता है</string>
+    <string name="joystick_release_center">केंद्र में लौटता है</string>
+    <string name="brick_set_joystick_directions">जॉयस्टिक के लिए अनुमति दें</string>
+    <string name="joystick_directions_all">सभी दिशाएँ</string>
+    <string name="joystick_directions_eight">8 दिशाएँ</string>
+    <string name="joystick_directions_four">4 दिशाएँ</string>
+    <string name="joystick_directions_horizontal">केवल बाएँ और दाएँ</string>
+    <string name="joystick_directions_vertical">केवल ऊपर और नीचे</string>
+    <string name="brick_set_joystick_dead_zone">जॉयस्टिक का निष्क्रिय क्षेत्र सेट करें</string>
+    <string name="brick_set_joystick_sensitivity">जॉयस्टिक की संवेदनशीलता सेट करें</string>
+    <string name="brick_set_joystick_enabled">जॉयस्टिक से नियंत्रण</string>
+    <string name="brick_set_joystick_vibration">जॉयस्टिक का कंपन</string>
+    <string name="brick_move_joystick_knob">जॉयस्टिक का हैंडल हिलाएँ</string>
+    <string name="brick_set_joystick_size">जॉयस्टिक का आकार सेट करें</string>
+    <string name="brick_set_joystick_transparency">जॉयस्टिक की पारदर्शिता सेट करें</string>
+    <string name="brick_set_joystick_color">जॉयस्टिक का रंग सेट करें</string>
+    <string name="brick_set_joystick_knob_color">जॉयस्टिक के हैंडल का रंग सेट करें</string>
+    <string name="brick_set_joystick_style">जॉयस्टिक का रूप सेट करें</string>
+    <string name="joystick_style_arrows">तीरों के साथ</string>
+    <string name="joystick_style_plain">बिना तीरों के</string>
+    <string name="joystick_style_ring">केवल रिंग</string>
+    <string name="joystick_style_knob">केवल हैंडल</string>
+    <string name="brick_reset_joystick">जॉयस्टिक रीसेट करें</string>
+    <string name="brick_hide_all_joysticks">सभी जॉयस्टिक छिपाएँ</string>
+    <string name="category_video">वीडियो</string>
+    <string name="brick_play_video">वीडियो चलाएँ</string>
+    <string name="brick_stop_video">वीडियो बंद करें</string>
+    <string name="brick_pause_video">वीडियो रोकें</string>
+    <string name="brick_resume_video">वीडियो जारी रखें</string>
+    <string name="brick_stop_all_videos">सभी वीडियो बंद करें</string>
+    <string name="brick_place_video">वीडियो रखें</string>
+    <string name="brick_set_video_layer">वीडियो दिखाएँ</string>
+    <string name="video_layer_front">ऑब्जेक्ट के आगे</string>
+    <string name="video_layer_back">ऑब्जेक्ट के पीछे</string>
+    <string name="brick_set_video_transparency">वीडियो की पारदर्शिता सेट करें</string>
+    <string name="brick_set_video_volume">वीडियो की आवाज़ सेट करें</string>
+    <string name="brick_set_video_speed">वीडियो की गति सेट करें</string>
+    <string name="brick_set_video_repeat">वीडियो दोहराएँ</string>
+    <string name="brick_jump_in_video">वीडियो में आगे-पीछे जाएँ</string>
+    <string name="brick_store_video_value">वीडियो का मान सहेजें</string>
+    <string name="video_value_position">स्थिति (सेकंड में)</string>
+    <string name="video_value_length">लंबाई (सेकंड में)</string>
+    <string name="video_value_playing">क्या यह चल रहा है</string>
+    <string name="video_missing">ID “%1$s” वाला कोई वीडियो नहीं है। इसे प्रोजेक्ट फ़ाइलों में जोड़ें।</string>
+    <string name="video_unplayable">ID “%1$s” वाला वीडियो नहीं चलाया जा सकता।</string>
+    <string name="project_files">प्रोजेक्ट फ़ाइलें</string>
+    <string name="project_files_add">फ़ाइल जोड़ें</string>
+    <string name="project_files_hint">यहाँ वीडियो या अन्य फ़ाइलें जोड़ें और हर फ़ाइल को एक ID दें। ब्लॉक फ़ाइल को उसकी ID से ढूँढते हैं।</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">ID बदलें</string>
+    <string name="project_files_copy_id">ID कॉपी करें</string>
+    <string name="project_files_replace">फ़ाइल बदलें</string>
+    <string name="project_files_delete">ID “%1$s” वाली फ़ाइल हटाएँ?</string>
+    <string name="project_files_delete_message">इस ID वाले ब्लॉक फ़ाइल को अब नहीं ढूँढ पाएँगे।</string>
+    <string name="project_files_error">फ़ाइल सहेजी नहीं जा सकी।</string>
+</resources>

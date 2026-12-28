@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Brashi</string>
+    <string name="brush_group_all">Zote</string>
+    <string name="brush_group_basic">Msingi</string>
+    <string name="brush_group_sketch">Mchoro</string>
+    <string name="brush_group_ink">Wino</string>
+    <string name="brush_group_paint">Rangi</string>
+    <string name="brush_group_air">Brashi ya hewa</string>
+    <string name="brush_group_light">Mwanga</string>
+    <string name="brush_group_nature">Asili</string>
+    <string name="brush_group_pattern">Ruwaza</string>
+    <string name="brush_group_stamp">Mihuri</string>
+    <string name="brush_pen">Kalamu</string>
+    <string name="brush_fineliner">Kalamu nyembamba</string>
+    <string name="brush_ballpoint">Kalamu ya risasi ya wino</string>
+    <string name="brush_felt_tip">Kalamu ya felti</string>
+    <string name="brush_marker">Maka</string>
+    <string name="brush_highlighter">Kiangazia</string>
+    <string name="brush_pencil">Penseli</string>
+    <string name="brush_mechanical_pencil">Penseli ya mitambo</string>
+    <string name="brush_soft_pencil">Penseli laini</string>
+    <string name="brush_graphite">Grafiti</string>
+    <string name="brush_charcoal">Mkaa</string>
+    <string name="brush_chalk">Chaki</string>
+    <string name="brush_crayon">Krayoni</string>
+    <string name="brush_pastel">Pasteli</string>
+    <string name="brush_ink_pen">Kalamu ya wino</string>
+    <string name="brush_comic">Wino wa katuni</string>
+    <string name="brush_brush_pen">Kalamu ya brashi</string>
+    <string name="brush_calligraphy">Kaligrafia</string>
+    <string name="brush_broad_nib">Ncha pana</string>
+    <string name="brush_quill">Kalamu ya unyoya</string>
+    <string name="brush_dry_ink">Wino mkavu</string>
+    <string name="brush_ink_drops">Matone ya wino</string>
+    <string name="brush_oil">Rangi ya mafuta</string>
+    <string name="brush_acrylic">Akriliki</string>
+    <string name="brush_gouache">Gouache</string>
+    <string name="brush_wash">Rangi nyepesi</string>
+    <string name="brush_dry_brush">Brashi kavu</string>
+    <string name="brush_bristles">Nywele za brashi</string>
+    <string name="brush_fan">Brashi ya feni</string>
+    <string name="brush_sponge">Sifongo</string>
+    <string name="brush_palette_knife">Kisu cha rangi</string>
+    <string name="brush_roller">Rola</string>
+    <string name="brush_airbrush">Brashi ya hewa</string>
+    <string name="brush_soft_round">Duara laini</string>
+    <string name="brush_spray_paint">Rangi ya kunyunyiza</string>
+    <string name="brush_splatter">Mrushio</string>
+    <string name="brush_smoke">Moshi</string>
+    <string name="brush_clouds">Mawingu</string>
+    <string name="brush_mist">Ukungu</string>
+    <string name="brush_neon">Neoni</string>
+    <string name="brush_glow">Mng’ao</string>
+    <string name="brush_laser">Leza</string>
+    <string name="brush_lightning">Radi</string>
+    <string name="brush_fire">Moto</string>
+    <string name="brush_sparkles">Vimulimuli</string>
+    <string name="brush_stardust">Vumbi la nyota</string>
+    <string name="brush_rainbow">Upinde wa mvua</string>
+    <string name="brush_galaxy">Galaksi</string>
+    <string name="brush_grass">Nyasi</string>
+    <string name="brush_leaves">Majani</string>
+    <string name="brush_vine">Mtambazi</string>
+    <string name="brush_flowers">Maua</string>
+    <string name="brush_petals">Petali</string>
+    <string name="brush_butterflies">Vipepeo</string>
+    <string name="brush_snow">Theluji</string>
+    <string name="brush_rain">Mvua</string>
+    <string name="brush_bubbles">Viputo</string>
+    <string name="brush_fur">Manyoya</string>
+    <string name="brush_dashes">Vistari</string>
+    <string name="brush_dots">Nukta</string>
+    <string name="brush_double_line">Mstari maradufu</string>
+    <string name="brush_wave">Wimbi</string>
+    <string name="brush_zigzag">Zigizagi</string>
+    <string name="brush_braid">Msuko</string>
+    <string name="brush_spring">Springi</string>
+    <string name="brush_chain">Mnyororo</string>
+    <string name="brush_stitches">Mishono</string>
+    <string name="brush_rails">Reli</string>
+    <string name="brush_arrows">Mishale</string>
+    <string name="brush_rings">Pete</string>
+    <string name="brush_hearts">Mioyo</string>
+    <string name="brush_stars">Nyota</string>
+    <string name="brush_confetti">Konfeti</string>
+    <string name="brush_paws">Nyayo</string>
+    <string name="brush_notes">Noti</string>
+    <string name="brush_pixels">Pikseli</string>
+    <string name="brush_triangles">Pembetatu</string>
+    <string name="button_vector">Vekta</string>
+    <string name="vector_select">Chagua maumbo</string>
+    <string name="vector_nodes">Hariri nukta</string>
+    <string name="vector_pen">Kalamu: gusa ili kuongeza nukta</string>
+    <string name="vector_pencil">Chora kwa uhuru</string>
+    <string name="vector_line">Mstari</string>
+    <string name="vector_rectangle">Mstatili</string>
+    <string name="vector_ellipse">Duaradufu</string>
+    <string name="vector_triangle">Pembetatu</string>
+    <string name="vector_star">Nyota</string>
+    <string name="vector_heart">Moyo</string>
+    <string name="vector_fill">Ujazo</string>
+    <string name="vector_stroke">Mzingo</string>
+    <string name="vector_width">Upana wa mzingo</string>
+    <string name="vector_finish">Maliza njia</string>
+    <string name="vector_corner">Fanya kona</string>
+    <string name="vector_smooth">Lainisha</string>
+    <string name="vector_close_path">Funga njia</string>
+    <string name="vector_open_path">Fungua njia</string>
+    <string name="vector_front">Leta mbele</string>
+    <string name="vector_back">Peleka nyuma</string>
+    <string name="vector_group">Unganisha kikundi</string>
+    <string name="vector_ungroup">Tenganisha kikundi</string>
+    <string name="vector_duplicate">Nakili</string>
+    <string name="vector_delete">Futa</string>
+    <string name="svg_import">Ingiza SVG</string>
+    <string name="svg_export">Toa SVG</string>
+    <string name="svg_exported">Faili ya SVG imehifadhiwa</string>
+    <string name="svg_error">Faili hii ya SVG haikuweza kufunguliwa</string>
+    <string name="svg_export_error">Faili ya SVG haikuweza kuhifadhiwa</string>
+    <string name="svg_incomplete">Sehemu fulani za faili ya SVG, kwa mfano maandishi au madoido, ziliachwa</string>
+</resources>

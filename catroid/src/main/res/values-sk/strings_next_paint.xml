@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Štetce</string>
+    <string name="brush_group_all">Všetko</string>
+    <string name="brush_group_basic">Základné</string>
+    <string name="brush_group_sketch">Skicovanie</string>
+    <string name="brush_group_ink">Atrament</string>
+    <string name="brush_group_paint">Farba</string>
+    <string name="brush_group_air">Airbrush</string>
+    <string name="brush_group_light">Svetlo</string>
+    <string name="brush_group_nature">Príroda</string>
+    <string name="brush_group_pattern">Vzory</string>
+    <string name="brush_group_stamp">Pečiatky</string>
+    <string name="brush_pen">Pero</string>
+    <string name="brush_fineliner">Tenká fixka</string>
+    <string name="brush_ballpoint">Guľôčkové pero</string>
+    <string name="brush_felt_tip">Fixka</string>
+    <string name="brush_marker">Popisovač</string>
+    <string name="brush_highlighter">Zvýrazňovač</string>
+    <string name="brush_pencil">Ceruzka</string>
+    <string name="brush_mechanical_pencil">Mechanická ceruzka</string>
+    <string name="brush_soft_pencil">Mäkká ceruzka</string>
+    <string name="brush_graphite">Grafit</string>
+    <string name="brush_charcoal">Uhlík</string>
+    <string name="brush_chalk">Krieda</string>
+    <string name="brush_crayon">Voskovka</string>
+    <string name="brush_pastel">Pastel</string>
+    <string name="brush_ink_pen">Atramentové pero</string>
+    <string name="brush_comic">Komiksový tuš</string>
+    <string name="brush_brush_pen">Štetcové pero</string>
+    <string name="brush_calligraphy">Kaligrafia</string>
+    <string name="brush_broad_nib">Široký hrot</string>
+    <string name="brush_quill">Brko</string>
+    <string name="brush_dry_ink">Suchý atrament</string>
+    <string name="brush_ink_drops">Kvapky atramentu</string>
+    <string name="brush_oil">Olejová farba</string>
+    <string name="brush_acrylic">Akryl</string>
+    <string name="brush_gouache">Gvaš</string>
+    <string name="brush_wash">Lavírovanie</string>
+    <string name="brush_dry_brush">Suchý štetec</string>
+    <string name="brush_bristles">Štetiny</string>
+    <string name="brush_fan">Vejárový štetec</string>
+    <string name="brush_sponge">Špongia</string>
+    <string name="brush_palette_knife">Paletový nôž</string>
+    <string name="brush_roller">Valček</string>
+    <string name="brush_airbrush">Airbrush</string>
+    <string name="brush_soft_round">Mäkký okrúhly</string>
+    <string name="brush_spray_paint">Sprej</string>
+    <string name="brush_splatter">Fŕkance</string>
+    <string name="brush_smoke">Dym</string>
+    <string name="brush_clouds">Oblaky</string>
+    <string name="brush_mist">Hmla</string>
+    <string name="brush_neon">Neón</string>
+    <string name="brush_glow">Žiara</string>
+    <string name="brush_laser">Laser</string>
+    <string name="brush_lightning">Blesk</string>
+    <string name="brush_fire">Oheň</string>
+    <string name="brush_sparkles">Iskrenie</string>
+    <string name="brush_stardust">Hviezdny prach</string>
+    <string name="brush_rainbow">Dúha</string>
+    <string name="brush_galaxy">Galaxia</string>
+    <string name="brush_grass">Tráva</string>
+    <string name="brush_leaves">Listy</string>
+    <string name="brush_vine">Popínavka</string>
+    <string name="brush_flowers">Kvety</string>
+    <string name="brush_petals">Lupene</string>
+    <string name="brush_butterflies">Motýle</string>
+    <string name="brush_snow">Sneh</string>
+    <string name="brush_rain">Dážď</string>
+    <string name="brush_bubbles">Bubliny</string>
+    <string name="brush_fur">Srsť</string>
+    <string name="brush_dashes">Čiarky</string>
+    <string name="brush_dots">Bodky</string>
+    <string name="brush_double_line">Dvojitá čiara</string>
+    <string name="brush_wave">Vlna</string>
+    <string name="brush_zigzag">Cikcak</string>
+    <string name="brush_braid">Vrkoč</string>
+    <string name="brush_spring">Pružina</string>
+    <string name="brush_chain">Reťaz</string>
+    <string name="brush_stitches">Stehy</string>
+    <string name="brush_rails">Koľajnice</string>
+    <string name="brush_arrows">Šípky</string>
+    <string name="brush_rings">Krúžky</string>
+    <string name="brush_hearts">Srdcia</string>
+    <string name="brush_stars">Hviezdy</string>
+    <string name="brush_confetti">Konfety</string>
+    <string name="brush_paws">Labky</string>
+    <string name="brush_notes">Noty</string>
+    <string name="brush_pixels">Pixely</string>
+    <string name="brush_triangles">Trojuholníky</string>
+    <string name="button_vector">Vektor</string>
+    <string name="vector_select">Vybrať tvary</string>
+    <string name="vector_nodes">Upraviť body</string>
+    <string name="vector_pen">Pero: ťuknutím pridáte body</string>
+    <string name="vector_pencil">Kresliť voľne</string>
+    <string name="vector_line">Čiara</string>
+    <string name="vector_rectangle">Obdĺžnik</string>
+    <string name="vector_ellipse">Elipsa</string>
+    <string name="vector_triangle">Trojuholník</string>
+    <string name="vector_star">Hviezda</string>
+    <string name="vector_heart">Srdce</string>
+    <string name="vector_fill">Výplň</string>
+    <string name="vector_stroke">Obrys</string>
+    <string name="vector_width">Hrúbka obrysu</string>
+    <string name="vector_finish">Dokončiť cestu</string>
+    <string name="vector_corner">Urobiť roh</string>
+    <string name="vector_smooth">Vyhladiť</string>
+    <string name="vector_close_path">Uzavrieť cestu</string>
+    <string name="vector_open_path">Otvoriť cestu</string>
+    <string name="vector_front">Preniesť dopredu</string>
+    <string name="vector_back">Presunúť dozadu</string>
+    <string name="vector_group">Zoskupiť</string>
+    <string name="vector_ungroup">Zrušiť skupinu</string>
+    <string name="vector_duplicate">Duplikovať</string>
+    <string name="vector_delete">Odstrániť</string>
+    <string name="svg_import">Importovať SVG</string>
+    <string name="svg_export">Exportovať SVG</string>
+    <string name="svg_exported">Súbor SVG bol uložený</string>
+    <string name="svg_error">Tento súbor SVG sa nepodarilo otvoriť</string>
+    <string name="svg_export_error">Súbor SVG sa nepodarilo uložiť</string>
+    <string name="svg_incomplete">Niektoré časti súboru SVG, napríklad texty alebo efekty, boli vynechané</string>
+</resources>

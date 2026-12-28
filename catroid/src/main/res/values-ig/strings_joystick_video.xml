@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Jiri osisi njikwa tụọ aka</string>
+    <string name="brick_drive_with_joystick">Jiri osisi njikwa kwọọ</string>
+    <string name="joystick_turn_speed">ọsọ ntụgharị</string>
+    <string name="brick_glide_with_joystick">Jiri osisi njikwa mịa amị</string>
+    <string name="joystick_acceleration">mmụba ọsọ</string>
+    <string name="brick_move_along_axis_with_joystick">Jiri osisi njikwa gaa otu akụkụ naanị</string>
+    <string name="brick_move_steps_with_joystick">Jiri osisi njikwa gaa otu ugboro</string>
+    <string name="joystick_steps">nzọụkwụ</string>
+    <string name="brick_set_joystick_speed">Tọọ ọsọ osisi njikwa</string>
+    <string name="brick_change_joystick_speed">Gbanwee ọsọ osisi njikwa</string>
+    <string name="brick_set_joystick_edge">N’ọnụ ọnụ, mmegharị osisi njikwa</string>
+    <string name="joystick_edge_stop">na-akwụsị</string>
+    <string name="joystick_edge_wrap">na-esi n’akụkụ nke ọzọ alọta</string>
+    <string name="joystick_edge_leave">na-aga n’ihu</string>
+    <string name="brick_wait_until_joystick">Chere ruo mgbe osisi njikwa</string>
+    <string name="joystick_state_touched">a metụrụ ya</string>
+    <string name="joystick_state_moved">a megharịrị ya</string>
+    <string name="joystick_state_released">a hapụrụ ya</string>
+    <string name="brick_store_joystick_value">Chekwaa uru osisi njikwa</string>
+    <string name="joystick_value_x">ọnọdụ kehoraịzọn</string>
+    <string name="joystick_value_y">ọnọdụ kwụ ọtọ</string>
+    <string name="joystick_value_direction">ụzọ</string>
+    <string name="joystick_value_strength">ike</string>
+    <string name="joystick_in_variable">n’ime variable</string>
+    <string name="brick_set_joystick_placement">Mgbe a metụrụ, osisi njikwa</string>
+    <string name="joystick_placement_floating">na-awụga na mkpịsị aka</string>
+    <string name="joystick_placement_following">na-eso mkpịsị aka</string>
+    <string name="joystick_placement_fixed">na-anọ n’ebe ya</string>
+    <string name="brick_set_joystick_release">Mgbe a hapụrụ, isi osisi njikwa</string>
+    <string name="joystick_release_stay">na-anọ ebe ọ nọ</string>
+    <string name="joystick_release_center">na-alaghachi n’etiti</string>
+    <string name="brick_set_joystick_directions">Kwe ka osisi njikwa</string>
+    <string name="joystick_directions_all">ụzọ niile</string>
+    <string name="joystick_directions_eight">ụzọ 8</string>
+    <string name="joystick_directions_four">ụzọ 4</string>
+    <string name="joystick_directions_horizontal">naanị aka ekpe na aka nri</string>
+    <string name="joystick_directions_vertical">naanị elu na ala</string>
+    <string name="brick_set_joystick_dead_zone">Tọọ mpaghara nwụrụ anwụ nke osisi njikwa</string>
+    <string name="brick_set_joystick_sensitivity">Tọọ mmetụta osisi njikwa</string>
+    <string name="brick_set_joystick_enabled">Njikwa site n’osisi</string>
+    <string name="brick_set_joystick_vibration">Ịma jijiji osisi njikwa</string>
+    <string name="brick_move_joystick_knob">Megharịa isi osisi njikwa</string>
+    <string name="brick_set_joystick_size">Tọọ nha osisi njikwa</string>
+    <string name="brick_set_joystick_transparency">Tọọ nghọta osisi njikwa</string>
+    <string name="brick_set_joystick_color">Tọọ agba osisi njikwa</string>
+    <string name="brick_set_joystick_knob_color">Tọọ agba isi osisi njikwa</string>
+    <string name="brick_set_joystick_style">Tọọ ọdịdị osisi njikwa</string>
+    <string name="joystick_style_arrows">nwere akụ</string>
+    <string name="joystick_style_plain">na-enweghị akụ</string>
+    <string name="joystick_style_ring">naanị mgbanaka</string>
+    <string name="joystick_style_knob">naanị isi</string>
+    <string name="brick_reset_joystick">Tọgharịa osisi njikwa</string>
+    <string name="brick_hide_all_joysticks">Zoo osisi njikwa niile</string>
+    <string name="category_video">Vidiyo</string>
+    <string name="brick_play_video">Kpọọ vidiyo</string>
+    <string name="brick_stop_video">Kwụsị vidiyo</string>
+    <string name="brick_pause_video">Kwụsịtụ vidiyo</string>
+    <string name="brick_resume_video">Gaa n’ihu na vidiyo</string>
+    <string name="brick_stop_all_videos">Kwụsị vidiyo niile</string>
+    <string name="brick_place_video">Debe vidiyo</string>
+    <string name="brick_set_video_layer">Gosi vidiyo</string>
+    <string name="video_layer_front">n’ihu ihe ndị ahụ</string>
+    <string name="video_layer_back">n’azụ ihe ndị ahụ</string>
+    <string name="brick_set_video_transparency">Tọọ nghọta vidiyo</string>
+    <string name="brick_set_video_volume">Tọọ olu vidiyo</string>
+    <string name="brick_set_video_speed">Tọọ ọsọ vidiyo</string>
+    <string name="brick_set_video_repeat">Kpọgharịa vidiyo</string>
+    <string name="brick_jump_in_video">Wụga na vidiyo</string>
+    <string name="brick_store_video_value">Chekwaa uru vidiyo</string>
+    <string name="video_value_position">ọnọdụ na sekọnd</string>
+    <string name="video_value_length">ogologo na sekọnd</string>
+    <string name="video_value_playing">ma ọ na-akpọ</string>
+    <string name="video_missing">Enweghị vidiyo nwere ID “%1$s”. Tinye ya na faịlụ ọrụ ngo.</string>
+    <string name="video_unplayable">Enweghị ike ịkpọ vidiyo nwere ID “%1$s”.</string>
+    <string name="project_files">Faịlụ ọrụ ngo</string>
+    <string name="project_files_add">Tinye faịlụ</string>
+    <string name="project_files_hint">Tinye vidiyo ma ọ bụ faịlụ ndị ọzọ ebe a ma nye faịlụ ọ bụla ID. Ngọngọ na-eji ID achọta faịlụ.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Gbanwee ID</string>
+    <string name="project_files_copy_id">Detuo ID</string>
+    <string name="project_files_replace">Dochie faịlụ</string>
+    <string name="project_files_delete">Hichapụ faịlụ nwere ID “%1$s”?</string>
+    <string name="project_files_delete_message">Ngọngọ nwere ID a agaghị achọta faịlụ ahụ ọzọ.</string>
+    <string name="project_files_error">Enweghị ike ịchekwa faịlụ ahụ.</string>
+</resources>

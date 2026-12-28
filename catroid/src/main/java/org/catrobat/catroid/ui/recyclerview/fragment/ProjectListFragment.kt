@@ -58,6 +58,7 @@ import org.catrobat.catroid.io.asynctask.ProjectCopier
 import org.catrobat.catroid.io.asynctask.ProjectLoader
 import org.catrobat.catroid.io.asynctask.ProjectLoader.ProjectLoadListener
 import org.catrobat.catroid.io.asynctask.ProjectUnZipperAndImporter
+import org.catrobat.catroid.io.projectZipName
 import org.catrobat.catroid.ui.BottomBar
 import org.catrobat.catroid.ui.ProjectActivity
 import org.catrobat.catroid.ui.ProjectListActivity
@@ -344,13 +345,12 @@ class ProjectListFragment(
     private fun prepareFilesForImport(urisToImport: ArrayList<Uri>) {
         for (uri in urisToImport) {
             val contentResolver = requireActivity().contentResolver
-            var fileName = StorageOperations.resolveFileName(contentResolver, uri)
-            if (!fileName.contains(Constants.CATROBAT_EXTENSION)) {
+            val zipName = projectZipName(StorageOperations.resolveFileName(contentResolver, uri))
+            if (zipName == null) {
                 ToastUtil.showError(requireContext(), R.string.only_select_catrobat_files)
                 continue
             }
-            fileName = fileName.replace(Constants.CATROBAT_EXTENSION, Constants.ZIP_EXTENSION)
-            copyFileContentToCacheFile(uri, fileName)
+            copyFileContentToCacheFile(uri, zipName)
         }
     }
 

@@ -26,7 +26,7 @@
     <string formatted="false" name="category_joystick">ஜாய்ஸ்டிக்</string>
     <string formatted="false" name="brick_move_with_joystick">ஜாய்ஸ்டிக்கால் நகர்</string>
     <string formatted="false" name="brick_move_with_joystick_speed">வேகம்</string>
-    <string formatted="false" name="brick_move_with_joystick_speed_unit">படிகள்/வினாடி</string>
+    <string formatted="false" name="brick_move_with_joystick_speed_unit">படி/வினாடி</string>
     <string formatted="false" name="brick_move_with_joystick_turn">அதன் திசையில் திரும்பு</string>
     <string formatted="false" name="brick_move_with_joystick_keep">திரும்பாமல்</string>
     <string formatted="false" name="brick_stop_moving_with_joystick">ஜாய்ஸ்டிக்கால் நகர்வதை நிறுத்து</string>

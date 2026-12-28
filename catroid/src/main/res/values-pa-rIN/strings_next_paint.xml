@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">ਬੁਰਸ਼</string>
+    <string name="brush_group_all">ਸਾਰੇ</string>
+    <string name="brush_group_basic">ਮੂਲ</string>
+    <string name="brush_group_sketch">ਸਕੈੱਚ</string>
+    <string name="brush_group_ink">ਸਿਆਹੀ</string>
+    <string name="brush_group_paint">ਰੰਗ</string>
+    <string name="brush_group_air">ਏਅਰਬੁਰਸ਼</string>
+    <string name="brush_group_light">ਰੌਸ਼ਨੀ</string>
+    <string name="brush_group_nature">ਕੁਦਰਤ</string>
+    <string name="brush_group_pattern">ਨਮੂਨੇ</string>
+    <string name="brush_group_stamp">ਮੋਹਰਾਂ</string>
+    <string name="brush_pen">ਪੈੱਨ</string>
+    <string name="brush_fineliner">ਬਰੀਕ ਪੈੱਨ</string>
+    <string name="brush_ballpoint">ਬਾਲ ਪੈੱਨ</string>
+    <string name="brush_felt_tip">ਸਕੈੱਚ ਪੈੱਨ</string>
+    <string name="brush_marker">ਮਾਰਕਰ</string>
+    <string name="brush_highlighter">ਹਾਈਲਾਈਟਰ</string>
+    <string name="brush_pencil">ਪੈਨਸਿਲ</string>
+    <string name="brush_mechanical_pencil">ਮਕੈਨੀਕਲ ਪੈਨਸਿਲ</string>
+    <string name="brush_soft_pencil">ਨਰਮ ਪੈਨਸਿਲ</string>
+    <string name="brush_graphite">ਗ੍ਰੇਫਾਈਟ</string>
+    <string name="brush_charcoal">ਕੋਲਾ</string>
+    <string name="brush_chalk">ਚਾਕ</string>
+    <string name="brush_crayon">ਮੋਮੀ ਰੰਗ</string>
+    <string name="brush_pastel">ਪੇਸਟਲ</string>
+    <string name="brush_ink_pen">ਸਿਆਹੀ ਪੈੱਨ</string>
+    <string name="brush_comic">ਕਾਮਿਕ ਸਿਆਹੀ</string>
+    <string name="brush_brush_pen">ਬੁਰਸ਼ ਪੈੱਨ</string>
+    <string name="brush_calligraphy">ਸੁਲੇਖ</string>
+    <string name="brush_broad_nib">ਚੌੜੀ ਨਿੱਬ</string>
+    <string name="brush_quill">ਖੰਭ ਕਲਮ</string>
+    <string name="brush_dry_ink">ਸੁੱਕੀ ਸਿਆਹੀ</string>
+    <string name="brush_ink_drops">ਸਿਆਹੀ ਦੀਆਂ ਬੂੰਦਾਂ</string>
+    <string name="brush_oil">ਤੇਲ ਰੰਗ</string>
+    <string name="brush_acrylic">ਐਕ੍ਰਿਲਿਕ</string>
+    <string name="brush_gouache">ਗੁਆਸ਼</string>
+    <string name="brush_wash">ਪਤਲਾ ਰੰਗ</string>
+    <string name="brush_dry_brush">ਸੁੱਕਾ ਬੁਰਸ਼</string>
+    <string name="brush_bristles">ਵਾਲ</string>
+    <string name="brush_fan">ਪੱਖਾ ਬੁਰਸ਼</string>
+    <string name="brush_sponge">ਸਪੰਜ</string>
+    <string name="brush_palette_knife">ਪੈਲੇਟ ਚਾਕੂ</string>
+    <string name="brush_roller">ਰੋਲਰ</string>
+    <string name="brush_airbrush">ਏਅਰਬੁਰਸ਼</string>
+    <string name="brush_soft_round">ਨਰਮ ਗੋਲ</string>
+    <string name="brush_spray_paint">ਸਪਰੇਅ ਰੰਗ</string>
+    <string name="brush_splatter">ਛਿੱਟੇ</string>
+    <string name="brush_smoke">ਧੂੰਆਂ</string>
+    <string name="brush_clouds">ਬੱਦਲ</string>
+    <string name="brush_mist">ਧੁੰਦ</string>
+    <string name="brush_neon">ਨਿਓਨ</string>
+    <string name="brush_glow">ਚਮਕ</string>
+    <string name="brush_laser">ਲੇਜ਼ਰ</string>
+    <string name="brush_lightning">ਬਿਜਲੀ</string>
+    <string name="brush_fire">ਅੱਗ</string>
+    <string name="brush_sparkles">ਚੰਗਿਆੜੇ</string>
+    <string name="brush_stardust">ਤਾਰਿਆਂ ਦੀ ਧੂੜ</string>
+    <string name="brush_rainbow">ਸਤਰੰਗੀ ਪੀਂਘ</string>
+    <string name="brush_galaxy">ਗਲੈਕਸੀ</string>
+    <string name="brush_grass">ਘਾਹ</string>
+    <string name="brush_leaves">ਪੱਤੇ</string>
+    <string name="brush_vine">ਵੇਲ</string>
+    <string name="brush_flowers">ਫੁੱਲ</string>
+    <string name="brush_petals">ਪੱਤੀਆਂ</string>
+    <string name="brush_butterflies">ਤਿਤਲੀਆਂ</string>
+    <string name="brush_snow">ਬਰਫ਼</string>
+    <string name="brush_rain">ਮੀਂਹ</string>
+    <string name="brush_bubbles">ਬੁਲਬੁਲੇ</string>
+    <string name="brush_fur">ਫਰ</string>
+    <string name="brush_dashes">ਡੈਸ਼</string>
+    <string name="brush_dots">ਬਿੰਦੀਆਂ</string>
+    <string name="brush_double_line">ਦੋਹਰੀ ਰੇਖਾ</string>
+    <string name="brush_wave">ਲਹਿਰ</string>
+    <string name="brush_zigzag">ਟੇਢੀ-ਮੇਢੀ</string>
+    <string name="brush_braid">ਗੁੱਤ</string>
+    <string name="brush_spring">ਸਪਰਿੰਗ</string>
+    <string name="brush_chain">ਜ਼ੰਜੀਰ</string>
+    <string name="brush_stitches">ਟਾਂਕੇ</string>
+    <string name="brush_rails">ਪਟੜੀ</string>
+    <string name="brush_arrows">ਤੀਰ</string>
+    <string name="brush_rings">ਛੱਲੇ</string>
+    <string name="brush_hearts">ਦਿਲ</string>
+    <string name="brush_stars">ਤਾਰੇ</string>
+    <string name="brush_confetti">ਕਨਫੈਟੀ</string>
+    <string name="brush_paws">ਪੰਜੇ</string>
+    <string name="brush_notes">ਸੁਰ</string>
+    <string name="brush_pixels">ਪਿਕਸਲ</string>
+    <string name="brush_triangles">ਤਿਕੋਣਾਂ</string>
+    <string name="button_vector">ਵੈਕਟਰ</string>
+    <string name="vector_select">ਆਕਾਰ ਚੁਣੋ</string>
+    <string name="vector_nodes">ਬਿੰਦੂ ਸੋਧੋ</string>
+    <string name="vector_pen">ਪੈੱਨ: ਬਿੰਦੂ ਜੋੜਨ ਲਈ ਟੈਪ ਕਰੋ</string>
+    <string name="vector_pencil">ਖੁੱਲ੍ਹ ਕੇ ਵਾਹੋ</string>
+    <string name="vector_line">ਰੇਖਾ</string>
+    <string name="vector_rectangle">ਆਇਤ</string>
+    <string name="vector_ellipse">ਅੰਡਾਕਾਰ</string>
+    <string name="vector_triangle">ਤਿਕੋਣ</string>
+    <string name="vector_star">ਤਾਰਾ</string>
+    <string name="vector_heart">ਦਿਲ</string>
+    <string name="vector_fill">ਭਰਾਈ</string>
+    <string name="vector_stroke">ਰੂਪਰੇਖਾ</string>
+    <string name="vector_width">ਰੂਪਰੇਖਾ ਦੀ ਚੌੜਾਈ</string>
+    <string name="vector_finish">ਪਾਥ ਪੂਰਾ ਕਰੋ</string>
+    <string name="vector_corner">ਕੋਨਾ ਬਣਾਓ</string>
+    <string name="vector_smooth">ਮੁਲਾਇਮ ਕਰੋ</string>
+    <string name="vector_close_path">ਪਾਥ ਬੰਦ ਕਰੋ</string>
+    <string name="vector_open_path">ਪਾਥ ਖੋਲ੍ਹੋ</string>
+    <string name="vector_front">ਅੱਗੇ ਲਿਆਓ</string>
+    <string name="vector_back">ਪਿੱਛੇ ਭੇਜੋ</string>
+    <string name="vector_group">ਗਰੁੱਪ ਬਣਾਓ</string>
+    <string name="vector_ungroup">ਗਰੁੱਪ ਤੋੜੋ</string>
+    <string name="vector_duplicate">ਨਕਲ ਬਣਾਓ</string>
+    <string name="vector_delete">ਮਿਟਾਓ</string>
+    <string name="svg_import">SVG ਆਯਾਤ ਕਰੋ</string>
+    <string name="svg_export">SVG ਨਿਰਯਾਤ ਕਰੋ</string>
+    <string name="svg_exported">SVG ਫਾਈਲ ਸੰਭਾਲੀ ਗਈ</string>
+    <string name="svg_error">ਇਹ SVG ਫਾਈਲ ਖੋਲ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕੀ</string>
+    <string name="svg_export_error">SVG ਫਾਈਲ ਸੰਭਾਲੀ ਨਹੀਂ ਜਾ ਸਕੀ</string>
+    <string name="svg_incomplete">SVG ਫਾਈਲ ਦੇ ਕੁਝ ਹਿੱਸੇ, ਜਿਵੇਂ ਲਿਖਤ ਜਾਂ ਪ੍ਰਭਾਵ, ਛੱਡ ਦਿੱਤੇ ਗਏ</string>
+</resources>

@@ -26,7 +26,7 @@
     <string formatted="false" name="category_joystick">Χειριστήριο</string>
     <string formatted="false" name="brick_move_with_joystick">Κινήσου με το χειριστήριο</string>
     <string formatted="false" name="brick_move_with_joystick_speed">με ταχύτητα</string>
-    <string formatted="false" name="brick_move_with_joystick_speed_unit">βήματα/δευτερόλεπτο</string>
+    <string formatted="false" name="brick_move_with_joystick_speed_unit">βήματα/δευτ.</string>
     <string formatted="false" name="brick_move_with_joystick_turn">και στρίψε προς την κατεύθυνσή του</string>
     <string formatted="false" name="brick_move_with_joystick_keep">χωρίς να στρίβεις</string>
     <string formatted="false" name="brick_stop_moving_with_joystick">Σταμάτησε την κίνηση με το χειριστήριο</string>

@@ -41,7 +41,7 @@
         <include layout="@layout/icon_brick_category_joystick" />
 
         <TextView
-            style="@style/BrickText.SingleLine"
+            style="@style/BrickText.MultipleLines"
             android:text="@string/brick_stop_moving_with_joystick" />
     </org.catrobat.catroid.ui.BrickLayout>
 

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Pasisukti pagal vairasvirtę</string>
+    <string name="brick_drive_with_joystick">Važiuoti vairasvirte</string>
+    <string name="joystick_turn_speed">sukimosi greitis</string>
+    <string name="brick_glide_with_joystick">Slysti vairasvirte</string>
+    <string name="joystick_acceleration">pagreitis</string>
+    <string name="brick_move_along_axis_with_joystick">Judėti tik viena ašimi vairasvirte</string>
+    <string name="brick_move_steps_with_joystick">Pajudėti kartą vairasvirte</string>
+    <string name="joystick_steps">žingsnių</string>
+    <string name="brick_set_joystick_speed">Nustatyti vairasvirtės greitį</string>
+    <string name="brick_change_joystick_speed">Keisti vairasvirtės greitį</string>
+    <string name="brick_set_joystick_edge">Prie krašto judėjimas vairasvirte</string>
+    <string name="joystick_edge_stop">sustoja</string>
+    <string name="joystick_edge_wrap">grįžta iš kitos pusės</string>
+    <string name="joystick_edge_leave">tęsiasi</string>
+    <string name="brick_wait_until_joystick">Laukti, kol vairasvirtė bus</string>
+    <string name="joystick_state_touched">paliesta</string>
+    <string name="joystick_state_moved">pajudinta</string>
+    <string name="joystick_state_released">paleista</string>
+    <string name="brick_store_joystick_value">Išsaugoti vairasvirtės reikšmę</string>
+    <string name="joystick_value_x">horizontali padėtis</string>
+    <string name="joystick_value_y">vertikali padėtis</string>
+    <string name="joystick_value_direction">kryptis</string>
+    <string name="joystick_value_strength">stiprumas</string>
+    <string name="joystick_in_variable">kintamajame</string>
+    <string name="brick_set_joystick_placement">Palietus vairasvirtė</string>
+    <string name="joystick_placement_floating">peršoka prie piršto</string>
+    <string name="joystick_placement_following">seka pirštą</string>
+    <string name="joystick_placement_fixed">lieka savo vietoje</string>
+    <string name="brick_set_joystick_release">Paleidus vairasvirtės rankenėlė</string>
+    <string name="joystick_release_stay">lieka ten, kur yra</string>
+    <string name="joystick_release_center">grįžta į centrą</string>
+    <string name="brick_set_joystick_directions">Leisti vairasvirtei</string>
+    <string name="joystick_directions_all">visas kryptis</string>
+    <string name="joystick_directions_eight">8 kryptis</string>
+    <string name="joystick_directions_four">4 kryptis</string>
+    <string name="joystick_directions_horizontal">tik kairėn ir dešinėn</string>
+    <string name="joystick_directions_vertical">tik aukštyn ir žemyn</string>
+    <string name="brick_set_joystick_dead_zone">Nustatyti vairasvirtės neveikos zoną</string>
+    <string name="brick_set_joystick_sensitivity">Nustatyti vairasvirtės jautrumą</string>
+    <string name="brick_set_joystick_enabled">Valdymas vairasvirte</string>
+    <string name="brick_set_joystick_vibration">Vairasvirtės vibracija</string>
+    <string name="brick_move_joystick_knob">Judinti vairasvirtės rankenėlę</string>
+    <string name="brick_set_joystick_size">Nustatyti vairasvirtės dydį</string>
+    <string name="brick_set_joystick_transparency">Nustatyti vairasvirtės skaidrumą</string>
+    <string name="brick_set_joystick_color">Nustatyti vairasvirtės spalvą</string>
+    <string name="brick_set_joystick_knob_color">Nustatyti vairasvirtės rankenėlės spalvą</string>
+    <string name="brick_set_joystick_style">Nustatyti vairasvirtės išvaizdą</string>
+    <string name="joystick_style_arrows">su rodyklėmis</string>
+    <string name="joystick_style_plain">be rodyklių</string>
+    <string name="joystick_style_ring">tik žiedas</string>
+    <string name="joystick_style_knob">tik rankenėlė</string>
+    <string name="brick_reset_joystick">Atkurti vairasvirtę</string>
+    <string name="brick_hide_all_joysticks">Slėpti visas vairasvirtes</string>
+    <string name="category_video">Vaizdo įrašas</string>
+    <string name="brick_play_video">Leisti vaizdo įrašą</string>
+    <string name="brick_stop_video">Sustabdyti vaizdo įrašą</string>
+    <string name="brick_pause_video">Pristabdyti vaizdo įrašą</string>
+    <string name="brick_resume_video">Tęsti vaizdo įrašą</string>
+    <string name="brick_stop_all_videos">Sustabdyti visus vaizdo įrašus</string>
+    <string name="brick_place_video">Padėti vaizdo įrašą</string>
+    <string name="brick_set_video_layer">Rodyti vaizdo įrašą</string>
+    <string name="video_layer_front">prieš objektus</string>
+    <string name="video_layer_back">už objektų</string>
+    <string name="brick_set_video_transparency">Nustatyti vaizdo įrašo skaidrumą</string>
+    <string name="brick_set_video_volume">Nustatyti vaizdo įrašo garsumą</string>
+    <string name="brick_set_video_speed">Nustatyti vaizdo įrašo greitį</string>
+    <string name="brick_set_video_repeat">Kartoti vaizdo įrašą</string>
+    <string name="brick_jump_in_video">Peršokti vaizdo įraše</string>
+    <string name="brick_store_video_value">Išsaugoti vaizdo įrašo reikšmę</string>
+    <string name="video_value_position">padėtis sekundėmis</string>
+    <string name="video_value_length">trukmė sekundėmis</string>
+    <string name="video_value_playing">ar jis leidžiamas</string>
+    <string name="video_missing">Nėra vaizdo įrašo, kurio ID „%1$s“. Pridėkite jį prie projekto failų.</string>
+    <string name="video_unplayable">Vaizdo įrašo, kurio ID „%1$s“, paleisti negalima.</string>
+    <string name="project_files">Projekto failai</string>
+    <string name="project_files_add">Pridėti failą</string>
+    <string name="project_files_hint">Pridėkite čia vaizdo įrašų ar kitų failų ir kiekvienam failui suteikite ID. Blokai randa failą pagal jo ID.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Keisti ID</string>
+    <string name="project_files_copy_id">Kopijuoti ID</string>
+    <string name="project_files_replace">Pakeisti failą</string>
+    <string name="project_files_delete">Ištrinti failą, kurio ID „%1$s“?</string>
+    <string name="project_files_delete_message">Blokai su šiuo ID neberas failo.</string>
+    <string name="project_files_error">Failo išsaugoti nepavyko.</string>
+</resources>

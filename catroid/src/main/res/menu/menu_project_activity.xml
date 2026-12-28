@@ -68,6 +68,11 @@
         app:showAsAction="never"
         android:icon="@drawable/ic_placeholder" />
     <item
+        android:id="@+id/project_files"
+        android:title="@string/project_files"
+        app:showAsAction="never"
+        android:icon="@drawable/ic_folder"/>
+    <item
         android:id="@+id/project_options"
         android:title="@string/project_options"
         app:showAsAction="never"

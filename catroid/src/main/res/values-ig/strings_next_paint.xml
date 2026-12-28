@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Brọsh</string>
+    <string name="brush_group_all">Niile</string>
+    <string name="brush_group_basic">Isi</string>
+    <string name="brush_group_sketch">Eserese ngwa ngwa</string>
+    <string name="brush_group_ink">Ink</string>
+    <string name="brush_group_paint">Agba</string>
+    <string name="brush_group_air">Brọsh ikuku</string>
+    <string name="brush_group_light">Ìhè</string>
+    <string name="brush_group_nature">Okike</string>
+    <string name="brush_group_pattern">Ụkpụrụ</string>
+    <string name="brush_group_stamp">Stampụ</string>
+    <string name="brush_pen">Mkpịsị odee</string>
+    <string name="brush_fineliner">Mkpịsị odee dị gịrịgịrị</string>
+    <string name="brush_ballpoint">Biro</string>
+    <string name="brush_felt_tip">Mkpịsị odee felt</string>
+    <string name="brush_marker">Maka</string>
+    <string name="brush_highlighter">Ihe na-eme ka ọ pụta ìhè</string>
+    <string name="brush_pencil">Pensụl</string>
+    <string name="brush_mechanical_pencil">Pensụl igwe</string>
+    <string name="brush_soft_pencil">Pensụl dị nro</string>
+    <string name="brush_graphite">Graphite</string>
+    <string name="brush_charcoal">Icheku</string>
+    <string name="brush_chalk">Nzu</string>
+    <string name="brush_crayon">Kreyọn</string>
+    <string name="brush_pastel">Pastel</string>
+    <string name="brush_ink_pen">Mkpịsị odee ink</string>
+    <string name="brush_comic">Ink kọmịk</string>
+    <string name="brush_brush_pen">Mkpịsị brọsh</string>
+    <string name="brush_calligraphy">Mkpụrụ edemede mara mma</string>
+    <string name="brush_broad_nib">Ọnụ sara mbara</string>
+    <string name="brush_quill">Mkpịsị nku</string>
+    <string name="brush_dry_ink">Ink kpọrọ nkụ</string>
+    <string name="brush_ink_drops">Ntụpọ ink</string>
+    <string name="brush_oil">Agba mmanụ</string>
+    <string name="brush_acrylic">Acrylic</string>
+    <string name="brush_gouache">Gouache</string>
+    <string name="brush_wash">Agba mmiri mmiri</string>
+    <string name="brush_dry_brush">Brọsh kpọrọ nkụ</string>
+    <string name="brush_bristles">Ajị brọsh</string>
+    <string name="brush_fan">Brọsh fan</string>
+    <string name="brush_sponge">Ogbo</string>
+    <string name="brush_palette_knife">Mma agba</string>
+    <string name="brush_roller">Rola</string>
+    <string name="brush_airbrush">Brọsh ikuku</string>
+    <string name="brush_soft_round">Okirikiri dị nro</string>
+    <string name="brush_spray_paint">Agba ịfesa</string>
+    <string name="brush_splatter">Mfesa</string>
+    <string name="brush_smoke">Anwụrụ ọkụ</string>
+    <string name="brush_clouds">Igwe ojii</string>
+    <string name="brush_mist">Alụlụ</string>
+    <string name="brush_neon">Neon</string>
+    <string name="brush_glow">Nchawapụta</string>
+    <string name="brush_laser">Laser</string>
+    <string name="brush_lightning">Àmụ̀mà</string>
+    <string name="brush_fire">Ọkụ</string>
+    <string name="brush_sparkles">Ọkụ na-egbu maramara</string>
+    <string name="brush_stardust">Uzuzu kpakpando</string>
+    <string name="brush_rainbow">Eke na egwurugwu</string>
+    <string name="brush_galaxy">Ụyọkọ kpakpando</string>
+    <string name="brush_grass">Ahịhịa</string>
+    <string name="brush_leaves">Akwụkwọ osisi</string>
+    <string name="brush_vine">Osisi na-arị elu</string>
+    <string name="brush_flowers">Ifuru</string>
+    <string name="brush_petals">Petal</string>
+    <string name="brush_butterflies">Urubu ọcha</string>
+    <string name="brush_snow">Snoo</string>
+    <string name="brush_rain">Mmiri ozuzo</string>
+    <string name="brush_bubbles">Afụ</string>
+    <string name="brush_fur">Ajị anụ</string>
+    <string name="brush_dashes">Obere ahịrị</string>
+    <string name="brush_dots">Ntụpọ</string>
+    <string name="brush_double_line">Ahịrị abụọ</string>
+    <string name="brush_wave">Ebili</string>
+    <string name="brush_zigzag">Mgbagọ</string>
+    <string name="brush_braid">Ikpa isi</string>
+    <string name="brush_spring">Sprị̀ng</string>
+    <string name="brush_chain">Agbụ</string>
+    <string name="brush_stitches">Ịkwa akwa</string>
+    <string name="brush_rails">Ụzọ ụgbọ oloko</string>
+    <string name="brush_arrows">Akụ</string>
+    <string name="brush_rings">Mgbanaka</string>
+    <string name="brush_hearts">Obi</string>
+    <string name="brush_stars">Kpakpando</string>
+    <string name="brush_confetti">Confetti</string>
+    <string name="brush_paws">Ọbụ ụkwụ anụ</string>
+    <string name="brush_notes">Akara egwu</string>
+    <string name="brush_pixels">Pixel</string>
+    <string name="brush_triangles">Triangle</string>
+    <string name="button_vector">Vector</string>
+    <string name="vector_select">Họrọ ụdị</string>
+    <string name="vector_nodes">Dezie ntụpọ</string>
+    <string name="vector_pen">Mkpịsị odee: pịa ka itinye ntụpọ</string>
+    <string name="vector_pencil">See n’efu</string>
+    <string name="vector_line">Ahịrị</string>
+    <string name="vector_rectangle">Rectangle</string>
+    <string name="vector_ellipse">Ellipse</string>
+    <string name="vector_triangle">Triangle</string>
+    <string name="vector_star">Kpakpando</string>
+    <string name="vector_heart">Obi</string>
+    <string name="vector_fill">Mejupụta</string>
+    <string name="vector_stroke">Ókè</string>
+    <string name="vector_width">Obosara ókè</string>
+    <string name="vector_finish">Mechaa ụzọ</string>
+    <string name="vector_corner">Mee akuku</string>
+    <string name="vector_smooth">Mee ka ọ dị nro</string>
+    <string name="vector_close_path">Mechie ụzọ</string>
+    <string name="vector_open_path">Mepee ụzọ</string>
+    <string name="vector_front">Weta n’ihu</string>
+    <string name="vector_back">Ziga n’azụ</string>
+    <string name="vector_group">Jikọta</string>
+    <string name="vector_ungroup">Kewaa</string>
+    <string name="vector_duplicate">Mee oyiri</string>
+    <string name="vector_delete">Hichapụ</string>
+    <string name="svg_import">Bubata SVG</string>
+    <string name="svg_export">Bupụ SVG</string>
+    <string name="svg_exported">Echekwara faịlụ SVG</string>
+    <string name="svg_error">Enweghị ike imepe faịlụ SVG a</string>
+    <string name="svg_export_error">Enweghị ike ịchekwa faịlụ SVG ahụ</string>
+    <string name="svg_incomplete">A hapụrụ akụkụ ụfọdụ nke faịlụ SVG, dịka ederede ma ọ bụ mmetụta</string>
+</resources>

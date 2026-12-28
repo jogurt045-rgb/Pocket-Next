@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brick_point_with_joystick">Fordulj a joystickkal</string>
+    <string name="brick_drive_with_joystick">Vezess a joystickkal</string>
+    <string name="joystick_turn_speed">fordulási sebesség</string>
+    <string name="brick_glide_with_joystick">Csússz a joystickkal</string>
+    <string name="joystick_acceleration">gyorsulás</string>
+    <string name="brick_move_along_axis_with_joystick">Mozogj csak egy tengelyen a joystickkal</string>
+    <string name="brick_move_steps_with_joystick">Mozdulj egyszer a joystickkal</string>
+    <string name="joystick_steps">lépés</string>
+    <string name="brick_set_joystick_speed">Joystick sebességének beállítása</string>
+    <string name="brick_change_joystick_speed">Joystick sebességének módosítása</string>
+    <string name="brick_set_joystick_edge">A szélen a joystickos mozgás</string>
+    <string name="joystick_edge_stop">megáll</string>
+    <string name="joystick_edge_wrap">a másik oldalon tér vissza</string>
+    <string name="joystick_edge_leave">folytatódik</string>
+    <string name="brick_wait_until_joystick">Várj, amíg a joystickot</string>
+    <string name="joystick_state_touched">megérintik</string>
+    <string name="joystick_state_moved">elmozdítják</string>
+    <string name="joystick_state_released">elengedik</string>
+    <string name="brick_store_joystick_value">Joystick értékének mentése</string>
+    <string name="joystick_value_x">vízszintes helyzet</string>
+    <string name="joystick_value_y">függőleges helyzet</string>
+    <string name="joystick_value_direction">irány</string>
+    <string name="joystick_value_strength">erő</string>
+    <string name="joystick_in_variable">változóba</string>
+    <string name="brick_set_joystick_placement">Érintéskor a joystick</string>
+    <string name="joystick_placement_floating">az ujjhoz ugrik</string>
+    <string name="joystick_placement_following">követi az ujjat</string>
+    <string name="joystick_placement_fixed">a helyén marad</string>
+    <string name="brick_set_joystick_release">Elengedéskor a joystick karja</string>
+    <string name="joystick_release_stay">ott marad, ahol van</string>
+    <string name="joystick_release_center">visszatér középre</string>
+    <string name="brick_set_joystick_directions">Engedélyezd a joysticknak</string>
+    <string name="joystick_directions_all">minden irány</string>
+    <string name="joystick_directions_eight">8 irány</string>
+    <string name="joystick_directions_four">4 irány</string>
+    <string name="joystick_directions_horizontal">csak balra és jobbra</string>
+    <string name="joystick_directions_vertical">csak fel és le</string>
+    <string name="brick_set_joystick_dead_zone">Joystick holtterének beállítása</string>
+    <string name="brick_set_joystick_sensitivity">Joystick érzékenységének beállítása</string>
+    <string name="brick_set_joystick_enabled">Irányítás joystickkal</string>
+    <string name="brick_set_joystick_vibration">Joystick rezgése</string>
+    <string name="brick_move_joystick_knob">Joystick karjának mozgatása</string>
+    <string name="brick_set_joystick_size">Joystick méretének beállítása</string>
+    <string name="brick_set_joystick_transparency">Joystick átlátszóságának beállítása</string>
+    <string name="brick_set_joystick_color">Joystick színének beállítása</string>
+    <string name="brick_set_joystick_knob_color">Joystick karszínének beállítása</string>
+    <string name="brick_set_joystick_style">Joystick kinézetének beállítása</string>
+    <string name="joystick_style_arrows">nyilakkal</string>
+    <string name="joystick_style_plain">nyilak nélkül</string>
+    <string name="joystick_style_ring">csak gyűrű</string>
+    <string name="joystick_style_knob">csak kar</string>
+    <string name="brick_reset_joystick">Joystick visszaállítása</string>
+    <string name="brick_hide_all_joysticks">Minden joystick elrejtése</string>
+    <string name="category_video">Videó</string>
+    <string name="brick_play_video">Videó lejátszása</string>
+    <string name="brick_stop_video">Videó leállítása</string>
+    <string name="brick_pause_video">Videó szüneteltetése</string>
+    <string name="brick_resume_video">Videó folytatása</string>
+    <string name="brick_stop_all_videos">Minden videó leállítása</string>
+    <string name="brick_place_video">Videó elhelyezése</string>
+    <string name="brick_set_video_layer">Videó megjelenítése</string>
+    <string name="video_layer_front">az objektumok előtt</string>
+    <string name="video_layer_back">az objektumok mögött</string>
+    <string name="brick_set_video_transparency">Videó átlátszóságának beállítása</string>
+    <string name="brick_set_video_volume">Videó hangerejének beállítása</string>
+    <string name="brick_set_video_speed">Videó sebességének beállítása</string>
+    <string name="brick_set_video_repeat">Videó ismétlése</string>
+    <string name="brick_jump_in_video">Ugrás a videóban</string>
+    <string name="brick_store_video_value">Videó értékének mentése</string>
+    <string name="video_value_position">helyzet másodpercben</string>
+    <string name="video_value_length">hossz másodpercben</string>
+    <string name="video_value_playing">lejátszás alatt áll-e</string>
+    <string name="video_missing">Nincs „%1$s” azonosítójú videó. Add hozzá a projektfájlokhoz.</string>
+    <string name="video_unplayable">A(z) „%1$s” azonosítójú videó nem játszható le.</string>
+    <string name="project_files">Projektfájlok</string>
+    <string name="project_files_add">Fájl hozzáadása</string>
+    <string name="project_files_hint">Adj hozzá itt videókat vagy más fájlokat, és adj minden fájlnak azonosítót. A blokkok az azonosítója alapján találják meg a fájlt.</string>
+    <string name="project_files_id">ID</string>
+    <string name="project_files_change_id">Azonosító módosítása</string>
+    <string name="project_files_copy_id">Azonosító másolása</string>
+    <string name="project_files_replace">Fájl cseréje</string>
+    <string name="project_files_delete">Törlöd a(z) „%1$s” azonosítójú fájlt?</string>
+    <string name="project_files_delete_message">Az ilyen azonosítójú blokkok többé nem találják meg a fájlt.</string>
+    <string name="project_files_error">A fájlt nem sikerült menteni.</string>
+</resources>

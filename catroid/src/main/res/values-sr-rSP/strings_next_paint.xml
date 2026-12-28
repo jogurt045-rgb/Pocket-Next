@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Четкице</string>
+    <string name="brush_group_all">Све</string>
+    <string name="brush_group_basic">Основно</string>
+    <string name="brush_group_sketch">Скицирање</string>
+    <string name="brush_group_ink">Мастило</string>
+    <string name="brush_group_paint">Боја</string>
+    <string name="brush_group_air">Ваздушна четкица</string>
+    <string name="brush_group_light">Светло</string>
+    <string name="brush_group_nature">Природа</string>
+    <string name="brush_group_pattern">Шаре</string>
+    <string name="brush_group_stamp">Печати</string>
+    <string name="brush_pen">Перо</string>
+    <string name="brush_fineliner">Танки фломастер</string>
+    <string name="brush_ballpoint">Хемијска оловка</string>
+    <string name="brush_felt_tip">Фломастер</string>
+    <string name="brush_marker">Маркер</string>
+    <string name="brush_highlighter">Текст маркер</string>
+    <string name="brush_pencil">Оловка</string>
+    <string name="brush_mechanical_pencil">Техничка оловка</string>
+    <string name="brush_soft_pencil">Мека оловка</string>
+    <string name="brush_graphite">Графит</string>
+    <string name="brush_charcoal">Угаљ</string>
+    <string name="brush_chalk">Креда</string>
+    <string name="brush_crayon">Воштана бојица</string>
+    <string name="brush_pastel">Пастел</string>
+    <string name="brush_ink_pen">Наливперо</string>
+    <string name="brush_comic">Мастило за стрип</string>
+    <string name="brush_brush_pen">Четкица-перо</string>
+    <string name="brush_calligraphy">Калиграфија</string>
+    <string name="brush_broad_nib">Широко перо</string>
+    <string name="brush_quill">Гушчје перо</string>
+    <string name="brush_dry_ink">Суво мастило</string>
+    <string name="brush_ink_drops">Капи мастила</string>
+    <string name="brush_oil">Уљана боја</string>
+    <string name="brush_acrylic">Акрил</string>
+    <string name="brush_gouache">Гваш</string>
+    <string name="brush_wash">Лавирунг</string>
+    <string name="brush_dry_brush">Сува четкица</string>
+    <string name="brush_bristles">Длаке</string>
+    <string name="brush_fan">Лепезаста четкица</string>
+    <string name="brush_sponge">Сунђер</string>
+    <string name="brush_palette_knife">Сликарски нож</string>
+    <string name="brush_roller">Ваљак</string>
+    <string name="brush_airbrush">Ваздушна четкица</string>
+    <string name="brush_soft_round">Мека округла</string>
+    <string name="brush_spray_paint">Спреј</string>
+    <string name="brush_splatter">Прскање</string>
+    <string name="brush_smoke">Дим</string>
+    <string name="brush_clouds">Облаци</string>
+    <string name="brush_mist">Магла</string>
+    <string name="brush_neon">Неон</string>
+    <string name="brush_glow">Сјај</string>
+    <string name="brush_laser">Ласер</string>
+    <string name="brush_lightning">Муња</string>
+    <string name="brush_fire">Ватра</string>
+    <string name="brush_sparkles">Искрице</string>
+    <string name="brush_stardust">Звездана прашина</string>
+    <string name="brush_rainbow">Дуга</string>
+    <string name="brush_galaxy">Галаксија</string>
+    <string name="brush_grass">Трава</string>
+    <string name="brush_leaves">Лишће</string>
+    <string name="brush_vine">Лоза</string>
+    <string name="brush_flowers">Цвеће</string>
+    <string name="brush_petals">Латице</string>
+    <string name="brush_butterflies">Лептири</string>
+    <string name="brush_snow">Снег</string>
+    <string name="brush_rain">Киша</string>
+    <string name="brush_bubbles">Мехурићи</string>
+    <string name="brush_fur">Крзно</string>
+    <string name="brush_dashes">Цртице</string>
+    <string name="brush_dots">Тачке</string>
+    <string name="brush_double_line">Двострука линија</string>
+    <string name="brush_wave">Талас</string>
+    <string name="brush_zigzag">Цик-цак</string>
+    <string name="brush_braid">Плетеница</string>
+    <string name="brush_spring">Опруга</string>
+    <string name="brush_chain">Ланац</string>
+    <string name="brush_stitches">Шавови</string>
+    <string name="brush_rails">Шине</string>
+    <string name="brush_arrows">Стрелице</string>
+    <string name="brush_rings">Прстенови</string>
+    <string name="brush_hearts">Срца</string>
+    <string name="brush_stars">Звезде</string>
+    <string name="brush_confetti">Конфете</string>
+    <string name="brush_paws">Шапе</string>
+    <string name="brush_notes">Ноте</string>
+    <string name="brush_pixels">Пиксели</string>
+    <string name="brush_triangles">Троуглови</string>
+    <string name="button_vector">Вектор</string>
+    <string name="vector_select">Изабери облике</string>
+    <string name="vector_nodes">Уреди тачке</string>
+    <string name="vector_pen">Перо: додирни да додаш тачке</string>
+    <string name="vector_pencil">Цртај слободно</string>
+    <string name="vector_line">Линија</string>
+    <string name="vector_rectangle">Правоугаоник</string>
+    <string name="vector_ellipse">Елипса</string>
+    <string name="vector_triangle">Троугао</string>
+    <string name="vector_star">Звезда</string>
+    <string name="vector_heart">Срце</string>
+    <string name="vector_fill">Испуна</string>
+    <string name="vector_stroke">Контура</string>
+    <string name="vector_width">Ширина контуре</string>
+    <string name="vector_finish">Заврши путању</string>
+    <string name="vector_corner">Направи угао</string>
+    <string name="vector_smooth">Заглади</string>
+    <string name="vector_close_path">Затвори путању</string>
+    <string name="vector_open_path">Отвори путању</string>
+    <string name="vector_front">Помери напред</string>
+    <string name="vector_back">Помери назад</string>
+    <string name="vector_group">Групиши</string>
+    <string name="vector_ungroup">Разгрупиши</string>
+    <string name="vector_duplicate">Дуплирај</string>
+    <string name="vector_delete">Избриши</string>
+    <string name="svg_import">Увези SVG</string>
+    <string name="svg_export">Извези SVG</string>
+    <string name="svg_exported">SVG датотека је сачувана</string>
+    <string name="svg_error">Ова SVG датотека није могла да се отвори</string>
+    <string name="svg_export_error">SVG датотека није могла да се сачува</string>
+    <string name="svg_incomplete">Неки делови SVG датотеке, на пример текстови или ефекти, изостављени су</string>
+</resources>

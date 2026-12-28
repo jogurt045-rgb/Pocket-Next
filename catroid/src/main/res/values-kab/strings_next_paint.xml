@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Tifurciyin</string>
+    <string name="brush_group_all">Akk</string>
+    <string name="brush_group_basic">Igejdanen</string>
+    <string name="brush_group_sketch">Azenziɣ</string>
+    <string name="brush_group_ink">Lmidad</string>
+    <string name="brush_group_paint">Tiklut</string>
+    <string name="brush_group_air">Tafurcet n uzwu</string>
+    <string name="brush_group_light">Tafat</string>
+    <string name="brush_group_nature">Agama</string>
+    <string name="brush_group_pattern">Timudmiwin</string>
+    <string name="brush_group_stamp">Itebbaɛen</string>
+    <string name="brush_pen">Aseɣru</string>
+    <string name="brush_fineliner">Aseɣru azdad</string>
+    <string name="brush_ballpoint">Astilu</string>
+    <string name="brush_felt_tip">Aseɣru n lebda</string>
+    <string name="brush_marker">Amarkar</string>
+    <string name="brush_highlighter">Asebrureq</string>
+    <string name="brush_pencil">Akeryun</string>
+    <string name="brush_mechanical_pencil">Akeryun amikaniki</string>
+    <string name="brush_soft_pencil">Akeryun aleqqaq</string>
+    <string name="brush_graphite">Agrafit</string>
+    <string name="brush_charcoal">Tirgin</string>
+    <string name="brush_chalk">Tabacirt</string>
+    <string name="brush_crayon">Akeryun n tkir</string>
+    <string name="brush_pastel">Apastil</string>
+    <string name="brush_ink_pen">Aseɣru n lmidad</string>
+    <string name="brush_comic">Lmidad n tmacahutin</string>
+    <string name="brush_brush_pen">Aseɣru n tfurcet</string>
+    <string name="brush_calligraphy">Takaligrafit</string>
+    <string name="brush_broad_nib">Ixef ahrawan</string>
+    <string name="brush_quill">Tariect</string>
+    <string name="brush_dry_ink">Lmidad yekkawen</string>
+    <string name="brush_ink_drops">Timiqwa n lmidad</string>
+    <string name="brush_oil">Tiklut n zzit</string>
+    <string name="brush_acrylic">Akrilik</string>
+    <string name="brush_gouache">Aguwac</string>
+    <string name="brush_wash">Tiklut s waman</string>
+    <string name="brush_dry_brush">Tafurcet yekkawen</string>
+    <string name="brush_bristles">Anẓaden</string>
+    <string name="brush_fan">Tafurcet n tmenfett</string>
+    <string name="brush_sponge">Taḍuṭ n lebḥer</string>
+    <string name="brush_palette_knife">Tajenwit n tiklut</string>
+    <string name="brush_roller">Arulu</string>
+    <string name="brush_airbrush">Tafurcet n uzwu</string>
+    <string name="brush_soft_round">Aleqqaq amdewwer</string>
+    <string name="brush_spray_paint">Tiklut s ubuxxu</string>
+    <string name="brush_splatter">Aruci</string>
+    <string name="brush_smoke">Dexxan</string>
+    <string name="brush_clouds">Isigna</string>
+    <string name="brush_mist">Agu</string>
+    <string name="brush_neon">Aniyun</string>
+    <string name="brush_glow">Tamurriqt</string>
+    <string name="brush_laser">Lazir</string>
+    <string name="brush_lightning">Lebraq</string>
+    <string name="brush_fire">Times</string>
+    <string name="brush_sparkles">Ifeṭṭiwjen</string>
+    <string name="brush_stardust">Aɣebbar n yitran</string>
+    <string name="brush_rainbow">Tislit n wenẓar</string>
+    <string name="brush_galaxy">Tagalaksit</string>
+    <string name="brush_grass">Leḥcic</string>
+    <string name="brush_leaves">Iferrawen</string>
+    <string name="brush_vine">Tara</string>
+    <string name="brush_flowers">Ijeǧǧigen</string>
+    <string name="brush_petals">Iferrawen n yijeǧǧigen</string>
+    <string name="brush_butterflies">Iferṭeṭṭa</string>
+    <string name="brush_snow">Adfel</string>
+    <string name="brush_rain">Ageffur</string>
+    <string name="brush_bubbles">Tikusiwin</string>
+    <string name="brush_fur">Tadut</string>
+    <string name="brush_dashes">Ijerriḍen iwezlanen</string>
+    <string name="brush_dots">Tineqqiḍin</string>
+    <string name="brush_double_line">Ajerriḍ usligen</string>
+    <string name="brush_wave">Lmuja</string>
+    <string name="brush_zigzag">Zigzag</string>
+    <string name="brush_braid">Aẓeṭṭa n ucekkuḥ</string>
+    <string name="brush_spring">Taẓunt</string>
+    <string name="brush_chain">Asnasel</string>
+    <string name="brush_stitches">Tigniwin</string>
+    <string name="brush_rails">Iberdan n umaciw</string>
+    <string name="brush_arrows">Tineccabin</string>
+    <string name="brush_rings">Tixutam</string>
+    <string name="brush_hearts">Ulawen</string>
+    <string name="brush_stars">Itran</string>
+    <string name="brush_confetti">Akunfiti</string>
+    <string name="brush_paws">Iḍarren n yiɣersiwen</string>
+    <string name="brush_notes">Tizmilin</string>
+    <string name="brush_pixels">Ipiksilen</string>
+    <string name="brush_triangles">Ikerdisen</string>
+    <string name="button_vector">Abiktur</string>
+    <string name="vector_select">Fren talɣiwin</string>
+    <string name="vector_nodes">Ẓreg tineqqiḍin</string>
+    <string name="vector_pen">Aseɣru: sit akken ad ternuḍ tineqqiḍin</string>
+    <string name="vector_pencil">Suneɣ s tlelli</string>
+    <string name="vector_line">Ajerriḍ</string>
+    <string name="vector_rectangle">Asrem</string>
+    <string name="vector_ellipse">Tamellalt</string>
+    <string name="vector_triangle">Akerdis</string>
+    <string name="vector_star">Itri</string>
+    <string name="vector_heart">Ul</string>
+    <string name="vector_fill">Taččart</string>
+    <string name="vector_stroke">Tama</string>
+    <string name="vector_width">Tehri n tama</string>
+    <string name="vector_finish">Fakk abrid</string>
+    <string name="vector_corner">Err-it d tiɣmert</string>
+    <string name="vector_smooth">Sleggeɣ</string>
+    <string name="vector_close_path">Mdel abrid</string>
+    <string name="vector_open_path">Ldi abrid</string>
+    <string name="vector_front">Awi-t-id ɣer zdat</string>
+    <string name="vector_back">Azen-it ɣer deffir</string>
+    <string name="vector_group">Segrew</string>
+    <string name="vector_ungroup">Kkes agraw</string>
+    <string name="vector_duplicate">Sleg</string>
+    <string name="vector_delete">Kkes</string>
+    <string name="svg_import">Kter SVG</string>
+    <string name="svg_export">Sifeḍ SVG</string>
+    <string name="svg_exported">Afaylu SVG yettwasekles</string>
+    <string name="svg_error">Afaylu-a SVG ur yezmir ara ad yeldi</string>
+    <string name="svg_export_error">Afaylu SVG ur yezmir ara ad yettwasekles</string>
+    <string name="svg_incomplete">Kra n yiḥricen n ufaylu SVG, am yiḍrisen neɣ isemdayen, ttwaǧǧen</string>
+</resources>

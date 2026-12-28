@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">ფუნჯები</string>
+    <string name="brush_group_all">ყველა</string>
+    <string name="brush_group_basic">ძირითადი</string>
+    <string name="brush_group_sketch">ესკიზი</string>
+    <string name="brush_group_ink">მელანი</string>
+    <string name="brush_group_paint">საღებავი</string>
+    <string name="brush_group_air">აეროგრაფი</string>
+    <string name="brush_group_light">სინათლე</string>
+    <string name="brush_group_nature">ბუნება</string>
+    <string name="brush_group_pattern">ნახატები</string>
+    <string name="brush_group_stamp">შტამპები</string>
+    <string name="brush_pen">კალამი</string>
+    <string name="brush_fineliner">წვრილი კალამი</string>
+    <string name="brush_ballpoint">ბურთულიანი კალამი</string>
+    <string name="brush_felt_tip">ფლომასტერი</string>
+    <string name="brush_marker">მარკერი</string>
+    <string name="brush_highlighter">ტექსტმარკერი</string>
+    <string name="brush_pencil">ფანქარი</string>
+    <string name="brush_mechanical_pencil">მექანიკური ფანქარი</string>
+    <string name="brush_soft_pencil">რბილი ფანქარი</string>
+    <string name="brush_graphite">გრაფიტი</string>
+    <string name="brush_charcoal">ნახშირი</string>
+    <string name="brush_chalk">ცარცი</string>
+    <string name="brush_crayon">ცვილის ფანქარი</string>
+    <string name="brush_pastel">პასტელი</string>
+    <string name="brush_ink_pen">მელნის კალამი</string>
+    <string name="brush_comic">კომიქსის მელანი</string>
+    <string name="brush_brush_pen">ფუნჯ-კალამი</string>
+    <string name="brush_calligraphy">კალიგრაფია</string>
+    <string name="brush_broad_nib">ფართო წვერი</string>
+    <string name="brush_quill">ბატის ფრთა</string>
+    <string name="brush_dry_ink">მშრალი მელანი</string>
+    <string name="brush_ink_drops">მელნის წვეთები</string>
+    <string name="brush_oil">ზეთის საღებავი</string>
+    <string name="brush_acrylic">აკრილი</string>
+    <string name="brush_gouache">გუაში</string>
+    <string name="brush_wash">გარეცხილი</string>
+    <string name="brush_dry_brush">მშრალი ფუნჯი</string>
+    <string name="brush_bristles">ჯაგარი</string>
+    <string name="brush_fan">მარაო-ფუნჯი</string>
+    <string name="brush_sponge">ღრუბელი</string>
+    <string name="brush_palette_knife">პალიტრის დანა</string>
+    <string name="brush_roller">ლილვაკი</string>
+    <string name="brush_airbrush">აეროგრაფი</string>
+    <string name="brush_soft_round">რბილი მრგვალი</string>
+    <string name="brush_spray_paint">სპრეი</string>
+    <string name="brush_splatter">შხეფები</string>
+    <string name="brush_smoke">კვამლი</string>
+    <string name="brush_clouds">ღრუბლები</string>
+    <string name="brush_mist">ნისლი</string>
+    <string name="brush_neon">ნეონი</string>
+    <string name="brush_glow">ნათება</string>
+    <string name="brush_laser">ლაზერი</string>
+    <string name="brush_lightning">ელვა</string>
+    <string name="brush_fire">ცეცხლი</string>
+    <string name="brush_sparkles">ნაპერწკლები</string>
+    <string name="brush_stardust">ვარსკვლავური მტვერი</string>
+    <string name="brush_rainbow">ცისარტყელა</string>
+    <string name="brush_galaxy">გალაქტიკა</string>
+    <string name="brush_grass">ბალახი</string>
+    <string name="brush_leaves">ფოთლები</string>
+    <string name="brush_vine">ვაზი</string>
+    <string name="brush_flowers">ყვავილები</string>
+    <string name="brush_petals">ფურცლები</string>
+    <string name="brush_butterflies">პეპლები</string>
+    <string name="brush_snow">თოვლი</string>
+    <string name="brush_rain">წვიმა</string>
+    <string name="brush_bubbles">ბუშტუკები</string>
+    <string name="brush_fur">ბეწვი</string>
+    <string name="brush_dashes">ტირეები</string>
+    <string name="brush_dots">წერტილები</string>
+    <string name="brush_double_line">ორმაგი ხაზი</string>
+    <string name="brush_wave">ტალღა</string>
+    <string name="brush_zigzag">ზიგზაგი</string>
+    <string name="brush_braid">ნაწნავი</string>
+    <string name="brush_spring">ზამბარა</string>
+    <string name="brush_chain">ჯაჭვი</string>
+    <string name="brush_stitches">ნაკერები</string>
+    <string name="brush_rails">ლიანდაგი</string>
+    <string name="brush_arrows">ისრები</string>
+    <string name="brush_rings">რგოლები</string>
+    <string name="brush_hearts">გულები</string>
+    <string name="brush_stars">ვარსკვლავები</string>
+    <string name="brush_confetti">კონფეტი</string>
+    <string name="brush_paws">თათები</string>
+    <string name="brush_notes">ნოტები</string>
+    <string name="brush_pixels">პიქსელები</string>
+    <string name="brush_triangles">სამკუთხედები</string>
+    <string name="button_vector">ვექტორი</string>
+    <string name="vector_select">აირჩიე ფიგურები</string>
+    <string name="vector_nodes">შეცვალე წერტილები</string>
+    <string name="vector_pen">კალამი: შეეხე წერტილის დასამატებლად</string>
+    <string name="vector_pencil">თავისუფლად ხატვა</string>
+    <string name="vector_line">ხაზი</string>
+    <string name="vector_rectangle">მართკუთხედი</string>
+    <string name="vector_ellipse">ელიფსი</string>
+    <string name="vector_triangle">სამკუთხედი</string>
+    <string name="vector_star">ვარსკვლავი</string>
+    <string name="vector_heart">გული</string>
+    <string name="vector_fill">შევსება</string>
+    <string name="vector_stroke">კონტური</string>
+    <string name="vector_width">კონტურის სისქე</string>
+    <string name="vector_finish">დაასრულე ბილიკი</string>
+    <string name="vector_corner">გააკეთე კუთხე</string>
+    <string name="vector_smooth">გააგლუვე</string>
+    <string name="vector_close_path">დახურე ბილიკი</string>
+    <string name="vector_open_path">გახსენი ბილიკი</string>
+    <string name="vector_front">წინ გადმოტანა</string>
+    <string name="vector_back">უკან გადატანა</string>
+    <string name="vector_group">დაჯგუფება</string>
+    <string name="vector_ungroup">დაშლა</string>
+    <string name="vector_duplicate">დუბლირება</string>
+    <string name="vector_delete">წაშლა</string>
+    <string name="svg_import">SVG-ის იმპორტი</string>
+    <string name="svg_export">SVG-ის ექსპორტი</string>
+    <string name="svg_exported">SVG ფაილი შენახულია</string>
+    <string name="svg_error">ამ SVG ფაილის გახსნა ვერ მოხერხდა</string>
+    <string name="svg_export_error">SVG ფაილის შენახვა ვერ მოხერხდა</string>
+    <string name="svg_incomplete">SVG ფაილის ზოგი ნაწილი, მაგალითად ტექსტები ან ეფექტები, გამოტოვებულია</string>
+</resources>

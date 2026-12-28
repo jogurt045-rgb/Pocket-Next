@@ -43,6 +43,7 @@ import org.catrobat.catroid.formulaeditor.UserVariable
 import org.catrobat.catroid.io.StorageOperations
 import org.catrobat.catroid.io.XstreamSerializer
 import org.catrobat.catroid.io.ZipArchiver
+import org.catrobat.catroid.projectfiles.ProjectFiles
 import org.catrobat.catroid.utils.ToastUtil
 import java.io.File
 import java.io.FileNotFoundException
@@ -90,7 +91,19 @@ class ImportProjectHelper(
                             currentScene!!.project.broadcastMessageContainer.broadcastMessages)
 
         currentScene?.project?.broadcastMessageContainer?.update()
+        copyProjectFiles()
         return newSprite
+    }
+
+    /** The bricks of the object may use files of its project, for example videos. */
+    private fun copyProjectFiles() {
+        val source = newProject?.directory ?: return
+        val destination = currentScene?.project?.directory ?: return
+        try {
+            ProjectFiles(destination).addMissingFrom(ProjectFiles(source))
+        } catch (exception: IOException) {
+            Log.e(TAG, "Copying the project files failed", exception)
+        }
     }
 
     fun addGlobalsToProject(globalList: List<Any>, globalsToAdd: List<Any>) {

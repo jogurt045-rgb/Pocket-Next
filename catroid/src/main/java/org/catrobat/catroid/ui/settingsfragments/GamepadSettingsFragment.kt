@@ -30,6 +30,7 @@ import android.preference.PreferenceFragment
 import android.view.KeyEvent
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import org.catrobat.catroid.R
 import org.catrobat.catroid.stage.gamepad.GamepadFaceButtonLayout
 import org.catrobat.catroid.stage.gamepad.reportedGamepadButton
@@ -71,7 +72,7 @@ class GamepadSettingsFragment : PreferenceFragment() {
      */
     private fun showDetectionDialog() {
         val context = activity ?: return
-        detectionDialog = AlertDialog.Builder(context)
+        detectionDialog = MaterialAlertDialogBuilder(context)
             .setTitle(R.string.preference_title_gamepad_detect_face_buttons)
             .setMessage(R.string.dialog_gamepad_detect_face_buttons)
             .setNegativeButton(R.string.cancel, null)

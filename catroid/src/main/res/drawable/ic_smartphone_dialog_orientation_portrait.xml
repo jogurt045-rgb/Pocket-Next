@@ -28,6 +28,6 @@
     android:viewportWidth="104"
     android:autoMirrored="true">
     <path
-        android:fillColor="#E6E6E6"
+        android:fillColor="@color/toolbar_icons"
         android:pathData="M87.389,19.967l-72.824,-0.074c-8.012,0 -14.565,6.553 -14.565,14.564L0,165.543c0,8.006 6.553,14.564 14.565,14.564h72.824c8.008,0 14.564,-6.559 14.564,-14.564L101.953,34.457C101.953,26.446 95.397,19.967 87.389,19.967zM87.389,150.977h-72.824L14.565,49.023h72.824L87.389,150.977z"/>
 </vector>

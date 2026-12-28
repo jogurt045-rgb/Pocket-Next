@@ -29,6 +29,7 @@ import android.preference.PreferenceManager;
 import android.view.View;
 import android.widget.TextView;
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.google.android.material.snackbar.Snackbar;
 
 import org.catrobat.catroid.R;
@@ -39,7 +40,6 @@ import java.util.HashSet;
 import java.util.Set;
 
 import androidx.annotation.StringRes;
-import androidx.appcompat.app.AlertDialog;
 import androidx.core.content.ContextCompat;
 
 import static org.catrobat.catroid.common.SharedPreferenceKeys.DISABLE_HINTS_DIALOG_SHOWN_PREFERENCE_KEY;
@@ -95,12 +95,12 @@ public final class SnackbarUtil {
 			}
 		});
 
-		snackbar.setActionTextColor(ContextCompat.getColor(activity, R.color.solid_black));
+		snackbar.setActionTextColor(ContextCompat.getColor(activity, R.color.md_inverse_primary));
 		View snackbarView = snackbar.getView();
 		TextView textView = snackbarView.findViewById(com.google.android.material.R.id.snackbar_text);
 		textView.setMaxLines(MAX_LINES);
-		textView.setTextColor(ContextCompat.getColor(activity, R.color.solid_white));
-		snackbarView.setBackgroundColor(ContextCompat.getColor(activity, R.color.snackbar));
+		textView.setTextColor(ContextCompat.getColor(activity, R.color.md_inverse_on_surface));
+		snackbar.setBackgroundTint(ContextCompat.getColor(activity, R.color.snackbar));
 		snackbar.show();
 	}
 
@@ -138,7 +138,7 @@ public final class SnackbarUtil {
 	}
 
 	public static boolean showDisableHintsDialog(final Activity activity, @StringRes int resourceId) {
-		new AlertDialog.Builder(activity)
+		new MaterialAlertDialogBuilder(activity)
 			.setTitle(R.string.dialog_disable_hints_title)
 			.setMessage(R.string.dialog_disable_hints_text)
 			.setPositiveButton(R.string.dialog_disable_hints_button_show,

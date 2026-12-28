@@ -30,6 +30,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.LinearLayout;
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import org.catrobat.catroid.R;
 import org.catrobat.catroid.io.asynctask.ProjectLoader;
 import org.catrobat.catroid.scratchconverter.protocol.Job;
@@ -45,7 +46,6 @@ import org.catrobat.catroid.utils.ToastUtil;
 import java.io.File;
 
 import androidx.annotation.Nullable;
-import androidx.appcompat.app.AlertDialog;
 import androidx.fragment.app.Fragment;
 import androidx.recyclerview.widget.RecyclerView;
 
@@ -113,7 +113,7 @@ public class ScratchProgramsFragment extends Fragment implements
 		}
 
 		if (item.getDownloadState() == Job.DownloadState.DOWNLOADING) {
-			new AlertDialog.Builder(getActivity())
+			new MaterialAlertDialogBuilder(getActivity())
 					.setTitle(R.string.warning)
 					.setMessage(R.string.error_cannot_open_currently_downloading_scratch_program)
 					.setNeutralButton(R.string.close, null)
@@ -123,7 +123,7 @@ public class ScratchProgramsFragment extends Fragment implements
 		}
 
 		if (item.getDownloadState() == Job.DownloadState.NOT_READY || item.getDownloadState() == Job.DownloadState.CANCELED) {
-			new AlertDialog.Builder(getContext())
+			new MaterialAlertDialogBuilder(getContext())
 					.setTitle(R.string.warning)
 					.setMessage(R.string.error_cannot_open_not_yet_downloaded_scratch_program)
 					.setNeutralButton(R.string.close, null)
@@ -136,7 +136,7 @@ public class ScratchProgramsFragment extends Fragment implements
 				FileMetaDataExtractor.encodeSpecialCharsForFileSystem(item.getTitle()));
 
 		if (!projectDir.exists()) {
-			new AlertDialog.Builder(getContext())
+			new MaterialAlertDialogBuilder(getContext())
 					.setTitle(R.string.warning)
 					.setMessage(R.string.error_cannot_open_not_existing_scratch_program)
 					.setNeutralButton(R.string.close, null)

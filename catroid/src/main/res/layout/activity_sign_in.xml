@@ -48,20 +48,20 @@
 
         <Button
             android:id="@+id/sign_in_login"
-            style="@style/Widget.AppCompat.Button.Borderless"
+            style="@style/Widget.Material3Expressive.Button.TonalButton"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/login"
-            android:textSize="?attr/x_large"
+            android:textSize="?attr/large"
             android:onClick="onButtonClick"/>
 
         <Button
             android:id="@+id/sign_in_register"
-            style="@style/Widget.AppCompat.Button.Borderless"
+            style="@style/Widget.Material3Expressive.Button.TonalButton"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/register"
-            android:textSize="?attr/x_large"
+            android:textSize="?attr/large"
             android:onClick="onButtonClick"/>
 
         <LinearLayout

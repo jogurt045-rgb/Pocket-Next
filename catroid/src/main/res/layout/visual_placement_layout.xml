@@ -39,8 +39,8 @@
             android:id="@+id/transparent_toolbar"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="#60002B3B"
-            app:titleTextAppearance="@color/solid_white" />
+            android:background="@drawable/toolbar_scrim_background"
+            app:titleTextAppearance="@style/ToolbarTitle" />
         
     </FrameLayout>
 

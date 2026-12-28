@@ -37,7 +37,7 @@
             android:layout_width="wrap_content"
             android:layout_height="match_parent"
             android:src="?attr/homeAsUpIndicator"
-            app:tint="@color/solid_white"
+            app:tint="@color/toolbar_icons"
             tools:ignore="ContentDescription" />
 
         <EditText
@@ -50,7 +50,7 @@
             android:inputType="text"
             android:importantForAutofill="no"
             android:imeOptions="actionSearch"
-            android:textColor="@color/solid_white" />
+            android:textColor="@color/dialog_title_and_text_view" />
 
         <FrameLayout
             android:layout_width="wrap_content"
@@ -79,7 +79,7 @@
                     android:layout_height="match_parent"
                     android:src="@drawable/ic_search"
                     style="?attr/actionButtonStyle"
-                    app:tint="@color/solid_white"
+                    app:tint="@color/toolbar_icons"
                     tools:ignore="ContentDescription" />
 
                 <ImageView
@@ -88,7 +88,7 @@
                     android:layout_height="match_parent"
                     android:src="@drawable/ic_keyboard_toggle_caret_up"
                     android:visibility="gone"
-                    app:tint="@color/solid_white"
+                    app:tint="@color/toolbar_icons"
                     style="?attr/actionButtonStyle"
                     tools:ignore="ContentDescription" />
 
@@ -98,7 +98,7 @@
                     android:layout_height="match_parent"
                     android:src="@drawable/ic_keyboard_toggle_caret_down"
                     android:visibility="gone"
-                    app:tint="@color/solid_white"
+                    app:tint="@color/toolbar_icons"
                     style="?attr/actionButtonStyle"
                     tools:ignore="ContentDescription" />
             </LinearLayout>

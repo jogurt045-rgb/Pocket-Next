@@ -34,12 +34,12 @@ import android.view.View
 import android.view.ViewGroup
 
 import androidx.annotation.VisibleForTesting
-import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.FragmentActivity
 import androidx.recyclerview.widget.RecyclerView
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import org.catrobat.catroid.CatroidApplication
 import org.catrobat.catroid.ProjectManager
 import org.catrobat.catroid.R
@@ -359,7 +359,7 @@ class CategoryListFragment : Fragment(), CategoryListRVAdapter.OnItemClickListen
         for (i in selectableSprites.indices) {
             selectableSpriteNames[i] = selectableSprites[i].name
         }
-        AlertDialog.Builder(requireContext()).setTitle(R.string.formula_editor_function_collision)
+        MaterialAlertDialogBuilder(requireContext()).setTitle(R.string.formula_editor_function_collision)
             .setItems(
                 selectableSpriteNames
             ) { _, which: Int ->

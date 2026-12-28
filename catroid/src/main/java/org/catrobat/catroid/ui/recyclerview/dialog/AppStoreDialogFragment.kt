@@ -30,6 +30,7 @@ import android.view.View
 import android.widget.TextView
 import androidx.appcompat.app.AlertDialog
 import androidx.fragment.app.DialogFragment
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import org.catrobat.catroid.R
 import org.catrobat.catroid.common.Constants
 
@@ -64,7 +65,7 @@ class AppStoreDialogFragment : DialogFragment() {
             Extension.PHIRO -> getString(R.string.preference_phiro_dialog_text)
         }
 
-        val builder: AlertDialog.Builder = AlertDialog.Builder(requireActivity())
+        val builder: AlertDialog.Builder = MaterialAlertDialogBuilder(requireActivity())
             .setTitle(getString(R.string.preference_dialog_use_full_features))
             .setView(view)
             .setNegativeButton(R.string.cancel_button_text, null)

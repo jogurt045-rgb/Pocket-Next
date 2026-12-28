@@ -29,7 +29,7 @@ import android.view.View
 import android.widget.RadioButton
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
-import com.google.android.material.switchmaterial.SwitchMaterial
+import com.google.android.material.materialswitch.MaterialSwitch
 import com.google.android.material.textfield.TextInputLayout
 import org.catrobat.catroid.R
 import org.catrobat.catroid.common.Constants
@@ -112,7 +112,7 @@ class NewProjectDialogStitchEduTest {
         val portraitRadio = view.findViewById<RadioButton>(R.id.portrait_radio_button)
         val stitchEduDescription = view.findViewById<TextView>(R.id.stitchedu_description)
         val input = view.findViewById<TextInputLayout>(R.id.input)
-        val exampleSwitch = view.findViewById<SwitchMaterial>(R.id.example_project_switch)
+        val exampleSwitch = view.findViewById<MaterialSwitch>(R.id.example_project_switch)
 
         if (StitchEduHelper.isStitchEduSupported) {
             assertEquals(View.VISIBLE, stitchEduRadio.visibility)

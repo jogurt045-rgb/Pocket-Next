@@ -38,8 +38,8 @@ import android.util.Log
 import android.view.KeyEvent
 import android.view.Menu
 import android.view.MenuItem
-import androidx.appcompat.app.AlertDialog
 import androidx.core.text.HtmlCompat
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import org.catrobat.catroid.BuildConfig
 import org.catrobat.catroid.ProjectManager
 import org.catrobat.catroid.R
@@ -127,7 +127,7 @@ class MainMenuActivity : BaseCastActivity(), ProjectLoadListener {
             Html.fromHtml(termsOfUseUrl)
         }
 
-        AlertDialog.Builder(this)
+        MaterialAlertDialogBuilder(this)
             .setNegativeButton(R.string.decline) { _, _ -> handleDeclinedPrivacyPolicyButton() }
             .setPositiveButton(R.string.accept) { _, _ -> handleAgreedToPrivacyPolicyButton() }
             .setCancelable(false)
@@ -174,7 +174,7 @@ class MainMenuActivity : BaseCastActivity(), ProjectLoadListener {
             Html.fromHtml(linkString)
         }
 
-        AlertDialog.Builder(this)
+        MaterialAlertDialogBuilder(this)
             .setView(dialogView)
             .setPositiveButton(R.string.ok) { _, _ -> showTermsOfUseDialog() }
             .setCancelable(false)

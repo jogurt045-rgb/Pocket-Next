@@ -28,6 +28,7 @@ import android.content.Context;
 import android.content.DialogInterface;
 import android.widget.EditText;
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.google.android.material.textfield.TextInputLayout;
 
 import org.catrobat.catroid.ProjectManager;
@@ -46,7 +47,7 @@ public final class TextInputDialog extends AlertDialog {
 		super(context);
 	}
 
-	public static class Builder extends AlertDialog.Builder {
+	public static class Builder extends MaterialAlertDialogBuilder {
 
 		@Nullable
 		private String hint;

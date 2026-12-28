@@ -112,7 +112,7 @@ android:paddingBottom="@dimen/dialog_content_area_padding_top">
                  android:text="@string/add_look_empty_object"
                  android:textSize="?attr/medium"
                  app:drawableTopCompat="@drawable/ic_plus"
-                 app:drawableTint="@color/solid_white" />
+                 app:drawableTint="@color/toolbar_icons" />
 
             <TextView
                 android:id="@+id/dialog_new_look_from_local"

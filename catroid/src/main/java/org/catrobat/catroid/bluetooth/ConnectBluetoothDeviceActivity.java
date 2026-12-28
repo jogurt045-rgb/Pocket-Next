@@ -48,6 +48,7 @@ import android.widget.ListAdapter;
 import android.widget.ListView;
 import android.widget.TextView;
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
 
 import org.catrobat.catroid.R;
@@ -67,7 +68,6 @@ import java.io.InputStream;
 import java.io.OutputStream;
 import java.util.Set;
 
-import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 
 import static android.bluetooth.BluetoothDevice.DEVICE_TYPE_CLASSIC;
@@ -361,7 +361,7 @@ public class ConnectBluetoothDeviceActivity extends AppCompatActivity {
 	private void showMultiplayerInformationDialog() {
 		View view = View.inflate(this, R.layout.dialog_multiplayer_bluetooth, null);
 
-		new AlertDialog.Builder(this)
+		new MaterialAlertDialogBuilder(this)
 				.setCancelable(false)
 				.setNegativeButton(getString(R.string.got_it), (dialog, which) -> {
 					PreferenceManager.getDefaultSharedPreferences(this)

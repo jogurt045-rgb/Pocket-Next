@@ -28,9 +28,9 @@ import android.os.Bundle
 import android.text.Html
 import android.text.method.LinkMovementMethod
 import android.view.LayoutInflater
-import androidx.appcompat.app.AlertDialog
 import androidx.core.text.HtmlCompat
 import androidx.fragment.app.DialogFragment
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import org.catrobat.catroid.R
 import org.catrobat.catroid.common.Constants
 import org.catrobat.catroid.databinding.DialogTermsOfUseBinding
@@ -49,7 +49,7 @@ class TermsOfUseDialogFragment : DialogFragment() {
         termsOfUseUrlTextView.movementMethod = LinkMovementMethod.getInstance()
 
         val termsOfUseUrlStringText = getString(R.string.dialog_terms_of_use_link_text)
-        val termsOfUseDialogBuilder = AlertDialog.Builder(
+        val termsOfUseDialogBuilder = MaterialAlertDialogBuilder(
             requireActivity()
         )
             .setView(binding.root)

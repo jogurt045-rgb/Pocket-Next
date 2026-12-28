@@ -26,6 +26,7 @@ package org.catrobat.catroid.ui.recyclerview.dialog;
 import android.content.Context;
 import android.content.DialogInterface;
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import org.catrobat.catroid.ProjectManager;
 import org.catrobat.catroid.R;
 import org.catrobat.catroid.content.Scene;
@@ -39,7 +40,7 @@ public final class PlaySceneDialog extends AlertDialog {
 		super(context);
 	}
 
-	public static class Builder extends AlertDialog.Builder {
+	public static class Builder extends MaterialAlertDialogBuilder {
 
 		public Builder(@NonNull Context context) {
 			super(context);

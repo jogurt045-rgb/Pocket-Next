@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+
+    <!-- Material 3 color roles: brand fallback, dark scheme. On Android 12+ see values-night-v31. -->
+    <color name="md_primary">#55D6F3</color>
+    <color name="md_on_primary">#003640</color>
+    <color name="md_primary_container">#004E5C</color>
+    <color name="md_on_primary_container">#AEECFF</color>
+    <color name="md_inverse_primary">#00687A</color>
+    <color name="md_secondary">#B2CBD2</color>
+    <color name="md_on_secondary">#1D343A</color>
+    <color name="md_secondary_container">#334A51</color>
+    <color name="md_on_secondary_container">#CEE7EE</color>
+    <color name="md_tertiary">#FFB870</color>
+    <color name="md_on_tertiary">#4A2800</color>
+    <color name="md_tertiary_container">#693C00</color>
+    <color name="md_on_tertiary_container">#FFDCBE</color>
+    <color name="md_surface">#0E1416</color>
+    <color name="md_on_surface">#DEE3E5</color>
+    <color name="md_surface_variant">#3F484B</color>
+    <color name="md_on_surface_variant">#BFC8CB</color>
+    <color name="md_inverse_surface">#DEE3E5</color>
+    <color name="md_inverse_on_surface">#2B3133</color>
+    <color name="md_surface_bright">#343A3C</color>
+    <color name="md_surface_dim">#0E1416</color>
+    <color name="md_surface_container">#1B2122</color>
+    <color name="md_surface_container_low">#171D1E</color>
+    <color name="md_surface_container_lowest">#090F11</color>
+    <color name="md_surface_container_high">#252B2D</color>
+    <color name="md_surface_container_highest">#303638</color>
+    <color name="md_outline">#899295</color>
+    <color name="md_outline_variant">#3F484B</color>
+    <color name="md_error">#FFB4AB</color>
+    <color name="md_on_error">#690005</color>
+    <color name="md_error_container">#93000A</color>
+    <color name="md_on_error_container">#FFDAD6</color>
+
+</resources>

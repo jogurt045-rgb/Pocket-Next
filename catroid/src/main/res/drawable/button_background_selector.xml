@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
   ~ Catroid: An on-device visual programming system for Android devices
-  ~ Copyright (C) 2010-2025 The Catrobat Team
+  ~ Copyright (C) 2010-2026 The Catrobat Team
   ~ (<http://developer.catrobat.org/credits>)
   ~
   ~ This program is free software: you can redistribute it and/or modify
@@ -21,18 +21,14 @@
   ~ You should have received a copy of the GNU Affero General Public License
   ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
   -->
-<selector xmlns:android="http://schemas.android.com/apk/res/android">
+<!-- Material 3 Expressive list item: tonal container whose corners morph while it is pressed -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:exitFadeDuration="200">
     <item
         android:state_pressed="true"
         android:drawable="@drawable/button_background_pressed" />
     <item
-        android:state_focused="true"
-        android:drawable="@drawable/button_background" />
-    <item
-        android:state_hovered="true"
-        android:drawable="@drawable/button_background" />
-
+        android:state_activated="true"
+        android:drawable="@drawable/button_background_pressed" />
     <item android:drawable="@drawable/button_background" />
 </selector>
-
-

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
   ~ Catroid: An on-device visual programming system for Android devices
-  ~ Copyright (C) 2010-2025 The Catrobat Team
+  ~ Copyright (C) 2010-2026 The Catrobat Team
   ~ (<http://developer.catrobat.org/credits>)
   ~
   ~ This program is free software: you can redistribute it and/or modify
@@ -21,30 +21,11 @@
   ~ You should have received a copy of the GNU Affero General Public License
   ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
   -->
-
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:aapt="http://schemas.android.com/aapt"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:width="348dp"
-    android:height="90dp"
-    android:viewportWidth="348"
-    android:viewportHeight="71.941"
-    tools:ignore="VectorRaster">
-
-<path
-    android:pathData="M0,2h348v87h-348z"
-    android:fillColor="@color/brick_color_winered"/>
-<path
-    android:pathData="M0,2h348v1h-348z"
-    android:strokeAlpha="0.4"
-    android:fillColor="#fff"
-    android:fillAlpha="0.4"/>
-<path
-    android:pathData="M0,1h348v1h-348z"
-    android:strokeAlpha="0.75"
-    android:fillColor="#383838"
-    android:fillAlpha="0.75"/>
-<path
-    android:pathData="M0,87h348v1h-348z"
-    android:fillColor="#222222"/>
-</vector>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="12dp" android:right="12dp" android:top="4dp" android:bottom="4dp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/brick_color_winered" />
+            <corners android:radius="28dp" />
+        </shape>
+    </item>
+</layer-list>

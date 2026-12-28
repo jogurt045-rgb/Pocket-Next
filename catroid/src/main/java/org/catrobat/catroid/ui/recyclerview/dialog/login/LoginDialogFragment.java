@@ -34,6 +34,7 @@ import android.widget.CheckBox;
 import android.widget.CompoundButton;
 import android.widget.EditText;
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.google.android.material.textfield.TextInputLayout;
 
 import org.catrobat.catroid.R;
@@ -90,7 +91,7 @@ public class LoginDialogFragment extends DialogFragment {
 			}
 		});
 
-		alertDialog = new AlertDialog.Builder(getActivity())
+		alertDialog = new MaterialAlertDialogBuilder(getActivity())
 				.setTitle(R.string.login)
 				.setView(view)
 				.setPositiveButton(R.string.login, null)

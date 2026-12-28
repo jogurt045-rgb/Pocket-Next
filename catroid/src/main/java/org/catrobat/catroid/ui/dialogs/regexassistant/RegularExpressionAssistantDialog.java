@@ -25,6 +25,7 @@ package org.catrobat.catroid.ui.dialogs.regexassistant;
 
 import android.content.Context;
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import org.catrobat.catroid.R;
 import org.catrobat.catroid.web.WebpageUtils;
 
@@ -48,7 +49,7 @@ public class RegularExpressionAssistantDialog {
 	}
 
 	public void createAssistant() {
-		AlertDialog.Builder builder = new AlertDialog.Builder(context);
+		AlertDialog.Builder builder = new MaterialAlertDialogBuilder(context);
 
 		builder.setTitle(R.string.formula_editor_dialog_regular_expression_assistant_title);
 		builder.setNegativeButton(R.string.help, (dialog, id) -> WebpageUtils.openWikiPage(context));

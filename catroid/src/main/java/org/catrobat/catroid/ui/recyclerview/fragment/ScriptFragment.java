@@ -39,6 +39,7 @@ import android.view.ViewGroup;
 import android.view.inputmethod.InputMethodManager;
 import android.widget.ListAdapter;
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import org.catrobat.catroid.BuildConfig;
 import org.catrobat.catroid.ProjectManager;
 import org.catrobat.catroid.R;
@@ -98,7 +99,6 @@ import androidx.annotation.IntDef;
 import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.appcompat.app.ActionBar;
-import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentTransaction;
@@ -651,7 +651,7 @@ public class ScriptFragment extends ListFragment implements ActionMode.Callback,
 		View brickView = brick.getView(getContext());
 		brick.disableSpinners();
 
-		new AlertDialog.Builder(getContext()).setCustomTitle(brickView).setAdapter(arrayAdapter, new DialogInterface.OnClickListener() {
+		new MaterialAlertDialogBuilder(getContext()).setCustomTitle(brickView).setAdapter(arrayAdapter, new DialogInterface.OnClickListener() {
 			@Override
 			public void onClick(DialogInterface dialog, int which) {
 				handleContextMenuItemClick(options.get(which), brick, position);
@@ -802,7 +802,7 @@ public class ScriptFragment extends ListFragment implements ActionMode.Callback,
 
 	private void showBackpackModeChooser() {
 		CharSequence[] items = new CharSequence[] {getString(R.string.pack), getString(R.string.unpack)};
-		new AlertDialog.Builder(getContext()).setTitle(R.string.backpack_title).setItems(items, (dialog, which) -> {
+		new MaterialAlertDialogBuilder(getContext()).setTitle(R.string.backpack_title).setItems(items, (dialog, which) -> {
 			switch (which) {
 				case 0:
 					if (adapter.getItems().size() == 1) {

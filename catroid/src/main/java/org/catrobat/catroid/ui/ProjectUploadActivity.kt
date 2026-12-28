@@ -22,6 +22,7 @@
  */
 package org.catrobat.catroid.ui
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
@@ -209,7 +210,7 @@ open class ProjectUploadActivity : BaseActivity(),
                 FileMetaDataExtractor.getSizeAsString(project.directory, this),
                 maxSizeMb.toString()
             )
-            binding.projectSizeView.setTextColor(getColor(android.R.color.holo_red_dark))
+            binding.projectSizeView.setTextColor(getColor(R.color.md_error))
             setShowProgressBar(false)
             setNextButtonEnabled(false)
             return
@@ -245,7 +246,7 @@ open class ProjectUploadActivity : BaseActivity(),
         )
         dialogUploadUnchangedProjectBinding.unchangedUploadUrl.text = Html.fromHtml(warningURL)
 
-        val alertDialog = AlertDialog.Builder(this)
+        val alertDialog = MaterialAlertDialogBuilder(this)
             .setTitle(R.string.warning)
             .setView(dialogUploadUnchangedProjectBinding.root)
             .setPositiveButton(getString(R.string.ok)) { _: DialogInterface?, _: Int -> finish() }
@@ -415,7 +416,7 @@ open class ProjectUploadActivity : BaseActivity(),
         )
         dialogReplaceApiKeyBinding.replaceApiKeyWarning.text = Html.fromHtml(warningURL)
 
-        val alertDialog = AlertDialog.Builder(this)
+        val alertDialog = MaterialAlertDialogBuilder(this)
             .setTitle(R.string.warning)
             .setView(dialogReplaceApiKeyBinding.root)
             .setPositiveButton(getString(R.string.api_replacement_dialog_accept)) { _, _ ->
@@ -439,7 +440,7 @@ open class ProjectUploadActivity : BaseActivity(),
         val availableTags = tags.toTypedArray()
         val checkedTags = preselectedTags(project.tags, tags).toMutableList()
 
-        AlertDialog.Builder(this)
+        MaterialAlertDialogBuilder(this)
             .setTitle(R.string.upload_tag_dialog_title)
             .setMultiChoiceItems(
                 availableTags,
@@ -513,7 +514,7 @@ open class ProjectUploadActivity : BaseActivity(),
             MainMenuActivity.surveyCampaign?.uploadFlag = true
         }
 
-        uploadProgressDialog = AlertDialog.Builder(this)
+        uploadProgressDialog = MaterialAlertDialogBuilder(this)
             .setTitle(getString(R.string.upload_project_dialog_title))
             .setView(R.layout.dialog_upload_project_progress)
             .setPositiveButton(R.string.progress_upload_dialog_show_program) { _, _ ->
@@ -627,7 +628,7 @@ open class ProjectUploadActivity : BaseActivity(),
             return
         }
 
-        AlertDialog.Builder(this)
+        MaterialAlertDialogBuilder(this)
             .setTitle(getString(R.string.rating_dialog_title))
             .setView(R.layout.dialog_rate_pocketcode)
             .setPositiveButton(R.string.rating_dialog_rate_now) { _, _ ->

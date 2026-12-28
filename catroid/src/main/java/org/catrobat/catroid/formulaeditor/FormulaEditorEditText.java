@@ -36,6 +36,9 @@ import android.view.View;
 import android.view.View.OnTouchListener;
 import android.widget.EditText;
 
+import androidx.core.content.ContextCompat;
+
+import org.catrobat.catroid.R;
 import org.catrobat.catroid.content.bricks.Brick;
 import org.catrobat.catroid.formulaeditor.InternFormula.TokenSelectionType;
 import org.catrobat.catroid.ui.fragment.FormulaEditorFragment;
@@ -46,8 +49,10 @@ import java.util.Map;
 @SuppressLint("AppCompatCustomView")
 public class FormulaEditorEditText extends EditText implements OnTouchListener {
 
-	private static final BackgroundColorSpan COLOR_ERROR = new BackgroundColorSpan(0xFFF00000);
-	private static final BackgroundColorSpan COLOR_HIGHLIGHT = new BackgroundColorSpan(0xFF33B5E5);
+	private final BackgroundColorSpan colorError = new BackgroundColorSpan(
+			ContextCompat.getColor(getContext(), R.color.md_error_container));
+	private final BackgroundColorSpan colorHighlight = new BackgroundColorSpan(
+			ContextCompat.getColor(getContext(), R.color.md_primary_container));
 	private FormulaEditorHistory history = null;
 	FormulaEditorFragment formulaEditorFragment = null;
 	private int absoluteCursorPosition = 0;
@@ -224,7 +229,7 @@ public class FormulaEditorEditText extends EditText implements OnTouchListener {
 	private final Runnable cursorAnimation = new Runnable() {
 		@Override
 		public void run() {
-			paint.setColor((paint.getColor() == 0x00000000) ? 0xff000000 : 0x00000000);
+			paint.setColor((paint.getColor() == 0x00000000) ? getCurrentTextColor() : 0x00000000);
 			invalidate();
 			postDelayed(cursorAnimation, 500);
 		}
@@ -250,8 +255,8 @@ public class FormulaEditorEditText extends EditText implements OnTouchListener {
 
 	public void highlightSelection() {
 		Spannable highlightSpan = this.getText();
-		highlightSpan.removeSpan(COLOR_HIGHLIGHT);
-		highlightSpan.removeSpan(COLOR_ERROR);
+		highlightSpan.removeSpan(colorHighlight);
+		highlightSpan.removeSpan(colorError);
 
 		int selectionStartIndex = internFormula.getExternSelectionStartIndex();
 		int selectionEndIndex = internFormula.getExternSelectionEndIndex();
@@ -263,10 +268,10 @@ public class FormulaEditorEditText extends EditText implements OnTouchListener {
 		}
 
 		if (selectionType == TokenSelectionType.USER_SELECTION) {
-			highlightSpan.setSpan(COLOR_HIGHLIGHT, selectionStartIndex, selectionEndIndex,
+			highlightSpan.setSpan(colorHighlight, selectionStartIndex, selectionEndIndex,
 					Spannable.SPAN_EXCLUSIVE_EXCLUSIVE);
 		} else {
-			highlightSpan.setSpan(COLOR_ERROR, selectionStartIndex, selectionEndIndex,
+			highlightSpan.setSpan(colorError, selectionStartIndex, selectionEndIndex,
 					Spannable.SPAN_EXCLUSIVE_EXCLUSIVE);
 		}
 	}

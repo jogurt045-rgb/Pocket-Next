@@ -26,6 +26,7 @@ package org.catrobat.catroid.content.strategy;
 import android.graphics.Bitmap;
 import android.view.View;
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import org.catrobat.catroid.ProjectManager;
 import org.catrobat.catroid.R;
 import org.catrobat.catroid.ui.UiUtils;
@@ -34,7 +35,6 @@ import org.catrobat.catroid.ui.recyclerview.fragment.ScriptFragment;
 import org.catrobat.catroid.utils.ProjectManagerExtensionsKt;
 import org.catrobat.paintroid.colorpicker.ColorPickerDialog;
 
-import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.FragmentManager;
@@ -69,7 +69,7 @@ public class ShowColorPickerFormulaEditorStrategy implements ShowFormulaEditorSt
 	}
 
 	private void showSelectEditDialog(View view, Callback callback) {
-		new AlertDialog.Builder(view.getContext())
+		new MaterialAlertDialogBuilder(UiUtils.getActivityFromView(view))
 				.setItems(R.array.brick_select_color_picker,
 						(dialog, which) -> switchSelectEditDialogOption(callback, view, which))
 				.show();

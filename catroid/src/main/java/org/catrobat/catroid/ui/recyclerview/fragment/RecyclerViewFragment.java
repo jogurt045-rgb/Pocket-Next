@@ -35,6 +35,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.TextView;
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import org.catrobat.catroid.R;
 import org.catrobat.catroid.common.Nameable;
 import org.catrobat.catroid.merge.NewProjectNameTextWatcher;
@@ -60,7 +61,6 @@ import androidx.annotation.IntDef;
 import androidx.annotation.NonNull;
 import androidx.annotation.PluralsRes;
 import androidx.annotation.StringRes;
-import androidx.appcompat.app.AlertDialog;
 import androidx.fragment.app.Fragment;
 import androidx.recyclerview.widget.ItemTouchHelper;
 import androidx.recyclerview.widget.RecyclerView;
@@ -484,7 +484,7 @@ public abstract class RecyclerViewFragment<T extends Nameable> extends Fragment 
 
 	protected void showBackpackModeChooser() {
 		CharSequence[] items = new CharSequence[] {getString(R.string.pack), getString(R.string.unpack)};
-		new AlertDialog.Builder(requireContext()).setTitle(R.string.backpack_title).setItems(items, (dialog, which) -> {
+		new MaterialAlertDialogBuilder(requireContext()).setTitle(R.string.backpack_title).setItems(items, (dialog, which) -> {
 			switch (which) {
 				case 0:
 					if (adapter.getItemCount() == itemCountThreshold) {
@@ -509,7 +509,7 @@ public abstract class RecyclerViewFragment<T extends Nameable> extends Fragment 
 	protected abstract int getDeleteAlertTitleId();
 
 	protected void showDeleteAlert(final List<T> selectedItems) {
-		new AlertDialog.Builder(requireContext()).setTitle(getResources().getQuantityString(getDeleteAlertTitleId(), selectedItems.size())).setMessage(R.string.dialog_confirm_delete).setPositiveButton(R.string.delete, (dialog, id) -> deleteItems(selectedItems)).setNegativeButton(R.string.cancel, null).setCancelable(false).show();
+		new MaterialAlertDialogBuilder(requireContext()).setTitle(getResources().getQuantityString(getDeleteAlertTitleId(), selectedItems.size())).setMessage(R.string.dialog_confirm_delete).setPositiveButton(R.string.delete, (dialog, id) -> deleteItems(selectedItems)).setNegativeButton(R.string.cancel, null).setCancelable(false).show();
 	}
 
 	protected abstract void deleteItems(List<T> selectedItems);

@@ -22,29 +22,72 @@
   -->
 <resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
 
-    <style name="Catroid" parent="Theme.MaterialComponents.NoActionBar.Bridge">
+    <!-- Material 3 Expressive with Material You colors (see colors_m3.xml), light and dark -->
+    <style name="Catroid" parent="Theme.Material3Expressive.DayNight.NoActionBar">
 
         <!-- Colors -->
-        <item name="android:windowBackground">@color/app_background</item>
-
+        <item name="colorPrimary">@color/md_primary</item>
+        <item name="colorOnPrimary">@color/md_on_primary</item>
+        <item name="colorPrimaryContainer">@color/md_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/md_on_primary_container</item>
+        <item name="colorSecondary">@color/md_secondary</item>
+        <item name="colorOnSecondary">@color/md_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/md_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/md_on_secondary_container</item>
+        <item name="colorTertiary">@color/md_tertiary</item>
+        <item name="colorOnTertiary">@color/md_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/md_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/md_on_tertiary_container</item>
+        <item name="colorError">@color/md_error</item>
+        <item name="colorOnError">@color/md_on_error</item>
+        <item name="colorErrorContainer">@color/md_error_container</item>
+        <item name="colorOnErrorContainer">@color/md_on_error_container</item>
+        <item name="colorSurface">@color/md_surface</item>
+        <item name="colorOnSurface">@color/md_on_surface</item>
+        <item name="colorSurfaceVariant">@color/md_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/md_on_surface_variant</item>
+        <item name="colorSurfaceBright">@color/md_surface_bright</item>
+        <item name="colorSurfaceDim">@color/md_surface_dim</item>
+        <item name="colorSurfaceContainer">@color/md_surface_container</item>
+        <item name="colorSurfaceContainerLow">@color/md_surface_container_low</item>
+        <item name="colorSurfaceContainerLowest">@color/md_surface_container_lowest</item>
+        <item name="colorSurfaceContainerHigh">@color/md_surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/md_surface_container_highest</item>
+        <item name="colorOutline">@color/md_outline</item>
+        <item name="colorOutlineVariant">@color/md_outline_variant</item>
+        <item name="colorPrimaryInverse">@color/md_inverse_primary</item>
+        <item name="colorSurfaceInverse">@color/md_inverse_surface</item>
+        <item name="colorOnSurfaceInverse">@color/md_inverse_on_surface</item>
+        <item name="colorOnBackground">@color/md_on_surface</item>
+        <item name="android:colorBackground">@color/md_surface</item>
         <item name="colorAccent">@color/accent</item>
-
-        <item name="seekBarStyle">@style/CustomSeekBarStyle</item>
+        <item name="android:windowBackground">@color/app_background</item>
+        <item name="android:windowLightStatusBar">?attr/isLightTheme</item>
+        <item name="android:windowLightNavigationBar">?attr/isLightTheme</item>
+        <item name="android:statusBarColor">@color/transparent</item>
+        <item name="android:navigationBarColor">@color/transparent</item>
 
         <!-- android:textColorPrimary changes TextViews, and DialogTitles -->
         <item name="android:textColorPrimary">@color/dialog_title_and_text_view</item>
-
         <!-- android:textColorPrimaryDisableOnly changes Checkboxes and RadioButton description -->
         <item name="android:textColorPrimaryDisableOnly">@color/checkbox_and_radio_button_description</item>
-
         <!-- android:textColorSecondary changes unchecked Checkboxes, disabled buttons, spinner icon -->
         <item name="android:textColorSecondary">@color/spinner_icon_and_inactive_elements</item>
-
-        <item name="android:itemTextAppearance">@color/solid_black</item>
-        <item name="itemTextColor">@color/solid_black</item>
         <item name="actionMenuTextColor">@color/toolbar_title</item>
-        <!-- android:textColorHint changes only non focused hints -->
-        <!-- <item name="android:textColorHint">@color/accent</item> -->
+
+        <!-- Components -->
+        <item name="seekBarStyle">@style/CustomSeekBarStyle</item>
+        <item name="android:listDivider">@null</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Catroid.AlertDialog</item>
+        <item name="textInputStyle">@style/Widget.Catroid.TextInputLayout</item>
+        <item name="floatingActionButtonStyle">@style/Widget.Catroid.FloatingActionButton</item>
+        <item name="tabStyle">@style/Widget.Catroid.TabLayout</item>
+        <item name="android:preferenceStyle">@style/Preference.Catroid</item>
+        <item name="android:checkBoxPreferenceStyle">@style/Preference.Catroid.Switch</item>
+        <item name="android:dialogPreferenceStyle">@style/Preference.Catroid.Dialog</item>
+        <item name="android:editTextPreferenceStyle">@style/Preference.Catroid.Dialog</item>
+        <item name="android:preferenceScreenStyle">@style/Preference.Catroid</item>
+        <item name="android:preferenceCategoryStyle">@style/Preference.Catroid.Category</item>
 
         <!-- Action Mode -->
         <item name="actionModeStyle">@style/ActionMode</item>
@@ -94,14 +137,16 @@
     </style>
 
     <!-- Toolbar -->
-    <style name="ToolbarTitle" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
+    <style name="ToolbarTitle" parent="TextAppearance.Material3.TitleLarge.Emphasized">
         <item name="android:textColor">@color/toolbar_title</item>
-        <item name="android:textSize">?attr/medium</item>
+        <item name="android:textSize">?attr/x_large</item>
         <item name="android:fontFamily">?attr/app_font</item>
+        <item name="android:textStyle">bold</item>
         <item name="android:actionMenuTextColor">@color/toolbar_title</item>
     </style>
-    <style name="ToolbarTheme" parent="@style/ThemeOverlay.AppCompat.ActionBar">
+    <style name="ToolbarTheme" parent="ThemeOverlay.Material3.Toolbar.Surface">
         <item name="colorControlNormal">@color/toolbar_icons</item>
+        <item name="actionMenuTextColor">@color/toolbar_title</item>
     </style>
 
     <!-- ActionMode -->
@@ -128,36 +173,33 @@
         <item name="android:layout_marginEnd">@dimen/material_design_spacing_large</item>
     </style>
 
-    <style name="StageDialog" parent="android:style/Theme.Dialog">
+    <style name="StageDialog" parent="Catroid">
         <item name="android:windowBackground">@null</item>
         <item name="android:windowNoTitle">true</item>
         <item name="android:windowIsFloating">true</item>
     </style>
 
     <style name="StageButton">
-        <item name="android:paddingTop">4dp</item>
-        <item name="android:paddingBottom">4dp</item>
-        <item name="android:layout_gravity">bottom</item>
-        <item name="android:drawablePadding">8dp</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingBottom">10dp</item>
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:drawablePadding">4dp</item>
         <item name="android:layout_width">0dp</item>
         <item name="android:layout_height">wrap_content</item>
-        <item name="android:layout_weight">1.5</item>
-        <item name="android:textScaleX">0.7</item>
-        <item name="android:background">@null</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:background">?android:attr/selectableItemBackgroundBorderless</item>
     </style>
 
-    <style name="Button">
+    <style name="Button" parent="Widget.Material3Expressive.Button.TonalButton">
         <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">60dp</item>
-        <item name="android:layout_marginLeft">10dp</item>
-        <item name="android:layout_marginTop">10dp</item>
-        <item name="android:layout_marginBottom">10dp</item>
-        <item name="android:layout_marginRight">10dp</item>
-        <item name="android:background">@drawable/button_background_selector</item>
-        <item name="android:fontFamily">sans-serif</item>
-        <item name="android:textColor">@color/view_holder_item_title</item>
+        <item name="android:layout_height">64dp</item>
+        <item name="android:layout_margin">10dp</item>
         <item name="android:textAlignment">center</item>
-        <item name="android:gravity">center_vertical|center_horizontal</item>
+        <item name="android:gravity">center</item>
     </style>
 
     <style name="BrickText">
@@ -574,6 +616,13 @@
         <item name="android:layout_marginStart">@dimen/key_margin</item>
         <item name="android:textColor">@color/formula_editor_text</item>
         <item name="android:layout_below">@id/formula_editor_keyboard_decimal_mark</item>
+        <item name="backgroundTint">@null</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:padding">0dp</item>
     </style>
 
      <style name="FormulaEditorComputeButton" parent="@style/FormulaEditorButton">
@@ -608,11 +657,14 @@
     <style name="BrickCategory">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">@dimen/brick_category_height</item>
-        <item name="android:paddingStart">21dp</item>
+        <item name="android:minHeight">@dimen/brick_category_height</item>
+        <item name="android:paddingStart">36dp</item>
         <item name="android:gravity">start|center_vertical</item>
     </style>
 
     <style name="BrickCategoryText">
+        <item name="android:textColor">@color/solid_white</item>
+        <item name="android:textStyle">bold</item>
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">match_parent</item>
         <item name="android:paddingEnd">14dp</item>
@@ -714,24 +766,23 @@
     </style>
 
     <style name="TitleTextStyle">
-        <item name="android:textAppearance">@style/TextAppearance.AppCompat.Title</item>
+        <item name="android:textAppearance">@style/TextAppearance.Material3.HeadlineSmall.Emphasized</item>
     </style>
 
-    <style name="AlertDialogWithTitle" parent="Theme.AppCompat.Dialog.Alert">
+    <style name="AlertDialogWithTitle" parent="ThemeOverlay.Material3.Dialog.Alert">
         <item name="android:windowTitleStyle">@style/TitleTextStyle</item>
     </style>
 
     <!-- Color Picker -->
     <!-- override the colorPickerDialog style -->
     <style name="AlertDialogTheme" tools:ignore="UnusedResources"
-        parent="ThemeOverlay.MaterialComponents.Dialog.Alert">
+        parent="ThemeOverlay.Material3.Dialog.Alert">
         <item name="buttonBarNegativeButtonStyle">@style/ColorPickerButtonStyle</item>
         <item name="buttonBarPositiveButtonStyle">@style/ColorPickerButtonStyle</item>
-        <item name="android:background">@color/solid_white</item>
     </style>
 
     <style name="ColorPickerButtonStyle" tools:ignore="UnusedResources"
-        parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        parent="Widget.Material3Expressive.Button.TextButton.Dialog">
         <item name="android:textColor">@color/color_picker_dialog_button</item>
 
     </style>
@@ -745,7 +796,7 @@
     <!-- END -->
 
     <!-- Shortcut Pin Dialog -->
-    <style name="ShortcutPinDialog" parent="Theme.AppCompat.Dialog">
+    <style name="ShortcutPinDialog" parent="ThemeOverlay.Material3.Dialog.Alert">
         <item name="android:windowBackground">@null</item>
         <item name="android:windowFrame">@null</item>
         <item name="android:windowNoTitle">true</item>
@@ -757,6 +808,111 @@
         <item name="android:background">@android:color/transparent</item>
         <item name="android:windowMinWidthMajor">76%</item>
         <item name="android:windowMinWidthMinor">76%</item>
+    </style>
+
+
+    <!-- Material 3 Expressive widgets -->
+    <style name="Widget.Catroid.FloatingActionButton" parent="Widget.Material3Expressive.FloatingActionButton">
+        <item name="backgroundTint">@color/action_button</item>
+        <item name="tint">@color/md_on_primary_container</item>
+    </style>
+
+    <style name="Widget.Catroid.FloatingActionButton.Medium" parent="Widget.Material3Expressive.FloatingActionButton.Medium">
+        <item name="backgroundTint">@color/action_button</item>
+        <item name="tint">@color/md_on_primary_container</item>
+    </style>
+
+    <style name="Widget.Catroid.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="shapeAppearance">?attr/shapeAppearanceCornerLarge</item>
+    </style>
+
+    <!-- The button that runs the project stands out from the others -->
+    <style name="Widget.Catroid.FloatingActionButton.Play" parent="Widget.Material3Expressive.FloatingActionButton.Medium">
+        <item name="backgroundTint">@color/md_primary</item>
+        <item name="tint">@color/md_on_primary</item>
+    </style>
+
+    <style name="ThemeOverlay.Catroid.AlertDialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="materialAlertDialogTitleTextStyle">@style/MaterialAlertDialog.Catroid.Title.Text</item>
+    </style>
+
+    <!-- The text size of the theme would shrink the title -->
+    <style name="MaterialAlertDialog.Catroid.Title.Text" parent="MaterialAlertDialog.Material3.Title.Text">
+        <item name="android:textSize">?attr/x_large</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Widget.Catroid.TabLayout" parent="Widget.Material3.TabLayout">
+        <item name="android:background">@color/toolbar_background</item>
+    </style>
+
+    <style name="Widget.Catroid.Thumbnail" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="Widget.Catroid.SectionHeader" parent="">
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:textColor">@color/landing_page_icons</item>
+        <item name="android:textSize">?attr/x_large</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingTop">20dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:paddingStart">20dp</item>
+        <item name="android:paddingEnd">24dp</item>
+    </style>
+
+    <!-- Content on a colored brick is white, whatever the system theme is -->
+    <style name="ThemeOverlay.Catroid.Brick" parent="">
+        <item name="android:textColorPrimary">@color/solid_white</item>
+        <item name="android:textColorPrimaryDisableOnly">@color/solid_white</item>
+        <item name="android:textColorSecondary">@color/solid_white</item>
+        <item name="colorPrimary">@color/solid_white</item>
+        <item name="colorOnPrimary">@color/brick_color_black</item>
+        <item name="colorOnSurface">@color/solid_white</item>
+        <item name="colorOnSurfaceVariant">@color/solid_white</item>
+        <item name="colorControlNormal">@color/solid_white</item>
+        <item name="colorControlActivated">@color/solid_white</item>
+        <item name="spinnerStyle">@style/Widget.Catroid.BrickSpinner</item>
+        <item name="android:spinnerStyle">@style/Widget.Catroid.BrickSpinner</item>
+    </style>
+
+    <style name="Widget.Catroid.BrickSpinner" parent="Widget.AppCompat.Spinner">
+        <item name="popupTheme">@style/ThemeOverlay.Catroid.BrickPopup</item>
+        <item name="android:popupTheme">@style/ThemeOverlay.Catroid.BrickPopup</item>
+        <item name="android:popupBackground">@drawable/popup_background</item>
+    </style>
+
+    <style name="ThemeOverlay.Catroid.BrickPopup" parent="">
+        <item name="android:textColorPrimary">@color/md_on_surface</item>
+        <item name="android:textColorPrimaryDisableOnly">@color/md_on_surface</item>
+        <item name="android:textColorAlertDialogListItem">@color/md_on_surface</item>
+        <item name="android:textColorSecondary">@color/md_on_surface_variant</item>
+        <item name="colorControlNormal">@color/md_on_surface_variant</item>
+        <item name="colorControlActivated">@color/md_primary</item>
+        <item name="colorPrimary">@color/md_primary</item>
+        <item name="colorOnSurface">@color/md_on_surface</item>
+    </style>
+
+    <!-- Settings -->
+    <style name="Preference.Catroid" parent="">
+        <item name="android:layout">@layout/preference_expressive</item>
+    </style>
+
+    <style name="Preference.Catroid.Switch">
+        <item name="android:widgetLayout">@layout/preference_expressive_switch</item>
+    </style>
+
+    <style name="Preference.Catroid.Dialog">
+        <item name="android:positiveButtonText">@android:string/ok</item>
+        <item name="android:negativeButtonText">@android:string/cancel</item>
+    </style>
+
+    <style name="Preference.Catroid.Category">
+        <item name="android:layout">@layout/preference_expressive_category</item>
+        <item name="android:shouldDisableView">false</item>
+        <item name="android:selectable">false</item>
     </style>
 
 </resources>

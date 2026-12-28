@@ -31,6 +31,6 @@
     android:visibility="invisible"
     android:elevation="2dp"
     android:layout_margin="1dp"
-    android:textColor="@color/solid_black"
+    android:textColor="@color/dialog_title_and_text_view"
     tools:text="A"
     tools:visibility="visible" />

@@ -32,6 +32,7 @@ import android.preference.PreferenceManager;
 import android.util.Log;
 
 import com.google.android.gms.common.images.WebImage;
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.google.common.base.Preconditions;
 
 import org.catrobat.catroid.R;
@@ -276,7 +277,7 @@ public class ScratchConversionManager implements ConversionManager {
 				}
 
 				if (Constants.CURRENT_CATROBAT_LANGUAGE_VERSION < supportedCatrobatLanguageVersion) {
-					AlertDialog.Builder builder = new AlertDialog.Builder(currentActivity);
+					AlertDialog.Builder builder = new MaterialAlertDialogBuilder(currentActivity);
 					builder.setTitle(R.string.warning);
 					builder.setMessage(R.string.error_scratch_converter_outdated_app_version);
 					builder.setNeutralButton(R.string.close, null);

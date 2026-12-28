@@ -31,6 +31,6 @@
         android:pathData="M0,0h56v24h-56z"/>
     <path
         android:pathData="M22.41,21L21,19.59L25.83,14.76C26.58,14.01 27,12.99 27,11.93L27,6.83L25.41,8.41L24,7L28,3L32,7L30.59,8.41L29,6.83L29,11.93C29,12.99 29.42,14.01 30.17,14.76L35,19.59L33.59,21L28,15.41L22.41,21Z"
-        android:fillColor="#FFFFFF"/>
+        android:fillColor="@color/toolbar_icons"/>
   </group>
 </vector>

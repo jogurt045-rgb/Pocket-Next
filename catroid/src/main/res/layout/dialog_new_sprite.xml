@@ -50,7 +50,7 @@
 
         </com.google.android.material.textfield.TextInputLayout>
 
-         <androidx.appcompat.widget.SwitchCompat
+         <com.google.android.material.materialswitch.MaterialSwitch
              android:id="@+id/place_visually_sprite_switch"
              android:layout_width="match_parent"
              android:layout_height="wrap_content"

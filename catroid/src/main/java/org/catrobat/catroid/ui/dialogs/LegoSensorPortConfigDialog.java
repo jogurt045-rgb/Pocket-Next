@@ -25,6 +25,7 @@ package org.catrobat.catroid.ui.dialogs;
 import android.content.Context;
 import android.content.DialogInterface;
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.google.common.collect.ImmutableMap;
 
 import org.catrobat.catroid.R;
@@ -45,7 +46,7 @@ public final class LegoSensorPortConfigDialog extends AlertDialog {
 		super(context);
 	}
 
-	public static class Builder extends AlertDialog.Builder {
+	public static class Builder extends MaterialAlertDialogBuilder {
 
 		private class SensorInfo {
 			int titleResId;

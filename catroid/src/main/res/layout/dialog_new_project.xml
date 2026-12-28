@@ -120,7 +120,7 @@
                 android:textSize="?attr/medium"
                 android:visibility="gone" />
 
-            <com.google.android.material.switchmaterial.SwitchMaterial
+            <com.google.android.material.materialswitch.MaterialSwitch
                 android:id="@+id/example_project_switch"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"

@@ -23,7 +23,6 @@
 package org.catrobat.catroid.visualplacement;
 
 import android.app.Activity;
-import android.app.AlertDialog;
 import android.content.Context;
 import android.content.DialogInterface;
 import android.content.Intent;
@@ -49,6 +48,7 @@ import android.widget.FrameLayout;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import org.catrobat.catroid.ProjectManager;
 import org.catrobat.catroid.R;
 import org.catrobat.catroid.common.ScreenValues;
@@ -411,7 +411,7 @@ public class VisualPlacementActivity extends BaseCastActivity implements View.On
 	}
 
 	private void showSaveChangesDialog(Context context) {
-		new AlertDialog.Builder(context)
+		new MaterialAlertDialogBuilder(context)
 				.setTitle(R.string.formula_editor_discard_changes_dialog_title)
 				.setMessage(R.string.formula_editor_discard_changes_dialog_message)
 				.setPositiveButton(R.string.save, this)

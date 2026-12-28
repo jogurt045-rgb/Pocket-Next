@@ -38,6 +38,8 @@
         android:id="@android:id/list"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
         android:cacheColorHint="#00000000"
         android:divider="@android:color/transparent" />
 
@@ -58,6 +60,7 @@
     </LinearLayout>
 
     <com.google.android.material.floatingactionbutton.FloatingActionButton
+        style="@style/Widget.Catroid.FloatingActionButton.Medium"
         android:id="@+id/button_add_user_brick"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -66,10 +69,6 @@
         android:layout_marginEnd="@dimen/material_design_spacing_large"
         android:layout_marginBottom="@dimen/material_design_spacing_large"
         android:src="@drawable/ic_plus"
-        android:tint="@color/solid_white"
-        android:theme="@style/Theme.AppCompat"
-        app:backgroundTint="@color/action_button"
-        app:elevation="10dp"
         android:onClick="handleAddButton" />
 
 </RelativeLayout>

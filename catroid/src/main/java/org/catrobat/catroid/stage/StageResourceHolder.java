@@ -23,7 +23,7 @@
 
 package org.catrobat.catroid.stage;
 
-import android.app.AlertDialog;
+import androidx.appcompat.app.AlertDialog;
 import android.app.PendingIntent;
 import android.content.Context;
 import android.content.DialogInterface;
@@ -36,6 +36,7 @@ import android.provider.Settings;
 import android.util.Log;
 import android.view.ContextThemeWrapper;
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import org.catrobat.catroid.ProjectManager;
 import org.catrobat.catroid.R;
 import org.catrobat.catroid.bluetooth.base.BluetoothDevice;
@@ -224,7 +225,7 @@ public class StageResourceHolder implements GatherCollisionInformationTask.OnPol
 
 		if (requiredResourcesSet.contains(Brick.NFC_ADAPTER)) {
 			if (requiredResourcesSet.contains(Brick.FACE_DETECTION)) {
-				AlertDialog.Builder builder = new AlertDialog.Builder(stageActivity);
+				AlertDialog.Builder builder = new MaterialAlertDialogBuilder(new ContextThemeWrapper(stageActivity, R.style.Catroid));
 				builder.setMessage(stageActivity.getString(R.string.nfc_facedetection_support)).setCancelable(false)
 						.setPositiveButton(stageActivity.getString(R.string.ok), new DialogInterface.OnClickListener() {
 							@Override
@@ -304,7 +305,7 @@ public class StageResourceHolder implements GatherCollisionInformationTask.OnPol
 
 		if (requiredResourcesSet.contains(Brick.NETWORK_CONNECTION)) {
 			if (!Utils.isNetworkAvailable(stageActivity)) {
-				new AlertDialog.Builder(new ContextThemeWrapper(stageActivity, R.style.Theme_AppCompat_Dialog))
+				new MaterialAlertDialogBuilder(new ContextThemeWrapper(stageActivity, R.style.Catroid))
 						.setTitle(R.string.error_no_network_title)
 						.setPositiveButton(R.string.preference_title, (dialog, whichButton) -> {
 							stageActivity.startActivity(new Intent(Settings.ACTION_SETTINGS));
@@ -497,7 +498,7 @@ public class StageResourceHolder implements GatherCollisionInformationTask.OnPol
 			}
 		}
 
-		new AlertDialog.Builder(new ContextThemeWrapper(stageActivity, R.style.Theme_AppCompat_Dialog))
+		new MaterialAlertDialogBuilder(new ContextThemeWrapper(stageActivity, R.style.Catroid))
 				.setTitle(R.string.prestage_resource_not_available_title)
 				.setMessage(failedResourcesMessage).setCancelable(false)
 				.setPositiveButton(stageActivity.getString(R.string.ok), (dialog, id) -> endStageActivity())

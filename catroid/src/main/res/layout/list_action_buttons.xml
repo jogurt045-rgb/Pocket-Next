@@ -37,13 +37,11 @@
         android:layout_alignParentEnd="true"
         android:layout_margin="@dimen/material_design_spacing_large"
         android:src="@drawable/ic_assistant"
-        android:tint="@color/solid_white"
         android:visibility="gone"
-        app:backgroundTint="@color/action_button"
-        app:elevation="10dp"
         android:onClick="handleAiAssistButton" />
 
     <com.google.android.material.floatingactionbutton.FloatingActionButton
+        style="@style/Widget.Catroid.FloatingActionButton.Play"
         android:id="@+id/button_play"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -53,12 +51,10 @@
         android:layout_marginEnd="@dimen/material_design_spacing_large"
         android:layout_marginBottom="@dimen/material_design_spacing_large"
         android:src="@drawable/ic_play"
-        android:tint="@color/solid_white"
-        app:backgroundTint="@color/action_button"
-        app:elevation="10dp"
         android:onClick="handlePlayButton" />
 
     <com.google.android.material.floatingactionbutton.FloatingActionButton
+        style="@style/Widget.Catroid.FloatingActionButton.Medium"
         android:id="@+id/button_add"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -67,9 +63,6 @@
         android:layout_marginEnd="@dimen/material_design_spacing_large"
         android:layout_marginBottom="@dimen/material_design_spacing_large"
         android:src="@drawable/ic_plus"
-        android:tint="@color/solid_white"
-        app:backgroundTint="@color/action_button"
-        app:elevation="10dp"
         android:onClick="handleAddButton" />
 
 </RelativeLayout>

@@ -32,19 +32,13 @@
 
     <TextView
         android:id="@+id/categoryTitle"
+            style="@style/Widget.Catroid.SectionHeader"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="@drawable/button_background_selector"
         android:clickable="true"
         android:focusable="true"
-        android:paddingBottom="16dp"
-        android:paddingEnd="32dp"
-        android:paddingStart="20dp"
-        android:paddingTop="16dp"
         android:textDirection="locale"
         android:text="@string/main_menu_programs"
-        android:textColor="@color/landing_page_icons"
-        android:textSize="?attr/x_large"
         app:drawableEndCompat="@drawable/ic_arrow_forward_vector" />
 
     <androidx.recyclerview.widget.RecyclerView

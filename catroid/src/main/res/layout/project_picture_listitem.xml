@@ -27,13 +27,15 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
-    android:layout_margin="8dp"
-    app:cardCornerRadius="10dp">
+    android:layout_marginHorizontal="4dp"
+    android:layout_marginVertical="8dp"
+    style="@style/Widget.Catroid.Thumbnail"
+    app:cardCornerRadius="28dp">
 
     <ImageView
         android:id="@+id/project_image_view"
-        android:layout_width="100dp"
-        android:layout_height="100dp"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
         android:cropToPadding="true"
         android:scaleType="centerCrop" />
 

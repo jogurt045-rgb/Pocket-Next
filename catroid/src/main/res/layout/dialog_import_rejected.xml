@@ -48,12 +48,12 @@
              android:id="@+id/conflicting_variables"
              android:layout_width="match_parent"
              android:layout_height="wrap_content"
-             android:background="#FFFFFF"
+             android:background="@drawable/bg_miui_warning_box"
              android:paddingLeft="24pt"
              android:paddingRight="24pt"
              android:paddingTop="14pt"
              android:paddingBottom="14pt"
-             android:textColor="#000000"
+             android:textColor="@color/dialog_title_and_text_view"
              android:layout_marginBottom="@dimen/material_design_spacing_large"/>
 
          <TextView

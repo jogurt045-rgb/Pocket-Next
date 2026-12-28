@@ -33,6 +33,7 @@ import android.view.View;
 import android.widget.Button;
 import android.widget.RadioButton;
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import org.catrobat.catroid.R;
 import org.catrobat.catroid.utils.ToastUtil;
 
@@ -97,7 +98,7 @@ public class ScratchReconvertDialog extends DialogFragment {
 		}
 		final String titleText = getResources().getString(R.string.reconvert_text, quantityString);
 
-		Dialog dialog = new AlertDialog.Builder(getActivity()).setView(dialogView).setTitle(titleText)
+		Dialog dialog = new MaterialAlertDialogBuilder(getActivity()).setView(dialogView).setTitle(titleText)
 				.setPositiveButton(R.string.ok, new DialogInterface.OnClickListener() {
 					@Override
 					public void onClick(DialogInterface dialog, int which) {

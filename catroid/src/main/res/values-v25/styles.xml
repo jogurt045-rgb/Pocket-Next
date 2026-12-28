@@ -23,144 +23,7 @@
 
 <resources xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
 
-    <style name="Catroid" parent="Theme.MaterialComponents.NoActionBar.Bridge">
-
-        <!-- Colors -->
-        <item name="android:windowBackground">@color/app_background</item>
-
-        <item name="colorAccent">@color/accent</item>
-
-        <item name="seekBarStyle">@style/CustomSeekBarStyle</item>
-
-        <!-- android:textColorPrimary changes TextViews, and DialogTitles -->
-        <item name="android:textColorPrimary">@color/dialog_title_and_text_view</item>
-
-        <!-- android:textColorPrimaryDisableOnly changes Checkboxes and RadioButton description -->
-        <item name="android:textColorPrimaryDisableOnly">@color/checkbox_and_radio_button_description</item>
-
-        <!-- android:textColorSecondary changes unchecked Checkboxes, disabled buttons, spinner icon -->
-        <item name="android:textColorSecondary">@color/spinner_icon_and_inactive_elements</item>
-
-        <item name="android:itemTextAppearance">@color/solid_black</item>
-        <item name="itemTextColor">@color/solid_black</item>
-        <item name="actionMenuTextColor">@color/toolbar_title</item>
-        <!-- android:textColorHint changes only non focused hints -->
-        <!-- <item name="android:textColorHint">@color/accent</item> -->
-
-        <!-- Action Mode -->
-        <item name="actionModeStyle">@style/ActionMode</item>
-        <item name="windowActionModeOverlay">true</item>
-
-        <!-- Accessibility REGULAR styles-->
-        <!-- Font Sizes -->
-        <item name="android:textSize">16sp</item>
-        <item name="x_small">10sp</item>
-        <item name="small">14sp</item>
-        <item name="medium">16sp</item>
-        <item name="large">18sp</item>
-        <item name="x_large">22sp</item>
-        <item name="xx_large">28sp</item>
-        <!-- High Contrast -->
-        <item name="android:shadowColor">@color/transparent</item>
-        <item name="android:shadowDx">0</item>
-        <item name="android:shadowDy">0</item>
-        <item name="android:shadowRadius">0</item>
-        <!-- Element Spacing -->
-        <item name="element_spacing">0dp</item>
-        <!-- Fonts -->
-        <item name="android:fontFamily">@string/sans_serif_font</item>
-        <item name="app_font">@string/sans_serif_font</item>
-        <!-- Category Icon Visibility -->
-        <item name="category_icon_visibility">2</item>
-        <!-- Category Icon Visibility -->
-        <item name="category_icon_size">40dp</item>
-        <!-- Icon Contrast -->
-        <item name="icon_ardrone">@drawable/ic_ardrone_pos</item>
-        <item name="icon_data">@drawable/ic_data_pos</item>
-        <item name="icon_motion">@drawable/ic_motion_pos</item>
-        <item name="icon_sound">@drawable/ic_sound_pos</item>
-        <item name="icon_arduino">@drawable/ic_arduino_pos</item>
-        <item name="icon_event">@drawable/ic_event_pos</item>
-        <item name="icon_pen">@drawable/ic_pen_pos</item>
-        <item name="icon_chromecast">@drawable/ic_chromecast_pos</item>
-        <item name="icon_legonxt">@drawable/ic_legonxt_pos</item>
-        <item name="icon_phiro">@drawable/ic_phiro_pos</item>
-        <item name="icon_control">@drawable/ic_control_pos</item>
-        <item name="icon_look">@drawable/ic_look_pos</item>
-        <item name="icon_raspberrypi">@drawable/ic_raspberrypi_pos</item>
-        <item name="icon_embroidery">@drawable/ic_embroidery_pos</item>
-        <item name="icon_userbrick">@drawable/ic_your_brick_pos</item>
-        <item name="icon_device">@drawable/ic_device_pos</item>
-        <item name="icon_recently_used">@drawable/ic_recently_used_pos</item>
-    </style>
-
-    <!-- Toolbar -->
-    <style name="ToolbarTitle" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
-        <item name="android:textColor">@color/toolbar_title</item>
-        <item name="android:textSize">?attr/medium</item>
-        <item name="android:fontFamily">?attr/app_font</item>
-        <item name="android:actionMenuTextColor">@color/toolbar_title</item>
-    </style>
-    <style name="ToolbarTheme" parent="@style/ThemeOverlay.AppCompat.ActionBar">
-        <item name="colorControlNormal">@color/toolbar_icons</item>
-    </style>
-
     <!-- ActionMode -->
-    <style name="ActionMode" parent="Widget.AppCompat.ActionMode">
-        <item name="background">@color/toolbar_background</item>
-        <item name="titleTextStyle">@style/ActionModeTitle</item>
-        <item name="theme">@style/ToolbarTheme</item>
-    </style>
-
-    <style name="ActionModeTitle" parent="TextAppearance.AppCompat.Widget.ActionMode.Title">
-        <item name="android:textSize">?attr/medium</item>
-        <item name="android:fontFamily">?attr/app_font</item>
-        <item name="android:textColor">@color/toolbar_title</item>
-    </style>
-
-    <style name="CastGamepad">
-        <item name="android:background">@drawable/gamepad_background</item>
-    </style>
-
-    <style name="DialogMapping">
-        <item name="android:layout_width">wrap_content</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:layout_marginStart">@dimen/material_design_spacing_large</item>
-        <item name="android:layout_marginEnd">@dimen/material_design_spacing_large</item>
-    </style>
-
-    <style name="StageDialog" parent="android:style/Theme.Dialog">
-        <item name="android:windowBackground">@null</item>
-        <item name="android:windowNoTitle">true</item>
-        <item name="android:windowIsFloating">true</item>
-    </style>
-
-    <style name="StageButton">
-        <item name="android:paddingTop">4dp</item>
-        <item name="android:paddingBottom">4dp</item>
-        <item name="android:layout_gravity">bottom</item>
-        <item name="android:drawablePadding">8dp</item>
-        <item name="android:layout_width">0dp</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:layout_weight">1.5</item>
-        <item name="android:textScaleX">0.7</item>
-        <item name="android:background">@null</item>
-    </style>
-
-    <style name="Button">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">60dp</item>
-        <item name="android:layout_marginLeft">10dp</item>
-        <item name="android:layout_marginTop">10dp</item>
-        <item name="android:layout_marginBottom">10dp</item>
-        <item name="android:layout_marginRight">10dp</item>
-        <item name="android:background">@drawable/button_background_selector</item>
-        <item name="android:fontFamily">sans-serif</item>
-        <item name="android:textColor">@color/view_holder_item_title</item>
-        <item name="android:textAlignment">center</item>
-        <item name="android:gravity">center_vertical|center_horizontal</item>
-    </style>
-
     <style name="BrickText">
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
@@ -203,6 +66,7 @@
     </style>
 
     <style name="BrickContainer">
+        <item name="android:theme">@style/ThemeOverlay.Catroid.Brick</item>
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:paddingTop">@dimen/brick_space_padding</item>
@@ -211,14 +75,6 @@
         <item name="android:descendantFocusability">blocksDescendants</item>
         <item name="android:layout_marginTop">?attr/element_spacing</item>
         <item name="android:layout_marginBottom">?attr/element_spacing</item>
-    </style>
-
-    <style name="CategoryIconStyle">
-        <item name="android:layout_marginEnd">10dp</item>
-        <item name="android:visibility">?attr/category_icon_visibility</item>
-        <item name="android:layout_width">?attr/category_icon_size</item>
-        <item name="android:layout_height">?attr/category_icon_size</item>
-        <item name="android:scaleType">fitXY</item>
     </style>
 
     <style name="BrickContainer.Motion" />
@@ -557,50 +413,17 @@
         <item name="android:background">@drawable/brick_white_1h</item>
     </style>
 
-    <style name="FormulaEditorButton">
-        <item name="android:lines">1</item>
-        <item name="android:layout_height">match_parent</item>
-        <item name="android:layout_width">0dp</item>
-        <item name="android:textSize">?attr/large</item>
-        <item name="android:ellipsize">end</item>
-        <item name="android:layout_marginTop">@dimen/key_margin</item>
-        <item name="android:layout_marginStart">@dimen/key_margin</item>
-        <item name="android:textColor">@color/formula_editor_text</item>
-        <item name="android:layout_below">@id/formula_editor_keyboard_decimal_mark</item>
-    </style>
-
-     <style name="FormulaEditorComputeButton" parent="@style/FormulaEditorButton">
-        <item name="android:background">@drawable/formula_editor_compute_button_selector</item>
-    </style>
-
-    <style name="FormulaEditorDeleteButton" parent="@style/FormulaEditorButton">
-        <item name="android:background">@drawable/formula_editor_delete_button_selector</item>
-    </style>
-
-    <style name="FormulaEditorCategoryButton" parent="@style/FormulaEditorButton">
-        <item name="android:background">@drawable/formula_editor_category_button</item>
-    </style>
-
-    <style name="FormulaEditorToggleFunctionsButton" parent="@style/FormulaEditorButton">
-        <item name="android:background">@drawable/formula_editor_toggle_functions_button</item>
-    </style>
-
-    <style name="FormulaEditorSymbolButton" parent="@style/FormulaEditorButton">
-        <item name="android:background">@drawable/formula_editor_symbol_button</item>
-    </style>
-
-    <style name="FormulaEditorNumberButton" parent="@style/FormulaEditorButton">
-        <item name="android:background">@drawable/formula_editor_number_button</item>
-    </style>
-
-    <style name="BrickCategory">
+     <style name="BrickCategory">
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">@dimen/brick_category_height</item>
-        <item name="android:paddingStart">21dp</item>
+        <item name="android:minHeight">@dimen/brick_category_height</item>
+        <item name="android:paddingStart">36dp</item>
         <item name="android:gravity">start|center_vertical</item>
     </style>
 
     <style name="BrickCategoryText">
+        <item name="android:textColor">@color/solid_white</item>
+        <item name="android:textStyle">bold</item>
         <item name="android:layout_width">match_parent</item>
         <item name="android:layout_height">match_parent</item>
         <item name="android:paddingEnd">14dp</item>
@@ -674,57 +497,4 @@
         <item name="android:background">@drawable/brick_categories_darkblue</item>
     </style>
 
-     <style name="WebViewLoadingCircle" parent="android:Theme.Holo.Dialog">
-        <item name="android:alertDialogStyle">@style/WebViewLoadingCircleStyle</item>
-        <item name="android:windowBackground">@color/transparent</item>
-        <item name="android:textColorPrimary">@color/transparent</item>
-        <item name="android:backgroundDimEnabled">true</item>
-        <item name="android:textColor">@color/transparent</item>
-        <item name="android:textStyle">normal</item>
-        <item name="android:textSize">12sp</item>
-    </style>
-
-    <style name="WebViewLoadingCircleStyle">
-        <item name="android:bottomBright">@color/transparent</item>
-        <item name="android:bottomDark">@color/transparent</item>
-        <item name="android:bottomMedium">@color/transparent</item>
-        <item name="android:centerBright">@color/transparent</item>
-        <item name="android:centerDark">@color/transparent</item>
-        <item name="android:centerMedium">@color/transparent</item>
-        <item name="android:fullBright">@color/transparent</item>
-        <item name="android:fullDark">@color/transparent</item>
-        <item name="android:topBright">@color/transparent</item>
-        <item name="android:topDark">@color/transparent</item>
-    </style>
-
-    <style name="TitleTextStyle">
-        <item name="android:textAppearance">@style/TextAppearance.AppCompat.Title</item>
-    </style>
-
-    <style name="AlertDialogWithTitle" parent="Theme.AppCompat.Dialog.Alert">
-        <item name="android:windowTitleStyle">@style/TitleTextStyle</item>
-    </style>
-
-    <!-- Color Picker -->
-    <!-- override the colorPickerDialog style -->
-    <style name="AlertDialogTheme" tools:ignore="UnusedResources"
-        parent="ThemeOverlay.MaterialComponents.Dialog.Alert">
-        <item name="buttonBarNegativeButtonStyle">@style/ColorPickerButtonStyle</item>
-        <item name="buttonBarPositiveButtonStyle">@style/ColorPickerButtonStyle</item>
-        <item name="android:background">@color/solid_white</item>
-    </style>
-
-    <style name="ColorPickerButtonStyle" tools:ignore="UnusedResources"
-        parent="Widget.MaterialComponents.Button.TextButton.Dialog">
-        <item name="android:textColor">@color/color_picker_dialog_button</item>
-
-    </style>
-
-    <style name="CustomSeekBarStyle" parent="Widget.AppCompat.SeekBar">
-        <item name="android:progressBackgroundTint">@color/seekBarBackgroundTint</item>
-        <item name="android:progressTint">?colorAccent</item>
-        <item name="android:colorControlActivated">?colorAccent</item>
-    </style>
-
-    <!-- END -->
-</resources>
+ </resources>

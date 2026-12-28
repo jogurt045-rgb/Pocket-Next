@@ -25,7 +25,7 @@ package org.catrobat.catroid.ui.fragment
 
 import android.content.Context
 import androidx.annotation.StringRes
-import androidx.appcompat.app.AlertDialog
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import org.catrobat.catroid.R
 import org.catrobat.catroid.formulaeditor.InternToken
 import org.catrobat.catroid.formulaeditor.Sensors
@@ -79,7 +79,7 @@ class GamepadButtonSensorMenu(private val replaceSelection: ReplaceSelectionList
         if (!isGamepadButtonSensorSelection(selectedTokens)) {
             return false
         }
-        AlertDialog.Builder(context)
+        MaterialAlertDialogBuilder(context)
             .setItems(getLabels(context).toTypedArray()) { _, position -> choose(position) }
             .show()
         return true

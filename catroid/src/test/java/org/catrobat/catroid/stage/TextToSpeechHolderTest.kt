@@ -24,7 +24,7 @@ package org.catrobat.catroid.stage
 
 import android.speech.tts.TextToSpeech
 import android.speech.tts.TextToSpeech.OnInitListener
-import androidx.appcompat.app.AlertDialog
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import org.junit.Assert.assertEquals
 import org.junit.Test
 import org.mockito.ArgumentMatchers.any
@@ -55,7 +55,7 @@ class TextToSpeechHolderTest {
         mockConstruction(TextToSpeech::class.java) { _, context ->
             initListener = context.arguments()[1] as OnInitListener
         }.use {
-            mockConstructionWithAnswer(AlertDialog.Builder::class.java, RETURNS_SELF).use { dialogs ->
+            mockConstructionWithAnswer(MaterialAlertDialogBuilder::class.java, RETURNS_SELF).use { dialogs ->
                 TextToSpeechHolder.instance.initTextToSpeech(stageActivity, stageResourceHolder)
                 try {
                     initListener.onInit(TextToSpeech.ERROR)

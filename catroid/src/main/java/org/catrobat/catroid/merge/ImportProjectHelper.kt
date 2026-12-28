@@ -30,6 +30,7 @@ import android.util.Log
 import android.view.View
 import android.widget.TextView
 import androidx.appcompat.app.AlertDialog
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import org.catrobat.catroid.ProjectManager.checkForVariablesConflicts
 import org.catrobat.catroid.R
 import org.catrobat.catroid.common.Constants
@@ -177,7 +178,7 @@ class ImportProjectHelper(
             val view = View.inflate(context, R.layout.dialog_import_rejected, null)
 
             context.runOnUiThread {
-                val alertDialog: AlertDialog = AlertDialog.Builder(context)
+                val alertDialog: AlertDialog = MaterialAlertDialogBuilder(context)
                     .setTitle(R.string.warning)
                     .setView(view)
                     .setPositiveButton(context.getString(R.string.ok)) { dialog: DialogInterface, _: Int ->

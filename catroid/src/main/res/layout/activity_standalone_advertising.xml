@@ -71,7 +71,7 @@
             android:layout_alignEnd="@id/huaweiAppGallery"
             android:layout_centerHorizontal="true"
             android:layout_marginTop="@dimen/activity_text_view_margin_large"
-            android:background="@color/advertising_button_background"
+            android:background="@drawable/circle_button_background"
             android:gravity="center"
             android:orientation="horizontal"
             android:padding="10dp">
@@ -86,7 +86,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="10dp"
-                android:background="@color/advertising_button_background"
+                android:background="@drawable/circle_button_background"
                 android:text="@string/google_play_store_logo"
                 android:textAppearance="?android:attr/textAppearanceLarge" />
 
@@ -99,7 +99,7 @@
             android:layout_below="@id/googlePlayStore"
             android:layout_centerHorizontal="true"
             android:layout_marginTop="@dimen/activity_text_view_margin_large"
-            android:background="@color/advertising_button_background"
+            android:background="@drawable/circle_button_background"
             android:gravity="center"
             android:orientation="horizontal"
             android:padding="10dp">
@@ -114,7 +114,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="10dp"
-                android:background="@color/advertising_button_background"
+                android:background="@drawable/circle_button_background"
                 android:text="@string/huawei_app_gallery"
                 android:textAppearance="?android:attr/textAppearanceLarge" />
 

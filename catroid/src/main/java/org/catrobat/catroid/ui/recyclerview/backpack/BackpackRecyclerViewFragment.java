@@ -35,6 +35,7 @@ import android.view.ViewGroup;
 import android.widget.ListAdapter;
 import android.widget.PopupMenu;
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import org.catrobat.catroid.R;
 import org.catrobat.catroid.content.Script;
 import org.catrobat.catroid.ui.UiUtils;
@@ -56,7 +57,6 @@ import java.util.concurrent.CopyOnWriteArrayList;
 
 import androidx.annotation.IntDef;
 import androidx.annotation.PluralsRes;
-import androidx.appcompat.app.AlertDialog;
 import androidx.fragment.app.Fragment;
 import androidx.recyclerview.widget.ItemTouchHelper;
 import androidx.recyclerview.widget.RecyclerView;
@@ -303,7 +303,7 @@ public abstract class BackpackRecyclerViewFragment<T> extends Fragment implement
 		}
 		ListAdapter arrayAdapter = UiUtils.getAlertDialogAdapterForMenuIcons(options, names, requireContext(), requireActivity());
 
-		new AlertDialog.Builder(requireContext()).setTitle(getItemName(item)).setAdapter(arrayAdapter, (dialog, which) -> {
+		new MaterialAlertDialogBuilder(requireContext()).setTitle(getItemName(item)).setAdapter(arrayAdapter, (dialog, which) -> {
 			switch (which) {
 				case 0:
 					unpackItems(new ArrayList<>(Collections.singletonList(item)));

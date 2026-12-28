@@ -36,6 +36,7 @@ import android.view.View;
 import android.widget.CheckBox;
 import android.widget.RadioButton;
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.google.android.material.textfield.TextInputEditText;
 
 import org.catrobat.catroid.BuildConfig;
@@ -689,7 +690,7 @@ public class SpriteActivity extends BaseActivity {
 	public void handleAddSpriteButton() {
 		View root = View.inflate(this, R.layout.dialog_new_look, null);
 
-		AlertDialog alertDialog = new AlertDialog.Builder(this)
+		AlertDialog alertDialog = new MaterialAlertDialogBuilder(this)
 				.setTitle(R.string.new_sprite_dialog_title)
 				.setView(root)
 				.create();
@@ -721,7 +722,7 @@ public class SpriteActivity extends BaseActivity {
 	public void handleAddBackgroundButton() {
 		View root = View.inflate(this, R.layout.dialog_new_look, null);
 
-		AlertDialog alertDialog = new AlertDialog.Builder(this)
+		AlertDialog alertDialog = new MaterialAlertDialogBuilder(this)
 				.setTitle(R.string.new_look_dialog_title)
 				.setView(root)
 				.create();
@@ -753,7 +754,7 @@ public class SpriteActivity extends BaseActivity {
 	public void handleAddLookButton() {
 		View root = View.inflate(this, R.layout.dialog_new_look, null);
 
-		AlertDialog alertDialog = new AlertDialog.Builder(this)
+		AlertDialog alertDialog = new MaterialAlertDialogBuilder(this)
 				.setTitle(R.string.new_look_dialog_title)
 				.setView(root)
 				.create();
@@ -793,7 +794,7 @@ public class SpriteActivity extends BaseActivity {
 	public void handleAddSoundButton() {
 		View root = View.inflate(this, R.layout.dialog_new_sound, null);
 
-		AlertDialog alertDialog = new AlertDialog.Builder(this)
+		AlertDialog alertDialog = new MaterialAlertDialogBuilder(this)
 				.setTitle(R.string.new_sound_dialog_title)
 				.setView(root)
 				.create();

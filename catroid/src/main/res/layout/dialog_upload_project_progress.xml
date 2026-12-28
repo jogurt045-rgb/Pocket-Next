@@ -41,17 +41,15 @@
           android:layout_marginBottom="@dimen/material_design_spacing_x_large"
           android:text="@string/progress_upload_dialog_message" />
 
-       <ProgressBar
+       <com.google.android.material.progressindicator.LinearProgressIndicator
            android:id="@+id/dialog_upload_progress_progressbar"
-           style="@android:style/Widget.ProgressBar.Horizontal"
+           style="@style/Widget.Material3Expressive.LinearProgressIndicator.Wavy"
            android:layout_width="match_parent"
            android:layout_height="wrap_content"
            android:layout_marginBottom="@dimen/material_design_spacing_small"
            android:max="100"
            android:progress="0"
-           android:indeterminate="false"
-           android:progressTint="@color/accent"
-           android:progressBackgroundTint="@color/app_background"/>
+           android:indeterminate="false"/>
 
         <TextView
             android:id="@+id/dialog_upload_progress_percent"

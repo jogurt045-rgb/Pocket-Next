@@ -39,6 +39,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.widget.SwitchCompat
 import androidx.fragment.app.DialogFragment
 import androidx.fragment.app.Fragment
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import org.catrobat.catroid.ProjectManager
 import org.catrobat.catroid.R
 import org.catrobat.catroid.cast.CastManager
@@ -219,7 +220,7 @@ class NewSpriteDialogFragment(
 
     private fun imgFormatNotSupportedDialog() {
         val alertDialogBuilder = context?.let {
-            AlertDialog.Builder(it)
+            MaterialAlertDialogBuilder(it)
                 .setMessage(getString(R.string.Image_format_not_supported))
                 .setPositiveButton(getString(R.string.ok)) { dialog: DialogInterface, which: Int ->
                     dialog.cancel()

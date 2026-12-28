@@ -27,7 +27,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="@color/button_background"
+    android:background="@color/app_background"
     android:layout_marginTop="?attr/element_spacing"
     android:layout_marginBottom="?attr/element_spacing">
     <include layout="@layout/progress_bar" />
@@ -45,64 +45,73 @@
                 android:layout_height="wrap_content"
                 android:orientation="vertical">
 
+                <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Catroid.Thumbnail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="16dp"
+                app:cardCornerRadius="36dp">
+
                 <RelativeLayout
                     android:id="@+id/currentProjectLayout"
                     android:layout_width="match_parent"
-                    android:layout_height="280dp"
-                    android:gravity="center_vertical"
-                    android:orientation="horizontal">
+                    android:layout_height="280dp">
 
                     <ImageView
                         android:id="@+id/projectImageView"
-                        android:contentDescription="@string/main_menu_continue"
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
+                        android:contentDescription="@string/main_menu_continue"
                         android:cropToPadding="true"
                         android:scaleType="centerCrop" />
 
                     <ImageView
                         android:id="@+id/shadow"
-                        android:contentDescription="@string/main_menu_continue"
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
-                        android:background="#1a000000" />
-                    
+                        android:background="#1a000000"
+                        android:contentDescription="@string/main_menu_continue" />
+
                     <ImageView
-                        android:contentDescription="@string/main_menu_continue"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
                         android:id="@+id/editProject"
+                        android:layout_width="96dp"
+                        android:layout_height="96dp"
                         android:layout_centerInParent="true"
-                        android:src="@drawable/ic_edit_circle" />
+                        android:background="@drawable/hero_edit_background"
+                        android:contentDescription="@string/main_menu_continue"
+                        android:padding="24dp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/ic_edit"
+                        app:tint="@color/md_on_primary_container" />
 
                     <ImageView
                         android:id="@+id/playProject"
-                        android:contentDescription="@string/main_menu_play"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_alignParentBottom="true"
+                        android:layout_width="80dp"
+                        android:layout_height="56dp"
                         android:layout_alignParentEnd="true"
-                        android:layout_marginBottom="12dp"
-                        android:layout_marginEnd="12dp"
-                        android:src="@drawable/ic_play_circle" />
-
+                        android:layout_alignParentBottom="true"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginBottom="16dp"
+                        android:background="@drawable/hero_play_background"
+                        android:contentDescription="@string/main_menu_play"
+                        android:padding="12dp"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/ic_play"
+                        app:tint="@color/md_on_primary" />
                 </RelativeLayout>
+            </com.google.android.material.card.MaterialCardView>
 
                 <TextView
                     android:id="@+id/myProjectsTextView"
+            style="@style/Widget.Catroid.SectionHeader"
                     android:text="@string/main_menu_programs"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:paddingTop="16dp"
-                    android:paddingBottom="16dp"
-                    android:paddingStart="20dp"
-                    android:paddingEnd="32dp"
-                    android:textColor="@color/landing_page_icons"
                     app:drawableEndCompat="@drawable/ic_arrow_forward_vector"
                     android:clickable="true"
-                    android:focusable="true"
-                    android:textSize="?attr/x_large"
-                    android:background="@drawable/button_background_selector" />
+                    android:focusable="true" />
 
                 <androidx.recyclerview.widget.RecyclerView
                     android:id="@+id/myProjectsRecyclerView"
@@ -126,19 +135,12 @@
 
                 <TextView
                     android:id="@+id/exploreShareTextView"
+            style="@style/Widget.Catroid.SectionHeader"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:background="@drawable/button_background_selector"
                     android:clickable="true"
                     android:focusable="true"
-                    android:paddingBottom="16dp"
-                    android:paddingEnd="32dp"
-                    android:paddingStart="20dp"
-                    android:paddingTop="16dp"
                     android:text="@string/explore_share"
-                    android:textColor="@color/landing_page_icons"
-                    android:textSize="?attr/x_large"
-                    android:textStyle="bold"
                     app:drawableEndCompat="@drawable/ic_arrow_forward_vector" />
 
                 <RelativeLayout
@@ -189,6 +191,7 @@
         </androidx.core.widget.NestedScrollView>
 
         <com.google.android.material.floatingactionbutton.FloatingActionButton
+        style="@style/Widget.Catroid.FloatingActionButton.Medium"
         android:id="@+id/newProjectFloatingActionButton"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -196,11 +199,7 @@
         android:layout_alignParentEnd="true"
         android:layout_margin="16dp"
         android:contentDescription="@string/main_menu_new"
-        android:src="@drawable/ic_plus"
-        android:tint="@color/solid_white"
-        android:theme="@style/Theme.AppCompat"
-        app:backgroundTint="@color/action_button"
-        app:elevation="10dp" />
+        android:src="@drawable/ic_plus" />
 
     </RelativeLayout>
 </LinearLayout>

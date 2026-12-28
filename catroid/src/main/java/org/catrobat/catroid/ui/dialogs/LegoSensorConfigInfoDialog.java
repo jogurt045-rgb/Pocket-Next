@@ -31,12 +31,12 @@ import android.view.View;
 import android.widget.CheckBox;
 import android.widget.TextView;
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import org.catrobat.catroid.R;
 import org.catrobat.catroid.common.Constants;
 import org.catrobat.catroid.common.Constants.LegoSensorType;
 import org.catrobat.catroid.ui.settingsfragments.SettingsFragment;
 
-import androidx.appcompat.app.AlertDialog;
 import androidx.fragment.app.DialogFragment;
 
 import static org.catrobat.catroid.ui.settingsfragments.SettingsFragment.SETTINGS_MINDSTORMS_EV3_SHOW_SENSOR_INFO_BOX_DISABLED;
@@ -102,7 +102,7 @@ public class LegoSensorConfigInfoDialog extends DialogFragment {
 		((TextView) dialogView.findViewById(R.id.lego_sensor_config_info_port_4_mapping))
 				.setText(sensorMappingStrings[sensorMapping[3].ordinal()]);
 
-		return new AlertDialog.Builder(getActivity())
+		return new MaterialAlertDialogBuilder(getActivity())
 				.setTitle(titleStringResId)
 				.setView(dialogView)
 				.setPositiveButton(R.string.ok, new DialogInterface.OnClickListener() {

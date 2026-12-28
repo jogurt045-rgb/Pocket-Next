@@ -27,7 +27,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/app_background"
-    android:textColor="@color/solid_white"
+    android:textColor="@color/dialog_title_and_text_view"
     android:textSize="@dimen/plus_button_size"
     android:text="@string/plus"
     android:gravity="center"/>

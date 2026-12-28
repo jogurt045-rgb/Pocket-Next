@@ -32,10 +32,10 @@ import android.os.Bundle
 import android.preference.PreferenceManager
 import android.view.Menu
 import android.view.MenuItem
-import androidx.appcompat.app.AlertDialog
 import androidx.fragment.app.DialogFragment
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.lifecycleScope
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.google.android.material.snackbar.Snackbar
 import kotlinx.coroutines.launch
 import org.catrobat.catroid.ProjectManager
@@ -452,7 +452,7 @@ class ProjectActivity : BaseCastActivity() {
 
     private fun handleAddSpriteButton() {
         val dialogNewActorBinding = DialogNewActorBinding.inflate(layoutInflater)
-        val alertDialog = AlertDialog.Builder(this).setTitle(R.string.new_sprite_dialog_title)
+        val alertDialog = MaterialAlertDialogBuilder(this).setTitle(R.string.new_sprite_dialog_title)
             .setView(dialogNewActorBinding.root).create()
 
         dialogNewActorBinding.dialogNewLookPaintroid.setOnClickListener {

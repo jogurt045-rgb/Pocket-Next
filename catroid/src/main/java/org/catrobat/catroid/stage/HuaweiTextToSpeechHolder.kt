@@ -25,7 +25,7 @@ package org.catrobat.catroid.stage
 
 import android.util.Log
 import android.view.ContextThemeWrapper
-import androidx.appcompat.app.AlertDialog
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.huawei.hms.mlsdk.model.download.MLLocalModelManager
 import com.huawei.hms.mlsdk.model.download.MLModelDownloadListener
 import com.huawei.hms.mlsdk.model.download.MLModelDownloadStrategy
@@ -57,10 +57,10 @@ class HuaweiTextToSpeechHolder {
                 if (isDownloaded) {
                     stageResourceHolder.resourceInitialized()
                 } else {
-                    val builder = AlertDialog.Builder(
+                    val builder = MaterialAlertDialogBuilder(
                         ContextThemeWrapper(
                             stageActivity,
-                            R.style.Theme_AppCompat_Dialog
+                            R.style.Catroid
                         )
                     )
                     builder.setMessage(R.string.prestage_text_to_speech_engine_not_installed)

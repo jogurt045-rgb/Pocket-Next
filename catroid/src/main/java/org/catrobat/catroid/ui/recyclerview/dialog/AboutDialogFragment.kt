@@ -28,9 +28,9 @@ import android.os.Bundle
 import android.text.Html
 import android.text.method.LinkMovementMethod
 import android.view.LayoutInflater
-import androidx.appcompat.app.AlertDialog
 import androidx.core.text.HtmlCompat
 import androidx.fragment.app.DialogFragment
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import org.catrobat.catroid.BuildConfig
 import org.catrobat.catroid.R
 import org.catrobat.catroid.common.Constants
@@ -87,7 +87,7 @@ class AboutDialogFragment : DialogFragment() {
             getString(R.string.dialog_about_catrobat_language_version) + ": " + catrobatVersion
         aboutCatrobatVersionTextView.text = catrobatVersionName
 
-        return AlertDialog.Builder(requireActivity())
+        return MaterialAlertDialogBuilder(requireActivity())
             .setTitle(R.string.dialog_about_title)
             .setView(binding.root)
             .setPositiveButton(R.string.ok, null)

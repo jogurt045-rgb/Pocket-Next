@@ -66,7 +66,7 @@
             android:layout_height="wrap_content"
             android:minWidth="@dimen/data_view_space"
             android:layout_weight="1"
-            android:textColor="@color/solid_white"
+            android:textColor="@color/dialog_title_and_text_view"
             android:textSize="?attr/large"
             android:ellipsize="end"
             android:maxLines="1"/>

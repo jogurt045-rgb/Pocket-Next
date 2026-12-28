@@ -24,6 +24,7 @@
 
 <com.google.android.material.tabs.TabLayout
     android:id="@+id/tab_layout"
+    style="@style/Widget.Catroid.TabLayout"
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"

@@ -28,7 +28,7 @@ import android.speech.tts.TextToSpeech.OnInitListener
 import android.speech.tts.UtteranceProgressListener
 import android.util.Log
 import android.view.ContextThemeWrapper
-import androidx.appcompat.app.AlertDialog
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import org.catrobat.catroid.R
 import org.catrobat.catroid.common.Constants
 import org.catrobat.catroid.content.bricks.Brick
@@ -60,7 +60,7 @@ class TextToSpeechHolder private constructor() {
             textToSpeech?.setOnUtteranceProgressListener(utteranceProgressListenerContainer)
             stageResourceHolder.resourceInitialized()
         } else {
-            AlertDialog.Builder(ContextThemeWrapper(stageActivity, R.style.Theme_AppCompat_Dialog))
+            MaterialAlertDialogBuilder(ContextThemeWrapper(stageActivity, R.style.Catroid))
                 .setMessage(R.string.prestage_text_to_speech_engine_not_installed)
                 .setCancelable(false)
                 .setPositiveButton(R.string.yes) { _, _ ->

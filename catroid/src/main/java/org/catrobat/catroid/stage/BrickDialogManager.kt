@@ -23,7 +23,7 @@
 
 package org.catrobat.catroid.stage
 
-import android.app.AlertDialog
+import androidx.appcompat.app.AlertDialog
 import android.app.Dialog
 import android.content.Context
 import android.content.DialogInterface
@@ -37,9 +37,9 @@ import android.widget.EditText
 import android.widget.ProgressBar
 import android.widget.TextView
 import androidx.annotation.VisibleForTesting
-import androidx.appcompat.app.AlertDialog as CatroidAlertDialog
 import androidx.core.text.HtmlCompat
 import com.badlogic.gdx.scenes.scene2d.Action
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import org.catrobat.catroid.BuildConfig
 import org.catrobat.catroid.facerecognition.Recognizer
 import org.catrobat.catroid.R
@@ -112,7 +112,7 @@ class BrickDialogManager(val stageActivity: StageActivity) :
 
     private fun createAskDialog(askAction: AskAction, question: String): Dialog {
         val editText = EditText(stageActivity)
-        val askDialog = AlertDialog.Builder(ContextThemeWrapper(stageActivity, R.style.Theme_AppCompat_Dialog))
+        val askDialog = MaterialAlertDialogBuilder(ContextThemeWrapper(stageActivity, R.style.Catroid))
             .setView(editText)
             .setMessage(stageActivity.getString(R.string.brick_ask_dialog_hint))
             .setTitle(question)
@@ -141,7 +141,7 @@ class BrickDialogManager(val stageActivity: StageActivity) :
             movementMethod = LinkMovementMethod.getInstance()
         }
 
-        return AlertDialog.Builder(ContextThemeWrapper(stageActivity, R.style.Theme_AppCompat_Dialog))
+        return MaterialAlertDialogBuilder(ContextThemeWrapper(stageActivity, R.style.Catroid))
             .setTitle(stageActivity.getString(R.string.web_request_warning_title))
             .setCancelable(false)
             .setView(view)
@@ -178,7 +178,7 @@ class BrickDialogManager(val stageActivity: StageActivity) :
             movementMethod = LinkMovementMethod.getInstance()
         }
 
-        return AlertDialog.Builder(ContextThemeWrapper(stageActivity, R.style.Theme_AppCompat_Dialog))
+        return MaterialAlertDialogBuilder(ContextThemeWrapper(stageActivity, R.style.Catroid))
             .setTitle(stageActivity.getString(R.string.web_request_trust_domain_warning_title))
             .setCancelable(false)
             .setView(view)
@@ -216,8 +216,8 @@ class BrickDialogManager(val stageActivity: StageActivity) :
                 .applyAccessibilityStyles(it.theme)
         }
 
-    private fun faceTrainBuilder(title: String): CatroidAlertDialog.Builder =
-        CatroidAlertDialog.Builder(faceTrainContext())
+    private fun faceTrainBuilder(title: String): AlertDialog.Builder =
+        MaterialAlertDialogBuilder(faceTrainContext())
             .setTitle(title)
             .setCancelable(false)
             .setOnKeyListener(this)

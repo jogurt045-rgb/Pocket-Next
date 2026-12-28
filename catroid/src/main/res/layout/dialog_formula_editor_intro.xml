@@ -55,7 +55,7 @@
             android:textAlignment="center"
             android:gravity="center"
             android:textSize="@dimen/text_size_medium"
-            android:textColor="@color/solid_white"/>
+            android:textColor="@color/dialog_title_and_text_view"/>
 
     </ScrollView>
 
@@ -73,7 +73,7 @@
             android:textAllCaps="true"
             android:fontFamily="sans-serif"
             android:textSize="@dimen/text_size_large"
-            android:textColor="@color/solid_white"
+            android:textColor="@color/dialog_title_and_text_view"
             android:background="@color/transparent"
             android:layout_weight="1.0"
             style="?android:attr/buttonBarButtonStyle"/>
@@ -87,7 +87,7 @@
             android:text="@string/next"
             android:textAllCaps="true"
             android:textSize="@dimen/text_size_large"
-            android:textColor="@color/solid_white"
+            android:textColor="@color/dialog_title_and_text_view"
             android:background="@color/transparent"
             android:layout_weight="1.0"
             style="?android:attr/buttonBarButtonStyle"/>

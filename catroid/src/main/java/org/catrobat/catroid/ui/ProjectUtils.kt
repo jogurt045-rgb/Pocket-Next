@@ -33,7 +33,7 @@ package org.catrobat.catroid.ui
 
 import android.content.Context
 import android.content.Context.MODE_PRIVATE
-import androidx.appcompat.app.AlertDialog
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import org.catrobat.catroid.ProjectManager
 import org.catrobat.catroid.R
 import org.catrobat.catroid.content.Project
@@ -141,7 +141,7 @@ fun showWarningForSuspiciousBricksOnce(context: Context) {
     val showForFirstTime = sharedPreferences.getString(projectUrl, null).isNullOrBlank()
 
     if (isDownloadedProject && currentProject.shouldDisplaySuspiciousBricksWarning() && showForFirstTime) {
-        AlertDialog.Builder(context)
+        MaterialAlertDialogBuilder(context)
             .setTitle(context.resources.getString(R.string.warning))
             .setMessage(context.resources.getString(R.string.security_warning_dialog_msg))
             .setCancelable(false)

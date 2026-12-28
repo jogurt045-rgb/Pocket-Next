@@ -24,8 +24,7 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:theme="@android:style/Theme.Light" >
+    android:orientation="vertical">
 
     <LinearLayout
         android:id="@+id/formula_editor_brick_and_formula"
@@ -36,6 +35,8 @@
 
         <LinearLayout
             android:id="@+id/formula_editor_brick_space"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:paddingTop="@dimen/brick_space_padding_formular_editor"
@@ -46,7 +47,10 @@
         <FrameLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:background="@color/solid_white" >
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginBottom="6dp"
+            android:background="@drawable/bg_miui_warning_box" >
 
             <org.catrobat.catroid.formulaeditor.FormulaEditorEditText
                 android:id="@+id/formula_editor_edit_field"
@@ -56,14 +60,16 @@
                 android:layout_marginTop="5dp"
                 android:layout_marginStart="5dp"
                 android:layout_marginBottom="5dp"
-                android:background="@color/solid_white"
+                android:background="@null"
+                android:paddingStart="16dp"
+                android:paddingEnd="8dp"
                 android:hint="@string/formula_nothing_selected"
                 android:inputType="textMultiLine"
                 android:lineSpacingExtra="5dp"
                 android:maxLines="20"
                 android:scrollbarStyle="insideInset"
                 android:scrollbars="vertical"
-                android:textColor="@color/solid_black"
+                android:textColor="@color/dialog_title_and_text_view"
                 android:textSize="?attr/x_large" />
         </FrameLayout>
 

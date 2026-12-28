@@ -23,11 +23,11 @@
 
 package org.catrobat.catroid.ui.recyclerview.backpack;
 
-import android.graphics.Color;
 import android.graphics.drawable.ColorDrawable;
 import android.os.Bundle;
 import android.view.Menu;
 
+import androidx.core.content.ContextCompat;
 import org.catrobat.catroid.R;
 import org.catrobat.catroid.ui.BaseActivity;
 
@@ -53,7 +53,7 @@ public class BackpackActivity extends BaseActivity {
 		setContentView(R.layout.activity_recycler_backpack);
 		setSupportActionBar((Toolbar) findViewById(R.id.toolbar));
 		getSupportActionBar().setTitle(R.string.backpack_title);
-		getSupportActionBar().setBackgroundDrawable(new ColorDrawable(Color.parseColor("#83B3C7")));
+		getSupportActionBar().setBackgroundDrawable(new ColorDrawable(ContextCompat.getColor(this, R.color.md_secondary_container)));
 		getSupportActionBar().setDisplayHomeAsUpEnabled(true);
 
 		if (savedInstanceState == null) {

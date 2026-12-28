@@ -51,6 +51,7 @@ import android.widget.TableLayout;
 import android.widget.TableRow;
 import android.widget.TextView;
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.google.common.io.Files;
 
 import org.catrobat.catroid.ProjectManager;
@@ -109,7 +110,6 @@ import java.util.List;
 import androidx.annotation.NonNull;
 import androidx.annotation.VisibleForTesting;
 import androidx.appcompat.app.ActionBar;
-import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.content.ContextCompat;
 import androidx.fragment.app.Fragment;
@@ -664,7 +664,7 @@ public class FormulaEditorFragment extends Fragment implements ViewTreeObserver.
 	}
 
 	private void showFormulaInTextWarning() {
-		new AlertDialog.Builder(getActivity())
+		new MaterialAlertDialogBuilder(getActivity())
 				.setTitle(R.string.warning)
 				.setMessage(R.string.warning_formula_recognized)
 				.setPositiveButton(R.string.ok, null)

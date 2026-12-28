@@ -27,6 +27,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.view.View;
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import org.catrobat.catroid.ProjectManager;
 import org.catrobat.catroid.R;
 import org.catrobat.catroid.content.Scope;
@@ -38,7 +39,6 @@ import org.catrobat.catroid.ui.fragment.FormulaEditorFragment;
 import org.catrobat.catroid.ui.recyclerview.fragment.ScriptFragment;
 import org.catrobat.catroid.visualplacement.VisualPlacementActivity;
 
-import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.Fragment;
 
@@ -78,7 +78,7 @@ public abstract class VisualPlacementBrick extends FormulaBrick {
 				context.getString(R.string.brick_option_place_visually),
 				context.getString(R.string.brick_context_dialog_formula_edit_brick)};
 
-		new AlertDialog.Builder(context).setItems(optionStrings, (dialog, which) -> {
+		new MaterialAlertDialogBuilder(currentFragment.requireContext()).setItems(optionStrings, (dialog, which) -> {
 			switch (which) {
 				case 0:
 					placeVisually(getXBrickField(), getYBrickField());

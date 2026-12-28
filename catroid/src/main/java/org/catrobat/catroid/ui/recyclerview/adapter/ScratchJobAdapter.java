@@ -24,10 +24,11 @@
 package org.catrobat.catroid.ui.recyclerview.adapter;
 
 import android.content.Context;
-import android.graphics.Color;
 
 import com.google.android.gms.common.images.WebImage;
 import com.squareup.picasso.Picasso;
+
+import androidx.core.content.ContextCompat;
 
 import org.catrobat.catroid.R;
 import org.catrobat.catroid.scratchconverter.protocol.Job;
@@ -90,7 +91,7 @@ public class ScratchJobAdapter extends ExtendedRVAdapter<Job> {
 				break;
 			case FAILED:
 				holder.details.setText(R.string.status_conversion_failed);
-				holder.details.setTextColor(Color.RED);
+				holder.details.setTextColor(ContextCompat.getColor(holder.itemView.getContext(), R.color.md_error));
 				break;
 		}
 

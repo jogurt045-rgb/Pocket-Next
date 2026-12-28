@@ -32,6 +32,7 @@ import android.widget.ArrayAdapter;
 import android.widget.ListView;
 import android.widget.TextView;
 
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import org.catrobat.catroid.R;
 import org.catrobat.catroid.cast.CastManager;
 import org.catrobat.catroid.common.Constants;
@@ -61,7 +62,7 @@ public class SelectCastDialog extends DialogFragment {
 		final ArrayAdapter<MediaRouter.RouteInfo> deviceAdapter = CastManager.getInstance().getDeviceAdapter();
 
 		if (CastManager.getInstance().currentlyConnecting() || CastManager.getInstance().isConnected()) {
-			AlertDialog.Builder builder = new AlertDialog.Builder(getContext());
+			AlertDialog.Builder builder = new MaterialAlertDialogBuilder(getContext());
 			builder.setMessage(getString(R.string.cast_ready_to_cast) + " "
 					+ CastManager.getInstance().getSelectedDevice().getFriendlyName());
 			builder.setPositiveButton(R.string.disconnect, new DialogInterface.OnClickListener() {
@@ -81,7 +82,7 @@ public class SelectCastDialog extends DialogFragment {
 		listView.setAdapter(deviceAdapter);
 		listView.setDivider(null);
 
-		AlertDialog.Builder builder = new AlertDialog.Builder(getContext())
+		AlertDialog.Builder builder = new MaterialAlertDialogBuilder(getContext())
 				.setTitle(getString(R.string.cast_device_selector_dialog_title))
 				.setView(view);
 

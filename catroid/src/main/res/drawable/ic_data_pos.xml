@@ -1,6 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
 <!--
   ~ Catroid: An on-device visual programming system for Android devices
-  ~ Copyright (C) 2010-2025 The Catrobat Team
+  ~ Copyright (C) 2010-2026 The Catrobat Team
   ~ (<http://developer.catrobat.org/credits>)
   ~
   ~ This program is free software: you can redistribute it and/or modify
@@ -20,20 +21,23 @@
   ~ You should have received a copy of the GNU Affero General Public License
   ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
   -->
-
-<vector android:autoMirrored="true" android:height="24dp"
-    android:viewportHeight="198" android:viewportWidth="198"
-    android:width="24dp" xmlns:android="http://schemas.android.com/apk/res/android">
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:translateX="1.6"
+        android:translateY="1.2">
+        <path
+            android:fillAlpha="0.3"
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M4.6,7v11c0,4.4 15,4.4 15,0V7z" />
+    </group>
     <path
-        android:fillColor="#fff"
-        android:pathData="M62.137,105.771l0,14.547l-29.092,0l0,43.637l130.91,0l0,-43.637l-29.093,0l0,-14.547l43.638,0l0,72.729l-160,0l0,-72.729z"/>
-    <path
-        android:fillColor="#fff"
-        android:pathData="M98.5,120.318l-58.182,-58.181l116.364,0z"/>
-    <path
-        android:fillColor="#fff"
-        android:pathData="M69.409,40.318h58.182v14.545h-58.182z"/>
-    <path
-        android:fillColor="#fff"
-        android:pathData="M69.409,18.5h58.182v14.545h-58.182z"/>
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="1.9"
+        android:pathData="M4,6.2c0,-3.8 15,-3.8 15,0s-15,3.8 -15,0zM4,6.2v11.6c0,3.8 15,3.8 15,0V6.2M4,12c0,3.8 15,3.8 15,0" />
 </vector>

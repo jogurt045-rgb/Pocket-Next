@@ -21,7 +21,6 @@
   ~ You should have received a copy of the GNU Affero General Public License
   ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
   -->
-<!-- Drag handle -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="24dp"
     android:height="24dp"
@@ -29,5 +28,5 @@
     android:viewportHeight="24">
     <path
         android:fillColor="@color/md_on_surface_variant"
-        android:pathData="M20,9H4v2h16V9zM4,15h16v-2H4V15z" />
+        android:pathData="M7,6a1.5,1.5 0 1 0 3,0a1.5,1.5 0 1 0 -3,0zM7,12a1.5,1.5 0 1 0 3,0a1.5,1.5 0 1 0 -3,0zM7,18a1.5,1.5 0 1 0 3,0a1.5,1.5 0 1 0 -3,0zM14,6a1.5,1.5 0 1 0 3,0a1.5,1.5 0 1 0 -3,0zM14,12a1.5,1.5 0 1 0 3,0a1.5,1.5 0 1 0 -3,0zM14,18a1.5,1.5 0 1 0 3,0a1.5,1.5 0 1 0 -3,0z" />
 </vector>

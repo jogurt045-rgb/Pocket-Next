@@ -1,6 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
 <!--
   ~ Catroid: An on-device visual programming system for Android devices
-  ~ Copyright (C) 2010-2025 The Catrobat Team
+  ~ Copyright (C) 2010-2026 The Catrobat Team
   ~ (<http://developer.catrobat.org/credits>)
   ~
   ~ This program is free software: you can redistribute it and/or modify
@@ -20,20 +21,31 @@
   ~ You should have received a copy of the GNU Affero General Public License
   ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
   -->
-
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="56dp"
     android:height="24dp"
     android:viewportWidth="56"
     android:viewportHeight="24">
-  <group>
-    <clip-path
-        android:pathData="M0,0h56v24h-56z"/>
-    <path
-        android:pathData="M37,5L28,1L19,5L19,11C19,16.55 22.84,21.74 28,23C30.3,22.44 32.33,21.1 33.88,19.29L30.76,16.17C28.82,17.46 26.18,17.24 24.47,15.53C22.52,13.58 22.52,10.41 24.47,8.46C26.42,6.51 29.59,6.51 31.54,8.46C33.25,10.17 33.46,12.81 32.18,14.75L35.08,17.65C36.29,15.69 37,13.38 37,11L37,5Z"
-        android:fillColor="@color/toolbar_icons"/>
-    <path
-        android:pathData="M28,12m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0"
-        android:fillColor="@color/toolbar_icons"/>
-  </group>
+    <group android:translateX="16">
+        <group
+            android:translateX="1.6"
+            android:translateY="1.6">
+            <path
+                android:fillAlpha="0.3"
+                android:fillColor="@color/toolbar_icons"
+                android:pathData="M11.5,3L18.8,5.6V11c0,4.6 -2.9,7.9 -7.3,9.6C7.1,18.9 4.2,15.6 4.2,11V5.6z" />
+        </group>
+        <path
+            android:strokeColor="@color/toolbar_icons"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeWidth="1.9"
+            android:pathData="M11.5,3L18.8,5.6V11c0,4.6 -2.9,7.9 -7.3,9.6C7.1,18.9 4.2,15.6 4.2,11V5.6z" />
+        <path
+            android:strokeColor="@color/toolbar_icons"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeWidth="1.7"
+            android:pathData="M8.4,10.8a2.6,2.6 0 1 0 5.2,0a2.6,2.6 0 1 0 -5.2,0zM13,12.8l2.2,2.2" />
+    </group>
 </vector>

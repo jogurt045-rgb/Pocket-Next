@@ -1,6 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
 <!--
   ~ Catroid: An on-device visual programming system for Android devices
-  ~ Copyright (C) 2010-2025 The Catrobat Team
+  ~ Copyright (C) 2010-2026 The Catrobat Team
   ~ (<http://developer.catrobat.org/credits>)
   ~
   ~ This program is free software: you can redistribute it and/or modify
@@ -20,14 +21,29 @@
   ~ You should have received a copy of the GNU Affero General Public License
   ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
   -->
-
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="31dp"
     android:height="31dp"
-    android:width="16.12dp"
-    android:viewportHeight="200"
-    android:viewportWidth="104"
-    android:autoMirrored="true">
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:translateX="1.6"
+        android:translateY="1.6">
+        <path
+            android:fillAlpha="0.3"
+            android:fillColor="@color/toolbar_icons"
+            android:pathData="M9.5,2.8h4.5a3,3 0 0 1 3,3v12a3,3 0 0 1 -3,3h-4.5a3,3 0 0 1 -3,-3v-12a3,3 0 0 1 3,-3z" />
+    </group>
     <path
-        android:fillColor="@color/toolbar_icons"
-        android:pathData="M87.389,19.967l-72.824,-0.074c-8.012,0 -14.565,6.553 -14.565,14.564L0,165.543c0,8.006 6.553,14.564 14.565,14.564h72.824c8.008,0 14.564,-6.559 14.564,-14.564L101.953,34.457C101.953,26.446 95.397,19.967 87.389,19.967zM87.389,150.977h-72.824L14.565,49.023h72.824L87.389,150.977z"/>
+        android:strokeColor="@color/toolbar_icons"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="1.9"
+        android:pathData="M9.5,2.8h4.5a3,3 0 0 1 3,3v12a3,3 0 0 1 -3,3h-4.5a3,3 0 0 1 -3,-3v-12a3,3 0 0 1 3,-3z" />
+    <path
+        android:strokeColor="@color/toolbar_icons"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="1.7"
+        android:pathData="M10.6,17.6h2.4" />
 </vector>

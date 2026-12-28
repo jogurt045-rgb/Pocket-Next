@@ -1,6 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
 <!--
   ~ Catroid: An on-device visual programming system for Android devices
-  ~ Copyright (C) 2010-2025 The Catrobat Team
+  ~ Copyright (C) 2010-2026 The Catrobat Team
   ~ (<http://developer.catrobat.org/credits>)
   ~
   ~ This program is free software: you can redistribute it and/or modify
@@ -20,17 +21,36 @@
   ~ You should have received a copy of the GNU Affero General Public License
   ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
   -->
-
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:height="24.746426dp"
     android:width="24dp"
-    android:viewportHeight="103.637"
-    android:viewportWidth="100.511"
-    android:autoMirrored="true">
-    <path
-        android:fillColor="#D7D8DA"
-        android:pathData="M81.032,28.223l2.55,-14.737c0.504,-2.912 -1.449,-5.682 -4.361,-6.187L37.493,0.082c-2.913,-0.503 -5.682,1.449 -6.187,4.362l-4.019,23.227l-15.281,-0.158c0,0 0.094,22.403 0,42.003c-0.035,7.463 0.657,10.616 3.437,13.367c11.26,11.144 30.344,16.245 33.395,17c0.47,0.132 0.964,0.154 1.444,0.064c4.479,-1.096 23.31,-7.353 33.096,-16.868c3.839,-3.733 4.612,-3.142 4.612,-12.959V28.295L81.032,28.223zM50,87.378c-14.686,0 -26.591,-11.904 -26.591,-26.591c0,-14.686 11.905,-26.591 26.591,-26.591s26.591,11.905 26.591,26.591l0,0C76.591,75.474 64.686,87.378 50,87.378zM76.854,17.599l-1.831,10.563L33.305,27.73l2.973,-17.145c0.505,-2.912 3.274,-4.864 6.187,-4.36l30.027,5.186c2.913,0.503 4.866,3.273 4.362,6.187C76.854,17.598 76.854,17.598 76.854,17.599z"/>
-    <path
-        android:fillColor="#D7D8DA"
-        android:pathData="M50.065,43.357c-9.59,0 -17.365,7.775 -17.365,17.366s7.775,17.365 17.365,17.365c9.591,0 17.366,-7.774 17.366,-17.365S59.656,43.357 50.065,43.357zM44.13,70.539V50l14.935,10.27L44.13,70.539z"/>
+    android:height="24dp"
+    android:viewportWidth="66"
+    android:viewportHeight="66">
+    <group
+        android:translateX="-21"
+        android:translateY="-20">
+        <group
+            android:pivotX="55"
+            android:pivotY="41"
+            android:rotation="14">
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:fillAlpha="0.5"
+            android:pathData="M44.5,24h21a5,5 0 0 1 5,5v24a5,5 0 0 1 -5,5h-21a5,5 0 0 1 -5,-5V29a5,5 0 0 1 5,-5z" />
+        </group>
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:fillAlpha="0.35"
+            android:pathData="M34,42.5H74a5.5,5.5 0 0 1 5.5,5.5V61.5C79.5,74.5 68.5,83 54,83S28.5,74.5 28.5,61.5V48a5.5,5.5 0 0 1 5.5,-5.5z" />
+        <path
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="4.5"
+            android:pathData="M34,42.5H74a5.5,5.5 0 0 1 5.5,5.5V61.5C79.5,74.5 68.5,83 54,83S28.5,74.5 28.5,61.5V48a5.5,5.5 0 0 1 5.5,-5.5z" />
+        <path
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="6"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M42.5,56l8.5,8l-8.5,8M57,56l8.5,8L57,72" />
+    </group>
 </vector>

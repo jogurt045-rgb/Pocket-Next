@@ -202,7 +202,7 @@ public final class StatusBarNotificationManager {
 
 				PendingIntent actionPendingIntentRetryUpload = PendingIntent.getService(context, NOTIFICATION_PENDING_INTENT_REQUEST_CODE,
 						actionIntentRetryUpload, PendingIntent.FLAG_CANCEL_CURRENT | PendingIntent.FLAG_MUTABLE);
-				builder.addAction(new NotificationCompat.Action(android.R.drawable.ic_popup_sync,
+				builder.addAction(new NotificationCompat.Action(R.drawable.ic_sync,
 						context.getResources().getString(R.string.notification_upload_retry), actionPendingIntentRetryUpload));
 
 				Intent actionIntentCancelUpload = new Intent(context, NotificationActionService.class)
@@ -210,7 +210,7 @@ public final class StatusBarNotificationManager {
 				actionIntentCancelUpload.putExtra("bundle", bundle);
 				PendingIntent actionPendingIntentCancelUpload = PendingIntent.getService(context, NOTIFICATION_PENDING_INTENT_REQUEST_CODE,
 						actionIntentCancelUpload, PendingIntent.FLAG_ONE_SHOT| PendingIntent.FLAG_MUTABLE);
-				builder.addAction(new NotificationCompat.Action(android.R.drawable.ic_menu_close_clear_cancel,
+				builder.addAction(new NotificationCompat.Action(R.drawable.ic_close,
 						context.getResources().getString(R.string.cancel), actionPendingIntentCancelUpload));
 
 				break;

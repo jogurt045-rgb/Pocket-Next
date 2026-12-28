@@ -1,6 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
 <!--
   ~ Catroid: An on-device visual programming system for Android devices
-  ~ Copyright (C) 2010-2025 The Catrobat Team
+  ~ Copyright (C) 2010-2026 The Catrobat Team
   ~ (<http://developer.catrobat.org/credits>)
   ~
   ~ This program is free software: you can redistribute it and/or modify
@@ -20,10 +21,24 @@
   ~ You should have received a copy of the GNU Affero General Public License
   ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
   -->
-
-<vector android:autoMirrored="true" android:height="24dp"
-    android:viewportHeight="24" android:viewportWidth="24"
-    android:width="24dp" xmlns:android="http://schemas.android.com/apk/res/android">
-    <path android:fillColor="@color/landing_page_icons"
-        android:pathData="M12,4l-1.41,1.41L16.17,11H4v2h12.17l-5.58,5.59L12,20l8,-8z"/>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:autoMirrored="true"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:translateX="-1"
+        android:translateY="0">
+        <path
+            android:fillAlpha="0.3"
+            android:fillColor="@color/landing_page_icons"
+            android:pathData="M7.6,8.4h5.8a3.6,3.6 0 0 1 3.6,3.6v0a3.6,3.6 0 0 1 -3.6,3.6h-5.8a3.6,3.6 0 0 1 -3.6,-3.6v-0a3.6,3.6 0 0 1 3.6,-3.6z" />
+    </group>
+    <path
+        android:strokeColor="@color/landing_page_icons"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.2"
+        android:pathData="M4,12h15.4M13.4,5.8L19.8,12l-6.4,6.2" />
 </vector>

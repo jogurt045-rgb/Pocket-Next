@@ -1,6 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
 <!--
   ~ Catroid: An on-device visual programming system for Android devices
-  ~ Copyright (C) 2010-2025 The Catrobat Team
+  ~ Copyright (C) 2010-2026 The Catrobat Team
   ~ (<http://developer.catrobat.org/credits>)
   ~
   ~ This program is free software: you can redistribute it and/or modify
@@ -20,11 +21,35 @@
   ~ You should have received a copy of the GNU Affero General Public License
   ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
   -->
-
-<vector android:autoMirrored="true" android:height="45dp"
-    android:viewportHeight="200" android:viewportWidth="200"
-    android:width="45dp" xmlns:android="http://schemas.android.com/apk/res/android">
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="45dp"
+    android:height="45dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:translateX="1.6"
+        android:translateY="1.6">
+        <path
+            android:fillAlpha="0.3"
+            android:fillColor="@color/toolbar_icons"
+            android:pathData="M6.6,4.5h9.8a3.6,3.6 0 0 1 3.6,3.6v7.8a3.6,3.6 0 0 1 -3.6,3.6h-9.8a3.6,3.6 0 0 1 -3.6,-3.6v-7.8a3.6,3.6 0 0 1 3.6,-3.6z" />
+    </group>
     <path
-        android:fillColor="@color/toolbar_icons"
-        android:pathData="M146.666,40h-93.333C46,40 40,46 40,53.333v93.333C40,153.997 46,160 53.333,160h93.333C153.998,160 160,153.997 160,146.667v-93.333C160,46 153.998,40 146.666,40zM113.334,116.667L115,116.667v30L85,146.667v-30h1.667c3.666,0 6.667,-3.002 6.667,-6.667v-56.667h13.333L106.667,110C106.666,113.665 109.668,116.667 113.334,116.667zM53.333,53.333h13.333L66.666,110c0,3.665 3.001,6.667 6.667,6.667L75,116.667v30h-21.667L53.333,53.333zM146.666,146.667L125,146.667v-30h1.666c3.666,0 6.668,-3.002 6.668,-6.667v-56.667h13.332L146.666,146.667z"/>
+        android:strokeColor="@color/toolbar_icons"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="1.9"
+        android:pathData="M6.6,4.5h9.8a3.6,3.6 0 0 1 3.6,3.6v7.8a3.6,3.6 0 0 1 -3.6,3.6h-9.8a3.6,3.6 0 0 1 -3.6,-3.6v-7.8a3.6,3.6 0 0 1 3.6,-3.6z" />
+    <path
+        android:strokeColor="@color/toolbar_icons"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="1.6"
+        android:pathData="M8.7,13v6M14.3,13v6" />
+    <path
+        android:strokeColor="@color/toolbar_icons"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2"
+        android:pathData="M8.7,5.5v6.6M14.3,5.5v6.6" />
 </vector>

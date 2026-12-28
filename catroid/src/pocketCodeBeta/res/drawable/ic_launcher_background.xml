@@ -1,6 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
 <!--
   ~ Catroid: An on-device visual programming system for Android devices
-  ~ Copyright (C) 2010-2025 The Catrobat Team
+  ~ Copyright (C) 2010-2026 The Catrobat Team
   ~ (<http://developer.catrobat.org/credits>)
   ~
   ~ This program is free software: you can redistribute it and/or modify
@@ -20,25 +21,27 @@
   ~ You should have received a copy of the GNU Affero General Public License
   ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
   -->
-
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-  <group android:scaleX="0.21515626"
-      android:scaleY="0.21515626"
-      android:translateX="-1.08"
-      android:translateY="-1.08">
-    <path
-        android:fillColor="#FF000000"
-        android:pathData="M-63.5,-73.5h639v639h-639z"/>
-    <group>
-      <clip-path
-          android:pathData="M-63.5,-73.5h639v639h-639z"/>
-      <path
-          android:pathData="M-63.5,-73.5h639v639h-639z"
-          android:fillColor="#C1FBFD"/>
-    </group>
-  </group>
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="108"
+                android:endY="108"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item
+                    android:color="#FF6F5CF2"
+                    android:offset="0" />
+                <item
+                    android:color="#FF3526B0"
+                    android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
 </vector>

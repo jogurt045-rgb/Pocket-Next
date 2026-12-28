@@ -77,6 +77,12 @@
 
         <!-- Components -->
         <item name="seekBarStyle">@style/CustomSeekBarStyle</item>
+        <!-- Own icons in place of the ones of the library -->
+        <item name="homeAsUpIndicator">@drawable/ic_back</item>
+        <item name="android:homeAsUpIndicator">@drawable/ic_back</item>
+        <item name="actionOverflowButtonStyle">@style/Widget.Catroid.ActionButton.Overflow</item>
+        <item name="actionModeCloseDrawable">@drawable/ic_close</item>
+
         <item name="android:listDivider">@null</item>
         <item name="materialAlertDialogTheme">@style/ThemeOverlay.Catroid.AlertDialog</item>
         <item name="textInputStyle">@style/Widget.Catroid.TextInputLayout</item>
@@ -824,6 +830,11 @@
 
     <style name="Widget.Catroid.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
         <item name="shapeAppearance">?attr/shapeAppearanceCornerLarge</item>
+    </style>
+
+    <style name="Widget.Catroid.ActionButton.Overflow" parent="Widget.AppCompat.ActionButton.Overflow">
+        <item name="srcCompat">@drawable/ic_more_vert</item>
+        <item name="android:src">@drawable/ic_more_vert</item>
     </style>
 
     <!-- The button that runs the project stands out from the others -->

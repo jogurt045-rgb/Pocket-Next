@@ -339,7 +339,7 @@ android {
         }
         pocketCodeBeta {
             applicationIdSuffix '.test'
-            manifestPlaceholders.appName = "Pocket Code BETA-" + defaultVersionCode
+            manifestPlaceholders.appName = "Pocket Next BETA-" + defaultVersionCode
         }
         mindstorms {
             applicationIdSuffix '.mindstorms'

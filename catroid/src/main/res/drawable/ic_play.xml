@@ -1,6 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
 <!--
   ~ Catroid: An on-device visual programming system for Android devices
-  ~ Copyright (C) 2010-2025 The Catrobat Team
+  ~ Copyright (C) 2010-2026 The Catrobat Team
   ~ (<http://developer.catrobat.org/credits>)
   ~
   ~ This program is free software: you can redistribute it and/or modify
@@ -20,9 +21,20 @@
   ~ You should have received a copy of the GNU Affero General Public License
   ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
   -->
-
-<vector android:autoMirrored="true" android:height="36dp"
-    android:viewportHeight="24" android:viewportWidth="24"
-    android:width="36dp" xmlns:android="http://schemas.android.com/apk/res/android">
-    <path android:fillColor="@color/project_icons" android:pathData="M8,5v14l11,-7z"/>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:translateX="1.6"
+        android:translateY="1">
+        <path
+            android:fillAlpha="0.3"
+            android:fillColor="@color/project_icons"
+            android:pathData="M7.5,6.2v11.6a1.6,1.6 0 0 0 2.4,1.4l9.6,-5.8a1.6,1.6 0 0 0 0,-2.8L9.9,4.8A1.6,1.6 0 0 0 7.5,6.2z" />
+    </group>
+    <path
+        android:fillColor="@color/project_icons"
+        android:pathData="M7.5,6.2v11.6a1.6,1.6 0 0 0 2.4,1.4l9.6,-5.8a1.6,1.6 0 0 0 0,-2.8L9.9,4.8A1.6,1.6 0 0 0 7.5,6.2z" />
 </vector>

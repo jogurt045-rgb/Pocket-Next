@@ -1,6 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
 <!--
   ~ Catroid: An on-device visual programming system for Android devices
-  ~ Copyright (C) 2010-2025 The Catrobat Team
+  ~ Copyright (C) 2010-2026 The Catrobat Team
   ~ (<http://developer.catrobat.org/credits>)
   ~
   ~ This program is free software: you can redistribute it and/or modify
@@ -25,11 +26,16 @@
     android:height="24dp"
     android:viewportWidth="56"
     android:viewportHeight="24">
-  <group>
-    <clip-path
-        android:pathData="M0,0h56v24h-56z"/>
-    <path
-        android:pathData="M32,1L20,1C18.9,1 18,1.9 18,3L18,17L20,17L20,3L32,3L32,1ZM35,5L24,5C22.9,5 22,5.9 22,7L22,21C22,22.1 22.9,23 24,23L35,23C36.1,23 37,22.1 37,21L37,7C37,5.9 36.1,5 35,5ZM35,21L24,21L24,7L35,7L35,21Z"
-        android:fillColor="@color/toolbar_icons"/>
-  </group>
+    <group android:translateX="16">
+        <path
+            android:fillAlpha="0.3"
+            android:fillColor="@color/toolbar_icons"
+            android:pathData="M12.6,9.6h5.8a3,3 0 0 1 3,3v5.8a3,3 0 0 1 -3,3h-5.8a3,3 0 0 1 -3,-3v-5.8a3,3 0 0 1 3,-3z" />
+        <path
+            android:strokeColor="@color/toolbar_icons"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:strokeWidth="1.9"
+            android:pathData="M11,8h6a3,3 0 0 1 3,3v6a3,3 0 0 1 -3,3h-6a3,3 0 0 1 -3,-3v-6a3,3 0 0 1 3,-3zM5,15.5a2.5,2.5 0 0 1 -1.5,-2.3V6.5a3,3 0 0 1 3,-3h6.7a2.5,2.5 0 0 1 2.3,1.5" />
+    </group>
 </vector>

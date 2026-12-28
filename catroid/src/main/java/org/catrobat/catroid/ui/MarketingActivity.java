@@ -145,7 +145,7 @@ public class MarketingActivity extends AppCompatActivity {
 	}
 
 	private Bitmap scaleDrawable2Bitmap(boolean landscapeMode) {
-		Bitmap bitmap = BitmapFactory.decodeResource(getResources(), R.drawable.pocket_code);
+		Bitmap bitmap = BitmapFactory.decodeResource(getResources(), R.drawable.pocket_next);
 
 		int width = landscapeMode ? ScreenValues.currentScreenResolution.getHeight()
 				: ScreenValues.currentScreenResolution.getWidth();

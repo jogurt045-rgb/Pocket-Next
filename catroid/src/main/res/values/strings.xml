@@ -912,6 +912,7 @@
     <string formatted="false" name="categories">Categories</string>
     <string formatted="false" name="category_embroidery">Embroidery</string>
     <string formatted="false" name="category_motion">Motion</string>
+    <string formatted="false" name="category_joystick">Joystick</string>
     <string formatted="false" name="category_looks">Looks</string>
     <string formatted="false" name="category_pen">Pen</string>
     <string formatted="false" name="category_plot">Plot</string>
@@ -1211,6 +1212,16 @@
     <string formatted="false" name="brick_parameterized_equals">equals to expected item of</string>
     <string formatted="false" name="brick_simulate_gamepad_button">Simulate gamepad button</string>
     <string formatted="false" name="brick_simulate_gamepad_stick">Simulate gamepad stick</string>
+    <string formatted="false" name="brick_move_with_joystick">Move with joystick</string>
+    <string formatted="false" name="brick_move_with_joystick_speed">at speed</string>
+    <string formatted="false" name="brick_move_with_joystick_speed_unit">steps per second</string>
+    <string formatted="false" name="brick_move_with_joystick_turn">and turn to its direction</string>
+    <string formatted="false" name="brick_move_with_joystick_keep">without turning</string>
+    <string formatted="false" name="brick_stop_moving_with_joystick">Stop moving with joystick</string>
+    <string formatted="false" name="brick_show_joystick">Show joystick</string>
+    <string formatted="false" name="brick_place_joystick">Place joystick</string>
+    <string formatted="false" name="brick_place_joystick_size">size</string>
+    <string formatted="false" name="brick_hide_joystick">Hide joystick</string>
     <string formatted="false" name="gamepad_stick_left">Left</string>
     <string formatted="false" name="gamepad_stick_right">Right</string>
     <string formatted="false" name="gamepad_button_state_pressed">pressed</string>

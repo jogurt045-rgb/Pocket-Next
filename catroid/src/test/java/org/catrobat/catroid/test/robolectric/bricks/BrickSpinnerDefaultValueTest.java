@@ -47,8 +47,11 @@ import org.catrobat.catroid.content.bricks.BroadcastReceiverBrick;
 import org.catrobat.catroid.content.bricks.ChangeVariableBrick;
 import org.catrobat.catroid.content.bricks.CloneBrick;
 import org.catrobat.catroid.content.bricks.DeleteItemOfUserListBrick;
+import org.catrobat.catroid.content.bricks.HideJoystickBrick;
 import org.catrobat.catroid.content.bricks.HideTextBrick;
 import org.catrobat.catroid.content.bricks.InsertItemIntoUserListBrick;
+import org.catrobat.catroid.content.bricks.MoveWithJoystickBrick;
+import org.catrobat.catroid.content.bricks.PlaceJoystickBrick;
 import org.catrobat.catroid.content.bricks.PlaySoundAndWaitBrick;
 import org.catrobat.catroid.content.bricks.PlaySoundBrick;
 import org.catrobat.catroid.content.bricks.ReplaceItemInUserListBrick;
@@ -59,6 +62,7 @@ import org.catrobat.catroid.content.bricks.SetBackgroundBrick;
 import org.catrobat.catroid.content.bricks.SetLookBrick;
 import org.catrobat.catroid.content.bricks.SetVariableBrick;
 import org.catrobat.catroid.content.bricks.SetXBrick;
+import org.catrobat.catroid.content.bricks.ShowJoystickBrick;
 import org.catrobat.catroid.content.bricks.ShowTextBrick;
 import org.catrobat.catroid.content.bricks.SimulateGamepadButtonBrick;
 import org.catrobat.catroid.content.bricks.WhenBackgroundChangesBrick;
@@ -127,6 +131,11 @@ public class BrickSpinnerDefaultValueTest {
 				{"SceneStartBrick - R.id.brick_scene_start_spinner", "Control", SceneStartBrick.class, R.id.brick_scene_start_spinner, "Scene"},
 				{"CloneBrick - R.id.brick_clone_spinner", "Control", CloneBrick.class, R.id.brick_clone_spinner, "yourself"},
 				{"WhenGamepadButtonPressedBrick - R.id.brick_when_gamepad_button_pressed_spinner", "Device", WhenGamepadButtonPressedBrick.class, R.id.brick_when_gamepad_button_pressed_spinner, "A"},
+				{"MoveWithJoystickBrick - R.id.brick_move_with_joystick_spinner", "Joystick", MoveWithJoystickBrick.class, R.id.brick_move_with_joystick_spinner, "Left"},
+				{"MoveWithJoystickBrick - R.id.brick_move_with_joystick_direction_spinner", "Joystick", MoveWithJoystickBrick.class, R.id.brick_move_with_joystick_direction_spinner, "and turn to its direction"},
+				{"ShowJoystickBrick - R.id.brick_show_joystick_spinner", "Joystick", ShowJoystickBrick.class, R.id.brick_show_joystick_spinner, "Left"},
+				{"PlaceJoystickBrick - R.id.brick_place_joystick_spinner", "Joystick", PlaceJoystickBrick.class, R.id.brick_place_joystick_spinner, "Left"},
+				{"HideJoystickBrick - R.id.brick_hide_joystick_spinner", "Joystick", HideJoystickBrick.class, R.id.brick_hide_joystick_spinner, "Left"},
 				{"SimulateGamepadButtonBrick - R.id.brick_simulate_gamepad_button_spinner", "Testing", SimulateGamepadButtonBrick.class, R.id.brick_simulate_gamepad_button_spinner, "A"},
 				{"SimulateGamepadButtonBrick - R.id.brick_simulate_gamepad_button_state_spinner", "Testing", SimulateGamepadButtonBrick.class, R.id.brick_simulate_gamepad_button_state_spinner, "pressed"},
 		});

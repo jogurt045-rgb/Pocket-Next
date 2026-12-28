@@ -92,6 +92,7 @@ import org.catrobat.catroid.content.bricks.GoNStepsBackBrick
 import org.catrobat.catroid.content.bricks.GoToBrick
 import org.catrobat.catroid.content.bricks.GoThroughBrick
 import org.catrobat.catroid.content.bricks.HideBrick
+import org.catrobat.catroid.content.bricks.HideJoystickBrick
 import org.catrobat.catroid.content.bricks.HideTextBrick
 import org.catrobat.catroid.content.bricks.IfLogicBeginBrick
 import org.catrobat.catroid.content.bricks.IfOnEdgeBounceBrick
@@ -119,6 +120,7 @@ import org.catrobat.catroid.content.bricks.LegoNxtMotorTurnAngleBrick
 import org.catrobat.catroid.content.bricks.LegoNxtPlayToneBrick
 import org.catrobat.catroid.content.bricks.LookRequestBrick
 import org.catrobat.catroid.content.bricks.MoveNStepsBrick
+import org.catrobat.catroid.content.bricks.MoveWithJoystickBrick
 import org.catrobat.catroid.content.bricks.NextLookBrick
 import org.catrobat.catroid.content.bricks.NoteBrick
 import org.catrobat.catroid.content.bricks.OpenUrlBrick
@@ -136,6 +138,7 @@ import org.catrobat.catroid.content.bricks.PhiroMotorStopBrick
 import org.catrobat.catroid.content.bricks.PhiroPlayToneBrick
 import org.catrobat.catroid.content.bricks.PhiroRGBLightBrick
 import org.catrobat.catroid.content.bricks.PlaceAtBrick
+import org.catrobat.catroid.content.bricks.PlaceJoystickBrick
 import org.catrobat.catroid.content.bricks.PlayDrumForBeatsBrick
 import org.catrobat.catroid.content.bricks.PlayNoteForBeatsBrick
 import org.catrobat.catroid.content.bricks.PlaySoundAndWaitBrick
@@ -196,6 +199,7 @@ import org.catrobat.catroid.content.bricks.SetYBrick
 import org.catrobat.catroid.content.bricks.SewUpBrick
 import org.catrobat.catroid.content.bricks.ShareLaserBrick
 import org.catrobat.catroid.content.bricks.ShowBrick
+import org.catrobat.catroid.content.bricks.ShowJoystickBrick
 import org.catrobat.catroid.content.bricks.ShowTextBrick
 import org.catrobat.catroid.content.bricks.ShowTextColorSizeAlignmentBrick
 import org.catrobat.catroid.content.bricks.ShowToastBrick
@@ -212,6 +216,7 @@ import org.catrobat.catroid.content.bricks.StitchBrick
 import org.catrobat.catroid.content.bricks.StopAllSoundsBrick
 import org.catrobat.catroid.content.bricks.StopCutBrick
 import org.catrobat.catroid.content.bricks.StopEngraveBrick
+import org.catrobat.catroid.content.bricks.StopMovingWithJoystickBrick
 import org.catrobat.catroid.content.bricks.StopPlotBrick
 import org.catrobat.catroid.content.bricks.StopRunningStitchBrick
 import org.catrobat.catroid.content.bricks.StopScriptBrick
@@ -279,6 +284,7 @@ open class CategoryBricksFactory {
                 isBackgroundSprite
             )
 
+            context.getString(R.string.category_joystick) -> return setupJoystickCategoryList()
             context.getString(R.string.category_sound) -> return setupSoundCategoryList(context)
             context.getString(R.string.category_looks) -> return setupLooksCategoryList(
                 context,
@@ -523,6 +529,14 @@ open class CategoryBricksFactory {
         motionBrickList.add(FadeParticleEffectBrick())
         return motionBrickList
     }
+
+    private fun setupJoystickCategoryList(): List<Brick> = listOf(
+        MoveWithJoystickBrick(),
+        StopMovingWithJoystickBrick(),
+        ShowJoystickBrick(),
+        PlaceJoystickBrick(),
+        HideJoystickBrick()
+    )
 
     protected open fun setupSoundCategoryList(context: Context): List<Brick> {
         val soundBrickList: MutableList<Brick> = ArrayList()
@@ -1258,6 +1272,11 @@ open class CategoryBricksFactory {
             is ParameterizedEndBrick -> category = res.getString(R.string.category_assertions)
             is WriteEmbroideryToFileBrick -> category = res.getString(R.string.category_embroidery)
             is WhenGamepadButtonPressedBrick -> category = res.getString(R.string.category_device)
+            is MoveWithJoystickBrick,
+            is StopMovingWithJoystickBrick,
+            is ShowJoystickBrick,
+            is PlaceJoystickBrick,
+            is HideJoystickBrick -> category = res.getString(R.string.category_joystick)
             is WhenStageExitedBrick -> category = res.getString(R.string.category_event)
         }
 

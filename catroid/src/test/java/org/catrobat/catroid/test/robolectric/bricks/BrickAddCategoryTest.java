@@ -151,6 +151,7 @@ public class BrickAddCategoryTest {
 				R.string.category_event,
 				R.string.category_control,
 				R.string.category_motion,
+				R.string.category_joystick,
 				R.string.category_sound,
 				R.string.category_looks,
 				R.string.category_pen,

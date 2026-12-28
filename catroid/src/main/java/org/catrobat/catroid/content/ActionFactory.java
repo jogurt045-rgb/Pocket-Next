@@ -75,6 +75,7 @@ import org.catrobat.catroid.content.actions.GoThroughAction;
 import org.catrobat.catroid.content.actions.GoToOtherSpritePositionAction;
 import org.catrobat.catroid.content.actions.GoToRandomPositionAction;
 import org.catrobat.catroid.content.actions.GoToTouchPositionAction;
+import org.catrobat.catroid.content.actions.HideJoystickAction;
 import org.catrobat.catroid.content.actions.HideTextAction;
 import org.catrobat.catroid.content.actions.IfLogicAction;
 import org.catrobat.catroid.content.actions.InsertItemIntoUserListAction;
@@ -89,6 +90,7 @@ import org.catrobat.catroid.content.actions.LegoNxtMotorTurnAngleAction;
 import org.catrobat.catroid.content.actions.LegoNxtPlayToneAction;
 import org.catrobat.catroid.content.actions.LookRequestAction;
 import org.catrobat.catroid.content.actions.MoveNStepsAction;
+import org.catrobat.catroid.content.actions.MoveWithJoystickAction;
 import org.catrobat.catroid.content.actions.OpenUrlAction;
 import org.catrobat.catroid.content.actions.PaintNewLookAction;
 import org.catrobat.catroid.content.actions.ParameterizedAssertAction;
@@ -101,6 +103,7 @@ import org.catrobat.catroid.content.actions.PhiroMotorStopAction;
 import org.catrobat.catroid.content.actions.PhiroPlayToneAction;
 import org.catrobat.catroid.content.actions.PhiroRGBLightAction;
 import org.catrobat.catroid.content.actions.PhiroSensorAction;
+import org.catrobat.catroid.content.actions.PlaceJoystickAction;
 import org.catrobat.catroid.content.actions.PlayDrumForBeatsAction;
 import org.catrobat.catroid.content.actions.PlayNoteForBeatsAction;
 import org.catrobat.catroid.content.actions.PlaySoundAction;
@@ -152,6 +155,7 @@ import org.catrobat.catroid.content.actions.SetYAction;
 import org.catrobat.catroid.content.actions.SewUpAction;
 import org.catrobat.catroid.content.actions.ShareLaserAction;
 import org.catrobat.catroid.content.actions.SharePlotAction;
+import org.catrobat.catroid.content.actions.ShowJoystickAction;
 import org.catrobat.catroid.content.actions.ShowTextAction;
 import org.catrobat.catroid.content.actions.ShowTextColorSizeAlignmentAction;
 import org.catrobat.catroid.content.actions.ShowToastAction;
@@ -169,6 +173,7 @@ import org.catrobat.catroid.content.actions.StopAllScriptsAction;
 import org.catrobat.catroid.content.actions.StopAllSoundsAction;
 import org.catrobat.catroid.content.actions.StopCutAction;
 import org.catrobat.catroid.content.actions.StopEngraveAction;
+import org.catrobat.catroid.content.actions.StopMovingWithJoystickAction;
 import org.catrobat.catroid.content.actions.StopOtherScriptsAction;
 import org.catrobat.catroid.content.actions.StopPlotAction;
 import org.catrobat.catroid.content.actions.StopRunningStitchAction;
@@ -1635,6 +1640,45 @@ public class ActionFactory extends Actions {
 		action.setStick(stick);
 		action.setX(x);
 		action.setY(y);
+		return action;
+	}
+
+	public Action createShowJoystickAction(String stick) {
+		ShowJoystickAction action = action(ShowJoystickAction.class);
+		action.setStick(stick);
+		return action;
+	}
+
+	public Action createHideJoystickAction(String stick) {
+		HideJoystickAction action = action(HideJoystickAction.class);
+		action.setStick(stick);
+		return action;
+	}
+
+	public Action createPlaceJoystickAction(Sprite sprite, SequenceAction sequence, String stick,
+			Formula x, Formula y, Formula size) {
+		PlaceJoystickAction action = action(PlaceJoystickAction.class);
+		action.setScope(new Scope(ProjectManager.getInstance().getCurrentProject(), sprite, sequence));
+		action.setStick(stick);
+		action.setX(x);
+		action.setY(y);
+		action.setSize(size);
+		return action;
+	}
+
+	public Action createMoveWithJoystickAction(Sprite sprite, SequenceAction sequence, String stick,
+			Formula speed, boolean turns) {
+		MoveWithJoystickAction action = action(MoveWithJoystickAction.class);
+		action.setScope(new Scope(ProjectManager.getInstance().getCurrentProject(), sprite, sequence));
+		action.setStick(stick);
+		action.setSpeed(speed);
+		action.setTurns(turns);
+		return action;
+	}
+
+	public Action createStopMovingWithJoystickAction(Sprite sprite, SequenceAction sequence) {
+		StopMovingWithJoystickAction action = action(StopMovingWithJoystickAction.class);
+		action.setScope(new Scope(ProjectManager.getInstance().getCurrentProject(), sprite, sequence));
 		return action;
 	}
 

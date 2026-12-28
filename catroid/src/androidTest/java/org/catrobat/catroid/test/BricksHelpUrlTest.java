@@ -446,6 +446,16 @@ public class BricksHelpUrlTest {
 				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/SimulateGamepadButtonBrick");
 		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.SimulateGamepadStickBrick",
 				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/SimulateGamepadStickBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.MoveWithJoystickBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/MoveWithJoystickBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.StopMovingWithJoystickBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/StopMovingWithJoystickBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.ShowJoystickBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/ShowJoystickBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.PlaceJoystickBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/PlaceJoystickBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.HideJoystickBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/HideJoystickBrick");
 		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.WhenStageExitedBrick",
 				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/WhenStageExitedBrick");
 		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.StartListeningBrick",

@@ -31,6 +31,7 @@ import org.catrobat.catroid.formulaeditor.gamepadStickSensorNameResId
 import org.catrobat.catroid.formulaeditor.gamepadStickSensors
 import org.catrobat.catroid.formulaeditor.sensorNameResId
 import org.catrobat.catroid.gamepad.GamepadButton
+import org.catrobat.catroid.stage.joystick.usesOnScreenJoystick
 import org.catrobat.catroid.ui.recyclerview.adapter.CategoryListRVAdapter
 import org.catrobat.catroid.ui.settingsfragments.RaspberryPiSettingsFragment
 import org.catrobat.catroid.ui.settingsfragments.SettingsFragment
@@ -285,9 +286,15 @@ class CategoryListItems {
     }
 
     private fun getPhysicalGamepadSensorItems(activity: Activity): List<CategoryListRVAdapter.CategoryListItem> {
-        return if (SettingsFragment.isPhysicalGamepadSharedPreferenceEnabled(activity.applicationContext)) {
+        val sensors = when {
+            SettingsFragment.isPhysicalGamepadSharedPreferenceEnabled(activity.applicationContext) ->
+                SENSOR_PHYSICAL_GAMEPAD
+            usesOnScreenJoystick(ProjectManager.getInstance().currentProject) -> SENSORS_GAMEPAD_STICKS
+            else -> emptyList()
+        }
+        return if (sensors.isNotEmpty()) {
             addHeader(
-                toCategoryListItems(activity, SENSOR_PHYSICAL_GAMEPAD),
+                toCategoryListItems(activity, sensors),
                 activity.getString(R.string.formula_editor_device_gamepad)
             )
         } else {
@@ -618,8 +625,10 @@ class CategoryListItems {
             R.string.formula_editor_sensor_altitude
         )
         private val SENSOR_USER_LANGUAGE = listOf(R.string.formula_editor_sensor_user_language)
-        private val SENSOR_PHYSICAL_GAMEPAD = listOf(GamepadButton.A.sensorNameResId) +
+        private val SENSORS_GAMEPAD_STICKS =
             gamepadStickSensors.mapNotNull { sensor -> gamepadStickSensorNameResId(sensor) }
+        private val SENSOR_PHYSICAL_GAMEPAD =
+            listOf(GamepadButton.A.sensorNameResId) + SENSORS_GAMEPAD_STICKS
         private val SENSORS_TOUCH = listOf(
             R.string.formula_editor_function_finger_x,
             R.string.formula_editor_function_finger_y,

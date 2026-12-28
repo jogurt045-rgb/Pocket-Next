@@ -29,6 +29,7 @@ import android.util.Log;
 
 import com.badlogic.gdx.ApplicationListener;
 import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.InputMultiplexer;
 import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.graphics.GL20;
 import com.badlogic.gdx.graphics.OrthographicCamera;
@@ -76,6 +77,9 @@ import org.catrobat.catroid.formulaeditor.SensorHandler;
 import org.catrobat.catroid.formulaeditor.UserDataWrapper;
 import org.catrobat.catroid.gamepad.GamepadInput;
 import org.catrobat.catroid.stage.gamepad.GamepadUsage;
+import org.catrobat.catroid.stage.joystick.JoystickController;
+import org.catrobat.catroid.stage.joystick.JoystickInputProcessor;
+import org.catrobat.catroid.stage.joystick.JoystickRenderer;
 import org.catrobat.catroid.io.SoundManager;
 import org.catrobat.catroid.physics.PhysicsDebugSettings;
 import org.catrobat.catroid.physics.PhysicsLook;
@@ -186,6 +190,8 @@ public class StageListener implements ApplicationListener {
 
 	private final GamepadInput gamepadInput = new GamepadInput();
 	private volatile GamepadUsage gamepadUsage;
+	private final JoystickController joystickController = new JoystickController(gamepadInput);
+	private final JoystickRenderer joystickRenderer = new JoystickRenderer();
 	private final StageExitController stageExitController = new StageExitController(() -> project,
 			this::getGamepadUsage);
 
@@ -205,12 +211,13 @@ public class StageListener implements ApplicationListener {
 
 		if (stage == null) {
 			createNewStage();
-			Gdx.input.setInputProcessor(stage);
+			initInputProcessor();
 			// A scene change also calls create(), but a held button stays held across it.
 			gamepadInput.reset();
 		} else {
 			stage.getRoot().clear();
 		}
+		joystickController.startScene(scene.getName(), virtualWidth, virtualHeight);
 		initScreenMode();
 		initStageInputListener();
 		screenshotSaver = new ScreenshotSaver(Gdx.files, getScreenshotPath(), screenshotWidth,
@@ -346,6 +353,7 @@ public class StageListener implements ApplicationListener {
 		}
 		boolean removedSprite = sprites.remove(sprite);
 		if (removedSprite) {
+			joystickController.stopMoving(sprite);
 			sprite.look.remove();
 			sprite.invalidate();
 		}
@@ -387,6 +395,11 @@ public class StageListener implements ApplicationListener {
 		}
 	}
 
+	private void initInputProcessor() {
+		Gdx.input.setInputProcessor(new InputMultiplexer(
+				new JoystickInputProcessor(joystickController, stage), stage));
+	}
+
 	private void initStageInputListener() {
 		if (inputListener == null) {
 			inputListener = new InputListener() {
@@ -423,6 +436,7 @@ public class StageListener implements ApplicationListener {
 		}
 
 		paused = true;
+		joystickController.requestRelease();
 		webConnectionHolder.onPause();
 	}
 
@@ -447,9 +461,10 @@ public class StageListener implements ApplicationListener {
 		if (scene.firstStart) {
 			create();
 		} else {
+			joystickController.continueScene(scene.getName());
 			resume();
 		}
-		Gdx.input.setInputProcessor(stage);
+		initInputProcessor();
 	}
 
 	public void startScene(String sceneName) {
@@ -476,7 +491,7 @@ public class StageListener implements ApplicationListener {
 
 		stageBackupMap.remove(sceneName);
 
-		Gdx.input.setInputProcessor(stage);
+		initInputProcessor();
 
 		// Fresh starts must drop any persisted stitch/plot state before the scene is recreated.
 		for (Sprite sprite : scene.getSpriteList()) {
@@ -578,6 +593,7 @@ public class StageListener implements ApplicationListener {
 
 			SoundManager.getInstance().clear();
 			gamepadInput.reset();
+			joystickController.reset();
 
 			physicsWorld = scene.resetPhysicsWorld();
 
@@ -619,6 +635,7 @@ public class StageListener implements ApplicationListener {
 			stageExitController.onFrame();
 
 			float deltaTime = Gdx.graphics.getDeltaTime();
+			joystickController.onFrame(deltaTime);
 
 			float optimizedDeltaTime = deltaTime / deltaActionTimeDivisor;
 			long timeBeforeActionsUpdate = SystemClock.uptimeMillis();
@@ -641,6 +658,7 @@ public class StageListener implements ApplicationListener {
 
 		if (!finished) {
 			stage.draw();
+			joystickRenderer.draw(joystickController.getVisibleJoysticks(), camera);
 			firstFrameDrawn = true;
 		}
 
@@ -752,6 +770,7 @@ public class StageListener implements ApplicationListener {
 		disposeStageButKeepActors();
 		font.dispose();
 		axes.dispose();
+		joystickRenderer.dispose();
 
 		disposeTextures();
 		disposeClonedSprites();
@@ -892,6 +911,11 @@ public class StageListener implements ApplicationListener {
 	@NonNull
 	public GamepadInput getGamepadInput() {
 		return gamepadInput;
+	}
+
+	@NonNull
+	public JoystickController getJoystickController() {
+		return joystickController;
 	}
 
 	/** The gamepad elements of the running project, which do not change while the stage runs. */

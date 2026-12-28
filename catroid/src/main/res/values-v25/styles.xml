@@ -163,6 +163,23 @@
         <item name="android:background">@drawable/brick_gold_3h</item>
     </style>
 
+    <style name="BrickContainer.Joystick" />
+
+    <style name="BrickContainer.Joystick.Small">
+        <item name="android:minHeight">@dimen/brick_height_small</item>
+        <item name="android:background">@drawable/brick_cyan_1h</item>
+    </style>
+
+    <style name="BrickContainer.Joystick.Medium" tools:ignore="UnusedResources">
+        <item name="android:minHeight">@dimen/brick_height_medium</item>
+        <item name="android:background">@drawable/brick_cyan_2h</item>
+    </style>
+
+    <style name="BrickContainer.Joystick.Big">
+        <item name="android:minHeight">@dimen/brick_height_big</item>
+        <item name="android:background">@drawable/brick_cyan_3h</item>
+    </style>
+
     <style name="BrickContainer.Embroidery" />
 
     <style name="BrickContainer.Embroidery.Small">
@@ -463,6 +480,10 @@
 
     <style name="BrickCategory.Device">
         <item name="android:background">@drawable/brick_categories_gold</item>
+    </style>
+
+    <style name="BrickCategory.Joystick">
+        <item name="android:background">@drawable/brick_categories_cyan</item>
     </style>
 
     <style name="BrickCategory.Pen">

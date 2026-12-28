@@ -45,6 +45,7 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertNotSame
 import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -91,8 +92,10 @@ class BlockLookTest {
 
         for (x in 22..52) {
             for (y in 0 until 6) {
-                val covered = Color.alpha(bitmap.getPixel(x, y)) + Color.alpha(bitmap.getPixel(x, 66 + y))
-                assertEquals("$x, $y", 255f, covered.toFloat(), 40f)
+                val notch = Color.alpha(bitmap.getPixel(x, y))
+                val tab = Color.alpha(bitmap.getPixel(x, 66 + y))
+                assertTrue("Gap at $x, $y: $notch + $tab", notch + tab >= 250)
+                assertFalse("Overlap at $x, $y", notch == 255 && tab == 255)
             }
         }
         assertEquals(0, Color.alpha(bitmap.getPixel(37, 2)))

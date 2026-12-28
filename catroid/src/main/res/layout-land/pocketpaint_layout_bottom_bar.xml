@@ -43,6 +43,32 @@
         </LinearLayout>
 
         <LinearLayout
+            android:id="@+id/next_paint_tools_brushes"
+            tools:ignore="UseCompoundDrawables"
+            style="@style/PocketPaintToolSelectionButton.Draw">
+            <ImageView
+                style="@style/PocketPaintToolSelectionButtonImageView"
+                android:src="@drawable/ic_brushes"
+                android:contentDescription="@string/brush_all" />
+            <TextView
+                style="@style/PocketPaintToolSelectionButtonTextView"
+                android:text="@string/brush_all" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/next_paint_tools_vector"
+            tools:ignore="UseCompoundDrawables"
+            style="@style/PocketPaintToolSelectionButton.Draw">
+            <ImageView
+                style="@style/PocketPaintToolSelectionButtonImageView"
+                android:src="@drawable/ic_pocketpaint_tool_vector"
+                android:contentDescription="@string/button_vector" />
+            <TextView
+                style="@style/PocketPaintToolSelectionButtonTextView"
+                android:text="@string/button_vector" />
+        </LinearLayout>
+
+        <LinearLayout
             android:id="@+id/pocketpaint_tools_hand"
             tools:ignore="UseCompoundDrawables"
             style="@style/PocketPaintToolSelectionButton">
@@ -93,7 +119,9 @@
                 style="@style/PocketPaintToolSelectionButtonTextView"
                 android:text="@string/button_shape" />
         </LinearLayout>
+    </TableRow>
 
+    <TableRow>
         <LinearLayout
             android:id="@+id/pocketpaint_tools_fill"
             tools:ignore="UseCompoundDrawables"
@@ -106,9 +134,7 @@
                 style="@style/PocketPaintToolSelectionButtonTextView"
                 android:text="@string/button_fill" />
         </LinearLayout>
-    </TableRow>
 
-    <TableRow>
         <LinearLayout
             android:id="@+id/pocketpaint_tools_spray_can"
             tools:ignore="UseCompoundDrawables"
@@ -187,6 +213,7 @@
                 android:text="@string/button_import_image" />
         </LinearLayout>
     </TableRow>
+
     <TableRow>
         <LinearLayout
             android:id="@+id/pocketpaint_tools_pipette"
@@ -238,6 +265,32 @@
             <TextView
                 style="@style/PocketPaintToolSelectionButtonTextView"
                 android:text="@string/button_clip" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/next_paint_tools_import_svg"
+            tools:ignore="UseCompoundDrawables"
+            style="@style/PocketPaintToolSelectionButton.Insert">
+            <ImageView
+                style="@style/PocketPaintToolSelectionButtonImageView"
+                android:src="@drawable/ic_vector_import"
+                android:contentDescription="@string/svg_import" />
+            <TextView
+                style="@style/PocketPaintToolSelectionButtonTextView"
+                android:text="@string/svg_import" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/next_paint_tools_export_svg"
+            tools:ignore="UseCompoundDrawables"
+            style="@style/PocketPaintToolSelectionButton.Insert">
+            <ImageView
+                style="@style/PocketPaintToolSelectionButtonImageView"
+                android:src="@drawable/ic_vector_export"
+                android:contentDescription="@string/svg_export" />
+            <TextView
+                style="@style/PocketPaintToolSelectionButtonTextView"
+                android:text="@string/svg_export" />
         </LinearLayout>
     </TableRow>
 </TableLayout>

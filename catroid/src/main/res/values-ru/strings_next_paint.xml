@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Кисти</string>
+    <string name="brush_group_all">Все</string>
+    <string name="brush_group_basic">Основные</string>
+    <string name="brush_group_sketch">Эскиз</string>
+    <string name="brush_group_ink">Тушь</string>
+    <string name="brush_group_paint">Краски</string>
+    <string name="brush_group_air">Аэрограф</string>
+    <string name="brush_group_light">Свет</string>
+    <string name="brush_group_nature">Природа</string>
+    <string name="brush_group_pattern">Узоры</string>
+    <string name="brush_group_stamp">Штампы</string>
+    <string name="brush_pen">Перо</string>
+    <string name="brush_fineliner">Линер</string>
+    <string name="brush_ballpoint">Шариковая ручка</string>
+    <string name="brush_felt_tip">Фломастер</string>
+    <string name="brush_marker">Маркер</string>
+    <string name="brush_highlighter">Текстовыделитель</string>
+    <string name="brush_pencil">Карандаш</string>
+    <string name="brush_mechanical_pencil">Механический карандаш</string>
+    <string name="brush_soft_pencil">Мягкий карандаш</string>
+    <string name="brush_graphite">Графит</string>
+    <string name="brush_charcoal">Уголь</string>
+    <string name="brush_chalk">Мел</string>
+    <string name="brush_crayon">Восковой мелок</string>
+    <string name="brush_pastel">Пастель</string>
+    <string name="brush_ink_pen">Чернильная ручка</string>
+    <string name="brush_comic">Комикс-тушь</string>
+    <string name="brush_brush_pen">Ручка-кисть</string>
+    <string name="brush_calligraphy">Каллиграфия</string>
+    <string name="brush_broad_nib">Широкое перо</string>
+    <string name="brush_quill">Гусиное перо</string>
+    <string name="brush_dry_ink">Сухая тушь</string>
+    <string name="brush_ink_drops">Капли чернил</string>
+    <string name="brush_oil">Масло</string>
+    <string name="brush_acrylic">Акрил</string>
+    <string name="brush_gouache">Гуашь</string>
+    <string name="brush_wash">Размывка</string>
+    <string name="brush_dry_brush">Сухая кисть</string>
+    <string name="brush_bristles">Щетина</string>
+    <string name="brush_fan">Веерная кисть</string>
+    <string name="brush_sponge">Губка</string>
+    <string name="brush_palette_knife">Мастихин</string>
+    <string name="brush_roller">Валик</string>
+    <string name="brush_airbrush">Аэрограф</string>
+    <string name="brush_soft_round">Мягкая круглая</string>
+    <string name="brush_spray_paint">Спрей-краска</string>
+    <string name="brush_splatter">Брызги</string>
+    <string name="brush_smoke">Дым</string>
+    <string name="brush_clouds">Облака</string>
+    <string name="brush_mist">Туман</string>
+    <string name="brush_neon">Неон</string>
+    <string name="brush_glow">Сияние</string>
+    <string name="brush_laser">Лазер</string>
+    <string name="brush_lightning">Молния</string>
+    <string name="brush_fire">Огонь</string>
+    <string name="brush_sparkles">Искры</string>
+    <string name="brush_stardust">Звёздная пыль</string>
+    <string name="brush_rainbow">Радуга</string>
+    <string name="brush_galaxy">Галактика</string>
+    <string name="brush_grass">Трава</string>
+    <string name="brush_leaves">Листья</string>
+    <string name="brush_vine">Лоза</string>
+    <string name="brush_flowers">Цветы</string>
+    <string name="brush_petals">Лепестки</string>
+    <string name="brush_butterflies">Бабочки</string>
+    <string name="brush_snow">Снег</string>
+    <string name="brush_rain">Дождь</string>
+    <string name="brush_bubbles">Пузыри</string>
+    <string name="brush_fur">Мех</string>
+    <string name="brush_dashes">Штрихи</string>
+    <string name="brush_dots">Точки</string>
+    <string name="brush_double_line">Двойная линия</string>
+    <string name="brush_wave">Волна</string>
+    <string name="brush_zigzag">Зигзаг</string>
+    <string name="brush_braid">Коса</string>
+    <string name="brush_spring">Пружина</string>
+    <string name="brush_chain">Цепь</string>
+    <string name="brush_stitches">Стежки</string>
+    <string name="brush_rails">Рельсы</string>
+    <string name="brush_arrows">Стрелки</string>
+    <string name="brush_rings">Кольца</string>
+    <string name="brush_hearts">Сердечки</string>
+    <string name="brush_stars">Звёзды</string>
+    <string name="brush_confetti">Конфетти</string>
+    <string name="brush_paws">Лапки</string>
+    <string name="brush_notes">Ноты</string>
+    <string name="brush_pixels">Пиксели</string>
+    <string name="brush_triangles">Треугольники</string>
+    <string name="button_vector">Вектор</string>
+    <string name="vector_select">Выбрать фигуры</string>
+    <string name="vector_nodes">Изменить точки</string>
+    <string name="vector_pen">Перо: касайтесь, чтобы добавить точки</string>
+    <string name="vector_pencil">Рисовать от руки</string>
+    <string name="vector_line">Линия</string>
+    <string name="vector_rectangle">Прямоугольник</string>
+    <string name="vector_ellipse">Эллипс</string>
+    <string name="vector_triangle">Треугольник</string>
+    <string name="vector_star">Звезда</string>
+    <string name="vector_heart">Сердце</string>
+    <string name="vector_fill">Заливка</string>
+    <string name="vector_stroke">Контур</string>
+    <string name="vector_width">Толщина контура</string>
+    <string name="vector_finish">Завершить контур</string>
+    <string name="vector_corner">Сделать угол</string>
+    <string name="vector_smooth">Сгладить</string>
+    <string name="vector_close_path">Замкнуть контур</string>
+    <string name="vector_open_path">Разомкнуть контур</string>
+    <string name="vector_front">На передний план</string>
+    <string name="vector_back">На задний план</string>
+    <string name="vector_group">Сгруппировать</string>
+    <string name="vector_ungroup">Разгруппировать</string>
+    <string name="vector_duplicate">Дублировать</string>
+    <string name="vector_delete">Удалить</string>
+    <string name="svg_import">Импорт SVG</string>
+    <string name="svg_export">Экспорт SVG</string>
+    <string name="svg_exported">Файл SVG сохранён</string>
+    <string name="svg_error">Не удалось открыть этот файл SVG</string>
+    <string name="svg_export_error">Не удалось сохранить файл SVG</string>
+    <string name="svg_incomplete">Некоторые части файла SVG, например тексты или эффекты, пропущены</string>
+</resources>

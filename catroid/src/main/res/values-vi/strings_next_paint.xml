@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Cọ vẽ</string>
+    <string name="brush_group_all">Tất cả</string>
+    <string name="brush_group_basic">Cơ bản</string>
+    <string name="brush_group_sketch">Phác thảo</string>
+    <string name="brush_group_ink">Mực</string>
+    <string name="brush_group_paint">Sơn</string>
+    <string name="brush_group_air">Súng phun</string>
+    <string name="brush_group_light">Ánh sáng</string>
+    <string name="brush_group_nature">Thiên nhiên</string>
+    <string name="brush_group_pattern">Họa tiết</string>
+    <string name="brush_group_stamp">Con dấu</string>
+    <string name="brush_pen">Bút</string>
+    <string name="brush_fineliner">Bút kim</string>
+    <string name="brush_ballpoint">Bút bi</string>
+    <string name="brush_felt_tip">Bút lông</string>
+    <string name="brush_marker">Bút dạ</string>
+    <string name="brush_highlighter">Bút dạ quang</string>
+    <string name="brush_pencil">Bút chì</string>
+    <string name="brush_mechanical_pencil">Bút chì kim</string>
+    <string name="brush_soft_pencil">Bút chì mềm</string>
+    <string name="brush_graphite">Than chì</string>
+    <string name="brush_charcoal">Than củi</string>
+    <string name="brush_chalk">Phấn</string>
+    <string name="brush_crayon">Sáp màu</string>
+    <string name="brush_pastel">Phấn màu</string>
+    <string name="brush_ink_pen">Bút mực</string>
+    <string name="brush_comic">Mực truyện tranh</string>
+    <string name="brush_brush_pen">Bút cọ</string>
+    <string name="brush_calligraphy">Thư pháp</string>
+    <string name="brush_broad_nib">Ngòi rộng</string>
+    <string name="brush_quill">Bút lông ngỗng</string>
+    <string name="brush_dry_ink">Mực khô</string>
+    <string name="brush_ink_drops">Giọt mực</string>
+    <string name="brush_oil">Sơn dầu</string>
+    <string name="brush_acrylic">Acrylic</string>
+    <string name="brush_gouache">Màu bột</string>
+    <string name="brush_wash">Loang màu</string>
+    <string name="brush_dry_brush">Cọ khô</string>
+    <string name="brush_bristles">Lông cọ</string>
+    <string name="brush_fan">Cọ quạt</string>
+    <string name="brush_sponge">Bọt biển</string>
+    <string name="brush_palette_knife">Dao vẽ</string>
+    <string name="brush_roller">Con lăn</string>
+    <string name="brush_airbrush">Súng phun</string>
+    <string name="brush_soft_round">Tròn mềm</string>
+    <string name="brush_spray_paint">Sơn xịt</string>
+    <string name="brush_splatter">Vết bắn</string>
+    <string name="brush_smoke">Khói</string>
+    <string name="brush_clouds">Mây</string>
+    <string name="brush_mist">Sương mù</string>
+    <string name="brush_neon">Neon</string>
+    <string name="brush_glow">Phát sáng</string>
+    <string name="brush_laser">Laser</string>
+    <string name="brush_lightning">Tia chớp</string>
+    <string name="brush_fire">Lửa</string>
+    <string name="brush_sparkles">Lấp lánh</string>
+    <string name="brush_stardust">Bụi sao</string>
+    <string name="brush_rainbow">Cầu vồng</string>
+    <string name="brush_galaxy">Thiên hà</string>
+    <string name="brush_grass">Cỏ</string>
+    <string name="brush_leaves">Lá</string>
+    <string name="brush_vine">Dây leo</string>
+    <string name="brush_flowers">Hoa</string>
+    <string name="brush_petals">Cánh hoa</string>
+    <string name="brush_butterflies">Bướm</string>
+    <string name="brush_snow">Tuyết</string>
+    <string name="brush_rain">Mưa</string>
+    <string name="brush_bubbles">Bong bóng</string>
+    <string name="brush_fur">Lông thú</string>
+    <string name="brush_dashes">Nét đứt</string>
+    <string name="brush_dots">Chấm</string>
+    <string name="brush_double_line">Đường đôi</string>
+    <string name="brush_wave">Sóng</string>
+    <string name="brush_zigzag">Zic zac</string>
+    <string name="brush_braid">Bện</string>
+    <string name="brush_spring">Lò xo</string>
+    <string name="brush_chain">Dây xích</string>
+    <string name="brush_stitches">Mũi khâu</string>
+    <string name="brush_rails">Đường ray</string>
+    <string name="brush_arrows">Mũi tên</string>
+    <string name="brush_rings">Vòng tròn</string>
+    <string name="brush_hearts">Trái tim</string>
+    <string name="brush_stars">Ngôi sao</string>
+    <string name="brush_confetti">Hoa giấy</string>
+    <string name="brush_paws">Dấu chân</string>
+    <string name="brush_notes">Nốt nhạc</string>
+    <string name="brush_pixels">Điểm ảnh</string>
+    <string name="brush_triangles">Tam giác</string>
+    <string name="button_vector">Vectơ</string>
+    <string name="vector_select">Chọn hình</string>
+    <string name="vector_nodes">Sửa điểm</string>
+    <string name="vector_pen">Bút: chạm để thêm điểm</string>
+    <string name="vector_pencil">Vẽ tự do</string>
+    <string name="vector_line">Đường thẳng</string>
+    <string name="vector_rectangle">Hình chữ nhật</string>
+    <string name="vector_ellipse">Hình elip</string>
+    <string name="vector_triangle">Tam giác</string>
+    <string name="vector_star">Ngôi sao</string>
+    <string name="vector_heart">Trái tim</string>
+    <string name="vector_fill">Tô màu</string>
+    <string name="vector_stroke">Viền</string>
+    <string name="vector_width">Độ dày viền</string>
+    <string name="vector_finish">Kết thúc đường</string>
+    <string name="vector_corner">Tạo góc</string>
+    <string name="vector_smooth">Làm mượt</string>
+    <string name="vector_close_path">Đóng đường</string>
+    <string name="vector_open_path">Mở đường</string>
+    <string name="vector_front">Đưa lên trước</string>
+    <string name="vector_back">Đưa ra sau</string>
+    <string name="vector_group">Nhóm</string>
+    <string name="vector_ungroup">Bỏ nhóm</string>
+    <string name="vector_duplicate">Nhân đôi</string>
+    <string name="vector_delete">Xóa</string>
+    <string name="svg_import">Nhập SVG</string>
+    <string name="svg_export">Xuất SVG</string>
+    <string name="svg_exported">Đã lưu tệp SVG</string>
+    <string name="svg_error">Không thể mở tệp SVG này</string>
+    <string name="svg_export_error">Không thể lưu tệp SVG</string>
+    <string name="svg_incomplete">Một số phần của tệp SVG, ví dụ văn bản hoặc hiệu ứng, đã bị bỏ qua</string>
+</resources>

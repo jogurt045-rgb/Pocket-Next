@@ -35,6 +35,10 @@ import android.util.AttributeSet
 import android.view.View
 import androidx.core.content.ContextCompat
 import org.catrobat.catroid.R
+import org.catrobat.catroid.ui.paint.brush.Brush
+import org.catrobat.catroid.ui.paint.brush.BrushPainter
+import org.catrobat.catroid.ui.paint.brush.BrushStrokeView
+import org.catrobat.catroid.ui.paint.brush.Brushes
 import org.catrobat.paintroid.tools.ToolType
 import org.catrobat.paintroid.tools.options.BrushToolOptionsView.OnBrushPreviewListener
 import org.catrobat.paintroid.tools.options.BrushToolPreview
@@ -44,6 +48,13 @@ class StrokePreviewView @JvmOverloads constructor(
     context: Context,
     attrs: AttributeSet? = null
 ) : View(context, attrs), BrushToolPreview {
+
+    /** The brush of the brush tool, the other tools always draw like the pen. */
+    var brush: Brush = Brushes.pen
+        set(value) {
+            field = value
+            invalidate()
+        }
 
     private var listener: OnBrushPreviewListener? = null
 
@@ -102,7 +113,14 @@ class StrokePreviewView @JvmOverloads constructor(
         canvas.save()
         canvas.clipPath(piece)
         canvas.drawPaint(if (erases) erasedPaint else transparentPaint)
-        canvas.drawPath(stroke, strokePaint)
+        if (brush == Brushes.pen || erases) {
+            canvas.drawPath(stroke, strokePaint)
+        } else {
+            BrushPainter.drawStroke(
+                canvas, brush, tool.color, tool.strokeWidth, 0, true,
+                BrushStrokeView.sampleStroke(width.toFloat(), height.toFloat())
+            )
+        }
         canvas.restore()
     }
 

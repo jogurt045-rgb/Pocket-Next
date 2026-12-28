@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">画笔</string>
+    <string name="brush_group_all">全部</string>
+    <string name="brush_group_basic">基础</string>
+    <string name="brush_group_sketch">素描</string>
+    <string name="brush_group_ink">墨水</string>
+    <string name="brush_group_paint">颜料</string>
+    <string name="brush_group_air">喷枪</string>
+    <string name="brush_group_light">光效</string>
+    <string name="brush_group_nature">自然</string>
+    <string name="brush_group_pattern">图案</string>
+    <string name="brush_group_stamp">印章</string>
+    <string name="brush_pen">钢笔</string>
+    <string name="brush_fineliner">针管笔</string>
+    <string name="brush_ballpoint">圆珠笔</string>
+    <string name="brush_felt_tip">水彩笔</string>
+    <string name="brush_marker">马克笔</string>
+    <string name="brush_highlighter">荧光笔</string>
+    <string name="brush_pencil">铅笔</string>
+    <string name="brush_mechanical_pencil">自动铅笔</string>
+    <string name="brush_soft_pencil">软铅笔</string>
+    <string name="brush_graphite">石墨</string>
+    <string name="brush_charcoal">木炭</string>
+    <string name="brush_chalk">粉笔</string>
+    <string name="brush_crayon">蜡笔</string>
+    <string name="brush_pastel">色粉</string>
+    <string name="brush_ink_pen">墨水笔</string>
+    <string name="brush_comic">漫画墨水</string>
+    <string name="brush_brush_pen">软头笔</string>
+    <string name="brush_calligraphy">书法</string>
+    <string name="brush_broad_nib">宽笔尖</string>
+    <string name="brush_quill">羽毛笔</string>
+    <string name="brush_dry_ink">干墨</string>
+    <string name="brush_ink_drops">墨滴</string>
+    <string name="brush_oil">油画</string>
+    <string name="brush_acrylic">丙烯</string>
+    <string name="brush_gouache">水粉</string>
+    <string name="brush_wash">水洗</string>
+    <string name="brush_dry_brush">干笔刷</string>
+    <string name="brush_bristles">鬃毛</string>
+    <string name="brush_fan">扇形笔</string>
+    <string name="brush_sponge">海绵</string>
+    <string name="brush_palette_knife">调色刀</string>
+    <string name="brush_roller">滚筒</string>
+    <string name="brush_airbrush">喷枪</string>
+    <string name="brush_soft_round">柔边圆头</string>
+    <string name="brush_spray_paint">喷漆</string>
+    <string name="brush_splatter">飞溅</string>
+    <string name="brush_smoke">烟雾</string>
+    <string name="brush_clouds">云朵</string>
+    <string name="brush_mist">薄雾</string>
+    <string name="brush_neon">霓虹</string>
+    <string name="brush_glow">发光</string>
+    <string name="brush_laser">激光</string>
+    <string name="brush_lightning">闪电</string>
+    <string name="brush_fire">火焰</string>
+    <string name="brush_sparkles">闪光</string>
+    <string name="brush_stardust">星尘</string>
+    <string name="brush_rainbow">彩虹</string>
+    <string name="brush_galaxy">星系</string>
+    <string name="brush_grass">草地</string>
+    <string name="brush_leaves">树叶</string>
+    <string name="brush_vine">藤蔓</string>
+    <string name="brush_flowers">花朵</string>
+    <string name="brush_petals">花瓣</string>
+    <string name="brush_butterflies">蝴蝶</string>
+    <string name="brush_snow">雪花</string>
+    <string name="brush_rain">雨滴</string>
+    <string name="brush_bubbles">气泡</string>
+    <string name="brush_fur">毛发</string>
+    <string name="brush_dashes">虚线</string>
+    <string name="brush_dots">圆点</string>
+    <string name="brush_double_line">双线</string>
+    <string name="brush_wave">波浪</string>
+    <string name="brush_zigzag">锯齿</string>
+    <string name="brush_braid">辫子</string>
+    <string name="brush_spring">弹簧</string>
+    <string name="brush_chain">链条</string>
+    <string name="brush_stitches">针脚</string>
+    <string name="brush_rails">铁轨</string>
+    <string name="brush_arrows">箭头</string>
+    <string name="brush_rings">圆环</string>
+    <string name="brush_hearts">爱心</string>
+    <string name="brush_stars">星星</string>
+    <string name="brush_confetti">彩纸</string>
+    <string name="brush_paws">爪印</string>
+    <string name="brush_notes">音符</string>
+    <string name="brush_pixels">像素</string>
+    <string name="brush_triangles">三角形</string>
+    <string name="button_vector">矢量</string>
+    <string name="vector_select">选择形状</string>
+    <string name="vector_nodes">编辑节点</string>
+    <string name="vector_pen">钢笔：点按添加节点</string>
+    <string name="vector_pencil">自由绘制</string>
+    <string name="vector_line">直线</string>
+    <string name="vector_rectangle">矩形</string>
+    <string name="vector_ellipse">椭圆</string>
+    <string name="vector_triangle">三角形</string>
+    <string name="vector_star">星形</string>
+    <string name="vector_heart">心形</string>
+    <string name="vector_fill">填充</string>
+    <string name="vector_stroke">轮廓</string>
+    <string name="vector_width">轮廓宽度</string>
+    <string name="vector_finish">完成路径</string>
+    <string name="vector_corner">变为尖角</string>
+    <string name="vector_smooth">变平滑</string>
+    <string name="vector_close_path">闭合路径</string>
+    <string name="vector_open_path">断开路径</string>
+    <string name="vector_front">置于顶层</string>
+    <string name="vector_back">置于底层</string>
+    <string name="vector_group">编组</string>
+    <string name="vector_ungroup">取消编组</string>
+    <string name="vector_duplicate">复制</string>
+    <string name="vector_delete">删除</string>
+    <string name="svg_import">导入 SVG</string>
+    <string name="svg_export">导出 SVG</string>
+    <string name="svg_exported">SVG 文件已保存</string>
+    <string name="svg_error">无法打开此 SVG 文件</string>
+    <string name="svg_export_error">无法保存 SVG 文件</string>
+    <string name="svg_incomplete">SVG 文件的某些部分（例如文字或特效）已被忽略</string>
+</resources>

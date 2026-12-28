@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Brushes</string>
+    <string name="brush_group_all">All</string>
+    <string name="brush_group_basic">Basic</string>
+    <string name="brush_group_sketch">Sketching</string>
+    <string name="brush_group_ink">Ink</string>
+    <string name="brush_group_paint">Paint</string>
+    <string name="brush_group_air">Airbrush</string>
+    <string name="brush_group_light">Light</string>
+    <string name="brush_group_nature">Nature</string>
+    <string name="brush_group_pattern">Patterns</string>
+    <string name="brush_group_stamp">Stamps</string>
+    <string name="brush_pen">Pen</string>
+    <string name="brush_fineliner">Fineliner</string>
+    <string name="brush_ballpoint">Ballpoint pen</string>
+    <string name="brush_felt_tip">Felt-tip pen</string>
+    <string name="brush_marker">Marker</string>
+    <string name="brush_highlighter">Highlighter</string>
+    <string name="brush_pencil">Pencil</string>
+    <string name="brush_mechanical_pencil">Mechanical pencil</string>
+    <string name="brush_soft_pencil">Soft pencil</string>
+    <string name="brush_graphite">Graphite</string>
+    <string name="brush_charcoal">Charcoal</string>
+    <string name="brush_chalk">Chalk</string>
+    <string name="brush_crayon">Wax crayon</string>
+    <string name="brush_pastel">Pastel</string>
+    <string name="brush_ink_pen">Ink pen</string>
+    <string name="brush_comic">Comic ink</string>
+    <string name="brush_brush_pen">Brush pen</string>
+    <string name="brush_calligraphy">Calligraphy</string>
+    <string name="brush_broad_nib">Broad nib</string>
+    <string name="brush_quill">Quill</string>
+    <string name="brush_dry_ink">Dry ink</string>
+    <string name="brush_ink_drops">Ink drops</string>
+    <string name="brush_oil">Oil paint</string>
+    <string name="brush_acrylic">Acrylic</string>
+    <string name="brush_gouache">Gouache</string>
+    <string name="brush_wash">Wash</string>
+    <string name="brush_dry_brush">Dry brush</string>
+    <string name="brush_bristles">Bristles</string>
+    <string name="brush_fan">Fan brush</string>
+    <string name="brush_sponge">Sponge</string>
+    <string name="brush_palette_knife">Palette knife</string>
+    <string name="brush_roller">Roller</string>
+    <string name="brush_airbrush">Airbrush</string>
+    <string name="brush_soft_round">Soft round</string>
+    <string name="brush_spray_paint">Spray paint</string>
+    <string name="brush_splatter">Splatter</string>
+    <string name="brush_smoke">Smoke</string>
+    <string name="brush_clouds">Clouds</string>
+    <string name="brush_mist">Mist</string>
+    <string name="brush_neon">Neon</string>
+    <string name="brush_glow">Glow</string>
+    <string name="brush_laser">Laser</string>
+    <string name="brush_lightning">Lightning</string>
+    <string name="brush_fire">Fire</string>
+    <string name="brush_sparkles">Sparkles</string>
+    <string name="brush_stardust">Stardust</string>
+    <string name="brush_rainbow">Rainbow</string>
+    <string name="brush_galaxy">Galaxy</string>
+    <string name="brush_grass">Grass</string>
+    <string name="brush_leaves">Leaves</string>
+    <string name="brush_vine">Vine</string>
+    <string name="brush_flowers">Flowers</string>
+    <string name="brush_petals">Petals</string>
+    <string name="brush_butterflies">Butterflies</string>
+    <string name="brush_snow">Snow</string>
+    <string name="brush_rain">Rain</string>
+    <string name="brush_bubbles">Bubbles</string>
+    <string name="brush_fur">Fur</string>
+    <string name="brush_dashes">Dashes</string>
+    <string name="brush_dots">Dots</string>
+    <string name="brush_double_line">Double line</string>
+    <string name="brush_wave">Wave</string>
+    <string name="brush_zigzag">Zigzag</string>
+    <string name="brush_braid">Braid</string>
+    <string name="brush_spring">Spring</string>
+    <string name="brush_chain">Chain</string>
+    <string name="brush_stitches">Stitches</string>
+    <string name="brush_rails">Rails</string>
+    <string name="brush_arrows">Arrows</string>
+    <string name="brush_rings">Rings</string>
+    <string name="brush_hearts">Hearts</string>
+    <string name="brush_stars">Stars</string>
+    <string name="brush_confetti">Confetti</string>
+    <string name="brush_paws">Paws</string>
+    <string name="brush_notes">Notes</string>
+    <string name="brush_pixels">Pixels</string>
+    <string name="brush_triangles">Triangles</string>
+    <string name="button_vector">Vector</string>
+    <string name="vector_select">Select shapes</string>
+    <string name="vector_nodes">Edit points</string>
+    <string name="vector_pen">Pen: tap to add points</string>
+    <string name="vector_pencil">Draw freely</string>
+    <string name="vector_line">Line</string>
+    <string name="vector_rectangle">Rectangle</string>
+    <string name="vector_ellipse">Ellipse</string>
+    <string name="vector_triangle">Triangle</string>
+    <string name="vector_star">Star</string>
+    <string name="vector_heart">Heart</string>
+    <string name="vector_fill">Fill</string>
+    <string name="vector_stroke">Outline</string>
+    <string name="vector_width">Outline width</string>
+    <string name="vector_finish">Finish path</string>
+    <string name="vector_corner">Make corner</string>
+    <string name="vector_smooth">Make smooth</string>
+    <string name="vector_close_path">Close path</string>
+    <string name="vector_open_path">Open path</string>
+    <string name="vector_front">Bring to front</string>
+    <string name="vector_back">Send to back</string>
+    <string name="vector_group">Group</string>
+    <string name="vector_ungroup">Ungroup</string>
+    <string name="vector_duplicate">Duplicate</string>
+    <string name="vector_delete">Delete</string>
+    <string name="svg_import">Import SVG</string>
+    <string name="svg_export">Export SVG</string>
+    <string name="svg_exported">SVG file saved</string>
+    <string name="svg_error">This SVG file could not be opened</string>
+    <string name="svg_export_error">The SVG file could not be saved</string>
+    <string name="svg_incomplete">Some parts of the SVG file, for example texts or effects, were left out</string>
+</resources>

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">الفُرش</string>
+    <string name="brush_group_all">الكل</string>
+    <string name="brush_group_basic">أساسية</string>
+    <string name="brush_group_sketch">رسم أولي</string>
+    <string name="brush_group_ink">حبر</string>
+    <string name="brush_group_paint">طلاء</string>
+    <string name="brush_group_air">بخاخ هوائي</string>
+    <string name="brush_group_light">ضوء</string>
+    <string name="brush_group_nature">طبيعة</string>
+    <string name="brush_group_pattern">أنماط</string>
+    <string name="brush_group_stamp">أختام</string>
+    <string name="brush_pen">قلم</string>
+    <string name="brush_fineliner">قلم رفيع</string>
+    <string name="brush_ballpoint">قلم حبر جاف</string>
+    <string name="brush_felt_tip">قلم لبّاد</string>
+    <string name="brush_marker">قلم تخطيط</string>
+    <string name="brush_highlighter">قلم تمييز</string>
+    <string name="brush_pencil">قلم رصاص</string>
+    <string name="brush_mechanical_pencil">قلم رصاص ميكانيكي</string>
+    <string name="brush_soft_pencil">قلم رصاص ليّن</string>
+    <string name="brush_graphite">غرافيت</string>
+    <string name="brush_charcoal">فحم</string>
+    <string name="brush_chalk">طباشير</string>
+    <string name="brush_crayon">ألوان شمعية</string>
+    <string name="brush_pastel">باستيل</string>
+    <string name="brush_ink_pen">قلم حبر</string>
+    <string name="brush_comic">حبر القصص المصورة</string>
+    <string name="brush_brush_pen">قلم فرشاة</string>
+    <string name="brush_calligraphy">خط عربي</string>
+    <string name="brush_broad_nib">سن عريض</string>
+    <string name="brush_quill">ريشة</string>
+    <string name="brush_dry_ink">حبر جاف</string>
+    <string name="brush_ink_drops">قطرات حبر</string>
+    <string name="brush_oil">ألوان زيتية</string>
+    <string name="brush_acrylic">أكريليك</string>
+    <string name="brush_gouache">غواش</string>
+    <string name="brush_wash">غسل مائي</string>
+    <string name="brush_dry_brush">فرشاة جافة</string>
+    <string name="brush_bristles">شعيرات</string>
+    <string name="brush_fan">فرشاة مروحية</string>
+    <string name="brush_sponge">إسفنجة</string>
+    <string name="brush_palette_knife">سكين الألوان</string>
+    <string name="brush_roller">أسطوانة</string>
+    <string name="brush_airbrush">بخاخ هوائي ناعم</string>
+    <string name="brush_soft_round">دائرة ناعمة</string>
+    <string name="brush_spray_paint">طلاء بخاخ</string>
+    <string name="brush_splatter">رذاذ</string>
+    <string name="brush_smoke">دخان</string>
+    <string name="brush_clouds">غيوم</string>
+    <string name="brush_mist">ضباب</string>
+    <string name="brush_neon">نيون</string>
+    <string name="brush_glow">توهج</string>
+    <string name="brush_laser">ليزر</string>
+    <string name="brush_lightning">برق</string>
+    <string name="brush_fire">نار</string>
+    <string name="brush_sparkles">بريق</string>
+    <string name="brush_stardust">غبار النجوم</string>
+    <string name="brush_rainbow">قوس قزح</string>
+    <string name="brush_galaxy">مجرة</string>
+    <string name="brush_grass">عشب</string>
+    <string name="brush_leaves">أوراق شجر</string>
+    <string name="brush_vine">كرمة</string>
+    <string name="brush_flowers">أزهار</string>
+    <string name="brush_petals">بتلات</string>
+    <string name="brush_butterflies">فراشات</string>
+    <string name="brush_snow">ثلج</string>
+    <string name="brush_rain">مطر</string>
+    <string name="brush_bubbles">فقاعات</string>
+    <string name="brush_fur">فرو</string>
+    <string name="brush_dashes">شرطات</string>
+    <string name="brush_dots">نقاط</string>
+    <string name="brush_double_line">خط مزدوج</string>
+    <string name="brush_wave">موجة</string>
+    <string name="brush_zigzag">متعرج</string>
+    <string name="brush_braid">ضفيرة</string>
+    <string name="brush_spring">نابض</string>
+    <string name="brush_chain">سلسلة</string>
+    <string name="brush_stitches">غرز</string>
+    <string name="brush_rails">سكة حديد</string>
+    <string name="brush_arrows">أسهم</string>
+    <string name="brush_rings">حلقات</string>
+    <string name="brush_hearts">قلوب</string>
+    <string name="brush_stars">نجوم</string>
+    <string name="brush_confetti">قصاصات ملونة</string>
+    <string name="brush_paws">آثار أقدام</string>
+    <string name="brush_notes">نوتات</string>
+    <string name="brush_pixels">بكسلات</string>
+    <string name="brush_triangles">مثلثات</string>
+    <string name="button_vector">متجهات</string>
+    <string name="vector_select">تحديد الأشكال</string>
+    <string name="vector_nodes">تعديل النقاط</string>
+    <string name="vector_pen">القلم: انقر لإضافة نقاط</string>
+    <string name="vector_pencil">رسم حر</string>
+    <string name="vector_line">خط</string>
+    <string name="vector_rectangle">مستطيل</string>
+    <string name="vector_ellipse">قطع ناقص</string>
+    <string name="vector_triangle">مثلث</string>
+    <string name="vector_star">نجمة</string>
+    <string name="vector_heart">قلب</string>
+    <string name="vector_fill">تعبئة</string>
+    <string name="vector_stroke">حد</string>
+    <string name="vector_width">سُمك الحد</string>
+    <string name="vector_finish">إنهاء المسار</string>
+    <string name="vector_corner">تحويل إلى زاوية</string>
+    <string name="vector_smooth">تنعيم</string>
+    <string name="vector_close_path">إغلاق المسار</string>
+    <string name="vector_open_path">فتح المسار</string>
+    <string name="vector_front">إحضار إلى الأمام</string>
+    <string name="vector_back">إرسال إلى الخلف</string>
+    <string name="vector_group">تجميع</string>
+    <string name="vector_ungroup">فك التجميع</string>
+    <string name="vector_duplicate">تكرار</string>
+    <string name="vector_delete">حذف</string>
+    <string name="svg_import">استيراد SVG</string>
+    <string name="svg_export">تصدير SVG</string>
+    <string name="svg_exported">تم حفظ ملف SVG</string>
+    <string name="svg_error">تعذّر فتح ملف SVG هذا</string>
+    <string name="svg_export_error">تعذّر حفظ ملف SVG</string>
+    <string name="svg_incomplete">تم تجاهل بعض أجزاء ملف SVG، مثل النصوص أو المؤثرات</string>
+</resources>

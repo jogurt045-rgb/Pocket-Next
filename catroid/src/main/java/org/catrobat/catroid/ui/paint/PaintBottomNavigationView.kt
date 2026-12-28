@@ -57,6 +57,16 @@ class PaintBottomNavigationView @JvmOverloads constructor(
         }
     }
 
+    /** The library calls this once, after it has created all of its parts and before the tools. */
+    @Suppress("OVERRIDE_DEPRECATION")
+    override fun setOnNavigationItemSelectedListener(listener: OnNavigationItemSelectedListener?) {
+        val nextPaint = if (listener == null) null else NextPaint.install(context)
+        setOnItemSelectedListener { item ->
+            nextPaint?.onNavigationItemSelected(item) == true ||
+                listener?.onNavigationItemSelected(item) ?: false
+        }
+    }
+
     /** Shows the selected color as a round swatch. */
     private object CircleOutline : ViewOutlineProvider() {
         override fun getOutline(view: View, outline: Outline) =

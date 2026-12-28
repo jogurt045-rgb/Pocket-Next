@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Pensule</string>
+    <string name="brush_group_all">Toate</string>
+    <string name="brush_group_basic">De bază</string>
+    <string name="brush_group_sketch">Schiță</string>
+    <string name="brush_group_ink">Cerneală</string>
+    <string name="brush_group_paint">Pictură</string>
+    <string name="brush_group_air">Aerograf</string>
+    <string name="brush_group_light">Lumină</string>
+    <string name="brush_group_nature">Natură</string>
+    <string name="brush_group_pattern">Modele</string>
+    <string name="brush_group_stamp">Ștampile</string>
+    <string name="brush_pen">Stilou</string>
+    <string name="brush_fineliner">Liner</string>
+    <string name="brush_ballpoint">Pix</string>
+    <string name="brush_felt_tip">Cariocă</string>
+    <string name="brush_marker">Marker</string>
+    <string name="brush_highlighter">Evidențiator</string>
+    <string name="brush_pencil">Creion</string>
+    <string name="brush_mechanical_pencil">Creion mecanic</string>
+    <string name="brush_soft_pencil">Creion moale</string>
+    <string name="brush_graphite">Grafit</string>
+    <string name="brush_charcoal">Cărbune</string>
+    <string name="brush_chalk">Cretă</string>
+    <string name="brush_crayon">Creion cerat</string>
+    <string name="brush_pastel">Pastel</string>
+    <string name="brush_ink_pen">Stilou cu cerneală</string>
+    <string name="brush_comic">Cerneală de benzi desenate</string>
+    <string name="brush_brush_pen">Stilou-pensulă</string>
+    <string name="brush_calligraphy">Caligrafie</string>
+    <string name="brush_broad_nib">Peniță lată</string>
+    <string name="brush_quill">Pană</string>
+    <string name="brush_dry_ink">Cerneală uscată</string>
+    <string name="brush_ink_drops">Picături de cerneală</string>
+    <string name="brush_oil">Ulei</string>
+    <string name="brush_acrylic">Acril</string>
+    <string name="brush_gouache">Guașă</string>
+    <string name="brush_wash">Laviu</string>
+    <string name="brush_dry_brush">Pensulă uscată</string>
+    <string name="brush_bristles">Peri</string>
+    <string name="brush_fan">Pensulă evantai</string>
+    <string name="brush_sponge">Burete</string>
+    <string name="brush_palette_knife">Cuțit de paletă</string>
+    <string name="brush_roller">Rolă</string>
+    <string name="brush_airbrush">Aerograf</string>
+    <string name="brush_soft_round">Rotund moale</string>
+    <string name="brush_spray_paint">Vopsea spray</string>
+    <string name="brush_splatter">Stropi</string>
+    <string name="brush_smoke">Fum</string>
+    <string name="brush_clouds">Nori</string>
+    <string name="brush_mist">Ceață</string>
+    <string name="brush_neon">Neon</string>
+    <string name="brush_glow">Strălucire</string>
+    <string name="brush_laser">Laser</string>
+    <string name="brush_lightning">Fulger</string>
+    <string name="brush_fire">Foc</string>
+    <string name="brush_sparkles">Scântei</string>
+    <string name="brush_stardust">Praf de stele</string>
+    <string name="brush_rainbow">Curcubeu</string>
+    <string name="brush_galaxy">Galaxie</string>
+    <string name="brush_grass">Iarbă</string>
+    <string name="brush_leaves">Frunze</string>
+    <string name="brush_vine">Viță</string>
+    <string name="brush_flowers">Flori</string>
+    <string name="brush_petals">Petale</string>
+    <string name="brush_butterflies">Fluturi</string>
+    <string name="brush_snow">Zăpadă</string>
+    <string name="brush_rain">Ploaie</string>
+    <string name="brush_bubbles">Bule</string>
+    <string name="brush_fur">Blană</string>
+    <string name="brush_dashes">Liniuțe</string>
+    <string name="brush_dots">Puncte</string>
+    <string name="brush_double_line">Linie dublă</string>
+    <string name="brush_wave">Val</string>
+    <string name="brush_zigzag">Zigzag</string>
+    <string name="brush_braid">Împletitură</string>
+    <string name="brush_spring">Arc</string>
+    <string name="brush_chain">Lanț</string>
+    <string name="brush_stitches">Cusături</string>
+    <string name="brush_rails">Șine</string>
+    <string name="brush_arrows">Săgeți</string>
+    <string name="brush_rings">Inele</string>
+    <string name="brush_hearts">Inimi</string>
+    <string name="brush_stars">Stele</string>
+    <string name="brush_confetti">Confetti</string>
+    <string name="brush_paws">Lăbuțe</string>
+    <string name="brush_notes">Note</string>
+    <string name="brush_pixels">Pixeli</string>
+    <string name="brush_triangles">Triunghiuri</string>
+    <string name="button_vector">Vector</string>
+    <string name="vector_select">Selectează forme</string>
+    <string name="vector_nodes">Editează puncte</string>
+    <string name="vector_pen">Stilou: atinge pentru a adăuga puncte</string>
+    <string name="vector_pencil">Desen liber</string>
+    <string name="vector_line">Linie</string>
+    <string name="vector_rectangle">Dreptunghi</string>
+    <string name="vector_ellipse">Elipsă</string>
+    <string name="vector_triangle">Triunghi</string>
+    <string name="vector_star">Stea</string>
+    <string name="vector_heart">Inimă</string>
+    <string name="vector_fill">Umplere</string>
+    <string name="vector_stroke">Contur</string>
+    <string name="vector_width">Grosimea conturului</string>
+    <string name="vector_finish">Termină traseul</string>
+    <string name="vector_corner">Fă colț</string>
+    <string name="vector_smooth">Netezește</string>
+    <string name="vector_close_path">Închide traseul</string>
+    <string name="vector_open_path">Deschide traseul</string>
+    <string name="vector_front">Adu în față</string>
+    <string name="vector_back">Trimite în spate</string>
+    <string name="vector_group">Grupează</string>
+    <string name="vector_ungroup">Degrupează</string>
+    <string name="vector_duplicate">Duplică</string>
+    <string name="vector_delete">Șterge</string>
+    <string name="svg_import">Importă SVG</string>
+    <string name="svg_export">Exportă SVG</string>
+    <string name="svg_exported">Fișier SVG salvat</string>
+    <string name="svg_error">Acest fișier SVG nu a putut fi deschis</string>
+    <string name="svg_export_error">Fișierul SVG nu a putut fi salvat</string>
+    <string name="svg_incomplete">Unele părți ale fișierului SVG, de exemplu texte sau efecte, au fost omise</string>
+</resources>

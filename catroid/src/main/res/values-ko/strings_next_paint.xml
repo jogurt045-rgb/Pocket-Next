@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">브러시</string>
+    <string name="brush_group_all">전체</string>
+    <string name="brush_group_basic">기본</string>
+    <string name="brush_group_sketch">스케치</string>
+    <string name="brush_group_ink">잉크</string>
+    <string name="brush_group_paint">물감</string>
+    <string name="brush_group_air">에어브러시</string>
+    <string name="brush_group_light">빛</string>
+    <string name="brush_group_nature">자연</string>
+    <string name="brush_group_pattern">패턴</string>
+    <string name="brush_group_stamp">도장</string>
+    <string name="brush_pen">펜</string>
+    <string name="brush_fineliner">파인라이너</string>
+    <string name="brush_ballpoint">볼펜</string>
+    <string name="brush_felt_tip">사인펜</string>
+    <string name="brush_marker">마커</string>
+    <string name="brush_highlighter">형광펜</string>
+    <string name="brush_pencil">연필</string>
+    <string name="brush_mechanical_pencil">샤프펜슬</string>
+    <string name="brush_soft_pencil">부드러운 연필</string>
+    <string name="brush_graphite">흑연</string>
+    <string name="brush_charcoal">목탄</string>
+    <string name="brush_chalk">분필</string>
+    <string name="brush_crayon">크레용</string>
+    <string name="brush_pastel">파스텔</string>
+    <string name="brush_ink_pen">잉크펜</string>
+    <string name="brush_comic">만화 잉크</string>
+    <string name="brush_brush_pen">붓펜</string>
+    <string name="brush_calligraphy">캘리그래피</string>
+    <string name="brush_broad_nib">넓은 펜촉</string>
+    <string name="brush_quill">깃펜</string>
+    <string name="brush_dry_ink">마른 잉크</string>
+    <string name="brush_ink_drops">잉크 방울</string>
+    <string name="brush_oil">유화</string>
+    <string name="brush_acrylic">아크릴</string>
+    <string name="brush_gouache">과슈</string>
+    <string name="brush_wash">번짐</string>
+    <string name="brush_dry_brush">마른 붓</string>
+    <string name="brush_bristles">강모</string>
+    <string name="brush_fan">부채 붓</string>
+    <string name="brush_sponge">스펀지</string>
+    <string name="brush_palette_knife">팔레트 나이프</string>
+    <string name="brush_roller">롤러</string>
+    <string name="brush_airbrush">에어브러시</string>
+    <string name="brush_soft_round">부드러운 원형</string>
+    <string name="brush_spray_paint">스프레이 페인트</string>
+    <string name="brush_splatter">튀김</string>
+    <string name="brush_smoke">연기</string>
+    <string name="brush_clouds">구름</string>
+    <string name="brush_mist">안개</string>
+    <string name="brush_neon">네온</string>
+    <string name="brush_glow">광채</string>
+    <string name="brush_laser">레이저</string>
+    <string name="brush_lightning">번개</string>
+    <string name="brush_fire">불</string>
+    <string name="brush_sparkles">반짝임</string>
+    <string name="brush_stardust">별가루</string>
+    <string name="brush_rainbow">무지개</string>
+    <string name="brush_galaxy">은하</string>
+    <string name="brush_grass">풀</string>
+    <string name="brush_leaves">나뭇잎</string>
+    <string name="brush_vine">덩굴</string>
+    <string name="brush_flowers">꽃</string>
+    <string name="brush_petals">꽃잎</string>
+    <string name="brush_butterflies">나비</string>
+    <string name="brush_snow">눈</string>
+    <string name="brush_rain">비</string>
+    <string name="brush_bubbles">거품</string>
+    <string name="brush_fur">털</string>
+    <string name="brush_dashes">파선</string>
+    <string name="brush_dots">점</string>
+    <string name="brush_double_line">이중선</string>
+    <string name="brush_wave">물결</string>
+    <string name="brush_zigzag">지그재그</string>
+    <string name="brush_braid">땋기</string>
+    <string name="brush_spring">용수철</string>
+    <string name="brush_chain">사슬</string>
+    <string name="brush_stitches">바느질</string>
+    <string name="brush_rails">철길</string>
+    <string name="brush_arrows">화살표</string>
+    <string name="brush_rings">고리</string>
+    <string name="brush_hearts">하트</string>
+    <string name="brush_stars">별</string>
+    <string name="brush_confetti">색종이</string>
+    <string name="brush_paws">발자국</string>
+    <string name="brush_notes">음표</string>
+    <string name="brush_pixels">픽셀</string>
+    <string name="brush_triangles">삼각형</string>
+    <string name="button_vector">벡터</string>
+    <string name="vector_select">도형 선택</string>
+    <string name="vector_nodes">점 편집</string>
+    <string name="vector_pen">펜: 탭하여 점 추가</string>
+    <string name="vector_pencil">자유롭게 그리기</string>
+    <string name="vector_line">선</string>
+    <string name="vector_rectangle">직사각형</string>
+    <string name="vector_ellipse">타원</string>
+    <string name="vector_triangle">삼각형</string>
+    <string name="vector_star">별</string>
+    <string name="vector_heart">하트</string>
+    <string name="vector_fill">채우기</string>
+    <string name="vector_stroke">윤곽선</string>
+    <string name="vector_width">윤곽선 두께</string>
+    <string name="vector_finish">경로 완료</string>
+    <string name="vector_corner">모서리로 만들기</string>
+    <string name="vector_smooth">부드럽게 만들기</string>
+    <string name="vector_close_path">경로 닫기</string>
+    <string name="vector_open_path">경로 열기</string>
+    <string name="vector_front">맨 앞으로</string>
+    <string name="vector_back">맨 뒤로</string>
+    <string name="vector_group">그룹</string>
+    <string name="vector_ungroup">그룹 해제</string>
+    <string name="vector_duplicate">복제</string>
+    <string name="vector_delete">삭제</string>
+    <string name="svg_import">SVG 가져오기</string>
+    <string name="svg_export">SVG 내보내기</string>
+    <string name="svg_exported">SVG 파일이 저장되었습니다</string>
+    <string name="svg_error">이 SVG 파일을 열 수 없습니다</string>
+    <string name="svg_export_error">SVG 파일을 저장할 수 없습니다</string>
+    <string name="svg_incomplete">텍스트나 효과 등 SVG 파일의 일부가 제외되었습니다</string>
+</resources>

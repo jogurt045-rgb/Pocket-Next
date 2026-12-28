@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Kuas</string>
+    <string name="brush_group_all">Semua</string>
+    <string name="brush_group_basic">Dasar</string>
+    <string name="brush_group_sketch">Sketsa</string>
+    <string name="brush_group_ink">Tinta</string>
+    <string name="brush_group_paint">Cat</string>
+    <string name="brush_group_air">Kuas semprot</string>
+    <string name="brush_group_light">Cahaya</string>
+    <string name="brush_group_nature">Alam</string>
+    <string name="brush_group_pattern">Pola</string>
+    <string name="brush_group_stamp">Stempel</string>
+    <string name="brush_pen">Pena</string>
+    <string name="brush_fineliner">Pena halus</string>
+    <string name="brush_ballpoint">Pulpen</string>
+    <string name="brush_felt_tip">Spidol kecil</string>
+    <string name="brush_marker">Spidol</string>
+    <string name="brush_highlighter">Stabilo</string>
+    <string name="brush_pencil">Pensil</string>
+    <string name="brush_mechanical_pencil">Pensil mekanik</string>
+    <string name="brush_soft_pencil">Pensil lunak</string>
+    <string name="brush_graphite">Grafit</string>
+    <string name="brush_charcoal">Arang</string>
+    <string name="brush_chalk">Kapur</string>
+    <string name="brush_crayon">Krayon lilin</string>
+    <string name="brush_pastel">Pastel</string>
+    <string name="brush_ink_pen">Pena tinta</string>
+    <string name="brush_comic">Tinta komik</string>
+    <string name="brush_brush_pen">Pena kuas</string>
+    <string name="brush_calligraphy">Kaligrafi</string>
+    <string name="brush_broad_nib">Mata pena lebar</string>
+    <string name="brush_quill">Pena bulu</string>
+    <string name="brush_dry_ink">Tinta kering</string>
+    <string name="brush_ink_drops">Tetes tinta</string>
+    <string name="brush_oil">Cat minyak</string>
+    <string name="brush_acrylic">Akrilik</string>
+    <string name="brush_gouache">Guas</string>
+    <string name="brush_wash">Sapuan air</string>
+    <string name="brush_dry_brush">Kuas kering</string>
+    <string name="brush_bristles">Bulu kuas</string>
+    <string name="brush_fan">Kuas kipas</string>
+    <string name="brush_sponge">Spons</string>
+    <string name="brush_palette_knife">Pisau palet</string>
+    <string name="brush_roller">Rol</string>
+    <string name="brush_airbrush">Kuas semprot</string>
+    <string name="brush_soft_round">Bulat lembut</string>
+    <string name="brush_spray_paint">Cat semprot</string>
+    <string name="brush_splatter">Percikan</string>
+    <string name="brush_smoke">Asap</string>
+    <string name="brush_clouds">Awan</string>
+    <string name="brush_mist">Kabut</string>
+    <string name="brush_neon">Neon</string>
+    <string name="brush_glow">Cahaya lembut</string>
+    <string name="brush_laser">Laser</string>
+    <string name="brush_lightning">Petir</string>
+    <string name="brush_fire">Api</string>
+    <string name="brush_sparkles">Kilauan</string>
+    <string name="brush_stardust">Debu bintang</string>
+    <string name="brush_rainbow">Pelangi</string>
+    <string name="brush_galaxy">Galaksi</string>
+    <string name="brush_grass">Rumput</string>
+    <string name="brush_leaves">Daun</string>
+    <string name="brush_vine">Sulur</string>
+    <string name="brush_flowers">Bunga</string>
+    <string name="brush_petals">Kelopak</string>
+    <string name="brush_butterflies">Kupu-kupu</string>
+    <string name="brush_snow">Salju</string>
+    <string name="brush_rain">Hujan</string>
+    <string name="brush_bubbles">Gelembung</string>
+    <string name="brush_fur">Bulu hewan</string>
+    <string name="brush_dashes">Garis putus</string>
+    <string name="brush_dots">Titik</string>
+    <string name="brush_double_line">Garis ganda</string>
+    <string name="brush_wave">Gelombang</string>
+    <string name="brush_zigzag">Zigzag</string>
+    <string name="brush_braid">Kepang</string>
+    <string name="brush_spring">Pegas</string>
+    <string name="brush_chain">Rantai</string>
+    <string name="brush_stitches">Jahitan</string>
+    <string name="brush_rails">Rel</string>
+    <string name="brush_arrows">Panah</string>
+    <string name="brush_rings">Cincin</string>
+    <string name="brush_hearts">Hati</string>
+    <string name="brush_stars">Bintang</string>
+    <string name="brush_confetti">Konfeti</string>
+    <string name="brush_paws">Jejak kaki</string>
+    <string name="brush_notes">Not musik</string>
+    <string name="brush_pixels">Piksel</string>
+    <string name="brush_triangles">Segitiga</string>
+    <string name="button_vector">Vektor</string>
+    <string name="vector_select">Pilih bentuk</string>
+    <string name="vector_nodes">Edit titik</string>
+    <string name="vector_pen">Pena: ketuk untuk menambah titik</string>
+    <string name="vector_pencil">Gambar bebas</string>
+    <string name="vector_line">Garis</string>
+    <string name="vector_rectangle">Persegi panjang</string>
+    <string name="vector_ellipse">Elips</string>
+    <string name="vector_triangle">Segitiga</string>
+    <string name="vector_star">Bintang</string>
+    <string name="vector_heart">Hati</string>
+    <string name="vector_fill">Isi</string>
+    <string name="vector_stroke">Garis luar</string>
+    <string name="vector_width">Tebal garis luar</string>
+    <string name="vector_finish">Selesaikan jalur</string>
+    <string name="vector_corner">Jadikan sudut</string>
+    <string name="vector_smooth">Haluskan</string>
+    <string name="vector_close_path">Tutup jalur</string>
+    <string name="vector_open_path">Buka jalur</string>
+    <string name="vector_front">Bawa ke depan</string>
+    <string name="vector_back">Kirim ke belakang</string>
+    <string name="vector_group">Kelompokkan</string>
+    <string name="vector_ungroup">Pisahkan</string>
+    <string name="vector_duplicate">Duplikat</string>
+    <string name="vector_delete">Hapus</string>
+    <string name="svg_import">Impor SVG</string>
+    <string name="svg_export">Ekspor SVG</string>
+    <string name="svg_exported">File SVG disimpan</string>
+    <string name="svg_error">File SVG ini tidak dapat dibuka</string>
+    <string name="svg_export_error">File SVG tidak dapat disimpan</string>
+    <string name="svg_incomplete">Beberapa bagian file SVG, misalnya teks atau efek, dilewati</string>
+</resources>

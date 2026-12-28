@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">ブラシ</string>
+    <string name="brush_group_all">すべて</string>
+    <string name="brush_group_basic">基本</string>
+    <string name="brush_group_sketch">スケッチ</string>
+    <string name="brush_group_ink">インク</string>
+    <string name="brush_group_paint">絵の具</string>
+    <string name="brush_group_air">エアブラシ</string>
+    <string name="brush_group_light">光</string>
+    <string name="brush_group_nature">自然</string>
+    <string name="brush_group_pattern">パターン</string>
+    <string name="brush_group_stamp">スタンプ</string>
+    <string name="brush_pen">ペン</string>
+    <string name="brush_fineliner">細ペン</string>
+    <string name="brush_ballpoint">ボールペン</string>
+    <string name="brush_felt_tip">フェルトペン</string>
+    <string name="brush_marker">マーカー</string>
+    <string name="brush_highlighter">蛍光ペン</string>
+    <string name="brush_pencil">鉛筆</string>
+    <string name="brush_mechanical_pencil">シャープペンシル</string>
+    <string name="brush_soft_pencil">柔らかい鉛筆</string>
+    <string name="brush_graphite">黒鉛</string>
+    <string name="brush_charcoal">木炭</string>
+    <string name="brush_chalk">チョーク</string>
+    <string name="brush_crayon">クレヨン</string>
+    <string name="brush_pastel">パステル</string>
+    <string name="brush_ink_pen">インクペン</string>
+    <string name="brush_comic">コミックインク</string>
+    <string name="brush_brush_pen">筆ペン</string>
+    <string name="brush_calligraphy">カリグラフィー</string>
+    <string name="brush_broad_nib">幅広ペン先</string>
+    <string name="brush_quill">羽根ペン</string>
+    <string name="brush_dry_ink">かすれインク</string>
+    <string name="brush_ink_drops">インクのしずく</string>
+    <string name="brush_oil">油絵の具</string>
+    <string name="brush_acrylic">アクリル</string>
+    <string name="brush_gouache">ガッシュ</string>
+    <string name="brush_wash">にじみ</string>
+    <string name="brush_dry_brush">ドライブラシ</string>
+    <string name="brush_bristles">剛毛</string>
+    <string name="brush_fan">扇形ブラシ</string>
+    <string name="brush_sponge">スポンジ</string>
+    <string name="brush_palette_knife">パレットナイフ</string>
+    <string name="brush_roller">ローラー</string>
+    <string name="brush_airbrush">エアブラシ</string>
+    <string name="brush_soft_round">柔らかい丸</string>
+    <string name="brush_spray_paint">スプレー塗料</string>
+    <string name="brush_splatter">しぶき</string>
+    <string name="brush_smoke">煙</string>
+    <string name="brush_clouds">雲</string>
+    <string name="brush_mist">霧</string>
+    <string name="brush_neon">ネオン</string>
+    <string name="brush_glow">グロー</string>
+    <string name="brush_laser">レーザー</string>
+    <string name="brush_lightning">稲妻</string>
+    <string name="brush_fire">炎</string>
+    <string name="brush_sparkles">きらめき</string>
+    <string name="brush_stardust">星くず</string>
+    <string name="brush_rainbow">虹</string>
+    <string name="brush_galaxy">銀河</string>
+    <string name="brush_grass">草</string>
+    <string name="brush_leaves">葉</string>
+    <string name="brush_vine">つる</string>
+    <string name="brush_flowers">花</string>
+    <string name="brush_petals">花びら</string>
+    <string name="brush_butterflies">蝶</string>
+    <string name="brush_snow">雪</string>
+    <string name="brush_rain">雨</string>
+    <string name="brush_bubbles">泡</string>
+    <string name="brush_fur">毛皮</string>
+    <string name="brush_dashes">破線</string>
+    <string name="brush_dots">点線</string>
+    <string name="brush_double_line">二重線</string>
+    <string name="brush_wave">波</string>
+    <string name="brush_zigzag">ジグザグ</string>
+    <string name="brush_braid">三つ編み</string>
+    <string name="brush_spring">ばね</string>
+    <string name="brush_chain">鎖</string>
+    <string name="brush_stitches">縫い目</string>
+    <string name="brush_rails">線路</string>
+    <string name="brush_arrows">矢印</string>
+    <string name="brush_rings">輪</string>
+    <string name="brush_hearts">ハート</string>
+    <string name="brush_stars">星</string>
+    <string name="brush_confetti">紙吹雪</string>
+    <string name="brush_paws">足あと</string>
+    <string name="brush_notes">音符</string>
+    <string name="brush_pixels">ピクセル</string>
+    <string name="brush_triangles">三角形</string>
+    <string name="button_vector">ベクター</string>
+    <string name="vector_select">図形を選択</string>
+    <string name="vector_nodes">点を編集</string>
+    <string name="vector_pen">ペン: タップで点を追加</string>
+    <string name="vector_pencil">フリーハンド</string>
+    <string name="vector_line">直線</string>
+    <string name="vector_rectangle">長方形</string>
+    <string name="vector_ellipse">楕円</string>
+    <string name="vector_triangle">三角形</string>
+    <string name="vector_star">星</string>
+    <string name="vector_heart">ハート</string>
+    <string name="vector_fill">塗り</string>
+    <string name="vector_stroke">輪郭</string>
+    <string name="vector_width">輪郭の太さ</string>
+    <string name="vector_finish">パスを終了</string>
+    <string name="vector_corner">角にする</string>
+    <string name="vector_smooth">滑らかにする</string>
+    <string name="vector_close_path">パスを閉じる</string>
+    <string name="vector_open_path">パスを開く</string>
+    <string name="vector_front">最前面へ</string>
+    <string name="vector_back">最背面へ</string>
+    <string name="vector_group">グループ化</string>
+    <string name="vector_ungroup">グループ解除</string>
+    <string name="vector_duplicate">複製</string>
+    <string name="vector_delete">削除</string>
+    <string name="svg_import">SVGを読み込む</string>
+    <string name="svg_export">SVGを書き出す</string>
+    <string name="svg_exported">SVGファイルを保存しました</string>
+    <string name="svg_error">このSVGファイルを開けませんでした</string>
+    <string name="svg_export_error">SVGファイルを保存できませんでした</string>
+    <string name="svg_incomplete">SVGファイルの一部（テキストや効果など）は省略されました</string>
+</resources>

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Пензлі</string>
+    <string name="brush_group_all">Усі</string>
+    <string name="brush_group_basic">Основні</string>
+    <string name="brush_group_sketch">Ескіз</string>
+    <string name="brush_group_ink">Туш</string>
+    <string name="brush_group_paint">Фарби</string>
+    <string name="brush_group_air">Аерограф</string>
+    <string name="brush_group_light">Світло</string>
+    <string name="brush_group_nature">Природа</string>
+    <string name="brush_group_pattern">Візерунки</string>
+    <string name="brush_group_stamp">Штампи</string>
+    <string name="brush_pen">Перо</string>
+    <string name="brush_fineliner">Лінер</string>
+    <string name="brush_ballpoint">Кулькова ручка</string>
+    <string name="brush_felt_tip">Фломастер</string>
+    <string name="brush_marker">Маркер</string>
+    <string name="brush_highlighter">Текстовиділювач</string>
+    <string name="brush_pencil">Олівець</string>
+    <string name="brush_mechanical_pencil">Механічний олівець</string>
+    <string name="brush_soft_pencil">М’який олівець</string>
+    <string name="brush_graphite">Графіт</string>
+    <string name="brush_charcoal">Вугілля</string>
+    <string name="brush_chalk">Крейда</string>
+    <string name="brush_crayon">Воскова крейда</string>
+    <string name="brush_pastel">Пастель</string>
+    <string name="brush_ink_pen">Чорнильна ручка</string>
+    <string name="brush_comic">Комікс-туш</string>
+    <string name="brush_brush_pen">Ручка-пензель</string>
+    <string name="brush_calligraphy">Каліграфія</string>
+    <string name="brush_broad_nib">Широке перо</string>
+    <string name="brush_quill">Гусяче перо</string>
+    <string name="brush_dry_ink">Суха туш</string>
+    <string name="brush_ink_drops">Краплі чорнила</string>
+    <string name="brush_oil">Олія</string>
+    <string name="brush_acrylic">Акрил</string>
+    <string name="brush_gouache">Гуаш</string>
+    <string name="brush_wash">Розмивка</string>
+    <string name="brush_dry_brush">Сухий пензель</string>
+    <string name="brush_bristles">Щетина</string>
+    <string name="brush_fan">Віяловий пензель</string>
+    <string name="brush_sponge">Губка</string>
+    <string name="brush_palette_knife">Мастихін</string>
+    <string name="brush_roller">Валик</string>
+    <string name="brush_airbrush">Аерограф</string>
+    <string name="brush_soft_round">М’який круглий</string>
+    <string name="brush_spray_paint">Спрей-фарба</string>
+    <string name="brush_splatter">Бризки</string>
+    <string name="brush_smoke">Дим</string>
+    <string name="brush_clouds">Хмари</string>
+    <string name="brush_mist">Туман</string>
+    <string name="brush_neon">Неон</string>
+    <string name="brush_glow">Сяйво</string>
+    <string name="brush_laser">Лазер</string>
+    <string name="brush_lightning">Блискавка</string>
+    <string name="brush_fire">Вогонь</string>
+    <string name="brush_sparkles">Іскри</string>
+    <string name="brush_stardust">Зоряний пил</string>
+    <string name="brush_rainbow">Веселка</string>
+    <string name="brush_galaxy">Галактика</string>
+    <string name="brush_grass">Трава</string>
+    <string name="brush_leaves">Листя</string>
+    <string name="brush_vine">Лоза</string>
+    <string name="brush_flowers">Квіти</string>
+    <string name="brush_petals">Пелюстки</string>
+    <string name="brush_butterflies">Метелики</string>
+    <string name="brush_snow">Сніг</string>
+    <string name="brush_rain">Дощ</string>
+    <string name="brush_bubbles">Бульбашки</string>
+    <string name="brush_fur">Хутро</string>
+    <string name="brush_dashes">Штрихи</string>
+    <string name="brush_dots">Крапки</string>
+    <string name="brush_double_line">Подвійна лінія</string>
+    <string name="brush_wave">Хвиля</string>
+    <string name="brush_zigzag">Зигзаг</string>
+    <string name="brush_braid">Коса</string>
+    <string name="brush_spring">Пружина</string>
+    <string name="brush_chain">Ланцюг</string>
+    <string name="brush_stitches">Стібки</string>
+    <string name="brush_rails">Рейки</string>
+    <string name="brush_arrows">Стрілки</string>
+    <string name="brush_rings">Кільця</string>
+    <string name="brush_hearts">Сердечка</string>
+    <string name="brush_stars">Зірки</string>
+    <string name="brush_confetti">Конфеті</string>
+    <string name="brush_paws">Лапки</string>
+    <string name="brush_notes">Ноти</string>
+    <string name="brush_pixels">Пікселі</string>
+    <string name="brush_triangles">Трикутники</string>
+    <string name="button_vector">Вектор</string>
+    <string name="vector_select">Вибрати фігури</string>
+    <string name="vector_nodes">Змінити точки</string>
+    <string name="vector_pen">Перо: торкайтеся, щоб додати точки</string>
+    <string name="vector_pencil">Малювати від руки</string>
+    <string name="vector_line">Лінія</string>
+    <string name="vector_rectangle">Прямокутник</string>
+    <string name="vector_ellipse">Еліпс</string>
+    <string name="vector_triangle">Трикутник</string>
+    <string name="vector_star">Зірка</string>
+    <string name="vector_heart">Серце</string>
+    <string name="vector_fill">Заливка</string>
+    <string name="vector_stroke">Контур</string>
+    <string name="vector_width">Товщина контуру</string>
+    <string name="vector_finish">Завершити контур</string>
+    <string name="vector_corner">Зробити кут</string>
+    <string name="vector_smooth">Згладити</string>
+    <string name="vector_close_path">Замкнути контур</string>
+    <string name="vector_open_path">Розімкнути контур</string>
+    <string name="vector_front">На передній план</string>
+    <string name="vector_back">На задній план</string>
+    <string name="vector_group">Згрупувати</string>
+    <string name="vector_ungroup">Розгрупувати</string>
+    <string name="vector_duplicate">Дублювати</string>
+    <string name="vector_delete">Видалити</string>
+    <string name="svg_import">Імпорт SVG</string>
+    <string name="svg_export">Експорт SVG</string>
+    <string name="svg_exported">Файл SVG збережено</string>
+    <string name="svg_error">Не вдалося відкрити цей файл SVG</string>
+    <string name="svg_export_error">Не вдалося зберегти файл SVG</string>
+    <string name="svg_incomplete">Деякі частини файлу SVG, наприклад тексти чи ефекти, пропущено</string>
+</resources>

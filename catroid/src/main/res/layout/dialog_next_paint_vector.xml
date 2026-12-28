@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:parentTag="android.widget.FrameLayout">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_marginStart="@dimen/paint_margin"
+        android:layout_marginEnd="@dimen/paint_margin"
+        android:layout_marginBottom="8dp"
+        android:background="@drawable/paint_panel"
+        android:clickable="true"
+        android:focusable="false"
+        android:orientation="vertical"
+        android:padding="10dp"
+        tools:ignore="KeyboardInaccessibleWidget">
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <ImageButton
+                android:id="@+id/next_paint_vector_select"
+                style="@style/VectorButton"
+                android:contentDescription="@string/vector_select"
+                android:src="@drawable/ic_vector_select" />
+            <ImageButton
+                android:id="@+id/next_paint_vector_nodes"
+                style="@style/VectorButton"
+                android:contentDescription="@string/vector_nodes"
+                android:src="@drawable/ic_vector_nodes" />
+            <ImageButton
+                android:id="@+id/next_paint_vector_pen"
+                style="@style/VectorButton"
+                android:contentDescription="@string/vector_pen"
+                android:src="@drawable/ic_vector_pen" />
+            <ImageButton
+                android:id="@+id/next_paint_vector_pencil"
+                style="@style/VectorButton"
+                android:contentDescription="@string/vector_pencil"
+                android:src="@drawable/ic_vector_pencil" />
+            <ImageButton
+                android:id="@+id/next_paint_vector_line"
+                style="@style/VectorButton"
+                android:contentDescription="@string/vector_line"
+                android:src="@drawable/ic_vector_line" />
+            <ImageButton
+                android:id="@+id/next_paint_vector_rectangle"
+                style="@style/VectorButton"
+                android:contentDescription="@string/vector_rectangle"
+                android:src="@drawable/ic_vector_rectangle" />
+            <ImageButton
+                android:id="@+id/next_paint_vector_ellipse"
+                style="@style/VectorButton"
+                android:contentDescription="@string/vector_ellipse"
+                android:src="@drawable/ic_vector_ellipse" />
+            <ImageButton
+                android:id="@+id/next_paint_vector_triangle"
+                style="@style/VectorButton"
+                android:contentDescription="@string/vector_triangle"
+                android:src="@drawable/ic_vector_triangle" />
+            <ImageButton
+                android:id="@+id/next_paint_vector_star"
+                style="@style/VectorButton"
+                android:contentDescription="@string/vector_star"
+                android:src="@drawable/ic_vector_star" />
+            <ImageButton
+                android:id="@+id/next_paint_vector_heart"
+                style="@style/VectorButton"
+                android:contentDescription="@string/vector_heart"
+                android:src="@drawable/ic_vector_heart" />
+        </LinearLayout>
+        </HorizontalScrollView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <LinearLayout
+                android:id="@+id/next_paint_vector_fill"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_marginEnd="6dp"
+                android:background="@drawable/next_paint_vector_button"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="10dp"
+                android:paddingEnd="12dp">
+                <org.catrobat.catroid.ui.paint.vector.ColorDotView
+                    android:id="@+id/next_paint_vector_fill_color"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    app:ring="false" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:maxWidth="96dp"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:text="@string/vector_fill"
+                    android:textAppearance="@style/TextAppearance.Material3.LabelLarge"
+                    android:textColor="@color/md_on_surface" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/next_paint_vector_stroke"
+                android:layout_width="wrap_content"
+                android:layout_height="48dp"
+                android:layout_marginEnd="6dp"
+                android:background="@drawable/next_paint_vector_button"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="10dp"
+                android:paddingEnd="12dp">
+                <org.catrobat.catroid.ui.paint.vector.ColorDotView
+                    android:id="@+id/next_paint_vector_stroke_color"
+                    android:layout_width="26dp"
+                    android:layout_height="26dp"
+                    app:ring="true" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:maxWidth="96dp"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:text="@string/vector_stroke"
+                    android:textAppearance="@style/TextAppearance.Material3.LabelLarge"
+                    android:textColor="@color/md_on_surface" />
+            </LinearLayout>
+            <SeekBar
+                android:id="@+id/next_paint_vector_width"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:contentDescription="@string/vector_width"
+                android:max="60" />
+            <TextView
+                android:id="@+id/next_paint_vector_width_text"
+                android:layout_width="28dp"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:maxLines="1"
+                android:textAppearance="@style/TextAppearance.Material3.LabelLarge"
+                android:textColor="@color/md_on_surface"
+                tools:text="4" />
+        </LinearLayout>
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:scrollbars="none">
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <ImageButton
+                android:id="@+id/next_paint_vector_finish"
+                style="@style/VectorButton"
+                android:contentDescription="@string/vector_finish"
+                android:src="@drawable/ic_vector_finish" />
+            <ImageButton
+                android:id="@+id/next_paint_vector_corner"
+                style="@style/VectorButton"
+                android:contentDescription="@string/vector_corner"
+                android:src="@drawable/ic_vector_corner" />
+            <ImageButton
+                android:id="@+id/next_paint_vector_close"
+                style="@style/VectorButton"
+                android:contentDescription="@string/vector_close_path"
+                android:src="@drawable/ic_vector_close" />
+            <ImageButton
+                android:id="@+id/next_paint_vector_front"
+                style="@style/VectorButton"
+                android:contentDescription="@string/vector_front"
+                android:src="@drawable/ic_vector_front" />
+            <ImageButton
+                android:id="@+id/next_paint_vector_back"
+                style="@style/VectorButton"
+                android:contentDescription="@string/vector_back"
+                android:src="@drawable/ic_vector_back" />
+            <ImageButton
+                android:id="@+id/next_paint_vector_group"
+                style="@style/VectorButton"
+                android:contentDescription="@string/vector_group"
+                android:src="@drawable/ic_vector_group" />
+            <ImageButton
+                android:id="@+id/next_paint_vector_duplicate"
+                style="@style/VectorButton"
+                android:contentDescription="@string/vector_duplicate"
+                android:src="@drawable/ic_vector_duplicate" />
+            <ImageButton
+                android:id="@+id/next_paint_vector_delete"
+                style="@style/VectorButton"
+                android:contentDescription="@string/vector_delete"
+                android:src="@drawable/ic_vector_delete" />
+            <ImageButton
+                android:id="@+id/next_paint_vector_import"
+                style="@style/VectorButton"
+                android:contentDescription="@string/svg_import"
+                android:src="@drawable/ic_vector_import" />
+            <ImageButton
+                android:id="@+id/next_paint_vector_export"
+                style="@style/VectorButton"
+                android:contentDescription="@string/svg_export"
+                android:src="@drawable/ic_vector_export" />
+        </LinearLayout>
+        </HorizontalScrollView>
+    </LinearLayout>
+</merge>

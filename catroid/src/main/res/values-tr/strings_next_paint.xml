@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Fırçalar</string>
+    <string name="brush_group_all">Tümü</string>
+    <string name="brush_group_basic">Temel</string>
+    <string name="brush_group_sketch">Eskiz</string>
+    <string name="brush_group_ink">Mürekkep</string>
+    <string name="brush_group_paint">Boya</string>
+    <string name="brush_group_air">Hava fırçası</string>
+    <string name="brush_group_light">Işık</string>
+    <string name="brush_group_nature">Doğa</string>
+    <string name="brush_group_pattern">Desenler</string>
+    <string name="brush_group_stamp">Damgalar</string>
+    <string name="brush_pen">Kalem</string>
+    <string name="brush_fineliner">İnce uçlu kalem</string>
+    <string name="brush_ballpoint">Tükenmez kalem</string>
+    <string name="brush_felt_tip">Keçeli kalem</string>
+    <string name="brush_marker">Markör</string>
+    <string name="brush_highlighter">Fosforlu kalem</string>
+    <string name="brush_pencil">Kurşun kalem</string>
+    <string name="brush_mechanical_pencil">Uçlu kalem</string>
+    <string name="brush_soft_pencil">Yumuşak kalem</string>
+    <string name="brush_graphite">Grafit</string>
+    <string name="brush_charcoal">Füzen</string>
+    <string name="brush_chalk">Tebeşir</string>
+    <string name="brush_crayon">Mum boya</string>
+    <string name="brush_pastel">Pastel</string>
+    <string name="brush_ink_pen">Mürekkepli kalem</string>
+    <string name="brush_comic">Çizgi roman mürekkebi</string>
+    <string name="brush_brush_pen">Fırça kalem</string>
+    <string name="brush_calligraphy">Kaligrafi</string>
+    <string name="brush_broad_nib">Geniş uç</string>
+    <string name="brush_quill">Tüy kalem</string>
+    <string name="brush_dry_ink">Kuru mürekkep</string>
+    <string name="brush_ink_drops">Mürekkep damlaları</string>
+    <string name="brush_oil">Yağlı boya</string>
+    <string name="brush_acrylic">Akrilik</string>
+    <string name="brush_gouache">Guaj</string>
+    <string name="brush_wash">Lavi</string>
+    <string name="brush_dry_brush">Kuru fırça</string>
+    <string name="brush_bristles">Kıllar</string>
+    <string name="brush_fan">Yelpaze fırça</string>
+    <string name="brush_sponge">Sünger</string>
+    <string name="brush_palette_knife">Palet bıçağı</string>
+    <string name="brush_roller">Rulo</string>
+    <string name="brush_airbrush">Hava fırçası</string>
+    <string name="brush_soft_round">Yumuşak yuvarlak</string>
+    <string name="brush_spray_paint">Sprey boya</string>
+    <string name="brush_splatter">Sıçrama</string>
+    <string name="brush_smoke">Duman</string>
+    <string name="brush_clouds">Bulutlar</string>
+    <string name="brush_mist">Sis</string>
+    <string name="brush_neon">Neon</string>
+    <string name="brush_glow">Parıltı</string>
+    <string name="brush_laser">Lazer</string>
+    <string name="brush_lightning">Şimşek</string>
+    <string name="brush_fire">Ateş</string>
+    <string name="brush_sparkles">Işıltılar</string>
+    <string name="brush_stardust">Yıldız tozu</string>
+    <string name="brush_rainbow">Gökkuşağı</string>
+    <string name="brush_galaxy">Galaksi</string>
+    <string name="brush_grass">Çimen</string>
+    <string name="brush_leaves">Yapraklar</string>
+    <string name="brush_vine">Sarmaşık</string>
+    <string name="brush_flowers">Çiçekler</string>
+    <string name="brush_petals">Taç yapraklar</string>
+    <string name="brush_butterflies">Kelebekler</string>
+    <string name="brush_snow">Kar</string>
+    <string name="brush_rain">Yağmur</string>
+    <string name="brush_bubbles">Kabarcıklar</string>
+    <string name="brush_fur">Kürk</string>
+    <string name="brush_dashes">Çizgiler</string>
+    <string name="brush_dots">Noktalar</string>
+    <string name="brush_double_line">Çift çizgi</string>
+    <string name="brush_wave">Dalga</string>
+    <string name="brush_zigzag">Zikzak</string>
+    <string name="brush_braid">Örgü</string>
+    <string name="brush_spring">Yay</string>
+    <string name="brush_chain">Zincir</string>
+    <string name="brush_stitches">Dikişler</string>
+    <string name="brush_rails">Raylar</string>
+    <string name="brush_arrows">Oklar</string>
+    <string name="brush_rings">Halkalar</string>
+    <string name="brush_hearts">Kalpler</string>
+    <string name="brush_stars">Yıldızlar</string>
+    <string name="brush_confetti">Konfeti</string>
+    <string name="brush_paws">Patiler</string>
+    <string name="brush_notes">Notalar</string>
+    <string name="brush_pixels">Pikseller</string>
+    <string name="brush_triangles">Üçgenler</string>
+    <string name="button_vector">Vektör</string>
+    <string name="vector_select">Şekilleri seç</string>
+    <string name="vector_nodes">Noktaları düzenle</string>
+    <string name="vector_pen">Kalem: nokta eklemek için dokun</string>
+    <string name="vector_pencil">Serbest çizim</string>
+    <string name="vector_line">Çizgi</string>
+    <string name="vector_rectangle">Dikdörtgen</string>
+    <string name="vector_ellipse">Elips</string>
+    <string name="vector_triangle">Üçgen</string>
+    <string name="vector_star">Yıldız</string>
+    <string name="vector_heart">Kalp</string>
+    <string name="vector_fill">Dolgu</string>
+    <string name="vector_stroke">Kontur</string>
+    <string name="vector_width">Kontur kalınlığı</string>
+    <string name="vector_finish">Yolu bitir</string>
+    <string name="vector_corner">Köşe yap</string>
+    <string name="vector_smooth">Yumuşat</string>
+    <string name="vector_close_path">Yolu kapat</string>
+    <string name="vector_open_path">Yolu aç</string>
+    <string name="vector_front">Öne getir</string>
+    <string name="vector_back">Arkaya gönder</string>
+    <string name="vector_group">Grupla</string>
+    <string name="vector_ungroup">Grubu çöz</string>
+    <string name="vector_duplicate">Çoğalt</string>
+    <string name="vector_delete">Sil</string>
+    <string name="svg_import">SVG içe aktar</string>
+    <string name="svg_export">SVG dışa aktar</string>
+    <string name="svg_exported">SVG dosyası kaydedildi</string>
+    <string name="svg_error">Bu SVG dosyası açılamadı</string>
+    <string name="svg_export_error">SVG dosyası kaydedilemedi</string>
+    <string name="svg_incomplete">SVG dosyasının metin veya efekt gibi bazı bölümleri dışarıda bırakıldı</string>
+</resources>

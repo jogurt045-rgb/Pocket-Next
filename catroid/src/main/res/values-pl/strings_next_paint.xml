@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="brush_all">Pędzle</string>
+    <string name="brush_group_all">Wszystkie</string>
+    <string name="brush_group_basic">Podstawowe</string>
+    <string name="brush_group_sketch">Szkic</string>
+    <string name="brush_group_ink">Tusz</string>
+    <string name="brush_group_paint">Farby</string>
+    <string name="brush_group_air">Aerograf</string>
+    <string name="brush_group_light">Światło</string>
+    <string name="brush_group_nature">Natura</string>
+    <string name="brush_group_pattern">Wzory</string>
+    <string name="brush_group_stamp">Stemple</string>
+    <string name="brush_pen">Pióro</string>
+    <string name="brush_fineliner">Cienkopis</string>
+    <string name="brush_ballpoint">Długopis</string>
+    <string name="brush_felt_tip">Pisak</string>
+    <string name="brush_marker">Marker</string>
+    <string name="brush_highlighter">Zakreślacz</string>
+    <string name="brush_pencil">Ołówek</string>
+    <string name="brush_mechanical_pencil">Ołówek automatyczny</string>
+    <string name="brush_soft_pencil">Miękki ołówek</string>
+    <string name="brush_graphite">Grafit</string>
+    <string name="brush_charcoal">Węgiel</string>
+    <string name="brush_chalk">Kreda</string>
+    <string name="brush_crayon">Kredka świecowa</string>
+    <string name="brush_pastel">Pastel</string>
+    <string name="brush_ink_pen">Pióro atramentowe</string>
+    <string name="brush_comic">Tusz komiksowy</string>
+    <string name="brush_brush_pen">Pisak pędzelkowy</string>
+    <string name="brush_calligraphy">Kaligrafia</string>
+    <string name="brush_broad_nib">Szeroka stalówka</string>
+    <string name="brush_quill">Gęsie pióro</string>
+    <string name="brush_dry_ink">Suchy tusz</string>
+    <string name="brush_ink_drops">Krople atramentu</string>
+    <string name="brush_oil">Farba olejna</string>
+    <string name="brush_acrylic">Akryl</string>
+    <string name="brush_gouache">Gwasz</string>
+    <string name="brush_wash">Lawowanie</string>
+    <string name="brush_dry_brush">Suchy pędzel</string>
+    <string name="brush_bristles">Włosie</string>
+    <string name="brush_fan">Pędzel wachlarzowy</string>
+    <string name="brush_sponge">Gąbka</string>
+    <string name="brush_palette_knife">Szpachelka</string>
+    <string name="brush_roller">Wałek</string>
+    <string name="brush_airbrush">Aerograf</string>
+    <string name="brush_soft_round">Miękki okrągły</string>
+    <string name="brush_spray_paint">Farba w sprayu</string>
+    <string name="brush_splatter">Rozbryzgi</string>
+    <string name="brush_smoke">Dym</string>
+    <string name="brush_clouds">Chmury</string>
+    <string name="brush_mist">Mgła</string>
+    <string name="brush_neon">Neon</string>
+    <string name="brush_glow">Poświata</string>
+    <string name="brush_laser">Laser</string>
+    <string name="brush_lightning">Błyskawica</string>
+    <string name="brush_fire">Ogień</string>
+    <string name="brush_sparkles">Iskry</string>
+    <string name="brush_stardust">Gwiezdny pył</string>
+    <string name="brush_rainbow">Tęcza</string>
+    <string name="brush_galaxy">Galaktyka</string>
+    <string name="brush_grass">Trawa</string>
+    <string name="brush_leaves">Liście</string>
+    <string name="brush_vine">Pnącze</string>
+    <string name="brush_flowers">Kwiaty</string>
+    <string name="brush_petals">Płatki</string>
+    <string name="brush_butterflies">Motyle</string>
+    <string name="brush_snow">Śnieg</string>
+    <string name="brush_rain">Deszcz</string>
+    <string name="brush_bubbles">Bąbelki</string>
+    <string name="brush_fur">Futro</string>
+    <string name="brush_dashes">Kreski</string>
+    <string name="brush_dots">Kropki</string>
+    <string name="brush_double_line">Podwójna linia</string>
+    <string name="brush_wave">Fala</string>
+    <string name="brush_zigzag">Zygzak</string>
+    <string name="brush_braid">Warkocz</string>
+    <string name="brush_spring">Sprężyna</string>
+    <string name="brush_chain">Łańcuch</string>
+    <string name="brush_stitches">Szwy</string>
+    <string name="brush_rails">Tory</string>
+    <string name="brush_arrows">Strzałki</string>
+    <string name="brush_rings">Pierścienie</string>
+    <string name="brush_hearts">Serca</string>
+    <string name="brush_stars">Gwiazdy</string>
+    <string name="brush_confetti">Konfetti</string>
+    <string name="brush_paws">Łapki</string>
+    <string name="brush_notes">Nuty</string>
+    <string name="brush_pixels">Piksele</string>
+    <string name="brush_triangles">Trójkąty</string>
+    <string name="button_vector">Wektor</string>
+    <string name="vector_select">Zaznacz kształty</string>
+    <string name="vector_nodes">Edytuj punkty</string>
+    <string name="vector_pen">Pióro: dotknij, aby dodać punkty</string>
+    <string name="vector_pencil">Rysuj odręcznie</string>
+    <string name="vector_line">Linia</string>
+    <string name="vector_rectangle">Prostokąt</string>
+    <string name="vector_ellipse">Elipsa</string>
+    <string name="vector_triangle">Trójkąt</string>
+    <string name="vector_star">Gwiazda</string>
+    <string name="vector_heart">Serce</string>
+    <string name="vector_fill">Wypełnienie</string>
+    <string name="vector_stroke">Kontur</string>
+    <string name="vector_width">Grubość konturu</string>
+    <string name="vector_finish">Zakończ ścieżkę</string>
+    <string name="vector_corner">Zamień na róg</string>
+    <string name="vector_smooth">Wygładź</string>
+    <string name="vector_close_path">Zamknij ścieżkę</string>
+    <string name="vector_open_path">Otwórz ścieżkę</string>
+    <string name="vector_front">Na wierzch</string>
+    <string name="vector_back">Na spód</string>
+    <string name="vector_group">Grupuj</string>
+    <string name="vector_ungroup">Rozgrupuj</string>
+    <string name="vector_duplicate">Duplikuj</string>
+    <string name="vector_delete">Usuń</string>
+    <string name="svg_import">Importuj SVG</string>
+    <string name="svg_export">Eksportuj SVG</string>
+    <string name="svg_exported">Plik SVG zapisany</string>
+    <string name="svg_error">Nie można otworzyć tego pliku SVG</string>
+    <string name="svg_export_error">Nie można zapisać pliku SVG</string>
+    <string name="svg_incomplete">Niektóre części pliku SVG, na przykład teksty lub efekty, zostały pominięte</string>
+</resources>

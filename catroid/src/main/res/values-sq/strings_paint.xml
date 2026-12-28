@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<!-- Names the bundled paint editor library -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="MissingTranslation,UnusedResources,ExtraTranslation">
+    <string name="pocketpaint_about_content">Pocket Next Paint është një bibliotekë e redaktimit të figurave që është pjesë e projektit Catrobat.\n\nCatrobat është një gjuhë programimi vizuale dhe një grup mjetesh krijuese për smartphone.\n\nKodi i Pocket Next Paint është i licencuar kryesisht nga %s.\nPër më shumë detaje përmbi licencën shihni linkun më poshtë. </string>
+    <string name="pocketpaint_about_url_license_description">Liçensa e kodit të Pocket Next Paint</string>
+    <string name="enjoy_pocket_paint">Jeni gati. Shijoni Pocket Next Paint. </string>
+    <string name="intro_landscape_text">Pocket Next Paint gjithashtu mbështet vizatimin në modalitetin e peizazhit për t\'ju dhënë përvojën më të mirë të pikturuarit. </string>
+    <string name="intro_welcome_text">Me Pocket Next Paint nuk ka kufij në krijimtarinë tuaj. Nëse jeni i ri, filloni hyrjen, ose nëse keni njohuri me Pocket Next Paint kapërcejeni hyrjen. </string>
+    <string name="pocketpaint_app_name">Pocket Next Paint</string>
+    <string name="pocketpaint_catrobat_message_dialog">Formati origjinal i imazhit të Pocket Next Paint . Ky format mban mend komandat dhe shtresat.</string>
+    <string name="pocketpaint_like_us">A ju pëlqen Pocket Next Paint?</string>
+    <string name="pocketpaint_rate_us">Dëshironi të vlersoni Pocket Next Paint?</string>
+    <string name="pocketpaint_rate_us_title">Vlerëso Pocket Next Paint </string>
+    <string name="welcome_to_pocket_paint">Mirësevini në Pocket Next Paint </string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<!-- Names the bundled paint editor library -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="MissingTranslation,UnusedResources,ExtraTranslation">
+    <string name="pocketpaint_about_content">Pocket Next Paint د عکس ایډیټ کولو کتابتون دی چې د کاټروباټ پروژې برخه ده.\n\n Catrobat د بصری پروګرام کولو ژبه ده او د سمارټ فونونو لپاره د خلاقیت وسیلو سیټ دی.\n\n د Pocket Next Paint سرچینې کوډ اساسا د %s لاندې جواز لري. \n د جواز دقیق توضیحاتو لپاره لاندې لینک وګورئ.</string>
+    <string name="pocketpaint_about_url_license_description">د Pocket Next Paint سرچینې کوډ جواز</string>
+    <string name="enjoy_pocket_paint">تاسو ټول چمتو یاست. د Pocket Next Paint څخه خوند واخلئ.</string>
+    <string name="intro_landscape_text">Pocket Next Paint د منظرې حالت کې د نقاشۍ ملاتړ هم کوي ترڅو تاسو ته د نقاشۍ غوره تجربه درکړي.</string>
+    <string name="intro_welcome_text">د Pocket Next Paint سره ستاسو خلاقیت ته هیڅ محدودیت شتون نلري. که تاسو نوي یاست، تعارف پیل کړئ، یا یې پریږدئ که تاسو دمخه د Pocket Next Paint سره بلد یاست.</string>
+    <string name="pocketpaint_app_name">Pocket Next Paint</string>
+    <string name="pocketpaint_catrobat_message_dialog">د Pocket Next Paint اصلي انځور بڼه. دا بڼه کمانډونه او پرتونه یادوي.</string>
+    <string name="pocketpaint_like_us">ایا تاسو Pocket Next Paint خوښوی؟</string>
+    <string name="pocketpaint_rate_us">ایا تاسو غواړئ د Pocket Next Paint درجه ورکړئ؟</string>
+    <string name="pocketpaint_rate_us_title">د Pocket Next Paint نرخ کړئ</string>
+    <string name="welcome_to_pocket_paint">Pocket Next Paint ته ښه راغلاست</string>
+</resources>

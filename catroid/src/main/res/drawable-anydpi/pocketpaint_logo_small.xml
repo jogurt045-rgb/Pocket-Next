@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="68"
+    android:viewportHeight="68">
+    <group
+        android:translateX="-20"
+        android:translateY="-17">
+        <path
+            android:strokeColor="#FFFF8A5C"
+            android:strokeWidth="9"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M41,44L36,27" />
+        <path
+            android:strokeColor="#FF3526B0"
+            android:strokeWidth="5"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M36,27L34.8,23" />
+        <path
+            android:strokeColor="#FFFFC24D"
+            android:strokeWidth="9"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M55,44V30" />
+        <path
+            android:fillColor="#FF6552E8"
+            android:pathData="M50.5,29c0,-5 4.5,-5 4.5,-10c4,3 6,7 4.5,10z" />
+        <path
+            android:strokeColor="#FF55C7F2"
+            android:strokeWidth="9"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M68,44L74,28" />
+        <path
+            android:fillColor="#FF6552E8"
+            android:pathData="M34,42.5H74a5.5,5.5 0 0 1 5.5,5.5V61.5C79.5,74.5 68.5,83 54,83S28.5,74.5 28.5,61.5V48a5.5,5.5 0 0 1 5.5,-5.5z" />
+        <path
+            android:fillColor="#FF8375F5"
+            android:pathData="M34,42.5H74a5.5,5.5 0 0 1 5.5,5.5v1.5H28.5V48a5.5,5.5 0 0 1 5.5,-5.5z" />
+        <path
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="6"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round"
+            android:pathData="M42.5,56l8.5,8l-8.5,8M57,56l8.5,8L57,72" />
+    </group>
+</vector>

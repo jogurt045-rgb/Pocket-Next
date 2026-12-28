@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<!-- Names the bundled paint editor library -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="MissingTranslation,UnusedResources,ExtraTranslation">
+    <string name="pocketpaint_about_content">Pocket Next Paint एक पिक्चर एडिटिंग लाइब्रेरी है, जो कैटोबाट प्रोजेक्ट का हिस्सा है। \n\n कैटरोबैट एक विज़ुअल प्रोग्रामिंग लैंग्वेज है और स्मार्टफ़ोन के लिए क्रिएटिविटी टूल्स का सेट है। Pocket Next Paint का सोर्स कोड मुख्य रूप से \n\n के तहत लाइसेंस प्राप्त होता है %s \n लाइसेंस के सटीक विवरण नीचे दिए गए लिंक को देखें।</string>
+    <string name="pocketpaint_about_url_license_description">Pocket Next Paint स्रोत कोड लाइसेंस</string>
+    <string name="enjoy_pocket_paint">तुम सब सेट कर रहे हैं । Pocket Next Paint का आनंद लें ।</string>
+    <string name="intro_landscape_text">Pocket Next Paint भी आप सबसे अच्छा पेंटिंग अनुभव देने के लिए परिदृश्य मोड में ड्राइंग का समर्थन करता है ।</string>
+    <string name="intro_welcome_text">Pocket Next Paint के साथ अपनी रचनात्मकता के लिए कोई सीमा नहीं है । यदि आप नए परिचय शुरू कर रहे है या बस इसे छोड़ अगर आप Pocket Next Paint के साथ पहले से ही परिचित हैं ।</string>
+    <string name="pocketpaint_app_name">Pocket Next Paint</string>
+    <string name="pocketpaint_catrobat_message_dialog">Pocket Next Paint का मूल छवि प्रारूप। यह फॉर्मेट कमांड और लेयर्स को याद रखता है।</string>
+    <string name="pocketpaint_like_us">क्या आपको Pocket Next Paint पसंद है?</string>
+    <string name="pocketpaint_rate_us">क्या आप Pocket Next Paint को रेट करना चाहेंगे?</string>
+    <string name="pocketpaint_rate_us_title">Pocket Next Paint को रेट करें</string>
+    <string name="welcome_to_pocket_paint">Pocket Next Paint में आपका स्वागत है</string>
+</resources>

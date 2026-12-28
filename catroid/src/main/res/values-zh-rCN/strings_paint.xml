@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<!-- Names the bundled paint editor library -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="MissingTranslation,UnusedResources,ExtraTranslation">
+    <string name="pocketpaint_about_content">Pocket Next Paint是一个图片编辑库，它是Catrobat项目的一部分。Pocket Next Paint的源代码主要是在%s下授权的。</string>
+    <string name="pocketpaint_about_url_license_description">Pocket Next Paint源代码许可证</string>
+    <string name="enjoy_pocket_paint">一切就绪。请体验Pocket Next Paint的乐趣。</string>
+    <string name="intro_landscape_text">Pocket Next Paint也支持在横向模式下绘画，给您最好的绘画体验。</string>
+    <string name="intro_welcome_text">Pocket Next Paint将给予您无限的创造力。如果您是初次使用请看介绍，如果你已经熟悉Pocket Next Paint了请跳过介绍。</string>
+    <string name="pocketpaint_app_name">Pocket Next Paint</string>
+    <string name="pocketpaint_catrobat_message_dialog">Pocket Next Paint的本地图像格式。这种格式能记住命令和图层。</string>
+    <string name="pocketpaint_like_us">您喜欢Pocket Next Paint吗？</string>
+    <string name="pocketpaint_rate_us">您想要给Pocket Next Paint打分吗？</string>
+    <string name="pocketpaint_rate_us_title">给Pocket Next Paint评分</string>
+    <string name="welcome_to_pocket_paint">欢迎使用Pocket Next Paint</string>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<!-- Names the bundled paint editor library -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="MissingTranslation,UnusedResources,ExtraTranslation">
+    <string name="pocketpaint_about_content">Pocket Next Paint је библиотека за уређивање слика која је део Цатробат пројекта.\n\nЦатробат је визуелни програмски језик и скуп алата за креативност за паметне телефоне.\n\nИзворни код Pocket Next Paint је углавном лиценциран под %s.\nЗа прецизне детаље лиценце погледајте везу испод.</string>
+    <string name="pocketpaint_about_url_license_description">Pocket Next Paint лиценца изворног кода</string>
+    <string name="enjoy_pocket_paint">Спремни сте. Уживајте у Pocket Next Paint.</string>
+    <string name="intro_landscape_text">Pocket Next Paint такође подржава цртање у пејзажном режиму како би вам пружио најбоље сликарско искуство.</string>
+    <string name="intro_welcome_text">Са Pocket Next Paint нема ограничења за вашу креативност. Ако сте нови, покрените увод или га једноставно прескочите ако сте вец́ упознати са Pocket Next Paint.</string>
+    <string name="pocketpaint_app_name">Pocket Next Paint</string>
+    <string name="pocketpaint_catrobat_message_dialog">Изворни формат слике Pocket Next Paint. Овај формат памти команде и слојеве.</string>
+    <string name="pocketpaint_like_us">Да ли вам се свиђа Pocket Next Paint?</string>
+    <string name="pocketpaint_rate_us">Да ли желите да оценитe Pocket Next Paint?</string>
+    <string name="pocketpaint_rate_us_title">Оцени Pocket Next Paint</string>
+    <string name="welcome_to_pocket_paint">Добродошли у Pocket Next Paint</string>
+</resources>

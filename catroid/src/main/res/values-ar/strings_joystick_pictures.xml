@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">المقبض</string>
     <string name="joystick_part_touched_knob">المقبض عند اللمس</string>
     <string name="brick_remove_joystick_pictures">أزل الصور الخاصة من عصا التحكم</string>
+    <string name="brick_when_joystick_released">عند ترك عصا التحكم</string>
 </resources>

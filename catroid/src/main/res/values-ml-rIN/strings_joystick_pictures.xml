@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">പിടി</string>
     <string name="joystick_part_touched_knob">തൊടുമ്പോൾ പിടി</string>
     <string name="brick_remove_joystick_pictures">ജോയ്സ്റ്റിക്കിന്റെ സ്വന്തം ചിത്രങ്ങൾ നീക്കുക</string>
+    <string name="brick_when_joystick_released">ജോയ്സ്റ്റിക്ക് വിടുമ്പോൾ</string>
 </resources>

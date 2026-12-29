@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">పిడి</string>
     <string name="joystick_part_touched_knob">తాకినప్పుడు పిడి</string>
     <string name="brick_remove_joystick_pictures">జాయ్‌స్టిక్ సొంత చిత్రాలను తీసివేయి</string>
+    <string name="brick_when_joystick_released">జాయ్‌స్టిక్ వదిలినప్పుడు</string>
 </resources>

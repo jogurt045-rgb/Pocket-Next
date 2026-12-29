@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">搖桿頭</string>
     <string name="joystick_part_touched_knob">觸碰時的搖桿頭</string>
     <string name="brick_remove_joystick_pictures">移除搖桿的自訂圖片</string>
+    <string name="brick_when_joystick_released">當放開搖桿時</string>
 </resources>

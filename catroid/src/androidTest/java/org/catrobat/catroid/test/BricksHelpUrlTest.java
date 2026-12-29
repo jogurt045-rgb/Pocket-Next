@@ -504,6 +504,8 @@ public class BricksHelpUrlTest {
 				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/SetJoystickPictureBrick");
 		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.RemoveJoystickPicturesBrick",
 				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/RemoveJoystickPicturesBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.WhenJoystickReleasedBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/WhenJoystickReleasedBrick");
 		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.ResetJoystickBrick",
 				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/ResetJoystickBrick");
 		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.HideAllJoysticksBrick",

@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">ਹੈਂਡਲ</string>
     <string name="joystick_part_touched_knob">ਛੂਹਣ ਵੇਲੇ ਹੈਂਡਲ</string>
     <string name="brick_remove_joystick_pictures">ਜੌਇਸਟਿੱਕ ਦੀਆਂ ਆਪਣੀਆਂ ਤਸਵੀਰਾਂ ਹਟਾਓ</string>
+    <string name="brick_when_joystick_released">ਜਦੋਂ ਜੌਇਸਟਿੱਕ ਛੱਡੀ ਜਾਵੇ</string>
 </resources>

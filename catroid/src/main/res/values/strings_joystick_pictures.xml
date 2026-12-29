@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">knob</string>
     <string name="joystick_part_touched_knob">knob when touched</string>
     <string name="brick_remove_joystick_pictures">Remove own pictures of joystick</string>
+    <string name="brick_when_joystick_released">When joystick is released</string>
 </resources>

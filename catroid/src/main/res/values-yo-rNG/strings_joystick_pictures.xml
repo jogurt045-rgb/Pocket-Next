@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">orí</string>
     <string name="joystick_part_touched_knob">orí nígbà ìfọwọ́kàn</string>
     <string name="brick_remove_joystick_pictures">Yọ àwọn àwòrán tìrẹ kúrò lára ọ̀pá ìdarí</string>
+    <string name="brick_when_joystick_released">Nígbà tí a bá jọ̀wọ́ ọ̀pá ìdarí</string>
 </resources>

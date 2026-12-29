@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">kai</string>
     <string name="joystick_part_touched_knob">kai idan an taɓa</string>
     <string name="brick_remove_joystick_pictures">Cire hotunan kanka na sandar sarrafawa</string>
+    <string name="brick_when_joystick_released">Idan an saki sandar sarrafawa</string>
 </resources>

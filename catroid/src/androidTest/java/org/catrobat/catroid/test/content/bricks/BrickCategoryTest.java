@@ -336,6 +336,7 @@ import org.catrobat.catroid.content.bricks.WhenClonedBrick;
 import org.catrobat.catroid.content.bricks.WhenConditionBrick;
 import org.catrobat.catroid.content.bricks.WhenGamepadButtonBrick;
 import org.catrobat.catroid.content.bricks.WhenGamepadButtonPressedBrick;
+import org.catrobat.catroid.content.bricks.WhenJoystickReleasedBrick;
 import org.catrobat.catroid.content.bricks.WhenRaspiPinChangedBrick;
 import org.catrobat.catroid.content.bricks.WhenStageExitedBrick;
 import org.catrobat.catroid.content.bricks.WhenStartedBrick;
@@ -461,6 +462,7 @@ public class BrickCategoryTest {
 				{"Event", Arrays.asList(WhenStartedBrick.class,
 						WhenBrick.class,
 						WhenTouchDownBrick.class,
+						WhenJoystickReleasedBrick.class,
 						BroadcastReceiverBrick.class,
 						BroadcastBrick.class,
 						BroadcastWaitBrick.class,
@@ -519,7 +521,8 @@ public class BrickCategoryTest {
 						SetPenColorBrick.class,
 						StampBrick.class,
 						ClearBackgroundBrick.class)},
-				{"Joystick", Arrays.asList(MoveWithJoystickBrick.class,
+				{"Joystick", Arrays.asList(WhenJoystickReleasedBrick.class,
+						MoveWithJoystickBrick.class,
 						MoveAlongAxisWithJoystickBrick.class,
 						GlideWithJoystickBrick.class,
 						DriveWithJoystickBrick.class,

@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">dastak</string>
     <string name="joystick_part_touched_knob">tegilgan dastak</string>
     <string name="brick_remove_joystick_pictures">Joystikning oʻz rasmlarini olib tashla</string>
+    <string name="brick_when_joystick_released">Joystik qoʻyib yuborilganda</string>
 </resources>

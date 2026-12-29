@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">afus</string>
     <string name="joystick_part_touched_knob">afus mi yettwannal</string>
     <string name="brick_remove_joystick_pictures">Kkes tugniwin-ik n ujeǧǧiḍ</string>
+    <string name="brick_when_joystick_released">Mi ara yettwaserreḥ ujeǧǧiḍ</string>
 </resources>

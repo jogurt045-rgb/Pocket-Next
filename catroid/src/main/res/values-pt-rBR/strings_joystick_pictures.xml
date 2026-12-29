@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">alavanca</string>
     <string name="joystick_part_touched_knob">alavanca ao tocar</string>
     <string name="brick_remove_joystick_pictures">Remover imagens próprias do joystick</string>
+    <string name="brick_when_joystick_released">Quando o joystick for solto</string>
 </resources>

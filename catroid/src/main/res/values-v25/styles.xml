@@ -175,6 +175,12 @@
         <item name="android:background">@drawable/brick_cyan_1h</item>
     </style>
 
+    <style name="BrickContainer.Joystick.MediumWhen">
+        <item name="android:minHeight">@dimen/brick_height_medium</item>
+        <item name="android:paddingTop">@dimen/brick_top_space_padding_control</item>
+        <item name="android:background">@drawable/brick_cyan_2h_control</item>
+    </style>
+
     <style name="BrickContainer.Joystick.Medium">
         <item name="android:minHeight">@dimen/brick_height_medium</item>
         <item name="android:background">@drawable/brick_cyan_2h</item>

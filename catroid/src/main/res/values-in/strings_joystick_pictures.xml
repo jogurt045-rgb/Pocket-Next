@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">tuas</string>
     <string name="joystick_part_touched_knob">tuas saat disentuh</string>
     <string name="brick_remove_joystick_pictures">Hapus gambar sendiri dari joystick</string>
+    <string name="brick_when_joystick_released">Ketika joystick dilepas</string>
 </resources>

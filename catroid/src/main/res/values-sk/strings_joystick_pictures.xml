@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">páčka</string>
     <string name="joystick_part_touched_knob">páčka pri dotyku</string>
     <string name="brick_remove_joystick_pictures">Odstráň vlastné obrázky joysticku</string>
+    <string name="brick_when_joystick_released">Keď je pustený joystick</string>
 </resources>

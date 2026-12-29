@@ -74,11 +74,13 @@ import org.catrobat.catroid.content.eventids.AnyGamepadButtonPressedEventId;
 import org.catrobat.catroid.content.eventids.EventId;
 import org.catrobat.catroid.content.eventids.GamepadButtonPressedEventId;
 import org.catrobat.catroid.content.eventids.GamepadEventId;
+import org.catrobat.catroid.content.eventids.JoystickReleasedEventId;
 import org.catrobat.catroid.embroidery.DSTPatternManager;
 import org.catrobat.catroid.embroidery.EmbroideryPatternManager;
 import org.catrobat.catroid.formulaeditor.SensorHandler;
 import org.catrobat.catroid.formulaeditor.UserDataWrapper;
 import org.catrobat.catroid.gamepad.GamepadInput;
+import org.catrobat.catroid.gamepad.GamepadStick;
 import org.catrobat.catroid.stage.gamepad.GamepadUsage;
 import org.catrobat.catroid.stage.image.LookImages;
 import org.catrobat.catroid.stage.joystick.JoystickController;
@@ -207,7 +209,7 @@ public class StageListener implements ApplicationListener {
 	private final GamepadInput gamepadInput = new GamepadInput();
 	private volatile GamepadUsage gamepadUsage;
 	private final JoystickController joystickController = new JoystickController(gamepadInput,
-			StageListener::vibrateForJoystick);
+			this::startJoystickReleasedScripts, StageListener::vibrateForJoystick);
 	private final JoystickRenderer joystickRenderer = new JoystickRenderer();
 	private final VideoController videoController = StageVideos.createController();
 	private final VideoRenderer videoRenderer = new VideoRenderer(videoController);
@@ -974,6 +976,11 @@ public class StageListener implements ApplicationListener {
 	@NonNull
 	public GamepadInput getGamepadInput() {
 		return gamepadInput;
+	}
+
+	private Unit startJoystickReleasedScripts(GamepadStick stick) {
+		project.fireToAllSprites(new EventWrapper(new JoystickReleasedEventId(stick), false));
+		return Unit.INSTANCE;
 	}
 
 	private static Unit vibrateForJoystick() {

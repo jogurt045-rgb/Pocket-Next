@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">손잡이</string>
     <string name="joystick_part_touched_knob">만질 때 손잡이</string>
     <string name="brick_remove_joystick_pictures">조이스틱의 내 그림 없애기</string>
+    <string name="brick_when_joystick_released">조이스틱을 놓았을 때</string>
 </resources>

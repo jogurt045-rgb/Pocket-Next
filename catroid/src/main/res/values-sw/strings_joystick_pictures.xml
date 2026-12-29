@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">kitufe</string>
     <string name="joystick_part_touched_knob">kitufe kikiguswa</string>
     <string name="brick_remove_joystick_pictures">Ondoa picha zako za kijiti cha kuongoza</string>
+    <string name="brick_when_joystick_released">Kijiti cha kuongoza kinapoachwa</string>
 </resources>

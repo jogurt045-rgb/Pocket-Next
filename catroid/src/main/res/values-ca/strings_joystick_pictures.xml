@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">palanca</string>
     <string name="joystick_part_touched_knob">palanca en tocar-la</string>
     <string name="brick_remove_joystick_pictures">Treu les imatges pròpies del joystick</string>
+    <string name="brick_when_joystick_released">Quan es deixa anar el joystick</string>
 </resources>

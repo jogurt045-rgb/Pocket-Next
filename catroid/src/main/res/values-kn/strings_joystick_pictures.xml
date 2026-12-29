@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">ಹಿಡಿ</string>
     <string name="joystick_part_touched_knob">ಮುಟ್ಟಿದಾಗ ಹಿಡಿ</string>
     <string name="brick_remove_joystick_pictures">ಜಾಯ್‌ಸ್ಟಿಕ್‌ನ ಸ್ವಂತ ಚಿತ್ರಗಳನ್ನು ತೆಗೆಯಿರಿ</string>
+    <string name="brick_when_joystick_released">ಜಾಯ್‌ಸ್ಟಿಕ್ ಬಿಟ್ಟಾಗ</string>
 </resources>

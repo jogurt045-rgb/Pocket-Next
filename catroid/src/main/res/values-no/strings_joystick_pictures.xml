@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">knott</string>
     <string name="joystick_part_touched_knob">knott ved berøring</string>
     <string name="brick_remove_joystick_pictures">Fjern egne bilder fra styrespak</string>
+    <string name="brick_when_joystick_released">Når styrespaken slippes</string>
 </resources>

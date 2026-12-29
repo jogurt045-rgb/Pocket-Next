@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">لاستی</string>
     <string name="joystick_part_touched_knob">لاستی د لمس پر مهال</string>
     <string name="brick_remove_joystick_pictures">د جای‌سټیک خپل انځورونه لرې کړئ</string>
+    <string name="brick_when_joystick_released">کله چې جای‌سټیک خوشې شي</string>
 </resources>

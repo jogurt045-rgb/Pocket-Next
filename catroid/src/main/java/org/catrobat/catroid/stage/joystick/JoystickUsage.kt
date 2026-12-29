@@ -27,11 +27,14 @@ import org.catrobat.catroid.content.Project
 import org.catrobat.catroid.content.bricks.Brick
 import org.catrobat.catroid.content.bricks.DriveWithJoystickBrick
 import org.catrobat.catroid.content.bricks.GlideWithJoystickBrick
+import org.catrobat.catroid.content.bricks.Move3DWithJoystickBrick
 import org.catrobat.catroid.content.bricks.MoveAlongAxisWithJoystickBrick
 import org.catrobat.catroid.content.bricks.MoveWithJoystickBrick
 import org.catrobat.catroid.content.bricks.PlaceJoystickBrick
 import org.catrobat.catroid.content.bricks.PointWithJoystickBrick
 import org.catrobat.catroid.content.bricks.ShowJoystickBrick
+import org.catrobat.catroid.content.bricks.Turn3DCameraWithJoystickBrick
+import org.catrobat.catroid.content.bricks.Turn3DWithJoystickBrick
 
 /** Whether a brick of [project] shows an on-screen joystick, whose position the sticks report. */
 fun usesOnScreenJoystick(project: Project?): Boolean =
@@ -44,10 +47,13 @@ fun usesOnScreenJoystick(project: Project?): Boolean =
 private fun showsJoystick(brick: Brick): Boolean = when (brick) {
     is DriveWithJoystickBrick,
     is GlideWithJoystickBrick,
+    is Move3DWithJoystickBrick,
     is MoveAlongAxisWithJoystickBrick,
     is MoveWithJoystickBrick,
     is PlaceJoystickBrick,
     is PointWithJoystickBrick,
-    is ShowJoystickBrick -> true
+    is ShowJoystickBrick,
+    is Turn3DCameraWithJoystickBrick,
+    is Turn3DWithJoystickBrick -> true
     else -> false
 }

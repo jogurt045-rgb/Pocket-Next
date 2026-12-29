@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">دستہ</string>
     <string name="joystick_part_touched_knob">چھونے پر دستہ</string>
     <string name="brick_remove_joystick_pictures">جوائے اسٹک کی اپنی تصویریں ہٹائیں</string>
+    <string name="brick_when_joystick_released">جب جوائے اسٹک چھوڑی جائے</string>
 </resources>

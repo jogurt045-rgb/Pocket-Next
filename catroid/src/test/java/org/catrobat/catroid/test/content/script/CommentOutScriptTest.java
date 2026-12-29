@@ -38,6 +38,7 @@ import org.catrobat.catroid.content.WhenClonedScript;
 import org.catrobat.catroid.content.WhenConditionScript;
 import org.catrobat.catroid.content.WhenGamepadButtonPressedScript;
 import org.catrobat.catroid.content.WhenGamepadButtonScript;
+import org.catrobat.catroid.content.WhenJoystickReleasedScript;
 import org.catrobat.catroid.content.WhenNfcScript;
 import org.catrobat.catroid.content.WhenScript;
 import org.catrobat.catroid.content.WhenStageExitedScript;
@@ -71,6 +72,7 @@ public class CommentOutScriptTest {
 				{WhenConditionScript.class.getSimpleName(), WhenConditionScript.class},
 				{WhenGamepadButtonScript.class.getSimpleName(), WhenGamepadButtonScript.class},
 				{WhenGamepadButtonPressedScript.class.getSimpleName(), WhenGamepadButtonPressedScript.class},
+				{WhenJoystickReleasedScript.class.getSimpleName(), WhenJoystickReleasedScript.class},
 				{WhenNfcScript.class.getSimpleName(), WhenNfcScript.class},
 				{WhenScript.class.getSimpleName(), WhenScript.class},
 				{WhenStageExitedScript.class.getSimpleName(), WhenStageExitedScript.class},

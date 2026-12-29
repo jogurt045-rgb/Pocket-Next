@@ -347,6 +347,7 @@ import org.catrobat.catroid.content.bricks.WhenClonedBrick
 import org.catrobat.catroid.content.bricks.WhenConditionBrick
 import org.catrobat.catroid.content.bricks.WhenGamepadButtonBrick
 import org.catrobat.catroid.content.bricks.WhenGamepadButtonPressedBrick
+import org.catrobat.catroid.content.bricks.WhenJoystickReleasedBrick
 import org.catrobat.catroid.content.bricks.WhenNfcBrick
 import org.catrobat.catroid.content.bricks.WhenRaspiPinChangedBrick
 import org.catrobat.catroid.content.bricks.WhenStageExitedBrick
@@ -455,6 +456,7 @@ open class CategoryBricksFactory {
         eventBrickList.add(WhenStartedBrick())
         eventBrickList.add(WhenBrick())
         eventBrickList.add(WhenTouchDownBrick())
+        eventBrickList.add(WhenJoystickReleasedBrick())
         val broadcastMessages =
             ProjectManager.getInstance().currentProject?.broadcastMessageContainer?.broadcastMessages
         var broadcastMessage: String? = context.getString(R.string.brick_broadcast_default_value)
@@ -641,6 +643,7 @@ open class CategoryBricksFactory {
 
     @VisibleForTesting
     fun setupJoystickCategoryList(): List<Brick> = listOf(
+        WhenJoystickReleasedBrick(),
         MoveWithJoystickBrick(),
         MoveAlongAxisWithJoystickBrick(),
         GlideWithJoystickBrick(),
@@ -1541,6 +1544,7 @@ open class CategoryBricksFactory {
             is SetJoystickColorBrick,
             is SetJoystickKnobColorBrick,
             is SetJoystickStyleBrick,
+            is WhenJoystickReleasedBrick,
             is SetJoystickPictureBrick,
             is RemoveJoystickPicturesBrick,
             is ResetJoystickBrick -> category = res.getString(R.string.category_joystick)

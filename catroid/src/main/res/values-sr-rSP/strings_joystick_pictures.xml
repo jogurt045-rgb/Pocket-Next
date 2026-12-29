@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">ручица</string>
     <string name="joystick_part_touched_knob">ручица при додиру</string>
     <string name="brick_remove_joystick_pictures">Уклони сопствене слике џојстика</string>
+    <string name="brick_when_joystick_released">Када се пусти џојстик</string>
 </resources>

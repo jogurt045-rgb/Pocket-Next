@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">ръчка</string>
     <string name="joystick_part_touched_knob">ръчка при докосване</string>
     <string name="brick_remove_joystick_pictures">Премахни собствените картинки на джойстика</string>
+    <string name="brick_when_joystick_released">Когато джойстикът бъде пуснат</string>
 </resources>

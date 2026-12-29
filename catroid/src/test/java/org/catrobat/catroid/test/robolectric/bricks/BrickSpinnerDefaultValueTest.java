@@ -113,6 +113,7 @@ import org.catrobat.catroid.content.bricks.WaitUntilJoystickBrick;
 import org.catrobat.catroid.content.bricks.WhenBackgroundChangesBrick;
 import org.catrobat.catroid.content.bricks.WhenBounceOffBrick;
 import org.catrobat.catroid.content.bricks.WhenGamepadButtonPressedBrick;
+import org.catrobat.catroid.content.bricks.WhenJoystickReleasedBrick;
 import org.catrobat.catroid.ui.SpriteActivity;
 import org.catrobat.catroid.ui.fragment.CategoryBricksFactory;
 import org.junit.After;
@@ -217,6 +218,7 @@ public class BrickSpinnerDefaultValueTest {
 				{"SetJoystickPictureBrick - R.id.brick_set_joystick_picture_spinner_part", "Joystick", SetJoystickPictureBrick.class, R.id.brick_set_joystick_picture_spinner_part, "knob"},
 				{"SetJoystickPictureBrick - R.id.brick_set_look_spinner", "Joystick", SetJoystickPictureBrick.class, R.id.brick_set_look_spinner, "new…"},
 				{"RemoveJoystickPicturesBrick - R.id.brick_remove_joystick_pictures_spinner", "Joystick", RemoveJoystickPicturesBrick.class, R.id.brick_remove_joystick_pictures_spinner, "Left"},
+				{"WhenJoystickReleasedBrick - R.id.brick_when_joystick_released_spinner", "Joystick", WhenJoystickReleasedBrick.class, R.id.brick_when_joystick_released_spinner, "Left"},
 				{"ResetJoystickBrick - R.id.brick_reset_joystick_spinner", "Joystick", ResetJoystickBrick.class, R.id.brick_reset_joystick_spinner, "Left"},
 				{"SetVideoLayerBrick - R.id.brick_set_video_layer_spinner_layer", "Video", SetVideoLayerBrick.class, R.id.brick_set_video_layer_spinner_layer, "in front of the objects"},
 				{"SetVideoRepeatBrick - R.id.brick_set_video_repeat_spinner_state", "Video", SetVideoRepeatBrick.class, R.id.brick_set_video_repeat_spinner_state, "on"},

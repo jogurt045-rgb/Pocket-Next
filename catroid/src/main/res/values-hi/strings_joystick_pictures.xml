@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">हैंडल</string>
     <string name="joystick_part_touched_knob">छूने पर हैंडल</string>
     <string name="brick_remove_joystick_pictures">जॉयस्टिक के अपने चित्र हटाएँ</string>
+    <string name="brick_when_joystick_released">जॉयस्टिक छोड़ी जाने पर</string>
 </resources>

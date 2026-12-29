@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">knopp</string>
     <string name="joystick_part_touched_knob">knopp vid beröring</string>
     <string name="brick_remove_joystick_pictures">Ta bort styrspakens egna bilder</string>
+    <string name="brick_when_joystick_released">När styrspaken släpps</string>
 </resources>

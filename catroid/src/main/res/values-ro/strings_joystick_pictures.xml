@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">maneta</string>
     <string name="joystick_part_touched_knob">maneta la atingere</string>
     <string name="brick_remove_joystick_pictures">Elimină imaginile proprii ale joystickului</string>
+    <string name="brick_when_joystick_released">Când joystickul este eliberat</string>
 </resources>

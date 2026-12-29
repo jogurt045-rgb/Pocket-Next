@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">knob</string>
     <string name="joystick_part_touched_knob">knob kapag hinawakan</string>
     <string name="brick_remove_joystick_pictures">Alisin ang sariling larawan ng joystick</string>
+    <string name="brick_when_joystick_released">Kapag binitawan ang joystick</string>
 </resources>

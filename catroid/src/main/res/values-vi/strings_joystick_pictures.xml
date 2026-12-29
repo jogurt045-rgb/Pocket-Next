@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">núm</string>
     <string name="joystick_part_touched_knob">núm khi chạm</string>
     <string name="brick_remove_joystick_pictures">Xóa hình riêng của cần điều khiển</string>
+    <string name="brick_when_joystick_released">Khi thả cần điều khiển</string>
 </resources>

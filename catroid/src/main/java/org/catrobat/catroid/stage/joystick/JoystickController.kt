@@ -41,10 +41,12 @@ import kotlin.math.min
  *
  * Call all methods on the GL thread, except for [requestRelease], which any thread may call.
  *
+ * @param onReleased is called when a joystick is no longer held, but not when its scene is left
  * @param vibrate is called when a finger touches a joystick that shall vibrate
  */
 class JoystickController @JvmOverloads constructor(
     private val gamepadInput: GamepadInput,
+    private val onReleased: (GamepadStick) -> Unit = {},
     private val vibrate: () -> Unit = {}
 ) {
 
@@ -83,7 +85,10 @@ class JoystickController @JvmOverloads constructor(
     }
 
     private fun leaveScene() {
-        releaseAll()
+        current.joysticks.values.filter { it.pointer != null }.forEach {
+            it.release()
+            report(it)
+        }
         current.joysticks.values.filter { it.isDeflected }.forEach {
             gamepadInput.setStickPosition(it.stick, 0.0, 0.0)
         }
@@ -353,6 +358,7 @@ class JoystickController @JvmOverloads constructor(
         if (joystick.pointer != null) {
             joystick.release()
             report(joystick)
+            onReleased(joystick.stick)
         }
     }
 

@@ -129,7 +129,7 @@ class JoystickBricksTest {
     }
 
     private companion object {
-        const val JOYSTICK_BLOCKS = 32
+        const val JOYSTICK_BLOCKS = 33
         const val VIDEO_BLOCKS = 14
     }
 }

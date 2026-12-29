@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">اهرم</string>
     <string name="joystick_part_touched_knob">اهرم هنگام لمس</string>
     <string name="brick_remove_joystick_pictures">تصویرهای شخصی دسته حرکت را حذف کن</string>
+    <string name="brick_when_joystick_released">وقتی دسته حرکت رها شود</string>
 </resources>

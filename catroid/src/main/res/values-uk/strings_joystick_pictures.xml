@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">ручка</string>
     <string name="joystick_part_touched_knob">ручка при дотику</string>
     <string name="brick_remove_joystick_pictures">Прибрати власні картинки джойстика</string>
+    <string name="brick_when_joystick_released">Коли джойстик відпущено</string>
 </resources>

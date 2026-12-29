@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">dəstək</string>
     <string name="joystick_part_touched_knob">toxunulan dəstək</string>
     <string name="brick_remove_joystick_pictures">Coystikin öz şəkillərini sil</string>
+    <string name="brick_when_joystick_released">Coystik buraxılanda</string>
 </resources>

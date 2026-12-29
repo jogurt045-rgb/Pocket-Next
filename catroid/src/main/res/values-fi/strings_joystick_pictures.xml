@@ -28,4 +28,5 @@
     <string name="joystick_part_knob">nuppi</string>
     <string name="joystick_part_touched_knob">nuppi kosketettaessa</string>
     <string name="brick_remove_joystick_pictures">Poista ohjaussauvan omat kuvat</string>
+    <string name="brick_when_joystick_released">Kun ohjaussauva vapautetaan</string>
 </resources>

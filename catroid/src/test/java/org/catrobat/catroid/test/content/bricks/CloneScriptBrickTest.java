@@ -33,6 +33,7 @@ import org.catrobat.catroid.content.WhenBounceOffScript;
 import org.catrobat.catroid.content.WhenClonedScript;
 import org.catrobat.catroid.content.WhenConditionScript;
 import org.catrobat.catroid.content.WhenGamepadButtonScript;
+import org.catrobat.catroid.content.WhenJoystickReleasedScript;
 import org.catrobat.catroid.content.WhenNfcScript;
 import org.catrobat.catroid.content.WhenScript;
 import org.catrobat.catroid.content.WhenTouchDownScript;
@@ -65,6 +66,7 @@ public class CloneScriptBrickTest {
 				{WhenClonedScript.class.getSimpleName(), new WhenClonedScript()},
 				{WhenConditionScript.class.getSimpleName(), new WhenConditionScript()},
 				{WhenGamepadButtonScript.class.getSimpleName(), new WhenGamepadButtonScript("testAction")},
+				{WhenJoystickReleasedScript.class.getSimpleName(), new WhenJoystickReleasedScript()},
 				{WhenNfcScript.class.getSimpleName(), new WhenNfcScript()},
 				{WhenScript.class.getSimpleName(), new WhenScript()},
 				{WhenTouchDownScript.class.getSimpleName(), new WhenTouchDownScript()},

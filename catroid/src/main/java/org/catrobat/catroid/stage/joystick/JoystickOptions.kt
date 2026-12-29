@@ -46,6 +46,15 @@ enum class JoystickPlacement {
 /** Which parts of the joystick are drawn. */
 enum class JoystickStyle { ARROWS, PLAIN, RING, KNOB }
 
+/** The parts of a joystick that can have a picture of the project. */
+enum class JoystickPart {
+    KNOB,
+    BASE,
+
+    /** The knob while a finger holds it. Without a picture of its own it looks like [KNOB]. */
+    TOUCHED_KNOB
+}
+
 /** What happens to an object that a joystick moves over the edge of the stage. */
 enum class JoystickEdge { LEAVE, STOP, WRAP }
 

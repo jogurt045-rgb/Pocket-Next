@@ -27,6 +27,7 @@ import com.badlogic.gdx.Gdx
 import com.badlogic.gdx.graphics.Camera
 import com.badlogic.gdx.graphics.Color
 import com.badlogic.gdx.graphics.GL20
+import com.badlogic.gdx.graphics.g2d.SpriteBatch
 import com.badlogic.gdx.graphics.glutils.ShapeRenderer
 import com.badlogic.gdx.utils.Disposable
 import kotlin.math.PI
@@ -36,26 +37,74 @@ import kotlin.math.sin
 /** Draws the joysticks above everything else on the stage. */
 class JoystickRenderer : Disposable {
     private var shapeRenderer: ShapeRenderer? = null
+    private var batch: SpriteBatch? = null
+    private val pictures = JoystickPictures()
 
     fun draw(joysticks: List<OnScreenJoystick>, camera: Camera) {
         if (joysticks.isEmpty()) {
             return
         }
+        joysticks.forEach { draw(it, camera) }
+        pictures.tidyUp(joysticks)
+    }
+
+    private fun draw(joystick: OnScreenJoystick, camera: Camera) {
+        val x = joystick.centerX + camera.position.x
+        val y = joystick.centerY + camera.position.y
+        val knobX = x + joystick.knobX * KNOB_TRAVEL
+        val knobY = y + joystick.knobY * KNOB_TRAVEL
+        val opacity = joystick.opacity * if (joystick.isEnabled) 1f else DISABLED_OPACITY
+        // Loads all at once, so that the game does not falter at the first touch.
+        joystick.pictures.values.forEach { pictures[it] }
+        val base = joystick.pictures[JoystickPart.BASE]?.let { pictures[it] }
+        val knob = joystick.knobPicture?.let { pictures[it] }
+        when {
+            joystick.style == JoystickStyle.KNOB -> Unit
+            base != null -> drawPicture(base, camera, x, y, joystick.radius * 2, opacity)
+            else -> drawShapes(camera) { drawBase(it, joystick, x, y, opacity) }
+        }
+        if (knob != null) {
+            drawPicture(knob, camera, knobX, knobY, joystick.radius * KNOB_SIZE * 2, opacity)
+        } else {
+            drawShapes(camera) { drawKnob(it, joystick, knobX, knobY, opacity) }
+        }
+    }
+
+    private inline fun drawShapes(camera: Camera, draw: (ShapeRenderer) -> Unit) {
         val renderer = shapeRenderer ?: ShapeRenderer().also { shapeRenderer = it }
         Gdx.gl.glEnable(GL20.GL_BLEND)
         Gdx.gl.glBlendFunc(GL20.GL_SRC_ALPHA, GL20.GL_ONE_MINUS_SRC_ALPHA)
         renderer.projectionMatrix = camera.combined
         renderer.begin(ShapeRenderer.ShapeType.Filled)
-        joysticks.forEach { draw(renderer, it, camera.position.x, camera.position.y) }
+        draw(renderer)
         renderer.end()
         Gdx.gl.glDisable(GL20.GL_BLEND)
     }
 
-    private fun draw(renderer: ShapeRenderer, joystick: OnScreenJoystick, cameraX: Float, cameraY: Float) {
-        val x = joystick.centerX + cameraX
-        val y = joystick.centerY + cameraY
+    /** Draws [picture] around [x], [y] as large as fits into a square with sides of [size]. */
+    private fun drawPicture(
+        picture: JoystickPicture, camera: Camera, x: Float, y: Float, size: Float, opacity: Float
+    ) {
+        val batch = batch ?: SpriteBatch(BATCH_SIZE).also { batch = it }
+        val scale = picture.scaleTo(size)
+        val width = picture.width * scale
+        val height = picture.height * scale
+        picture.showCurrentFrame()
+        batch.projectionMatrix = camera.combined
+        if (picture.isPremultiplied) {
+            batch.setBlendFunction(GL20.GL_ONE, GL20.GL_ONE_MINUS_SRC_ALPHA)
+            batch.setColor(opacity, opacity, opacity, opacity)
+        } else {
+            batch.setBlendFunction(GL20.GL_SRC_ALPHA, GL20.GL_ONE_MINUS_SRC_ALPHA)
+            batch.setColor(1f, 1f, 1f, opacity)
+        }
+        batch.begin()
+        batch.draw(picture.region, x - width / 2, y - height / 2, width, height)
+        batch.end()
+    }
+
+    private fun drawBase(renderer: ShapeRenderer, joystick: OnScreenJoystick, x: Float, y: Float, opacity: Float) {
         val radius = joystick.radius
-        val opacity = joystick.opacity * if (joystick.isEnabled) 1f else DISABLED_OPACITY
         when (joystick.style) {
             JoystickStyle.ARROWS, JoystickStyle.PLAIN -> {
                 renderer.use(RING_COLOR, opacity)
@@ -73,12 +122,14 @@ class JoystickRenderer : Disposable {
             renderer.use(ARROW_COLOR, opacity)
             drawArrows(renderer, x, y, radius)
         }
-        val knobX = x + joystick.knobX * KNOB_TRAVEL
-        val knobY = y + joystick.knobY * KNOB_TRAVEL
+    }
+
+    private fun drawKnob(renderer: ShapeRenderer, joystick: OnScreenJoystick, x: Float, y: Float, opacity: Float) {
+        val radius = joystick.radius * KNOB_SIZE
         renderer.use(KNOB_EDGE_COLOR, opacity)
-        renderer.circle(knobX, knobY, radius * KNOB_SIZE, SEGMENTS)
+        renderer.circle(x, y, radius, SEGMENTS)
         renderer.use(if (joystick.pointer == null) joystick.knobColor ?: KNOB_COLOR else HELD_KNOB_COLOR, opacity)
-        renderer.circle(knobX, knobY, radius * KNOB_SIZE * KNOB_FACE_SIZE, SEGMENTS)
+        renderer.circle(x, y, radius * KNOB_FACE_SIZE, SEGMENTS)
     }
 
     private fun ShapeRenderer.use(color: Color, opacity: Float) =
@@ -120,10 +171,14 @@ class JoystickRenderer : Disposable {
     override fun dispose() {
         shapeRenderer?.dispose()
         shapeRenderer = null
+        batch?.dispose()
+        batch = null
+        pictures.dispose()
     }
 
     private companion object {
         const val SEGMENTS = 64
+        const val BATCH_SIZE = 8
         const val DISABLED_OPACITY = 0.4f
         const val RING_INNER_SIZE = 0.92f
         const val BASE_SIZE = 0.95f

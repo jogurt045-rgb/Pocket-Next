@@ -65,6 +65,7 @@ import org.catrobat.catroid.content.bricks.PlaySoundAndWaitBrick;
 import org.catrobat.catroid.content.bricks.PlaySoundBrick;
 import org.catrobat.catroid.content.bricks.PointWithJoystickBrick;
 import org.catrobat.catroid.content.bricks.ReplaceItemInUserListBrick;
+import org.catrobat.catroid.content.bricks.RemoveJoystickPicturesBrick;
 import org.catrobat.catroid.content.bricks.ResetJoystickBrick;
 import org.catrobat.catroid.content.bricks.SceneStartBrick;
 import org.catrobat.catroid.content.bricks.SceneTransitionBrick;
@@ -88,6 +89,7 @@ import org.catrobat.catroid.content.bricks.SetJoystickDirectionsBrick;
 import org.catrobat.catroid.content.bricks.SetJoystickEdgeBrick;
 import org.catrobat.catroid.content.bricks.SetJoystickEnabledBrick;
 import org.catrobat.catroid.content.bricks.SetJoystickKnobColorBrick;
+import org.catrobat.catroid.content.bricks.SetJoystickPictureBrick;
 import org.catrobat.catroid.content.bricks.SetJoystickPlacementBrick;
 import org.catrobat.catroid.content.bricks.SetJoystickReleaseBrick;
 import org.catrobat.catroid.content.bricks.SetJoystickSensitivityBrick;
@@ -209,6 +211,10 @@ public class BrickSpinnerDefaultValueTest {
 				{"SetJoystickKnobColorBrick - R.id.brick_set_joystick_knob_color_spinner", "Joystick", SetJoystickKnobColorBrick.class, R.id.brick_set_joystick_knob_color_spinner, "Left"},
 				{"SetJoystickStyleBrick - R.id.brick_set_joystick_style_spinner", "Joystick", SetJoystickStyleBrick.class, R.id.brick_set_joystick_style_spinner, "Left"},
 				{"SetJoystickStyleBrick - R.id.brick_set_joystick_style_spinner_style", "Joystick", SetJoystickStyleBrick.class, R.id.brick_set_joystick_style_spinner_style, "with arrows"},
+				{"SetJoystickPictureBrick - R.id.brick_set_joystick_picture_spinner", "Joystick", SetJoystickPictureBrick.class, R.id.brick_set_joystick_picture_spinner, "Left"},
+				{"SetJoystickPictureBrick - R.id.brick_set_joystick_picture_spinner_part", "Joystick", SetJoystickPictureBrick.class, R.id.brick_set_joystick_picture_spinner_part, "knob"},
+				{"SetJoystickPictureBrick - R.id.brick_set_look_spinner", "Joystick", SetJoystickPictureBrick.class, R.id.brick_set_look_spinner, "new…"},
+				{"RemoveJoystickPicturesBrick - R.id.brick_remove_joystick_pictures_spinner", "Joystick", RemoveJoystickPicturesBrick.class, R.id.brick_remove_joystick_pictures_spinner, "Left"},
 				{"ResetJoystickBrick - R.id.brick_reset_joystick_spinner", "Joystick", ResetJoystickBrick.class, R.id.brick_reset_joystick_spinner, "Left"},
 				{"SetVideoLayerBrick - R.id.brick_set_video_layer_spinner_layer", "Video", SetVideoLayerBrick.class, R.id.brick_set_video_layer_spinner_layer, "in front of the objects"},
 				{"SetVideoRepeatBrick - R.id.brick_set_video_repeat_spinner_state", "Video", SetVideoRepeatBrick.class, R.id.brick_set_video_repeat_spinner_state, "on"},

@@ -24,6 +24,7 @@
 package org.catrobat.catroid.test.content.bricks
 
 import com.thoughtworks.xstream.io.xml.DomDriver
+import org.catrobat.catroid.common.LookData
 import org.catrobat.catroid.content.bricks.Brick
 import org.catrobat.catroid.content.bricks.Brick.BrickField
 import org.catrobat.catroid.content.bricks.FormulaBrick
@@ -31,16 +32,19 @@ import org.catrobat.catroid.content.bricks.HideJoystickBrick
 import org.catrobat.catroid.content.bricks.MoveWithJoystickBrick
 import org.catrobat.catroid.content.bricks.PlaceJoystickBrick
 import org.catrobat.catroid.content.bricks.PlayVideoBrick
+import org.catrobat.catroid.content.bricks.SetJoystickPictureBrick
 import org.catrobat.catroid.content.bricks.ShowJoystickBrick
 import org.catrobat.catroid.content.bricks.StopMovingWithJoystickBrick
 import org.catrobat.catroid.formulaeditor.Formula
 import org.catrobat.catroid.io.XstreamSerializer
+import org.catrobat.catroid.stage.joystick.JoystickPart
 import org.catrobat.catroid.ui.fragment.CategoryBricksFactory
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.junit.runners.JUnit4
+import java.io.File
 import java.io.StringReader
 
 @RunWith(JUnit4::class)
@@ -71,6 +75,17 @@ class JoystickBricksTest {
         assertEquals("RIGHT", brick.stick)
         assertEquals(70f, brick.valueOf(BrickField.STEPS), 0f)
         assertEquals(MoveWithJoystickBrick.KEEP, brick.direction)
+    }
+
+    @Test
+    fun `picture keeps joystick, part and look when saved and loaded`() {
+        val look = LookData("knob", File("knob.png"))
+        val brick = saveAndLoad(SetJoystickPictureBrick("RIGHT", JoystickPart.BASE.name, look))
+
+        assertEquals("RIGHT", brick.stick)
+        assertEquals(JoystickPart.BASE.name, brick.part)
+        assertEquals("knob", brick.look.name)
+        assertEquals("knob.png", brick.look.xstreamFileName)
     }
 
     @Test
@@ -114,7 +129,7 @@ class JoystickBricksTest {
     }
 
     private companion object {
-        const val JOYSTICK_BLOCKS = 30
+        const val JOYSTICK_BLOCKS = 32
         const val VIDEO_BLOCKS = 14
     }
 }

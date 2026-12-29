@@ -157,6 +157,13 @@ class JoystickController @JvmOverloads constructor(
         current.joysticks.getValue(stick).style = style
     }
 
+    /** Draws [part] of the joystick with [picture] instead of the usual shape. */
+    fun setPicture(stick: GamepadStick, part: JoystickPart, picture: JoystickPictureFile) {
+        current.joysticks.getValue(stick).pictures[part] = picture
+    }
+
+    fun removePictures(stick: GamepadStick) = current.joysticks.getValue(stick).pictures.clear()
+
     fun setDeadZone(stick: GamepadStick, percent: Float) =
         change(stick) { deadZone = share(percent).coerceAtMost(MAX_DEAD_ZONE) }
 

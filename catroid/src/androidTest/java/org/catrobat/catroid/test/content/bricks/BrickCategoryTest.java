@@ -203,6 +203,7 @@ import org.catrobat.catroid.content.bricks.StoreGameJoltPlayerBrick;
 import org.catrobat.catroid.content.bricks.StoreScoreBrick;
 import org.catrobat.catroid.content.bricks.TakeBackTrophyBrick;
 import org.catrobat.catroid.content.bricks.UnlockTrophyBrick;
+import org.catrobat.catroid.content.bricks.RemoveJoystickPicturesBrick;
 import org.catrobat.catroid.content.bricks.ResetJoystickBrick;
 import org.catrobat.catroid.content.bricks.ResetTimerBrick;
 import org.catrobat.catroid.content.bricks.ResumeVideoBrick;
@@ -242,6 +243,7 @@ import org.catrobat.catroid.content.bricks.SetJoystickDirectionsBrick;
 import org.catrobat.catroid.content.bricks.SetJoystickEdgeBrick;
 import org.catrobat.catroid.content.bricks.SetJoystickEnabledBrick;
 import org.catrobat.catroid.content.bricks.SetJoystickKnobColorBrick;
+import org.catrobat.catroid.content.bricks.SetJoystickPictureBrick;
 import org.catrobat.catroid.content.bricks.SetJoystickPlacementBrick;
 import org.catrobat.catroid.content.bricks.SetJoystickReleaseBrick;
 import org.catrobat.catroid.content.bricks.SetJoystickSensitivityBrick;
@@ -544,6 +546,8 @@ public class BrickCategoryTest {
 						SetJoystickColorBrick.class,
 						SetJoystickKnobColorBrick.class,
 						SetJoystickStyleBrick.class,
+						SetJoystickPictureBrick.class,
+						RemoveJoystickPicturesBrick.class,
 						ResetJoystickBrick.class)},
 				{"Video", Arrays.asList(PlayVideoBrick.class,
 						PlayVideoAndWaitBrick.class,

@@ -73,6 +73,12 @@ class OnScreenJoystick(val stick: GamepadStick) {
     var knobColor: Color? = null
     var style = JoystickStyle.ARROWS
 
+    /** The pictures of the project. The other parts are drawn in the colors of the joystick. */
+    val pictures = mutableMapOf<JoystickPart, JoystickPictureFile>()
+
+    val knobPicture: JoystickPictureFile?
+        get() = pictures[JoystickPart.TOUCHED_KNOB].takeIf { pointer != null } ?: pictures[JoystickPart.KNOB]
+
     /** The share of the way to the edge in which the knob has no effect yet. */
     var deadZone = DEFAULT_DEAD_ZONE
 

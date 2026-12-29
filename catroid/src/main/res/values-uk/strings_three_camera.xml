@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Поворот пальцем</string>
     <string name="three_turn_with_joystick">Поворот джойстиком</string>
     <string name="three_place_hint">Тягніть об\'єкт або стрілку. Палець поруч із ним повертає вид, два пальці пересувають його.</string>
+    <string name="three_top_down_camera">3D-камера згори над</string>
+    <string name="three_tilt">нахил</string>
+    <string name="three_top_down_stay">не повертається</string>
+    <string name="three_top_down_turn">повертається з об\'єктом</string>
 </resources>

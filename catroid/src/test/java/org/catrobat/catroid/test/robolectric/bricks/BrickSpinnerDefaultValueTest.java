@@ -107,6 +107,7 @@ import org.catrobat.catroid.content.bricks.ShowTextBrick;
 import org.catrobat.catroid.content.bricks.SimulateGamepadButtonBrick;
 import org.catrobat.catroid.content.bricks.StoreJoystickValueBrick;
 import org.catrobat.catroid.content.bricks.StoreVideoValueBrick;
+import org.catrobat.catroid.content.bricks.TopDown3DCameraBrick;
 import org.catrobat.catroid.content.bricks.WaitUntilJoystickBrick;
 import org.catrobat.catroid.content.bricks.WhenBackgroundChangesBrick;
 import org.catrobat.catroid.content.bricks.WhenBounceOffBrick;
@@ -221,6 +222,7 @@ public class BrickSpinnerDefaultValueTest {
 				{"StoreVideoValueBrick - R.id.brick_store_video_value_spinner_value", "Video", StoreVideoValueBrick.class, R.id.brick_store_video_value_spinner_value, "position in seconds"},
 				{"StoreVideoValueBrick - R.id.brick_store_video_value_spinner_variable", "Video", StoreVideoValueBrick.class, R.id.brick_store_video_value_spinner_variable, "new…"},
 				{"Add3DShapeBrick - R.id.brick_add_three_shape_spinner_shape", "3D", Add3DShapeBrick.class, R.id.brick_add_three_shape_spinner_shape, "cube"},
+				{"TopDown3DCameraBrick - R.id.brick_top_down_three_camera_spinner_turning", "3D", TopDown3DCameraBrick.class, R.id.brick_top_down_three_camera_spinner_turning, "does not turn"},
 				{"Follow3DObjectBrick - R.id.brick_follow_three_object_spinner_mode", "3D", Follow3DObjectBrick.class, R.id.brick_follow_three_object_spinner_mode, "from behind"},
 				{"Move3DWithJoystickBrick - R.id.brick_move_three_with_joystick_spinner", "3D", Move3DWithJoystickBrick.class, R.id.brick_move_three_with_joystick_spinner, "Left"},
 				{"Play3DAnimationBrick - R.id.brick_play_three_animation_spinner_repeats", "3D", Play3DAnimationBrick.class, R.id.brick_play_three_animation_spinner_repeats, "Forever"},

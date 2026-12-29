@@ -320,6 +320,7 @@ import org.catrobat.catroid.content.bricks.TapAtBrick
 import org.catrobat.catroid.content.bricks.TapForBrick
 import org.catrobat.catroid.content.bricks.ThinkBubbleBrick
 import org.catrobat.catroid.content.bricks.ThinkForBubbleBrick
+import org.catrobat.catroid.content.bricks.TopDown3DCameraBrick
 import org.catrobat.catroid.content.bricks.TouchAndSlideBrick
 import org.catrobat.catroid.content.bricks.TripleStitchBrick
 import org.catrobat.catroid.content.bricks.Turn3DCameraBrick
@@ -751,6 +752,7 @@ open class CategoryBricksFactory {
         Place3DCameraBrick(),
         Point3DCameraBrick(),
         Follow3DObjectBrick(),
+        TopDown3DCameraBrick(),
         Turn3DCameraBrick(),
         Turn3DCameraWithFingerBrick(),
         Turn3DCameraWithJoystickBrick(),
@@ -1579,6 +1581,7 @@ open class CategoryBricksFactory {
             is Place3DCameraBrick,
             is Point3DCameraBrick,
             is Follow3DObjectBrick,
+            is TopDown3DCameraBrick,
             is Turn3DCameraBrick,
             is Turn3DCameraWithFingerBrick,
             is Turn3DCameraWithJoystickBrick,

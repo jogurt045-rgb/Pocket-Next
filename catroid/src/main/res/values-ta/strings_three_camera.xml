@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">விரலால் திருப்பு</string>
     <string name="three_turn_with_joystick">ஜாய்ஸ்டிக்கால் திருப்பு</string>
     <string name="three_place_hint">பொருளை அல்லது அம்பை இழுக்கவும். அருகில் ஒரு விரல் காட்சியைத் திருப்பும், இரண்டு விரல்கள் நகர்த்தும்.</string>
+    <string name="three_top_down_camera">மேலிருந்து 3D கேமரா</string>
+    <string name="three_tilt">சாய்வு</string>
+    <string name="three_top_down_stay">திரும்பாது</string>
+    <string name="three_top_down_turn">பொருளுடன் திரும்பும்</string>
 </resources>

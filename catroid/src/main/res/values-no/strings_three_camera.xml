@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Drei med finger</string>
     <string name="three_turn_with_joystick">Drei med joystick</string>
     <string name="three_place_hint">Dra objektet eller en pil. Én finger ved siden av dreier visningen, to fingre flytter den.</string>
+    <string name="three_top_down_camera">3D-kamera ovenfra over</string>
+    <string name="three_tilt">helning</string>
+    <string name="three_top_down_stay">snur ikke</string>
+    <string name="three_top_down_turn">snur med objektet</string>
 </resources>

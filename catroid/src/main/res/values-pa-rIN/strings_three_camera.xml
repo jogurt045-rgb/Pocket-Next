@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">ਉਂਗਲ ਨਾਲ ਘੁਮਾਓ</string>
     <string name="three_turn_with_joystick">ਜਾਏਸਟਿਕ ਨਾਲ ਘੁਮਾਓ</string>
     <string name="three_place_hint">ਵਸਤੂ ਜਾਂ ਤੀਰ ਨੂੰ ਖਿੱਚੋ। ਉਸ ਦੇ ਕੋਲ ਇੱਕ ਉਂਗਲ ਦ੍ਰਿਸ਼ ਨੂੰ ਘੁਮਾਉਂਦੀ ਹੈ, ਦੋ ਉਂਗਲਾਂ ਉਸ ਨੂੰ ਖਿਸਕਾਉਂਦੀਆਂ ਹਨ।</string>
+    <string name="three_top_down_camera">ਉੱਪਰੋਂ 3D ਕੈਮਰਾ</string>
+    <string name="three_tilt">ਝੁਕਾਅ</string>
+    <string name="three_top_down_stay">ਨਹੀਂ ਘੁੰਮਦਾ</string>
+    <string name="three_top_down_turn">ਵਸਤੂ ਨਾਲ ਘੁੰਮਦਾ ਹੈ</string>
 </resources>

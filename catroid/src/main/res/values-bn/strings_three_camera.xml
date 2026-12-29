@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">আঙুল দিয়ে ঘোরান</string>
     <string name="three_turn_with_joystick">জয়স্টিক দিয়ে ঘোরান</string>
     <string name="three_place_hint">বস্তু বা একটি তীর টানুন। পাশে এক আঙুল দৃশ্য ঘোরায়, দুই আঙুল সেটি সরায়।</string>
+    <string name="three_top_down_camera">উপর থেকে 3D ক্যামেরা</string>
+    <string name="three_tilt">হেলানো</string>
+    <string name="three_top_down_stay">ঘোরে না</string>
+    <string name="three_top_down_turn">বস্তুর সাথে ঘোরে</string>
 </resources>

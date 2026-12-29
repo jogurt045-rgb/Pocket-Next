@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Parmakla döndür</string>
     <string name="three_turn_with_joystick">Joystick ile döndür</string>
     <string name="three_place_hint">Nesneyi veya bir oku sürükleyin. Yanındaki bir parmak görünümü döndürür, iki parmak kaydırır.</string>
+    <string name="three_top_down_camera">Yukarıdan 3B kamera</string>
+    <string name="three_tilt">eğim</string>
+    <string name="three_top_down_stay">dönmez</string>
+    <string name="three_top_down_turn">nesneyle birlikte döner</string>
 </resources>

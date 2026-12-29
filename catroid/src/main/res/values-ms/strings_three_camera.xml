@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Pusing dengan jari</string>
     <string name="three_turn_with_joystick">Pusing dengan kayu bedik</string>
     <string name="three_place_hint">Seret objek atau anak panah. Satu jari di sebelahnya memusing paparan, dua jari menggerakkannya.</string>
+    <string name="three_top_down_camera">Kamera 3D dari atas pada</string>
+    <string name="three_tilt">kecondongan</string>
+    <string name="three_top_down_stay">tidak berpusing</string>
+    <string name="three_top_down_turn">berpusing bersama objek</string>
 </resources>

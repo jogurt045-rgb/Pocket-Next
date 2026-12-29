@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Obracaj palcem</string>
     <string name="three_turn_with_joystick">Obracaj joystickiem</string>
     <string name="three_place_hint">Przeciągnij obiekt lub strzałkę. Palec obok niego obraca widok, dwa palce go przesuwają.</string>
+    <string name="three_top_down_camera">Kamera 3D z góry nad</string>
+    <string name="three_tilt">nachylenie</string>
+    <string name="three_top_down_stay">nie obraca się</string>
+    <string name="three_top_down_turn">obraca się z obiektem</string>
 </resources>

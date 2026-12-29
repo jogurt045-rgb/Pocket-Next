@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">په ګوته تاوول</string>
     <string name="three_turn_with_joystick">په جویسټیک تاوول</string>
     <string name="three_place_hint">شی یا غشی راکاږئ. تر څنګ یې یوه ګوته لید تاووي، دوه ګوتې یې خوځوي.</string>
+    <string name="three_top_down_camera">له پورته درې بُعدي کامره پر</string>
+    <string name="three_tilt">کږوالی</string>
+    <string name="three_top_down_stay">نه تاوېږي</string>
+    <string name="three_top_down_turn">له څيز سره تاوېږي</string>
 </resources>

@@ -205,12 +205,7 @@ class World3D(private val models: ModelSource) {
         val strength = input.len().coerceAtMost(1f)
         val speed = strength * walker.speed
         if (strength > STICK_REST) {
-            forward.set(camera.target).sub(camera.position)
-            forward.y = 0f
-            if (forward.isZero(STICK_REST)) {
-                forward.set(0f, 0f, -1f)
-            }
-            forward.nor()
+            camera.forward(forward)
             side.set(forward).crs(Vector3.Y)
             forward.scl(input.y).mulAdd(side, input.x).nor()
             val wanted = MathUtils.atan2(forward.x, forward.z) * MathUtils.radiansToDegrees

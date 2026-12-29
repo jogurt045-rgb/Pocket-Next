@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Barmoq bilan burish</string>
     <string name="three_turn_with_joystick">Joystik bilan burish</string>
     <string name="three_place_hint">Obyektni yoki strelkani torting. Yonidagi bitta barmoq koʻrinishni buradi, ikki barmoq uni suradi.</string>
+    <string name="three_top_down_camera">Yuqoridan 3D kamera</string>
+    <string name="three_tilt">qiyalik</string>
+    <string name="three_top_down_stay">burilmaydi</string>
+    <string name="three_top_down_turn">obyekt bilan buriladi</string>
 </resources>

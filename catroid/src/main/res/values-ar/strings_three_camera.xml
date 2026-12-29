@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">التدوير بالإصبع</string>
     <string name="three_turn_with_joystick">التدوير بعصا التحكم</string>
     <string name="three_place_hint">اسحب الكائن أو أحد الأسهم. إصبع واحد بجانبه يدير العرض، وإصبعان يحركانه.</string>
+    <string name="three_top_down_camera">كاميرا ثلاثية الأبعاد من الأعلى فوق</string>
+    <string name="three_tilt">الميل</string>
+    <string name="three_top_down_stay">لا تدور</string>
+    <string name="three_top_down_turn">تدور مع الكائن</string>
 </resources>

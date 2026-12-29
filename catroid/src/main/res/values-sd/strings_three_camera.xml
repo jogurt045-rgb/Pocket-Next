@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">آڱر سان ڦيرايو</string>
     <string name="three_turn_with_joystick">جوائي اسٽڪ سان ڦيرايو</string>
     <string name="three_place_hint">شيءِ يا تير کي ڇڪيو. ان جي ڀرسان هڪ آڱر ڏيک ڦيرائي ٿي، ٻه آڱريون ان کي سيرين ٿيون.</string>
+    <string name="three_top_down_camera">مٿان کان 3D ڪيمرا</string>
+    <string name="three_tilt">لاڙو</string>
+    <string name="three_top_down_stay">نه ڦري ٿي</string>
+    <string name="three_top_down_turn">شيءِ سان گڏ ڦري ٿي</string>
 </resources>

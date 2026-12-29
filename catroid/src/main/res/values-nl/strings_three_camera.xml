@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Draaien met vinger</string>
     <string name="three_turn_with_joystick">Draaien met joystick</string>
     <string name="three_place_hint">Sleep het object of een pijl. Eén vinger ernaast draait het beeld, twee vingers verschuiven het.</string>
+    <string name="three_top_down_camera">3D-camera van bovenaf boven</string>
+    <string name="three_tilt">kanteling</string>
+    <string name="three_top_down_stay">draait niet</string>
+    <string name="three_top_down_turn">draait mee met het object</string>
 </resources>

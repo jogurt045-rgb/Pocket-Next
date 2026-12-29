@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">ಬೆರಳಿನಿಂದ ತಿರುಗಿಸಿ</string>
     <string name="three_turn_with_joystick">ಜಾಯ್‌ಸ್ಟಿಕ್‌ನಿಂದ ತಿರುಗಿಸಿ</string>
     <string name="three_place_hint">ವಸ್ತು ಅಥವಾ ಬಾಣವನ್ನು ಎಳೆಯಿರಿ. ಪಕ್ಕದಲ್ಲಿ ಒಂದು ಬೆರಳು ನೋಟವನ್ನು ತಿರುಗಿಸುತ್ತದೆ, ಎರಡು ಬೆರಳುಗಳು ಸರಿಸುತ್ತವೆ.</string>
+    <string name="three_top_down_camera">ಮೇಲಿನಿಂದ 3D ಕ್ಯಾಮೆರಾ</string>
+    <string name="three_tilt">ಓರೆ</string>
+    <string name="three_top_down_stay">ತಿರುಗುವುದಿಲ್ಲ</string>
+    <string name="three_top_down_turn">ವಸ್ತುವಿನೊಂದಿಗೆ ತಿರುಗುತ್ತದೆ</string>
 </resources>

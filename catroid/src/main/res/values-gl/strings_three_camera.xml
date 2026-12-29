@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Xirar co dedo</string>
     <string name="three_turn_with_joystick">Xirar co joystick</string>
     <string name="three_place_hint">Arrastra o obxecto ou unha frecha. Un dedo ao lado xira a vista, dous dedos móvena.</string>
+    <string name="three_top_down_camera">Cámara 3D desde arriba sobre</string>
+    <string name="three_tilt">inclinación</string>
+    <string name="three_top_down_stay">non xira</string>
+    <string name="three_top_down_turn">xira co obxecto</string>
 </resources>

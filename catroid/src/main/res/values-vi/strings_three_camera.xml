@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Xoay bằng ngón tay</string>
     <string name="three_turn_with_joystick">Xoay bằng cần điều khiển</string>
     <string name="three_place_hint">Kéo đối tượng hoặc một mũi tên. Một ngón tay bên cạnh xoay góc nhìn, hai ngón tay di chuyển nó.</string>
+    <string name="three_top_down_camera">Camera 3D nhìn từ trên xuống</string>
+    <string name="three_tilt">độ nghiêng</string>
+    <string name="three_top_down_stay">không xoay</string>
+    <string name="three_top_down_turn">xoay cùng vật thể</string>
 </resources>

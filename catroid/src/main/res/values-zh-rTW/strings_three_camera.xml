@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">用手指旋轉</string>
     <string name="three_turn_with_joystick">用搖桿旋轉</string>
     <string name="three_place_hint">拖曳物件或箭頭。單指在旁邊拖曳可旋轉視圖，雙指可移動視圖。</string>
+    <string name="three_top_down_camera">俯視3D攝影機對準</string>
+    <string name="three_tilt">傾斜</string>
+    <string name="three_top_down_stay">不轉動</string>
+    <string name="three_top_down_turn">隨物體轉動</string>
 </resources>

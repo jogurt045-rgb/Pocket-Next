@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Käännä sormella</string>
     <string name="three_turn_with_joystick">Käännä ohjaimella</string>
     <string name="three_place_hint">Vedä objektia tai nuolta. Yksi sormi sen vieressä kääntää näkymää, kaksi sormea siirtää sitä.</string>
+    <string name="three_top_down_camera">3D-kamera ylhäältä kohteeseen</string>
+    <string name="three_tilt">kallistus</string>
+    <string name="three_top_down_stay">ei käänny</string>
+    <string name="three_top_down_turn">kääntyy kohteen mukana</string>
 </resources>

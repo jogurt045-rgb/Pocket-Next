@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Biratu hatzarekin</string>
     <string name="three_turn_with_joystick">Biratu joystickarekin</string>
     <string name="three_place_hint">Arrastatu objektua edo gezi bat. Alboan hatz batek ikuspegia biratzen du, bi hatzek mugitzen dute.</string>
+    <string name="three_top_down_camera">3D kamera goitik:</string>
+    <string name="three_tilt">inklinazioa</string>
+    <string name="three_top_down_stay">ez du biratzen</string>
+    <string name="three_top_down_turn">objektuarekin biratzen du</string>
 </resources>

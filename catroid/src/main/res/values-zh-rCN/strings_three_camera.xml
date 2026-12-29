@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">用手指旋转</string>
     <string name="three_turn_with_joystick">用摇杆旋转</string>
     <string name="three_place_hint">拖动物体或箭头。单指在旁边拖动可旋转视图，双指可移动视图。</string>
+    <string name="three_top_down_camera">俯视3D相机对准</string>
+    <string name="three_tilt">倾斜</string>
+    <string name="three_top_down_stay">不转动</string>
+    <string name="three_top_down_turn">随物体转动</string>
 </resources>

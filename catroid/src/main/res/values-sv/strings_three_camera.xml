@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Vrid med fingret</string>
     <string name="three_turn_with_joystick">Vrid med styrspak</string>
     <string name="three_place_hint">Dra objektet eller en pil. Ett finger bredvid vrider vyn, två fingrar flyttar den.</string>
+    <string name="three_top_down_camera">3D-kamera uppifrån över</string>
+    <string name="three_tilt">lutning</string>
+    <string name="three_top_down_stay">vrider sig inte</string>
+    <string name="three_top_down_turn">vrider sig med objektet</string>
 </resources>

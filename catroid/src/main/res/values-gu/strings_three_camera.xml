@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">આંગળીથી ફેરવો</string>
     <string name="three_turn_with_joystick">જોયસ્ટિકથી ફેરવો</string>
     <string name="three_place_hint">વસ્તુ અથવા તીરને ખેંચો. તેની બાજુમાં એક આંગળી દૃશ્ય ફેરવે છે, બે આંગળીઓ તેને ખસેડે છે.</string>
+    <string name="three_top_down_camera">ઉપરથી 3D કૅમેરા</string>
+    <string name="three_tilt">ઢાળ</string>
+    <string name="three_top_down_stay">ફરતો નથી</string>
+    <string name="three_top_down_turn">વસ્તુ સાથે ફરે છે</string>
 </resources>

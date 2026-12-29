@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Tourner avec le doigt</string>
     <string name="three_turn_with_joystick">Tourner avec le joystick</string>
     <string name="three_place_hint">Faites glisser l\'objet ou une flèche. Un doigt à côté tourne la vue, deux doigts la déplacent.</string>
+    <string name="three_top_down_camera">Caméra 3D vue de dessus sur</string>
+    <string name="three_tilt">inclinaison</string>
+    <string name="three_top_down_stay">ne tourne pas</string>
+    <string name="three_top_down_turn">tourne avec l\'objet</string>
 </resources>

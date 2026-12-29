@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">چرخاندن با انگشت</string>
     <string name="three_turn_with_joystick">چرخاندن با جوی‌استیک</string>
     <string name="three_place_hint">شیء یا یک پیکان را بکشید. یک انگشت در کنار آن نما را می‌چرخاند و دو انگشت آن را جابه‌جا می‌کند.</string>
+    <string name="three_top_down_camera">دوربین سه‌بعدی از بالا روی</string>
+    <string name="three_tilt">شیب</string>
+    <string name="three_top_down_stay">نمی‌چرخد</string>
+    <string name="three_top_down_turn">با شیء می‌چرخد</string>
 </resources>

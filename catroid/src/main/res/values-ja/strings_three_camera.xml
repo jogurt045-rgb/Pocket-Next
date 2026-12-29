@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">指で回す</string>
     <string name="three_turn_with_joystick">ジョイスティックで回す</string>
     <string name="three_place_hint">オブジェクトか矢印をドラッグします。横を1本指でなぞると視点が回り、2本指で動きます。</string>
+    <string name="three_top_down_camera">真上からの3Dカメラ</string>
+    <string name="three_tilt">傾き</string>
+    <string name="three_top_down_stay">回転しない</string>
+    <string name="three_top_down_turn">オブジェクトと一緒に回転する</string>
 </resources>

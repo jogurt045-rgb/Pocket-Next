@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Mit dem Finger drehen</string>
     <string name="three_turn_with_joystick">Mit Joystick drehen</string>
     <string name="three_place_hint">Ziehe das Objekt oder einen Pfeil. Ein Finger daneben dreht die Ansicht, zwei Finger verschieben sie.</string>
+    <string name="three_top_down_camera">3D-Kamera von oben über</string>
+    <string name="three_tilt">Neigung</string>
+    <string name="three_top_down_stay">dreht sich nicht</string>
+    <string name="three_top_down_turn">dreht sich mit dem Objekt</string>
 </resources>

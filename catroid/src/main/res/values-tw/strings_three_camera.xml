@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Fa nsateaa dane</string>
     <string name="three_turn_with_joystick">Fa joystick dane</string>
     <string name="three_place_hint">Twe ade no anaa agyan no. Nsateaa baako wɔ nkyɛn dane nea wohu no, nsateaa mmienu pia no.</string>
+    <string name="three_top_down_camera">3D kamera firi soro hwɛ</string>
+    <string name="three_tilt">nkoaeɛ</string>
+    <string name="three_top_down_stay">ɛnnane</string>
+    <string name="three_top_down_turn">ɛne adeɛ no dane</string>
 </resources>

@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Rrotullo me gisht</string>
     <string name="three_turn_with_joystick">Rrotullo me levë</string>
     <string name="three_place_hint">Tërhiqni objektin ose një shigjetë. Një gisht pranë tij rrotullon pamjen, dy gishta e lëvizin.</string>
+    <string name="three_top_down_camera">Kamera 3D nga lart mbi</string>
+    <string name="three_tilt">pjerrësia</string>
+    <string name="three_top_down_stay">nuk rrotullohet</string>
+    <string name="three_top_down_turn">rrotullohet me objektin</string>
 </resources>

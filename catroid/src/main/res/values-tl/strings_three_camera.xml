@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Iikot gamit ang daliri</string>
     <string name="three_turn_with_joystick">Iikot gamit ang joystick</string>
     <string name="three_place_hint">I-drag ang bagay o isang arrow. Iniikot ng isang daliri sa tabi nito ang tanawin, inililipat ito ng dalawa.</string>
+    <string name="three_top_down_camera">3D camera mula sa itaas ng</string>
+    <string name="three_tilt">hilig</string>
+    <string name="three_top_down_stay">hindi umiikot</string>
+    <string name="three_top_down_turn">umiikot kasama ng bagay</string>
 </resources>

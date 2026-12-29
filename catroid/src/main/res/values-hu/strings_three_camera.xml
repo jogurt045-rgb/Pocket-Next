@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Forgatás ujjal</string>
     <string name="three_turn_with_joystick">Forgatás joystickkal</string>
     <string name="three_place_hint">Húzd az objektumot vagy egy nyilat. Mellette egy ujj forgatja a nézetet, két ujj mozgatja.</string>
+    <string name="three_top_down_camera">3D-kamera felülnézetből:</string>
+    <string name="three_tilt">dőlés</string>
+    <string name="three_top_down_stay">nem fordul</string>
+    <string name="three_top_down_turn">az objektummal fordul</string>
 </resources>

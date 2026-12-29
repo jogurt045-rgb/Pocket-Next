@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Fi ìka yí i</string>
     <string name="three_turn_with_joystick">Fi joystick yí i</string>
     <string name="three_place_hint">Fa nǹkan náà tàbí ọfà kan. Ìka kan lẹ́gbẹ̀ẹ́ rẹ̀ ń yí ìwò, ìka méjì ń gbé e.</string>
+    <string name="three_top_down_camera">Kámẹ́rà 3D láti òkè lórí</string>
+    <string name="three_tilt">títẹ̀</string>
+    <string name="three_top_down_stay">kì í yí</string>
+    <string name="three_top_down_turn">ń yí pẹ̀lú nǹkan náà</string>
 </resources>

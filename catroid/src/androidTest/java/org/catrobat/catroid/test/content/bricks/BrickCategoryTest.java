@@ -311,6 +311,7 @@ import org.catrobat.catroid.content.bricks.TapAtBrick;
 import org.catrobat.catroid.content.bricks.TapForBrick;
 import org.catrobat.catroid.content.bricks.ThinkBubbleBrick;
 import org.catrobat.catroid.content.bricks.ThinkForBubbleBrick;
+import org.catrobat.catroid.content.bricks.TopDown3DCameraBrick;
 import org.catrobat.catroid.content.bricks.TouchAndSlideBrick;
 import org.catrobat.catroid.content.bricks.TripleStitchBrick;
 import org.catrobat.catroid.content.bricks.Turn3DCameraBrick;
@@ -588,6 +589,7 @@ public class BrickCategoryTest {
 						Place3DCameraBrick.class,
 						Point3DCameraBrick.class,
 						Follow3DObjectBrick.class,
+						TopDown3DCameraBrick.class,
 						Turn3DCameraBrick.class,
 						Turn3DCameraWithFingerBrick.class,
 						Turn3DCameraWithJoystickBrick.class,

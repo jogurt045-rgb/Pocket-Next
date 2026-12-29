@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">ඇඟිල්ලෙන් හරවන්න</string>
     <string name="three_turn_with_joystick">ජොයිස්ටික් එකෙන් හරවන්න</string>
     <string name="three_place_hint">වස්තුව හෝ ඊතලයක් අදින්න. ඒ අසල එක් ඇඟිල්ලක් දසුන හරවයි, ඇඟිලි දෙකක් එය ගෙන යයි.</string>
+    <string name="three_top_down_camera">ඉහළින් 3D කැමරාව</string>
+    <string name="three_tilt">ඇලය</string>
+    <string name="three_top_down_stay">හැරෙන්නේ නැත</string>
+    <string name="three_top_down_turn">වස්තුව සමඟ හැරේ</string>
 </resources>

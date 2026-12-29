@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">उँगली से घुमाएँ</string>
     <string name="three_turn_with_joystick">जॉयस्टिक से घुमाएँ</string>
     <string name="three_place_hint">वस्तु या किसी तीर को खींचें। उसके पास एक उँगली दृश्य को घुमाती है, दो उँगलियाँ उसे खिसकाती हैं।</string>
+    <string name="three_top_down_camera">ऊपर से 3D कैमरा</string>
+    <string name="three_tilt">झुकाव</string>
+    <string name="three_top_down_stay">नहीं घूमता</string>
+    <string name="three_top_down_turn">वस्तु के साथ घूमता है</string>
 </resources>

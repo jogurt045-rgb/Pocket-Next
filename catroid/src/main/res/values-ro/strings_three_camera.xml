@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Rotește cu degetul</string>
     <string name="three_turn_with_joystick">Rotește cu joystickul</string>
     <string name="three_place_hint">Trage obiectul sau o săgeată. Un deget lângă el rotește vederea, două degete o mută.</string>
+    <string name="three_top_down_camera">Cameră 3D de sus deasupra</string>
+    <string name="three_tilt">înclinare</string>
+    <string name="three_top_down_stay">nu se rotește</string>
+    <string name="three_top_down_turn">se rotește cu obiectul</string>
 </resources>

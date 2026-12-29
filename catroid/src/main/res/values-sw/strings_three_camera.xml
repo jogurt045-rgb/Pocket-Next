@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Geuza kwa kidole</string>
     <string name="three_turn_with_joystick">Geuza kwa joystick</string>
     <string name="three_place_hint">Buruta kitu au mshale. Kidole kimoja kando yake hugeuza mwonekano, vidole viwili huusogeza.</string>
+    <string name="three_top_down_camera">Kamera ya 3D kutoka juu ya</string>
+    <string name="three_tilt">mwinamo</string>
+    <string name="three_top_down_stay">haigeuki</string>
+    <string name="three_top_down_turn">inageuka pamoja na kitu</string>
 </resources>

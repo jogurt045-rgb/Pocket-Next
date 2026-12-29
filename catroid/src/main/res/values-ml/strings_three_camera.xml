@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">വിരൽ കൊണ്ട് തിരിക്കുക</string>
     <string name="three_turn_with_joystick">ജോയ്സ്റ്റിക്ക് കൊണ്ട് തിരിക്കുക</string>
     <string name="three_place_hint">വസ്തുവോ അമ്പടയാളമോ വലിക്കുക. അടുത്ത് ഒരു വിരൽ കാഴ്ച തിരിക്കുന്നു, രണ്ട് വിരലുകൾ നീക്കുന്നു.</string>
+    <string name="three_top_down_camera">മുകളിൽ നിന്നുള്ള 3D ക്യാമറ</string>
+    <string name="three_tilt">ചരിവ്</string>
+    <string name="three_top_down_stay">തിരിയില്ല</string>
+    <string name="three_top_down_turn">വസ്തുവിനൊപ്പം തിരിയും</string>
 </resources>

@@ -586,6 +586,8 @@ public class BricksHelpUrlTest {
 				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Place3DCameraBrick");
 		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Point3DCameraBrick",
 				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Point3DCameraBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.TopDown3DCameraBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/TopDown3DCameraBrick");
 		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Follow3DObjectBrick",
 				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Follow3DObjectBrick");
 		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Turn3DCameraBrick",

@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Саусақпен бұру</string>
     <string name="three_turn_with_joystick">Джойстикпен бұру</string>
     <string name="three_place_hint">Нысанды немесе көрсеткіні сүйреңіз. Жанындағы бір саусақ көріністі бұрады, екі саусақ жылжытады.</string>
+    <string name="three_top_down_camera">Жоғарыдан 3D камера</string>
+    <string name="three_tilt">еңкею</string>
+    <string name="three_top_down_stay">бұрылмайды</string>
+    <string name="three_top_down_turn">нысанмен бірге бұрылады</string>
 </resources>

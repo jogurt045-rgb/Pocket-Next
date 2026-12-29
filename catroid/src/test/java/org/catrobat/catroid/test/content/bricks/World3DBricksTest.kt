@@ -228,6 +228,17 @@ class World3DBricksTest {
     }
 
     @Test
+    fun `the camera looks from above`() {
+        run(Add3DShapeBrick(text("a")), TopDown3DCameraBrick(text("a"), Formula(12), Formula(0)))
+        controller.onFrame(0.01f)
+        val camera = world.camera
+        assertEquals(12f, camera.position.y - camera.target.y, NEAR)
+        assertEquals(0f, camera.position.x, NEAR)
+        run(TopDown3DCameraBrick(text("nobody"), Formula(3)))
+        assertEquals(world.find("a"), camera.followed)
+    }
+
+    @Test
     fun `a chosen position is taken over`() {
         val brick = Place3DObjectBrick(text("a"))
         assertTrue(brick.hasOnlyNumbers())
@@ -269,7 +280,7 @@ class World3DBricksTest {
     fun `every block is saved and loaded`() {
         val xstream = XstreamSerializer.getInstance().xstream
         val bricks = CategoryBricksFactory().setupThreeCategoryList("hero", "model")
-        assertEquals(34, bricks.map { it.javaClass }.distinct().size)
+        assertEquals(35, bricks.map { it.javaClass }.distinct().size)
         bricks.forEach { brick ->
             val xml = xstream.toXML(brick)
             assertTrue(xml, xml.startsWith("<brick type=\"${brick.javaClass.simpleName}\">"))

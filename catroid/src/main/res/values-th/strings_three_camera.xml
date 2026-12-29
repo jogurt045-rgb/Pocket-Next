@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">หมุนด้วยนิ้ว</string>
     <string name="three_turn_with_joystick">หมุนด้วยจอยสติก</string>
     <string name="three_place_hint">ลากวัตถุหรือลูกศร ใช้นิ้วเดียวลากข้าง ๆ เพื่อหมุนมุมมอง ใช้สองนิ้วเพื่อเลื่อน</string>
+    <string name="three_top_down_camera">กล้อง 3 มิติมองจากด้านบนที่</string>
+    <string name="three_tilt">ความเอียง</string>
+    <string name="three_top_down_stay">ไม่หมุน</string>
+    <string name="three_top_down_turn">หมุนไปกับวัตถุ</string>
 </resources>

@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Turn with finger</string>
     <string name="three_turn_with_joystick">Turn with joystick</string>
     <string name="three_place_hint">Drag the object or an arrow. A finger next to it turns the view, two fingers move it.</string>
+    <string name="three_top_down_camera">Top-down 3D camera above</string>
+    <string name="three_tilt">tilt</string>
+    <string name="three_top_down_stay">does not turn</string>
+    <string name="three_top_down_turn">turns with the object</string>
 </resources>

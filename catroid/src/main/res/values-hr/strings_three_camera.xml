@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Okreći prstom</string>
     <string name="three_turn_with_joystick">Okreći joystickom</string>
     <string name="three_place_hint">Povucite objekt ili strelicu. Jedan prst pokraj njega okreće pogled, dva prsta ga pomiču.</string>
+    <string name="three_top_down_camera">3D kamera odozgo iznad</string>
+    <string name="three_tilt">nagib</string>
+    <string name="three_top_down_stay">ne okreće se</string>
+    <string name="three_top_down_turn">okreće se s objektom</string>
 </resources>

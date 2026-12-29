@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">סיבוב באצבע</string>
     <string name="three_turn_with_joystick">סיבוב בג\'ויסטיק</string>
     <string name="three_place_hint">גררו את האובייקט או חץ. אצבע אחת לידו מסובבת את התצוגה, שתי אצבעות מזיזות אותה.</string>
+    <string name="three_top_down_camera">מצלמה מלמעלה מעל</string>
+    <string name="three_tilt">הטיה</string>
+    <string name="three_top_down_stay">לא מסתובבת</string>
+    <string name="three_top_down_turn">מסתובבת עם האובייקט</string>
 </resources>

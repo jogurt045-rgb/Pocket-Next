@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">انگلی سے گھمائیں</string>
     <string name="three_turn_with_joystick">جوائے اسٹک سے گھمائیں</string>
     <string name="three_place_hint">چیز یا کسی تیر کو کھینچیں۔ اس کے ساتھ ایک انگلی منظر کو گھماتی ہے، دو انگلیاں اسے سرکاتی ہیں۔</string>
+    <string name="three_top_down_camera">اوپر سے 3D کیمرا</string>
+    <string name="three_tilt">جھکاؤ</string>
+    <string name="three_top_down_stay">نہیں گھومتا</string>
+    <string name="three_top_down_turn">چیز کے ساتھ گھومتا ہے</string>
 </resources>

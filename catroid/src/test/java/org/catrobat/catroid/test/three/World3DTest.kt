@@ -217,6 +217,79 @@ class World3DTest {
         assertTrue("${view(world)}", view(world).z < -0.8f)
     }
 
+    /** Where a point of the world is in the picture, from -1 to 1. */
+    private fun inPicture(world: org.catrobat.catroid.three.World3D, x: Float, z: Float) =
+        world.camera.camera.run { Vector3(x, 0f, z).prj(combined) }
+
+    @Test
+    fun `the camera looks straight down without turning the picture`() {
+        val world = Samples.world()
+        val item = world.add("a", Appearance(Shape.CUBE))!!
+        world.camera.lookDown(item, 10f, 0f, turns = false)
+        world.update(0.01f)
+        assertTrue("${view(world)}", view(world).epsilonEquals(0f, -1f, 0f, NEAR))
+        assertEquals(10f, world.camera.position.dst(world.camera.target), NEAR)
+        assertTrue(inPicture(world, 1f, 0f).x > 0.05f)
+        assertTrue(inPicture(world, 0f, -1f).y > 0.05f)
+        val right = inPicture(world, 1f, 0f)
+        item.rotation.y = 90f
+        repeat(FRAMES) { world.update(0.05f) }
+        assertTrue(right.epsilonEquals(inPicture(world, 1f, 0f), NEAR))
+        // The picture also stays when the object is gone.
+        world.camera.stopFollowing()
+        world.update(0.05f)
+        assertTrue(right.epsilonEquals(inPicture(world, 1f, 0f), NEAR))
+    }
+
+    @Test
+    fun `the camera above can turn with the object, tilt and follow`() {
+        val world = Samples.world()
+        val item = world.add("a", Appearance(Shape.CUBE))!!
+        item.rotation.y = 90f
+        world.camera.lookDown(item, 10f, 0f, turns = true)
+        world.update(0.01f)
+        val front = item.forward(Vector3())
+        assertTrue(inPicture(world, front.x, front.z).y > 0.05f)
+        assertEquals(0f, inPicture(world, front.x, front.z).x, NEAR)
+
+        item.position.x = 20f
+        world.camera.lookDown(item, 5f, 30f, turns = false)
+        repeat(FRAMES * 2) { world.update(0.05f) }
+        assertEquals(20f, world.camera.target.x, NEAR)
+        assertEquals(5f, world.camera.position.dst(world.camera.target), NEAR)
+        assertTrue("${view(world)}", view(world).epsilonEquals(0f, -0.866f, -0.5f, NEAR))
+    }
+
+    @Test
+    fun `the player can turn and tilt the camera above`() {
+        val world = Samples.world()
+        val item = world.add("a", Appearance(Shape.CUBE))!!
+        world.camera.lookDown(item, 10f, 0f, turns = false)
+        world.update(0.01f)
+        world.camera.turn(90f, 0f)
+        world.camera.lookDown(item, 10f, 0f, turns = false)
+        world.update(0.01f)
+        assertTrue("${view(world)}", view(world).epsilonEquals(0f, -1f, 0f, NEAR))
+        assertTrue("Right is up now", inPicture(world, 1f, 0f).y > 0.05f)
+        world.camera.turn(0f, 500f)
+        world.update(0.01f)
+        assertTrue("The camera stays above the ground", view(world).y < 0f)
+    }
+
+    @Test
+    fun `one walks up in the picture with the stick up`() {
+        val world = Samples.world()
+        val item = world.add("a", Appearance(Shape.CUBE))!!
+        world.camera.lookDown(item, 10f, 0f, turns = false)
+        world.update(0.01f)
+        world.camera.turn(90f, 0f)
+        world.update(0.01f)
+        world.walk(item, Stick { it.set(0f, 1f) }, 2f)
+        world.update(0.05f)
+        assertTrue("${item.velocity}", item.velocity.x > 1.9f)
+        assertEquals(0f, item.velocity.z, NEAR)
+    }
+
     @Test
     fun `one can look around with the eyes of an object but not over the head`() {
         val world = Samples.world()

@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Vrti s prstom</string>
     <string name="three_turn_with_joystick">Vrti z igralno palico</string>
     <string name="three_place_hint">Povlecite predmet ali puščico. En prst ob njem vrti pogled, dva prsta ga premikata.</string>
+    <string name="three_top_down_camera">3D-kamera od zgoraj nad</string>
+    <string name="three_tilt">nagib</string>
+    <string name="three_top_down_stay">se ne obrača</string>
+    <string name="three_top_down_turn">se obrača s predmetom</string>
 </resources>

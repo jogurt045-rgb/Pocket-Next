@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">თითით მობრუნება</string>
     <string name="three_turn_with_joystick">ჯოისტიკით მობრუნება</string>
     <string name="three_place_hint">გადაათრიეთ ობიექტი ან ისარი. ერთი თითი მის გვერდით აბრუნებს ხედს, ორი თითი გადააადგილებს.</string>
+    <string name="three_top_down_camera">3D კამერა ზემოდან</string>
+    <string name="three_tilt">დახრა</string>
+    <string name="three_top_down_stay">არ ბრუნავს</string>
+    <string name="three_top_down_turn">ბრუნავს ობიექტთან ერთად</string>
 </resources>

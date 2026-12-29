@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Στροφή με το δάχτυλο</string>
     <string name="three_turn_with_joystick">Στροφή με joystick</string>
     <string name="three_place_hint">Σύρετε το αντικείμενο ή ένα βέλος. Ένα δάχτυλο δίπλα του στρέφει την προβολή, δύο δάχτυλα τη μετακινούν.</string>
+    <string name="three_top_down_camera">Κάμερα 3D από ψηλά:</string>
+    <string name="three_tilt">κλίση</string>
+    <string name="three_top_down_stay">δεν στρίβει</string>
+    <string name="three_top_down_turn">στρίβει με το αντικείμενο</string>
 </resources>

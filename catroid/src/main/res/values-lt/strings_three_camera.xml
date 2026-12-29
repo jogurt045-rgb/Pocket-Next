@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Sukti pirštu</string>
     <string name="three_turn_with_joystick">Sukti vairasvirte</string>
     <string name="three_place_hint">Vilkite objektą arba rodyklę. Vienas pirštas šalia jo suka vaizdą, du pirštai jį perkelia.</string>
+    <string name="three_top_down_camera">3D kamera iš viršaus virš</string>
+    <string name="three_tilt">pokrypis</string>
+    <string name="three_top_down_stay">nesisuka</string>
+    <string name="three_top_down_turn">sukasi su objektu</string>
 </resources>

@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Zzi s uḍad</string>
     <string name="three_turn_with_joystick">Zzi s joystick</string>
     <string name="three_place_hint">Zuɣer taɣawsa neɣ aneccab. Yiwen uḍad ɣer tama-s ad yezzi tamuɣli, sin iḍudan ad tt-smuttin.</string>
+    <string name="three_top_down_camera">Takamirat 3D seg ufella n</string>
+    <string name="three_tilt">aknay</string>
+    <string name="three_top_down_stay">ur tettezzi ara</string>
+    <string name="three_top_down_turn">tettezzi d uferdis</string>
 </resources>

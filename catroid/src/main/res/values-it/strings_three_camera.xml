@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Ruota con il dito</string>
     <string name="three_turn_with_joystick">Ruota con il joystick</string>
     <string name="three_place_hint">Trascina l\'oggetto o una freccia. Un dito accanto ruota la vista, due dita la spostano.</string>
+    <string name="three_top_down_camera">Telecamera 3D dall\'alto su</string>
+    <string name="three_tilt">inclinazione</string>
+    <string name="three_top_down_stay">non gira</string>
+    <string name="three_top_down_turn">gira con l\'oggetto</string>
 </resources>

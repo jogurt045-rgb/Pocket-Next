@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Поворот пальцем</string>
     <string name="three_turn_with_joystick">Поворот джойстиком</string>
     <string name="three_place_hint">Тяните объект или стрелку. Палец рядом с ним поворачивает вид, два пальца сдвигают его.</string>
+    <string name="three_top_down_camera">3D-камера сверху над</string>
+    <string name="three_tilt">наклон</string>
+    <string name="three_top_down_stay">не поворачивается</string>
+    <string name="three_top_down_turn">поворачивается с объектом</string>
 </resources>

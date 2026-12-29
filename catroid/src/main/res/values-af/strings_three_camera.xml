@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Draai met vinger</string>
     <string name="three_turn_with_joystick">Draai met stuurstok</string>
     <string name="three_place_hint">Sleep die voorwerp of \'n pyl. Een vinger langsaan draai die aansig, twee vingers skuif dit.</string>
+    <string name="three_top_down_camera">3D-kamera van bo af op</string>
+    <string name="three_tilt">kantel</string>
+    <string name="three_top_down_stay">draai nie</string>
+    <string name="three_top_down_turn">draai saam met die voorwerp</string>
 </resources>

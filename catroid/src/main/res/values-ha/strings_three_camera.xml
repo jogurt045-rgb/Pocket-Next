@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Juya da yatsa</string>
     <string name="three_turn_with_joystick">Juya da joystick</string>
     <string name="three_place_hint">Ja abin ko kibiya. Yatsa ɗaya a gefensa yana juya kallo, yatsu biyu suna matsar da shi.</string>
+    <string name="three_top_down_camera">Kyamarar 3D daga sama a kan</string>
+    <string name="three_tilt">karkata</string>
+    <string name="three_top_down_stay">ba ta juyawa</string>
+    <string name="three_top_down_turn">tana juyawa tare da abin</string>
 </resources>

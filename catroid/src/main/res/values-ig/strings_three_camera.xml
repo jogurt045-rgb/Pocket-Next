@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Jiri mkpịsị aka tụgharịa</string>
     <string name="three_turn_with_joystick">Jiri joystick tụgharịa</string>
     <string name="three_place_hint">Dọrọ ihe ahụ ma ọ bụ akụ. Otu mkpịsị aka n\'akụkụ ya na-atụgharị nlele, abụọ na-ebugharị ya.</string>
+    <string name="three_top_down_camera">Igwefoto 3D si n\'elu lee</string>
+    <string name="three_tilt">ndada</string>
+    <string name="three_top_down_stay">anaghị atụgharị</string>
+    <string name="three_top_down_turn">na-atụgharị ya na ihe ahụ</string>
 </resources>

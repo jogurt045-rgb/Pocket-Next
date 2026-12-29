@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Putar dengan jari</string>
     <string name="three_turn_with_joystick">Putar dengan joystick</string>
     <string name="three_place_hint">Seret objek atau panah. Satu jari di sampingnya memutar tampilan, dua jari menggesernya.</string>
+    <string name="three_top_down_camera">Kamera 3D dari atas pada</string>
+    <string name="three_tilt">kemiringan</string>
+    <string name="three_top_down_stay">tidak berputar</string>
+    <string name="three_top_down_turn">berputar bersama objek</string>
 </resources>

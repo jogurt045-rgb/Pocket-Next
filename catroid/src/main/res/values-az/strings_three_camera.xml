@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Barmaqla döndür</string>
     <string name="three_turn_with_joystick">Coystiklə döndür</string>
     <string name="three_place_hint">Obyekti və ya oxu sürüşdürün. Yanındakı bir barmaq görünüşü döndərir, iki barmaq onun yerini dəyişir.</string>
+    <string name="three_top_down_camera">Yuxarıdan 3D kamera</string>
+    <string name="three_tilt">əyilmə</string>
+    <string name="three_top_down_stay">dönmür</string>
+    <string name="three_top_down_turn">obyektlə birlikdə dönür</string>
 </resources>

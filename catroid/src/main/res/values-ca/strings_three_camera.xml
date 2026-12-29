@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Gira amb el dit</string>
     <string name="three_turn_with_joystick">Gira amb el joystick</string>
     <string name="three_place_hint">Arrossega l\'objecte o una fletxa. Un dit al costat gira la vista, dos dits la mouen.</string>
+    <string name="three_top_down_camera">Càmera 3D des de dalt sobre</string>
+    <string name="three_tilt">inclinació</string>
+    <string name="three_top_down_stay">no gira</string>
+    <string name="three_top_down_turn">gira amb l\'objecte</string>
 </resources>

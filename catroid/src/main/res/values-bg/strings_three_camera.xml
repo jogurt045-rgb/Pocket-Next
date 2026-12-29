@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Въртене с пръст</string>
     <string name="three_turn_with_joystick">Въртене с джойстик</string>
     <string name="three_place_hint">Плъзнете обекта или стрелка. Един пръст до него върти изгледа, два пръста го местят.</string>
+    <string name="three_top_down_camera">3D камера отгоре над</string>
+    <string name="three_tilt">наклон</string>
+    <string name="three_top_down_stay">не се върти</string>
+    <string name="three_top_down_turn">върти се с обекта</string>
 </resources>

@@ -26,4 +26,8 @@
     <string name="three_turn_with_finger">Otáčať prstom</string>
     <string name="three_turn_with_joystick">Otáčať joystickom</string>
     <string name="three_place_hint">Potiahnite objekt alebo šípku. Prst vedľa neho otáča pohľad, dva prsty ho posúvajú.</string>
+    <string name="three_top_down_camera">3D kamera zhora nad</string>
+    <string name="three_tilt">náklon</string>
+    <string name="three_top_down_stay">neotáča sa</string>
+    <string name="three_top_down_turn">otáča sa s objektom</string>
 </resources>

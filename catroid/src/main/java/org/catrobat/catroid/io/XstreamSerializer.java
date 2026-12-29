@@ -358,6 +358,7 @@ import org.catrobat.catroid.content.bricks.TapAtBrick;
 import org.catrobat.catroid.content.bricks.TapForBrick;
 import org.catrobat.catroid.content.bricks.ThinkBubbleBrick;
 import org.catrobat.catroid.content.bricks.ThinkForBubbleBrick;
+import org.catrobat.catroid.content.bricks.TopDown3DCameraBrick;
 import org.catrobat.catroid.content.bricks.TouchAndSlideBrick;
 import org.catrobat.catroid.content.bricks.TripleStitchBrick;
 import org.catrobat.catroid.content.bricks.Turn3DCameraBrick;
@@ -805,6 +806,7 @@ public final class XstreamSerializer {
 		xstream.alias("brick", Place3DCameraBrick.class);
 		xstream.alias("brick", Point3DCameraBrick.class);
 		xstream.alias("brick", Follow3DObjectBrick.class);
+		xstream.alias("brick", TopDown3DCameraBrick.class);
 		xstream.alias("brick", Turn3DCameraBrick.class);
 		xstream.alias("brick", Turn3DCameraWithFingerBrick.class);
 		xstream.alias("brick", Turn3DCameraWithJoystickBrick.class);

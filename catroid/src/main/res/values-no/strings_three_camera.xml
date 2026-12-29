@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">snur ikke</string>
     <string name="three_top_down_turn">snur med objektet</string>
     <string name="three_turn_to_stick">dit spaken peker</string>
+    <string name="three_keep_at">Hold alltid ved</string>
 </resources>

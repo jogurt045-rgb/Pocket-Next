@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">ez du biratzen</string>
     <string name="three_top_down_turn">objektuarekin biratzen du</string>
     <string name="three_turn_to_stick">palankak seinalatzen duen aldera</string>
+    <string name="three_keep_at">Mantendu beti hemen</string>
 </resources>

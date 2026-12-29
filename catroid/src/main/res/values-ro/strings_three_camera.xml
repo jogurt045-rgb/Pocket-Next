@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">nu se rotește</string>
     <string name="three_top_down_turn">se rotește cu obiectul</string>
     <string name="three_turn_to_stick">încotro arată maneta</string>
+    <string name="three_keep_at">Ține mereu la</string>
 </resources>

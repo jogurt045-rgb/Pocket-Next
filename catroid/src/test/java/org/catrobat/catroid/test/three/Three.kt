@@ -46,8 +46,12 @@ class NoGraphics : ExternalResource() {
     private var graphics: Graphics? = null
     private var app: Application? = null
 
-    override fun before() {
+    init {
+        // Tests may create a world in their fields, before the rule is applied.
         GdxNativesLoader.load()
+    }
+
+    override fun before() {
         gl = Gdx.gl
         gl20 = Gdx.gl20
         graphics = Gdx.graphics

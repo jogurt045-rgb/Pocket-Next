@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">לא מסתובבת</string>
     <string name="three_top_down_turn">מסתובבת עם האובייקט</string>
     <string name="three_turn_to_stick">לאן שהידית מצביעה</string>
+    <string name="three_keep_at">להחזיק תמיד ב</string>
 </resources>

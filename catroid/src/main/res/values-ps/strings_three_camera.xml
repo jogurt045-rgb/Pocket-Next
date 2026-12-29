@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">نه تاوېږي</string>
     <string name="three_top_down_turn">له څيز سره تاوېږي</string>
     <string name="three_turn_to_stick">هغه لور ته چې سټیک یې ښيي</string>
+    <string name="three_keep_at">تل دلته وساتئ</string>
 </resources>

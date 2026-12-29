@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">не се врти</string>
     <string name="three_top_down_turn">се врти со објектот</string>
     <string name="three_turn_to_stick">кон каде што покажува рачката</string>
+    <string name="three_keep_at">Секогаш држи на</string>
 </resources>

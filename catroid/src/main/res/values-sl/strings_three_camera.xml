@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">se ne obrača</string>
     <string name="three_top_down_turn">se obrača s predmetom</string>
     <string name="three_turn_to_stick">tja, kamor kaže ročica</string>
+    <string name="three_keep_at">Vedno drži na</string>
 </resources>

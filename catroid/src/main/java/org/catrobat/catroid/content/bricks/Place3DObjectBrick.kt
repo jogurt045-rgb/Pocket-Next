@@ -58,7 +58,10 @@ class Place3DObjectBrick @JvmOverloads constructor(
         val y = getFormulaWithBrickField(BrickField.Y_POSITION)
         val z = getFormulaWithBrickField(BrickField.Z_POSITION)
         sequence.addAction(sprite.actionFactory.createWorldCommandAction(sprite, sequence) {
-            item(id)?.position?.set(number(x), number(y), number(z))
+            item(id)?.let {
+                world.stopKeeping(it)
+                it.position.set(number(x), number(y), number(z))
+            }
         })
     }
 

@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">не повертається</string>
     <string name="three_top_down_turn">повертається з об\'єктом</string>
     <string name="three_turn_to_stick">туди, куди вказує джойстик</string>
+    <string name="three_keep_at">Завжди тримати на</string>
 </resources>

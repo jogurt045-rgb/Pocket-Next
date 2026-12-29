@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">dreht sich nicht</string>
     <string name="three_top_down_turn">dreht sich mit dem Objekt</string>
     <string name="three_turn_to_stick">dorthin, wohin der Stick zeigt</string>
+    <string name="three_keep_at">Immer halten bei</string>
 </resources>

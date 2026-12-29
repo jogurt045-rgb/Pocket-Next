@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">回転しない</string>
     <string name="three_top_down_turn">オブジェクトと一緒に回転する</string>
     <string name="three_turn_to_stick">スティックの向きへ</string>
+    <string name="three_keep_at">常に次の位置に保つ</string>
 </resources>

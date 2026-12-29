@@ -57,6 +57,18 @@ class WorldCall(private val controller: WorldController, private val scope: Scop
         ?.takeIf { ShowTextUtils.isValidColorString(it) }
         ?.let { Color.valueOf(it) }
 
+    /** The object stays where the formulas say, also when their results change. */
+    fun keep(id: Formula, x: Formula, y: Formula, z: Formula) {
+        val item = item(id) ?: return
+        world.keep(item) { position ->
+            try {
+                position.set(number(x), number(y), number(z))
+            } catch (exception: InterpretationException) {
+                Log.d(javaClass.simpleName, "Formula interpretation for the 3D world failed.", exception)
+            }
+        }
+    }
+
     fun walkWithJoystick(id: Formula, stick: String, speed: Float) {
         val gamepadStick = GamepadStick.fromId(stick) ?: return
         item(id)?.let { controller.walkWithJoystick(it, gamepadStick, speed) }

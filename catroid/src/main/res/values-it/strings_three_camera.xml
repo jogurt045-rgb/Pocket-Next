@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">non gira</string>
     <string name="three_top_down_turn">gira con l\'oggetto</string>
     <string name="three_turn_to_stick">dove punta la leva</string>
+    <string name="three_keep_at">Mantieni sempre a</string>
 </resources>

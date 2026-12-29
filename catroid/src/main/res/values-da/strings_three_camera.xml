@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">drejer ikke</string>
     <string name="three_top_down_turn">drejer med objektet</string>
     <string name="three_turn_to_stick">derhen, hvor pinden peger</string>
+    <string name="three_keep_at">Hold altid ved</string>
 </resources>

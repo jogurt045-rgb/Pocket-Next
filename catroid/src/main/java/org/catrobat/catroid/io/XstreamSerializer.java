@@ -229,6 +229,7 @@ import org.catrobat.catroid.content.bricks.ReplaceItemInUserListBrick;
 import org.catrobat.catroid.content.bricks.ReportBrick;
 import org.catrobat.catroid.content.bricks.AddScoreBrick;
 import org.catrobat.catroid.content.bricks.HideAdBannerBrick;
+import org.catrobat.catroid.content.bricks.Keep3DObjectBrick;
 import org.catrobat.catroid.content.bricks.LoadAdBrick;
 import org.catrobat.catroid.content.bricks.LoadFromCloudBrick;
 import org.catrobat.catroid.content.bricks.LogInGameJoltBrick;
@@ -792,6 +793,7 @@ public final class XstreamSerializer {
 		xstream.alias("brick", Remove3DObjectBrick.class);
 		xstream.alias("brick", RemoveAll3DObjectsBrick.class);
 		xstream.alias("brick", Set3DVisibleBrick.class);
+		xstream.alias("brick", Keep3DObjectBrick.class);
 		xstream.alias("brick", Place3DObjectBrick.class);
 		xstream.alias("brick", Change3DPositionBrick.class);
 		xstream.alias("brick", Glide3DObjectBrick.class);

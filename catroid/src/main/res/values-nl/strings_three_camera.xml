@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">draait niet</string>
     <string name="three_top_down_turn">draait mee met het object</string>
     <string name="three_turn_to_stick">waar de stick naartoe wijst</string>
+    <string name="three_keep_at">Altijd houden op</string>
 </resources>

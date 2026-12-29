@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">نمی‌چرخد</string>
     <string name="three_top_down_turn">با شیء می‌چرخد</string>
     <string name="three_turn_to_stick">به سویی که اهرم نشان می‌دهد</string>
+    <string name="three_keep_at">همیشه نگه داشتن در</string>
 </resources>

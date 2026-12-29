@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">لا تدور</string>
     <string name="three_top_down_turn">تدور مع الكائن</string>
     <string name="three_turn_to_stick">إلى حيث تشير العصا</string>
+    <string name="three_keep_at">إبقاؤه دائمًا عند</string>
 </resources>

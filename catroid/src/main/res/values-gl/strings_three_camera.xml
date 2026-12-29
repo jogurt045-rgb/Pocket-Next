@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">non xira</string>
     <string name="three_top_down_turn">xira co obxecto</string>
     <string name="three_turn_to_stick">cara a onde apunta a panca</string>
+    <string name="three_keep_at">Manter sempre en</string>
 </resources>

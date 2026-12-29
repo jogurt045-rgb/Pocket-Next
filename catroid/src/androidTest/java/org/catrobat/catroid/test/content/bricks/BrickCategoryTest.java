@@ -183,6 +183,7 @@ import org.catrobat.catroid.content.bricks.RepeatUntilBrick;
 import org.catrobat.catroid.content.bricks.ReplaceItemInUserListBrick;
 import org.catrobat.catroid.content.bricks.AddScoreBrick;
 import org.catrobat.catroid.content.bricks.HideAdBannerBrick;
+import org.catrobat.catroid.content.bricks.Keep3DObjectBrick;
 import org.catrobat.catroid.content.bricks.LoadAdBrick;
 import org.catrobat.catroid.content.bricks.LoadFromCloudBrick;
 import org.catrobat.catroid.content.bricks.LogInGameJoltBrick;
@@ -575,6 +576,7 @@ public class BrickCategoryTest {
 						RemoveAll3DObjectsBrick.class,
 						Set3DVisibleBrick.class,
 						Place3DObjectBrick.class,
+						Keep3DObjectBrick.class,
 						Change3DPositionBrick.class,
 						Glide3DObjectBrick.class,
 						Move3DForwardBrick.class,

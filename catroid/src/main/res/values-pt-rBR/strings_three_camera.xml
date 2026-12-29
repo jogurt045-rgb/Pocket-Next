@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">não gira</string>
     <string name="three_top_down_turn">gira com o objeto</string>
     <string name="three_turn_to_stick">para onde a alavanca aponta</string>
+    <string name="three_keep_at">Manter sempre em</string>
 </resources>

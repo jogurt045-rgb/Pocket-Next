@@ -76,8 +76,13 @@ class World3D(private val models: ModelSource) {
     private var cameraTurner: Walker? = null
 
     private val turners = LinkedHashMap<Object3D, Turner>()
+    private val keepers = LinkedHashMap<Object3D, (Vector3) -> Unit>()
 
-    private class Turner(val stick: Stick, val speed: Float, val way: StickTurn)
+    private class Turner(val stick: Stick, val speed: Float, val way: StickTurn) {
+        /** Where the stick pointed to last, and how long that still counts after the stick was released. */
+        var aim = 0f
+        var rest = 0f
+    }
 
     private class Walker(val stick: Stick, val speed: Float)
 
@@ -129,6 +134,7 @@ class World3D(private val models: ModelSource) {
         val item = all.remove(id) ?: return
         walkers.remove(item)
         turners.remove(item)
+        keepers.remove(item)
         if (camera.followed === item) {
             camera.stopFollowing()
         }
@@ -138,6 +144,7 @@ class World3D(private val models: ModelSource) {
         all.clear()
         walkers.clear()
         turners.clear()
+        keepers.clear()
         camera.stopFollowing()
     }
 
@@ -190,7 +197,11 @@ class World3D(private val models: ModelSource) {
         if (speed == 0f) {
             turners.remove(item)
         } else {
-            turners[item] = Turner(stick, speed, way)
+            val old = turners[item]
+            turners[item] = Turner(stick, speed, way).apply {
+                aim = old?.aim ?: 0f
+                rest = old?.rest ?: 0f
+            }
         }
     }
 
@@ -201,6 +212,16 @@ class World3D(private val models: ModelSource) {
 
     /** A finger was moved on the screen. The distances are parts of the shorter side of the screen. */
     fun dragCamera(right: Float, up: Float) = camera.turn(right * HALF_TURN * fingerSpeed, up * HALF_TURN * fingerSpeed)
+
+    /** [place] sets the position of the object for each picture, after everything else has moved. */
+    fun keep(item: Object3D, place: (Vector3) -> Unit) {
+        keepers[item] = place
+        place(item.position)
+    }
+
+    fun stopKeeping(item: Object3D) {
+        keepers.remove(item)
+    }
 
     fun jump(item: Object3D, height: Float) {
         if (item.isOnGround) {
@@ -215,6 +236,7 @@ class World3D(private val models: ModelSource) {
             walkers.forEach { (item, walker) -> walk(item, walker, time) }
             turners.forEach { (item, turner) -> turn(item, turner, time) }
             physics.update(time)
+            keepers.forEach { (item, place) -> place(item.position) }
         }
         for (item in objects) {
             item.update(time)
@@ -255,16 +277,21 @@ class World3D(private val models: ModelSource) {
     private fun isTurnedByStick(item: Object3D): Boolean {
         val turner = turners[item] ?: return false
         turner.stick.read(input.setZero())
-        return input.len() > STICK_REST
+        return input.len() > STICK_REST || turner.rest > 0f || turner.way == StickTurn.POINT && item.playsOnce
     }
 
     private fun turn(item: Object3D, turner: Turner, delta: Float) {
         turner.stick.read(input.setZero())
         input.limit(1f)
+        val degrees = turner.speed * delta
         if (input.len() <= STICK_REST) {
+            // An attack that starts when the stick is released goes to where the player aimed.
+            if (turner.rest > 0f) {
+                turner.rest = if (item.playsOnce) AIM_TIME else turner.rest - delta
+                turnTowards(item, turner.aim, degrees)
+            }
             return
         }
-        val degrees = turner.speed * delta
         val lens = camera.camera
         when (turner.way) {
             StickTurn.FREE -> {
@@ -277,11 +304,16 @@ class World3D(private val models: ModelSource) {
                 camera.forward(forward)
                 side.set(forward).crs(Vector3.Y)
                 forward.scl(input.y).mulAdd(side, input.x)
-                val wanted = MathUtils.atan2(forward.x, forward.z) * MathUtils.radiansToDegrees
-                val way = (wanted - item.rotation.y).mod(HALF_TURN * 2).let { if (it > HALF_TURN) it - HALF_TURN * 2 else it }
-                item.rotation.y += way.coerceIn(-abs(degrees), abs(degrees))
+                turner.aim = MathUtils.atan2(forward.x, forward.z) * MathUtils.radiansToDegrees
+                turner.rest = AIM_TIME
+                turnTowards(item, turner.aim, degrees)
             }
         }
+    }
+
+    private fun turnTowards(item: Object3D, wanted: Float, degrees: Float) {
+        val way = (wanted - item.rotation.y).mod(HALF_TURN * 2).let { if (it > HALF_TURN) it - HALF_TURN * 2 else it }
+        item.rotation.y += way.coerceIn(-abs(degrees), abs(degrees))
     }
 
     private fun clearDistance(from: Vector3, direction: Vector3, limit: Float): Float {
@@ -311,6 +343,9 @@ class World3D(private val models: ModelSource) {
         const val LONGEST_STEP = 0.05f
         const val STICK_REST = 0.05f
         const val TURN_SPEED = 12f
+
+        /** Seconds in which a script can start an animation after the stick was released. */
+        const val AIM_TIME = 0.15f
         const val HALF_TURN = 180f
     }
 }

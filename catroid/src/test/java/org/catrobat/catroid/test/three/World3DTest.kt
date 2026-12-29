@@ -22,17 +22,22 @@
  */
 package org.catrobat.catroid.test.three
 
+import com.badlogic.gdx.Files
+import com.badlogic.gdx.Gdx
+import com.badlogic.gdx.files.FileHandle
 import com.badlogic.gdx.graphics.Color
 import com.badlogic.gdx.math.Vector3
 import org.catrobat.catroid.three.Appearance
 import org.catrobat.catroid.three.Behavior
 import org.catrobat.catroid.three.FollowMode
+import org.catrobat.catroid.three.Look3D
 import org.catrobat.catroid.three.Object3D
 import org.catrobat.catroid.three.Placement
 import org.catrobat.catroid.three.SceneContent
 import org.catrobat.catroid.three.SceneFile
 import org.catrobat.catroid.three.Stick
 import org.catrobat.catroid.three.StickTurn
+import org.catrobat.catroid.three.World3D
 import org.catrobat.catroid.three.model.Shape
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -45,6 +50,9 @@ import org.junit.Test
 import org.junit.rules.TemporaryFolder
 import org.junit.runner.RunWith
 import org.junit.runners.JUnit4
+import org.mockito.ArgumentMatchers.anyString
+import org.mockito.Mockito.mock
+import org.mockito.Mockito.`when`
 import java.io.File
 
 @RunWith(JUnit4::class)
@@ -277,6 +285,66 @@ class World3DTest {
         aim.setZero()
         repeat(FRAMES) { world.update(0.05f) }
         assertTrue(item.forward(Vector3()).epsilonEquals(0f, 0f, -1f, NEAR))
+    }
+
+    @Test
+    fun `a short flick of the stick is enough to aim`() {
+        val world = worldWithCamera()
+        val item = world.add("a", Appearance(Shape.CUBE))!!
+        val aim = com.badlogic.gdx.math.Vector2(1f, 0f)
+        val walk = com.badlogic.gdx.math.Vector2(0f, 0f)
+        world.walk(item, Stick { it.set(walk) }, 2f)
+        world.turn(item, Stick { it.set(aim) }, 900f, StickTurn.POINT)
+        world.update(1f / FRAMES)
+        aim.setZero()
+        walk.set(0f, 1f)
+        repeat(FRAMES / 10) { world.update(1f / FRAMES) }
+        assertTrue(item.forward(Vector3()).epsilonEquals(1f, 0f, 0f, NEAR))
+        repeat(FRAMES) { world.update(1f / FRAMES) }
+        assertTrue(item.forward(Vector3()).epsilonEquals(0f, 0f, -1f, NEAR))
+    }
+
+    @Test
+    fun `an attack goes to where the stick was aimed until its animation ends`() {
+        val world = World3D({ Samples.load("arm.glb") }).apply {
+            camera.place(0f, 0f, 10f)
+            camera.lookAt(0f, 0f, 0f)
+            update(0.01f)
+        }
+        val item = world.add("a", Appearance("arm"))!!
+        val aim = com.badlogic.gdx.math.Vector2(1f, 0f)
+        world.walk(item, Stick { it.set(0f, 1f) }, 2f)
+        world.turn(item, Stick { it.set(aim) }, 900f, StickTurn.POINT)
+        repeat(FRAMES) { world.update(1f / FRAMES) }
+        aim.setZero()
+        val animation = item.loaded.animations.first()
+        item.play(animation, false)
+        assertTrue(item.playsOnce)
+        val seconds = item.loaded.model.getAnimation(animation).duration
+        repeat((seconds * FRAMES * 0.8f).toInt()) { world.update(1f / FRAMES) }
+        val aimed = item.forward(Vector3())
+        assertTrue("$aimed", aimed.epsilonEquals(1f, 0f, 0f, NEAR))
+        item.play(animation, false)
+        repeat((seconds * FRAMES * 0.8f).toInt()) { world.update(1f / FRAMES) }
+        assertTrue("It starts from the beginning", item.playsOnce)
+        repeat((seconds * FRAMES).toInt() + FRAMES) { world.update(1f / FRAMES) }
+        assertFalse(item.playsOnce)
+        assertTrue(item.forward(Vector3()).epsilonEquals(0f, 0f, -1f, NEAR))
+    }
+
+    @Test
+    fun `the look can be put into the shader of the library`() {
+        val files = Gdx.files
+        Gdx.files = mock(Files::class.java)
+        `when`(Gdx.files.classpath(anyString())).thenAnswer { object : FileHandle(it.getArgument<String>(0), Files.FileType.Classpath) {} }
+        val shader = try {
+            Look3D.fragmentShader()
+        } finally {
+            Gdx.files = files
+        }
+        assertEquals(1, Regex("float getOldShadow\\(\\)").findAll(shader).count())
+        assertTrue(shader.lastIndexOf("float getShadow()") > shader.indexOf("float getOldShadow()"))
+        assertTrue(shader.contains("float edge = 1.0 - NdotV;"))
     }
 
     @Test

@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">neotáčí se</string>
     <string name="three_top_down_turn">otáčí se s objektem</string>
     <string name="three_turn_to_stick">tam, kam ukazuje páčka</string>
+    <string name="three_keep_at">Stále držet na</string>
 </resources>

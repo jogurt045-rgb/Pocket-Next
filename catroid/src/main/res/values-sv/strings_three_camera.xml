@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">vrider sig inte</string>
     <string name="three_top_down_turn">vrider sig med objektet</string>
     <string name="three_turn_to_stick">dit spaken pekar</string>
+    <string name="three_keep_at">Håll alltid vid</string>
 </resources>

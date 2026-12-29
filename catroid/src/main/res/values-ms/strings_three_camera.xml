@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">tidak berpusing</string>
     <string name="three_top_down_turn">berpusing bersama objek</string>
     <string name="three_turn_to_stick">ke arah yang ditunjuk kayu bedik</string>
+    <string name="three_keep_at">Sentiasa kekalkan di</string>
 </resources>

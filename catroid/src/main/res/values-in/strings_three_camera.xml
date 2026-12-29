@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">tidak berputar</string>
     <string name="three_top_down_turn">berputar bersama objek</string>
     <string name="three_turn_to_stick">ke arah yang ditunjuk tuas</string>
+    <string name="three_keep_at">Selalu pertahankan di</string>
 </resources>

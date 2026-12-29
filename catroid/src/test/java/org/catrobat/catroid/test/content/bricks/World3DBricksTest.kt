@@ -30,9 +30,13 @@ import org.catrobat.catroid.content.ActionFactory
 import org.catrobat.catroid.content.Project
 import org.catrobat.catroid.content.Scene
 import org.catrobat.catroid.content.Sprite
+import org.catrobat.catroid.content.StartScript
 import org.catrobat.catroid.content.actions.ScriptSequenceAction
 import org.catrobat.catroid.content.bricks.*
+import org.catrobat.catroid.content.bricks.IfLogicBeginBrick
+import org.catrobat.catroid.content.bricks.WaitBrick
 import org.catrobat.catroid.formulaeditor.Formula
+import org.catrobat.catroid.formulaeditor.FormulaElement
 import org.catrobat.catroid.formulaeditor.Functions
 import org.catrobat.catroid.gamepad.GamepadStick
 import org.catrobat.catroid.io.XstreamSerializer
@@ -42,6 +46,7 @@ import org.catrobat.catroid.stage.joystick.JoystickController
 import org.catrobat.catroid.stage.three.CameraTouch
 import org.catrobat.catroid.stage.three.World3DFunctions
 import org.catrobat.catroid.stage.three.WorldController
+import org.catrobat.catroid.stage.three.usesWorld3D
 import org.catrobat.catroid.test.MockUtil
 import org.catrobat.catroid.test.three.NoGraphics
 import org.catrobat.catroid.three.Appearance
@@ -252,6 +257,34 @@ class World3DBricksTest {
     }
 
     @Test
+    fun `an object is kept at a position whose formula changes`() {
+        val behind = Formula(FormulaElement(FormulaElement.ElementType.FUNCTION, Functions.THREE_X.name, null, FormulaElement(FormulaElement.ElementType.STRING, "a", null), null))
+        run(Add3DShapeBrick(text("a")), Add3DShapeBrick(text("b")), Keep3DObjectBrick(text("b"), behind, Formula(3), Formula(1)))
+        val (a, b) = listOf("a", "b").map { world.find(it)!! }
+        a.velocity.x = 6f
+        repeat(10) {
+            controller.onFrame(1f / 60)
+            assertEquals(a.position.x, b.position.x, 0f)
+        }
+        assertEquals(1f, a.position.x, NEAR)
+        assertEquals(3f, b.position.y, 0f)
+        run(Place3DObjectBrick(text("b"), Formula(-4), Formula(0), Formula(0)))
+        controller.onFrame(1f / 60)
+        assertEquals(-4f, b.position.x, 0f)
+    }
+
+    @Test
+    fun `only projects with 3D objects get smooth edges`() {
+        val project = mock(Project::class.java)
+        val script = StartScript().apply { addBrick(WaitBrick(1)) }
+        `when`(project.sceneList).thenReturn(listOf(scene))
+        `when`(scene.spriteList).thenReturn(listOf(Sprite("test").apply { addScript(script) }))
+        assertFalse(usesWorld3D(project))
+        script.addBrick(IfLogicBeginBrick().apply { addBrickToIfBranch(Add3DShapeBrick(text("a"))) })
+        assertTrue(usesWorld3D(project))
+    }
+
+    @Test
     fun `a chosen position is taken over`() {
         val brick = Place3DObjectBrick(text("a"))
         assertTrue(brick.hasOnlyNumbers())
@@ -293,7 +326,7 @@ class World3DBricksTest {
     fun `every block is saved and loaded`() {
         val xstream = XstreamSerializer.getInstance().xstream
         val bricks = CategoryBricksFactory().setupThreeCategoryList("hero", "model")
-        assertEquals(36, bricks.map { it.javaClass }.distinct().size)
+        assertEquals(37, bricks.map { it.javaClass }.distinct().size)
         bricks.forEach { brick ->
             val xml = xstream.toXML(brick)
             assertTrue(xml, xml.startsWith("<brick type=\"${brick.javaClass.simpleName}\">"))

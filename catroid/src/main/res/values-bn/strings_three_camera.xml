@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">ঘোরে না</string>
     <string name="three_top_down_turn">বস্তুর সাথে ঘোরে</string>
     <string name="three_turn_to_stick">স্টিক যেদিকে দেখায় সেদিকে</string>
+    <string name="three_keep_at">সবসময় এখানে রাখুন</string>
 </resources>

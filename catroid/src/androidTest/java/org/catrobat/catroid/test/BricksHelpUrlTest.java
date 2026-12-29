@@ -552,6 +552,8 @@ public class BricksHelpUrlTest {
 				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/RemoveAll3DObjectsBrick");
 		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Set3DVisibleBrick",
 				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Set3DVisibleBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Keep3DObjectBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Keep3DObjectBrick");
 		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Place3DObjectBrick",
 				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Place3DObjectBrick");
 		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Change3DPositionBrick",

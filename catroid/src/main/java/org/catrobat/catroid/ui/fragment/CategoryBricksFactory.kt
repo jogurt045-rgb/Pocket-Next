@@ -191,6 +191,7 @@ import org.catrobat.catroid.content.bricks.ReplaceItemInUserListBrick
 import org.catrobat.catroid.content.bricks.ReportBrick
 import org.catrobat.catroid.content.bricks.AddScoreBrick
 import org.catrobat.catroid.content.bricks.HideAdBannerBrick
+import org.catrobat.catroid.content.bricks.Keep3DObjectBrick
 import org.catrobat.catroid.content.bricks.LoadAdBrick
 import org.catrobat.catroid.content.bricks.LoadFromCloudBrick
 import org.catrobat.catroid.content.bricks.LogInGameJoltBrick
@@ -738,6 +739,7 @@ open class CategoryBricksFactory {
         RemoveAll3DObjectsBrick(),
         Set3DVisibleBrick(),
         Place3DObjectBrick(),
+        Keep3DObjectBrick(),
         Change3DPositionBrick(),
         Glide3DObjectBrick(),
         Move3DForwardBrick(),
@@ -1568,6 +1570,7 @@ open class CategoryBricksFactory {
             is Remove3DObjectBrick,
             is RemoveAll3DObjectsBrick,
             is Set3DVisibleBrick,
+            is Keep3DObjectBrick,
             is Place3DObjectBrick,
             is Change3DPositionBrick,
             is Glide3DObjectBrick,

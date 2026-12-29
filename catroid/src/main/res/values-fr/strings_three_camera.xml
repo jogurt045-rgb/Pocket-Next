@@ -31,4 +31,5 @@
     <string name="three_top_down_stay">ne tourne pas</string>
     <string name="three_top_down_turn">tourne avec l\'objet</string>
     <string name="three_turn_to_stick">là où pointe le manche</string>
+    <string name="three_keep_at">Garder toujours à</string>
 </resources>

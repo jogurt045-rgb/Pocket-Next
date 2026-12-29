@@ -55,6 +55,7 @@ import org.catrobat.catroid.io.SoundManager
 import org.catrobat.catroid.io.StageAudioFocus
 import org.catrobat.catroid.pocketmusic.mididriver.MidiSoundManager
 import org.catrobat.catroid.stage.three.DepthBuffer
+import org.catrobat.catroid.stage.three.usesWorld3D
 import org.catrobat.catroid.ui.dialogs.StageDialog
 import org.catrobat.catroid.ui.runtimepermissions.RequiresPermissionTask
 import org.koin.java.KoinJavaComponent.get
@@ -66,6 +67,7 @@ object StageLifeCycleController {
     private const val TAG = "StageLifeCycleController"
     private const val REQUEST_PERMISSIONS_STAGE_RESOURCE_CREATE = 601
     private const val COLOR_CHANNEL_BITS = 8
+    private const val SMOOTH_EDGES = 4
 
     private val bluetoothResources = setOf(
         Brick.BLUETOOTH_LEGO_NXT,
@@ -107,6 +109,8 @@ object StageLifeCycleController {
             b = COLOR_CHANNEL_BITS
             a = COLOR_CHANNEL_BITS
             depth = DepthBuffer.bits
+            // Smooth edges cost time, so only projects with 3D objects get them. Pictures do not need them.
+            numSamples = if (usesWorld3D(project)) SMOOTH_EDGES else 0
         }
         stageActivity.configuration = configuration
         if (project.isCastProject) {

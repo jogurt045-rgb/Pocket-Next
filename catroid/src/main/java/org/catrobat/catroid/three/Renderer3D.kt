@@ -38,7 +38,6 @@ import net.mgsx.gltf.scene3d.lights.DirectionalLightEx
 import net.mgsx.gltf.scene3d.lights.DirectionalShadowLight
 import net.mgsx.gltf.scene3d.scene.SceneManager
 import net.mgsx.gltf.scene3d.shaders.PBRShaderProvider
-import net.mgsx.gltf.scene3d.utils.IBLBuilder
 
 /** The part of the screen that shows the world, in pixels from the lower left corner. */
 data class ScreenArea(val x: Int, val y: Int, val width: Int, val height: Int)
@@ -59,6 +58,7 @@ class Renderer3D : Disposable {
             numDirectionalLights = 1
             numPointLights = MAX_POINT_LIGHTS
             numSpotLights = 0
+            fragmentShader = Look3D.fragmentShader()
         }
         val depth = PBRShaderProvider.createDefaultDepthConfig().apply {
             numBones = MAX_BONES
@@ -66,7 +66,7 @@ class Renderer3D : Disposable {
         manager = SceneManager(PBRShaderProvider.createDefault(shaders), PBRShaderProvider.createDefaultDepth(depth))
         sun.direction.set(-0.5f, -1f, -0.5f).nor()
         sun.color.set(Color.WHITE)
-        val sky = IBLBuilder.createOutdoor(sun)
+        val sky = Look3D.createStudio(sun)
         val diffuse = sky.buildIrradianceMap(DIFFUSE_PIXELS)
         val specular = sky.buildRadianceMap(SPECULAR_LEVELS)
         sky.dispose()

@@ -66,6 +66,10 @@ class Object3D(val id: String, val appearance: Appearance, val loaded: LoadedMod
         private set
     private var playing = ""
 
+    /** Whether an animation that was chosen is shown that does not start again. */
+    internal val playsOnce: Boolean
+        get() = animation.isNotEmpty() && scene.animationController?.current?.let { it.loopCount >= 0 && it.time < it.duration } == true
+
     private val originals = loaded.model.materials.associateBy { it.id }
     private val shownColor = Color(Color.WHITE)
     private val transform = Matrix4()
@@ -145,7 +149,11 @@ class Object3D(val id: String, val appearance: Appearance, val loaded: LoadedMod
         playing = name
         scene.animationController?.apply {
             paused = false
-            animate(name, if (loop) -1 else 1, 1f, null, if (current == null) 0f else TRANSITION)
+            val started = animate(name, if (loop) -1 else 1, 1f, null, if (current == null) 0f else TRANSITION)
+            if (!loop) {
+                // The library goes on where an animation is if the same one is shown already.
+                started?.time = 0f
+            }
         }
     }
 

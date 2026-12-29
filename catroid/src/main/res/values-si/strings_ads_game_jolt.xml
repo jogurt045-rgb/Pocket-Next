@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_ad">දැන්වීම්</string>
+    <string name="brick_show_video_ad">වීඩියෝව දැන්වීමක් ලෙස පෙන්වන්න</string>
+    <string name="video_ad_cross">කතිරය මෙයට පසු</string>
+    <string name="brick_set_up_admob">AdMob සකසන්න</string>
+    <string name="ad_app_id">යෙදුම් ID</string>
+    <string name="ad_children">ළමයින් සඳහා</string>
+    <string name="ad_everyone">සැමට</string>
+    <string name="brick_show_ad_banner">AdMob බැනරය පෙන්වන්න</string>
+    <string name="ad_unit">දැන්වීම් ඒකක ID</string>
+    <string name="ad_top">ඉහළින්</string>
+    <string name="ad_bottom">පහළින්</string>
+    <string name="brick_hide_ad_banner">AdMob බැනරය සඟවන්න</string>
+    <string name="brick_load_ad">AdMob දැන්වීම පූරණය කරන්න</string>
+    <string name="ad_full_screen">පූර්ණ තිරය</string>
+    <string name="ad_rewarded">ත්‍යාගය සමඟ</string>
+    <string name="brick_show_ad">AdMob දැන්වීම පෙන්වන්න</string>
+    <string name="ad_reward_result">ත්‍යාගය ලැබුණොත් 1 සුරකින්න</string>
+    <string name="brick_show_ad_privacy">දැන්වීම් පෞද්ගලිකත්වය පෙන්වන්න</string>
+    <string name="ad_test_hint">මේවා පරීක්ෂණ දැන්වීම්. ඔබේ සැබෑ දැන්වීම් තැනූ APK හි දිස්වේ.</string>
+    <string name="ad_failed">දැන්වීම පෙන්විය නොහැක: %1$s</string>
+    <string name="brick_set_up_game_jolt">Game Jolt සකසන්න</string>
+    <string name="game_jolt_game_id">ක්‍රීඩා ID</string>
+    <string name="game_jolt_private_key">පුද්ගලික යතුර</string>
+    <string name="brick_log_in_game_jolt">Game Jolt වෙත පිවිසෙන්න</string>
+    <string name="brick_show_game_jolt_login">Game Jolt පිවිසුම් කවුළුව පෙන්වන්න</string>
+    <string name="brick_log_out_game_jolt">Game Jolt වෙතින් ඉවත් වන්න</string>
+    <string name="game_jolt_token">ක්‍රීඩා ටෝකනය</string>
+    <string name="game_jolt_token_hint">ක්‍රීඩා ටෝකනය ඔබේ Game Jolt පැතිකඩ මෙනුවේ ඇත.</string>
+    <string name="brick_unlock_trophy">කුසලානය අගුළු හරින්න</string>
+    <string name="brick_take_back_trophy">කුසලානය ආපසු ගන්න</string>
+    <string name="brick_show_trophies">කුසලාන පෙන්වන්න</string>
+    <string name="brick_add_score">ලකුණු ප්‍රමුඛ පුවරුවට එක් කරන්න</string>
+    <string name="brick_show_leaderboard">ප්‍රමුඛ පුවරුව පෙන්වන්න</string>
+    <string name="game_jolt_table_id">පුවරු ID</string>
+    <string name="brick_store_score">ප්‍රමුඛ පුවරුවෙන් සුරකින්න</string>
+    <string name="game_jolt_score">ලකුණු</string>
+    <string name="game_jolt_player">ක්‍රීඩකයා</string>
+    <string name="game_jolt_place">ස්ථානය</string>
+    <string name="brick_save_in_cloud">Game Jolt වලාකුළේ සුරකින්න</string>
+    <string name="brick_load_from_cloud">Game Jolt වලාකුළෙන් පූරණය කරන්න</string>
+    <string name="game_jolt_key">යතුර</string>
+    <string name="game_jolt_own_data">මෙම ක්‍රීඩකයාට</string>
+    <string name="game_jolt_shared_data">සියලු ක්‍රීඩකයන්ට</string>
+    <string name="brick_store_game_jolt_player">Game Jolt ක්‍රීඩක නම සුරකින්න</string>
+    <string name="game_jolt_log_in_first">පළමුව Game Jolt වෙත පිවිසෙන්න.</string>
+    <string name="game_jolt_set_up_first">පළමුව ක්‍රීඩා ID සහ පුද්ගලික යතුර සමඟ Game Jolt සකසන්න.</string>
+</resources>

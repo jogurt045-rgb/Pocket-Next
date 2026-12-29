@@ -181,7 +181,28 @@ import org.catrobat.catroid.content.bricks.RemoveAll3DObjectsBrick;
 import org.catrobat.catroid.content.bricks.RepeatBrick;
 import org.catrobat.catroid.content.bricks.RepeatUntilBrick;
 import org.catrobat.catroid.content.bricks.ReplaceItemInUserListBrick;
+import org.catrobat.catroid.content.bricks.AddScoreBrick;
+import org.catrobat.catroid.content.bricks.HideAdBannerBrick;
+import org.catrobat.catroid.content.bricks.LoadAdBrick;
+import org.catrobat.catroid.content.bricks.LoadFromCloudBrick;
+import org.catrobat.catroid.content.bricks.LogInGameJoltBrick;
+import org.catrobat.catroid.content.bricks.LogOutGameJoltBrick;
 import org.catrobat.catroid.content.bricks.Reset3DWorldBrick;
+import org.catrobat.catroid.content.bricks.SaveInCloudBrick;
+import org.catrobat.catroid.content.bricks.SetUpAdMobBrick;
+import org.catrobat.catroid.content.bricks.SetUpGameJoltBrick;
+import org.catrobat.catroid.content.bricks.ShowAdBannerBrick;
+import org.catrobat.catroid.content.bricks.ShowAdPrivacyBrick;
+import org.catrobat.catroid.content.bricks.ShowFullScreenAdBrick;
+import org.catrobat.catroid.content.bricks.ShowGameJoltLoginBrick;
+import org.catrobat.catroid.content.bricks.ShowLeaderboardBrick;
+import org.catrobat.catroid.content.bricks.ShowRewardedAdBrick;
+import org.catrobat.catroid.content.bricks.ShowTrophiesBrick;
+import org.catrobat.catroid.content.bricks.ShowVideoAdBrick;
+import org.catrobat.catroid.content.bricks.StoreGameJoltPlayerBrick;
+import org.catrobat.catroid.content.bricks.StoreScoreBrick;
+import org.catrobat.catroid.content.bricks.TakeBackTrophyBrick;
+import org.catrobat.catroid.content.bricks.UnlockTrophyBrick;
 import org.catrobat.catroid.content.bricks.ResetJoystickBrick;
 import org.catrobat.catroid.content.bricks.ResetTimerBrick;
 import org.catrobat.catroid.content.bricks.ResumeVideoBrick;
@@ -572,6 +593,27 @@ public class BrickCategoryTest {
 						Set3DShadowsBrick.class,
 						Set3DGravityBrick.class,
 						Reset3DWorldBrick.class)},
+				{"Ads", Arrays.asList(ShowVideoAdBrick.class,
+						SetUpAdMobBrick.class,
+						ShowAdBannerBrick.class,
+						HideAdBannerBrick.class,
+						LoadAdBrick.class,
+						ShowFullScreenAdBrick.class,
+						ShowRewardedAdBrick.class,
+						ShowAdPrivacyBrick.class)},
+				{"Game Jolt", Arrays.asList(SetUpGameJoltBrick.class,
+						ShowGameJoltLoginBrick.class,
+						LogInGameJoltBrick.class,
+						LogOutGameJoltBrick.class,
+						StoreGameJoltPlayerBrick.class,
+						UnlockTrophyBrick.class,
+						TakeBackTrophyBrick.class,
+						ShowTrophiesBrick.class,
+						AddScoreBrick.class,
+						ShowLeaderboardBrick.class,
+						StoreScoreBrick.class,
+						SaveInCloudBrick.class,
+						LoadFromCloudBrick.class)},
 				{"Sound", Arrays.asList(PlaySoundBrick.class,
 						PlaySoundAndWaitBrick.class,
 						PlaySoundAtBrick.class,

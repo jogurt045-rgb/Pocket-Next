@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_ad">Werbung</string>
+    <string name="brick_show_video_ad">Zeige Video als Werbung</string>
+    <string name="video_ad_cross">Kreuz nach</string>
+    <string name="brick_set_up_admob">Richte AdMob ein</string>
+    <string name="ad_app_id">App-ID</string>
+    <string name="ad_children">für Kinder</string>
+    <string name="ad_everyone">für alle</string>
+    <string name="brick_show_ad_banner">Zeige AdMob-Banner</string>
+    <string name="ad_unit">Anzeigenblock-ID</string>
+    <string name="ad_top">oben</string>
+    <string name="ad_bottom">unten</string>
+    <string name="brick_hide_ad_banner">Verstecke AdMob-Banner</string>
+    <string name="brick_load_ad">Lade AdMob-Werbung</string>
+    <string name="ad_full_screen">Vollbild</string>
+    <string name="ad_rewarded">mit Belohnung</string>
+    <string name="brick_show_ad">Zeige AdMob-Werbung</string>
+    <string name="ad_reward_result">Speichere 1, wenn Belohnung verdient</string>
+    <string name="brick_show_ad_privacy">Zeige Datenschutz der Werbung</string>
+    <string name="ad_test_hint">Das ist Testwerbung. Deine echte Werbung erscheint in der gebauten APK.</string>
+    <string name="ad_failed">Die Werbung kann nicht gezeigt werden: %1$s</string>
+    <string name="brick_set_up_game_jolt">Richte Game Jolt ein</string>
+    <string name="game_jolt_game_id">Spiel-ID</string>
+    <string name="game_jolt_private_key">Privater Schlüssel</string>
+    <string name="brick_log_in_game_jolt">Bei Game Jolt anmelden</string>
+    <string name="brick_show_game_jolt_login">Zeige Anmeldefenster von Game Jolt</string>
+    <string name="brick_log_out_game_jolt">Von Game Jolt abmelden</string>
+    <string name="game_jolt_token">Spiel-Token</string>
+    <string name="game_jolt_token_hint">Du findest dein Spiel-Token im Menü deines Game-Jolt-Profils.</string>
+    <string name="brick_unlock_trophy">Schalte Trophäe frei</string>
+    <string name="brick_take_back_trophy">Nimm Trophäe zurück</string>
+    <string name="brick_show_trophies">Zeige Trophäen</string>
+    <string name="brick_add_score">Trage in Bestenliste ein</string>
+    <string name="brick_show_leaderboard">Zeige Bestenliste</string>
+    <string name="game_jolt_table_id">Bestenlisten-ID</string>
+    <string name="brick_store_score">Speichere aus Bestenliste</string>
+    <string name="game_jolt_score">Punkte</string>
+    <string name="game_jolt_player">Spieler</string>
+    <string name="game_jolt_place">Platz</string>
+    <string name="brick_save_in_cloud">Speichere in Game-Jolt-Cloud</string>
+    <string name="brick_load_from_cloud">Lade aus Game-Jolt-Cloud</string>
+    <string name="game_jolt_key">Schlüssel</string>
+    <string name="game_jolt_own_data">für diesen Spieler</string>
+    <string name="game_jolt_shared_data">für alle Spieler</string>
+    <string name="brick_store_game_jolt_player">Speichere Spielernamen von Game Jolt</string>
+    <string name="game_jolt_log_in_first">Melde dich zuerst bei Game Jolt an.</string>
+    <string name="game_jolt_set_up_first">Richte zuerst Game Jolt mit Spiel-ID und privatem Schlüssel ein.</string>
+</resources>

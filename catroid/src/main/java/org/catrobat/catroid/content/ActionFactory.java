@@ -173,6 +173,8 @@ import org.catrobat.catroid.content.actions.StartEngraveAction;
 import org.catrobat.catroid.content.actions.StartListeningAction;
 import org.catrobat.catroid.content.actions.StartPlotAction;
 import org.catrobat.catroid.content.actions.StitchAction;
+import org.catrobat.catroid.content.actions.StageTask;
+import org.catrobat.catroid.content.actions.StageTaskAction;
 import org.catrobat.catroid.content.actions.StopAllScriptsAction;
 import org.catrobat.catroid.content.actions.StopAllSoundsAction;
 import org.catrobat.catroid.content.actions.StopCutAction;
@@ -1714,6 +1716,13 @@ public class ActionFactory extends Actions {
 		action.setScope(new Scope(ProjectManager.getInstance().getCurrentProject(), sprite, sequence));
 		action.setVideoId(videoId);
 		action.setCommand(command);
+		return action;
+	}
+
+	public Action createStageTaskAction(Sprite sprite, SequenceAction sequence, StageTask task) {
+		StageTaskAction action = action(StageTaskAction.class);
+		action.setScope(new Scope(ProjectManager.getInstance().getCurrentProject(), sprite, sequence));
+		action.setTask(task);
 		return action;
 	}
 

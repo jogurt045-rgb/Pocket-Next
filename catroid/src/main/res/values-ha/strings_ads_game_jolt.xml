@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_ad">Tallace-tallace</string>
+    <string name="brick_show_video_ad">Nuna bidiyo a matsayin talla</string>
+    <string name="video_ad_cross">Alamar X bayan</string>
+    <string name="brick_set_up_admob">Saita AdMob</string>
+    <string name="ad_app_id">ID na manhaja</string>
+    <string name="ad_children">don yara</string>
+    <string name="ad_everyone">don kowa</string>
+    <string name="brick_show_ad_banner">Nuna tutar AdMob</string>
+    <string name="ad_unit">ID na sashen talla</string>
+    <string name="ad_top">a sama</string>
+    <string name="ad_bottom">a ƙasa</string>
+    <string name="brick_hide_ad_banner">Ɓoye tutar AdMob</string>
+    <string name="brick_load_ad">Loda tallan AdMob</string>
+    <string name="ad_full_screen">cikakken allo</string>
+    <string name="ad_rewarded">tare da lada</string>
+    <string name="brick_show_ad">Nuna tallan AdMob</string>
+    <string name="ad_reward_result">Ajiye 1 idan an sami lada</string>
+    <string name="brick_show_ad_privacy">Nuna sirrin tallace-tallace</string>
+    <string name="ad_test_hint">Waɗannan tallan gwaji ne. Tallanku na gaske zai bayyana a APK da aka gina.</string>
+    <string name="ad_failed">Ba a iya nuna tallan ba: %1$s</string>
+    <string name="brick_set_up_game_jolt">Saita Game Jolt</string>
+    <string name="game_jolt_game_id">ID na wasa</string>
+    <string name="game_jolt_private_key">Maɓallin sirri</string>
+    <string name="brick_log_in_game_jolt">Shiga Game Jolt</string>
+    <string name="brick_show_game_jolt_login">Nuna tagar shiga Game Jolt</string>
+    <string name="brick_log_out_game_jolt">Fita daga Game Jolt</string>
+    <string name="game_jolt_token">Alamar wasa</string>
+    <string name="game_jolt_token_hint">Alamar wasa tana cikin menu na bayanan ku na Game Jolt.</string>
+    <string name="brick_unlock_trophy">Buɗe kofi</string>
+    <string name="brick_take_back_trophy">Karɓe kofi</string>
+    <string name="brick_show_trophies">Nuna kofuna</string>
+    <string name="brick_add_score">Ƙara maki a jadawali</string>
+    <string name="brick_show_leaderboard">Nuna jadawalin gwarzaye</string>
+    <string name="game_jolt_table_id">ID na jadawali</string>
+    <string name="brick_store_score">Ajiye daga jadawali</string>
+    <string name="game_jolt_score">maki</string>
+    <string name="game_jolt_player">ɗan wasa</string>
+    <string name="game_jolt_place">Matsayi</string>
+    <string name="brick_save_in_cloud">Ajiye a gajimaren Game Jolt</string>
+    <string name="brick_load_from_cloud">Loda daga gajimaren Game Jolt</string>
+    <string name="game_jolt_key">Maɓalli</string>
+    <string name="game_jolt_own_data">don wannan ɗan wasa</string>
+    <string name="game_jolt_shared_data">don duk \'yan wasa</string>
+    <string name="brick_store_game_jolt_player">Ajiye sunan ɗan wasan Game Jolt</string>
+    <string name="game_jolt_log_in_first">Fara shiga Game Jolt.</string>
+    <string name="game_jolt_set_up_first">Fara saita Game Jolt da ID na wasa da maɓallin sirri.</string>
+</resources>

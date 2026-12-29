@@ -189,7 +189,28 @@ import org.catrobat.catroid.content.bricks.RepeatBrick
 import org.catrobat.catroid.content.bricks.RepeatUntilBrick
 import org.catrobat.catroid.content.bricks.ReplaceItemInUserListBrick
 import org.catrobat.catroid.content.bricks.ReportBrick
+import org.catrobat.catroid.content.bricks.AddScoreBrick
+import org.catrobat.catroid.content.bricks.HideAdBannerBrick
+import org.catrobat.catroid.content.bricks.LoadAdBrick
+import org.catrobat.catroid.content.bricks.LoadFromCloudBrick
+import org.catrobat.catroid.content.bricks.LogInGameJoltBrick
+import org.catrobat.catroid.content.bricks.LogOutGameJoltBrick
 import org.catrobat.catroid.content.bricks.Reset3DWorldBrick
+import org.catrobat.catroid.content.bricks.SaveInCloudBrick
+import org.catrobat.catroid.content.bricks.SetUpAdMobBrick
+import org.catrobat.catroid.content.bricks.SetUpGameJoltBrick
+import org.catrobat.catroid.content.bricks.ShowAdBannerBrick
+import org.catrobat.catroid.content.bricks.ShowAdPrivacyBrick
+import org.catrobat.catroid.content.bricks.ShowFullScreenAdBrick
+import org.catrobat.catroid.content.bricks.ShowGameJoltLoginBrick
+import org.catrobat.catroid.content.bricks.ShowLeaderboardBrick
+import org.catrobat.catroid.content.bricks.ShowRewardedAdBrick
+import org.catrobat.catroid.content.bricks.ShowTrophiesBrick
+import org.catrobat.catroid.content.bricks.ShowVideoAdBrick
+import org.catrobat.catroid.content.bricks.StoreGameJoltPlayerBrick
+import org.catrobat.catroid.content.bricks.StoreScoreBrick
+import org.catrobat.catroid.content.bricks.TakeBackTrophyBrick
+import org.catrobat.catroid.content.bricks.UnlockTrophyBrick
 import org.catrobat.catroid.content.bricks.ResetJoystickBrick
 import org.catrobat.catroid.content.bricks.ResetTimerBrick
 import org.catrobat.catroid.content.bricks.ResumeVideoBrick
@@ -367,6 +388,8 @@ open class CategoryBricksFactory {
             context.getString(R.string.category_video) -> return setupVideoCategoryList(defaultVideoId())
             context.getString(R.string.category_three) ->
                 return setupThreeCategoryList(defaultObject3DId(), defaultFile3DId())
+            context.getString(R.string.category_ad) -> return setupAdCategoryList(defaultVideoId())
+            context.getString(R.string.category_game_jolt) -> return setupGameJoltCategoryList()
             context.getString(R.string.category_sound) -> return setupSoundCategoryList(context)
             context.getString(R.string.category_looks) -> return setupLooksCategoryList(
                 context,
@@ -667,6 +690,35 @@ open class CategoryBricksFactory {
             brick.setFormulaWithBrickField(BrickField.VIDEO_ID, Formula(videoId))
         }
     }
+
+    @VisibleForTesting
+    fun setupAdCategoryList(videoId: String): List<Brick> = listOf(
+        ShowVideoAdBrick(Formula(videoId)),
+        SetUpAdMobBrick(),
+        ShowAdBannerBrick(),
+        HideAdBannerBrick(),
+        LoadAdBrick(),
+        ShowFullScreenAdBrick(),
+        ShowRewardedAdBrick(),
+        ShowAdPrivacyBrick()
+    )
+
+    @VisibleForTesting
+    fun setupGameJoltCategoryList(): List<Brick> = listOf(
+        SetUpGameJoltBrick(),
+        ShowGameJoltLoginBrick(),
+        LogInGameJoltBrick(),
+        LogOutGameJoltBrick(),
+        StoreGameJoltPlayerBrick(),
+        UnlockTrophyBrick(),
+        TakeBackTrophyBrick(),
+        ShowTrophiesBrick(),
+        AddScoreBrick(),
+        ShowLeaderboardBrick(),
+        StoreScoreBrick(),
+        SaveInCloudBrick(),
+        LoadFromCloudBrick()
+    )
 
     @VisibleForTesting
     fun setupThreeCategoryList(objectId: String, fileId: String): List<Brick> = listOf(
@@ -1530,6 +1582,27 @@ open class CategoryBricksFactory {
             is Set3DShadowsBrick,
             is Set3DGravityBrick,
             is Reset3DWorldBrick -> category = res.getString(R.string.category_three)
+            is ShowVideoAdBrick,
+            is SetUpAdMobBrick,
+            is ShowAdBannerBrick,
+            is HideAdBannerBrick,
+            is LoadAdBrick,
+            is ShowFullScreenAdBrick,
+            is ShowRewardedAdBrick,
+            is ShowAdPrivacyBrick -> category = res.getString(R.string.category_ad)
+            is SetUpGameJoltBrick,
+            is ShowGameJoltLoginBrick,
+            is LogInGameJoltBrick,
+            is LogOutGameJoltBrick,
+            is StoreGameJoltPlayerBrick,
+            is UnlockTrophyBrick,
+            is TakeBackTrophyBrick,
+            is ShowTrophiesBrick,
+            is AddScoreBrick,
+            is ShowLeaderboardBrick,
+            is StoreScoreBrick,
+            is SaveInCloudBrick,
+            is LoadFromCloudBrick -> category = res.getString(R.string.category_game_jolt)
             is WhenStageExitedBrick -> category = res.getString(R.string.category_event)
         }
 

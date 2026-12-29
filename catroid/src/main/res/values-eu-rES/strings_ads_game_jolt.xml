@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_ad">Iragarkiak</string>
+    <string name="brick_show_video_ad">Erakutsi bideoa iragarki gisa</string>
+    <string name="video_ad_cross">Gurutzea ondoren</string>
+    <string name="brick_set_up_admob">Konfiguratu AdMob</string>
+    <string name="ad_app_id">Aplikazioaren IDa</string>
+    <string name="ad_children">haurrentzat</string>
+    <string name="ad_everyone">denentzat</string>
+    <string name="brick_show_ad_banner">Erakutsi AdMob bannerra</string>
+    <string name="ad_unit">Iragarki-unitatearen IDa</string>
+    <string name="ad_top">goian</string>
+    <string name="ad_bottom">behean</string>
+    <string name="brick_hide_ad_banner">Ezkutatu AdMob bannerra</string>
+    <string name="brick_load_ad">Kargatu AdMob iragarkia</string>
+    <string name="ad_full_screen">pantaila osoa</string>
+    <string name="ad_rewarded">sariarekin</string>
+    <string name="brick_show_ad">Erakutsi AdMob iragarkia</string>
+    <string name="ad_reward_result">Gorde 1 saria irabazi bada</string>
+    <string name="brick_show_ad_privacy">Erakutsi iragarkien pribatutasuna</string>
+    <string name="ad_test_hint">Probako iragarkiak dira. Benetako iragarkiak sortutako APKan agertzen dira.</string>
+    <string name="ad_failed">Ezin da iragarkia erakutsi: %1$s</string>
+    <string name="brick_set_up_game_jolt">Konfiguratu Game Jolt</string>
+    <string name="game_jolt_game_id">Jokoaren IDa</string>
+    <string name="game_jolt_private_key">Gako pribatua</string>
+    <string name="brick_log_in_game_jolt">Hasi saioa Game Jolt-en</string>
+    <string name="brick_show_game_jolt_login">Erakutsi Game Jolt-eko saio-leihoa</string>
+    <string name="brick_log_out_game_jolt">Itxi Game Jolt-eko saioa</string>
+    <string name="game_jolt_token">Joko-tokena</string>
+    <string name="game_jolt_token_hint">Joko-tokena zure Game Jolt profileko menuan dago.</string>
+    <string name="brick_unlock_trophy">Desblokeatu garaikurra</string>
+    <string name="brick_take_back_trophy">Kendu garaikurra</string>
+    <string name="brick_show_trophies">Erakutsi garaikurrak</string>
+    <string name="brick_add_score">Gehitu puntuak sailkapenari</string>
+    <string name="brick_show_leaderboard">Erakutsi sailkapena</string>
+    <string name="game_jolt_table_id">Sailkapenaren IDa</string>
+    <string name="brick_store_score">Gorde sailkapenetik</string>
+    <string name="game_jolt_score">puntuak</string>
+    <string name="game_jolt_player">jokalaria</string>
+    <string name="game_jolt_place">Postua</string>
+    <string name="brick_save_in_cloud">Gorde Game Jolt hodeian</string>
+    <string name="brick_load_from_cloud">Kargatu Game Jolt hodeitik</string>
+    <string name="game_jolt_key">Gakoa</string>
+    <string name="game_jolt_own_data">jokalari honentzat</string>
+    <string name="game_jolt_shared_data">jokalari guztientzat</string>
+    <string name="brick_store_game_jolt_player">Gorde Game Jolt jokalariaren izena</string>
+    <string name="game_jolt_log_in_first">Lehenik hasi saioa Game Jolt-en.</string>
+    <string name="game_jolt_set_up_first">Lehenik konfiguratu Game Jolt jokoaren IDarekin eta gako pribatuarekin.</string>
+</resources>

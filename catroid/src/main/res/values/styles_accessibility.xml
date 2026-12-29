@@ -92,6 +92,8 @@
         <item name="icon_joystick">@drawable/ic_joystick_neg</item>
         <item name="icon_video">@drawable/ic_video_neg</item>
         <item name="icon_three">@drawable/ic_three_neg</item>
+        <item name="icon_ad">@drawable/ic_ad_neg</item>
+        <item name="icon_game_jolt">@drawable/ic_game_jolt_neg</item>
         <item name="icon_sound">@drawable/ic_sound_neg</item>
         <item name="icon_arduino">@drawable/ic_arduino_neg</item>
         <item name="icon_event">@drawable/ic_event_neg</item>

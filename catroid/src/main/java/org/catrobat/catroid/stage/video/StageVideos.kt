@@ -41,6 +41,9 @@ object StageVideos {
         return file
     }
 
+    /** Tells the user that the project has no video with the ID [id]. */
+    fun reportMissing(id: String) = report(id, VideoController.Problem.MISSING)
+
     private fun report(id: String, problem: VideoController.Problem) {
         val activity = activeStage() ?: return
         val message = when (problem) {

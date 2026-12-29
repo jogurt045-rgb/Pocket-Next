@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_ad">Advertenties</string>
+    <string name="brick_show_video_ad">Toon video als advertentie</string>
+    <string name="video_ad_cross">Kruisje na</string>
+    <string name="brick_set_up_admob">Stel AdMob in</string>
+    <string name="ad_app_id">App-ID</string>
+    <string name="ad_children">voor kinderen</string>
+    <string name="ad_everyone">voor iedereen</string>
+    <string name="brick_show_ad_banner">Toon AdMob-banner</string>
+    <string name="ad_unit">Advertentieblok-ID</string>
+    <string name="ad_top">bovenaan</string>
+    <string name="ad_bottom">onderaan</string>
+    <string name="brick_hide_ad_banner">Verberg AdMob-banner</string>
+    <string name="brick_load_ad">Laad AdMob-advertentie</string>
+    <string name="ad_full_screen">volledig scherm</string>
+    <string name="ad_rewarded">met beloning</string>
+    <string name="brick_show_ad">Toon AdMob-advertentie</string>
+    <string name="ad_reward_result">Bewaar 1 als beloning verdiend is</string>
+    <string name="brick_show_ad_privacy">Toon privacy van advertenties</string>
+    <string name="ad_test_hint">Dit zijn testadvertenties. Je echte advertenties staan in de gebouwde APK.</string>
+    <string name="ad_failed">De advertentie kan niet worden getoond: %1$s</string>
+    <string name="brick_set_up_game_jolt">Stel Game Jolt in</string>
+    <string name="game_jolt_game_id">Spel-ID</string>
+    <string name="game_jolt_private_key">Privésleutel</string>
+    <string name="brick_log_in_game_jolt">Log in bij Game Jolt</string>
+    <string name="brick_show_game_jolt_login">Toon inlogvenster van Game Jolt</string>
+    <string name="brick_log_out_game_jolt">Log uit bij Game Jolt</string>
+    <string name="game_jolt_token">Speltoken</string>
+    <string name="game_jolt_token_hint">Je vindt je speltoken in het menu van je Game Jolt-profiel.</string>
+    <string name="brick_unlock_trophy">Ontgrendel trofee</string>
+    <string name="brick_take_back_trophy">Neem trofee terug</string>
+    <string name="brick_show_trophies">Toon trofeeën</string>
+    <string name="brick_add_score">Voeg score toe aan ranglijst</string>
+    <string name="brick_show_leaderboard">Toon ranglijst</string>
+    <string name="game_jolt_table_id">Ranglijst-ID</string>
+    <string name="brick_store_score">Bewaar uit ranglijst</string>
+    <string name="game_jolt_score">score</string>
+    <string name="game_jolt_player">speler</string>
+    <string name="game_jolt_place">Plaats</string>
+    <string name="brick_save_in_cloud">Bewaar in Game Jolt-cloud</string>
+    <string name="brick_load_from_cloud">Laad uit Game Jolt-cloud</string>
+    <string name="game_jolt_key">Sleutel</string>
+    <string name="game_jolt_own_data">voor deze speler</string>
+    <string name="game_jolt_shared_data">voor alle spelers</string>
+    <string name="brick_store_game_jolt_player">Bewaar spelersnaam van Game Jolt</string>
+    <string name="game_jolt_log_in_first">Log eerst in bij Game Jolt.</string>
+    <string name="game_jolt_set_up_first">Stel Game Jolt eerst in met je spel-ID en privésleutel.</string>
+</resources>

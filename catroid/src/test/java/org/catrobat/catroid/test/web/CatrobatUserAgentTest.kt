@@ -49,7 +49,7 @@ class CatrobatUserAgentTest {
         client.newCall(Request.Builder().url(server.url("/api/projects/x/catrobat")).head().build())
             .execute().close()
 
-        val userAgent = server.takeRequest().getHeader("User-Agent")
+        val userAgent = server.takeRequest().getHeader("User-Agent").orEmpty()
         assertEquals(CatrobatWebClient.USER_AGENT, userAgent)
         // Unit tests run the debug build: Catroweb shows its debug uploads only to this marker.
         assertTrue(userAgent, userAgent.contains(" BuildType/debug"))

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_ad">Reklam</string>
+    <string name="brick_show_video_ad">Visa video som reklam</string>
+    <string name="video_ad_cross">Kryss efter</string>
+    <string name="brick_set_up_admob">Ställ in AdMob</string>
+    <string name="ad_app_id">App-ID</string>
+    <string name="ad_children">för barn</string>
+    <string name="ad_everyone">för alla</string>
+    <string name="brick_show_ad_banner">Visa AdMob-banner</string>
+    <string name="ad_unit">Annonsenhets-ID</string>
+    <string name="ad_top">högst upp</string>
+    <string name="ad_bottom">längst ner</string>
+    <string name="brick_hide_ad_banner">Dölj AdMob-banner</string>
+    <string name="brick_load_ad">Ladda AdMob-reklam</string>
+    <string name="ad_full_screen">helskärm</string>
+    <string name="ad_rewarded">med belöning</string>
+    <string name="brick_show_ad">Visa AdMob-reklam</string>
+    <string name="ad_reward_result">Spara 1 om belöningen tjänats</string>
+    <string name="brick_show_ad_privacy">Visa sekretess för reklam</string>
+    <string name="ad_test_hint">Det här är testreklam. Din riktiga reklam visas i den byggda APK:n.</string>
+    <string name="ad_failed">Reklamen kan inte visas: %1$s</string>
+    <string name="brick_set_up_game_jolt">Ställ in Game Jolt</string>
+    <string name="game_jolt_game_id">Spel-ID</string>
+    <string name="game_jolt_private_key">Privat nyckel</string>
+    <string name="brick_log_in_game_jolt">Logga in på Game Jolt</string>
+    <string name="brick_show_game_jolt_login">Visa inloggning till Game Jolt</string>
+    <string name="brick_log_out_game_jolt">Logga ut från Game Jolt</string>
+    <string name="game_jolt_token">Speltoken</string>
+    <string name="game_jolt_token_hint">Du hittar din speltoken i menyn på din Game Jolt-profil.</string>
+    <string name="brick_unlock_trophy">Lås upp trofé</string>
+    <string name="brick_take_back_trophy">Ta tillbaka trofé</string>
+    <string name="brick_show_trophies">Visa troféer</string>
+    <string name="brick_add_score">Lägg till poäng på topplistan</string>
+    <string name="brick_show_leaderboard">Visa topplistan</string>
+    <string name="game_jolt_table_id">Topplistans ID</string>
+    <string name="brick_store_score">Spara från topplistan</string>
+    <string name="game_jolt_score">poäng</string>
+    <string name="game_jolt_player">spelare</string>
+    <string name="game_jolt_place">Plats</string>
+    <string name="brick_save_in_cloud">Spara i Game Jolt-molnet</string>
+    <string name="brick_load_from_cloud">Ladda från Game Jolt-molnet</string>
+    <string name="game_jolt_key">Nyckel</string>
+    <string name="game_jolt_own_data">för den här spelaren</string>
+    <string name="game_jolt_shared_data">för alla spelare</string>
+    <string name="brick_store_game_jolt_player">Spara Game Jolt-spelarnamn</string>
+    <string name="game_jolt_log_in_first">Logga först in på Game Jolt.</string>
+    <string name="game_jolt_set_up_first">Ställ först in Game Jolt med spel-ID och privat nyckel.</string>
+</resources>

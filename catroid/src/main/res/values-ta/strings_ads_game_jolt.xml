@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_ad">விளம்பரங்கள்</string>
+    <string name="brick_show_video_ad">வீடியோவை விளம்பரமாகக் காட்டு</string>
+    <string name="video_ad_cross">குறுக்குக்குறி இதற்குப் பின்</string>
+    <string name="brick_set_up_admob">AdMob அமை</string>
+    <string name="ad_app_id">செயலி ID</string>
+    <string name="ad_children">குழந்தைகளுக்கு</string>
+    <string name="ad_everyone">அனைவருக்கும்</string>
+    <string name="brick_show_ad_banner">AdMob பேனரைக் காட்டு</string>
+    <string name="ad_unit">விளம்பர அலகு ID</string>
+    <string name="ad_top">மேலே</string>
+    <string name="ad_bottom">கீழே</string>
+    <string name="brick_hide_ad_banner">AdMob பேனரை மறை</string>
+    <string name="brick_load_ad">AdMob விளம்பரத்தை ஏற்று</string>
+    <string name="ad_full_screen">முழுத் திரை</string>
+    <string name="ad_rewarded">பரிசுடன்</string>
+    <string name="brick_show_ad">AdMob விளம்பரத்தைக் காட்டு</string>
+    <string name="ad_reward_result">பரிசு கிடைத்தால் 1 சேமி</string>
+    <string name="brick_show_ad_privacy">விளம்பரத் தனியுரிமையைக் காட்டு</string>
+    <string name="ad_test_hint">இவை சோதனை விளம்பரங்கள். உண்மையான விளம்பரங்கள் உருவாக்கிய APK-இல் தோன்றும்.</string>
+    <string name="ad_failed">விளம்பரத்தைக் காட்ட முடியவில்லை: %1$s</string>
+    <string name="brick_set_up_game_jolt">Game Jolt அமை</string>
+    <string name="game_jolt_game_id">விளையாட்டு ID</string>
+    <string name="game_jolt_private_key">தனிப்பட்ட விசை</string>
+    <string name="brick_log_in_game_jolt">Game Jolt-இல் உள்நுழை</string>
+    <string name="brick_show_game_jolt_login">Game Jolt உள்நுழைவு சாளரத்தைக் காட்டு</string>
+    <string name="brick_log_out_game_jolt">Game Jolt-இலிருந்து வெளியேறு</string>
+    <string name="game_jolt_token">விளையாட்டு டோக்கன்</string>
+    <string name="game_jolt_token_hint">விளையாட்டு டோக்கன் உங்கள் Game Jolt சுயவிவர மெனுவில் உள்ளது.</string>
+    <string name="brick_unlock_trophy">கோப்பையைத் திற</string>
+    <string name="brick_take_back_trophy">கோப்பையைத் திரும்பப் பெறு</string>
+    <string name="brick_show_trophies">கோப்பைகளைக் காட்டு</string>
+    <string name="brick_add_score">தரவரிசையில் மதிப்பெண் சேர்</string>
+    <string name="brick_show_leaderboard">தரவரிசையைக் காட்டு</string>
+    <string name="game_jolt_table_id">தரவரிசை ID</string>
+    <string name="brick_store_score">தரவரிசையிலிருந்து சேமி</string>
+    <string name="game_jolt_score">மதிப்பெண்</string>
+    <string name="game_jolt_player">வீரர்</string>
+    <string name="game_jolt_place">இடம்</string>
+    <string name="brick_save_in_cloud">Game Jolt மேகத்தில் சேமி</string>
+    <string name="brick_load_from_cloud">Game Jolt மேகத்திலிருந்து ஏற்று</string>
+    <string name="game_jolt_key">விசை</string>
+    <string name="game_jolt_own_data">இந்த வீரருக்கு</string>
+    <string name="game_jolt_shared_data">எல்லா வீரர்களுக்கும்</string>
+    <string name="brick_store_game_jolt_player">Game Jolt வீரர் பெயரைச் சேமி</string>
+    <string name="game_jolt_log_in_first">முதலில் Game Jolt-இல் உள்நுழையவும்.</string>
+    <string name="game_jolt_set_up_first">முதலில் விளையாட்டு ID மற்றும் தனிப்பட்ட விசையுடன் Game Jolt அமைக்கவும்.</string>
+</resources>

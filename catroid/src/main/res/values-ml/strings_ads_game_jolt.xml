@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_ad">പരസ്യങ്ങൾ</string>
+    <string name="brick_show_video_ad">വീഡിയോ പരസ്യമായി കാണിക്കുക</string>
+    <string name="video_ad_cross">ക്രോസ് ഇത്ര കഴിഞ്ഞ്</string>
+    <string name="brick_set_up_admob">AdMob സജ്ജമാക്കുക</string>
+    <string name="ad_app_id">ആപ്പ് ID</string>
+    <string name="ad_children">കുട്ടികൾക്ക്</string>
+    <string name="ad_everyone">എല്ലാവർക്കും</string>
+    <string name="brick_show_ad_banner">AdMob ബാനർ കാണിക്കുക</string>
+    <string name="ad_unit">പരസ്യ യൂണിറ്റ് ID</string>
+    <string name="ad_top">മുകളിൽ</string>
+    <string name="ad_bottom">താഴെ</string>
+    <string name="brick_hide_ad_banner">AdMob ബാനർ മറയ്ക്കുക</string>
+    <string name="brick_load_ad">AdMob പരസ്യം ലോഡ് ചെയ്യുക</string>
+    <string name="ad_full_screen">പൂർണ്ണ സ്ക്രീൻ</string>
+    <string name="ad_rewarded">സമ്മാനത്തോടെ</string>
+    <string name="brick_show_ad">AdMob പരസ്യം കാണിക്കുക</string>
+    <string name="ad_reward_result">സമ്മാനം കിട്ടിയാൽ 1 സൂക്ഷിക്കുക</string>
+    <string name="brick_show_ad_privacy">പരസ്യ സ്വകാര്യത കാണിക്കുക</string>
+    <string name="ad_test_hint">ഇവ പരീക്ഷണ പരസ്യങ്ങളാണ്. യഥാർത്ഥ പരസ്യങ്ങൾ നിർമ്മിച്ച APK-യിൽ കാണാം.</string>
+    <string name="ad_failed">പരസ്യം കാണിക്കാനാവില്ല: %1$s</string>
+    <string name="brick_set_up_game_jolt">Game Jolt സജ്ജമാക്കുക</string>
+    <string name="game_jolt_game_id">ഗെയിം ID</string>
+    <string name="game_jolt_private_key">സ്വകാര്യ കീ</string>
+    <string name="brick_log_in_game_jolt">Game Jolt-ൽ ലോഗിൻ ചെയ്യുക</string>
+    <string name="brick_show_game_jolt_login">Game Jolt ലോഗിൻ വിൻഡോ കാണിക്കുക</string>
+    <string name="brick_log_out_game_jolt">Game Jolt-ൽ നിന്ന് ലോഗൗട്ട് ചെയ്യുക</string>
+    <string name="game_jolt_token">ഗെയിം ടോക്കൺ</string>
+    <string name="game_jolt_token_hint">ഗെയിം ടോക്കൺ നിങ്ങളുടെ Game Jolt പ്രൊഫൈൽ മെനുവിലുണ്ട്.</string>
+    <string name="brick_unlock_trophy">ട്രോഫി അൺലോക്ക് ചെയ്യുക</string>
+    <string name="brick_take_back_trophy">ട്രോഫി തിരിച്ചെടുക്കുക</string>
+    <string name="brick_show_trophies">ട്രോഫികൾ കാണിക്കുക</string>
+    <string name="brick_add_score">ലീഡർബോർഡിൽ സ്കോർ ചേർക്കുക</string>
+    <string name="brick_show_leaderboard">ലീഡർബോർഡ് കാണിക്കുക</string>
+    <string name="game_jolt_table_id">ലീഡർബോർഡ് ID</string>
+    <string name="brick_store_score">ലീഡർബോർഡിൽ നിന്ന് സൂക്ഷിക്കുക</string>
+    <string name="game_jolt_score">സ്കോർ</string>
+    <string name="game_jolt_player">കളിക്കാരൻ</string>
+    <string name="game_jolt_place">സ്ഥാനം</string>
+    <string name="brick_save_in_cloud">Game Jolt ക്ലൗഡിൽ സൂക്ഷിക്കുക</string>
+    <string name="brick_load_from_cloud">Game Jolt ക്ലൗഡിൽ നിന്ന് ലോഡ് ചെയ്യുക</string>
+    <string name="game_jolt_key">കീ</string>
+    <string name="game_jolt_own_data">ഈ കളിക്കാരന്</string>
+    <string name="game_jolt_shared_data">എല്ലാ കളിക്കാർക്കും</string>
+    <string name="brick_store_game_jolt_player">Game Jolt കളിക്കാരന്റെ പേര് സൂക്ഷിക്കുക</string>
+    <string name="game_jolt_log_in_first">ആദ്യം Game Jolt-ൽ ലോഗിൻ ചെയ്യുക.</string>
+    <string name="game_jolt_set_up_first">ആദ്യം ഗെയിം ID-യും സ്വകാര്യ കീയും ഉപയോഗിച്ച് Game Jolt സജ്ജമാക്കുക.</string>
+</resources>

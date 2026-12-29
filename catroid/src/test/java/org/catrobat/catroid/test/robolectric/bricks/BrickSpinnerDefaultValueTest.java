@@ -70,7 +70,16 @@ import org.catrobat.catroid.content.bricks.SceneStartBrick;
 import org.catrobat.catroid.content.bricks.SceneTransitionBrick;
 import org.catrobat.catroid.content.bricks.Set3DBehaviorBrick;
 import org.catrobat.catroid.content.bricks.Set3DShadowsBrick;
+import org.catrobat.catroid.content.bricks.LoadAdBrick;
+import org.catrobat.catroid.content.bricks.LoadFromCloudBrick;
+import org.catrobat.catroid.content.bricks.SaveInCloudBrick;
 import org.catrobat.catroid.content.bricks.Set3DVisibleBrick;
+import org.catrobat.catroid.content.bricks.SetUpAdMobBrick;
+import org.catrobat.catroid.content.bricks.ShowAdBannerBrick;
+import org.catrobat.catroid.content.bricks.ShowRewardedAdBrick;
+import org.catrobat.catroid.content.bricks.ShowVideoAdBrick;
+import org.catrobat.catroid.content.bricks.StoreGameJoltPlayerBrick;
+import org.catrobat.catroid.content.bricks.StoreScoreBrick;
 import org.catrobat.catroid.content.bricks.SetBackgroundAndWaitBrick;
 import org.catrobat.catroid.content.bricks.SetBackgroundBrick;
 import org.catrobat.catroid.content.bricks.SetJoystickColorBrick;
@@ -212,6 +221,17 @@ public class BrickSpinnerDefaultValueTest {
 				{"Set3DBehaviorBrick - R.id.brick_set_three_behavior_spinner_behavior", "3D", Set3DBehaviorBrick.class, R.id.brick_set_three_behavior_spinner_behavior, "solid"},
 				{"Set3DShadowsBrick - R.id.brick_set_three_shadows_spinner_state", "3D", Set3DShadowsBrick.class, R.id.brick_set_three_shadows_spinner_state, "on"},
 				{"Set3DVisibleBrick - R.id.brick_set_three_visible_spinner_visibility", "3D", Set3DVisibleBrick.class, R.id.brick_set_three_visible_spinner_visibility, "Show"},
+				{"ShowVideoAdBrick - R.id.brick_show_video_ad_spinner_seconds", "Ads", ShowVideoAdBrick.class, R.id.brick_show_video_ad_spinner_seconds, "5"},
+				{"SetUpAdMobBrick - R.id.brick_set_up_admob_spinner_audience", "Ads", SetUpAdMobBrick.class, R.id.brick_set_up_admob_spinner_audience, "for children"},
+				{"ShowAdBannerBrick - R.id.brick_show_ad_banner_spinner_place", "Ads", ShowAdBannerBrick.class, R.id.brick_show_ad_banner_spinner_place, "at the bottom"},
+				{"LoadAdBrick - R.id.brick_load_ad_spinner_kind", "Ads", LoadAdBrick.class, R.id.brick_load_ad_spinner_kind, "full screen"},
+				{"ShowRewardedAdBrick - R.id.brick_show_rewarded_ad_spinner_variable", "Ads", ShowRewardedAdBrick.class, R.id.brick_show_rewarded_ad_spinner_variable, "new…"},
+				{"StoreGameJoltPlayerBrick - R.id.brick_store_game_jolt_player_spinner_variable", "Game Jolt", StoreGameJoltPlayerBrick.class, R.id.brick_store_game_jolt_player_spinner_variable, "new…"},
+				{"StoreScoreBrick - R.id.brick_store_score_spinner_part", "Game Jolt", StoreScoreBrick.class, R.id.brick_store_score_spinner_part, "score"},
+				{"StoreScoreBrick - R.id.brick_store_score_spinner_variable", "Game Jolt", StoreScoreBrick.class, R.id.brick_store_score_spinner_variable, "new…"},
+				{"SaveInCloudBrick - R.id.brick_save_in_cloud_spinner_owner", "Game Jolt", SaveInCloudBrick.class, R.id.brick_save_in_cloud_spinner_owner, "for this player"},
+				{"LoadFromCloudBrick - R.id.brick_load_from_cloud_spinner_owner", "Game Jolt", LoadFromCloudBrick.class, R.id.brick_load_from_cloud_spinner_owner, "for this player"},
+				{"LoadFromCloudBrick - R.id.brick_load_from_cloud_spinner_variable", "Game Jolt", LoadFromCloudBrick.class, R.id.brick_load_from_cloud_spinner_variable, "new…"},
 				{"SimulateGamepadButtonBrick - R.id.brick_simulate_gamepad_button_spinner", "Testing", SimulateGamepadButtonBrick.class, R.id.brick_simulate_gamepad_button_spinner, "A"},
 				{"SimulateGamepadButtonBrick - R.id.brick_simulate_gamepad_button_state_spinner", "Testing", SimulateGamepadButtonBrick.class, R.id.brick_simulate_gamepad_button_state_spinner, "pressed"},
 		});

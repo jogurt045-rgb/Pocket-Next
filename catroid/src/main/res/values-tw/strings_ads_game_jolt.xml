@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_ad">Dawubɔ</string>
+    <string name="brick_show_video_ad">Kyerɛ video sɛ dawubɔ</string>
+    <string name="video_ad_cross">Mmeamudua wɔ akyi</string>
+    <string name="brick_set_up_admob">Hyehyɛ AdMob</string>
+    <string name="ad_app_id">App ID</string>
+    <string name="ad_children">ma mmofra</string>
+    <string name="ad_everyone">ma obiara</string>
+    <string name="brick_show_ad_banner">Kyerɛ AdMob frankaa</string>
+    <string name="ad_unit">Dawubɔ fã ID</string>
+    <string name="ad_top">soro</string>
+    <string name="ad_bottom">ase</string>
+    <string name="brick_hide_ad_banner">Fa AdMob frankaa sie</string>
+    <string name="brick_load_ad">Twe AdMob dawubɔ</string>
+    <string name="ad_full_screen">skrin nyinaa</string>
+    <string name="ad_rewarded">a akatua ka ho</string>
+    <string name="brick_show_ad">Kyerɛ AdMob dawubɔ</string>
+    <string name="ad_reward_result">Kora 1 sɛ wonya akatua a</string>
+    <string name="brick_show_ad_privacy">Kyerɛ dawubɔ kokoamsɛm</string>
+    <string name="ad_test_hint">Eyinom yɛ sɔhwɛ dawubɔ. Wo dawubɔ ankasa bɛda adi wɔ APK a woayɛ no mu.</string>
+    <string name="ad_failed">Yentumi nkyerɛ dawubɔ no: %1$s</string>
+    <string name="brick_set_up_game_jolt">Hyehyɛ Game Jolt</string>
+    <string name="game_jolt_game_id">Agorɔ ID</string>
+    <string name="game_jolt_private_key">Kokoam safoa</string>
+    <string name="brick_log_in_game_jolt">Kɔ Game Jolt mu</string>
+    <string name="brick_show_game_jolt_login">Kyerɛ Game Jolt hyɛnmu mfɛnsere</string>
+    <string name="brick_log_out_game_jolt">Fi Game Jolt mu</string>
+    <string name="game_jolt_token">Agorɔ token</string>
+    <string name="game_jolt_token_hint">Wo agorɔ token wɔ wo Game Jolt profile menu no mu.</string>
+    <string name="brick_unlock_trophy">Bue abasobɔde</string>
+    <string name="brick_take_back_trophy">Gye abasobɔde san</string>
+    <string name="brick_show_trophies">Kyerɛ abasobɔde</string>
+    <string name="brick_add_score">Fa akontaa ka akannifo pon ho</string>
+    <string name="brick_show_leaderboard">Kyerɛ akannifo pon</string>
+    <string name="game_jolt_table_id">Pon ID</string>
+    <string name="brick_store_score">Kora fi akannifo pon so</string>
+    <string name="game_jolt_score">akontaa</string>
+    <string name="game_jolt_player">ɔgorɔfo</string>
+    <string name="game_jolt_place">Gyinabea</string>
+    <string name="brick_save_in_cloud">Kora wɔ Game Jolt mununkum mu</string>
+    <string name="brick_load_from_cloud">Twe fi Game Jolt mununkum mu</string>
+    <string name="game_jolt_key">Safoa</string>
+    <string name="game_jolt_own_data">ma ɔgorɔfo yi</string>
+    <string name="game_jolt_shared_data">ma agorɔfo nyinaa</string>
+    <string name="brick_store_game_jolt_player">Kora Game Jolt ɔgorɔfo din</string>
+    <string name="game_jolt_log_in_first">Di kan kɔ Game Jolt mu.</string>
+    <string name="game_jolt_set_up_first">Di kan fa agorɔ ID ne kokoam safoa hyehyɛ Game Jolt.</string>
+</resources>

@@ -149,6 +149,21 @@
             android:screenOrientation="portrait"
             android:theme="@style/StageTheme" />
 
+        <activity
+            android:name=".ads.VideoAdActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode"
+            android:exported="false"
+            android:label="@string/stage"
+            android:theme="@style/StageTheme" />
+
+        <activity
+            android:name=".gamejolt.GameJoltActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden"
+            android:exported="false"
+            android:label="@string/category_game_jolt"
+            android:theme="@style/Catroid"
+            android:windowSoftInputMode="adjustResize" />
+
         <!-- The start of a built game. In this app nothing opens it. -->
         <activity
             android:name=".game.GameActivity"

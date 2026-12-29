@@ -35,6 +35,8 @@ import androidx.annotation.VisibleForTesting
 import com.badlogic.gdx.backends.android.AndroidApplicationConfiguration
 import com.badlogic.gdx.backends.android.surfaceview.GLSurfaceView20
 import org.catrobat.catroid.ProjectManager
+import org.catrobat.catroid.ads.StageAds
+import org.catrobat.catroid.gamejolt.StageGameJolt
 import org.catrobat.catroid.R
 import org.catrobat.catroid.bluetooth.base.BluetoothDeviceService
 import org.catrobat.catroid.camera.mlkitdetectors.FaceNameDetector
@@ -181,6 +183,8 @@ object StageLifeCycleController {
         SoundManager.getInstance().pause()
         MidiSoundManager.getInstance().pause()
         StageActivity.stageListener?.videoController?.pause()
+        StageAds.pause()
+        StageGameJolt.pause()
         StageActivity.stageListener?.menuPause()
         stageActivity.stageAudioFocus?.releaseAudioFocus()
         stageActivity.cameraManager?.pause()
@@ -214,6 +218,8 @@ object StageLifeCycleController {
         SoundManager.getInstance().resume()
         MidiSoundManager.getInstance().resume()
         StageActivity.stageListener?.videoController?.resume()
+        StageAds.resume()
+        StageGameJolt.resume()
         if (stageActivity.stageResourceHolder?.initFinished() == true) {
             StageActivity.stageListener?.menuResume()
         }

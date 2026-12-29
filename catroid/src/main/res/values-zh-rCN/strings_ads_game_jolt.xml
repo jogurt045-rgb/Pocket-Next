@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_ad">广告</string>
+    <string name="brick_show_video_ad">将视频作为广告显示</string>
+    <string name="video_ad_cross">关闭按钮延迟</string>
+    <string name="brick_set_up_admob">设置 AdMob</string>
+    <string name="ad_app_id">应用 ID</string>
+    <string name="ad_children">面向儿童</string>
+    <string name="ad_everyone">面向所有人</string>
+    <string name="brick_show_ad_banner">显示 AdMob 横幅</string>
+    <string name="ad_unit">广告单元 ID</string>
+    <string name="ad_top">在顶部</string>
+    <string name="ad_bottom">在底部</string>
+    <string name="brick_hide_ad_banner">隐藏 AdMob 横幅</string>
+    <string name="brick_load_ad">加载 AdMob 广告</string>
+    <string name="ad_full_screen">全屏</string>
+    <string name="ad_rewarded">有奖励</string>
+    <string name="brick_show_ad">显示 AdMob 广告</string>
+    <string name="ad_reward_result">获得奖励则存储 1</string>
+    <string name="brick_show_ad_privacy">显示广告隐私设置</string>
+    <string name="ad_test_hint">这些是测试广告。真实广告会出现在生成的 APK 中。</string>
+    <string name="ad_failed">无法显示广告：%1$s</string>
+    <string name="brick_set_up_game_jolt">设置 Game Jolt</string>
+    <string name="game_jolt_game_id">游戏 ID</string>
+    <string name="game_jolt_private_key">私钥</string>
+    <string name="brick_log_in_game_jolt">登录 Game Jolt</string>
+    <string name="brick_show_game_jolt_login">显示 Game Jolt 登录窗口</string>
+    <string name="brick_log_out_game_jolt">退出 Game Jolt</string>
+    <string name="game_jolt_token">游戏令牌</string>
+    <string name="game_jolt_token_hint">游戏令牌在您的 Game Jolt 个人资料菜单中。</string>
+    <string name="brick_unlock_trophy">解锁奖杯</string>
+    <string name="brick_take_back_trophy">收回奖杯</string>
+    <string name="brick_show_trophies">显示奖杯</string>
+    <string name="brick_add_score">将分数加入排行榜</string>
+    <string name="brick_show_leaderboard">显示排行榜</string>
+    <string name="game_jolt_table_id">排行榜 ID</string>
+    <string name="brick_store_score">从排行榜存储</string>
+    <string name="game_jolt_score">分数</string>
+    <string name="game_jolt_player">玩家</string>
+    <string name="game_jolt_place">名次</string>
+    <string name="brick_save_in_cloud">保存到 Game Jolt 云端</string>
+    <string name="brick_load_from_cloud">从 Game Jolt 云端加载</string>
+    <string name="game_jolt_key">键</string>
+    <string name="game_jolt_own_data">仅此玩家</string>
+    <string name="game_jolt_shared_data">所有玩家</string>
+    <string name="brick_store_game_jolt_player">存储 Game Jolt 玩家名</string>
+    <string name="game_jolt_log_in_first">请先登录 Game Jolt。</string>
+    <string name="game_jolt_set_up_first">请先用游戏 ID 和私钥设置 Game Jolt。</string>
+</resources>

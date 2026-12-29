@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_ad">Жарнама</string>
+    <string name="brick_show_video_ad">Бейнені жарнама ретінде көрсету</string>
+    <string name="video_ad_cross">Крест келесіден кейін</string>
+    <string name="brick_set_up_admob">AdMob баптау</string>
+    <string name="ad_app_id">Қолданба ID</string>
+    <string name="ad_children">балаларға</string>
+    <string name="ad_everyone">барлығына</string>
+    <string name="brick_show_ad_banner">AdMob баннерін көрсету</string>
+    <string name="ad_unit">Жарнама бірлігінің ID</string>
+    <string name="ad_top">жоғарыда</string>
+    <string name="ad_bottom">төменде</string>
+    <string name="brick_hide_ad_banner">AdMob баннерін жасыру</string>
+    <string name="brick_load_ad">AdMob жарнамасын жүктеу</string>
+    <string name="ad_full_screen">толық экран</string>
+    <string name="ad_rewarded">сыйлықпен</string>
+    <string name="brick_show_ad">AdMob жарнамасын көрсету</string>
+    <string name="ad_reward_result">Сыйлық алынса 1 сақтау</string>
+    <string name="brick_show_ad_privacy">Жарнама құпиялылығын көрсету</string>
+    <string name="ad_test_hint">Бұл сынақ жарнамалары. Нағыз жарнамаларыңыз жасалған APK ішінде көрінеді.</string>
+    <string name="ad_failed">Жарнаманы көрсету мүмкін емес: %1$s</string>
+    <string name="brick_set_up_game_jolt">Game Jolt баптау</string>
+    <string name="game_jolt_game_id">Ойын ID</string>
+    <string name="game_jolt_private_key">Жеке кілт</string>
+    <string name="brick_log_in_game_jolt">Game Jolt жүйесіне кіру</string>
+    <string name="brick_show_game_jolt_login">Game Jolt кіру терезесін көрсету</string>
+    <string name="brick_log_out_game_jolt">Game Jolt жүйесінен шығу</string>
+    <string name="game_jolt_token">Ойын токені</string>
+    <string name="game_jolt_token_hint">Ойын токені Game Jolt профиліңіздің мәзірінде.</string>
+    <string name="brick_unlock_trophy">Кубокты ашу</string>
+    <string name="brick_take_back_trophy">Кубокты қайтарып алу</string>
+    <string name="brick_show_trophies">Кубоктарды көрсету</string>
+    <string name="brick_add_score">Ұпайды көшбасшылар тақтасына қосу</string>
+    <string name="brick_show_leaderboard">Көшбасшылар тақтасын көрсету</string>
+    <string name="game_jolt_table_id">Тақта ID</string>
+    <string name="brick_store_score">Көшбасшылар тақтасынан сақтау</string>
+    <string name="game_jolt_score">ұпай</string>
+    <string name="game_jolt_player">ойыншы</string>
+    <string name="game_jolt_place">Орын</string>
+    <string name="brick_save_in_cloud">Game Jolt бұлтына сақтау</string>
+    <string name="brick_load_from_cloud">Game Jolt бұлтынан жүктеу</string>
+    <string name="game_jolt_key">Кілт</string>
+    <string name="game_jolt_own_data">осы ойыншыға</string>
+    <string name="game_jolt_shared_data">барлық ойыншыға</string>
+    <string name="brick_store_game_jolt_player">Game Jolt ойыншы атын сақтау</string>
+    <string name="game_jolt_log_in_first">Алдымен Game Jolt жүйесіне кіріңіз.</string>
+    <string name="game_jolt_set_up_first">Алдымен Game Jolt жүйесін ойын ID және жеке кілтпен баптаңыз.</string>
+</resources>

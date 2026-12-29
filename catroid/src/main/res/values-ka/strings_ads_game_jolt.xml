@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_ad">რეკლამა</string>
+    <string name="brick_show_video_ad">ვიდეოს ჩვენება რეკლამად</string>
+    <string name="video_ad_cross">ჯვარი ამის შემდეგ</string>
+    <string name="brick_set_up_admob">AdMob-ის დაყენება</string>
+    <string name="ad_app_id">აპის ID</string>
+    <string name="ad_children">ბავშვებისთვის</string>
+    <string name="ad_everyone">ყველასთვის</string>
+    <string name="brick_show_ad_banner">AdMob ბანერის ჩვენება</string>
+    <string name="ad_unit">სარეკლამო ბლოკის ID</string>
+    <string name="ad_top">ზემოთ</string>
+    <string name="ad_bottom">ქვემოთ</string>
+    <string name="brick_hide_ad_banner">AdMob ბანერის დამალვა</string>
+    <string name="brick_load_ad">AdMob რეკლამის ჩატვირთვა</string>
+    <string name="ad_full_screen">მთელ ეკრანზე</string>
+    <string name="ad_rewarded">ჯილდოთი</string>
+    <string name="brick_show_ad">AdMob რეკლამის ჩვენება</string>
+    <string name="ad_reward_result">1-ის შენახვა, თუ ჯილდო მიღებულია</string>
+    <string name="brick_show_ad_privacy">რეკლამის კონფიდენციალურობის ჩვენება</string>
+    <string name="ad_test_hint">ეს სატესტო რეკლამებია. ნამდვილი რეკლამები აწყობილ APK-ში გამოჩნდება.</string>
+    <string name="ad_failed">რეკლამის ჩვენება ვერ ხერხდება: %1$s</string>
+    <string name="brick_set_up_game_jolt">Game Jolt-ის დაყენება</string>
+    <string name="game_jolt_game_id">თამაშის ID</string>
+    <string name="game_jolt_private_key">პირადი გასაღები</string>
+    <string name="brick_log_in_game_jolt">Game Jolt-ში შესვლა</string>
+    <string name="brick_show_game_jolt_login">Game Jolt-ის შესვლის ფანჯარა</string>
+    <string name="brick_log_out_game_jolt">Game Jolt-იდან გასვლა</string>
+    <string name="game_jolt_token">თამაშის ტოკენი</string>
+    <string name="game_jolt_token_hint">თამაშის ტოკენი თქვენი Game Jolt პროფილის მენიუშია.</string>
+    <string name="brick_unlock_trophy">თასის გახსნა</string>
+    <string name="brick_take_back_trophy">თასის უკან წაღება</string>
+    <string name="brick_show_trophies">თასების ჩვენება</string>
+    <string name="brick_add_score">ქულის დამატება ლიდერბორდში</string>
+    <string name="brick_show_leaderboard">ლიდერბორდის ჩვენება</string>
+    <string name="game_jolt_table_id">ლიდერბორდის ID</string>
+    <string name="brick_store_score">ლიდერბორდიდან შენახვა</string>
+    <string name="game_jolt_score">ქულა</string>
+    <string name="game_jolt_player">მოთამაშე</string>
+    <string name="game_jolt_place">ადგილი</string>
+    <string name="brick_save_in_cloud">Game Jolt ღრუბელში შენახვა</string>
+    <string name="brick_load_from_cloud">Game Jolt ღრუბლიდან ჩატვირთვა</string>
+    <string name="game_jolt_key">გასაღები</string>
+    <string name="game_jolt_own_data">ამ მოთამაშისთვის</string>
+    <string name="game_jolt_shared_data">ყველა მოთამაშისთვის</string>
+    <string name="brick_store_game_jolt_player">Game Jolt მოთამაშის სახელის შენახვა</string>
+    <string name="game_jolt_log_in_first">ჯერ შედით Game Jolt-ში.</string>
+    <string name="game_jolt_set_up_first">ჯერ დააყენეთ Game Jolt თამაშის ID-ით და პირადი გასაღებით.</string>
+</resources>

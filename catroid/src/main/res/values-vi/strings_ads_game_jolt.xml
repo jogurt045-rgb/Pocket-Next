@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_ad">Quảng cáo</string>
+    <string name="brick_show_video_ad">Hiện video làm quảng cáo</string>
+    <string name="video_ad_cross">Dấu X sau</string>
+    <string name="brick_set_up_admob">Thiết lập AdMob</string>
+    <string name="ad_app_id">ID ứng dụng</string>
+    <string name="ad_children">cho trẻ em</string>
+    <string name="ad_everyone">cho mọi người</string>
+    <string name="brick_show_ad_banner">Hiện biểu ngữ AdMob</string>
+    <string name="ad_unit">ID đơn vị quảng cáo</string>
+    <string name="ad_top">ở trên</string>
+    <string name="ad_bottom">ở dưới</string>
+    <string name="brick_hide_ad_banner">Ẩn biểu ngữ AdMob</string>
+    <string name="brick_load_ad">Tải quảng cáo AdMob</string>
+    <string name="ad_full_screen">toàn màn hình</string>
+    <string name="ad_rewarded">có thưởng</string>
+    <string name="brick_show_ad">Hiện quảng cáo AdMob</string>
+    <string name="ad_reward_result">Lưu 1 nếu nhận được thưởng</string>
+    <string name="brick_show_ad_privacy">Hiện quyền riêng tư quảng cáo</string>
+    <string name="ad_test_hint">Đây là quảng cáo thử. Quảng cáo thật xuất hiện trong APK đã tạo.</string>
+    <string name="ad_failed">Không thể hiện quảng cáo: %1$s</string>
+    <string name="brick_set_up_game_jolt">Thiết lập Game Jolt</string>
+    <string name="game_jolt_game_id">ID trò chơi</string>
+    <string name="game_jolt_private_key">Khóa riêng tư</string>
+    <string name="brick_log_in_game_jolt">Đăng nhập Game Jolt</string>
+    <string name="brick_show_game_jolt_login">Hiện cửa sổ đăng nhập Game Jolt</string>
+    <string name="brick_log_out_game_jolt">Đăng xuất Game Jolt</string>
+    <string name="game_jolt_token">Mã trò chơi</string>
+    <string name="game_jolt_token_hint">Mã trò chơi nằm trong menu hồ sơ Game Jolt của bạn.</string>
+    <string name="brick_unlock_trophy">Mở khóa cúp</string>
+    <string name="brick_take_back_trophy">Thu lại cúp</string>
+    <string name="brick_show_trophies">Hiện các cúp</string>
+    <string name="brick_add_score">Thêm điểm vào bảng xếp hạng</string>
+    <string name="brick_show_leaderboard">Hiện bảng xếp hạng</string>
+    <string name="game_jolt_table_id">ID bảng xếp hạng</string>
+    <string name="brick_store_score">Lưu từ bảng xếp hạng</string>
+    <string name="game_jolt_score">điểm</string>
+    <string name="game_jolt_player">người chơi</string>
+    <string name="game_jolt_place">Hạng</string>
+    <string name="brick_save_in_cloud">Lưu lên đám mây Game Jolt</string>
+    <string name="brick_load_from_cloud">Tải từ đám mây Game Jolt</string>
+    <string name="game_jolt_key">Khóa</string>
+    <string name="game_jolt_own_data">cho người chơi này</string>
+    <string name="game_jolt_shared_data">cho mọi người chơi</string>
+    <string name="brick_store_game_jolt_player">Lưu tên người chơi Game Jolt</string>
+    <string name="game_jolt_log_in_first">Hãy đăng nhập Game Jolt trước.</string>
+    <string name="game_jolt_set_up_first">Hãy thiết lập Game Jolt với ID trò chơi và khóa riêng tư trước.</string>
+</resources>

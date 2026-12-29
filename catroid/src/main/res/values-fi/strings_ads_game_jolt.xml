@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_ad">Mainokset</string>
+    <string name="brick_show_video_ad">Näytä video mainoksena</string>
+    <string name="video_ad_cross">Rasti, kun kulunut</string>
+    <string name="brick_set_up_admob">Määritä AdMob</string>
+    <string name="ad_app_id">Sovellustunnus</string>
+    <string name="ad_children">lapsille</string>
+    <string name="ad_everyone">kaikille</string>
+    <string name="brick_show_ad_banner">Näytä AdMob-banneri</string>
+    <string name="ad_unit">Mainosyksikön tunnus</string>
+    <string name="ad_top">ylhäällä</string>
+    <string name="ad_bottom">alhaalla</string>
+    <string name="brick_hide_ad_banner">Piilota AdMob-banneri</string>
+    <string name="brick_load_ad">Lataa AdMob-mainos</string>
+    <string name="ad_full_screen">koko näyttö</string>
+    <string name="ad_rewarded">palkinnolla</string>
+    <string name="brick_show_ad">Näytä AdMob-mainos</string>
+    <string name="ad_reward_result">Tallenna 1, jos palkinto saatiin</string>
+    <string name="brick_show_ad_privacy">Näytä mainosten tietosuoja</string>
+    <string name="ad_test_hint">Nämä ovat testimainoksia. Oikeat mainoksesi näkyvät luodussa APK:ssa.</string>
+    <string name="ad_failed">Mainosta ei voi näyttää: %1$s</string>
+    <string name="brick_set_up_game_jolt">Määritä Game Jolt</string>
+    <string name="game_jolt_game_id">Pelin tunnus</string>
+    <string name="game_jolt_private_key">Yksityinen avain</string>
+    <string name="brick_log_in_game_jolt">Kirjaudu Game Joltiin</string>
+    <string name="brick_show_game_jolt_login">Näytä Game Joltin kirjautuminen</string>
+    <string name="brick_log_out_game_jolt">Kirjaudu ulos Game Joltista</string>
+    <string name="game_jolt_token">Pelitunniste</string>
+    <string name="game_jolt_token_hint">Löydät pelitunnisteen Game Jolt -profiilisi valikosta.</string>
+    <string name="brick_unlock_trophy">Avaa palkintopokaali</string>
+    <string name="brick_take_back_trophy">Ota pokaali takaisin</string>
+    <string name="brick_show_trophies">Näytä pokaalit</string>
+    <string name="brick_add_score">Lisää pisteet tulostaulukkoon</string>
+    <string name="brick_show_leaderboard">Näytä tulostaulukko</string>
+    <string name="game_jolt_table_id">Tulostaulukon tunnus</string>
+    <string name="brick_store_score">Tallenna tulostaulukosta</string>
+    <string name="game_jolt_score">pisteet</string>
+    <string name="game_jolt_player">pelaaja</string>
+    <string name="game_jolt_place">Sija</string>
+    <string name="brick_save_in_cloud">Tallenna Game Jolt -pilveen</string>
+    <string name="brick_load_from_cloud">Lataa Game Jolt -pilvestä</string>
+    <string name="game_jolt_key">Avain</string>
+    <string name="game_jolt_own_data">tälle pelaajalle</string>
+    <string name="game_jolt_shared_data">kaikille pelaajille</string>
+    <string name="brick_store_game_jolt_player">Tallenna Game Jolt -pelaajan nimi</string>
+    <string name="game_jolt_log_in_first">Kirjaudu ensin Game Joltiin.</string>
+    <string name="game_jolt_set_up_first">Määritä ensin Game Jolt pelin tunnuksella ja yksityisellä avaimella.</string>
+</resources>

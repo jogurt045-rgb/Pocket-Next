@@ -86,6 +86,8 @@ class BrickCategoryListBuilder(private val activity: FragmentActivity) {
         categories.add(inflater.inflate(R.layout.brick_category_looks, null))
         categories.add(inflater.inflate(R.layout.brick_category_video, null))
         categories.add(inflater.inflate(R.layout.brick_category_three, null))
+        categories.add(inflater.inflate(R.layout.brick_category_ad, null))
+        categories.add(inflater.inflate(R.layout.brick_category_game_jolt, null))
 
         if (!onlyBeginnerBricks()) {
             categories.add(inflater.inflate(R.layout.brick_category_pen, null))

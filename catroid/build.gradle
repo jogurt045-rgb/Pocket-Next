@@ -431,7 +431,7 @@ dependencies {
     implementation "io.insert-koin:koin-androidx-scope:$koin_version"
 
     // OkHttp (web request bricks)
-    implementation 'com.squareup.okhttp3:okhttp:3.14.9'
+    implementation 'com.squareup.okhttp3:okhttp:4.11.0'
     // Signs the games built on the phone
     implementation 'com.android.tools.build:apksig:8.13.2'
     // Glide (Images downloader)
@@ -451,6 +451,10 @@ dependencies {
 
     // Analytics
     implementation "com.google.android.gms:play-services-analytics:$playServicesVersion"
+
+    // AdMob: this SDK gets the ID of the app while it runs, so built games can have their own
+    implementation 'com.google.android.libraries.ads.mobile.sdk:ads-mobile-sdk:1.7.0'
+    implementation 'com.google.android.ump:user-messaging-platform:4.0.0'
 
     implementation 'com.google.guava:guava:28.2-android'
     implementation 'com.google.code.gson:gson:2.8.7'
@@ -527,8 +531,8 @@ dependencies {
     testImplementation 'org.json:json:20190722'
 
     // Retrofit testing
-    androidTestImplementation 'com.squareup.okhttp3:mockwebserver:3.14.9'
-    testImplementation 'com.squareup.okhttp3:mockwebserver:3.14.9'
+    androidTestImplementation 'com.squareup.okhttp3:mockwebserver:4.11.0'
+    testImplementation 'com.squareup.okhttp3:mockwebserver:4.11.0'
     testImplementation "com.badlogicgames.gdx:gdx-platform:$gdxVersion:natives-desktop"
 
     // Koin for Unit tests

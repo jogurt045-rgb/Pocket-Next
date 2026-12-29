@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_ad">اشتہارات</string>
+    <string name="brick_show_video_ad">ویڈیو کو اشتہار کے طور پر دکھائیں</string>
+    <string name="video_ad_cross">کراس اس کے بعد</string>
+    <string name="brick_set_up_admob">AdMob سیٹ کریں</string>
+    <string name="ad_app_id">ایپ ID</string>
+    <string name="ad_children">بچوں کے لیے</string>
+    <string name="ad_everyone">سب کے لیے</string>
+    <string name="brick_show_ad_banner">AdMob بینر دکھائیں</string>
+    <string name="ad_unit">اشتہار یونٹ ID</string>
+    <string name="ad_top">اوپر</string>
+    <string name="ad_bottom">نیچے</string>
+    <string name="brick_hide_ad_banner">AdMob بینر چھپائیں</string>
+    <string name="brick_load_ad">AdMob اشتہار لوڈ کریں</string>
+    <string name="ad_full_screen">پوری اسکرین</string>
+    <string name="ad_rewarded">انعام کے ساتھ</string>
+    <string name="brick_show_ad">AdMob اشتہار دکھائیں</string>
+    <string name="ad_reward_result">انعام ملے تو 1 محفوظ کریں</string>
+    <string name="brick_show_ad_privacy">اشتہار کی رازداری دکھائیں</string>
+    <string name="ad_test_hint">یہ آزمائشی اشتہارات ہیں۔ آپ کے اصل اشتہارات بنی ہوئی APK میں ظاہر ہوں گے۔</string>
+    <string name="ad_failed">اشتہار نہیں دکھایا جا سکتا: %1$s</string>
+    <string name="brick_set_up_game_jolt">Game Jolt سیٹ کریں</string>
+    <string name="game_jolt_game_id">گیم ID</string>
+    <string name="game_jolt_private_key">نجی کلید</string>
+    <string name="brick_log_in_game_jolt">Game Jolt میں لاگ ان کریں</string>
+    <string name="brick_show_game_jolt_login">Game Jolt لاگ ان ونڈو دکھائیں</string>
+    <string name="brick_log_out_game_jolt">Game Jolt سے لاگ آؤٹ کریں</string>
+    <string name="game_jolt_token">گیم ٹوکن</string>
+    <string name="game_jolt_token_hint">گیم ٹوکن آپ کے Game Jolt پروفائل کے مینو میں ہے۔</string>
+    <string name="brick_unlock_trophy">ٹرافی ان لاک کریں</string>
+    <string name="brick_take_back_trophy">ٹرافی واپس لیں</string>
+    <string name="brick_show_trophies">ٹرافیاں دکھائیں</string>
+    <string name="brick_add_score">لیڈر بورڈ میں اسکور شامل کریں</string>
+    <string name="brick_show_leaderboard">لیڈر بورڈ دکھائیں</string>
+    <string name="game_jolt_table_id">لیڈر بورڈ ID</string>
+    <string name="brick_store_score">لیڈر بورڈ سے محفوظ کریں</string>
+    <string name="game_jolt_score">اسکور</string>
+    <string name="game_jolt_player">کھلاڑی</string>
+    <string name="game_jolt_place">مقام</string>
+    <string name="brick_save_in_cloud">Game Jolt کلاؤڈ میں محفوظ کریں</string>
+    <string name="brick_load_from_cloud">Game Jolt کلاؤڈ سے لوڈ کریں</string>
+    <string name="game_jolt_key">کلید</string>
+    <string name="game_jolt_own_data">اس کھلاڑی کے لیے</string>
+    <string name="game_jolt_shared_data">سب کھلاڑیوں کے لیے</string>
+    <string name="brick_store_game_jolt_player">Game Jolt کھلاڑی کا نام محفوظ کریں</string>
+    <string name="game_jolt_log_in_first">پہلے Game Jolt میں لاگ ان کریں۔</string>
+    <string name="game_jolt_set_up_first">پہلے گیم ID اور نجی کلید سے Game Jolt سیٹ کریں۔</string>
+</resources>

@@ -156,6 +156,8 @@ public class BrickAddCategoryTest {
 				R.string.category_looks,
 				R.string.category_video,
 				R.string.category_three,
+				R.string.category_ad,
+				R.string.category_game_jolt,
 				R.string.category_pen,
 				R.string.category_data,
 				R.string.category_device,

@@ -53,6 +53,8 @@ import com.badlogic.gdx.utils.viewport.ScalingViewport;
 import com.badlogic.gdx.utils.viewport.Viewport;
 
 import org.catrobat.catroid.ProjectManager;
+import org.catrobat.catroid.ads.StageAds;
+import org.catrobat.catroid.gamejolt.StageGameJolt;
 import org.catrobat.catroid.camera.CameraManager;
 import org.catrobat.catroid.camera.CameraStage;
 import org.catrobat.catroid.common.LookData;
@@ -630,6 +632,8 @@ public class StageListener implements ApplicationListener {
 			gamepadInput.reset();
 			joystickController.reset();
 			videoController.reset();
+			StageAds.reset();
+			StageGameJolt.reset();
 			worldController.reset();
 			worldController.startScene(scene, virtualWidth, virtualHeight);
 
@@ -824,6 +828,8 @@ public class StageListener implements ApplicationListener {
 		axes.dispose();
 		joystickRenderer.dispose();
 		videoController.reset();
+		StageAds.reset();
+		StageGameJolt.reset();
 		videoRenderer.dispose();
 		worldController.dispose();
 

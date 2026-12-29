@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_ad">Διαφημίσεις</string>
+    <string name="brick_show_video_ad">Εμφάνιση βίντεο ως διαφήμιση</string>
+    <string name="video_ad_cross">Σταυρός μετά από</string>
+    <string name="brick_set_up_admob">Ρύθμιση AdMob</string>
+    <string name="ad_app_id">ID εφαρμογής</string>
+    <string name="ad_children">για παιδιά</string>
+    <string name="ad_everyone">για όλους</string>
+    <string name="brick_show_ad_banner">Εμφάνιση banner AdMob</string>
+    <string name="ad_unit">ID μονάδας διαφήμισης</string>
+    <string name="ad_top">πάνω</string>
+    <string name="ad_bottom">κάτω</string>
+    <string name="brick_hide_ad_banner">Απόκρυψη banner AdMob</string>
+    <string name="brick_load_ad">Φόρτωση διαφήμισης AdMob</string>
+    <string name="ad_full_screen">πλήρης οθόνη</string>
+    <string name="ad_rewarded">με ανταμοιβή</string>
+    <string name="brick_show_ad">Εμφάνιση διαφήμισης AdMob</string>
+    <string name="ad_reward_result">Αποθήκευση 1 αν κερδήθηκε ανταμοιβή</string>
+    <string name="brick_show_ad_privacy">Εμφάνιση απορρήτου διαφημίσεων</string>
+    <string name="ad_test_hint">Αυτές είναι δοκιμαστικές διαφημίσεις. Οι πραγματικές εμφανίζονται στο APK που δημιουργείτε.</string>
+    <string name="ad_failed">Η διαφήμιση δεν μπορεί να εμφανιστεί: %1$s</string>
+    <string name="brick_set_up_game_jolt">Ρύθμιση Game Jolt</string>
+    <string name="game_jolt_game_id">ID παιχνιδιού</string>
+    <string name="game_jolt_private_key">Ιδιωτικό κλειδί</string>
+    <string name="brick_log_in_game_jolt">Σύνδεση στο Game Jolt</string>
+    <string name="brick_show_game_jolt_login">Εμφάνιση σύνδεσης Game Jolt</string>
+    <string name="brick_log_out_game_jolt">Αποσύνδεση από το Game Jolt</string>
+    <string name="game_jolt_token">Διακριτικό παιχνιδιού</string>
+    <string name="game_jolt_token_hint">Θα βρείτε το διακριτικό παιχνιδιού στο μενού του προφίλ σας στο Game Jolt.</string>
+    <string name="brick_unlock_trophy">Ξεκλείδωμα τροπαίου</string>
+    <string name="brick_take_back_trophy">Αφαίρεση τροπαίου</string>
+    <string name="brick_show_trophies">Εμφάνιση τροπαίων</string>
+    <string name="brick_add_score">Προσθήκη σκορ στην κατάταξη</string>
+    <string name="brick_show_leaderboard">Εμφάνιση κατάταξης</string>
+    <string name="game_jolt_table_id">ID κατάταξης</string>
+    <string name="brick_store_score">Αποθήκευση από την κατάταξη</string>
+    <string name="game_jolt_score">σκορ</string>
+    <string name="game_jolt_player">παίκτης</string>
+    <string name="game_jolt_place">Θέση</string>
+    <string name="brick_save_in_cloud">Αποθήκευση στο cloud Game Jolt</string>
+    <string name="brick_load_from_cloud">Φόρτωση από το cloud Game Jolt</string>
+    <string name="game_jolt_key">Κλειδί</string>
+    <string name="game_jolt_own_data">για αυτόν τον παίκτη</string>
+    <string name="game_jolt_shared_data">για όλους τους παίκτες</string>
+    <string name="brick_store_game_jolt_player">Αποθήκευση ονόματος παίκτη Game Jolt</string>
+    <string name="game_jolt_log_in_first">Πρώτα συνδεθείτε στο Game Jolt.</string>
+    <string name="game_jolt_set_up_first">Πρώτα ρυθμίστε το Game Jolt με το ID παιχνιδιού και το ιδιωτικό κλειδί.</string>
+</resources>

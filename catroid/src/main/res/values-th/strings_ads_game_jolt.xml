@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_ad">โฆษณา</string>
+    <string name="brick_show_video_ad">แสดงวิดีโอเป็นโฆษณา</string>
+    <string name="video_ad_cross">กากบาทหลังจาก</string>
+    <string name="brick_set_up_admob">ตั้งค่า AdMob</string>
+    <string name="ad_app_id">รหัสแอป</string>
+    <string name="ad_children">สำหรับเด็ก</string>
+    <string name="ad_everyone">สำหรับทุกคน</string>
+    <string name="brick_show_ad_banner">แสดงแบนเนอร์ AdMob</string>
+    <string name="ad_unit">รหัสหน่วยโฆษณา</string>
+    <string name="ad_top">ด้านบน</string>
+    <string name="ad_bottom">ด้านล่าง</string>
+    <string name="brick_hide_ad_banner">ซ่อนแบนเนอร์ AdMob</string>
+    <string name="brick_load_ad">โหลดโฆษณา AdMob</string>
+    <string name="ad_full_screen">เต็มจอ</string>
+    <string name="ad_rewarded">มีรางวัล</string>
+    <string name="brick_show_ad">แสดงโฆษณา AdMob</string>
+    <string name="ad_reward_result">เก็บ 1 ถ้าได้รางวัล</string>
+    <string name="brick_show_ad_privacy">แสดงความเป็นส่วนตัวของโฆษณา</string>
+    <string name="ad_test_hint">นี่คือโฆษณาทดสอบ โฆษณาจริงจะแสดงใน APK ที่สร้าง</string>
+    <string name="ad_failed">แสดงโฆษณาไม่ได้: %1$s</string>
+    <string name="brick_set_up_game_jolt">ตั้งค่า Game Jolt</string>
+    <string name="game_jolt_game_id">รหัสเกม</string>
+    <string name="game_jolt_private_key">คีย์ส่วนตัว</string>
+    <string name="brick_log_in_game_jolt">เข้าสู่ระบบ Game Jolt</string>
+    <string name="brick_show_game_jolt_login">แสดงหน้าต่างเข้าสู่ระบบ Game Jolt</string>
+    <string name="brick_log_out_game_jolt">ออกจากระบบ Game Jolt</string>
+    <string name="game_jolt_token">โทเค็นเกม</string>
+    <string name="game_jolt_token_hint">โทเค็นเกมอยู่ในเมนูโปรไฟล์ Game Jolt ของคุณ</string>
+    <string name="brick_unlock_trophy">ปลดล็อกถ้วยรางวัล</string>
+    <string name="brick_take_back_trophy">เอาถ้วยรางวัลคืน</string>
+    <string name="brick_show_trophies">แสดงถ้วยรางวัล</string>
+    <string name="brick_add_score">เพิ่มคะแนนในตารางอันดับ</string>
+    <string name="brick_show_leaderboard">แสดงตารางอันดับ</string>
+    <string name="game_jolt_table_id">รหัสตารางอันดับ</string>
+    <string name="brick_store_score">เก็บจากตารางอันดับ</string>
+    <string name="game_jolt_score">คะแนน</string>
+    <string name="game_jolt_player">ผู้เล่น</string>
+    <string name="game_jolt_place">อันดับ</string>
+    <string name="brick_save_in_cloud">บันทึกในคลาวด์ Game Jolt</string>
+    <string name="brick_load_from_cloud">โหลดจากคลาวด์ Game Jolt</string>
+    <string name="game_jolt_key">คีย์</string>
+    <string name="game_jolt_own_data">สำหรับผู้เล่นนี้</string>
+    <string name="game_jolt_shared_data">สำหรับผู้เล่นทุกคน</string>
+    <string name="brick_store_game_jolt_player">เก็บชื่อผู้เล่น Game Jolt</string>
+    <string name="game_jolt_log_in_first">เข้าสู่ระบบ Game Jolt ก่อน</string>
+    <string name="game_jolt_set_up_first">ตั้งค่า Game Jolt ด้วยรหัสเกมและคีย์ส่วนตัวก่อน</string>
+</resources>

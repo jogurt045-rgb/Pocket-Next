@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_ad">Ìpolówó</string>
+    <string name="brick_show_video_ad">Fi fídíò hàn bí ìpolówó</string>
+    <string name="video_ad_cross">Àmì X lẹ́yìn</string>
+    <string name="brick_set_up_admob">Ṣètò AdMob</string>
+    <string name="ad_app_id">ID áàpù</string>
+    <string name="ad_children">fún ọmọdé</string>
+    <string name="ad_everyone">fún gbogbo ènìyàn</string>
+    <string name="brick_show_ad_banner">Fi báńà AdMob hàn</string>
+    <string name="ad_unit">ID ẹyọ ìpolówó</string>
+    <string name="ad_top">lókè</string>
+    <string name="ad_bottom">nísàlẹ̀</string>
+    <string name="brick_hide_ad_banner">Fi báńà AdMob pamọ́</string>
+    <string name="brick_load_ad">Gbé ìpolówó AdMob wọlé</string>
+    <string name="ad_full_screen">ojú kíkún</string>
+    <string name="ad_rewarded">pẹ̀lú ẹ̀bùn</string>
+    <string name="brick_show_ad">Fi ìpolówó AdMob hàn</string>
+    <string name="ad_reward_result">Fi 1 pamọ́ tí ẹ̀bùn bá wà</string>
+    <string name="brick_show_ad_privacy">Fi ìpamọ́ ìpolówó hàn</string>
+    <string name="ad_test_hint">Ìpolówó ìdánwò ni wọ̀nyí. Ìpolówó gidi rẹ yóò hàn nínú APK tí a kọ́.</string>
+    <string name="ad_failed">A kò lè fi ìpolówó hàn: %1$s</string>
+    <string name="brick_set_up_game_jolt">Ṣètò Game Jolt</string>
+    <string name="game_jolt_game_id">ID eré</string>
+    <string name="game_jolt_private_key">Kọ́kọ́rọ́ ìkọ̀kọ̀</string>
+    <string name="brick_log_in_game_jolt">Wọlé sí Game Jolt</string>
+    <string name="brick_show_game_jolt_login">Fi fèrèsé ìwọlé Game Jolt hàn</string>
+    <string name="brick_log_out_game_jolt">Jáde kúrò ní Game Jolt</string>
+    <string name="game_jolt_token">Tókìnì eré</string>
+    <string name="game_jolt_token_hint">Tókìnì eré rẹ wà nínú àkójọ profaili Game Jolt rẹ.</string>
+    <string name="brick_unlock_trophy">Ṣí ife ẹ̀yẹ</string>
+    <string name="brick_take_back_trophy">Gba ife ẹ̀yẹ padà</string>
+    <string name="brick_show_trophies">Fi àwọn ife ẹ̀yẹ hàn</string>
+    <string name="brick_add_score">Fi àmì kún àtẹ aṣíwájú</string>
+    <string name="brick_show_leaderboard">Fi àtẹ aṣíwájú hàn</string>
+    <string name="game_jolt_table_id">ID àtẹ</string>
+    <string name="brick_store_score">Fi pamọ́ láti àtẹ aṣíwájú</string>
+    <string name="game_jolt_score">àmì</string>
+    <string name="game_jolt_player">òṣèré</string>
+    <string name="game_jolt_place">Ipò</string>
+    <string name="brick_save_in_cloud">Fi pamọ́ sí àwọsánmà Game Jolt</string>
+    <string name="brick_load_from_cloud">Gbé wọlé láti àwọsánmà Game Jolt</string>
+    <string name="game_jolt_key">Kọ́kọ́rọ́</string>
+    <string name="game_jolt_own_data">fún òṣèré yìí</string>
+    <string name="game_jolt_shared_data">fún gbogbo òṣèré</string>
+    <string name="brick_store_game_jolt_player">Fi orúkọ òṣèré Game Jolt pamọ́</string>
+    <string name="game_jolt_log_in_first">Kọ́kọ́ wọlé sí Game Jolt.</string>
+    <string name="game_jolt_set_up_first">Kọ́kọ́ ṣètò Game Jolt pẹ̀lú ID eré àti kọ́kọ́rọ́ ìkọ̀kọ̀.</string>
+</resources>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_ad">اشتهار</string>
+    <string name="brick_show_video_ad">وڊيو کي اشتهار طور ڏيکاريو</string>
+    <string name="video_ad_cross">ڪراس ان کان پوءِ</string>
+    <string name="brick_set_up_admob">AdMob سيٽ ڪريو</string>
+    <string name="ad_app_id">ايپ ID</string>
+    <string name="ad_children">ٻارن لاءِ</string>
+    <string name="ad_everyone">سڀني لاءِ</string>
+    <string name="brick_show_ad_banner">AdMob بينر ڏيکاريو</string>
+    <string name="ad_unit">اشتهار يونٽ ID</string>
+    <string name="ad_top">مٿي</string>
+    <string name="ad_bottom">هيٺ</string>
+    <string name="brick_hide_ad_banner">AdMob بينر لڪايو</string>
+    <string name="brick_load_ad">AdMob اشتهار لوڊ ڪريو</string>
+    <string name="ad_full_screen">پوري اسڪرين</string>
+    <string name="ad_rewarded">انعام سان</string>
+    <string name="brick_show_ad">AdMob اشتهار ڏيکاريو</string>
+    <string name="ad_reward_result">انعام ملي ته 1 محفوظ ڪريو</string>
+    <string name="brick_show_ad_privacy">اشتهار جي رازداري ڏيکاريو</string>
+    <string name="ad_test_hint">هي آزمائشي اشتهار آهن. اوهان جا اصلي اشتهار ٺهيل APK ۾ ظاهر ٿيندا.</string>
+    <string name="ad_failed">اشتهار ڏيکاري نٿو سگهجي: %1$s</string>
+    <string name="brick_set_up_game_jolt">Game Jolt سيٽ ڪريو</string>
+    <string name="game_jolt_game_id">راند جي ID</string>
+    <string name="game_jolt_private_key">نجي ڪنجي</string>
+    <string name="brick_log_in_game_jolt">Game Jolt ۾ لاگ ان ڪريو</string>
+    <string name="brick_show_game_jolt_login">Game Jolt لاگ ان ونڊو ڏيکاريو</string>
+    <string name="brick_log_out_game_jolt">Game Jolt مان لاگ آئوٽ ڪريو</string>
+    <string name="game_jolt_token">راند جو ٽوڪن</string>
+    <string name="game_jolt_token_hint">راند جو ٽوڪن اوهان جي Game Jolt پروفائل جي مينيو ۾ آهي.</string>
+    <string name="brick_unlock_trophy">ٽرافي کوليو</string>
+    <string name="brick_take_back_trophy">ٽرافي واپس وٺو</string>
+    <string name="brick_show_trophies">ٽرافيون ڏيکاريو</string>
+    <string name="brick_add_score">ليڊر بورڊ ۾ اسڪور شامل ڪريو</string>
+    <string name="brick_show_leaderboard">ليڊر بورڊ ڏيکاريو</string>
+    <string name="game_jolt_table_id">ليڊر بورڊ ID</string>
+    <string name="brick_store_score">ليڊر بورڊ مان محفوظ ڪريو</string>
+    <string name="game_jolt_score">اسڪور</string>
+    <string name="game_jolt_player">رانديگر</string>
+    <string name="game_jolt_place">جاءِ</string>
+    <string name="brick_save_in_cloud">Game Jolt ڪلائوڊ ۾ محفوظ ڪريو</string>
+    <string name="brick_load_from_cloud">Game Jolt ڪلائوڊ مان لوڊ ڪريو</string>
+    <string name="game_jolt_key">ڪنجي</string>
+    <string name="game_jolt_own_data">هن رانديگر لاءِ</string>
+    <string name="game_jolt_shared_data">سڀني رانديگرن لاءِ</string>
+    <string name="brick_store_game_jolt_player">Game Jolt رانديگر جو نالو محفوظ ڪريو</string>
+    <string name="game_jolt_log_in_first">پهرين Game Jolt ۾ لاگ ان ڪريو.</string>
+    <string name="game_jolt_set_up_first">پهرين راند جي ID ۽ نجي ڪنجي سان Game Jolt سيٽ ڪريو.</string>
+</resources>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_game_jolt" translatable="false">Game Jolt</string>
+    <string name="game_jolt_message" translatable="false">Game Jolt: %1$s</string>
+    <string name="category_ad">Ads</string>
+    <string name="brick_show_video_ad">Show video as ad</string>
+    <string name="video_ad_cross">Cross after</string>
+    <string name="brick_set_up_admob">Set up AdMob</string>
+    <string name="ad_app_id">App ID</string>
+    <string name="ad_children">for children</string>
+    <string name="ad_everyone">for everyone</string>
+    <string name="brick_show_ad_banner">Show AdMob banner</string>
+    <string name="ad_unit">Ad unit ID</string>
+    <string name="ad_top">at the top</string>
+    <string name="ad_bottom">at the bottom</string>
+    <string name="brick_hide_ad_banner">Hide AdMob banner</string>
+    <string name="brick_load_ad">Load AdMob ad</string>
+    <string name="ad_full_screen">full screen</string>
+    <string name="ad_rewarded">with reward</string>
+    <string name="brick_show_ad">Show AdMob ad</string>
+    <string name="ad_reward_result">Store 1 if reward earned</string>
+    <string name="brick_show_ad_privacy">Show ad privacy settings</string>
+    <string name="ad_test_hint">These are test ads. Your real ads appear in the built APK.</string>
+    <string name="ad_failed">The ad cannot be shown: %1$s</string>
+    <string name="brick_set_up_game_jolt">Set up Game Jolt</string>
+    <string name="game_jolt_game_id">Game ID</string>
+    <string name="game_jolt_private_key">Private key</string>
+    <string name="brick_log_in_game_jolt">Log in to Game Jolt</string>
+    <string name="brick_show_game_jolt_login">Show Game Jolt login window</string>
+    <string name="brick_log_out_game_jolt">Log out of Game Jolt</string>
+    <string name="game_jolt_token">Game token</string>
+    <string name="game_jolt_token_hint">You find your game token in the menu of your Game Jolt profile.</string>
+    <string name="brick_unlock_trophy">Unlock trophy</string>
+    <string name="brick_take_back_trophy">Take back trophy</string>
+    <string name="brick_show_trophies">Show trophies</string>
+    <string name="brick_add_score">Add score to leaderboard</string>
+    <string name="brick_show_leaderboard">Show leaderboard</string>
+    <string name="game_jolt_table_id">Leaderboard ID</string>
+    <string name="brick_store_score">Store from leaderboard</string>
+    <string name="game_jolt_score">score</string>
+    <string name="game_jolt_player">player</string>
+    <string name="game_jolt_place">Place</string>
+    <string name="brick_save_in_cloud">Save in Game Jolt cloud</string>
+    <string name="brick_load_from_cloud">Load from Game Jolt cloud</string>
+    <string name="game_jolt_key">Key</string>
+    <string name="game_jolt_own_data">for this player</string>
+    <string name="game_jolt_shared_data">for all players</string>
+    <string name="brick_store_game_jolt_player">Store Game Jolt player name</string>
+    <string name="game_jolt_log_in_first">Log in to Game Jolt first.</string>
+    <string name="game_jolt_set_up_first">First set up Game Jolt with your game ID and private key.</string>
+</resources>

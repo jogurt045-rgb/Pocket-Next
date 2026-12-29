@@ -132,6 +132,8 @@
         <item name="icon_joystick">@drawable/ic_joystick_pos</item>
         <item name="icon_video">@drawable/ic_video_pos</item>
         <item name="icon_three">@drawable/ic_three_pos</item>
+        <item name="icon_ad">@drawable/ic_ad_pos</item>
+        <item name="icon_game_jolt">@drawable/ic_game_jolt_pos</item>
         <item name="icon_sound">@drawable/ic_sound_pos</item>
         <item name="icon_arduino">@drawable/ic_arduino_pos</item>
         <item name="icon_event">@drawable/ic_event_pos</item>
@@ -405,6 +407,40 @@
     <style name="BrickContainer.ThreeD.Big">
         <item name="android:minHeight">@dimen/brick_height_big</item>
         <item name="android:background">@drawable/brick_indigo_3h</item>
+    </style>
+
+    <style name="BrickContainer.Ad" />
+
+    <style name="BrickContainer.Ad.Small">
+        <item name="android:minHeight">@dimen/brick_height_small</item>
+        <item name="android:background">@drawable/brick_fuchsia_1h</item>
+    </style>
+
+    <style name="BrickContainer.Ad.Medium">
+        <item name="android:minHeight">@dimen/brick_height_medium</item>
+        <item name="android:background">@drawable/brick_fuchsia_2h</item>
+    </style>
+
+    <style name="BrickContainer.Ad.Big">
+        <item name="android:minHeight">@dimen/brick_height_big</item>
+        <item name="android:background">@drawable/brick_fuchsia_3h</item>
+    </style>
+
+    <style name="BrickContainer.GameJolt" />
+
+    <style name="BrickContainer.GameJolt.Small">
+        <item name="android:minHeight">@dimen/brick_height_small</item>
+        <item name="android:background">@drawable/brick_slate_1h</item>
+    </style>
+
+    <style name="BrickContainer.GameJolt.Medium">
+        <item name="android:minHeight">@dimen/brick_height_medium</item>
+        <item name="android:background">@drawable/brick_slate_2h</item>
+    </style>
+
+    <style name="BrickContainer.GameJolt.Big">
+        <item name="android:minHeight">@dimen/brick_height_big</item>
+        <item name="android:background">@drawable/brick_slate_3h</item>
     </style>
 
     <style name="BrickContainer.Embroidery" />
@@ -779,6 +815,14 @@
 
     <style name="BrickCategory.ThreeD">
         <item name="android:background">@drawable/brick_categories_indigo</item>
+    </style>
+
+    <style name="BrickCategory.Ad">
+        <item name="android:background">@drawable/brick_categories_fuchsia</item>
+    </style>
+
+    <style name="BrickCategory.GameJolt">
+        <item name="android:background">@drawable/brick_categories_slate</item>
     </style>
 
     <style name="BrickCategory.Pen">

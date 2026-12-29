@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_ad">Реклама</string>
+    <string name="brick_show_video_ad">Показати відео як рекламу</string>
+    <string name="video_ad_cross">Хрестик через</string>
+    <string name="brick_set_up_admob">Налаштувати AdMob</string>
+    <string name="ad_app_id">ID застосунку</string>
+    <string name="ad_children">для дітей</string>
+    <string name="ad_everyone">для всіх</string>
+    <string name="brick_show_ad_banner">Показати банер AdMob</string>
+    <string name="ad_unit">ID рекламного блоку</string>
+    <string name="ad_top">угорі</string>
+    <string name="ad_bottom">унизу</string>
+    <string name="brick_hide_ad_banner">Сховати банер AdMob</string>
+    <string name="brick_load_ad">Завантажити рекламу AdMob</string>
+    <string name="ad_full_screen">на весь екран</string>
+    <string name="ad_rewarded">з нагородою</string>
+    <string name="brick_show_ad">Показати рекламу AdMob</string>
+    <string name="ad_reward_result">Зберегти 1, якщо нагороду отримано</string>
+    <string name="brick_show_ad_privacy">Показати налаштування приватності реклами</string>
+    <string name="ad_test_hint">Це тестова реклама. Ваша справжня реклама з\'явиться у зібраному APK.</string>
+    <string name="ad_failed">Не вдалося показати рекламу: %1$s</string>
+    <string name="brick_set_up_game_jolt">Налаштувати Game Jolt</string>
+    <string name="game_jolt_game_id">ID гри</string>
+    <string name="game_jolt_private_key">Приватний ключ</string>
+    <string name="brick_log_in_game_jolt">Увійти в Game Jolt</string>
+    <string name="brick_show_game_jolt_login">Показати вікно входу Game Jolt</string>
+    <string name="brick_log_out_game_jolt">Вийти з Game Jolt</string>
+    <string name="game_jolt_token">Ігровий токен</string>
+    <string name="game_jolt_token_hint">Ігровий токен є в меню вашого профілю Game Jolt.</string>
+    <string name="brick_unlock_trophy">Відкрити трофей</string>
+    <string name="brick_take_back_trophy">Забрати трофей</string>
+    <string name="brick_show_trophies">Показати трофеї</string>
+    <string name="brick_add_score">Додати рахунок до таблиці лідерів</string>
+    <string name="brick_show_leaderboard">Показати таблицю лідерів</string>
+    <string name="game_jolt_table_id">ID таблиці лідерів</string>
+    <string name="brick_store_score">Зберегти з таблиці лідерів</string>
+    <string name="game_jolt_score">рахунок</string>
+    <string name="game_jolt_player">гравець</string>
+    <string name="game_jolt_place">Місце</string>
+    <string name="brick_save_in_cloud">Зберегти в хмару Game Jolt</string>
+    <string name="brick_load_from_cloud">Завантажити з хмари Game Jolt</string>
+    <string name="game_jolt_key">Ключ</string>
+    <string name="game_jolt_own_data">для цього гравця</string>
+    <string name="game_jolt_shared_data">для всіх гравців</string>
+    <string name="brick_store_game_jolt_player">Зберегти ім\'я гравця Game Jolt</string>
+    <string name="game_jolt_log_in_first">Спершу увійдіть у Game Jolt.</string>
+    <string name="game_jolt_set_up_first">Спершу налаштуйте Game Jolt: вкажіть ID гри та приватний ключ.</string>
+</resources>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="category_ad">Reklam</string>
+    <string name="brick_show_video_ad">Videonu reklam kimi göstər</string>
+    <string name="video_ad_cross">Çarpaz sonra</string>
+    <string name="brick_set_up_admob">AdMob-u qur</string>
+    <string name="ad_app_id">Tətbiq ID-si</string>
+    <string name="ad_children">uşaqlar üçün</string>
+    <string name="ad_everyone">hamı üçün</string>
+    <string name="brick_show_ad_banner">AdMob bannerini göstər</string>
+    <string name="ad_unit">Reklam bloku ID-si</string>
+    <string name="ad_top">yuxarıda</string>
+    <string name="ad_bottom">aşağıda</string>
+    <string name="brick_hide_ad_banner">AdMob bannerini gizlət</string>
+    <string name="brick_load_ad">AdMob reklamını yüklə</string>
+    <string name="ad_full_screen">tam ekran</string>
+    <string name="ad_rewarded">mükafatlı</string>
+    <string name="brick_show_ad">AdMob reklamını göstər</string>
+    <string name="ad_reward_result">Mükafat qazanılıbsa 1 saxla</string>
+    <string name="brick_show_ad_privacy">Reklam məxfiliyini göstər</string>
+    <string name="ad_test_hint">Bunlar sınaq reklamlarıdır. Əsl reklamlarınız yaradılmış APK-da görünür.</string>
+    <string name="ad_failed">Reklam göstərilə bilmir: %1$s</string>
+    <string name="brick_set_up_game_jolt">Game Jolt-u qur</string>
+    <string name="game_jolt_game_id">Oyun ID-si</string>
+    <string name="game_jolt_private_key">Məxfi açar</string>
+    <string name="brick_log_in_game_jolt">Game Jolt-a daxil ol</string>
+    <string name="brick_show_game_jolt_login">Game Jolt giriş pəncərəsini göstər</string>
+    <string name="brick_log_out_game_jolt">Game Jolt-dan çıx</string>
+    <string name="game_jolt_token">Oyun tokeni</string>
+    <string name="game_jolt_token_hint">Oyun tokeni Game Jolt profil menyunuzdadır.</string>
+    <string name="brick_unlock_trophy">Kuboku aç</string>
+    <string name="brick_take_back_trophy">Kuboku geri al</string>
+    <string name="brick_show_trophies">Kubokları göstər</string>
+    <string name="brick_add_score">Xalı liderlər cədvəlinə əlavə et</string>
+    <string name="brick_show_leaderboard">Liderlər cədvəlini göstər</string>
+    <string name="game_jolt_table_id">Cədvəl ID-si</string>
+    <string name="brick_store_score">Liderlər cədvəlindən saxla</string>
+    <string name="game_jolt_score">xal</string>
+    <string name="game_jolt_player">oyunçu</string>
+    <string name="game_jolt_place">Yer</string>
+    <string name="brick_save_in_cloud">Game Jolt buluduna saxla</string>
+    <string name="brick_load_from_cloud">Game Jolt buludundan yüklə</string>
+    <string name="game_jolt_key">Açar</string>
+    <string name="game_jolt_own_data">bu oyunçu üçün</string>
+    <string name="game_jolt_shared_data">bütün oyunçular üçün</string>
+    <string name="brick_store_game_jolt_player">Game Jolt oyunçu adını saxla</string>
+    <string name="game_jolt_log_in_first">Əvvəlcə Game Jolt-a daxil olun.</string>
+    <string name="game_jolt_set_up_first">Əvvəlcə Game Jolt-u oyun ID-si və məxfi açarla qurun.</string>
+</resources>

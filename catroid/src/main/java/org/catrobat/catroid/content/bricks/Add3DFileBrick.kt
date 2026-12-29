@@ -38,7 +38,7 @@ class Add3DFileBrick @JvmOverloads constructor(
     x: Formula = Formula(0),
     y: Formula = Formula(0),
     z: Formula = Formula(0)
-) : FormulaBrick() {
+) : Visual3DPlacementBrick() {
 
     init {
         addAllowedBrickField(BrickField.OBJECT_3D_ID, R.id.brick_add_three_file_edit_text_id)
@@ -56,6 +56,8 @@ class Add3DFileBrick @JvmOverloads constructor(
     override fun getViewResource(): Int = R.layout.brick_add_three_file
 
     override fun getDefaultBrickField(): Brick.FormulaField = BrickField.OBJECT_3D_ID
+
+    override fun appearance() = Appearance(text(BrickField.FILE_3D_ID))
 
     override fun addActionToSequence(sprite: Sprite, sequence: ScriptSequenceAction) {
         val id = getFormulaWithBrickField(BrickField.OBJECT_3D_ID)

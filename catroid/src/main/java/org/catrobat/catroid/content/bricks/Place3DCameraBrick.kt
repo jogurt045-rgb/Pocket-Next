@@ -33,7 +33,7 @@ class Place3DCameraBrick @JvmOverloads constructor(
     x: Formula = Formula(0),
     y: Formula = Formula(DEFAULT_Y),
     z: Formula = Formula(DEFAULT_Z)
-) : FormulaBrick() {
+) : Visual3DPlacementBrick() {
 
     init {
         addAllowedBrickField(BrickField.X_POSITION, R.id.brick_place_three_camera_edit_text_x)

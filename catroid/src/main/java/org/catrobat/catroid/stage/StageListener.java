@@ -111,6 +111,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.VisibleForTesting;
 import kotlin.Unit;
 import kotlinx.coroutines.GlobalScope;
+import org.catrobat.catroid.stage.three.CameraTouch;
 import org.catrobat.catroid.stage.three.StageWorlds;
 import org.catrobat.catroid.stage.three.WorldController;
 import org.catrobat.catroid.stage.three.WorldLayer;
@@ -427,7 +428,8 @@ public class StageListener implements ApplicationListener {
 
 	private void initInputProcessor() {
 		Gdx.input.setInputProcessor(new InputMultiplexer(
-				new JoystickInputProcessor(joystickController, stage), stage));
+				new JoystickInputProcessor(joystickController, stage),
+				new CameraTouch(worldController), stage));
 	}
 
 	private void initStageInputListener() {

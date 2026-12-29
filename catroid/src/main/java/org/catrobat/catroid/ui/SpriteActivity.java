@@ -49,6 +49,7 @@ import org.catrobat.catroid.content.Project;
 import org.catrobat.catroid.content.Scene;
 import org.catrobat.catroid.content.Sprite;
 import org.catrobat.catroid.content.bricks.Brick;
+import org.catrobat.catroid.content.bricks.Visual3DPlacementBrick;
 import org.catrobat.catroid.content.bricks.VisualPlacementBrick;
 import org.catrobat.catroid.formulaeditor.UserData;
 import org.catrobat.catroid.formulaeditor.UserList;
@@ -73,6 +74,7 @@ import org.catrobat.catroid.ui.recyclerview.fragment.ScriptFragment;
 import org.catrobat.catroid.ui.recyclerview.fragment.SoundListFragment;
 import org.catrobat.catroid.ui.recyclerview.util.UniqueNameProvider;
 import org.catrobat.catroid.ui.settingsfragments.SettingsFragment;
+import org.catrobat.catroid.ui.world.PositionPickerActivity;
 import org.catrobat.catroid.utils.SnackbarUtil;
 import org.catrobat.catroid.utils.ToastUtil;
 import org.catrobat.catroid.utils.Utils;
@@ -129,6 +131,7 @@ public class SpriteActivity extends BaseActivity {
 
 	public static final int REQUEST_CODE_VISUAL_PLACEMENT = 2019;
 	public static final int EDIT_LOOK = 2020;
+	public static final int REQUEST_CODE_3D_PLACEMENT = 2021;
 
 	public static final String EXTRA_FRAGMENT_POSITION = "fragmentPosition";
 	public static final String EXTRA_BRICK_HASH = "BRICK_HASH";
@@ -335,6 +338,22 @@ public class SpriteActivity extends BaseActivity {
 		new ProjectSaver(currentProject, getApplicationContext()).saveProjectAsync();
 	}
 
+	private Brick findPlacedBrick(int brickHash) {
+		Fragment fragment = getCurrentFragment();
+		if (fragment instanceof ScriptFragment) {
+			return ((ScriptFragment) fragment).findBrickByHash(brickHash);
+		} else if (fragment instanceof FormulaEditorFragment) {
+			return ((FormulaEditorFragment) fragment).getFormulaBrick();
+		}
+		return null;
+	}
+
+	private void showPlacedBrick() {
+		if (getCurrentFragment() instanceof FormulaEditorFragment) {
+			((FormulaEditorFragment) getCurrentFragment()).updateFragmentAfterVisualPlacement();
+		}
+	}
+
 	@Override
 	public void onActivityResult(int requestCode, int resultCode, Intent data) {
 		super.onActivityResult(requestCode, resultCode, data);
@@ -416,24 +435,22 @@ public class SpriteActivity extends BaseActivity {
 				int yCoordinate = extras.getInt(Y_COORDINATE_BUNDLE_ARGUMENT);
 				int brickHash = extras.getInt(EXTRA_BRICK_HASH);
 
-				Fragment fragment = getCurrentFragment();
-				Brick brick = null;
-
-				if (fragment instanceof ScriptFragment) {
-					brick = ((ScriptFragment) fragment).findBrickByHash(brickHash);
-				} else if (fragment instanceof FormulaEditorFragment) {
-					brick = ((FormulaEditorFragment) fragment).getFormulaBrick();
-				}
-
+				Brick brick = findPlacedBrick(brickHash);
 				if (brick != null) {
 					((VisualPlacementBrick) brick).setCoordinates(xCoordinate, yCoordinate);
-					if (fragment instanceof FormulaEditorFragment) {
-						((FormulaEditorFragment) fragment).updateFragmentAfterVisualPlacement();
-					}
+					showPlacedBrick();
 				}
 
 				setUndoMenuItemVisibility(extras.getBoolean(CHANGED_COORDINATES));
 
+				break;
+			case REQUEST_CODE_3D_PLACEMENT:
+				float[] position = data.getFloatArrayExtra(PositionPickerActivity.EXTRA_POSITION);
+				Brick placedBrick = findPlacedBrick(data.getIntExtra(EXTRA_BRICK_HASH, 0));
+				if (position != null && placedBrick instanceof Visual3DPlacementBrick) {
+					((Visual3DPlacementBrick) placedBrick).setPosition(position);
+					showPlacedBrick();
+				}
 				break;
 		}
 	}

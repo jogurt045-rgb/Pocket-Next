@@ -23,9 +23,14 @@
 package org.catrobat.catroid.three
 
 import com.badlogic.gdx.graphics.PerspectiveCamera
+import com.badlogic.gdx.math.MathUtils
 import com.badlogic.gdx.math.Vector3
+import kotlin.math.atan2
+import kotlin.math.cos
 import kotlin.math.exp
+import kotlin.math.hypot
 import kotlin.math.max
+import kotlin.math.sin
 
 enum class FollowMode {
     /** Behind the object, wherever it turns. */
@@ -58,6 +63,10 @@ class Camera3D {
     private var distance = 0f
     private var height = 0f
     private var isFirst = true
+
+    /** Where the user turned the camera to while it follows an object: around the vertical axis and up. */
+    private var heading: Float? = null
+    private var pitch = 0f
     private val wanted = Vector3()
     private val wantedTarget = Vector3()
     private val direction = Vector3()
@@ -74,6 +83,9 @@ class Camera3D {
 
     fun follow(item: Object3D, distance: Float, height: Float, mode: FollowMode) {
         isFirst = followed == null
+        if (followed !== item || this.mode != mode) {
+            heading = null
+        }
         followed = item
         this.distance = distance
         this.height = height
@@ -82,6 +94,57 @@ class Camera3D {
 
     fun stopFollowing() {
         followed = null
+    }
+
+    /**
+     * Turns the view to the right and up, in degrees. The camera moves around what it looks at, or looks around if
+     * one sees with the eyes of an object. A camera that follows an object then stays on the side it was turned to.
+     */
+    fun turn(right: Float, up: Float) {
+        if (right == 0f && up == 0f) {
+            return
+        }
+        val item = followed
+        if (item != null) {
+            val old = heading ?: startTurning(item)
+            heading = old - right
+            pitch = turnedUp(pitch, up)
+        }
+        if (item == null || mode != FollowMode.EYES) {
+            direction.set(target).sub(position)
+            val length = direction.len()
+            if (length > TINY) {
+                look(direction, headingOf(direction) - right, turnedUp(pitchOf(direction), up))
+                position.set(target).mulAdd(direction, -length)
+            }
+        }
+    }
+
+    private fun startTurning(item: Object3D): Float {
+        if (mode == FollowMode.EYES) {
+            item.forward(direction)
+        } else {
+            findPlace(item)
+            direction.set(wantedTarget).sub(wanted)
+        }
+        pitch = pitchOf(direction)
+        return headingOf(direction)
+    }
+
+    private fun turnedUp(pitch: Float, up: Float) = (pitch + up).coerceIn(-STEEPEST, STEEPEST)
+
+    // The tables of MathUtils are not exact enough for many small turns.
+
+    private fun headingOf(direction: Vector3) = degrees(atan2(direction.x, direction.z))
+
+    private fun pitchOf(direction: Vector3) = degrees(atan2(direction.y, hypot(direction.x, direction.z)))
+
+    private fun degrees(radians: Float) = radians * MathUtils.radiansToDegrees
+
+    private fun look(result: Vector3, heading: Float, pitch: Float): Vector3 {
+        val around = heading * MathUtils.degreesToRadians
+        val up = pitch * MathUtils.degreesToRadians
+        return result.set(sin(around) * cos(up), sin(up), cos(around) * cos(up))
     }
 
     /** [clear] returns how far one can see from a point into a direction, at most a certain distance. */
@@ -101,20 +164,18 @@ class Camera3D {
     }
 
     private fun follow(item: Object3D, delta: Float, clear: (Vector3, Vector3, Float) -> Float) {
-        item.forward(direction)
+        val turned = heading
         if (mode == FollowMode.EYES) {
+            if (turned == null) item.forward(direction) else look(direction, turned, 0f)
             position.set(item.position).add(0f, item.height * EYES, 0f).mulAdd(direction, item.moveRadius)
-            target.set(position).add(direction)
+            target.set(position).add(if (turned == null) direction else look(direction, turned, pitch))
             return
         }
-        wantedTarget.set(item.position).add(0f, item.height * TARGET_HEIGHT, 0f)
-        if (mode == FollowMode.BEHIND) {
-            direction.y = 0f
-            direction.nor()
-        } else {
-            direction.set(0f, 0f, -1f)
+        findPlace(item)
+        if (turned != null) {
+            val length = wanted.dst(wantedTarget)
+            wanted.set(wantedTarget).mulAdd(look(direction, turned, pitch), -length)
         }
-        wanted.set(item.position).mulAdd(direction, -distance).add(0f, height, 0f)
         direction.set(wanted).sub(wantedTarget)
         val length = max(direction.len(), TINY)
         direction.scl(1f / length)
@@ -128,6 +189,19 @@ class Camera3D {
         isFirst = false
     }
 
+    /** Finds out from where the camera looks at the object as long as nobody turns the camera. */
+    private fun findPlace(item: Object3D) {
+        item.forward(direction)
+        wantedTarget.set(item.position).add(0f, item.height * TARGET_HEIGHT, 0f)
+        if (mode == FollowMode.BEHIND) {
+            direction.y = 0f
+            direction.nor()
+        } else {
+            direction.set(0f, 0f, -1f)
+        }
+        wanted.set(item.position).mulAdd(direction, -distance).add(0f, height, 0f)
+    }
+
     companion object {
         const val DEFAULT_ANGLE = 60f
         private const val MIN_ANGLE = 5f
@@ -137,6 +211,7 @@ class Camera3D {
         private const val TINY = 0.0001f
         private const val STRAIGHT = 0.9999f
         private const val EYES = 0.9f
+        private const val STEEPEST = 85f
         private const val TARGET_HEIGHT = 0.7f
         private const val BEFORE_WALL = 0.9f
         private const val SPEED = 5f

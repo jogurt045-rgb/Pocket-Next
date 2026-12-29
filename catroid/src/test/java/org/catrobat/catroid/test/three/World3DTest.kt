@@ -26,6 +26,7 @@ import com.badlogic.gdx.graphics.Color
 import com.badlogic.gdx.math.Vector3
 import org.catrobat.catroid.three.Appearance
 import org.catrobat.catroid.three.Behavior
+import org.catrobat.catroid.three.FollowMode
 import org.catrobat.catroid.three.Placement
 import org.catrobat.catroid.three.SceneContent
 import org.catrobat.catroid.three.SceneFile
@@ -186,6 +187,48 @@ class World3DTest {
             assertTrue(text, SceneFile(folder.root).load().objects.isEmpty())
         }
         assertNotNull(SceneFile(folder.root).load().camera)
+    }
+
+    private fun view(world: org.catrobat.catroid.three.World3D) = Vector3(world.camera.target).sub(world.camera.position).nor()
+
+    @Test
+    fun `a camera that follows stays on the side it was turned to`() {
+        val world = Samples.world()
+        val item = world.add("a", Appearance(Shape.CUBE))!!
+        world.camera.follow(item, 6f, 3f, FollowMode.BEHIND)
+        world.update(0.01f)
+        val distance = world.camera.position.dst(world.camera.target)
+        assertTrue("${view(world)}", view(world).z > 0.8f)
+        // The object looks to +z, where +x is on the left.
+        world.camera.turn(90f, 0f)
+        repeat(FRAMES) { world.update(0.05f) }
+        assertTrue("${view(world)}", view(world).x < -0.8f)
+        item.rotation.y = 180f
+        item.position.x = 5f
+        // Blocks in a loop do not turn the camera back.
+        world.camera.follow(item, 6f, 3f, FollowMode.BEHIND)
+        repeat(FRAMES * 2) { world.update(0.05f) }
+        assertTrue("${view(world)}", view(world).x < -0.8f)
+        assertEquals(distance, world.camera.position.dst(world.camera.target), NEAR)
+        assertEquals(5f, world.camera.target.x, NEAR)
+        world.camera.stopFollowing()
+        world.camera.follow(item, 6f, 3f, FollowMode.BEHIND)
+        repeat(FRAMES * 2) { world.update(0.05f) }
+        assertTrue("${view(world)}", view(world).z < -0.8f)
+    }
+
+    @Test
+    fun `one can look around with the eyes of an object but not over the head`() {
+        val world = Samples.world()
+        val item = world.add("a", Appearance(Shape.CUBE))!!
+        world.camera.follow(item, 6f, 3f, FollowMode.EYES)
+        world.camera.turn(90f, 0f)
+        world.update(0.01f)
+        assertTrue("${view(world)}", view(world).epsilonEquals(-1f, 0f, 0f, NEAR))
+        repeat(20) { world.camera.turn(0f, 30f) }
+        world.update(0.01f)
+        assertTrue("${view(world)}", view(world).y > 0.9f && view(world).x < 0f)
+        assertEquals(0f, item.rotation.y, 0f)
     }
 
     private companion object {

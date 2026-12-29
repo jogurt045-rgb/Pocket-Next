@@ -59,6 +59,10 @@ class World3D(private val models: ModelSource) {
     /** Nothing falls or walks while the world is edited. */
     var isRunning = true
 
+    /** How much a finger on the screen turns the camera. It does nothing at 0. */
+    var fingerSpeed = 0f
+    private var cameraTurner: Walker? = null
+
     private class Walker(val stick: Stick, val speed: Float)
 
     private val input = com.badlogic.gdx.math.Vector2()
@@ -126,6 +130,8 @@ class World3D(private val models: ModelSource) {
         camera.position.set(content.camera)
         camera.target.set(content.target)
         camera.angle = Camera3D.DEFAULT_ANGLE
+        fingerSpeed = 0f
+        cameraTurner = null
         sky = content.sky?.cpy()
         brightness = 1f
         lightDirection = DEFAULT_LIGHT_DIRECTION
@@ -161,6 +167,14 @@ class World3D(private val models: ModelSource) {
         }
     }
 
+    /** The camera turns to where the stick points to. The speed is in degrees per second. */
+    fun turnCamera(stick: Stick, speed: Float) {
+        cameraTurner = Walker(stick, speed).takeIf { speed != 0f }
+    }
+
+    /** A finger was moved on the screen. The distances are parts of the shorter side of the screen. */
+    fun dragCamera(right: Float, up: Float) = camera.turn(right * HALF_TURN * fingerSpeed, up * HALF_TURN * fingerSpeed)
+
     fun jump(item: Object3D, height: Float) {
         if (item.isOnGround) {
             item.velocity.y = Physics.jumpSpeed(height, physics.gravity)
@@ -176,6 +190,12 @@ class World3D(private val models: ModelSource) {
         }
         for (item in objects) {
             item.update(time)
+        }
+        cameraTurner?.let { turner ->
+            turner.stick.read(input.setZero())
+            if (input.len() > STICK_REST) {
+                camera.turn(input.x * turner.speed * time, input.y * turner.speed * time)
+            }
         }
         camera.update(time, ::clearDistance)
     }
@@ -231,5 +251,6 @@ class World3D(private val models: ModelSource) {
         const val LONGEST_STEP = 0.05f
         const val STICK_REST = 0.05f
         const val TURN_SPEED = 12f
+        const val HALF_TURN = 180f
     }
 }

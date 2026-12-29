@@ -93,6 +93,13 @@ class WorldController(
         world.walk(item, Stick { readStick(stick, it) }, speed)
     }
 
+    fun turnCameraWithJoystick(stick: GamepadStick, speed: Float) {
+        if (speed != 0f) {
+            joysticks.show(stick)
+        }
+        world.turnCamera(Stick { readStick(stick, it) }, speed)
+    }
+
     fun onFrame(seconds: Float) {
         if (isUsed) {
             world.update(seconds)

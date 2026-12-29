@@ -183,6 +183,23 @@ class Editor3DTest {
         assertFalse(before.epsilonEquals(editor.content().camera, 0.1f))
     }
 
+    @Test
+    fun `only the pinned object can be moved`() {
+        open(SceneContent(listOf(Placement("other", Appearance(Shape.CUBE), Vector3(1.5f, 0f, 0f)))))
+        editor.pin(Placement("a", Appearance("missing"), Vector3(0f, 0f, 0f), size = 50f))
+        editor.resize(WIDTH, HEIGHT)
+        assertEquals("a", state.selected?.id)
+        tap(2, 2)
+        assertEquals("a", state.selected?.id)
+        tap(WIDTH * 3 / 4, HEIGHT / 2)
+        assertEquals("a", state.selected?.id)
+        editor.touchDown(WIDTH / 2, HEIGHT / 2, 0, 0)
+        editor.touchDragged(WIDTH / 4, HEIGHT / 2, 0)
+        editor.touchUp(WIDTH / 4, HEIGHT / 2, 0, 0)
+        assertTrue("${state.selected}", state.selected!!.position.x < -0.4f)
+        assertEquals(1.5f, editor.content().objects.first { it.id == "other" }.position.x, 0f)
+    }
+
     private fun tap(x: Int, y: Int) {
         editor.touchDown(x, y, 0, 0)
         editor.touchUp(x, y, 0, 0)

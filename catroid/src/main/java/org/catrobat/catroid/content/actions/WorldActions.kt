@@ -61,6 +61,10 @@ class WorldCall(private val controller: WorldController, private val scope: Scop
         item(id)?.let { controller.walkWithJoystick(it, gamepadStick, speed) }
     }
 
+    fun turnCameraWithJoystick(stick: String, speed: Float) {
+        GamepadStick.fromId(stick)?.let { controller.turnCameraWithJoystick(it, speed) }
+    }
+
     fun resetWorld() = controller.resetWorld()
 }
 

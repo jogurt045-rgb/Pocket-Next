@@ -81,6 +81,9 @@ class Editor3D(
     private var start = Pair(Vector3(content.camera), Vector3(content.target))
     private var selected: Object3D? = null
 
+    /** Only one object can be moved. Taps do not select another one. */
+    private var isPinned = false
+
     /** Objects whose file cannot be shown at the moment. They must not get lost. */
     private var hidden = emptyList<Placement>()
     private var width = 1
@@ -176,6 +179,14 @@ class Editor3D(
 
     fun select(id: String?) {
         selected = id?.let(world::find)
+        tell()
+    }
+
+    /** Shows the object of [placement] and lets the user move only this one. */
+    fun pin(placement: Placement) {
+        isPinned = true
+        selected = world.add(placement) ?: world.add(placement.copy(appearance = Appearance(Shape.CUBE)))
+        selected?.let { camera.show(it.center(Vector3()), maxOf(it.radius, SMALLEST_VIEW)) }
         tell()
     }
 
@@ -464,9 +475,9 @@ class Editor3D(
     override fun touchUp(screenX: Int, screenY: Int, pointer: Int, button: Int): Boolean {
         fingers.remove(pointer) ?: return false
         if (fingers.isEmpty()) {
-            if (!wasMoved) {
+            if (!wasMoved && !isPinned) {
                 select(world.pick(ray(first))?.id)
-            } else if (isEditing) {
+            } else if (wasMoved && isEditing) {
                 finishEditing()
             }
         }
@@ -503,6 +514,7 @@ class Editor3D(
     }
 
     private companion object {
+        const val SMALLEST_VIEW = 2f
         const val MAX_UNDO = 50
         const val GRID = 0.5f
         const val SNAP_ANGLE = 15f

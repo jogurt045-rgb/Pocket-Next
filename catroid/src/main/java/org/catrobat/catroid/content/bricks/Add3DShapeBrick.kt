@@ -41,7 +41,7 @@ class Add3DShapeBrick @JvmOverloads constructor(
     y: Formula = Formula(0),
     z: Formula = Formula(0),
     var shape: String = Shape.CUBE.name
-) : FormulaBrick() {
+) : Visual3DPlacementBrick() {
 
     init {
         addAllowedBrickField(BrickField.OBJECT_3D_ID, R.id.brick_add_three_shape_edit_text_id)
@@ -72,6 +72,8 @@ class Add3DShapeBrick @JvmOverloads constructor(
         }
         return view
     }
+
+    override fun appearance() = Shape.entries.firstOrNull { it.name == shape }?.let(::Appearance)
 
     override fun addActionToSequence(sprite: Sprite, sequence: ScriptSequenceAction) {
         val id = getFormulaWithBrickField(BrickField.OBJECT_3D_ID)

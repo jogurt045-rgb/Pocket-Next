@@ -35,6 +35,7 @@ import org.catrobat.catroid.projectfiles.ProjectFiles
 import org.catrobat.catroid.stage.three.DepthBuffer
 import org.catrobat.catroid.stage.three.ModelLibrary
 import org.catrobat.catroid.stage.three.ModelProblems
+import org.catrobat.catroid.three.Placement
 import org.catrobat.catroid.three.SceneContent
 import org.catrobat.catroid.three.editor.Editor3D
 import org.catrobat.catroid.three.editor.EditorState
@@ -45,6 +46,9 @@ class WorldEditorFragment : AndroidFragmentApplication() {
     interface Host : Callbacks {
         val startContent: SceneContent
         val editorBackground: Color
+
+        /** The only object that can be moved, if not everything can be edited. */
+        val pinned: Placement? get() = null
         fun onEditorChanged(state: EditorState, content: SceneContent)
         fun onProblem(problem: org.catrobat.catroid.three.model.ModelException.Problem?, detail: String)
     }
@@ -78,7 +82,7 @@ class WorldEditorFragment : AndroidFragmentApplication() {
                 editor?.let { host.onEditorChanged(state, it.content()) }
             }.also {
                 Gdx.input.inputProcessor = it
-                it.select(null)
+                host.pinned?.let(it::pin) ?: it.select(null)
             }
         }
 

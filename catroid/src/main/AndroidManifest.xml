@@ -200,6 +200,10 @@
             android:windowSoftInputMode="adjustNothing" />
 
         <activity
+            android:name=".ui.world.PositionPickerActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden" />
+
+        <activity
             android:name=".ui.world.WorldEditorActivity"
             android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden"
             android:windowSoftInputMode="adjustNothing" />

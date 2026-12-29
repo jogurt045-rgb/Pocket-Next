@@ -35,7 +35,7 @@ class Place3DObjectBrick @JvmOverloads constructor(
     x: Formula = Formula(0),
     y: Formula = Formula(0),
     z: Formula = Formula(0)
-) : FormulaBrick() {
+) : Visual3DPlacementBrick() {
 
     init {
         addAllowedBrickField(BrickField.OBJECT_3D_ID, R.id.brick_place_three_object_edit_text_id)

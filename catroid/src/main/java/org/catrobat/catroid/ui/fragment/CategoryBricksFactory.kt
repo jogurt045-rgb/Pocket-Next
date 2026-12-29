@@ -299,6 +299,9 @@ import org.catrobat.catroid.content.bricks.ThinkBubbleBrick
 import org.catrobat.catroid.content.bricks.ThinkForBubbleBrick
 import org.catrobat.catroid.content.bricks.TouchAndSlideBrick
 import org.catrobat.catroid.content.bricks.TripleStitchBrick
+import org.catrobat.catroid.content.bricks.Turn3DCameraBrick
+import org.catrobat.catroid.content.bricks.Turn3DCameraWithFingerBrick
+import org.catrobat.catroid.content.bricks.Turn3DCameraWithJoystickBrick
 import org.catrobat.catroid.content.bricks.Turn3DObjectBrick
 import org.catrobat.catroid.content.bricks.TurnLeftBrick
 import org.catrobat.catroid.content.bricks.TurnLeftSpeedBrick
@@ -692,6 +695,9 @@ open class CategoryBricksFactory {
         Place3DCameraBrick(),
         Point3DCameraBrick(),
         Follow3DObjectBrick(),
+        Turn3DCameraBrick(),
+        Turn3DCameraWithFingerBrick(),
+        Turn3DCameraWithJoystickBrick(),
         Set3DViewAngleBrick(),
         Set3DSkyBrick(),
         Set3DLightBrick(),
@@ -1515,6 +1521,9 @@ open class CategoryBricksFactory {
             is Place3DCameraBrick,
             is Point3DCameraBrick,
             is Follow3DObjectBrick,
+            is Turn3DCameraBrick,
+            is Turn3DCameraWithFingerBrick,
+            is Turn3DCameraWithJoystickBrick,
             is Set3DViewAngleBrick,
             is Set3DSkyBrick,
             is Set3DLightBrick,

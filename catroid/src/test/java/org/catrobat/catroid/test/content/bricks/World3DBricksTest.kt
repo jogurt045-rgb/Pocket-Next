@@ -39,6 +39,7 @@ import org.catrobat.catroid.io.XstreamSerializer
 import org.catrobat.catroid.stage.StageActivity
 import org.catrobat.catroid.stage.StageListener
 import org.catrobat.catroid.stage.joystick.JoystickController
+import org.catrobat.catroid.stage.three.CameraTouch
 import org.catrobat.catroid.stage.three.World3DFunctions
 import org.catrobat.catroid.stage.three.WorldController
 import org.catrobat.catroid.test.MockUtil
@@ -187,6 +188,57 @@ class World3DBricksTest {
     }
 
     @Test
+    fun `the player turns the camera with a finger and it can be switched off`() {
+        `when`(com.badlogic.gdx.Gdx.graphics.width).thenReturn(1000)
+        `when`(com.badlogic.gdx.Gdx.graphics.height).thenReturn(2000)
+        val touch = CameraTouch(controller)
+        fun drag() {
+            assertFalse(touch.touchDown(500, 500, 0, 0))
+            assertFalse(touch.touchDown(100, 100, 1, 0))
+            assertFalse(touch.touchDragged(900, 900, 1))
+            assertFalse(touch.touchDragged(1000, 500, 0))
+            assertFalse(touch.touchUp(1000, 500, 0, 0))
+        }
+        val before = Vector3(world.camera.position)
+        drag()
+        assertEquals(before, world.camera.position)
+        run(Turn3DCameraWithFingerBrick())
+        drag()
+        // Half of the screen is a quarter turn, so the camera now looks to the right from the left side.
+        assertTrue("${world.camera.position}", world.camera.position.epsilonEquals(-8f, 3f, 0f, NEAR))
+        run(Turn3DCameraWithFingerBrick(state = Turn3DCameraWithFingerBrick.OFF))
+        drag()
+        assertTrue("${world.camera.position}", world.camera.position.epsilonEquals(-8f, 3f, 0f, NEAR))
+    }
+
+    @Test
+    fun `blocks turn the camera by degrees and with a joystick`() {
+        run(Add3DShapeBrick(text("a")), Turn3DCameraBrick(Formula(90), Formula(0)))
+        assertTrue("${world.camera.position}", world.camera.position.epsilonEquals(-8f, 3f, 0f, NEAR))
+        // The stick of this test always points up.
+        run(Turn3DCameraWithJoystickBrick(Formula(10)))
+        verify(joysticks).show(GamepadStick.RIGHT)
+        repeat(60) { controller.onFrame(1f / 60) }
+        val length = kotlin.math.sqrt(68f)
+        val wanted = 1 + length * com.badlogic.gdx.math.MathUtils.sinDeg(14.036f - 10f)
+        assertEquals(wanted, world.camera.position.y, 0.05f)
+        run(Turn3DCameraWithJoystickBrick(Formula(0)))
+        controller.onFrame(1f)
+        assertEquals(wanted, world.camera.position.y, 0.05f)
+    }
+
+    @Test
+    fun `a chosen position is taken over`() {
+        val brick = Place3DObjectBrick(text("a"))
+        assertTrue(brick.hasOnlyNumbers())
+        brick.setPosition(floatArrayOf(-2.5f, 3f, 0.1f))
+        assertTrue(brick.hasOnlyNumbers())
+        run(Add3DShapeBrick(text("a")), brick)
+        assertTrue("${world.find("a")!!.position}", world.find("a")!!.position.epsilonEquals(-2.5f, 3f, 0.1f, 0.0001f))
+        assertFalse(Place3DObjectBrick(text("a"), text("b")).hasOnlyNumbers())
+    }
+
+    @Test
     fun `blocks for unknown IDs do nothing`() {
         val bricks = CategoryBricksFactory().setupThreeCategoryList("nobody", "nothing")
         run(*bricks.filterNot { it is Add3DShapeBrick || it is Add3DFileBrick }.toTypedArray(), seconds = 1f)
@@ -217,7 +269,7 @@ class World3DBricksTest {
     fun `every block is saved and loaded`() {
         val xstream = XstreamSerializer.getInstance().xstream
         val bricks = CategoryBricksFactory().setupThreeCategoryList("hero", "model")
-        assertEquals(31, bricks.map { it.javaClass }.distinct().size)
+        assertEquals(34, bricks.map { it.javaClass }.distinct().size)
         bricks.forEach { brick ->
             val xml = xstream.toXML(brick)
             assertTrue(xml, xml.startsWith("<brick type=\"${brick.javaClass.simpleName}\">"))

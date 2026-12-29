@@ -98,7 +98,7 @@ public interface Brick extends Serializable, Cloneable {
 		SPEED, VIDEO_ID,
 
 		OBJECT_3D_ID, SECOND_OBJECT_3D_ID, FILE_3D_ID, ANIMATION_3D, Z_POSITION, HEIGHT_3D, DISTANCE_3D,
-		GRAVITY_3D;
+		GRAVITY_3D, TURN_UP_DEGREES;
 
 		private static final BrickField[] EXPECTS_STRING_VALUE = {
 				VARIABLE, NOTE, SPEAK, STRING, ASK_QUESTION,

@@ -38,9 +38,12 @@ import com.badlogic.gdx.math.Matrix4
 import com.badlogic.gdx.math.Vector3
 import com.badlogic.gdx.math.collision.BoundingBox
 import com.badlogic.gdx.utils.Disposable
+import com.badlogic.gdx.utils.JsonReader
 import com.badlogic.gdx.utils.FloatArray as Floats
 import net.mgsx.gltf.loaders.glb.GLBLoader
 import net.mgsx.gltf.loaders.gltf.GLTFLoader
+import java.nio.ByteBuffer
+import java.nio.ByteOrder
 
 /** Simple objects that need no file. */
 enum class Shape(val key: String) {
@@ -85,15 +88,44 @@ object Models {
     private const val GROUND_SIZE = 20f
 
     /** Throws a [ModelException] if the file cannot be shown. [maxBones] is what the graphics chip can do. */
-    fun load(file: ModelFile, maxBones: Int): LoadedModel {
+    fun load(file: ModelFile, maxBones: Int): LoadedModel = reading(file) {
+        when (ModelFormats.extensionOf(file.name())) {
+            "glb" -> GLBLoader().load(file).let { asset -> finish(file, asset.scene.model, asset, maxBones) }
+            "gltf" -> GLTFLoader().load(file).let { asset -> finish(file, asset.scene.model, asset, maxBones) }
+            "fbx" -> FbxModel(file).load().let { finish(file, it, it, maxBones) }
+            "obj" -> ObjModel(file).load().let { finish(file, it, it, maxBones) }
+            else -> throw ModelException(ModelException.Problem.UNREADABLE, file.name())
+        }
+    }
+
+    /** The names of the animations that [load] would find. No graphics chip is needed to read them. */
+    fun animationNames(file: ModelFile): List<String> = reading(file) {
+        when (ModelFormats.extensionOf(file.name())) {
+            "glb", "gltf" -> uniqueNames(gltfAnimations(file))
+            "fbx" -> uniqueNames(FbxModel(file).animationNames())
+            else -> emptyList()
+        }
+    }
+
+    /** Animations without a name are called like the library calls them. */
+    private fun gltfAnimations(file: ModelFile): List<String?> {
+        val bytes = file.readBytes()
+        val json = if (ModelFormats.extensionOf(file.name()) == "glb") {
+            // The first part of the file is a text in the format JSON. Its length is in front of it.
+            val length = ByteBuffer.wrap(bytes).order(ByteOrder.LITTLE_ENDIAN).getInt(GLB_LENGTH)
+            String(bytes, GLB_TEXT, length, Charsets.UTF_8)
+        } else {
+            String(bytes, Charsets.UTF_8)
+        }
+        return JsonReader().parse(json).get("animations")?.mapIndexed { index, animation ->
+            animation.getString("name", null) ?: "animation$index"
+        }.orEmpty()
+    }
+
+    /** Whatever goes wrong with a damaged file is thrown as a [ModelException]. */
+    private inline fun <T> reading(file: ModelFile, action: () -> T): T {
         try {
-            return when (ModelFormats.extensionOf(file.name())) {
-                "glb" -> GLBLoader().load(file).let { asset -> finish(file, asset.scene.model, asset, maxBones) }
-                "gltf" -> GLTFLoader().load(file).let { asset -> finish(file, asset.scene.model, asset, maxBones) }
-                "fbx" -> FbxModel(file).load().let { finish(file, it, it, maxBones) }
-                "obj" -> ObjModel(file).load().let { finish(file, it, it, maxBones) }
-                else -> throw ModelException(ModelException.Problem.UNREADABLE, file.name())
-            }
+            return action()
         } catch (exception: ModelException) {
             throw exception
         } catch (exception: RuntimeException) {
@@ -120,10 +152,15 @@ object Models {
 
     /** Animations are played by their name, so each one needs its own. */
     private fun nameAnimations(model: Model) {
+        val names = uniqueNames(model.animations.map { it.id })
+        model.animations.forEachIndexed { index, animation -> animation.id = names[index] }
+    }
+
+    private fun uniqueNames(names: List<String?>): List<String> {
         val used = HashSet<String>()
-        model.animations.forEachIndexed { index, animation ->
-            val name = animation.id?.ifBlank { null } ?: "animation ${index + 1}"
-            animation.id = generateSequence(1) { it + 1 }.map { if (it == 1) name else "$name $it" }.first(used::add)
+        return names.mapIndexed { index, given ->
+            val name = given?.ifBlank { null } ?: "animation ${index + 1}"
+            generateSequence(1) { it + 1 }.map { if (it == 1) name else "$name $it" }.first(used::add)
         }
     }
 
@@ -194,6 +231,8 @@ object Models {
         }
     }
 
+    private const val GLB_LENGTH = 12
+    private const val GLB_TEXT = 20
     private const val DIVISIONS = 40
     private const val SHAPE_ROUGHNESS = 0.6f
     private const val GROUND_THICKNESS = 0.5f

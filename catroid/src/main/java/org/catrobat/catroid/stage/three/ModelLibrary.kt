@@ -33,6 +33,7 @@ import org.catrobat.catroid.three.Renderer3D
 import org.catrobat.catroid.three.SceneFile
 import org.catrobat.catroid.three.model.LoadedModel
 import org.catrobat.catroid.three.model.ModelException
+import org.catrobat.catroid.three.model.ModelFile
 import org.catrobat.catroid.three.model.ModelFiles
 import org.catrobat.catroid.three.model.ModelFormats
 import org.catrobat.catroid.three.model.Models
@@ -62,7 +63,7 @@ class ModelLibrary(private val files: ProjectFiles?, private val problems: Model
             return null
         }
         return try {
-            val model = Models.load(ModelFormats.open(nameOf(file), file.file, siblings(files)), Renderer3D.maxBones())
+            val model = Models.load(open(files, file), Renderer3D.maxBones())
             if (model.missingImages.isNotEmpty()) {
                 problems.report(id, null, model.missingImages.joinToString(", "))
             }
@@ -78,21 +79,24 @@ class ModelLibrary(private val files: ProjectFiles?, private val problems: Model
         }
     }
 
-    /** The name can lack the extension that the stored file has. */
-    private fun nameOf(file: ProjectFile) =
-        if (ModelFormats.extensionOf(file.name) == file.file.extension) file.name else file.file.name
-
-    private fun siblings(files: ProjectFiles) = ModelFiles { name ->
-        files.list().firstOrNull { it.name.equals(name, ignoreCase = true) }?.file?.readBytes()
-    }
-
     override fun dispose() {
         models.values.forEach { it?.dispose() }
         models.clear()
     }
 
-    private companion object {
-        val TAG: String = ModelLibrary::class.java.simpleName
+    companion object {
+        private val TAG: String = ModelLibrary::class.java.simpleName
+
+        /** Opens the model in [file], which can need other project files. */
+        fun open(files: ProjectFiles, file: ProjectFile): ModelFile = ModelFormats.open(nameOf(file), file.file, siblings(files))
+
+        /** The name can lack the extension that the stored file has. */
+        private fun nameOf(file: ProjectFile) =
+            if (ModelFormats.extensionOf(file.name) == file.file.extension) file.name else file.file.name
+
+        private fun siblings(files: ProjectFiles) = ModelFiles { name ->
+            files.list().firstOrNull { it.name.equals(name, ignoreCase = true) }?.file?.readBytes()
+        }
     }
 }
 

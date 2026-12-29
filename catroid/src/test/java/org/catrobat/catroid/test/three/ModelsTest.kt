@@ -61,6 +61,30 @@ class ModelsTest {
         listOf("house.fbx", "house.obj").forEach { name -> assertSameSize(expected, Samples.load(name), name) }
     }
 
+    private fun namesOf(name: String) =
+        Models.animationNames(ModelFormats.open(name, Samples.file(name)) { null })
+
+    @Test
+    fun `the names of the animations are known without loading the model`() {
+        listOf("house.glb", "house.fbx", "house.obj", "arm.glb", "arm.fbx").forEach { name ->
+            assertEquals(name, Samples.load(name).animations, namesOf(name))
+        }
+        assertEquals(1, namesOf("arm.fbx").size)
+        assertEquals(listOf("Bend"), namesOf("arm.glb"))
+    }
+
+    @Test
+    fun `animations without their own name get one`() {
+        val file = File(folder.root, "a.gltf")
+        file.writeText("""{"animations":[{"name":"Walk"},{},{"name":"Walk"},{"name":" "}]}""")
+        val names = Models.animationNames(ModelFormats.open(file.name, file) { null })
+        assertEquals(listOf("Walk", "animation1", "Walk 2", "animation 4"), names)
+        file.writeText("{]")
+        assertThrows(ModelException::class.java) { Models.animationNames(ModelFormats.open(file.name, file) { null }) }
+        file.writeBytes(ByteArray(3))
+        assertThrows(ModelException::class.java) { Models.animationNames(ModelFormats.open("a.glb", file) { null }) }
+    }
+
     @Test
     fun `models are two units big and stand on the ground`() {
         listOf("house.glb", "house.fbx", "house.obj", "arm.fbx").map { Samples.load(it) }.plus(Models.create(Shape.CONE)).forEach {

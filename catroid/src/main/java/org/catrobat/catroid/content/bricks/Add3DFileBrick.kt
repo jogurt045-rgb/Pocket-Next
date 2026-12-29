@@ -57,7 +57,7 @@ class Add3DFileBrick @JvmOverloads constructor(
 
     override fun getDefaultBrickField(): Brick.FormulaField = BrickField.OBJECT_3D_ID
 
-    override fun appearance() = Appearance(text(BrickField.FILE_3D_ID))
+    override fun appearance() = Appearance(textOf(BrickField.FILE_3D_ID))
 
     override fun addActionToSequence(sprite: Sprite, sequence: ScriptSequenceAction) {
         val id = getFormulaWithBrickField(BrickField.OBJECT_3D_ID)

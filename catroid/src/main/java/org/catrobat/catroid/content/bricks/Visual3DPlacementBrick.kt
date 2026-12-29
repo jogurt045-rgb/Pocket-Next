@@ -29,10 +29,8 @@ import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import org.catrobat.catroid.ProjectManager
 import org.catrobat.catroid.R
 import org.catrobat.catroid.content.Scene
-import org.catrobat.catroid.content.Scope
 import org.catrobat.catroid.content.bricks.Brick.BrickField
 import org.catrobat.catroid.formulaeditor.Formula
-import org.catrobat.catroid.formulaeditor.InterpretationException
 import org.catrobat.catroid.three.Appearance
 import org.catrobat.catroid.three.model.Shape
 import org.catrobat.catroid.ui.SpriteActivity
@@ -45,7 +43,7 @@ import kotlin.math.roundToInt
 abstract class Visual3DPlacementBrick : FormulaBrick() {
 
     /** What the brick itself makes the object look like. */
-    protected open fun appearance(): Appearance? = null
+    internal open fun appearance(): Appearance? = null
 
     fun hasOnlyNumbers(): Boolean = POSITION.all { getFormulaWithBrickField(it).isNumber }
 
@@ -78,30 +76,11 @@ abstract class Visual3DPlacementBrick : FormulaBrick() {
 
     fun placementIntent(activity: AppCompatActivity, scene: Scene): Intent {
         val isObject = formulaMap.containsKey(BrickField.OBJECT_3D_ID)
-        val id = if (isObject) text(BrickField.OBJECT_3D_ID) else activity.getString(R.string.three_camera)
-        val appearance = if (isObject) appearance() ?: appearanceInScripts(scene, id) else Appearance(Shape.SPHERE)
+        val id = if (isObject) textOf(BrickField.OBJECT_3D_ID) else activity.getString(R.string.three_camera)
+        val appearance = if (isObject) appearance() ?: appearancesInScripts(scene, id).firstOrNull() else Appearance(Shape.SPHERE)
         val position = POSITION.map { interpret(it, 0f) { scope -> interpretFloat(scope) } }.toFloatArray()
         return PositionPickerActivity.intent(activity, id, appearance, position)
             .putExtra(SpriteActivity.EXTRA_BRICK_HASH, hashCode())
-    }
-
-    /** What the scripts of the [scene] make the object with this ID look like. */
-    private fun appearanceInScripts(scene: Scene, id: String): Appearance? {
-        val bricks = ArrayList<Brick>()
-        scene.spriteList.flatMap { it.scriptList }.forEach { it.addToFlatList(bricks) }
-        return bricks.filterIsInstance<Visual3DPlacementBrick>()
-            .firstOrNull { it.appearance() != null && it.text(BrickField.OBJECT_3D_ID) == id }?.appearance()
-    }
-
-    protected fun text(field: BrickField): String = interpret(field, "") { interpretString(it).orEmpty().trim() }
-
-    private fun <T> interpret(field: BrickField, default: T, action: Formula.(Scope) -> T): T {
-        val manager = ProjectManager.getInstance()
-        return try {
-            getFormulaWithBrickField(field).action(Scope(manager.currentProject, manager.currentSprite, null))
-        } catch (exception: InterpretationException) {
-            default
-        }
     }
 
     /** Takes over the position that was chosen in the world. */

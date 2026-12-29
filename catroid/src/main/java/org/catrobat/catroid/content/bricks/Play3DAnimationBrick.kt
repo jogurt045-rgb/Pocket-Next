@@ -24,6 +24,7 @@ package org.catrobat.catroid.content.bricks
 
 import android.content.Context
 import android.view.View
+import org.catrobat.catroid.ProjectManager
 import org.catrobat.catroid.R
 import org.catrobat.catroid.content.Sprite
 import org.catrobat.catroid.content.actions.ScriptSequenceAction
@@ -31,6 +32,11 @@ import org.catrobat.catroid.content.bricks.Brick.BrickField
 import org.catrobat.catroid.content.bricks.brickspinner.setUpIdSpinner
 import org.catrobat.catroid.formulaeditor.Formula
 import org.catrobat.catroid.stage.three.DEFAULT_OBJECT_3D_ID
+import org.catrobat.catroid.ui.UiUtils
+import org.catrobat.catroid.ui.fragment.FormulaEditorFragment
+import org.catrobat.catroid.ui.recyclerview.fragment.ScriptFragment
+import org.catrobat.catroid.ui.world.AnimationPicker
+import org.catrobat.catroid.ui.world.animationsOf
 
 /** Plays an animation of the file of a 3D object. It is found by its name or number. */
 class Play3DAnimationBrick @JvmOverloads constructor(
@@ -60,6 +66,28 @@ class Play3DAnimationBrick @JvmOverloads constructor(
             repeats = it
         }
         return view
+    }
+
+    /** Shows the animations of the model instead of asking for a name. */
+    override fun showFormulaEditorToEditFormula(view: View) {
+        val fragment = UiUtils.getActivityFromView(view)?.supportFragmentManager?.findFragmentById(R.id.fragment_container)
+        val isInEditor = fragment is FormulaEditorFragment
+        val picksAnimation = view.id == R.id.brick_play_three_animation_edit_text_animation
+        if (isInEditor || !picksAnimation) {
+            super.showFormulaEditorToEditFormula(view)
+        }
+        val scene = ProjectManager.getInstance().currentlyEditedScene
+        if (!picksAnimation || fragment == null || scene == null) {
+            return
+        }
+        val object3D = textOf(BrickField.OBJECT_3D_ID)
+        AnimationPicker(fragment, textOf(BrickField.ANIMATION_3D)).show({ animationsOf(scene, object3D) }, {
+            if (!isInEditor) super.showFormulaEditorToEditFormula(view)
+        }) { name ->
+            setFormulaWithBrickField(BrickField.ANIMATION_3D, Formula(name))
+            (fragment as? FormulaEditorFragment)?.updateFragmentAfterVisualPlacement()
+            (fragment as? ScriptFragment)?.notifyDataSetChanged()
+        }
     }
 
     override fun addActionToSequence(sprite: Sprite, sequence: ScriptSequenceAction) {

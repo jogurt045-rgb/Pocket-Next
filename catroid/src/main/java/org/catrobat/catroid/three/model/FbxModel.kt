@@ -52,11 +52,24 @@ internal class FbxModel(private val file: ModelFile) {
     private val materials = HashMap<Long, Material>()
     private val defaultMaterial by lazy { Surface().toMaterial("").also(model.materials::add) }
 
-    fun load(): Model {
+    /** The animations that [load] finds, without the surfaces. */
+    fun animationNames(): List<String?> {
+        checkVersion()
+        readConnections()
+        createNodes()
+        addAnimations()
+        return model.animations.map { it.id }
+    }
+
+    private fun checkVersion() {
         val version = document.child("FBXHeaderExtension")?.child("FBXVersion")?.id() ?: document.id() ?: 0
         if (version < OLDEST_VERSION) {
             throw ModelException(ModelException.Problem.UNREADABLE, file.name())
         }
+    }
+
+    fun load(): Model {
+        checkVersion()
         readConnections()
         try {
             createNodes()

@@ -56,7 +56,9 @@
 
         <TextView
             android:id="@+id/brick_play_three_animation_edit_text_animation"
-            style="@style/BrickEditText" />
+            style="@style/BrickEditText"
+            android:drawableEnd="@drawable/ic_pocketpaint_dropwdown_arrow"
+            android:drawableTint="@color/solid_white" />
 
         <Spinner
             android:id="@+id/brick_play_three_animation_spinner_repeats"

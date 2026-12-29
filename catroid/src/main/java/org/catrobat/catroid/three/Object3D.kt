@@ -37,6 +37,12 @@ import net.mgsx.gltf.scene3d.attributes.PBRColorAttribute
 import net.mgsx.gltf.scene3d.scene.Scene
 import org.catrobat.catroid.three.model.LoadedModel
 
+/** The animation with a certain name, or the one with a certain number starting from 1. */
+fun findAnimation(animations: List<String>, name: String): String? = animations.firstOrNull { it == name }
+    ?: animations.firstOrNull { it.equals(name, ignoreCase = true) }
+    ?: name.toDoubleOrNull()?.let { animations.getOrNull(it.toInt() - 1) }
+    ?: animations.firstOrNull { it.contains(name, ignoreCase = true) }
+
 /** An object in the world. Its size is in percent, its turns are in degrees. */
 class Object3D(val id: String, val appearance: Appearance, val loaded: LoadedModel) {
     val scene = Scene(loaded.model)
@@ -110,14 +116,10 @@ class Object3D(val id: String, val appearance: Appearance, val loaded: LoadedMod
 
     /** Plays the animation with a certain name, or the one with a certain number starting from 1. */
     fun play(name: String, loop: Boolean) {
-        val found = findAnimation(name) ?: return
+        val found = findAnimation(loaded.animations, name) ?: return
         animation = found
         start(found, loop, true)
     }
-
-    private fun findAnimation(name: String): String? = loaded.animations.firstOrNull { it.equals(name, ignoreCase = true) }
-        ?: name.toDoubleOrNull()?.let { loaded.animations.getOrNull(it.toInt() - 1) }
-        ?: loaded.animations.firstOrNull { it.contains(name, ignoreCase = true) }
 
     private fun start(name: String, loop: Boolean, again: Boolean) {
         if (name == playing && !again) {

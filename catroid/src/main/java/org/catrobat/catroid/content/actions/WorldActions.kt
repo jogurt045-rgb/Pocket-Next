@@ -33,6 +33,7 @@ import org.catrobat.catroid.gamepad.GamepadStick
 import org.catrobat.catroid.stage.StageActivity
 import org.catrobat.catroid.stage.three.WorldController
 import org.catrobat.catroid.three.Object3D
+import org.catrobat.catroid.three.StickTurn
 import org.catrobat.catroid.three.World3D
 import org.catrobat.catroid.utils.ShowTextUtils
 
@@ -59,6 +60,11 @@ class WorldCall(private val controller: WorldController, private val scope: Scop
     fun walkWithJoystick(id: Formula, stick: String, speed: Float) {
         val gamepadStick = GamepadStick.fromId(stick) ?: return
         item(id)?.let { controller.walkWithJoystick(it, gamepadStick, speed) }
+    }
+
+    fun turnWithJoystick(id: Formula, stick: String, speed: Float, way: StickTurn) {
+        val gamepadStick = GamepadStick.fromId(stick) ?: return
+        item(id)?.let { controller.turnWithJoystick(it, gamepadStick, speed, way) }
     }
 
     fun turnCameraWithJoystick(stick: String, speed: Float) {

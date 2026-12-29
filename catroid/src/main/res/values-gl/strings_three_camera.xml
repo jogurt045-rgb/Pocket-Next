@@ -30,4 +30,5 @@
     <string name="three_tilt">inclinación</string>
     <string name="three_top_down_stay">non xira</string>
     <string name="three_top_down_turn">xira co obxecto</string>
+    <string name="three_turn_to_stick">cara a onde apunta a panca</string>
 </resources>

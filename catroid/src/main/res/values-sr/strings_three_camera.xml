@@ -30,4 +30,5 @@
     <string name="three_tilt">нагиб</string>
     <string name="three_top_down_stay">не окреће се</string>
     <string name="three_top_down_turn">окреће се са објектом</string>
+    <string name="three_turn_to_stick">камо показује џојстик</string>
 </resources>

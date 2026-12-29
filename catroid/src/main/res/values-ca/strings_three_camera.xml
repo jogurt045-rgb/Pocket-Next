@@ -30,4 +30,5 @@
     <string name="three_tilt">inclinació</string>
     <string name="three_top_down_stay">no gira</string>
     <string name="three_top_down_turn">gira amb l\'objecte</string>
+    <string name="three_turn_to_stick">cap on apunta la palanca</string>
 </resources>

@@ -580,6 +580,8 @@ public class BricksHelpUrlTest {
 				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Jump3DObjectBrick");
 		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Set3DVelocityBrick",
 				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Set3DVelocityBrick");
+		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Turn3DWithJoystickBrick",
+				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Turn3DWithJoystickBrick");
 		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Move3DWithJoystickBrick",
 				"https://wiki.catrobat.org/bin/view/Documentation/BrickDocumentation/Move3DWithJoystickBrick");
 		brickToHelpUrlMapping.put("org.catrobat.catroid.content.bricks.Place3DCameraBrick",

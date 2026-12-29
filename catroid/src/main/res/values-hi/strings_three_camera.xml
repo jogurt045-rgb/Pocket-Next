@@ -30,4 +30,5 @@
     <string name="three_tilt">झुकाव</string>
     <string name="three_top_down_stay">नहीं घूमता</string>
     <string name="three_top_down_turn">वस्तु के साथ घूमता है</string>
+    <string name="three_turn_to_stick">जिधर स्टिक इशारा करे</string>
 </resources>

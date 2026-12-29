@@ -30,4 +30,5 @@
     <string name="three_tilt">hilig</string>
     <string name="three_top_down_stay">hindi umiikot</string>
     <string name="three_top_down_turn">umiikot kasama ng bagay</string>
+    <string name="three_turn_to_stick">kung saan nakaturo ang stick</string>
 </resources>

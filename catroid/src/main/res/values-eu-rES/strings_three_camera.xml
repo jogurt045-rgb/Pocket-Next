@@ -30,4 +30,5 @@
     <string name="three_tilt">inklinazioa</string>
     <string name="three_top_down_stay">ez du biratzen</string>
     <string name="three_top_down_turn">objektuarekin biratzen du</string>
+    <string name="three_turn_to_stick">palankak seinalatzen duen aldera</string>
 </resources>

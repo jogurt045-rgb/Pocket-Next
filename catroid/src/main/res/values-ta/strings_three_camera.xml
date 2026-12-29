@@ -30,4 +30,5 @@
     <string name="three_tilt">சாய்வு</string>
     <string name="three_top_down_stay">திரும்பாது</string>
     <string name="three_top_down_turn">பொருளுடன் திரும்பும்</string>
+    <string name="three_turn_to_stick">குச்சி காட்டும் பக்கம்</string>
 </resources>

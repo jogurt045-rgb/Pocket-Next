@@ -30,4 +30,5 @@
     <string name="three_tilt">еңкею</string>
     <string name="three_top_down_stay">бұрылмайды</string>
     <string name="three_top_down_turn">нысанмен бірге бұрылады</string>
+    <string name="three_turn_to_stick">тұтқа көрсеткен жаққа</string>
 </resources>

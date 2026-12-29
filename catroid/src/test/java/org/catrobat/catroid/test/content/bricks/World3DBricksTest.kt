@@ -228,6 +228,19 @@ class World3DBricksTest {
     }
 
     @Test
+    fun `a joystick turns an object until the speed is 0`() {
+        run(Add3DShapeBrick(text("a")), Turn3DWithJoystickBrick(text("a"), Formula(60)))
+        verify(joysticks).show(GamepadStick.RIGHT)
+        // The stick of this test always points up, and the camera looks to -z.
+        repeat(60) { controller.onFrame(1f / 60) }
+        val item = world.find("a")!!
+        assertEquals(-60f, item.rotation.x, 0.5f)
+        run(Turn3DWithJoystickBrick(text("a"), Formula(0)))
+        controller.onFrame(1f / 60)
+        assertEquals(-60f, item.rotation.x, 0.5f)
+    }
+
+    @Test
     fun `the camera looks from above`() {
         run(Add3DShapeBrick(text("a")), TopDown3DCameraBrick(text("a"), Formula(12), Formula(0)))
         controller.onFrame(0.01f)
@@ -280,7 +293,7 @@ class World3DBricksTest {
     fun `every block is saved and loaded`() {
         val xstream = XstreamSerializer.getInstance().xstream
         val bricks = CategoryBricksFactory().setupThreeCategoryList("hero", "model")
-        assertEquals(35, bricks.map { it.javaClass }.distinct().size)
+        assertEquals(36, bricks.map { it.javaClass }.distinct().size)
         bricks.forEach { brick ->
             val xml = xstream.toXML(brick)
             assertTrue(xml, xml.startsWith("<brick type=\"${brick.javaClass.simpleName}\">"))

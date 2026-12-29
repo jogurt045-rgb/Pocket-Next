@@ -36,6 +36,7 @@ import org.catrobat.catroid.three.Renderer3D
 import org.catrobat.catroid.three.SceneFile
 import org.catrobat.catroid.three.ScreenArea
 import org.catrobat.catroid.three.Stick
+import org.catrobat.catroid.three.StickTurn
 import org.catrobat.catroid.three.World3D
 import org.catrobat.catroid.utils.TouchUtil
 
@@ -91,6 +92,13 @@ class WorldController(
             joysticks.show(stick)
         }
         world.walk(item, Stick { readStick(stick, it) }, speed)
+    }
+
+    fun turnWithJoystick(item: Object3D, stick: GamepadStick, speed: Float, way: StickTurn) {
+        if (speed != 0f) {
+            joysticks.show(stick)
+        }
+        world.turn(item, Stick { readStick(stick, it) }, speed, way)
     }
 
     fun turnCameraWithJoystick(stick: GamepadStick, speed: Float) {

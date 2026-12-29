@@ -30,4 +30,5 @@
     <string name="three_tilt">nagib</string>
     <string name="three_top_down_stay">ne okreće se</string>
     <string name="three_top_down_turn">okreće se s objektom</string>
+    <string name="three_turn_to_stick">kamo pokazuje joystick</string>
 </resources>

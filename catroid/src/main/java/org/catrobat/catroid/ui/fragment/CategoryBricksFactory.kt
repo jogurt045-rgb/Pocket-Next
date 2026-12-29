@@ -327,6 +327,7 @@ import org.catrobat.catroid.content.bricks.Turn3DCameraBrick
 import org.catrobat.catroid.content.bricks.Turn3DCameraWithFingerBrick
 import org.catrobat.catroid.content.bricks.Turn3DCameraWithJoystickBrick
 import org.catrobat.catroid.content.bricks.Turn3DObjectBrick
+import org.catrobat.catroid.content.bricks.Turn3DWithJoystickBrick
 import org.catrobat.catroid.content.bricks.TurnLeftBrick
 import org.catrobat.catroid.content.bricks.TurnLeftSpeedBrick
 import org.catrobat.catroid.content.bricks.TurnRightBrick
@@ -749,6 +750,7 @@ open class CategoryBricksFactory {
         Jump3DObjectBrick(),
         Set3DVelocityBrick(),
         Move3DWithJoystickBrick(),
+        Turn3DWithJoystickBrick(),
         Place3DCameraBrick(),
         Point3DCameraBrick(),
         Follow3DObjectBrick(),
@@ -1578,6 +1580,7 @@ open class CategoryBricksFactory {
             is Jump3DObjectBrick,
             is Set3DVelocityBrick,
             is Move3DWithJoystickBrick,
+            is Turn3DWithJoystickBrick,
             is Place3DCameraBrick,
             is Point3DCameraBrick,
             is Follow3DObjectBrick,

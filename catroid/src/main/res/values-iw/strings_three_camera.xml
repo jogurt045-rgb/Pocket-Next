@@ -30,4 +30,5 @@
     <string name="three_tilt">הטיה</string>
     <string name="three_top_down_stay">לא מסתובבת</string>
     <string name="three_top_down_turn">מסתובבת עם האובייקט</string>
+    <string name="three_turn_to_stick">לאן שהידית מצביעה</string>
 </resources>

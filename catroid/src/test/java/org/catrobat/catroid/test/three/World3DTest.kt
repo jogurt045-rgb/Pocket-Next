@@ -27,10 +27,12 @@ import com.badlogic.gdx.math.Vector3
 import org.catrobat.catroid.three.Appearance
 import org.catrobat.catroid.three.Behavior
 import org.catrobat.catroid.three.FollowMode
+import org.catrobat.catroid.three.Object3D
 import org.catrobat.catroid.three.Placement
 import org.catrobat.catroid.three.SceneContent
 import org.catrobat.catroid.three.SceneFile
 import org.catrobat.catroid.three.Stick
+import org.catrobat.catroid.three.StickTurn
 import org.catrobat.catroid.three.model.Shape
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -220,6 +222,75 @@ class World3DTest {
     /** Where a point of the world is in the picture, from -1 to 1. */
     private fun inPicture(world: org.catrobat.catroid.three.World3D, x: Float, z: Float) =
         world.camera.camera.run { Vector3(x, 0f, z).prj(combined) }
+
+    private fun worldWithCamera() = Samples.world().apply {
+        camera.place(0f, 0f, 10f)
+        camera.lookAt(0f, 0f, 0f)
+        update(0.01f)
+    }
+
+    private fun Object3D.pointAt(x: Float, y: Float, z: Float) = Vector3(x, y, z).mul(placement())
+
+    @Test
+    fun `the surface of an object follows the stick`() {
+        val world = worldWithCamera()
+        val item = world.add("a", Appearance(Shape.CUBE))!!
+        val stick = com.badlogic.gdx.math.Vector2(1f, 0f)
+        world.turn(item, Stick { it.set(stick) }, 90f, StickTurn.FREE)
+        repeat(20) { world.update(0.05f) }
+        assertTrue(item.pointAt(0f, 0f, 1f).epsilonEquals(1f, 0f, 0f, NEAR))
+        // It still follows when the object was turned before.
+        stick.set(0f, 1f)
+        repeat(10) { world.update(0.05f) }
+        assertTrue(item.pointAt(-1f, 0f, 0f).epsilonEquals(0f, 0.707f, 0.707f, NEAR))
+        stick.setZero()
+        val rest = Vector3(item.rotation)
+        world.update(0.05f)
+        assertEquals(rest, item.rotation)
+    }
+
+    @Test
+    fun `an object can be turned over and over in small steps`() {
+        val world = worldWithCamera()
+        val item = world.add("a", Appearance(Shape.CUBE))!!
+        item.rotation.set(0f, 30f, 0f)
+        val before = item.pointAt(1f, 2f, 3f)
+        world.turn(item, Stick { it.set(0.6f, 0.8f) }, 20f, StickTurn.FREE)
+        repeat(180) { world.update(0.05f) }
+        assertTrue("${item.pointAt(1f, 2f, 3f)}", item.pointAt(1f, 2f, 3f).dst(before) > 2f)
+        repeat(180) { world.update(0.05f) }
+        assertTrue("${item.pointAt(1f, 2f, 3f)}", item.pointAt(1f, 2f, 3f).epsilonEquals(before, NEAR))
+    }
+
+    @Test
+    fun `an object looks to where the stick points while another stick walks`() {
+        val world = worldWithCamera()
+        val item = world.add("a", Appearance(Shape.CUBE))!!
+        val aim = com.badlogic.gdx.math.Vector2(1f, 0f)
+        world.walk(item, Stick { it.set(0f, 1f) }, 2f)
+        world.turn(item, Stick { it.set(aim) }, 360f, StickTurn.POINT)
+        world.update(0.05f)
+        assertEquals("Not faster than wanted", 18f, item.rotation.y, 0.1f)
+        repeat(20) { world.update(0.05f) }
+        assertTrue(item.forward(Vector3()).epsilonEquals(1f, 0f, 0f, NEAR))
+        assertTrue(item.velocity.z < -1.9f)
+        aim.setZero()
+        repeat(FRAMES) { world.update(0.05f) }
+        assertTrue(item.forward(Vector3()).epsilonEquals(0f, 0f, -1f, NEAR))
+    }
+
+    @Test
+    fun `a stick can turn only one way`() {
+        val world = worldWithCamera()
+        val item = world.add("a", Appearance(Shape.CUBE))!!
+        world.turn(item, Stick { it.set(0.5f, 0.5f) }, 100f, StickTurn.LEFT_RIGHT)
+        world.update(0.05f)
+        assertTrue(item.rotation.epsilonEquals(0f, 2.5f, 0f, NEAR))
+        item.rotation.setZero()
+        world.turn(item, Stick { it.set(0.5f, 0.5f) }, -100f, StickTurn.UP_DOWN)
+        world.update(0.05f)
+        assertTrue("${item.rotation}", item.rotation.epsilonEquals(2.5f, 0f, 0f, NEAR))
+    }
 
     @Test
     fun `the camera looks straight down without turning the picture`() {

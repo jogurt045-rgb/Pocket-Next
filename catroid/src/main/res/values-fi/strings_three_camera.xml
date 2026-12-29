@@ -30,4 +30,5 @@
     <string name="three_tilt">kallistus</string>
     <string name="three_top_down_stay">ei käänny</string>
     <string name="three_top_down_turn">kääntyy kohteen mukana</string>
+    <string name="three_turn_to_stick">sinne, minne ohjain osoittaa</string>
 </resources>

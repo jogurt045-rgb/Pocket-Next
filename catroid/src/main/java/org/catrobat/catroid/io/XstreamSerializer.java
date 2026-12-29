@@ -365,6 +365,7 @@ import org.catrobat.catroid.content.bricks.Turn3DCameraBrick;
 import org.catrobat.catroid.content.bricks.Turn3DCameraWithFingerBrick;
 import org.catrobat.catroid.content.bricks.Turn3DCameraWithJoystickBrick;
 import org.catrobat.catroid.content.bricks.Turn3DObjectBrick;
+import org.catrobat.catroid.content.bricks.Turn3DWithJoystickBrick;
 import org.catrobat.catroid.content.bricks.TurnLeftBrick;
 import org.catrobat.catroid.content.bricks.TurnLeftSpeedBrick;
 import org.catrobat.catroid.content.bricks.TurnRightBrick;
@@ -803,6 +804,7 @@ public final class XstreamSerializer {
 		xstream.alias("brick", Jump3DObjectBrick.class);
 		xstream.alias("brick", Set3DVelocityBrick.class);
 		xstream.alias("brick", Move3DWithJoystickBrick.class);
+		xstream.alias("brick", Turn3DWithJoystickBrick.class);
 		xstream.alias("brick", Place3DCameraBrick.class);
 		xstream.alias("brick", Point3DCameraBrick.class);
 		xstream.alias("brick", Follow3DObjectBrick.class);

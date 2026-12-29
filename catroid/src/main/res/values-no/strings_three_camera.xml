@@ -30,4 +30,5 @@
     <string name="three_tilt">helning</string>
     <string name="three_top_down_stay">snur ikke</string>
     <string name="three_top_down_turn">snur med objektet</string>
+    <string name="three_turn_to_stick">dit spaken peker</string>
 </resources>

@@ -30,4 +30,5 @@
     <string name="three_tilt">înclinare</string>
     <string name="three_top_down_stay">nu se rotește</string>
     <string name="three_top_down_turn">se rotește cu obiectul</string>
+    <string name="three_turn_to_stick">încotro arată maneta</string>
 </resources>

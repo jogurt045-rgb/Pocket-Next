@@ -30,4 +30,5 @@
     <string name="three_tilt">倾斜</string>
     <string name="three_top_down_stay">不转动</string>
     <string name="three_top_down_turn">随物体转动</string>
+    <string name="three_turn_to_stick">转向摇杆所指方向</string>
 </resources>

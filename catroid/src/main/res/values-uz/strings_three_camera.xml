@@ -30,4 +30,5 @@
     <string name="three_tilt">qiyalik</string>
     <string name="three_top_down_stay">burilmaydi</string>
     <string name="three_top_down_turn">obyekt bilan buriladi</string>
+    <string name="three_turn_to_stick">dastak koʻrsatgan tomonga</string>
 </resources>

@@ -318,6 +318,7 @@ import org.catrobat.catroid.content.bricks.Turn3DCameraBrick;
 import org.catrobat.catroid.content.bricks.Turn3DCameraWithFingerBrick;
 import org.catrobat.catroid.content.bricks.Turn3DCameraWithJoystickBrick;
 import org.catrobat.catroid.content.bricks.Turn3DObjectBrick;
+import org.catrobat.catroid.content.bricks.Turn3DWithJoystickBrick;
 import org.catrobat.catroid.content.bricks.TurnLeftBrick;
 import org.catrobat.catroid.content.bricks.TurnLeftSpeedBrick;
 import org.catrobat.catroid.content.bricks.TurnRightBrick;
@@ -586,6 +587,7 @@ public class BrickCategoryTest {
 						Jump3DObjectBrick.class,
 						Set3DVelocityBrick.class,
 						Move3DWithJoystickBrick.class,
+						Turn3DWithJoystickBrick.class,
 						Place3DCameraBrick.class,
 						Point3DCameraBrick.class,
 						Follow3DObjectBrick.class,

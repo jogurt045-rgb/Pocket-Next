@@ -30,4 +30,5 @@
     <string name="three_tilt">inclinaison</string>
     <string name="three_top_down_stay">ne tourne pas</string>
     <string name="three_top_down_turn">tourne avec l\'objet</string>
+    <string name="three_turn_to_stick">là où pointe le manche</string>
 </resources>

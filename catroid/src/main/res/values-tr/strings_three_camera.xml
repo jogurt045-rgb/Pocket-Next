@@ -30,4 +30,5 @@
     <string name="three_tilt">eğim</string>
     <string name="three_top_down_stay">dönmez</string>
     <string name="three_top_down_turn">nesneyle birlikte döner</string>
+    <string name="three_turn_to_stick">çubuğun gösterdiği yöne</string>
 </resources>

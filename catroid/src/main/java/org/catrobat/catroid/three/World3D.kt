@@ -27,6 +27,7 @@ import com.badlogic.gdx.math.MathUtils
 import com.badlogic.gdx.math.Vector3
 import com.badlogic.gdx.math.collision.Ray
 import org.catrobat.catroid.three.model.LoadedModel
+import kotlin.math.abs
 
 /** Where the models of the objects come from. It returns null if there is none, and tells the user why. */
 fun interface ModelSource {
@@ -36,6 +37,17 @@ fun interface ModelSource {
 /** The position of a joystick from -1 to 1. Up is a positive [y]. */
 fun interface Stick {
     fun read(result: com.badlogic.gdx.math.Vector2)
+}
+
+/** How a stick turns an object. The names are stored in projects. */
+enum class StickTurn {
+    /** Like something that one holds in the hand: its surface moves to where the stick points. */
+    FREE,
+    LEFT_RIGHT,
+    UP_DOWN,
+
+    /** It looks to where the stick points, seen from the camera. */
+    POINT
 }
 
 /** The 3D objects of a scene with their camera and their light. Objects are found by their ID. */
@@ -62,6 +74,10 @@ class World3D(private val models: ModelSource) {
     /** How much a finger on the screen turns the camera. It does nothing at 0. */
     var fingerSpeed = 0f
     private var cameraTurner: Walker? = null
+
+    private val turners = LinkedHashMap<Object3D, Turner>()
+
+    private class Turner(val stick: Stick, val speed: Float, val way: StickTurn)
 
     private class Walker(val stick: Stick, val speed: Float)
 
@@ -112,6 +128,7 @@ class World3D(private val models: ModelSource) {
     fun remove(id: String) {
         val item = all.remove(id) ?: return
         walkers.remove(item)
+        turners.remove(item)
         if (camera.followed === item) {
             camera.stopFollowing()
         }
@@ -120,6 +137,7 @@ class World3D(private val models: ModelSource) {
     fun clear() {
         all.clear()
         walkers.clear()
+        turners.clear()
         camera.stopFollowing()
     }
 
@@ -167,6 +185,15 @@ class World3D(private val models: ModelSource) {
         }
     }
 
+    /** The stick turns the object by up to [speed] degrees per second. The other way round if it is negative. */
+    fun turn(item: Object3D, stick: Stick, speed: Float, way: StickTurn) {
+        if (speed == 0f) {
+            turners.remove(item)
+        } else {
+            turners[item] = Turner(stick, speed, way)
+        }
+    }
+
     /** The camera turns to where the stick points to. The speed is in degrees per second. */
     fun turnCamera(stick: Stick, speed: Float) {
         cameraTurner = Walker(stick, speed).takeIf { speed != 0f }
@@ -186,6 +213,7 @@ class World3D(private val models: ModelSource) {
         val time = delta.coerceIn(0f, LONGEST_STEP)
         if (isRunning && time > 0f) {
             walkers.forEach { (item, walker) -> walk(item, walker, time) }
+            turners.forEach { (item, turner) -> turn(item, turner, time) }
             physics.update(time)
         }
         for (item in objects) {
@@ -201,6 +229,7 @@ class World3D(private val models: ModelSource) {
     }
 
     private fun walk(item: Object3D, walker: Walker, delta: Float) {
+        val isAiming = isTurnedByStick(item)
         walker.stick.read(input.setZero())
         val strength = input.len().coerceAtMost(1f)
         val speed = strength * walker.speed
@@ -209,7 +238,11 @@ class World3D(private val models: ModelSource) {
             side.set(forward).crs(Vector3.Y)
             forward.scl(input.y).mulAdd(side, input.x).nor()
             val wanted = MathUtils.atan2(forward.x, forward.z) * MathUtils.radiansToDegrees
-            item.rotation.y = MathUtils.lerpAngleDeg(item.rotation.y, wanted, (TURN_SPEED * delta).coerceAtMost(1f))
+            // One stick can walk while another one aims.
+            if (!isAiming) {
+                item.rotation.y =
+                    MathUtils.lerpAngleDeg(item.rotation.y, wanted, (TURN_SPEED * delta).coerceAtMost(1f))
+            }
             item.velocity.x = forward.x * speed
             item.velocity.z = forward.z * speed
         } else {
@@ -217,6 +250,38 @@ class World3D(private val models: ModelSource) {
             item.velocity.z = 0f
         }
         item.showWalking(speed)
+    }
+
+    private fun isTurnedByStick(item: Object3D): Boolean {
+        val turner = turners[item] ?: return false
+        turner.stick.read(input.setZero())
+        return input.len() > STICK_REST
+    }
+
+    private fun turn(item: Object3D, turner: Turner, delta: Float) {
+        turner.stick.read(input.setZero())
+        input.limit(1f)
+        if (input.len() <= STICK_REST) {
+            return
+        }
+        val degrees = turner.speed * delta
+        val lens = camera.camera
+        when (turner.way) {
+            StickTurn.FREE -> {
+                side.set(lens.direction).crs(lens.up).scl(-input.y).mulAdd(lens.up, input.x)
+                item.turnAround(side.nor(), input.len() * degrees)
+            }
+            StickTurn.LEFT_RIGHT -> item.rotation.y += input.x * degrees
+            StickTurn.UP_DOWN -> item.turnAround(side.set(lens.direction).crs(lens.up).nor(), -input.y * degrees)
+            StickTurn.POINT -> {
+                camera.forward(forward)
+                side.set(forward).crs(Vector3.Y)
+                forward.scl(input.y).mulAdd(side, input.x)
+                val wanted = MathUtils.atan2(forward.x, forward.z) * MathUtils.radiansToDegrees
+                val way = (wanted - item.rotation.y).mod(HALF_TURN * 2).let { if (it > HALF_TURN) it - HALF_TURN * 2 else it }
+                item.rotation.y += way.coerceIn(-abs(degrees), abs(degrees))
+            }
+        }
     }
 
     private fun clearDistance(from: Vector3, direction: Vector3, limit: Float): Float {

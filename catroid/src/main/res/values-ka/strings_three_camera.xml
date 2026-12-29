@@ -30,4 +30,5 @@
     <string name="three_tilt">დახრა</string>
     <string name="three_top_down_stay">არ ბრუნავს</string>
     <string name="three_top_down_turn">ბრუნავს ობიექტთან ერთად</string>
+    <string name="three_turn_to_stick">იქით, საითაც ბერკეტი მიუთითებს</string>
 </resources>

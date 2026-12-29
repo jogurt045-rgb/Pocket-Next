@@ -30,4 +30,5 @@
     <string name="three_tilt">nachylenie</string>
     <string name="three_top_down_stay">nie obraca się</string>
     <string name="three_top_down_turn">obraca się z obiektem</string>
+    <string name="three_turn_to_stick">tam, gdzie wskazuje gałka</string>
 </resources>

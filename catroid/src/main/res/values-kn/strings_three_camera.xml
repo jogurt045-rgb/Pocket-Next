@@ -30,4 +30,5 @@
     <string name="three_tilt">ಓರೆ</string>
     <string name="three_top_down_stay">ತಿರುಗುವುದಿಲ್ಲ</string>
     <string name="three_top_down_turn">ವಸ್ತುವಿನೊಂದಿಗೆ ತಿರುಗುತ್ತದೆ</string>
+    <string name="three_turn_to_stick">ಸ್ಟಿಕ್ ತೋರಿಸುವ ಕಡೆಗೆ</string>
 </resources>

@@ -30,4 +30,5 @@
     <string name="three_tilt">tilt</string>
     <string name="three_top_down_stay">does not turn</string>
     <string name="three_top_down_turn">turns with the object</string>
+    <string name="three_turn_to_stick">to where the stick points</string>
 </resources>

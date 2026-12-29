@@ -30,4 +30,5 @@
     <string name="three_tilt">inclinação</string>
     <string name="three_top_down_stay">não roda</string>
     <string name="three_top_down_turn">roda com o objeto</string>
+    <string name="three_turn_to_stick">para onde a alavanca aponta</string>
 </resources>

@@ -30,4 +30,5 @@
     <string name="three_tilt">ความเอียง</string>
     <string name="three_top_down_stay">ไม่หมุน</string>
     <string name="three_top_down_turn">หมุนไปกับวัตถุ</string>
+    <string name="three_turn_to_stick">ไปทางที่ก้านชี้</string>
 </resources>

@@ -30,4 +30,5 @@
     <string name="three_tilt">κλίση</string>
     <string name="three_top_down_stay">δεν στρίβει</string>
     <string name="three_top_down_turn">στρίβει με το αντικείμενο</string>
+    <string name="three_turn_to_stick">προς τα εκεί που δείχνει ο μοχλός</string>
 </resources>

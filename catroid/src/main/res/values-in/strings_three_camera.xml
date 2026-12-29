@@ -30,4 +30,5 @@
     <string name="three_tilt">kemiringan</string>
     <string name="three_top_down_stay">tidak berputar</string>
     <string name="three_top_down_turn">berputar bersama objek</string>
+    <string name="three_turn_to_stick">ke arah yang ditunjuk tuas</string>
 </resources>

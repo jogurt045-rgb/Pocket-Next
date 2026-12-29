@@ -30,4 +30,5 @@
     <string name="three_tilt">ചരിവ്</string>
     <string name="three_top_down_stay">തിരിയില്ല</string>
     <string name="three_top_down_turn">വസ്തുവിനൊപ്പം തിരിയും</string>
+    <string name="three_turn_to_stick">സ്റ്റിക്ക് ചൂണ്ടുന്നിടത്തേക്ക്</string>
 </resources>

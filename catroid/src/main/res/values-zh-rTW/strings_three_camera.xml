@@ -30,4 +30,5 @@
     <string name="three_tilt">傾斜</string>
     <string name="three_top_down_stay">不轉動</string>
     <string name="three_top_down_turn">隨物體轉動</string>
+    <string name="three_turn_to_stick">轉向搖桿所指方向</string>
 </resources>

@@ -30,4 +30,5 @@
     <string name="three_tilt">độ nghiêng</string>
     <string name="three_top_down_stay">không xoay</string>
     <string name="three_top_down_turn">xoay cùng vật thể</string>
+    <string name="three_turn_to_stick">về hướng cần chỉ</string>
 </resources>

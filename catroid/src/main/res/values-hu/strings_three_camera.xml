@@ -30,4 +30,5 @@
     <string name="three_tilt">dőlés</string>
     <string name="three_top_down_stay">nem fordul</string>
     <string name="three_top_down_turn">az objektummal fordul</string>
+    <string name="three_turn_to_stick">ahová a kar mutat</string>
 </resources>

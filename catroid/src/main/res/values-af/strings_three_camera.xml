@@ -30,4 +30,5 @@
     <string name="three_tilt">kantel</string>
     <string name="three_top_down_stay">draai nie</string>
     <string name="three_top_down_turn">draai saam met die voorwerp</string>
+    <string name="three_turn_to_stick">na waar die stok wys</string>
 </resources>

@@ -36,6 +36,8 @@ import com.badlogic.gdx.math.collision.Ray
 import net.mgsx.gltf.scene3d.attributes.PBRColorAttribute
 import net.mgsx.gltf.scene3d.scene.Scene
 import org.catrobat.catroid.three.model.LoadedModel
+import kotlin.math.atan2
+import kotlin.math.hypot
 
 /** The animation with a certain name, or the one with a certain number starting from 1. */
 fun findAnimation(animations: List<String>, name: String): String? = animations.firstOrNull { it == name }
@@ -76,6 +78,21 @@ class Object3D(val id: String, val appearance: Appearance, val loaded: LoadedMod
     fun placement(): Matrix4 = transform.set(position, turn(), SCALE.set(scale, scale, scale))
 
     private fun turn() = quaternion.setEulerAngles(rotation.y, rotation.x, rotation.z)
+
+    /** Turns the object around a direction of the world, no matter how it is turned already. */
+    fun turnAround(axis: Vector3, degrees: Float) {
+        val turned = Quaternion(axis, degrees).mul(turn()).nor()
+        val front = Vector3(Vector3.Z).mul(turned)
+        val level = hypot(front.x, front.z)
+        // The front of an object that looks straight up or down does not tell where it is turned to.
+        if (level > STRAIGHT) {
+            rotation.y = MathUtils.radiansToDegrees * atan2(front.x, front.z)
+        }
+        rotation.x = MathUtils.radiansToDegrees * atan2(-front.y, level)
+        val upright = Quaternion().setEulerAngles(rotation.y, rotation.x, 0f).conjugate()
+        val left = Vector3(Vector3.X).mul(turned).mul(upright)
+        rotation.z = MathUtils.radiansToDegrees * atan2(left.y, left.x)
+    }
 
     /** The direction in which the object looks. */
     fun forward(result: Vector3): Vector3 = result.set(Vector3.Z).mul(turn())
@@ -208,6 +225,7 @@ class Object3D(val id: String, val appearance: Appearance, val loaded: LoadedMod
     }
 
     private companion object {
+        const val STRAIGHT = 0.001f
         const val MIN_SIZE = 0.1f
         const val MAX_SIZE = 100000f
         const val MIN_WIDTH = 0.02f

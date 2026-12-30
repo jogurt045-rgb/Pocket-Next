@@ -45,7 +45,7 @@ class JoystickRenderer : Disposable {
             return
         }
         joysticks.forEach { draw(it, camera) }
-        pictures.tidyUp(joysticks)
+        pictures.tidyUp { joysticks.flatMapTo(HashSet()) { it.pictures.values } }
     }
 
     private fun draw(joystick: OnScreenJoystick, camera: Camera) {

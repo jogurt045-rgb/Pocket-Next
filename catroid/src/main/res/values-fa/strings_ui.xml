@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">نمایش نوار</string>
+    <string name="ui_ring">نمایش حلقه</string>
+    <string name="ui_icons">نمایش نمادها</string>
+    <string name="ui_text">نمایش متن</string>
+    <string name="ui_counter">نمایش شمارنده</string>
+    <string name="ui_timer">نمایش شمارش معکوس</string>
+    <string name="ui_button">نمایش دکمه</string>
+    <string name="ui_switch">نمایش کلید</string>
+    <string name="ui_slider">نمایش لغزنده</string>
+    <string name="ui_panel">نمایش پنل</string>
+    <string name="ui_picture">نمایش تصویر</string>
+    <string name="ui_message">نمایش پیام</string>
+    <string name="ui_element">عنصر صفحه</string>
+    <string name="ui_value">مقدار</string>
+    <string name="ui_maximum">بیشینه</string>
+    <string name="ui_minimum">کمینه</string>
+    <string name="ui_label">متن</string>
+    <string name="ui_label_none">بدون متن</string>
+    <string name="ui_label_both">مقدار و بیشینه</string>
+    <string name="ui_label_percent">درصد</string>
+    <string name="ui_hearts">قلب‌ها</string>
+    <string name="ui_stars">ستاره‌ها</string>
+    <string name="ui_coins">سکه‌ها</string>
+    <string name="ui_lightning">آذرخش‌ها</string>
+    <string name="ui_gems">جواهرات</string>
+    <string name="ui_shields">سپرها</string>
+    <string name="ui_width">پهنا</string>
+    <string name="ui_seconds">ثانیه</string>
+    <string name="ui_middle">در وسط</string>
+    <string name="ui_move">انتقال به</string>
+    <string name="ui_set_size">تنظیم اندازه</string>
+    <string name="ui_set_style">تنظیم سبک</string>
+    <string name="ui_part_main">رنگ اصلی</string>
+    <string name="ui_part_border">حاشیه</string>
+    <string name="ui_style_round">گرد</string>
+    <string name="ui_style_flat">گوشه‌دار</string>
+    <string name="ui_style_game">مانند بازی‌ها</string>
+    <string name="ui_style_parts">بخش‌بخش</string>
+    <string name="ui_style_outline">فقط خط دور</string>
+    <string name="ui_animation_pulse">می‌تپد</string>
+    <string name="ui_animation_shake">می‌لرزد</string>
+    <string name="ui_animation_jump">می‌پرد</string>
+    <string name="ui_animation_blink">چشمک می‌زند</string>
+    <string name="ui_animation_swing">تاب می‌خورد</string>
+    <string name="ui_remove">حذف</string>
+    <string name="ui_remove_one">فقط این عنصر</string>
+    <string name="ui_remove_all">همه عنصرها</string>
+    <string name="ui_when">وقتی عنصر صفحه</string>
+    <string name="ui_event_tapped">زده شود</string>
+    <string name="ui_event_pressed">لمس شود</string>
+    <string name="ui_event_released">رها شود</string>
+    <string name="ui_event_changed">تغییر کند</string>
+    <string name="ui_event_time_over">به 0 برسد</string>
+    <string name="three_graphics">گرافیک</string>
+    <string name="three_graphics_cartoon">کارتونی</string>
+    <string name="three_graphics_realistic">واقع‌گرایانه</string>
+    <string name="three_graphics_best">واقع‌گرایانه، بهترین کیفیت</string>
+</resources>

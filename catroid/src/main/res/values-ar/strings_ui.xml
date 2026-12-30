@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">إظهار شريط</string>
+    <string name="ui_ring">إظهار حلقة</string>
+    <string name="ui_icons">إظهار أيقونات</string>
+    <string name="ui_text">إظهار نص</string>
+    <string name="ui_counter">إظهار عداد</string>
+    <string name="ui_timer">إظهار عد تنازلي</string>
+    <string name="ui_button">إظهار زر</string>
+    <string name="ui_switch">إظهار مفتاح</string>
+    <string name="ui_slider">إظهار شريط تمرير</string>
+    <string name="ui_panel">إظهار لوحة</string>
+    <string name="ui_picture">إظهار صورة</string>
+    <string name="ui_message">إظهار رسالة</string>
+    <string name="ui_element">عنصر الشاشة</string>
+    <string name="ui_value">القيمة</string>
+    <string name="ui_maximum">الحد الأقصى</string>
+    <string name="ui_minimum">الحد الأدنى</string>
+    <string name="ui_label">النص</string>
+    <string name="ui_label_none">بلا نص</string>
+    <string name="ui_label_both">القيمة والحد الأقصى</string>
+    <string name="ui_label_percent">نسبة مئوية</string>
+    <string name="ui_hearts">قلوب</string>
+    <string name="ui_stars">نجوم</string>
+    <string name="ui_coins">عملات</string>
+    <string name="ui_lightning">صواعق</string>
+    <string name="ui_gems">جواهر</string>
+    <string name="ui_shields">دروع</string>
+    <string name="ui_width">العرض</string>
+    <string name="ui_seconds">الثواني</string>
+    <string name="ui_middle">في الوسط</string>
+    <string name="ui_move">نقل إلى</string>
+    <string name="ui_set_size">تعيين الحجم</string>
+    <string name="ui_set_style">تعيين النمط</string>
+    <string name="ui_part_main">اللون الرئيسي</string>
+    <string name="ui_part_border">الإطار</string>
+    <string name="ui_style_round">مستدير</string>
+    <string name="ui_style_flat">مضلع</string>
+    <string name="ui_style_game">كما في الألعاب</string>
+    <string name="ui_style_parts">على أجزاء</string>
+    <string name="ui_style_outline">الحدود فقط</string>
+    <string name="ui_animation_pulse">ينبض</string>
+    <string name="ui_animation_shake">يهتز</string>
+    <string name="ui_animation_jump">يقفز</string>
+    <string name="ui_animation_blink">يومض</string>
+    <string name="ui_animation_swing">يتأرجح</string>
+    <string name="ui_remove">إزالة</string>
+    <string name="ui_remove_one">هذا العنصر فقط</string>
+    <string name="ui_remove_all">كل العناصر</string>
+    <string name="ui_when">عندما عنصر الشاشة</string>
+    <string name="ui_event_tapped">يُنقر</string>
+    <string name="ui_event_pressed">يُلمس</string>
+    <string name="ui_event_released">يُترك</string>
+    <string name="ui_event_changed">يتغير</string>
+    <string name="ui_event_time_over">يصل إلى 0</string>
+    <string name="three_graphics">الرسومات</string>
+    <string name="three_graphics_cartoon">كرتونية</string>
+    <string name="three_graphics_realistic">واقعية</string>
+    <string name="three_graphics_best">واقعية بأفضل جودة</string>
+</resources>

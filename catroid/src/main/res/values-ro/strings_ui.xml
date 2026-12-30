@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Arată bară</string>
+    <string name="ui_ring">Arată inel</string>
+    <string name="ui_icons">Arată pictograme</string>
+    <string name="ui_text">Arată text</string>
+    <string name="ui_counter">Arată contor</string>
+    <string name="ui_timer">Arată numărătoare inversă</string>
+    <string name="ui_button">Arată buton</string>
+    <string name="ui_switch">Arată comutator</string>
+    <string name="ui_slider">Arată glisor</string>
+    <string name="ui_panel">Arată panou</string>
+    <string name="ui_picture">Arată imagine</string>
+    <string name="ui_message">Arată mesaj</string>
+    <string name="ui_element">Element de ecran</string>
+    <string name="ui_value">Valoare</string>
+    <string name="ui_maximum">Maxim</string>
+    <string name="ui_minimum">Minim</string>
+    <string name="ui_label">Text</string>
+    <string name="ui_label_none">fără text</string>
+    <string name="ui_label_both">valoare și maxim</string>
+    <string name="ui_label_percent">procent</string>
+    <string name="ui_hearts">inimi</string>
+    <string name="ui_stars">stele</string>
+    <string name="ui_coins">monede</string>
+    <string name="ui_lightning">fulgere</string>
+    <string name="ui_gems">nestemate</string>
+    <string name="ui_shields">scuturi</string>
+    <string name="ui_width">Lățime</string>
+    <string name="ui_seconds">Secunde</string>
+    <string name="ui_middle">la mijloc</string>
+    <string name="ui_move">Mută la</string>
+    <string name="ui_set_size">Setează mărimea</string>
+    <string name="ui_set_style">Setează stilul</string>
+    <string name="ui_part_main">culoare principală</string>
+    <string name="ui_part_border">bordură</string>
+    <string name="ui_style_round">rotund</string>
+    <string name="ui_style_flat">colțuros</string>
+    <string name="ui_style_game">ca în jocuri</string>
+    <string name="ui_style_parts">pe părți</string>
+    <string name="ui_style_outline">doar contur</string>
+    <string name="ui_animation_pulse">pulsează</string>
+    <string name="ui_animation_shake">tremură</string>
+    <string name="ui_animation_jump">sare</string>
+    <string name="ui_animation_blink">clipește</string>
+    <string name="ui_animation_swing">se leagănă</string>
+    <string name="ui_remove">Elimină</string>
+    <string name="ui_remove_one">doar acest element</string>
+    <string name="ui_remove_all">toate elementele</string>
+    <string name="ui_when">Când elementul de ecran</string>
+    <string name="ui_event_tapped">este apăsat</string>
+    <string name="ui_event_pressed">este atins</string>
+    <string name="ui_event_released">este eliberat</string>
+    <string name="ui_event_changed">este schimbat</string>
+    <string name="ui_event_time_over">ajunge la 0</string>
+    <string name="three_graphics">Grafică</string>
+    <string name="three_graphics_cartoon">desen animat</string>
+    <string name="three_graphics_realistic">realistă</string>
+    <string name="three_graphics_best">realistă, cea mai bună calitate</string>
+</resources>

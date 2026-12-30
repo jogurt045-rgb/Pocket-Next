@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">ਪੱਟੀ ਦਿਖਾਓ</string>
+    <string name="ui_ring">ਛੱਲਾ ਦਿਖਾਓ</string>
+    <string name="ui_icons">ਚਿੰਨ੍ਹ ਦਿਖਾਓ</string>
+    <string name="ui_text">ਲਿਖਤ ਦਿਖਾਓ</string>
+    <string name="ui_counter">ਗਿਣਤੀਕਾਰ ਦਿਖਾਓ</string>
+    <string name="ui_timer">ਪੁੱਠੀ ਗਿਣਤੀ ਦਿਖਾਓ</string>
+    <string name="ui_button">ਬਟਨ ਦਿਖਾਓ</string>
+    <string name="ui_switch">ਸਵਿੱਚ ਦਿਖਾਓ</string>
+    <string name="ui_slider">ਸਲਾਈਡਰ ਦਿਖਾਓ</string>
+    <string name="ui_panel">ਪੈਨਲ ਦਿਖਾਓ</string>
+    <string name="ui_picture">ਤਸਵੀਰ ਦਿਖਾਓ</string>
+    <string name="ui_message">ਸੁਨੇਹਾ ਦਿਖਾਓ</string>
+    <string name="ui_element">ਸਕ੍ਰੀਨ ਤੱਤ</string>
+    <string name="ui_value">ਮੁੱਲ</string>
+    <string name="ui_maximum">ਵੱਧ ਤੋਂ ਵੱਧ</string>
+    <string name="ui_minimum">ਘੱਟ ਤੋਂ ਘੱਟ</string>
+    <string name="ui_label">ਲਿਖਤ</string>
+    <string name="ui_label_none">ਕੋਈ ਲਿਖਤ ਨਹੀਂ</string>
+    <string name="ui_label_both">ਮੁੱਲ ਅਤੇ ਵੱਧ ਤੋਂ ਵੱਧ</string>
+    <string name="ui_label_percent">ਪ੍ਰਤੀਸ਼ਤ</string>
+    <string name="ui_hearts">ਦਿਲ</string>
+    <string name="ui_stars">ਤਾਰੇ</string>
+    <string name="ui_coins">ਸਿੱਕੇ</string>
+    <string name="ui_lightning">ਬਿਜਲੀ</string>
+    <string name="ui_gems">ਰਤਨ</string>
+    <string name="ui_shields">ਢਾਲਾਂ</string>
+    <string name="ui_width">ਚੌੜਾਈ</string>
+    <string name="ui_seconds">ਸਕਿੰਟ</string>
+    <string name="ui_middle">ਵਿਚਕਾਰ</string>
+    <string name="ui_move">ਇੱਥੇ ਲਿਜਾਓ</string>
+    <string name="ui_set_size">ਆਕਾਰ ਸੈੱਟ ਕਰੋ</string>
+    <string name="ui_set_style">ਸ਼ੈਲੀ ਸੈੱਟ ਕਰੋ</string>
+    <string name="ui_part_main">ਮੁੱਖ ਰੰਗ</string>
+    <string name="ui_part_border">ਕਿਨਾਰਾ</string>
+    <string name="ui_style_round">ਗੋਲ</string>
+    <string name="ui_style_flat">ਕੋਣੀ</string>
+    <string name="ui_style_game">ਖੇਡਾਂ ਵਾਂਗ</string>
+    <string name="ui_style_parts">ਹਿੱਸਿਆਂ ਵਿੱਚ</string>
+    <string name="ui_style_outline">ਸਿਰਫ਼ ਰੂਪਰੇਖਾ</string>
+    <string name="ui_animation_pulse">ਧੜਕਦਾ ਹੈ</string>
+    <string name="ui_animation_shake">ਕੰਬਦਾ ਹੈ</string>
+    <string name="ui_animation_jump">ਛਾਲ ਮਾਰਦਾ ਹੈ</string>
+    <string name="ui_animation_blink">ਟਿਮਟਿਮਾਉਂਦਾ ਹੈ</string>
+    <string name="ui_animation_swing">ਝੂਲਦਾ ਹੈ</string>
+    <string name="ui_remove">ਹਟਾਓ</string>
+    <string name="ui_remove_one">ਸਿਰਫ਼ ਇਹ ਤੱਤ</string>
+    <string name="ui_remove_all">ਸਾਰੇ ਤੱਤ</string>
+    <string name="ui_when">ਜਦੋਂ ਸਕ੍ਰੀਨ ਤੱਤ</string>
+    <string name="ui_event_tapped">ਟੈਪ ਹੋਵੇ</string>
+    <string name="ui_event_pressed">ਛੋਹਿਆ ਜਾਵੇ</string>
+    <string name="ui_event_released">ਛੱਡਿਆ ਜਾਵੇ</string>
+    <string name="ui_event_changed">ਬਦਲੇ</string>
+    <string name="ui_event_time_over">0 ਹੋਵੇ</string>
+    <string name="three_graphics">ਗ੍ਰਾਫਿਕਸ</string>
+    <string name="three_graphics_cartoon">ਕਾਰਟੂਨ</string>
+    <string name="three_graphics_realistic">ਅਸਲੀ ਵਰਗਾ</string>
+    <string name="three_graphics_best">ਅਸਲੀ ਵਰਗਾ, ਸਭ ਤੋਂ ਵਧੀਆ ਗੁਣਵੱਤਾ</string>
+</resources>

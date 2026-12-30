@@ -178,12 +178,17 @@ internal class JoystickPictures : Disposable {
         return pictures.getOrPut(file) { JoystickPicture.load(file) }
     }
 
-    /** Forgets pictures that no joystick of [joysticks] has if there are many. */
-    fun tidyUp(joysticks: List<OnScreenJoystick>) {
-        if (pictures.size <= MAX_PICTURES) {
-            return
+    /** Forgets pictures that are not in [used] if there are many. */
+    inline fun tidyUp(used: () -> Set<JoystickPictureFile>) {
+        if (size > MAX_PICTURES) {
+            forgetAllBut(used())
         }
-        val used = joysticks.flatMapTo(HashSet()) { it.pictures.values }
+    }
+
+    val size: Int
+        get() = pictures.size
+
+    fun forgetAllBut(used: Set<JoystickPictureFile>) {
         val unused = pictures.keys.filter { it !in used }
         unused.forEach { pictures.remove(it)?.dispose() }
     }
@@ -193,7 +198,7 @@ internal class JoystickPictures : Disposable {
         pictures.clear()
     }
 
-    private companion object {
+    companion object {
         const val MAX_PICTURES = 16
     }
 }

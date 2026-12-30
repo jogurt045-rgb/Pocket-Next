@@ -23,62 +23,21 @@
 package org.catrobat.catroid.three
 
 import com.badlogic.gdx.Gdx
-import com.badlogic.gdx.graphics.Color
 import com.badlogic.gdx.graphics.GL20
-import com.badlogic.gdx.graphics.Texture
 import com.badlogic.gdx.graphics.g3d.RenderableProvider
-import com.badlogic.gdx.math.MathUtils
 import com.badlogic.gdx.math.Vector3
 import com.badlogic.gdx.utils.BufferUtils
 import com.badlogic.gdx.utils.Disposable
-import net.mgsx.gltf.scene3d.attributes.PBRCubemapAttribute
-import net.mgsx.gltf.scene3d.attributes.PBRFloatAttribute
-import net.mgsx.gltf.scene3d.attributes.PBRTextureAttribute
-import net.mgsx.gltf.scene3d.lights.DirectionalLightEx
-import net.mgsx.gltf.scene3d.lights.DirectionalShadowLight
-import net.mgsx.gltf.scene3d.scene.SceneManager
-import net.mgsx.gltf.scene3d.shaders.PBRShaderProvider
 
 /** The part of the screen that shows the world, in pixels from the lower left corner. */
 data class ScreenArea(val x: Int, val y: Int, val width: Int, val height: Int)
 
 /** Draws a [World3D] with light, reflections and shadows. */
 class Renderer3D : Disposable {
-    private val manager: SceneManager
-    private val sun = DirectionalLightEx()
-    private val shadowSun = DirectionalShadowLight(SHADOW_PIXELS, SHADOW_PIXELS, SHADOW_AREA, SHADOW_AREA, 1f, SHADOW_FAR)
-    private val textures: List<Disposable>
-    private var hasShadows = false
+    private val studios = HashMap<Graphics3D, Studio3D>()
+    private var film: Film3D? = null
+    private var hasTriedFilm = false
     private val center = Vector3()
-    private val direction = Vector3()
-
-    init {
-        val shaders = PBRShaderProvider.createDefaultConfig().apply {
-            numBones = MAX_BONES
-            numDirectionalLights = 1
-            numPointLights = MAX_POINT_LIGHTS
-            numSpotLights = 0
-            fragmentShader = Look3D.fragmentShader()
-        }
-        val depth = PBRShaderProvider.createDefaultDepthConfig().apply {
-            numBones = MAX_BONES
-        }
-        manager = SceneManager(PBRShaderProvider.createDefault(shaders), PBRShaderProvider.createDefaultDepth(depth))
-        sun.direction.set(-0.5f, -1f, -0.5f).nor()
-        sun.color.set(Color.WHITE)
-        val sky = Look3D.createStudio(sun)
-        val diffuse = sky.buildIrradianceMap(DIFFUSE_PIXELS)
-        val specular = sky.buildRadianceMap(SPECULAR_LEVELS)
-        sky.dispose()
-        val table = Texture(Gdx.files.classpath("net/mgsx/gltf/shaders/brdfLUT.png"))
-        textures = listOf(diffuse, specular, table)
-        manager.environment.apply {
-            set(PBRTextureAttribute(PBRTextureAttribute.BRDFLUTTexture, table))
-            set(PBRCubemapAttribute.createDiffuseEnv(diffuse), PBRCubemapAttribute.createSpecularEnv(specular))
-            set(PBRFloatAttribute(PBRFloatAttribute.ShadowBias, SHADOW_BIAS))
-            add(sun)
-        }
-    }
 
     /** Draws the world into [area] over what is there already. The caller sets the viewport again. */
     fun render(world: World3D, area: ScreenArea, extras: List<RenderableProvider> = emptyList()) {
@@ -86,14 +45,16 @@ class Renderer3D : Disposable {
         camera.viewportWidth = area.width.toFloat()
         camera.viewportHeight = area.height.toFloat()
         camera.update()
+        val studio = studios.getOrPut(world.graphics) { Studio3D(world.graphics) }
+        val manager = studio.manager
         manager.camera = camera
-        updateLight(world)
+        studio.updateLight(world)
 
         val scenes = manager.renderableProviders
         scenes.clear()
         if (world.hasShadows) {
             for (item in world.objects) {
-                if (item.isVisible && item.color.a >= 1f && item.center(center).dst(shadowSun.getCenter(direction)) < SHADOW_AREA + item.radius) {
+                if (item.isVisible && item.color.a >= 1f && studio.canShadow(item.center(center), item.radius)) {
                     scenes.add(item.scene)
                 }
             }
@@ -109,6 +70,33 @@ class Renderer3D : Disposable {
         }
         extras.forEach(scenes::add)
 
+        val film = if (world.graphics.isRealistic) film() else null
+        if (film?.begin(area) == true) {
+            film.drawSky(world, studio.sunDirection)
+            manager.renderColors()
+            film.end(area, camera, hasSky = world.sky != null, hasDarkCorners = world.graphics == Graphics3D.REALISTIC_MAX)
+        } else {
+            clear(world, area)
+            manager.renderColors()
+        }
+        scenes.clear()
+
+        // The other things on the stage do not expect any of this.
+        Gdx.gl.glDisable(GL20.GL_DEPTH_TEST)
+        Gdx.gl.glDisable(GL20.GL_CULL_FACE)
+        Gdx.gl.glDepthMask(true)
+        Gdx.gl.glActiveTexture(GL20.GL_TEXTURE0)
+    }
+
+    private fun film(): Film3D? {
+        if (!hasTriedFilm) {
+            hasTriedFilm = true
+            film = Film3D.createOrNull()
+        }
+        return film
+    }
+
+    private fun clear(world: World3D, area: ScreenArea) {
         Gdx.gl.glViewport(area.x, area.y, area.width, area.height)
         Gdx.gl.glEnable(GL20.GL_SCISSOR_TEST)
         Gdx.gl.glScissor(area.x, area.y, area.width, area.height)
@@ -119,47 +107,14 @@ class Renderer3D : Disposable {
         }
         Gdx.gl.glClear(GL20.GL_DEPTH_BUFFER_BIT or if (sky != null) GL20.GL_COLOR_BUFFER_BIT else 0)
         Gdx.gl.glDisable(GL20.GL_SCISSOR_TEST)
-        manager.renderColors()
-        scenes.clear()
-
-        // The other things on the stage do not expect any of this.
-        Gdx.gl.glDisable(GL20.GL_DEPTH_TEST)
-        Gdx.gl.glDisable(GL20.GL_CULL_FACE)
-        Gdx.gl.glDepthMask(true)
-        Gdx.gl.glActiveTexture(GL20.GL_TEXTURE0)
-    }
-
-    private fun updateLight(world: World3D) {
-        if (hasShadows != world.hasShadows) {
-            hasShadows = world.hasShadows
-            manager.environment.remove(if (hasShadows) sun else shadowSun)
-            manager.environment.add(if (hasShadows) shadowSun else sun)
-        }
-        val light = if (hasShadows) shadowSun else sun
-        light.direction.set(0f, -SUN_HEIGHT, 1f).rotate(Vector3.Y, world.lightDirection + 180f).nor()
-        light.intensity = world.brightness * SUN
-        light.updateColor()
-        manager.setAmbientLight(world.brightness * AMBIENT)
-        if (hasShadows) {
-            // The shadows are where the camera looks to. Whole pixels keep them from trembling.
-            val followed = world.camera.followed
-            if (followed != null) {
-                center.set(followed.position)
-            } else {
-                direction.set(world.camera.camera.direction)
-                val distance = minOf(world.camera.position.dst(world.camera.target), SHADOW_AREA / 2)
-                center.set(world.camera.position).mulAdd(direction, distance)
-            }
-            val pixel = SHADOW_AREA / SHADOW_PIXELS * 16
-            center.set(MathUtils.floor(center.x / pixel) * pixel, MathUtils.floor(center.y / pixel) * pixel, MathUtils.floor(center.z / pixel) * pixel)
-            shadowSun.setCenter(center)
-        }
     }
 
     override fun dispose() {
-        manager.dispose()
-        shadowSun.dispose()
-        textures.forEach(Disposable::dispose)
+        studios.values.forEach(Disposable::dispose)
+        studios.clear()
+        film?.dispose()
+        film = null
+        hasTriedFilm = false
     }
 
     companion object {
@@ -167,22 +122,11 @@ class Renderer3D : Disposable {
         fun maxBones(): Int {
             val vectors = BufferUtils.newIntBuffer(16)
             Gdx.gl.glGetIntegerv(GL20.GL_MAX_VERTEX_UNIFORM_VECTORS, vectors)
-            return ((vectors.get(0) - OTHER_VECTORS) / 4).coerceIn(MIN_BONES, MAX_BONES)
+            return ((vectors.get(0) - OTHER_VECTORS) / 4).coerceIn(MIN_BONES, Studio3D.MAX_BONES)
         }
 
-        private const val MAX_BONES = 48
         private const val MIN_BONES = 12
         private const val OTHER_VECTORS = 60
-        private const val MAX_POINT_LIGHTS = 4
-        private const val SHADOW_PIXELS = 1024
-        private const val SHADOW_AREA = 24f
-        private const val SHADOW_FAR = 60f
-        private const val SHADOW_BIAS = 1f / 256f
-        private const val DIFFUSE_PIXELS = 32
-        private const val SPECULAR_LEVELS = 7
-        private const val SUN = 2.4f
-        private const val AMBIENT = 0.45f
-        private const val SUN_HEIGHT = 1.4f
 
         /** An animation can leave the box of the model. */
         private const val ANIMATION_SPACE = 1.6f

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Shfaq shirit</string>
+    <string name="ui_ring">Shfaq unazë</string>
+    <string name="ui_icons">Shfaq ikona</string>
+    <string name="ui_text">Shfaq tekst</string>
+    <string name="ui_counter">Shfaq numërues</string>
+    <string name="ui_timer">Shfaq numërim mbrapsht</string>
+    <string name="ui_button">Shfaq buton</string>
+    <string name="ui_switch">Shfaq çelës</string>
+    <string name="ui_slider">Shfaq rrëshqitës</string>
+    <string name="ui_panel">Shfaq panel</string>
+    <string name="ui_picture">Shfaq figurë</string>
+    <string name="ui_message">Shfaq mesazh</string>
+    <string name="ui_element">Element i ekranit</string>
+    <string name="ui_value">Vlera</string>
+    <string name="ui_maximum">Maksimumi</string>
+    <string name="ui_minimum">Minimumi</string>
+    <string name="ui_label">Teksti</string>
+    <string name="ui_label_none">pa tekst</string>
+    <string name="ui_label_both">vlera dhe maksimumi</string>
+    <string name="ui_label_percent">përqindje</string>
+    <string name="ui_hearts">zemra</string>
+    <string name="ui_stars">yje</string>
+    <string name="ui_coins">monedha</string>
+    <string name="ui_lightning">vetëtima</string>
+    <string name="ui_gems">gurë të çmuar</string>
+    <string name="ui_shields">mburoja</string>
+    <string name="ui_width">Gjerësia</string>
+    <string name="ui_seconds">Sekonda</string>
+    <string name="ui_middle">në mes</string>
+    <string name="ui_move">Lëviz te</string>
+    <string name="ui_set_size">Cakto madhësinë</string>
+    <string name="ui_set_style">Cakto stilin</string>
+    <string name="ui_part_main">ngjyra kryesore</string>
+    <string name="ui_part_border">korniza</string>
+    <string name="ui_style_round">i rrumbullakët</string>
+    <string name="ui_style_flat">me kënde</string>
+    <string name="ui_style_game">si në lojëra</string>
+    <string name="ui_style_parts">në pjesë</string>
+    <string name="ui_style_outline">vetëm kontur</string>
+    <string name="ui_animation_pulse">pulson</string>
+    <string name="ui_animation_shake">dridhet</string>
+    <string name="ui_animation_jump">kërcen</string>
+    <string name="ui_animation_blink">pulson dritë</string>
+    <string name="ui_animation_swing">lëkundet</string>
+    <string name="ui_remove">Hiq</string>
+    <string name="ui_remove_one">vetëm këtë element</string>
+    <string name="ui_remove_all">të gjithë elementet</string>
+    <string name="ui_when">Kur elementi i ekranit</string>
+    <string name="ui_event_tapped">trokitet</string>
+    <string name="ui_event_pressed">preket</string>
+    <string name="ui_event_released">lëshohet</string>
+    <string name="ui_event_changed">ndryshon</string>
+    <string name="ui_event_time_over">arrin 0</string>
+    <string name="three_graphics">Grafika</string>
+    <string name="three_graphics_cartoon">vizatimore</string>
+    <string name="three_graphics_realistic">realiste</string>
+    <string name="three_graphics_best">realiste, cilësia më e mirë</string>
+</resources>

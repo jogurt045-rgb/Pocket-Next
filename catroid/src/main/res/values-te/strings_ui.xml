@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">పట్టీ చూపించు</string>
+    <string name="ui_ring">వలయం చూపించు</string>
+    <string name="ui_icons">చిహ్నాలు చూపించు</string>
+    <string name="ui_text">వచనం చూపించు</string>
+    <string name="ui_counter">లెక్కింపు చూపించు</string>
+    <string name="ui_timer">కౌంట్‌డౌన్ చూపించు</string>
+    <string name="ui_button">బటన్ చూపించు</string>
+    <string name="ui_switch">స్విచ్ చూపించు</string>
+    <string name="ui_slider">స్లయిడర్ చూపించు</string>
+    <string name="ui_panel">ప్యానెల్ చూపించు</string>
+    <string name="ui_picture">చిత్రం చూపించు</string>
+    <string name="ui_message">సందేశం చూపించు</string>
+    <string name="ui_element">స్క్రీన్ అంశం</string>
+    <string name="ui_value">విలువ</string>
+    <string name="ui_maximum">గరిష్ఠం</string>
+    <string name="ui_minimum">కనిష్ఠం</string>
+    <string name="ui_label">వచనం</string>
+    <string name="ui_label_none">వచనం లేదు</string>
+    <string name="ui_label_both">విలువ మరియు గరిష్ఠం</string>
+    <string name="ui_label_percent">శాతం</string>
+    <string name="ui_hearts">హృదయాలు</string>
+    <string name="ui_stars">నక్షత్రాలు</string>
+    <string name="ui_coins">నాణేలు</string>
+    <string name="ui_lightning">మెరుపులు</string>
+    <string name="ui_gems">రత్నాలు</string>
+    <string name="ui_shields">డాళ్లు</string>
+    <string name="ui_width">వెడల్పు</string>
+    <string name="ui_seconds">సెకన్లు</string>
+    <string name="ui_middle">మధ్యలో</string>
+    <string name="ui_move">ఇక్కడికి జరుపు</string>
+    <string name="ui_set_size">పరిమాణం సెట్ చేయి</string>
+    <string name="ui_set_style">శైలి సెట్ చేయి</string>
+    <string name="ui_part_main">ప్రధాన రంగు</string>
+    <string name="ui_part_border">అంచు</string>
+    <string name="ui_style_round">గుండ్రని</string>
+    <string name="ui_style_flat">కోణాల</string>
+    <string name="ui_style_game">ఆటల్లో లాగా</string>
+    <string name="ui_style_parts">భాగాలుగా</string>
+    <string name="ui_style_outline">రూపురేఖ మాత్రమే</string>
+    <string name="ui_animation_pulse">కొట్టుకుంటుంది</string>
+    <string name="ui_animation_shake">వణుకుతుంది</string>
+    <string name="ui_animation_jump">దూకుతుంది</string>
+    <string name="ui_animation_blink">మెరుస్తుంది</string>
+    <string name="ui_animation_swing">ఊగుతుంది</string>
+    <string name="ui_remove">తీసివేయి</string>
+    <string name="ui_remove_one">ఈ అంశం మాత్రమే</string>
+    <string name="ui_remove_all">అన్ని అంశాలు</string>
+    <string name="ui_when">స్క్రీన్ అంశాన్ని</string>
+    <string name="ui_event_tapped">నొక్కినప్పుడు</string>
+    <string name="ui_event_pressed">తాకినప్పుడు</string>
+    <string name="ui_event_released">వదిలినప్పుడు</string>
+    <string name="ui_event_changed">మార్చినప్పుడు</string>
+    <string name="ui_event_time_over">0 చేరినప్పుడు</string>
+    <string name="three_graphics">గ్రాఫిక్స్</string>
+    <string name="three_graphics_cartoon">కార్టూన్</string>
+    <string name="three_graphics_realistic">వాస్తవిక</string>
+    <string name="three_graphics_best">వాస్తవిక, ఉత్తమ నాణ్యత</string>
+</resources>

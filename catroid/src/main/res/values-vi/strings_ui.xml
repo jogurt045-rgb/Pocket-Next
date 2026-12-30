@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Hiện thanh</string>
+    <string name="ui_ring">Hiện vòng tròn</string>
+    <string name="ui_icons">Hiện biểu tượng</string>
+    <string name="ui_text">Hiện chữ</string>
+    <string name="ui_counter">Hiện bộ đếm</string>
+    <string name="ui_timer">Hiện đếm ngược</string>
+    <string name="ui_button">Hiện nút</string>
+    <string name="ui_switch">Hiện công tắc</string>
+    <string name="ui_slider">Hiện thanh trượt</string>
+    <string name="ui_panel">Hiện bảng</string>
+    <string name="ui_picture">Hiện hình ảnh</string>
+    <string name="ui_message">Hiện thông báo</string>
+    <string name="ui_element">Phần tử màn hình</string>
+    <string name="ui_value">Giá trị</string>
+    <string name="ui_maximum">Tối đa</string>
+    <string name="ui_minimum">Tối thiểu</string>
+    <string name="ui_label">Chữ</string>
+    <string name="ui_label_none">không có chữ</string>
+    <string name="ui_label_both">giá trị và tối đa</string>
+    <string name="ui_label_percent">phần trăm</string>
+    <string name="ui_hearts">trái tim</string>
+    <string name="ui_stars">ngôi sao</string>
+    <string name="ui_coins">đồng xu</string>
+    <string name="ui_lightning">tia sét</string>
+    <string name="ui_gems">đá quý</string>
+    <string name="ui_shields">khiên</string>
+    <string name="ui_width">Chiều rộng</string>
+    <string name="ui_seconds">Giây</string>
+    <string name="ui_middle">ở giữa</string>
+    <string name="ui_move">Di chuyển đến</string>
+    <string name="ui_set_size">Đặt kích thước</string>
+    <string name="ui_set_style">Đặt kiểu</string>
+    <string name="ui_part_main">màu chính</string>
+    <string name="ui_part_border">viền</string>
+    <string name="ui_style_round">tròn</string>
+    <string name="ui_style_flat">góc cạnh</string>
+    <string name="ui_style_game">như trong trò chơi</string>
+    <string name="ui_style_parts">từng phần</string>
+    <string name="ui_style_outline">chỉ đường viền</string>
+    <string name="ui_animation_pulse">phập phồng</string>
+    <string name="ui_animation_shake">rung</string>
+    <string name="ui_animation_jump">nhảy</string>
+    <string name="ui_animation_blink">nhấp nháy</string>
+    <string name="ui_animation_swing">đung đưa</string>
+    <string name="ui_remove">Xóa</string>
+    <string name="ui_remove_one">chỉ phần tử này</string>
+    <string name="ui_remove_all">mọi phần tử</string>
+    <string name="ui_when">Khi phần tử màn hình</string>
+    <string name="ui_event_tapped">được nhấn</string>
+    <string name="ui_event_pressed">được chạm</string>
+    <string name="ui_event_released">được thả</string>
+    <string name="ui_event_changed">được thay đổi</string>
+    <string name="ui_event_time_over">về 0</string>
+    <string name="three_graphics">Đồ họa</string>
+    <string name="three_graphics_cartoon">hoạt hình</string>
+    <string name="three_graphics_realistic">chân thực</string>
+    <string name="three_graphics_best">chân thực, chất lượng cao nhất</string>
+</resources>

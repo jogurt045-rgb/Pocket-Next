@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Sáv megjelenítése</string>
+    <string name="ui_ring">Gyűrű megjelenítése</string>
+    <string name="ui_icons">Ikonok megjelenítése</string>
+    <string name="ui_text">Szöveg megjelenítése</string>
+    <string name="ui_counter">Számláló megjelenítése</string>
+    <string name="ui_timer">Visszaszámlálás megjelenítése</string>
+    <string name="ui_button">Gomb megjelenítése</string>
+    <string name="ui_switch">Kapcsoló megjelenítése</string>
+    <string name="ui_slider">Csúszka megjelenítése</string>
+    <string name="ui_panel">Panel megjelenítése</string>
+    <string name="ui_picture">Kép megjelenítése</string>
+    <string name="ui_message">Üzenet megjelenítése</string>
+    <string name="ui_element">Képernyőelem</string>
+    <string name="ui_value">Érték</string>
+    <string name="ui_maximum">Maximum</string>
+    <string name="ui_minimum">Minimum</string>
+    <string name="ui_label">Szöveg</string>
+    <string name="ui_label_none">nincs szöveg</string>
+    <string name="ui_label_both">érték és maximum</string>
+    <string name="ui_label_percent">százalék</string>
+    <string name="ui_hearts">szívek</string>
+    <string name="ui_stars">csillagok</string>
+    <string name="ui_coins">érmék</string>
+    <string name="ui_lightning">villámok</string>
+    <string name="ui_gems">drágakövek</string>
+    <string name="ui_shields">pajzsok</string>
+    <string name="ui_width">Szélesség</string>
+    <string name="ui_seconds">Másodperc</string>
+    <string name="ui_middle">középen</string>
+    <string name="ui_move">Mozgatás ide</string>
+    <string name="ui_set_size">Méret beállítása</string>
+    <string name="ui_set_style">Stílus beállítása</string>
+    <string name="ui_part_main">fő szín</string>
+    <string name="ui_part_border">szegély</string>
+    <string name="ui_style_round">kerek</string>
+    <string name="ui_style_flat">szögletes</string>
+    <string name="ui_style_game">mint a játékokban</string>
+    <string name="ui_style_parts">részekben</string>
+    <string name="ui_style_outline">csak körvonal</string>
+    <string name="ui_animation_pulse">lüktet</string>
+    <string name="ui_animation_shake">remeg</string>
+    <string name="ui_animation_jump">ugrál</string>
+    <string name="ui_animation_blink">villog</string>
+    <string name="ui_animation_swing">himbálózik</string>
+    <string name="ui_remove">Eltávolítás</string>
+    <string name="ui_remove_one">csak ez az elem</string>
+    <string name="ui_remove_all">minden elem</string>
+    <string name="ui_when">Amikor a képernyőelem</string>
+    <string name="ui_event_tapped">koppintást kap</string>
+    <string name="ui_event_pressed">érintést kap</string>
+    <string name="ui_event_released">el van engedve</string>
+    <string name="ui_event_changed">megváltozik</string>
+    <string name="ui_event_time_over">eléri a 0-t</string>
+    <string name="three_graphics">Grafika</string>
+    <string name="three_graphics_cartoon">rajzfilmszerű</string>
+    <string name="three_graphics_realistic">valósághű</string>
+    <string name="three_graphics_best">valósághű, legjobb minőség</string>
+</resources>

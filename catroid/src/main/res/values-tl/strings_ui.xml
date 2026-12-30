@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Ipakita ang bar</string>
+    <string name="ui_ring">Ipakita ang singsing</string>
+    <string name="ui_icons">Ipakita ang mga icon</string>
+    <string name="ui_text">Ipakita ang teksto</string>
+    <string name="ui_counter">Ipakita ang pambilang</string>
+    <string name="ui_timer">Ipakita ang countdown</string>
+    <string name="ui_button">Ipakita ang pindutan</string>
+    <string name="ui_switch">Ipakita ang switch</string>
+    <string name="ui_slider">Ipakita ang slider</string>
+    <string name="ui_panel">Ipakita ang panel</string>
+    <string name="ui_picture">Ipakita ang larawan</string>
+    <string name="ui_message">Ipakita ang mensahe</string>
+    <string name="ui_element">Elemento ng screen</string>
+    <string name="ui_value">Halaga</string>
+    <string name="ui_maximum">Pinakamataas</string>
+    <string name="ui_minimum">Pinakamababa</string>
+    <string name="ui_label">Teksto</string>
+    <string name="ui_label_none">walang teksto</string>
+    <string name="ui_label_both">halaga at pinakamataas</string>
+    <string name="ui_label_percent">porsiyento</string>
+    <string name="ui_hearts">mga puso</string>
+    <string name="ui_stars">mga bituin</string>
+    <string name="ui_coins">mga barya</string>
+    <string name="ui_lightning">mga kidlat</string>
+    <string name="ui_gems">mga hiyas</string>
+    <string name="ui_shields">mga kalasag</string>
+    <string name="ui_width">Lapad</string>
+    <string name="ui_seconds">Segundo</string>
+    <string name="ui_middle">sa gitna</string>
+    <string name="ui_move">Ilipat sa</string>
+    <string name="ui_set_size">Itakda ang laki</string>
+    <string name="ui_set_style">Itakda ang istilo</string>
+    <string name="ui_part_main">pangunahing kulay</string>
+    <string name="ui_part_border">gilid</string>
+    <string name="ui_style_round">bilog</string>
+    <string name="ui_style_flat">may sulok</string>
+    <string name="ui_style_game">gaya sa mga laro</string>
+    <string name="ui_style_parts">hati-hati</string>
+    <string name="ui_style_outline">balangkas lang</string>
+    <string name="ui_animation_pulse">tumitibok</string>
+    <string name="ui_animation_shake">nanginginig</string>
+    <string name="ui_animation_jump">tumatalon</string>
+    <string name="ui_animation_blink">kumukurap</string>
+    <string name="ui_animation_swing">umuugoy</string>
+    <string name="ui_remove">Alisin</string>
+    <string name="ui_remove_one">ang elementong ito lang</string>
+    <string name="ui_remove_all">lahat ng elemento</string>
+    <string name="ui_when">Kapag ang elemento ng screen</string>
+    <string name="ui_event_tapped">ay tinapik</string>
+    <string name="ui_event_pressed">ay hinawakan</string>
+    <string name="ui_event_released">ay binitawan</string>
+    <string name="ui_event_changed">ay binago</string>
+    <string name="ui_event_time_over">ay umabot sa 0</string>
+    <string name="three_graphics">Graphics</string>
+    <string name="three_graphics_cartoon">kartun</string>
+    <string name="three_graphics_realistic">makatotohanan</string>
+    <string name="three_graphics_best">makatotohanan, pinakamahusay na kalidad</string>
+</resources>

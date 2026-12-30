@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Kyerɛ bar</string>
+    <string name="ui_ring">Kyerɛ kawa</string>
+    <string name="ui_icons">Kyerɛ ahyɛnsode</string>
+    <string name="ui_text">Kyerɛ nsɛm</string>
+    <string name="ui_counter">Kyerɛ akontabuo</string>
+    <string name="ui_timer">Kyerɛ akontabuo kɔ akyi</string>
+    <string name="ui_button">Kyerɛ bɔtɔn</string>
+    <string name="ui_switch">Kyerɛ swikyi</string>
+    <string name="ui_slider">Kyerɛ slaida</string>
+    <string name="ui_panel">Kyerɛ panɛl</string>
+    <string name="ui_picture">Kyerɛ mfonini</string>
+    <string name="ui_message">Kyerɛ nkra</string>
+    <string name="ui_element">Skrin adeɛ</string>
+    <string name="ui_value">Boɔ</string>
+    <string name="ui_maximum">Deɛ ɛsen biara</string>
+    <string name="ui_minimum">Deɛ ɛsua biara</string>
+    <string name="ui_label">Nsɛm</string>
+    <string name="ui_label_none">nsɛm biara nni hɔ</string>
+    <string name="ui_label_both">boɔ ne deɛ ɛsen biara</string>
+    <string name="ui_label_percent">ɔha mu nkyɛmu</string>
+    <string name="ui_hearts">akoma</string>
+    <string name="ui_stars">nsoromma</string>
+    <string name="ui_coins">sika kɔkɔɔ</string>
+    <string name="ui_lightning">anyinam</string>
+    <string name="ui_gems">abohemaa</string>
+    <string name="ui_shields">akyɛm</string>
+    <string name="ui_width">Tɛtrɛtɛ</string>
+    <string name="ui_seconds">Sikin</string>
+    <string name="ui_middle">mfimfini</string>
+    <string name="ui_move">Fa kɔ</string>
+    <string name="ui_set_size">Hyɛ kɛseɛ</string>
+    <string name="ui_set_style">Hyɛ sɛso</string>
+    <string name="ui_part_main">ahosuo titire</string>
+    <string name="ui_part_border">ano</string>
+    <string name="ui_style_round">kurukuruwa</string>
+    <string name="ui_style_flat">ntweaso</string>
+    <string name="ui_style_game">te sɛ agorɔ mu</string>
+    <string name="ui_style_parts">afã afã</string>
+    <string name="ui_style_outline">ano nsensaneeɛ nko ara</string>
+    <string name="ui_animation_pulse">ɛbɔ</string>
+    <string name="ui_animation_shake">ɛwosoɔ</string>
+    <string name="ui_animation_jump">ɛhuri</string>
+    <string name="ui_animation_blink">ɛtwa</string>
+    <string name="ui_animation_swing">ɛhim</string>
+    <string name="ui_remove">Yi fi hɔ</string>
+    <string name="ui_remove_one">saa adeɛ yi nko ara</string>
+    <string name="ui_remove_all">nneɛma nyinaa</string>
+    <string name="ui_when">Sɛ skrin adeɛ</string>
+    <string name="ui_event_tapped">wɔmia</string>
+    <string name="ui_event_pressed">wɔde nsa ka</string>
+    <string name="ui_event_released">wɔgyae</string>
+    <string name="ui_event_changed">ɛsesa</string>
+    <string name="ui_event_time_over">ɛduru 0</string>
+    <string name="three_graphics">Mfonini</string>
+    <string name="three_graphics_cartoon">katun</string>
+    <string name="three_graphics_realistic">te sɛ nokware</string>
+    <string name="three_graphics_best">te sɛ nokware, papa paa</string>
+</resources>

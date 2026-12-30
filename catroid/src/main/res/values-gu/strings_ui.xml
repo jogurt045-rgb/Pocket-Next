@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">પટ્ટી બતાવો</string>
+    <string name="ui_ring">વલય બતાવો</string>
+    <string name="ui_icons">ચિહ્નો બતાવો</string>
+    <string name="ui_text">લખાણ બતાવો</string>
+    <string name="ui_counter">ગણક બતાવો</string>
+    <string name="ui_timer">ઊલટી ગણતરી બતાવો</string>
+    <string name="ui_button">બટન બતાવો</string>
+    <string name="ui_switch">સ્વિચ બતાવો</string>
+    <string name="ui_slider">સ્લાઇડર બતાવો</string>
+    <string name="ui_panel">પેનલ બતાવો</string>
+    <string name="ui_picture">ચિત્ર બતાવો</string>
+    <string name="ui_message">સંદેશ બતાવો</string>
+    <string name="ui_element">સ્ક્રીન તત્વ</string>
+    <string name="ui_value">મૂલ્ય</string>
+    <string name="ui_maximum">મહત્તમ</string>
+    <string name="ui_minimum">ન્યૂનતમ</string>
+    <string name="ui_label">લખાણ</string>
+    <string name="ui_label_none">લખાણ નહીં</string>
+    <string name="ui_label_both">મૂલ્ય અને મહત્તમ</string>
+    <string name="ui_label_percent">ટકા</string>
+    <string name="ui_hearts">હૃદય</string>
+    <string name="ui_stars">તારા</string>
+    <string name="ui_coins">સિક્કા</string>
+    <string name="ui_lightning">વીજળી</string>
+    <string name="ui_gems">રત્નો</string>
+    <string name="ui_shields">ઢાલ</string>
+    <string name="ui_width">પહોળાઈ</string>
+    <string name="ui_seconds">સેકંડ</string>
+    <string name="ui_middle">વચ્ચે</string>
+    <string name="ui_move">અહીં ખસેડો</string>
+    <string name="ui_set_size">કદ સેટ કરો</string>
+    <string name="ui_set_style">શૈલી સેટ કરો</string>
+    <string name="ui_part_main">મુખ્ય રંગ</string>
+    <string name="ui_part_border">કિનારી</string>
+    <string name="ui_style_round">ગોળ</string>
+    <string name="ui_style_flat">ખૂણાવાળું</string>
+    <string name="ui_style_game">રમતો જેવું</string>
+    <string name="ui_style_parts">ભાગોમાં</string>
+    <string name="ui_style_outline">માત્ર રૂપરેખા</string>
+    <string name="ui_animation_pulse">ધબકે છે</string>
+    <string name="ui_animation_shake">ધ્રૂજે છે</string>
+    <string name="ui_animation_jump">કૂદે છે</string>
+    <string name="ui_animation_blink">ઝબકે છે</string>
+    <string name="ui_animation_swing">ઝૂલે છે</string>
+    <string name="ui_remove">દૂર કરો</string>
+    <string name="ui_remove_one">માત્ર આ તત્વ</string>
+    <string name="ui_remove_all">બધાં તત્વો</string>
+    <string name="ui_when">જ્યારે સ્ક્રીન તત્વ</string>
+    <string name="ui_event_tapped">ટેપ થાય</string>
+    <string name="ui_event_pressed">સ્પર્શાય</string>
+    <string name="ui_event_released">છોડાય</string>
+    <string name="ui_event_changed">બદલાય</string>
+    <string name="ui_event_time_over">0 થાય</string>
+    <string name="three_graphics">ગ્રાફિક્સ</string>
+    <string name="three_graphics_cartoon">કાર્ટૂન</string>
+    <string name="three_graphics_realistic">વાસ્તવિક</string>
+    <string name="three_graphics_best">વાસ્તવિક, શ્રેષ્ઠ ગુણવત્તા</string>
+</resources>

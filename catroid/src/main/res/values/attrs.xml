@@ -54,6 +54,7 @@
         <attr name="icon_three" format="reference"/>
         <attr name="icon_ad" format="reference"/>
         <attr name="icon_game_jolt" format="reference"/>
+        <attr name="icon_ui" format="reference"/>
         <attr name="icon_sound" format="reference"/>
         <attr name="icon_arduino" format="reference"/>
         <attr name="icon_event" format="reference"/>

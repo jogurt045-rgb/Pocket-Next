@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Показать полосу</string>
+    <string name="ui_ring">Показать кольцо</string>
+    <string name="ui_icons">Показать значки</string>
+    <string name="ui_text">Показать текст</string>
+    <string name="ui_counter">Показать счётчик</string>
+    <string name="ui_timer">Показать обратный отсчёт</string>
+    <string name="ui_button">Показать кнопку</string>
+    <string name="ui_switch">Показать переключатель</string>
+    <string name="ui_slider">Показать ползунок</string>
+    <string name="ui_panel">Показать панель</string>
+    <string name="ui_picture">Показать картинку</string>
+    <string name="ui_message">Показать сообщение</string>
+    <string name="ui_element">Элемент экрана</string>
+    <string name="ui_value">Значение</string>
+    <string name="ui_maximum">Максимум</string>
+    <string name="ui_minimum">Минимум</string>
+    <string name="ui_label">Текст</string>
+    <string name="ui_label_none">без текста</string>
+    <string name="ui_label_both">значение и максимум</string>
+    <string name="ui_label_percent">проценты</string>
+    <string name="ui_hearts">сердца</string>
+    <string name="ui_stars">звёзды</string>
+    <string name="ui_coins">монеты</string>
+    <string name="ui_lightning">молнии</string>
+    <string name="ui_gems">кристаллы</string>
+    <string name="ui_shields">щиты</string>
+    <string name="ui_width">Ширина</string>
+    <string name="ui_seconds">Секунды</string>
+    <string name="ui_middle">посередине</string>
+    <string name="ui_move">Переместить в</string>
+    <string name="ui_set_size">Задать размер</string>
+    <string name="ui_set_style">Задать стиль</string>
+    <string name="ui_part_main">основной цвет</string>
+    <string name="ui_part_border">рамка</string>
+    <string name="ui_style_round">круглый</string>
+    <string name="ui_style_flat">угловатый</string>
+    <string name="ui_style_game">как в играх</string>
+    <string name="ui_style_parts">по частям</string>
+    <string name="ui_style_outline">только контур</string>
+    <string name="ui_animation_pulse">пульсирует</string>
+    <string name="ui_animation_shake">дрожит</string>
+    <string name="ui_animation_jump">прыгает</string>
+    <string name="ui_animation_blink">мигает</string>
+    <string name="ui_animation_swing">качается</string>
+    <string name="ui_remove">Удалить</string>
+    <string name="ui_remove_one">только этот элемент</string>
+    <string name="ui_remove_all">все элементы</string>
+    <string name="ui_when">Когда элемент экрана</string>
+    <string name="ui_event_tapped">нажат</string>
+    <string name="ui_event_pressed">тронут пальцем</string>
+    <string name="ui_event_released">отпущен</string>
+    <string name="ui_event_changed">изменён</string>
+    <string name="ui_event_time_over">дошёл до 0</string>
+    <string name="three_graphics">Графика</string>
+    <string name="three_graphics_cartoon">мультяшная</string>
+    <string name="three_graphics_realistic">реалистичная</string>
+    <string name="three_graphics_best">реалистичная, лучшее качество</string>
+</resources>

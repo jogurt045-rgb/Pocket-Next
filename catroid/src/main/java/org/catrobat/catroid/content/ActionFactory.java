@@ -191,6 +191,8 @@ import org.catrobat.catroid.content.actions.ThinkSayBubbleAction;
 import org.catrobat.catroid.content.actions.TripleStitchAction;
 import org.catrobat.catroid.content.actions.TurnLeftAction;
 import org.catrobat.catroid.content.actions.TurnRightAction;
+import org.catrobat.catroid.content.actions.UiCommand;
+import org.catrobat.catroid.content.actions.UiCommandAction;
 import org.catrobat.catroid.content.actions.UserDefinedBrickAction;
 import org.catrobat.catroid.content.actions.VibrateAction;
 import org.catrobat.catroid.content.actions.VideoCommand;
@@ -1715,6 +1717,13 @@ public class ActionFactory extends Actions {
 		VideoCommandAction action = action(VideoCommandAction.class);
 		action.setScope(new Scope(ProjectManager.getInstance().getCurrentProject(), sprite, sequence));
 		action.setVideoId(videoId);
+		action.setCommand(command);
+		return action;
+	}
+
+	public Action createUiCommandAction(Sprite sprite, SequenceAction sequence, UiCommand command) {
+		UiCommandAction action = action(UiCommandAction.class);
+		action.setScope(new Scope(ProjectManager.getInstance().getCurrentProject(), sprite, sequence));
 		action.setCommand(command);
 		return action;
 	}

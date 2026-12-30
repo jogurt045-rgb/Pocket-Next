@@ -134,6 +134,7 @@
         <item name="icon_three">@drawable/ic_three_pos</item>
         <item name="icon_ad">@drawable/ic_ad_pos</item>
         <item name="icon_game_jolt">@drawable/ic_game_jolt_pos</item>
+        <item name="icon_ui">@drawable/ic_ui_pos</item>
         <item name="icon_sound">@drawable/ic_sound_pos</item>
         <item name="icon_arduino">@drawable/ic_arduino_pos</item>
         <item name="icon_event">@drawable/ic_event_pos</item>
@@ -429,6 +430,28 @@
     <style name="BrickContainer.Ad.Big">
         <item name="android:minHeight">@dimen/brick_height_big</item>
         <item name="android:background">@drawable/brick_fuchsia_3h</item>
+    </style>
+
+    <style name="BrickContainer.Ui" />
+
+    <style name="BrickContainer.Ui.MediumWhen">
+        <item name="android:minHeight">@dimen/brick_height_medium</item>
+        <item name="android:background">@drawable/brick_skyblue_2h_control</item>
+    </style>
+
+    <style name="BrickContainer.Ui.Small">
+        <item name="android:minHeight">@dimen/brick_height_small</item>
+        <item name="android:background">@drawable/brick_skyblue_1h</item>
+    </style>
+
+    <style name="BrickContainer.Ui.Medium">
+        <item name="android:minHeight">@dimen/brick_height_medium</item>
+        <item name="android:background">@drawable/brick_skyblue_2h</item>
+    </style>
+
+    <style name="BrickContainer.Ui.Big">
+        <item name="android:minHeight">@dimen/brick_height_big</item>
+        <item name="android:background">@drawable/brick_skyblue_3h</item>
     </style>
 
     <style name="BrickContainer.GameJolt" />
@@ -824,6 +847,10 @@
 
     <style name="BrickCategory.Ad">
         <item name="android:background">@drawable/brick_categories_fuchsia</item>
+    </style>
+
+    <style name="BrickCategory.Ui">
+        <item name="android:background">@drawable/brick_categories_skyblue</item>
     </style>
 
     <style name="BrickCategory.GameJolt">

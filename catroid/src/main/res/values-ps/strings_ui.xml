@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">پټه وښایه</string>
+    <string name="ui_ring">کړۍ وښایه</string>
+    <string name="ui_icons">نښې وښایه</string>
+    <string name="ui_text">متن وښایه</string>
+    <string name="ui_counter">شمېرونکی وښایه</string>
+    <string name="ui_timer">پرڅټ شمېرنه وښایه</string>
+    <string name="ui_button">تڼۍ وښایه</string>
+    <string name="ui_switch">سویچ وښایه</string>
+    <string name="ui_slider">ښویېدونکی وښایه</string>
+    <string name="ui_panel">پینل وښایه</string>
+    <string name="ui_picture">انځور وښایه</string>
+    <string name="ui_message">پیغام وښایه</string>
+    <string name="ui_element">د پردې توکی</string>
+    <string name="ui_value">ارزښت</string>
+    <string name="ui_maximum">تر ټولو ډېر</string>
+    <string name="ui_minimum">تر ټولو لږ</string>
+    <string name="ui_label">متن</string>
+    <string name="ui_label_none">بې متنه</string>
+    <string name="ui_label_both">ارزښت او تر ټولو ډېر</string>
+    <string name="ui_label_percent">سلنه</string>
+    <string name="ui_hearts">زړونه</string>
+    <string name="ui_stars">ستوري</string>
+    <string name="ui_coins">سکې</string>
+    <string name="ui_lightning">برېښناوې</string>
+    <string name="ui_gems">قیمتي ډبرې</string>
+    <string name="ui_shields">ډالونه</string>
+    <string name="ui_width">پلنوالی</string>
+    <string name="ui_seconds">ثانیې</string>
+    <string name="ui_middle">په منځ کې</string>
+    <string name="ui_move">دلته یوسه</string>
+    <string name="ui_set_size">اندازه وټاکه</string>
+    <string name="ui_set_style">بڼه وټاکه</string>
+    <string name="ui_part_main">اصلي رنګ</string>
+    <string name="ui_part_border">څنډه</string>
+    <string name="ui_style_round">ګرد</string>
+    <string name="ui_style_flat">ګوټ لرونکی</string>
+    <string name="ui_style_game">لکه په لوبو کې</string>
+    <string name="ui_style_parts">په ټوټو کې</string>
+    <string name="ui_style_outline">یوازې کرښه</string>
+    <string name="ui_animation_pulse">درزېږي</string>
+    <string name="ui_animation_shake">لړزېږي</string>
+    <string name="ui_animation_jump">ټوپونه وهي</string>
+    <string name="ui_animation_blink">رپېږي</string>
+    <string name="ui_animation_swing">زنګېږي</string>
+    <string name="ui_remove">لرې کړه</string>
+    <string name="ui_remove_one">یوازې دا توکی</string>
+    <string name="ui_remove_all">ټول توکي</string>
+    <string name="ui_when">کله چې د پردې توکی</string>
+    <string name="ui_event_tapped">وټکول شي</string>
+    <string name="ui_event_pressed">لمس شي</string>
+    <string name="ui_event_released">پرېښودل شي</string>
+    <string name="ui_event_changed">بدل شي</string>
+    <string name="ui_event_time_over">0 ته ورسېږي</string>
+    <string name="three_graphics">ګرافیک</string>
+    <string name="three_graphics_cartoon">کارټوني</string>
+    <string name="three_graphics_realistic">رښتینی</string>
+    <string name="three_graphics_best">رښتینی، تر ټولو ښه کیفیت</string>
+</resources>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Жолақты көрсету</string>
+    <string name="ui_ring">Сақинаны көрсету</string>
+    <string name="ui_icons">Белгішелерді көрсету</string>
+    <string name="ui_text">Мәтінді көрсету</string>
+    <string name="ui_counter">Санағышты көрсету</string>
+    <string name="ui_timer">Кері санақты көрсету</string>
+    <string name="ui_button">Түймені көрсету</string>
+    <string name="ui_switch">Ауыстырғышты көрсету</string>
+    <string name="ui_slider">Жүгірткіні көрсету</string>
+    <string name="ui_panel">Тақтаны көрсету</string>
+    <string name="ui_picture">Суретті көрсету</string>
+    <string name="ui_message">Хабарды көрсету</string>
+    <string name="ui_element">Экран элементі</string>
+    <string name="ui_value">Мәні</string>
+    <string name="ui_maximum">Ең көбі</string>
+    <string name="ui_minimum">Ең азы</string>
+    <string name="ui_label">Мәтін</string>
+    <string name="ui_label_none">мәтінсіз</string>
+    <string name="ui_label_both">мәні және ең көбі</string>
+    <string name="ui_label_percent">пайыз</string>
+    <string name="ui_hearts">жүректер</string>
+    <string name="ui_stars">жұлдыздар</string>
+    <string name="ui_coins">тиындар</string>
+    <string name="ui_lightning">найзағайлар</string>
+    <string name="ui_gems">асыл тастар</string>
+    <string name="ui_shields">қалқандар</string>
+    <string name="ui_width">Ені</string>
+    <string name="ui_seconds">Секунд</string>
+    <string name="ui_middle">ортада</string>
+    <string name="ui_move">Мұнда жылжыту</string>
+    <string name="ui_set_size">Өлшемін орнату</string>
+    <string name="ui_set_style">Стилін орнату</string>
+    <string name="ui_part_main">негізгі түс</string>
+    <string name="ui_part_border">жиек</string>
+    <string name="ui_style_round">дөңгелек</string>
+    <string name="ui_style_flat">бұрышты</string>
+    <string name="ui_style_game">ойындардағыдай</string>
+    <string name="ui_style_parts">бөліктермен</string>
+    <string name="ui_style_outline">тек контур</string>
+    <string name="ui_animation_pulse">соғады</string>
+    <string name="ui_animation_shake">дірілдейді</string>
+    <string name="ui_animation_jump">секіреді</string>
+    <string name="ui_animation_blink">жыпылықтайды</string>
+    <string name="ui_animation_swing">тербеледі</string>
+    <string name="ui_remove">Жою</string>
+    <string name="ui_remove_one">тек осы элемент</string>
+    <string name="ui_remove_all">барлық элементтер</string>
+    <string name="ui_when">Экран элементі</string>
+    <string name="ui_event_tapped">басылғанда</string>
+    <string name="ui_event_pressed">түртілгенде</string>
+    <string name="ui_event_released">жіберілгенде</string>
+    <string name="ui_event_changed">өзгергенде</string>
+    <string name="ui_event_time_over">0-ге жеткенде</string>
+    <string name="three_graphics">Графика</string>
+    <string name="three_graphics_cartoon">мультфильм</string>
+    <string name="three_graphics_realistic">шынайы</string>
+    <string name="three_graphics_best">шынайы, ең жақсы сапа</string>
+</resources>

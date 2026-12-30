@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Amosar barra</string>
+    <string name="ui_ring">Amosar anel</string>
+    <string name="ui_icons">Amosar iconas</string>
+    <string name="ui_text">Amosar texto</string>
+    <string name="ui_counter">Amosar contador</string>
+    <string name="ui_timer">Amosar conta atrás</string>
+    <string name="ui_button">Amosar botón</string>
+    <string name="ui_switch">Amosar interruptor</string>
+    <string name="ui_slider">Amosar control desprazable</string>
+    <string name="ui_panel">Amosar panel</string>
+    <string name="ui_picture">Amosar imaxe</string>
+    <string name="ui_message">Amosar mensaxe</string>
+    <string name="ui_element">Elemento da pantalla</string>
+    <string name="ui_value">Valor</string>
+    <string name="ui_maximum">Máximo</string>
+    <string name="ui_minimum">Mínimo</string>
+    <string name="ui_label">Texto</string>
+    <string name="ui_label_none">sen texto</string>
+    <string name="ui_label_both">valor e máximo</string>
+    <string name="ui_label_percent">porcentaxe</string>
+    <string name="ui_hearts">corazóns</string>
+    <string name="ui_stars">estrelas</string>
+    <string name="ui_coins">moedas</string>
+    <string name="ui_lightning">raios</string>
+    <string name="ui_gems">xemas</string>
+    <string name="ui_shields">escudos</string>
+    <string name="ui_width">Largura</string>
+    <string name="ui_seconds">Segundos</string>
+    <string name="ui_middle">no medio</string>
+    <string name="ui_move">Mover a</string>
+    <string name="ui_set_size">Definir tamaño</string>
+    <string name="ui_set_style">Definir estilo</string>
+    <string name="ui_part_main">cor principal</string>
+    <string name="ui_part_border">bordo</string>
+    <string name="ui_style_round">redondo</string>
+    <string name="ui_style_flat">angular</string>
+    <string name="ui_style_game">como nos xogos</string>
+    <string name="ui_style_parts">por partes</string>
+    <string name="ui_style_outline">só contorno</string>
+    <string name="ui_animation_pulse">palpita</string>
+    <string name="ui_animation_shake">treme</string>
+    <string name="ui_animation_jump">salta</string>
+    <string name="ui_animation_blink">escintila</string>
+    <string name="ui_animation_swing">abanéase</string>
+    <string name="ui_remove">Eliminar</string>
+    <string name="ui_remove_one">só este elemento</string>
+    <string name="ui_remove_all">todos os elementos</string>
+    <string name="ui_when">Cando o elemento da pantalla</string>
+    <string name="ui_event_tapped">se preme</string>
+    <string name="ui_event_pressed">se toca</string>
+    <string name="ui_event_released">se solta</string>
+    <string name="ui_event_changed">cambia</string>
+    <string name="ui_event_time_over">chega a 0</string>
+    <string name="three_graphics">Gráficos</string>
+    <string name="three_graphics_cartoon">debuxos animados</string>
+    <string name="three_graphics_realistic">realistas</string>
+    <string name="three_graphics_best">realistas, mellor calidade</string>
+</resources>

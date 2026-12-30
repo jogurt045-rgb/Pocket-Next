@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">顯示條</string>
+    <string name="ui_ring">顯示圓環</string>
+    <string name="ui_icons">顯示圖示</string>
+    <string name="ui_text">顯示文字</string>
+    <string name="ui_counter">顯示計數器</string>
+    <string name="ui_timer">顯示倒數計時</string>
+    <string name="ui_button">顯示按鈕</string>
+    <string name="ui_switch">顯示開關</string>
+    <string name="ui_slider">顯示滑桿</string>
+    <string name="ui_panel">顯示面板</string>
+    <string name="ui_picture">顯示圖片</string>
+    <string name="ui_message">顯示訊息</string>
+    <string name="ui_element">螢幕元素</string>
+    <string name="ui_value">值</string>
+    <string name="ui_maximum">最大值</string>
+    <string name="ui_minimum">最小值</string>
+    <string name="ui_label">文字</string>
+    <string name="ui_label_none">無文字</string>
+    <string name="ui_label_both">值和最大值</string>
+    <string name="ui_label_percent">百分比</string>
+    <string name="ui_hearts">愛心</string>
+    <string name="ui_stars">星星</string>
+    <string name="ui_coins">金幣</string>
+    <string name="ui_lightning">閃電</string>
+    <string name="ui_gems">寶石</string>
+    <string name="ui_shields">盾牌</string>
+    <string name="ui_width">寬度</string>
+    <string name="ui_seconds">秒數</string>
+    <string name="ui_middle">在中間</string>
+    <string name="ui_move">移動到</string>
+    <string name="ui_set_size">設定大小</string>
+    <string name="ui_set_style">設定樣式</string>
+    <string name="ui_part_main">主要顏色</string>
+    <string name="ui_part_border">邊框</string>
+    <string name="ui_style_round">圓形</string>
+    <string name="ui_style_flat">方角</string>
+    <string name="ui_style_game">像遊戲裡一樣</string>
+    <string name="ui_style_parts">分段</string>
+    <string name="ui_style_outline">僅輪廓</string>
+    <string name="ui_animation_pulse">脈動</string>
+    <string name="ui_animation_shake">抖動</string>
+    <string name="ui_animation_jump">跳動</string>
+    <string name="ui_animation_blink">閃爍</string>
+    <string name="ui_animation_swing">搖擺</string>
+    <string name="ui_remove">移除</string>
+    <string name="ui_remove_one">僅此元素</string>
+    <string name="ui_remove_all">所有元素</string>
+    <string name="ui_when">當螢幕元素</string>
+    <string name="ui_event_tapped">被點擊</string>
+    <string name="ui_event_pressed">被按下</string>
+    <string name="ui_event_released">被放開</string>
+    <string name="ui_event_changed">被改變</string>
+    <string name="ui_event_time_over">到達 0</string>
+    <string name="three_graphics">畫質</string>
+    <string name="three_graphics_cartoon">卡通</string>
+    <string name="three_graphics_realistic">寫實</string>
+    <string name="three_graphics_best">寫實，最佳品質</string>
+</resources>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Afficher une barre</string>
+    <string name="ui_ring">Afficher un anneau</string>
+    <string name="ui_icons">Afficher des icônes</string>
+    <string name="ui_text">Afficher un texte</string>
+    <string name="ui_counter">Afficher un compteur</string>
+    <string name="ui_timer">Afficher un compte à rebours</string>
+    <string name="ui_button">Afficher un bouton</string>
+    <string name="ui_switch">Afficher un interrupteur</string>
+    <string name="ui_slider">Afficher un curseur</string>
+    <string name="ui_panel">Afficher un panneau</string>
+    <string name="ui_picture">Afficher une image</string>
+    <string name="ui_message">Afficher un message</string>
+    <string name="ui_element">Élément d\'écran</string>
+    <string name="ui_value">Valeur</string>
+    <string name="ui_maximum">Maximum</string>
+    <string name="ui_minimum">Minimum</string>
+    <string name="ui_label">Texte</string>
+    <string name="ui_label_none">sans texte</string>
+    <string name="ui_label_both">valeur et maximum</string>
+    <string name="ui_label_percent">pourcentage</string>
+    <string name="ui_hearts">cœurs</string>
+    <string name="ui_stars">étoiles</string>
+    <string name="ui_coins">pièces</string>
+    <string name="ui_lightning">éclairs</string>
+    <string name="ui_gems">gemmes</string>
+    <string name="ui_shields">boucliers</string>
+    <string name="ui_width">Largeur</string>
+    <string name="ui_seconds">Secondes</string>
+    <string name="ui_middle">au milieu</string>
+    <string name="ui_move">Déplacer vers</string>
+    <string name="ui_set_size">Définir la taille</string>
+    <string name="ui_set_style">Définir le style</string>
+    <string name="ui_part_main">couleur principale</string>
+    <string name="ui_part_border">bordure</string>
+    <string name="ui_style_round">rond</string>
+    <string name="ui_style_flat">anguleux</string>
+    <string name="ui_style_game">comme dans les jeux</string>
+    <string name="ui_style_parts">en parties</string>
+    <string name="ui_style_outline">contour seulement</string>
+    <string name="ui_animation_pulse">pulse</string>
+    <string name="ui_animation_shake">tremble</string>
+    <string name="ui_animation_jump">saute</string>
+    <string name="ui_animation_blink">clignote</string>
+    <string name="ui_animation_swing">se balance</string>
+    <string name="ui_remove">Supprimer</string>
+    <string name="ui_remove_one">seulement cet élément</string>
+    <string name="ui_remove_all">tous les éléments</string>
+    <string name="ui_when">Quand l\'élément d\'écran</string>
+    <string name="ui_event_tapped">est activé</string>
+    <string name="ui_event_pressed">est touché</string>
+    <string name="ui_event_released">est relâché</string>
+    <string name="ui_event_changed">est modifié</string>
+    <string name="ui_event_time_over">atteint 0</string>
+    <string name="three_graphics">Graphismes</string>
+    <string name="three_graphics_cartoon">dessin animé</string>
+    <string name="three_graphics_realistic">réalistes</string>
+    <string name="three_graphics_best">réalistes, meilleure qualité</string>
+</resources>

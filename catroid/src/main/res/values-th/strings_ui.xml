@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">แสดงแถบ</string>
+    <string name="ui_ring">แสดงวงแหวน</string>
+    <string name="ui_icons">แสดงไอคอน</string>
+    <string name="ui_text">แสดงข้อความ</string>
+    <string name="ui_counter">แสดงตัวนับ</string>
+    <string name="ui_timer">แสดงนับถอยหลัง</string>
+    <string name="ui_button">แสดงปุ่ม</string>
+    <string name="ui_switch">แสดงสวิตช์</string>
+    <string name="ui_slider">แสดงแถบเลื่อน</string>
+    <string name="ui_panel">แสดงแผง</string>
+    <string name="ui_picture">แสดงรูปภาพ</string>
+    <string name="ui_message">แสดงข้อความแจ้ง</string>
+    <string name="ui_element">องค์ประกอบหน้าจอ</string>
+    <string name="ui_value">ค่า</string>
+    <string name="ui_maximum">สูงสุด</string>
+    <string name="ui_minimum">ต่ำสุด</string>
+    <string name="ui_label">ข้อความ</string>
+    <string name="ui_label_none">ไม่มีข้อความ</string>
+    <string name="ui_label_both">ค่าและค่าสูงสุด</string>
+    <string name="ui_label_percent">เปอร์เซ็นต์</string>
+    <string name="ui_hearts">หัวใจ</string>
+    <string name="ui_stars">ดาว</string>
+    <string name="ui_coins">เหรียญ</string>
+    <string name="ui_lightning">สายฟ้า</string>
+    <string name="ui_gems">อัญมณี</string>
+    <string name="ui_shields">โล่</string>
+    <string name="ui_width">ความกว้าง</string>
+    <string name="ui_seconds">วินาที</string>
+    <string name="ui_middle">ตรงกลาง</string>
+    <string name="ui_move">ย้ายไปที่</string>
+    <string name="ui_set_size">ตั้งขนาด</string>
+    <string name="ui_set_style">ตั้งสไตล์</string>
+    <string name="ui_part_main">สีหลัก</string>
+    <string name="ui_part_border">ขอบ</string>
+    <string name="ui_style_round">กลม</string>
+    <string name="ui_style_flat">เหลี่ยม</string>
+    <string name="ui_style_game">เหมือนในเกม</string>
+    <string name="ui_style_parts">เป็นส่วน ๆ</string>
+    <string name="ui_style_outline">เฉพาะเส้นขอบ</string>
+    <string name="ui_animation_pulse">เต้นเป็นจังหวะ</string>
+    <string name="ui_animation_shake">สั่น</string>
+    <string name="ui_animation_jump">กระโดด</string>
+    <string name="ui_animation_blink">กะพริบ</string>
+    <string name="ui_animation_swing">แกว่ง</string>
+    <string name="ui_remove">ลบ</string>
+    <string name="ui_remove_one">เฉพาะองค์ประกอบนี้</string>
+    <string name="ui_remove_all">องค์ประกอบทั้งหมด</string>
+    <string name="ui_when">เมื่อองค์ประกอบหน้าจอ</string>
+    <string name="ui_event_tapped">ถูกแตะ</string>
+    <string name="ui_event_pressed">ถูกสัมผัส</string>
+    <string name="ui_event_released">ถูกปล่อย</string>
+    <string name="ui_event_changed">ถูกเปลี่ยน</string>
+    <string name="ui_event_time_over">ถึง 0</string>
+    <string name="three_graphics">กราฟิก</string>
+    <string name="three_graphics_cartoon">การ์ตูน</string>
+    <string name="three_graphics_realistic">สมจริง</string>
+    <string name="three_graphics_best">สมจริง คุณภาพดีที่สุด</string>
+</resources>

@@ -67,6 +67,7 @@ class World3D(private val models: ModelSource) {
     /** The direction from which the light comes, in degrees around the vertical axis. */
     var lightDirection = DEFAULT_LIGHT_DIRECTION
     var hasShadows = true
+    var graphics = Graphics3D.CARTOON
 
     /** Nothing falls or walks while the world is edited. */
     var isRunning = true
@@ -161,6 +162,7 @@ class World3D(private val models: ModelSource) {
         brightness = 1f
         lightDirection = DEFAULT_LIGHT_DIRECTION
         hasShadows = true
+        graphics = Graphics3D.CARTOON
         physics.gravity = Physics.DEFAULT_GRAVITY
         physics.ground = 0f
     }

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Sken afeggag</string>
+    <string name="ui_ring">Sken taxatemt</string>
+    <string name="ui_icons">Sken tignitin</string>
+    <string name="ui_text">Sken aḍris</string>
+    <string name="ui_counter">Sken amesmiḍen</string>
+    <string name="ui_timer">Sken asiḍen s tuffra</string>
+    <string name="ui_button">Sken taqeffalt</string>
+    <string name="ui_switch">Sken amseḍru</string>
+    <string name="ui_slider">Sken amzelgay</string>
+    <string name="ui_panel">Sken agalis</string>
+    <string name="ui_picture">Sken tugna</string>
+    <string name="ui_message">Sken izen</string>
+    <string name="ui_element">Aferdis n ugdil</string>
+    <string name="ui_value">Azal</string>
+    <string name="ui_maximum">Afellay</string>
+    <string name="ui_minimum">Adday</string>
+    <string name="ui_label">Aḍris</string>
+    <string name="ui_label_none">war aḍris</string>
+    <string name="ui_label_both">azal d ufellay</string>
+    <string name="ui_label_percent">afmiḍi</string>
+    <string name="ui_hearts">ulawen</string>
+    <string name="ui_stars">itran</string>
+    <string name="ui_coins">iṣurdiyen</string>
+    <string name="ui_lightning">ibraqen</string>
+    <string name="ui_gems">tiẓra ɣlayen</string>
+    <string name="ui_shields">timerkaḍ</string>
+    <string name="ui_width">Tehri</string>
+    <string name="ui_seconds">Tisinin</string>
+    <string name="ui_middle">di tlemmast</string>
+    <string name="ui_move">Awi ɣer</string>
+    <string name="ui_set_size">Sbadu tiddi</string>
+    <string name="ui_set_style">Sbadu aɣanib</string>
+    <string name="ui_part_main">ini agejdan</string>
+    <string name="ui_part_border">iri</string>
+    <string name="ui_style_round">d tunnigt</string>
+    <string name="ui_style_flat">s tɣemmar</string>
+    <string name="ui_style_game">am deg wuraren</string>
+    <string name="ui_style_parts">s yeḥricen</string>
+    <string name="ui_style_outline">ala agejdur</string>
+    <string name="ui_animation_pulse">yetteḥrak am wul</string>
+    <string name="ui_animation_shake">yettergigi</string>
+    <string name="ui_animation_jump">yettneggiz</string>
+    <string name="ui_animation_blink">yettfeǧǧiǧ</string>
+    <string name="ui_animation_swing">yetthuzzu</string>
+    <string name="ui_remove">Kkes</string>
+    <string name="ui_remove_one">ala aferdis-a</string>
+    <string name="ui_remove_all">akk iferdisen</string>
+    <string name="ui_when">Mi ara aferdis n ugdil</string>
+    <string name="ui_event_tapped">yettwasit</string>
+    <string name="ui_event_pressed">yettwannal</string>
+    <string name="ui_event_released">yettwasreḥ</string>
+    <string name="ui_event_changed">yettwabeddel</string>
+    <string name="ui_event_time_over">yaweḍ ɣer 0</string>
+    <string name="three_graphics">Udlifen</string>
+    <string name="three_graphics_cartoon">asaru n unuɣ</string>
+    <string name="three_graphics_realistic">n tidet</string>
+    <string name="three_graphics_best">n tidet, taɣara yifen akk</string>
+</resources>

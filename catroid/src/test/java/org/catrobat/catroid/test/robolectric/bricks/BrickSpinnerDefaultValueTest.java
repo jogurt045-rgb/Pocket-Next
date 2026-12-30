@@ -40,6 +40,7 @@ import org.catrobat.catroid.content.Sprite;
 import org.catrobat.catroid.content.StartScript;
 import org.catrobat.catroid.content.bricks.Add3DShapeBrick;
 import org.catrobat.catroid.content.bricks.AddItemToUserListBrick;
+import org.catrobat.catroid.content.bricks.AnimateUiBrick;
 import org.catrobat.catroid.content.bricks.AskBrick;
 import org.catrobat.catroid.content.bricks.AskSpeechBrick;
 import org.catrobat.catroid.content.bricks.Brick;
@@ -73,7 +74,9 @@ import org.catrobat.catroid.content.bricks.Set3DBehaviorBrick;
 import org.catrobat.catroid.content.bricks.Set3DShadowsBrick;
 import org.catrobat.catroid.content.bricks.LoadAdBrick;
 import org.catrobat.catroid.content.bricks.LoadFromCloudBrick;
+import org.catrobat.catroid.content.bricks.RemoveUiBrick;
 import org.catrobat.catroid.content.bricks.SaveInCloudBrick;
+import org.catrobat.catroid.content.bricks.Set3DGraphicsBrick;
 import org.catrobat.catroid.content.bricks.Set3DVisibleBrick;
 import org.catrobat.catroid.content.bricks.SetUpAdMobBrick;
 import org.catrobat.catroid.content.bricks.ShowAdBannerBrick;
@@ -98,12 +101,23 @@ import org.catrobat.catroid.content.bricks.SetJoystickStyleBrick;
 import org.catrobat.catroid.content.bricks.SetJoystickTransparencyBrick;
 import org.catrobat.catroid.content.bricks.SetJoystickVibrationBrick;
 import org.catrobat.catroid.content.bricks.SetLookBrick;
+import org.catrobat.catroid.content.bricks.SetUiColorBrick;
+import org.catrobat.catroid.content.bricks.SetUiStyleBrick;
+import org.catrobat.catroid.content.bricks.SetUiVisibleBrick;
 import org.catrobat.catroid.content.bricks.SetVariableBrick;
 import org.catrobat.catroid.content.bricks.SetVideoLayerBrick;
 import org.catrobat.catroid.content.bricks.SetVideoRepeatBrick;
 import org.catrobat.catroid.content.bricks.SetXBrick;
 import org.catrobat.catroid.content.bricks.ShowJoystickBrick;
 import org.catrobat.catroid.content.bricks.ShowTextBrick;
+import org.catrobat.catroid.content.bricks.ShowUiBarBrick;
+import org.catrobat.catroid.content.bricks.ShowUiCounterBrick;
+import org.catrobat.catroid.content.bricks.ShowUiIconsBrick;
+import org.catrobat.catroid.content.bricks.ShowUiMessageBrick;
+import org.catrobat.catroid.content.bricks.ShowUiPictureBrick;
+import org.catrobat.catroid.content.bricks.ShowUiRingBrick;
+import org.catrobat.catroid.content.bricks.ShowUiSliderBrick;
+import org.catrobat.catroid.content.bricks.ShowUiSwitchBrick;
 import org.catrobat.catroid.content.bricks.SimulateGamepadButtonBrick;
 import org.catrobat.catroid.content.bricks.StoreJoystickValueBrick;
 import org.catrobat.catroid.content.bricks.StoreVideoValueBrick;
@@ -114,6 +128,7 @@ import org.catrobat.catroid.content.bricks.WhenBackgroundChangesBrick;
 import org.catrobat.catroid.content.bricks.WhenBounceOffBrick;
 import org.catrobat.catroid.content.bricks.WhenGamepadButtonPressedBrick;
 import org.catrobat.catroid.content.bricks.WhenJoystickReleasedBrick;
+import org.catrobat.catroid.content.bricks.WhenUiBrick;
 import org.catrobat.catroid.ui.SpriteActivity;
 import org.catrobat.catroid.ui.fragment.CategoryBricksFactory;
 import org.junit.After;
@@ -245,6 +260,21 @@ public class BrickSpinnerDefaultValueTest {
 				{"SaveInCloudBrick - R.id.brick_save_in_cloud_spinner_owner", "Game Jolt", SaveInCloudBrick.class, R.id.brick_save_in_cloud_spinner_owner, "for this player"},
 				{"LoadFromCloudBrick - R.id.brick_load_from_cloud_spinner_owner", "Game Jolt", LoadFromCloudBrick.class, R.id.brick_load_from_cloud_spinner_owner, "for this player"},
 				{"LoadFromCloudBrick - R.id.brick_load_from_cloud_spinner_variable", "Game Jolt", LoadFromCloudBrick.class, R.id.brick_load_from_cloud_spinner_variable, "new…"},
+				{"ShowUiBarBrick - R.id.brick_show_ui_bar_spinner_numbers", "UI", ShowUiBarBrick.class, R.id.brick_show_ui_bar_spinner_numbers, "no text"},
+				{"ShowUiRingBrick - R.id.brick_show_ui_ring_spinner_numbers", "UI", ShowUiRingBrick.class, R.id.brick_show_ui_ring_spinner_numbers, "percent"},
+				{"ShowUiIconsBrick - R.id.brick_show_ui_icons_spinner_icon", "UI", ShowUiIconsBrick.class, R.id.brick_show_ui_icons_spinner_icon, "hearts"},
+				{"ShowUiCounterBrick - R.id.brick_show_ui_counter_spinner_icon", "UI", ShowUiCounterBrick.class, R.id.brick_show_ui_counter_spinner_icon, "coins"},
+				{"ShowUiSwitchBrick - R.id.brick_show_ui_switch_spinner_variable", "UI", ShowUiSwitchBrick.class, R.id.brick_show_ui_switch_spinner_variable, "new…"},
+				{"ShowUiSliderBrick - R.id.brick_show_ui_slider_spinner_variable", "UI", ShowUiSliderBrick.class, R.id.brick_show_ui_slider_spinner_variable, "new…"},
+				{"ShowUiPictureBrick - R.id.brick_show_ui_picture_spinner_look", "UI", ShowUiPictureBrick.class, R.id.brick_show_ui_picture_spinner_look, "new…"},
+				{"ShowUiMessageBrick - R.id.brick_show_ui_message_spinner_place", "UI", ShowUiMessageBrick.class, R.id.brick_show_ui_message_spinner_place, "at the top"},
+				{"SetUiColorBrick - R.id.brick_set_ui_color_spinner_part", "UI", SetUiColorBrick.class, R.id.brick_set_ui_color_spinner_part, "main color"},
+				{"SetUiStyleBrick - R.id.brick_set_ui_style_spinner_style", "UI", SetUiStyleBrick.class, R.id.brick_set_ui_style_spinner_style, "round"},
+				{"AnimateUiBrick - R.id.brick_animate_ui_spinner_animation", "UI", AnimateUiBrick.class, R.id.brick_animate_ui_spinner_animation, "pulses"},
+				{"SetUiVisibleBrick - R.id.brick_set_ui_visible_spinner_visibility", "UI", SetUiVisibleBrick.class, R.id.brick_set_ui_visible_spinner_visibility, "Hide"},
+				{"RemoveUiBrick - R.id.brick_remove_ui_spinner_target", "UI", RemoveUiBrick.class, R.id.brick_remove_ui_spinner_target, "only this element"},
+				{"WhenUiBrick - R.id.brick_when_ui_spinner_event", "UI", WhenUiBrick.class, R.id.brick_when_ui_spinner_event, "is tapped"},
+				{"Set3DGraphicsBrick - R.id.brick_set_three_graphics_spinner_graphics", "3D", Set3DGraphicsBrick.class, R.id.brick_set_three_graphics_spinner_graphics, "realistic"},
 				{"SimulateGamepadButtonBrick - R.id.brick_simulate_gamepad_button_spinner", "Testing", SimulateGamepadButtonBrick.class, R.id.brick_simulate_gamepad_button_spinner, "A"},
 				{"SimulateGamepadButtonBrick - R.id.brick_simulate_gamepad_button_state_spinner", "Testing", SimulateGamepadButtonBrick.class, R.id.brick_simulate_gamepad_button_state_spinner, "pressed"},
 		});

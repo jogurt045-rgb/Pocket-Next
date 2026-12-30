@@ -118,6 +118,11 @@ import kotlinx.coroutines.GlobalScope;
 import org.catrobat.catroid.stage.three.CameraTouch;
 import org.catrobat.catroid.stage.three.StageWorlds;
 import org.catrobat.catroid.stage.three.WorldController;
+import org.catrobat.catroid.stage.ui.UiController;
+import org.catrobat.catroid.stage.ui.UiEvent;
+import org.catrobat.catroid.stage.ui.UiEventId;
+import org.catrobat.catroid.stage.ui.UiInputProcessor;
+import org.catrobat.catroid.stage.ui.UiRenderer;
 import org.catrobat.catroid.stage.three.WorldLayer;
 
 import static org.catrobat.catroid.common.Constants.SCREENSHOT_AUTOMATIC_FILE_NAME;
@@ -213,6 +218,8 @@ public class StageListener implements ApplicationListener {
 	private final JoystickRenderer joystickRenderer = new JoystickRenderer();
 	private final VideoController videoController = StageVideos.createController();
 	private final VideoRenderer videoRenderer = new VideoRenderer(videoController);
+	private final UiController uiController = new UiController(this::startUiScripts);
+	private final UiRenderer uiRenderer = new UiRenderer();
 	private final WorldController worldController = StageWorlds.createController(joystickController, gamepadInput);
 	private final StageExitController stageExitController = new StageExitController(() -> project,
 			this::getGamepadUsage);
@@ -241,6 +248,7 @@ public class StageListener implements ApplicationListener {
 			stage.getRoot().clear();
 		}
 		joystickController.startScene(scene.getName(), virtualWidth, virtualHeight);
+		uiController.startScene(scene.getName(), virtualWidth, virtualHeight);
 		videoController.startScene(scene.getName());
 		worldController.startScene(scene, virtualWidth, virtualHeight);
 		initScreenMode();
@@ -432,6 +440,7 @@ public class StageListener implements ApplicationListener {
 
 	private void initInputProcessor() {
 		Gdx.input.setInputProcessor(new InputMultiplexer(
+				new UiInputProcessor(uiController, stage),
 				new JoystickInputProcessor(joystickController, stage),
 				new CameraTouch(worldController), stage));
 	}
@@ -473,6 +482,7 @@ public class StageListener implements ApplicationListener {
 
 		paused = true;
 		joystickController.requestRelease();
+		uiController.requestRelease();
 		webConnectionHolder.onPause();
 	}
 
@@ -498,6 +508,7 @@ public class StageListener implements ApplicationListener {
 			create();
 		} else {
 			joystickController.continueScene(scene.getName());
+			uiController.continueScene(scene.getName());
 			videoController.continueScene(scene.getName());
 			worldController.continueScene(scene);
 			resume();
@@ -633,6 +644,7 @@ public class StageListener implements ApplicationListener {
 			SoundManager.getInstance().clear();
 			gamepadInput.reset();
 			joystickController.reset();
+			uiController.reset();
 			videoController.reset();
 			StageAds.reset();
 			StageGameJolt.reset();
@@ -680,6 +692,7 @@ public class StageListener implements ApplicationListener {
 
 			float deltaTime = Gdx.graphics.getDeltaTime();
 			joystickController.onFrame(deltaTime);
+			uiController.onFrame(deltaTime);
 			videoController.onFrame();
 			worldController.onFrame(deltaTime);
 
@@ -691,6 +704,7 @@ public class StageListener implements ApplicationListener {
 			stage.draw();
 			videoRenderer.draw(true, camera, virtualWidth, virtualHeight);
 			joystickRenderer.draw(joystickController.getVisibleJoysticks(), camera);
+			uiRenderer.draw(uiController, camera);
 			firstFrameDrawn = true;
 		}
 
@@ -829,6 +843,7 @@ public class StageListener implements ApplicationListener {
 		font.dispose();
 		axes.dispose();
 		joystickRenderer.dispose();
+		uiRenderer.dispose();
 		videoController.reset();
 		StageAds.reset();
 		StageGameJolt.reset();
@@ -983,6 +998,11 @@ public class StageListener implements ApplicationListener {
 		return Unit.INSTANCE;
 	}
 
+	private Unit startUiScripts(UiEvent event, String id) {
+		project.fireToAllSprites(new EventWrapper(new UiEventId(event, id), false));
+		return Unit.INSTANCE;
+	}
+
 	private static Unit vibrateForJoystick() {
 		VibrationManager vibrationManager = StageActivity.getActiveVibrationManager();
 		if (vibrationManager != null) {
@@ -994,6 +1014,11 @@ public class StageListener implements ApplicationListener {
 	@NonNull
 	public JoystickController getJoystickController() {
 		return joystickController;
+	}
+
+	@NonNull
+	public UiController getUiController() {
+		return uiController;
 	}
 
 	@NonNull

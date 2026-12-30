@@ -38,6 +38,7 @@ import org.catrobat.catroid.content.bricks.PlaySoundAndWaitBrick
 import org.catrobat.catroid.content.bricks.PlaySoundBrick
 import org.catrobat.catroid.content.bricks.ScriptBrick
 import org.catrobat.catroid.content.bricks.SetLookBrick
+import org.catrobat.catroid.content.bricks.ShowUiPictureBrick
 import org.catrobat.catroid.content.bricks.UserDataBrick
 import org.catrobat.catroid.content.bricks.UserDefinedBrick
 import org.catrobat.catroid.content.bricks.UserDefinedReceiverBrick
@@ -92,6 +93,11 @@ class ScriptController {
                     }
 
                 is WhenBackgroundChangesBrick ->
+                    brick.look = brick.look?.let { look ->
+                        lookController.findOrCopy(look, destinationScene, destinationSprite)
+                    }
+
+                is ShowUiPictureBrick ->
                     brick.look = brick.look?.let { look ->
                         lookController.findOrCopy(look, destinationScene, destinationSprite)
                     }
@@ -286,6 +292,11 @@ class ScriptController {
                     }
 
                 is WhenBackgroundChangesBrick ->
+                    brick.look = brick.look?.let { look ->
+                        lookController.packForSprite(look, destinationSprite)
+                    }
+
+                is ShowUiPictureBrick ->
                     brick.look = brick.look?.let { look ->
                         lookController.packForSprite(look, destinationSprite)
                     }
@@ -487,6 +498,13 @@ class ScriptController {
                     )
 
                 brick is WhenBackgroundChangesBrick && brick.look != null ->
+                    brick.look = lookController.unpackForSprite(
+                        brick.look,
+                        destinationScene,
+                        destinationSprite
+                    )
+
+                brick is ShowUiPictureBrick && brick.look != null ->
                     brick.look = lookController.unpackForSprite(
                         brick.look,
                         destinationScene,

@@ -51,6 +51,7 @@ import org.catrobat.catroid.test.MockUtil
 import org.catrobat.catroid.test.three.NoGraphics
 import org.catrobat.catroid.three.Appearance
 import org.catrobat.catroid.three.Behavior
+import org.catrobat.catroid.three.Graphics3D
 import org.catrobat.catroid.three.ModelSource
 import org.catrobat.catroid.three.Placement
 import org.catrobat.catroid.three.SceneContent
@@ -174,14 +175,17 @@ class World3DBricksTest {
 
         run(
             Set3DSkyBrick(text("#0000FF")), Set3DShadowsBrick(Set3DShadowsBrick.OFF),
+            Set3DGraphicsBrick(Graphics3D.REALISTIC_MAX.name),
             Place3DObjectBrick(text("placed"), Formula(0), Formula(0), Formula(0)), Add3DShapeBrick(text("new"))
         )
         assertEquals(Color.BLUE, world.sky)
         assertFalse(world.hasShadows)
+        assertEquals(Graphics3D.REALISTIC_MAX, world.graphics)
         run(Reset3DWorldBrick())
         assertEquals(listOf("placed"), world.objects.map { it.id })
         assertEquals(5f, world.find("placed")!!.position.x, 0f)
         assertNull(world.sky)
+        assertEquals(Graphics3D.CARTOON, world.graphics)
     }
 
     @Test
@@ -326,7 +330,7 @@ class World3DBricksTest {
     fun `every block is saved and loaded`() {
         val xstream = XstreamSerializer.getInstance().xstream
         val bricks = CategoryBricksFactory().setupThreeCategoryList("hero", "model")
-        assertEquals(37, bricks.map { it.javaClass }.distinct().size)
+        assertEquals(38, bricks.map { it.javaClass }.distinct().size)
         bricks.forEach { brick ->
             val xml = xstream.toXML(brick)
             assertTrue(xml, xml.startsWith("<brick type=\"${brick.javaClass.simpleName}\">"))

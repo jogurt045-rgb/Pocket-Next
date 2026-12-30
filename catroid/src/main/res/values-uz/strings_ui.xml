@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Chiziqni ko‘rsatish</string>
+    <string name="ui_ring">Halqani ko‘rsatish</string>
+    <string name="ui_icons">Belgilarni ko‘rsatish</string>
+    <string name="ui_text">Matnni ko‘rsatish</string>
+    <string name="ui_counter">Hisoblagichni ko‘rsatish</string>
+    <string name="ui_timer">Teskari sanoqni ko‘rsatish</string>
+    <string name="ui_button">Tugmani ko‘rsatish</string>
+    <string name="ui_switch">Almashtirgichni ko‘rsatish</string>
+    <string name="ui_slider">Surgichni ko‘rsatish</string>
+    <string name="ui_panel">Panelni ko‘rsatish</string>
+    <string name="ui_picture">Rasmni ko‘rsatish</string>
+    <string name="ui_message">Xabarni ko‘rsatish</string>
+    <string name="ui_element">Ekran elementi</string>
+    <string name="ui_value">Qiymat</string>
+    <string name="ui_maximum">Eng ko‘pi</string>
+    <string name="ui_minimum">Eng kami</string>
+    <string name="ui_label">Matn</string>
+    <string name="ui_label_none">matnsiz</string>
+    <string name="ui_label_both">qiymat va eng ko‘pi</string>
+    <string name="ui_label_percent">foiz</string>
+    <string name="ui_hearts">yuraklar</string>
+    <string name="ui_stars">yulduzlar</string>
+    <string name="ui_coins">tangalar</string>
+    <string name="ui_lightning">chaqmoqlar</string>
+    <string name="ui_gems">javohirlar</string>
+    <string name="ui_shields">qalqonlar</string>
+    <string name="ui_width">Kengligi</string>
+    <string name="ui_seconds">Soniya</string>
+    <string name="ui_middle">o‘rtada</string>
+    <string name="ui_move">Bu yerga ko‘chirish</string>
+    <string name="ui_set_size">O‘lchamini belgilash</string>
+    <string name="ui_set_style">Uslubini belgilash</string>
+    <string name="ui_part_main">asosiy rang</string>
+    <string name="ui_part_border">chegara</string>
+    <string name="ui_style_round">dumaloq</string>
+    <string name="ui_style_flat">burchakli</string>
+    <string name="ui_style_game">o‘yinlardagidek</string>
+    <string name="ui_style_parts">bo‘laklarda</string>
+    <string name="ui_style_outline">faqat kontur</string>
+    <string name="ui_animation_pulse">uradi</string>
+    <string name="ui_animation_shake">titraydi</string>
+    <string name="ui_animation_jump">sakraydi</string>
+    <string name="ui_animation_blink">miltillaydi</string>
+    <string name="ui_animation_swing">tebranadi</string>
+    <string name="ui_remove">O‘chirish</string>
+    <string name="ui_remove_one">faqat shu element</string>
+    <string name="ui_remove_all">barcha elementlar</string>
+    <string name="ui_when">Ekran elementi</string>
+    <string name="ui_event_tapped">bosilganda</string>
+    <string name="ui_event_pressed">tegilganda</string>
+    <string name="ui_event_released">qo‘yib yuborilganda</string>
+    <string name="ui_event_changed">o‘zgarganda</string>
+    <string name="ui_event_time_over">0 ga yetganda</string>
+    <string name="three_graphics">Grafika</string>
+    <string name="three_graphics_cartoon">multfilm</string>
+    <string name="three_graphics_realistic">realistik</string>
+    <string name="three_graphics_best">realistik, eng yaxshi sifat</string>
+</resources>

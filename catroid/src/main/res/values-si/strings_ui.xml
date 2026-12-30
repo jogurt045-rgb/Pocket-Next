@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">තීරුව පෙන්වන්න</string>
+    <string name="ui_ring">වළල්ල පෙන්වන්න</string>
+    <string name="ui_icons">අයිකන පෙන්වන්න</string>
+    <string name="ui_text">පෙළ පෙන්වන්න</string>
+    <string name="ui_counter">ගණකය පෙන්වන්න</string>
+    <string name="ui_timer">ආපසු ගණනය පෙන්වන්න</string>
+    <string name="ui_button">බොත්තම පෙන්වන්න</string>
+    <string name="ui_switch">ස්විචය පෙන්වන්න</string>
+    <string name="ui_slider">ස්ලයිඩරය පෙන්වන්න</string>
+    <string name="ui_panel">පුවරුව පෙන්වන්න</string>
+    <string name="ui_picture">පින්තූරය පෙන්වන්න</string>
+    <string name="ui_message">පණිවිඩය පෙන්වන්න</string>
+    <string name="ui_element">තිර අංගය</string>
+    <string name="ui_value">අගය</string>
+    <string name="ui_maximum">උපරිමය</string>
+    <string name="ui_minimum">අවමය</string>
+    <string name="ui_label">පෙළ</string>
+    <string name="ui_label_none">පෙළ නැත</string>
+    <string name="ui_label_both">අගය සහ උපරිමය</string>
+    <string name="ui_label_percent">ප්‍රතිශතය</string>
+    <string name="ui_hearts">හදවත්</string>
+    <string name="ui_stars">තරු</string>
+    <string name="ui_coins">කාසි</string>
+    <string name="ui_lightning">අකුණු</string>
+    <string name="ui_gems">මැණික්</string>
+    <string name="ui_shields">පලිහ</string>
+    <string name="ui_width">පළල</string>
+    <string name="ui_seconds">තත්පර</string>
+    <string name="ui_middle">මැද</string>
+    <string name="ui_move">මෙතැනට ගෙනයන්න</string>
+    <string name="ui_set_size">ප්‍රමාණය සකසන්න</string>
+    <string name="ui_set_style">විලාසය සකසන්න</string>
+    <string name="ui_part_main">ප්‍රධාන වර්ණය</string>
+    <string name="ui_part_border">මායිම</string>
+    <string name="ui_style_round">රවුම්</string>
+    <string name="ui_style_flat">කෝණික</string>
+    <string name="ui_style_game">ක්‍රීඩාවල මෙන්</string>
+    <string name="ui_style_parts">කොටස් වලින්</string>
+    <string name="ui_style_outline">දළ සටහන පමණි</string>
+    <string name="ui_animation_pulse">ස්පන්දනය වේ</string>
+    <string name="ui_animation_shake">වෙව්ලයි</string>
+    <string name="ui_animation_jump">පනී</string>
+    <string name="ui_animation_blink">දැල්වී නිවේ</string>
+    <string name="ui_animation_swing">පැද්දේ</string>
+    <string name="ui_remove">ඉවත් කරන්න</string>
+    <string name="ui_remove_one">මෙම අංගය පමණි</string>
+    <string name="ui_remove_all">සියලු අංග</string>
+    <string name="ui_when">තිර අංගය</string>
+    <string name="ui_event_tapped">තට්ටු කළ විට</string>
+    <string name="ui_event_pressed">ස්පර්ශ කළ විට</string>
+    <string name="ui_event_released">මුදා හළ විට</string>
+    <string name="ui_event_changed">වෙනස් වූ විට</string>
+    <string name="ui_event_time_over">0 වූ විට</string>
+    <string name="three_graphics">ග්‍රැෆික්ස්</string>
+    <string name="three_graphics_cartoon">කාටූන්</string>
+    <string name="three_graphics_realistic">යථාර්ථවාදී</string>
+    <string name="three_graphics_best">යථාර්ථවාදී, හොඳම ගුණත්වය</string>
+</resources>

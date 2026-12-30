@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Balk tonen</string>
+    <string name="ui_ring">Ring tonen</string>
+    <string name="ui_icons">Pictogrammen tonen</string>
+    <string name="ui_text">Tekst tonen</string>
+    <string name="ui_counter">Teller tonen</string>
+    <string name="ui_timer">Aftelling tonen</string>
+    <string name="ui_button">Knop tonen</string>
+    <string name="ui_switch">Schakelaar tonen</string>
+    <string name="ui_slider">Schuifregelaar tonen</string>
+    <string name="ui_panel">Paneel tonen</string>
+    <string name="ui_picture">Afbeelding tonen</string>
+    <string name="ui_message">Bericht tonen</string>
+    <string name="ui_element">Schermelement</string>
+    <string name="ui_value">Waarde</string>
+    <string name="ui_maximum">Maximum</string>
+    <string name="ui_minimum">Minimum</string>
+    <string name="ui_label">Tekst</string>
+    <string name="ui_label_none">geen tekst</string>
+    <string name="ui_label_both">waarde en maximum</string>
+    <string name="ui_label_percent">procent</string>
+    <string name="ui_hearts">harten</string>
+    <string name="ui_stars">sterren</string>
+    <string name="ui_coins">munten</string>
+    <string name="ui_lightning">bliksems</string>
+    <string name="ui_gems">edelstenen</string>
+    <string name="ui_shields">schilden</string>
+    <string name="ui_width">Breedte</string>
+    <string name="ui_seconds">Seconden</string>
+    <string name="ui_middle">in het midden</string>
+    <string name="ui_move">Verplaatsen naar</string>
+    <string name="ui_set_size">Grootte instellen</string>
+    <string name="ui_set_style">Stijl instellen</string>
+    <string name="ui_part_main">hoofdkleur</string>
+    <string name="ui_part_border">rand</string>
+    <string name="ui_style_round">rond</string>
+    <string name="ui_style_flat">hoekig</string>
+    <string name="ui_style_game">zoals in spellen</string>
+    <string name="ui_style_parts">in delen</string>
+    <string name="ui_style_outline">alleen omtrek</string>
+    <string name="ui_animation_pulse">pulseert</string>
+    <string name="ui_animation_shake">schudt</string>
+    <string name="ui_animation_jump">springt</string>
+    <string name="ui_animation_blink">knippert</string>
+    <string name="ui_animation_swing">zwaait</string>
+    <string name="ui_remove">Verwijderen</string>
+    <string name="ui_remove_one">alleen dit element</string>
+    <string name="ui_remove_all">alle elementen</string>
+    <string name="ui_when">Als schermelement</string>
+    <string name="ui_event_tapped">wordt aangetikt</string>
+    <string name="ui_event_pressed">wordt aangeraakt</string>
+    <string name="ui_event_released">wordt losgelaten</string>
+    <string name="ui_event_changed">wordt gewijzigd</string>
+    <string name="ui_event_time_over">0 bereikt</string>
+    <string name="three_graphics">Graphics</string>
+    <string name="three_graphics_cartoon">tekenfilm</string>
+    <string name="three_graphics_realistic">realistisch</string>
+    <string name="three_graphics_best">realistisch, beste kwaliteit</string>
+</resources>

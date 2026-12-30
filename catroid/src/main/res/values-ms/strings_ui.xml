@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Tunjukkan bar</string>
+    <string name="ui_ring">Tunjukkan gelang</string>
+    <string name="ui_icons">Tunjukkan ikon</string>
+    <string name="ui_text">Tunjukkan teks</string>
+    <string name="ui_counter">Tunjukkan pembilang</string>
+    <string name="ui_timer">Tunjukkan kiraan detik</string>
+    <string name="ui_button">Tunjukkan butang</string>
+    <string name="ui_switch">Tunjukkan suis</string>
+    <string name="ui_slider">Tunjukkan peluncur</string>
+    <string name="ui_panel">Tunjukkan panel</string>
+    <string name="ui_picture">Tunjukkan gambar</string>
+    <string name="ui_message">Tunjukkan mesej</string>
+    <string name="ui_element">Elemen skrin</string>
+    <string name="ui_value">Nilai</string>
+    <string name="ui_maximum">Maksimum</string>
+    <string name="ui_minimum">Minimum</string>
+    <string name="ui_label">Teks</string>
+    <string name="ui_label_none">tiada teks</string>
+    <string name="ui_label_both">nilai dan maksimum</string>
+    <string name="ui_label_percent">peratus</string>
+    <string name="ui_hearts">hati</string>
+    <string name="ui_stars">bintang</string>
+    <string name="ui_coins">syiling</string>
+    <string name="ui_lightning">kilat</string>
+    <string name="ui_gems">permata</string>
+    <string name="ui_shields">perisai</string>
+    <string name="ui_width">Lebar</string>
+    <string name="ui_seconds">Saat</string>
+    <string name="ui_middle">di tengah</string>
+    <string name="ui_move">Gerak ke</string>
+    <string name="ui_set_size">Tetapkan saiz</string>
+    <string name="ui_set_style">Tetapkan gaya</string>
+    <string name="ui_part_main">warna utama</string>
+    <string name="ui_part_border">sempadan</string>
+    <string name="ui_style_round">bulat</string>
+    <string name="ui_style_flat">bersudut</string>
+    <string name="ui_style_game">seperti dalam permainan</string>
+    <string name="ui_style_parts">berbahagian</string>
+    <string name="ui_style_outline">garis luar sahaja</string>
+    <string name="ui_animation_pulse">berdenyut</string>
+    <string name="ui_animation_shake">bergegar</string>
+    <string name="ui_animation_jump">melompat</string>
+    <string name="ui_animation_blink">berkelip</string>
+    <string name="ui_animation_swing">berayun</string>
+    <string name="ui_remove">Buang</string>
+    <string name="ui_remove_one">elemen ini sahaja</string>
+    <string name="ui_remove_all">semua elemen</string>
+    <string name="ui_when">Apabila elemen skrin</string>
+    <string name="ui_event_tapped">diketik</string>
+    <string name="ui_event_pressed">disentuh</string>
+    <string name="ui_event_released">dilepaskan</string>
+    <string name="ui_event_changed">diubah</string>
+    <string name="ui_event_time_over">mencapai 0</string>
+    <string name="three_graphics">Grafik</string>
+    <string name="three_graphics_cartoon">kartun</string>
+    <string name="three_graphics_realistic">realistik</string>
+    <string name="three_graphics_best">realistik, kualiti terbaik</string>
+</resources>

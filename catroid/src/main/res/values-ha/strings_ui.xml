@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Nuna sanda</string>
+    <string name="ui_ring">Nuna zobe</string>
+    <string name="ui_icons">Nuna gumaka</string>
+    <string name="ui_text">Nuna rubutu</string>
+    <string name="ui_counter">Nuna ma\'ƙidayi</string>
+    <string name="ui_timer">Nuna ƙirgar baya</string>
+    <string name="ui_button">Nuna maɓalli</string>
+    <string name="ui_switch">Nuna makunni</string>
+    <string name="ui_slider">Nuna mazamiya</string>
+    <string name="ui_panel">Nuna allo</string>
+    <string name="ui_picture">Nuna hoto</string>
+    <string name="ui_message">Nuna saƙo</string>
+    <string name="ui_element">Abin allo</string>
+    <string name="ui_value">Ƙima</string>
+    <string name="ui_maximum">Mafi yawa</string>
+    <string name="ui_minimum">Mafi ƙaranci</string>
+    <string name="ui_label">Rubutu</string>
+    <string name="ui_label_none">babu rubutu</string>
+    <string name="ui_label_both">ƙima da mafi yawa</string>
+    <string name="ui_label_percent">kashi</string>
+    <string name="ui_hearts">zukata</string>
+    <string name="ui_stars">taurari</string>
+    <string name="ui_coins">tsabar kuɗi</string>
+    <string name="ui_lightning">walƙiya</string>
+    <string name="ui_gems">duwatsu masu daraja</string>
+    <string name="ui_shields">garkuwoyi</string>
+    <string name="ui_width">Faɗi</string>
+    <string name="ui_seconds">Daƙiƙa</string>
+    <string name="ui_middle">a tsakiya</string>
+    <string name="ui_move">Matsa zuwa</string>
+    <string name="ui_set_size">Saita girma</string>
+    <string name="ui_set_style">Saita salo</string>
+    <string name="ui_part_main">babban launi</string>
+    <string name="ui_part_border">iyaka</string>
+    <string name="ui_style_round">zagaye</string>
+    <string name="ui_style_flat">mai kusurwa</string>
+    <string name="ui_style_game">kamar a wasanni</string>
+    <string name="ui_style_parts">a sassa</string>
+    <string name="ui_style_outline">zane kawai</string>
+    <string name="ui_animation_pulse">yana bugawa</string>
+    <string name="ui_animation_shake">yana girgiza</string>
+    <string name="ui_animation_jump">yana tsalle</string>
+    <string name="ui_animation_blink">yana ƙiftawa</string>
+    <string name="ui_animation_swing">yana lilo</string>
+    <string name="ui_remove">Cire</string>
+    <string name="ui_remove_one">wannan abu kawai</string>
+    <string name="ui_remove_all">duk abubuwa</string>
+    <string name="ui_when">Idan abin allo</string>
+    <string name="ui_event_tapped">an danna shi</string>
+    <string name="ui_event_pressed">an taɓa shi</string>
+    <string name="ui_event_released">an sake shi</string>
+    <string name="ui_event_changed">ya canza</string>
+    <string name="ui_event_time_over">ya kai 0</string>
+    <string name="three_graphics">Zane</string>
+    <string name="three_graphics_cartoon">zanen barkwanci</string>
+    <string name="three_graphics_realistic">na zahiri</string>
+    <string name="three_graphics_best">na zahiri, mafi inganci</string>
+</resources>

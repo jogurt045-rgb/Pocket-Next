@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Rodyti juostą</string>
+    <string name="ui_ring">Rodyti žiedą</string>
+    <string name="ui_icons">Rodyti piktogramas</string>
+    <string name="ui_text">Rodyti tekstą</string>
+    <string name="ui_counter">Rodyti skaitiklį</string>
+    <string name="ui_timer">Rodyti atgalinę atskaitą</string>
+    <string name="ui_button">Rodyti mygtuką</string>
+    <string name="ui_switch">Rodyti jungiklį</string>
+    <string name="ui_slider">Rodyti slankiklį</string>
+    <string name="ui_panel">Rodyti skydelį</string>
+    <string name="ui_picture">Rodyti paveikslėlį</string>
+    <string name="ui_message">Rodyti pranešimą</string>
+    <string name="ui_element">Ekrano elementas</string>
+    <string name="ui_value">Reikšmė</string>
+    <string name="ui_maximum">Didžiausia</string>
+    <string name="ui_minimum">Mažiausia</string>
+    <string name="ui_label">Tekstas</string>
+    <string name="ui_label_none">be teksto</string>
+    <string name="ui_label_both">reikšmė ir didžiausia</string>
+    <string name="ui_label_percent">procentai</string>
+    <string name="ui_hearts">širdys</string>
+    <string name="ui_stars">žvaigždės</string>
+    <string name="ui_coins">monetos</string>
+    <string name="ui_lightning">žaibai</string>
+    <string name="ui_gems">brangakmeniai</string>
+    <string name="ui_shields">skydai</string>
+    <string name="ui_width">Plotis</string>
+    <string name="ui_seconds">Sekundės</string>
+    <string name="ui_middle">viduryje</string>
+    <string name="ui_move">Perkelti į</string>
+    <string name="ui_set_size">Nustatyti dydį</string>
+    <string name="ui_set_style">Nustatyti stilių</string>
+    <string name="ui_part_main">pagrindinė spalva</string>
+    <string name="ui_part_border">rėmelis</string>
+    <string name="ui_style_round">apvalus</string>
+    <string name="ui_style_flat">kampuotas</string>
+    <string name="ui_style_game">kaip žaidimuose</string>
+    <string name="ui_style_parts">dalimis</string>
+    <string name="ui_style_outline">tik kontūras</string>
+    <string name="ui_animation_pulse">pulsuoja</string>
+    <string name="ui_animation_shake">dreba</string>
+    <string name="ui_animation_jump">šokinėja</string>
+    <string name="ui_animation_blink">mirksi</string>
+    <string name="ui_animation_swing">supasi</string>
+    <string name="ui_remove">Pašalinti</string>
+    <string name="ui_remove_one">tik šį elementą</string>
+    <string name="ui_remove_all">visus elementus</string>
+    <string name="ui_when">Kai ekrano elementas</string>
+    <string name="ui_event_tapped">bakstelėtas</string>
+    <string name="ui_event_pressed">paliestas</string>
+    <string name="ui_event_released">paleistas</string>
+    <string name="ui_event_changed">pakeistas</string>
+    <string name="ui_event_time_over">pasiekia 0</string>
+    <string name="three_graphics">Grafika</string>
+    <string name="three_graphics_cartoon">animacinė</string>
+    <string name="three_graphics_realistic">tikroviška</string>
+    <string name="three_graphics_best">tikroviška, geriausia kokybė</string>
+</resources>

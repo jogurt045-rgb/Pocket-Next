@@ -43,6 +43,7 @@ import org.catrobat.catroid.content.WhenNfcScript;
 import org.catrobat.catroid.content.WhenScript;
 import org.catrobat.catroid.content.WhenStageExitedScript;
 import org.catrobat.catroid.content.WhenTouchDownScript;
+import org.catrobat.catroid.content.WhenUiScript;
 import org.catrobat.catroid.content.actions.ScriptSequenceAction;
 import org.catrobat.catroid.content.bricks.Brick;
 import org.catrobat.catroid.content.bricks.BrickBaseType;
@@ -73,6 +74,7 @@ public class CommentOutScriptTest {
 				{WhenGamepadButtonScript.class.getSimpleName(), WhenGamepadButtonScript.class},
 				{WhenGamepadButtonPressedScript.class.getSimpleName(), WhenGamepadButtonPressedScript.class},
 				{WhenJoystickReleasedScript.class.getSimpleName(), WhenJoystickReleasedScript.class},
+				{WhenUiScript.class.getSimpleName(), WhenUiScript.class},
 				{WhenNfcScript.class.getSimpleName(), WhenNfcScript.class},
 				{WhenScript.class.getSimpleName(), WhenScript.class},
 				{WhenStageExitedScript.class.getSimpleName(), WhenStageExitedScript.class},

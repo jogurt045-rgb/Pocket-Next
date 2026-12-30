@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Ზოლის ჩვენება</string>
+    <string name="ui_ring">Რგოლის ჩვენება</string>
+    <string name="ui_icons">Ხატულების ჩვენება</string>
+    <string name="ui_text">Ტექსტის ჩვენება</string>
+    <string name="ui_counter">Მთვლელის ჩვენება</string>
+    <string name="ui_timer">Უკუთვლის ჩვენება</string>
+    <string name="ui_button">Ღილაკის ჩვენება</string>
+    <string name="ui_switch">Გადამრთველის ჩვენება</string>
+    <string name="ui_slider">Სლაიდერის ჩვენება</string>
+    <string name="ui_panel">Პანელის ჩვენება</string>
+    <string name="ui_picture">Სურათის ჩვენება</string>
+    <string name="ui_message">Შეტყობინების ჩვენება</string>
+    <string name="ui_element">ეკრანის ელემენტი</string>
+    <string name="ui_value">მნიშვნელობა</string>
+    <string name="ui_maximum">მაქსიმუმი</string>
+    <string name="ui_minimum">მინიმუმი</string>
+    <string name="ui_label">ტექსტი</string>
+    <string name="ui_label_none">ტექსტის გარეშე</string>
+    <string name="ui_label_both">მნიშვნელობა და მაქსიმუმი</string>
+    <string name="ui_label_percent">პროცენტი</string>
+    <string name="ui_hearts">გულები</string>
+    <string name="ui_stars">ვარსკვლავები</string>
+    <string name="ui_coins">მონეტები</string>
+    <string name="ui_lightning">ელვები</string>
+    <string name="ui_gems">ძვირფასი ქვები</string>
+    <string name="ui_shields">ფარები</string>
+    <string name="ui_width">სიგანე</string>
+    <string name="ui_seconds">წამები</string>
+    <string name="ui_middle">შუაში</string>
+    <string name="ui_move">გადატანა</string>
+    <string name="ui_set_size">ზომის დაყენება</string>
+    <string name="ui_set_style">სტილის დაყენება</string>
+    <string name="ui_part_main">მთავარი ფერი</string>
+    <string name="ui_part_border">ჩარჩო</string>
+    <string name="ui_style_round">მრგვალი</string>
+    <string name="ui_style_flat">კუთხოვანი</string>
+    <string name="ui_style_game">როგორც თამაშებში</string>
+    <string name="ui_style_parts">ნაწილებად</string>
+    <string name="ui_style_outline">მხოლოდ კონტური</string>
+    <string name="ui_animation_pulse">ფეთქავს</string>
+    <string name="ui_animation_shake">კანკალებს</string>
+    <string name="ui_animation_jump">ხტუნავს</string>
+    <string name="ui_animation_blink">ციმციმებს</string>
+    <string name="ui_animation_swing">ქანაობს</string>
+    <string name="ui_remove">წაშლა</string>
+    <string name="ui_remove_one">მხოლოდ ეს ელემენტი</string>
+    <string name="ui_remove_all">ყველა ელემენტი</string>
+    <string name="ui_when">როცა ეკრანის ელემენტს</string>
+    <string name="ui_event_tapped">დააჭერენ</string>
+    <string name="ui_event_pressed">შეეხებიან</string>
+    <string name="ui_event_released">აუშვებენ</string>
+    <string name="ui_event_changed">შეცვლიან</string>
+    <string name="ui_event_time_over">0 ექნება</string>
+    <string name="three_graphics">გრაფიკა</string>
+    <string name="three_graphics_cartoon">მულტფილმის</string>
+    <string name="three_graphics_realistic">რეალისტური</string>
+    <string name="three_graphics_best">რეალისტური, საუკეთესო ხარისხი</string>
+</resources>

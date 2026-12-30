@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">पट्टी दिखाएँ</string>
+    <string name="ui_ring">छल्ला दिखाएँ</string>
+    <string name="ui_icons">चिह्न दिखाएँ</string>
+    <string name="ui_text">पाठ दिखाएँ</string>
+    <string name="ui_counter">काउंटर दिखाएँ</string>
+    <string name="ui_timer">उलटी गिनती दिखाएँ</string>
+    <string name="ui_button">बटन दिखाएँ</string>
+    <string name="ui_switch">स्विच दिखाएँ</string>
+    <string name="ui_slider">स्लाइडर दिखाएँ</string>
+    <string name="ui_panel">पैनल दिखाएँ</string>
+    <string name="ui_picture">चित्र दिखाएँ</string>
+    <string name="ui_message">संदेश दिखाएँ</string>
+    <string name="ui_element">स्क्रीन तत्व</string>
+    <string name="ui_value">मान</string>
+    <string name="ui_maximum">अधिकतम</string>
+    <string name="ui_minimum">न्यूनतम</string>
+    <string name="ui_label">पाठ</string>
+    <string name="ui_label_none">कोई पाठ नहीं</string>
+    <string name="ui_label_both">मान और अधिकतम</string>
+    <string name="ui_label_percent">प्रतिशत</string>
+    <string name="ui_hearts">दिल</string>
+    <string name="ui_stars">तारे</string>
+    <string name="ui_coins">सिक्के</string>
+    <string name="ui_lightning">बिजली</string>
+    <string name="ui_gems">रत्न</string>
+    <string name="ui_shields">ढालें</string>
+    <string name="ui_width">चौड़ाई</string>
+    <string name="ui_seconds">सेकंड</string>
+    <string name="ui_middle">बीच में</string>
+    <string name="ui_move">यहाँ ले जाएँ</string>
+    <string name="ui_set_size">आकार सेट करें</string>
+    <string name="ui_set_style">शैली सेट करें</string>
+    <string name="ui_part_main">मुख्य रंग</string>
+    <string name="ui_part_border">किनारा</string>
+    <string name="ui_style_round">गोल</string>
+    <string name="ui_style_flat">कोणीय</string>
+    <string name="ui_style_game">खेलों जैसा</string>
+    <string name="ui_style_parts">टुकड़ों में</string>
+    <string name="ui_style_outline">केवल रूपरेखा</string>
+    <string name="ui_animation_pulse">धड़कता है</string>
+    <string name="ui_animation_shake">काँपता है</string>
+    <string name="ui_animation_jump">उछलता है</string>
+    <string name="ui_animation_blink">टिमटिमाता है</string>
+    <string name="ui_animation_swing">झूलता है</string>
+    <string name="ui_remove">हटाएँ</string>
+    <string name="ui_remove_one">केवल यह तत्व</string>
+    <string name="ui_remove_all">सभी तत्व</string>
+    <string name="ui_when">जब स्क्रीन तत्व</string>
+    <string name="ui_event_tapped">टैप हो</string>
+    <string name="ui_event_pressed">छुआ जाए</string>
+    <string name="ui_event_released">छोड़ा जाए</string>
+    <string name="ui_event_changed">बदला जाए</string>
+    <string name="ui_event_time_over">0 पर पहुँचे</string>
+    <string name="three_graphics">ग्राफ़िक्स</string>
+    <string name="three_graphics_cartoon">कार्टून</string>
+    <string name="three_graphics_realistic">यथार्थवादी</string>
+    <string name="three_graphics_best">यथार्थवादी, सर्वोत्तम गुणवत्ता</string>
+</resources>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">پٽي ڏيکاريو</string>
+    <string name="ui_ring">ڇلو ڏيکاريو</string>
+    <string name="ui_icons">نشان ڏيکاريو</string>
+    <string name="ui_text">لکت ڏيکاريو</string>
+    <string name="ui_counter">ڳڻپيندڙ ڏيکاريو</string>
+    <string name="ui_timer">اُبتي ڳڻپ ڏيکاريو</string>
+    <string name="ui_button">بٽڻ ڏيکاريو</string>
+    <string name="ui_switch">سوئچ ڏيکاريو</string>
+    <string name="ui_slider">سلائيڊر ڏيکاريو</string>
+    <string name="ui_panel">پينل ڏيکاريو</string>
+    <string name="ui_picture">تصوير ڏيکاريو</string>
+    <string name="ui_message">پيغام ڏيکاريو</string>
+    <string name="ui_element">اسڪرين جو جزو</string>
+    <string name="ui_value">قدر</string>
+    <string name="ui_maximum">وڌ ۾ وڌ</string>
+    <string name="ui_minimum">گهٽ ۾ گهٽ</string>
+    <string name="ui_label">لکت</string>
+    <string name="ui_label_none">ڪا لکت نه</string>
+    <string name="ui_label_both">قدر ۽ وڌ ۾ وڌ</string>
+    <string name="ui_label_percent">سيڪڙو</string>
+    <string name="ui_hearts">دليون</string>
+    <string name="ui_stars">تارا</string>
+    <string name="ui_coins">سڪا</string>
+    <string name="ui_lightning">کنوڻيون</string>
+    <string name="ui_gems">جواهر</string>
+    <string name="ui_shields">ڍالون</string>
+    <string name="ui_width">ويڪر</string>
+    <string name="ui_seconds">سيڪنڊ</string>
+    <string name="ui_middle">وچ ۾</string>
+    <string name="ui_move">هتي کڻي وڃو</string>
+    <string name="ui_set_size">ماپ مقرر ڪريو</string>
+    <string name="ui_set_style">انداز مقرر ڪريو</string>
+    <string name="ui_part_main">مکيه رنگ</string>
+    <string name="ui_part_border">ڪنارو</string>
+    <string name="ui_style_round">گول</string>
+    <string name="ui_style_flat">ڪنڊائتو</string>
+    <string name="ui_style_game">راندين وانگر</string>
+    <string name="ui_style_parts">حصن ۾</string>
+    <string name="ui_style_outline">صرف خاڪو</string>
+    <string name="ui_animation_pulse">ڌڙڪي ٿو</string>
+    <string name="ui_animation_shake">ڏڪي ٿو</string>
+    <string name="ui_animation_jump">ٽپي ٿو</string>
+    <string name="ui_animation_blink">ٽمڪي ٿو</string>
+    <string name="ui_animation_swing">لُڏي ٿو</string>
+    <string name="ui_remove">هٽايو</string>
+    <string name="ui_remove_one">صرف هي جزو</string>
+    <string name="ui_remove_all">سڀ جزا</string>
+    <string name="ui_when">جڏهن اسڪرين جو جزو</string>
+    <string name="ui_event_tapped">ٽيپ ٿئي</string>
+    <string name="ui_event_pressed">ڇهيو وڃي</string>
+    <string name="ui_event_released">ڇڏيو وڃي</string>
+    <string name="ui_event_changed">بدلجي</string>
+    <string name="ui_event_time_over">0 تي پهچي</string>
+    <string name="three_graphics">گرافڪس</string>
+    <string name="three_graphics_cartoon">ڪارٽون</string>
+    <string name="three_graphics_realistic">حقيقي</string>
+    <string name="three_graphics_best">حقيقي، بهترين معيار</string>
+</resources>

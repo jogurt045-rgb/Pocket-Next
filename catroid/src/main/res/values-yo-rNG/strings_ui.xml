@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Fi ọ̀pá hàn</string>
+    <string name="ui_ring">Fi òrùka hàn</string>
+    <string name="ui_icons">Fi àwọn àmì hàn</string>
+    <string name="ui_text">Fi ọ̀rọ̀ hàn</string>
+    <string name="ui_counter">Fi òǹkà hàn</string>
+    <string name="ui_timer">Fi ìkà sẹ́yìn hàn</string>
+    <string name="ui_button">Fi bọ́tìnì hàn</string>
+    <string name="ui_switch">Fi ìyípadà hàn</string>
+    <string name="ui_slider">Fi ayọ̀ hàn</string>
+    <string name="ui_panel">Fi pánẹ́lì hàn</string>
+    <string name="ui_picture">Fi àwòrán hàn</string>
+    <string name="ui_message">Fi ìfiránṣẹ́ hàn</string>
+    <string name="ui_element">Ohun ojú ìbòjú</string>
+    <string name="ui_value">Iye</string>
+    <string name="ui_maximum">Tó pọ̀ jù</string>
+    <string name="ui_minimum">Tó kéré jù</string>
+    <string name="ui_label">Ọ̀rọ̀</string>
+    <string name="ui_label_none">láìsí ọ̀rọ̀</string>
+    <string name="ui_label_both">iye àti èyí tó pọ̀ jù</string>
+    <string name="ui_label_percent">ìdá ọgọ́rùn-ún</string>
+    <string name="ui_hearts">ọkàn</string>
+    <string name="ui_stars">ìràwọ̀</string>
+    <string name="ui_coins">owó ẹyọ</string>
+    <string name="ui_lightning">mànàmáná</string>
+    <string name="ui_gems">òkúta iyebíye</string>
+    <string name="ui_shields">apata</string>
+    <string name="ui_width">Fífẹ̀</string>
+    <string name="ui_seconds">Ìṣẹ́jú àáyá</string>
+    <string name="ui_middle">láàárín</string>
+    <string name="ui_move">Gbé lọ sí</string>
+    <string name="ui_set_size">Ṣètò ìwọ̀n</string>
+    <string name="ui_set_style">Ṣètò ara</string>
+    <string name="ui_part_main">àwọ̀ àkọ́kọ́</string>
+    <string name="ui_part_border">etí</string>
+    <string name="ui_style_round">róbótó</string>
+    <string name="ui_style_flat">oníhun</string>
+    <string name="ui_style_game">bíi nínú eré</string>
+    <string name="ui_style_parts">ní apá-apá</string>
+    <string name="ui_style_outline">ìlà etí nìkan</string>
+    <string name="ui_animation_pulse">ń lù</string>
+    <string name="ui_animation_shake">ń gbọ̀n</string>
+    <string name="ui_animation_jump">ń fò</string>
+    <string name="ui_animation_blink">ń ṣẹ́jú</string>
+    <string name="ui_animation_swing">ń mì</string>
+    <string name="ui_remove">Yọ kúrò</string>
+    <string name="ui_remove_one">ohun yìí nìkan</string>
+    <string name="ui_remove_all">gbogbo ohun</string>
+    <string name="ui_when">Nígbà tí ohun ojú ìbòjú</string>
+    <string name="ui_event_tapped">bá di títẹ̀</string>
+    <string name="ui_event_pressed">bá di fífọwọ́kàn</string>
+    <string name="ui_event_released">bá di fífi sílẹ̀</string>
+    <string name="ui_event_changed">bá yí padà</string>
+    <string name="ui_event_time_over">bá dé 0</string>
+    <string name="three_graphics">Àwòrán</string>
+    <string name="three_graphics_cartoon">àwòrán ẹ̀fẹ̀</string>
+    <string name="three_graphics_realistic">bí òótọ́</string>
+    <string name="three_graphics_best">bí òótọ́, dídára jùlọ</string>
+</resources>

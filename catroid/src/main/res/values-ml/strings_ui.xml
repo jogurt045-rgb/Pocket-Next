@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">ബാർ കാണിക്കുക</string>
+    <string name="ui_ring">വളയം കാണിക്കുക</string>
+    <string name="ui_icons">ഐക്കണുകൾ കാണിക്കുക</string>
+    <string name="ui_text">വാചകം കാണിക്കുക</string>
+    <string name="ui_counter">എണ്ണൽ കാണിക്കുക</string>
+    <string name="ui_timer">കൗണ്ട്ഡൗൺ കാണിക്കുക</string>
+    <string name="ui_button">ബട്ടൺ കാണിക്കുക</string>
+    <string name="ui_switch">സ്വിച്ച് കാണിക്കുക</string>
+    <string name="ui_slider">സ്ലൈഡർ കാണിക്കുക</string>
+    <string name="ui_panel">പാനൽ കാണിക്കുക</string>
+    <string name="ui_picture">ചിത്രം കാണിക്കുക</string>
+    <string name="ui_message">സന്ദേശം കാണിക്കുക</string>
+    <string name="ui_element">സ്ക്രീൻ ഘടകം</string>
+    <string name="ui_value">മൂല്യം</string>
+    <string name="ui_maximum">പരമാവധി</string>
+    <string name="ui_minimum">കുറഞ്ഞത്</string>
+    <string name="ui_label">വാചകം</string>
+    <string name="ui_label_none">വാചകമില്ല</string>
+    <string name="ui_label_both">മൂല്യവും പരമാവധിയും</string>
+    <string name="ui_label_percent">ശതമാനം</string>
+    <string name="ui_hearts">ഹൃദയങ്ങൾ</string>
+    <string name="ui_stars">നക്ഷത്രങ്ങൾ</string>
+    <string name="ui_coins">നാണയങ്ങൾ</string>
+    <string name="ui_lightning">മിന്നലുകൾ</string>
+    <string name="ui_gems">രത്നങ്ങൾ</string>
+    <string name="ui_shields">പരിചകൾ</string>
+    <string name="ui_width">വീതി</string>
+    <string name="ui_seconds">സെക്കൻഡ്</string>
+    <string name="ui_middle">നടുവിൽ</string>
+    <string name="ui_move">ഇവിടേക്ക് നീക്കുക</string>
+    <string name="ui_set_size">വലുപ്പം ക്രമീകരിക്കുക</string>
+    <string name="ui_set_style">ശൈലി ക്രമീകരിക്കുക</string>
+    <string name="ui_part_main">പ്രധാന നിറം</string>
+    <string name="ui_part_border">അരിക്</string>
+    <string name="ui_style_round">വൃത്താകൃതി</string>
+    <string name="ui_style_flat">കോണുള്ളത്</string>
+    <string name="ui_style_game">ഗെയിമുകളിലെ പോലെ</string>
+    <string name="ui_style_parts">ഭാഗങ്ങളായി</string>
+    <string name="ui_style_outline">രൂപരേഖ മാത്രം</string>
+    <string name="ui_animation_pulse">മിടിക്കുന്നു</string>
+    <string name="ui_animation_shake">വിറയ്ക്കുന്നു</string>
+    <string name="ui_animation_jump">ചാടുന്നു</string>
+    <string name="ui_animation_blink">മിന്നുന്നു</string>
+    <string name="ui_animation_swing">ആടുന്നു</string>
+    <string name="ui_remove">നീക്കംചെയ്യുക</string>
+    <string name="ui_remove_one">ഈ ഘടകം മാത്രം</string>
+    <string name="ui_remove_all">എല്ലാ ഘടകങ്ങളും</string>
+    <string name="ui_when">സ്ക്രീൻ ഘടകം</string>
+    <string name="ui_event_tapped">ടാപ്പ് ചെയ്യുമ്പോൾ</string>
+    <string name="ui_event_pressed">തൊടുമ്പോൾ</string>
+    <string name="ui_event_released">വിടുമ്പോൾ</string>
+    <string name="ui_event_changed">മാറുമ്പോൾ</string>
+    <string name="ui_event_time_over">0 ആകുമ്പോൾ</string>
+    <string name="three_graphics">ഗ്രാഫിക്സ്</string>
+    <string name="three_graphics_cartoon">കാർട്ടൂൺ</string>
+    <string name="three_graphics_realistic">യഥാർത്ഥമായ</string>
+    <string name="three_graphics_best">യഥാർത്ഥമായ, മികച്ച നിലവാരം</string>
+</resources>

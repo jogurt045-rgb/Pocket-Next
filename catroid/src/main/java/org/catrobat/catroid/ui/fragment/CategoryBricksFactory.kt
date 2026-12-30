@@ -190,6 +190,8 @@ import org.catrobat.catroid.content.bricks.RepeatUntilBrick
 import org.catrobat.catroid.content.bricks.ReplaceItemInUserListBrick
 import org.catrobat.catroid.content.bricks.ReportBrick
 import org.catrobat.catroid.content.bricks.AddScoreBrick
+import org.catrobat.catroid.content.bricks.AnimateUiBrick
+import org.catrobat.catroid.content.bricks.GlideUiBrick
 import org.catrobat.catroid.content.bricks.HideAdBannerBrick
 import org.catrobat.catroid.content.bricks.Keep3DObjectBrick
 import org.catrobat.catroid.content.bricks.LoadAdBrick
@@ -213,6 +215,7 @@ import org.catrobat.catroid.content.bricks.StoreScoreBrick
 import org.catrobat.catroid.content.bricks.TakeBackTrophyBrick
 import org.catrobat.catroid.content.bricks.UnlockTrophyBrick
 import org.catrobat.catroid.content.bricks.RemoveJoystickPicturesBrick
+import org.catrobat.catroid.content.bricks.RemoveUiBrick
 import org.catrobat.catroid.content.bricks.ResetJoystickBrick
 import org.catrobat.catroid.content.bricks.ResetTimerBrick
 import org.catrobat.catroid.content.bricks.ResumeVideoBrick
@@ -246,6 +249,7 @@ import org.catrobat.catroid.content.bricks.SceneStartBrick
 import org.catrobat.catroid.content.bricks.SceneTransitionBrick
 import org.catrobat.catroid.content.bricks.Set3DBehaviorBrick
 import org.catrobat.catroid.content.bricks.Set3DColorBrick
+import org.catrobat.catroid.content.bricks.Set3DGraphicsBrick
 import org.catrobat.catroid.content.bricks.Set3DGravityBrick
 import org.catrobat.catroid.content.bricks.Set3DLightBrick
 import org.catrobat.catroid.content.bricks.Set3DRotationBrick
@@ -281,6 +285,10 @@ import org.catrobat.catroid.content.bricks.SetSizeToBrick
 import org.catrobat.catroid.content.bricks.SetTempoBrick
 import org.catrobat.catroid.content.bricks.SetThreadColorBrick
 import org.catrobat.catroid.content.bricks.SetTransparencyBrick
+import org.catrobat.catroid.content.bricks.SetUiColorBrick
+import org.catrobat.catroid.content.bricks.SetUiSizeBrick
+import org.catrobat.catroid.content.bricks.SetUiStyleBrick
+import org.catrobat.catroid.content.bricks.SetUiVisibleBrick
 import org.catrobat.catroid.content.bricks.SetVariableBrick
 import org.catrobat.catroid.content.bricks.SetVelocityBrick
 import org.catrobat.catroid.content.bricks.SetVolumeToBrick
@@ -293,6 +301,18 @@ import org.catrobat.catroid.content.bricks.ShowJoystickBrick
 import org.catrobat.catroid.content.bricks.ShowTextBrick
 import org.catrobat.catroid.content.bricks.ShowTextColorSizeAlignmentBrick
 import org.catrobat.catroid.content.bricks.ShowToastBrick
+import org.catrobat.catroid.content.bricks.ShowUiBarBrick
+import org.catrobat.catroid.content.bricks.ShowUiButtonBrick
+import org.catrobat.catroid.content.bricks.ShowUiCounterBrick
+import org.catrobat.catroid.content.bricks.ShowUiIconsBrick
+import org.catrobat.catroid.content.bricks.ShowUiMessageBrick
+import org.catrobat.catroid.content.bricks.ShowUiPanelBrick
+import org.catrobat.catroid.content.bricks.ShowUiPictureBrick
+import org.catrobat.catroid.content.bricks.ShowUiRingBrick
+import org.catrobat.catroid.content.bricks.ShowUiSliderBrick
+import org.catrobat.catroid.content.bricks.ShowUiSwitchBrick
+import org.catrobat.catroid.content.bricks.ShowUiTextBrick
+import org.catrobat.catroid.content.bricks.ShowUiTimerBrick
 import org.catrobat.catroid.content.bricks.SimulateGamepadButtonBrick
 import org.catrobat.catroid.content.bricks.SimulateGamepadStickBrick
 import org.catrobat.catroid.content.bricks.SpeakAndWaitBrick
@@ -354,6 +374,7 @@ import org.catrobat.catroid.content.bricks.WhenRaspiPinChangedBrick
 import org.catrobat.catroid.content.bricks.WhenStageExitedBrick
 import org.catrobat.catroid.content.bricks.WhenStartedBrick
 import org.catrobat.catroid.content.bricks.WhenTouchDownBrick
+import org.catrobat.catroid.content.bricks.WhenUiBrick
 import org.catrobat.catroid.content.bricks.WriteEmbroideryToFileBrick
 import org.catrobat.catroid.content.bricks.WriteListOnDeviceBrick
 import org.catrobat.catroid.content.bricks.WriteVariableOnDeviceBrick
@@ -396,6 +417,7 @@ open class CategoryBricksFactory {
                 return setupThreeCategoryList(defaultObject3DId(), defaultFile3DId())
             context.getString(R.string.category_ad) -> return setupAdCategoryList(defaultVideoId())
             context.getString(R.string.category_game_jolt) -> return setupGameJoltCategoryList()
+            context.getString(R.string.category_ui) -> return setupUiCategoryList()
             context.getString(R.string.category_sound) -> return setupSoundCategoryList(context)
             context.getString(R.string.category_looks) -> return setupLooksCategoryList(
                 context,
@@ -458,6 +480,7 @@ open class CategoryBricksFactory {
         eventBrickList.add(WhenBrick())
         eventBrickList.add(WhenTouchDownBrick())
         eventBrickList.add(WhenJoystickReleasedBrick())
+        eventBrickList.add(WhenUiBrick())
         val broadcastMessages =
             ProjectManager.getInstance().currentProject?.broadcastMessageContainer?.broadcastMessages
         var broadcastMessage: String? = context.getString(R.string.brick_broadcast_default_value)
@@ -714,6 +737,30 @@ open class CategoryBricksFactory {
     )
 
     @VisibleForTesting
+    fun setupUiCategoryList(): List<Brick> = listOf(
+        WhenUiBrick(),
+        ShowUiBarBrick(),
+        ShowUiRingBrick(),
+        ShowUiIconsBrick(),
+        ShowUiTextBrick(),
+        ShowUiCounterBrick(),
+        ShowUiTimerBrick(),
+        ShowUiButtonBrick(),
+        ShowUiSwitchBrick(),
+        ShowUiSliderBrick(),
+        ShowUiPanelBrick(),
+        ShowUiPictureBrick(),
+        ShowUiMessageBrick(),
+        SetUiSizeBrick(),
+        GlideUiBrick(),
+        SetUiColorBrick(),
+        SetUiStyleBrick(),
+        AnimateUiBrick(),
+        SetUiVisibleBrick(),
+        RemoveUiBrick()
+    )
+
+    @VisibleForTesting
     fun setupGameJoltCategoryList(): List<Brick> = listOf(
         SetUpGameJoltBrick(),
         ShowGameJoltLoginBrick(),
@@ -767,6 +814,7 @@ open class CategoryBricksFactory {
         Set3DSkyBrick(),
         Set3DLightBrick(),
         Set3DShadowsBrick(),
+        Set3DGraphicsBrick(),
         Set3DGravityBrick(),
         Reset3DWorldBrick()
     ).onEach { brick ->
@@ -1599,6 +1647,7 @@ open class CategoryBricksFactory {
             is Set3DSkyBrick,
             is Set3DLightBrick,
             is Set3DShadowsBrick,
+            is Set3DGraphicsBrick,
             is Set3DGravityBrick,
             is Reset3DWorldBrick -> category = res.getString(R.string.category_three)
             is ShowVideoAdBrick,
@@ -1622,6 +1671,26 @@ open class CategoryBricksFactory {
             is StoreScoreBrick,
             is SaveInCloudBrick,
             is LoadFromCloudBrick -> category = res.getString(R.string.category_game_jolt)
+            is WhenUiBrick,
+            is ShowUiBarBrick,
+            is ShowUiRingBrick,
+            is ShowUiIconsBrick,
+            is ShowUiTextBrick,
+            is ShowUiCounterBrick,
+            is ShowUiTimerBrick,
+            is ShowUiButtonBrick,
+            is ShowUiSwitchBrick,
+            is ShowUiSliderBrick,
+            is ShowUiPanelBrick,
+            is ShowUiPictureBrick,
+            is ShowUiMessageBrick,
+            is SetUiSizeBrick,
+            is GlideUiBrick,
+            is SetUiColorBrick,
+            is SetUiStyleBrick,
+            is AnimateUiBrick,
+            is SetUiVisibleBrick,
+            is RemoveUiBrick -> category = res.getString(R.string.category_ui)
             is WhenStageExitedBrick -> category = res.getString(R.string.category_event)
         }
 

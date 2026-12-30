@@ -325,6 +325,7 @@ class BrickSearchFragment : ListFragment() {
             availableBricks.addAll(categoryBricksFactory.getBricks(requireContext().getString(R.string.category_three), backgroundSprite.equals(sprite), requireContext()))
             availableBricks.addAll(categoryBricksFactory.getBricks(requireContext().getString(R.string.category_ad), backgroundSprite.equals(sprite), requireContext()))
             availableBricks.addAll(categoryBricksFactory.getBricks(requireContext().getString(R.string.category_game_jolt), backgroundSprite.equals(sprite), requireContext()))
+            availableBricks.addAll(categoryBricksFactory.getBricks(requireContext().getString(R.string.category_ui), backgroundSprite.equals(sprite), requireContext()))
             availableBricks.addAll(categoryBricksFactory.getBricks(requireContext().getString(R.string.category_looks), backgroundSprite.equals(sprite), requireContext()))
 
             if (!onlyBeginnerBricks()) {

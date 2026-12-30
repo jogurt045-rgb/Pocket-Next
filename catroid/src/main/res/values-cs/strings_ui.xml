@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Zobrazit pruh</string>
+    <string name="ui_ring">Zobrazit prstenec</string>
+    <string name="ui_icons">Zobrazit ikony</string>
+    <string name="ui_text">Zobrazit text</string>
+    <string name="ui_counter">Zobrazit počítadlo</string>
+    <string name="ui_timer">Zobrazit odpočet</string>
+    <string name="ui_button">Zobrazit tlačítko</string>
+    <string name="ui_switch">Zobrazit přepínač</string>
+    <string name="ui_slider">Zobrazit posuvník</string>
+    <string name="ui_panel">Zobrazit panel</string>
+    <string name="ui_picture">Zobrazit obrázek</string>
+    <string name="ui_message">Zobrazit zprávu</string>
+    <string name="ui_element">Prvek obrazovky</string>
+    <string name="ui_value">Hodnota</string>
+    <string name="ui_maximum">Maximum</string>
+    <string name="ui_minimum">Minimum</string>
+    <string name="ui_label">Text</string>
+    <string name="ui_label_none">bez textu</string>
+    <string name="ui_label_both">hodnota a maximum</string>
+    <string name="ui_label_percent">procenta</string>
+    <string name="ui_hearts">srdce</string>
+    <string name="ui_stars">hvězdy</string>
+    <string name="ui_coins">mince</string>
+    <string name="ui_lightning">blesky</string>
+    <string name="ui_gems">drahokamy</string>
+    <string name="ui_shields">štíty</string>
+    <string name="ui_width">Šířka</string>
+    <string name="ui_seconds">Sekundy</string>
+    <string name="ui_middle">uprostřed</string>
+    <string name="ui_move">Přesunout na</string>
+    <string name="ui_set_size">Nastavit velikost</string>
+    <string name="ui_set_style">Nastavit styl</string>
+    <string name="ui_part_main">hlavní barva</string>
+    <string name="ui_part_border">okraj</string>
+    <string name="ui_style_round">kulatý</string>
+    <string name="ui_style_flat">hranatý</string>
+    <string name="ui_style_game">jako ve hrách</string>
+    <string name="ui_style_parts">po částech</string>
+    <string name="ui_style_outline">jen obrys</string>
+    <string name="ui_animation_pulse">pulzuje</string>
+    <string name="ui_animation_shake">třese se</string>
+    <string name="ui_animation_jump">skáče</string>
+    <string name="ui_animation_blink">bliká</string>
+    <string name="ui_animation_swing">houpe se</string>
+    <string name="ui_remove">Odstranit</string>
+    <string name="ui_remove_one">jen tento prvek</string>
+    <string name="ui_remove_all">všechny prvky</string>
+    <string name="ui_when">Když je prvek obrazovky</string>
+    <string name="ui_event_tapped">klepnut</string>
+    <string name="ui_event_pressed">dotčen</string>
+    <string name="ui_event_released">uvolněn</string>
+    <string name="ui_event_changed">změněn</string>
+    <string name="ui_event_time_over">na 0</string>
+    <string name="three_graphics">Grafika</string>
+    <string name="three_graphics_cartoon">kreslená</string>
+    <string name="three_graphics_realistic">realistická</string>
+    <string name="three_graphics_best">realistická, nejlepší kvalita</string>
+</resources>

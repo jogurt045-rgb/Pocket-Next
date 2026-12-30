@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Mostra barra</string>
+    <string name="ui_ring">Mostra anello</string>
+    <string name="ui_icons">Mostra icone</string>
+    <string name="ui_text">Mostra testo</string>
+    <string name="ui_counter">Mostra contatore</string>
+    <string name="ui_timer">Mostra conto alla rovescia</string>
+    <string name="ui_button">Mostra pulsante</string>
+    <string name="ui_switch">Mostra interruttore</string>
+    <string name="ui_slider">Mostra cursore</string>
+    <string name="ui_panel">Mostra pannello</string>
+    <string name="ui_picture">Mostra immagine</string>
+    <string name="ui_message">Mostra messaggio</string>
+    <string name="ui_element">Elemento dello schermo</string>
+    <string name="ui_value">Valore</string>
+    <string name="ui_maximum">Massimo</string>
+    <string name="ui_minimum">Minimo</string>
+    <string name="ui_label">Testo</string>
+    <string name="ui_label_none">senza testo</string>
+    <string name="ui_label_both">valore e massimo</string>
+    <string name="ui_label_percent">percentuale</string>
+    <string name="ui_hearts">cuori</string>
+    <string name="ui_stars">stelle</string>
+    <string name="ui_coins">monete</string>
+    <string name="ui_lightning">fulmini</string>
+    <string name="ui_gems">gemme</string>
+    <string name="ui_shields">scudi</string>
+    <string name="ui_width">Larghezza</string>
+    <string name="ui_seconds">Secondi</string>
+    <string name="ui_middle">al centro</string>
+    <string name="ui_move">Sposta a</string>
+    <string name="ui_set_size">Imposta dimensione</string>
+    <string name="ui_set_style">Imposta stile</string>
+    <string name="ui_part_main">colore principale</string>
+    <string name="ui_part_border">bordo</string>
+    <string name="ui_style_round">rotondo</string>
+    <string name="ui_style_flat">spigoloso</string>
+    <string name="ui_style_game">come nei giochi</string>
+    <string name="ui_style_parts">a parti</string>
+    <string name="ui_style_outline">solo contorno</string>
+    <string name="ui_animation_pulse">pulsa</string>
+    <string name="ui_animation_shake">trema</string>
+    <string name="ui_animation_jump">salta</string>
+    <string name="ui_animation_blink">lampeggia</string>
+    <string name="ui_animation_swing">oscilla</string>
+    <string name="ui_remove">Rimuovi</string>
+    <string name="ui_remove_one">solo questo elemento</string>
+    <string name="ui_remove_all">tutti gli elementi</string>
+    <string name="ui_when">Quando l\'elemento dello schermo</string>
+    <string name="ui_event_tapped">viene premuto</string>
+    <string name="ui_event_pressed">viene toccato</string>
+    <string name="ui_event_released">viene rilasciato</string>
+    <string name="ui_event_changed">viene cambiato</string>
+    <string name="ui_event_time_over">arriva a 0</string>
+    <string name="three_graphics">Grafica</string>
+    <string name="three_graphics_cartoon">cartone animato</string>
+    <string name="three_graphics_realistic">realistica</string>
+    <string name="three_graphics_best">realistica, qualità migliore</string>
+</resources>

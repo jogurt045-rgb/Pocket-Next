@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">ಪಟ್ಟಿ ತೋರಿಸು</string>
+    <string name="ui_ring">ಉಂಗುರ ತೋರಿಸು</string>
+    <string name="ui_icons">ಚಿಹ್ನೆಗಳು ತೋರಿಸು</string>
+    <string name="ui_text">ಪಠ್ಯ ತೋರಿಸು</string>
+    <string name="ui_counter">ಎಣಿಕೆ ತೋರಿಸು</string>
+    <string name="ui_timer">ಇಳಿಎಣಿಕೆ ತೋರಿಸು</string>
+    <string name="ui_button">ಗುಂಡಿ ತೋರಿಸು</string>
+    <string name="ui_switch">ಸ್ವಿಚ್ ತೋರಿಸು</string>
+    <string name="ui_slider">ಸ್ಲೈಡರ್ ತೋರಿಸು</string>
+    <string name="ui_panel">ಫಲಕ ತೋರಿಸು</string>
+    <string name="ui_picture">ಚಿತ್ರ ತೋರಿಸು</string>
+    <string name="ui_message">ಸಂದೇಶ ತೋರಿಸು</string>
+    <string name="ui_element">ಪರದೆ ಅಂಶ</string>
+    <string name="ui_value">ಮೌಲ್ಯ</string>
+    <string name="ui_maximum">ಗರಿಷ್ಠ</string>
+    <string name="ui_minimum">ಕನಿಷ್ಠ</string>
+    <string name="ui_label">ಪಠ್ಯ</string>
+    <string name="ui_label_none">ಪಠ್ಯವಿಲ್ಲ</string>
+    <string name="ui_label_both">ಮೌಲ್ಯ ಮತ್ತು ಗರಿಷ್ಠ</string>
+    <string name="ui_label_percent">ಶೇಕಡಾ</string>
+    <string name="ui_hearts">ಹೃದಯಗಳು</string>
+    <string name="ui_stars">ನಕ್ಷತ್ರಗಳು</string>
+    <string name="ui_coins">ನಾಣ್ಯಗಳು</string>
+    <string name="ui_lightning">ಮಿಂಚುಗಳು</string>
+    <string name="ui_gems">ರತ್ನಗಳು</string>
+    <string name="ui_shields">ಗುರಾಣಿಗಳು</string>
+    <string name="ui_width">ಅಗಲ</string>
+    <string name="ui_seconds">ಸೆಕೆಂಡುಗಳು</string>
+    <string name="ui_middle">ಮಧ್ಯದಲ್ಲಿ</string>
+    <string name="ui_move">ಇಲ್ಲಿಗೆ ಸರಿಸು</string>
+    <string name="ui_set_size">ಗಾತ್ರ ಹೊಂದಿಸು</string>
+    <string name="ui_set_style">ಶೈಲಿ ಹೊಂದಿಸು</string>
+    <string name="ui_part_main">ಮುಖ್ಯ ಬಣ್ಣ</string>
+    <string name="ui_part_border">ಅಂಚು</string>
+    <string name="ui_style_round">ದುಂಡು</string>
+    <string name="ui_style_flat">ಕೋನೀಯ</string>
+    <string name="ui_style_game">ಆಟಗಳಂತೆ</string>
+    <string name="ui_style_parts">ಭಾಗಗಳಲ್ಲಿ</string>
+    <string name="ui_style_outline">ಹೊರರೇಖೆ ಮಾತ್ರ</string>
+    <string name="ui_animation_pulse">ಮಿಡಿಯುತ್ತದೆ</string>
+    <string name="ui_animation_shake">ನಡುಗುತ್ತದೆ</string>
+    <string name="ui_animation_jump">ಜಿಗಿಯುತ್ತದೆ</string>
+    <string name="ui_animation_blink">ಮಿನುಗುತ್ತದೆ</string>
+    <string name="ui_animation_swing">ತೂಗುತ್ತದೆ</string>
+    <string name="ui_remove">ತೆಗೆದುಹಾಕು</string>
+    <string name="ui_remove_one">ಈ ಅಂಶ ಮಾತ್ರ</string>
+    <string name="ui_remove_all">ಎಲ್ಲಾ ಅಂಶಗಳು</string>
+    <string name="ui_when">ಪರದೆ ಅಂಶವನ್ನು</string>
+    <string name="ui_event_tapped">ಟ್ಯಾಪ್ ಮಾಡಿದಾಗ</string>
+    <string name="ui_event_pressed">ಮುಟ್ಟಿದಾಗ</string>
+    <string name="ui_event_released">ಬಿಟ್ಟಾಗ</string>
+    <string name="ui_event_changed">ಬದಲಿಸಿದಾಗ</string>
+    <string name="ui_event_time_over">0 ಆದಾಗ</string>
+    <string name="three_graphics">ಗ್ರಾಫಿಕ್ಸ್</string>
+    <string name="three_graphics_cartoon">ಕಾರ್ಟೂನ್</string>
+    <string name="three_graphics_realistic">ವಾಸ್ತವಿಕ</string>
+    <string name="three_graphics_best">ವಾಸ್ತವಿಕ, ಅತ್ಯುತ್ತಮ ಗುಣಮಟ್ಟ</string>
+</resources>

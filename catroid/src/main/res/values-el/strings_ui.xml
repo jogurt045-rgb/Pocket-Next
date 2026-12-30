@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Εμφάνιση: μπάρα</string>
+    <string name="ui_ring">Εμφάνιση: δακτύλιος</string>
+    <string name="ui_icons">Εμφάνιση: εικονίδια</string>
+    <string name="ui_text">Εμφάνιση: κείμενο</string>
+    <string name="ui_counter">Εμφάνιση: μετρητής</string>
+    <string name="ui_timer">Εμφάνιση: αντίστροφη μέτρηση</string>
+    <string name="ui_button">Εμφάνιση: κουμπί</string>
+    <string name="ui_switch">Εμφάνιση: διακόπτης</string>
+    <string name="ui_slider">Εμφάνιση: ρυθμιστικό</string>
+    <string name="ui_panel">Εμφάνιση: πλαίσιο</string>
+    <string name="ui_picture">Εμφάνιση: εικόνα</string>
+    <string name="ui_message">Εμφάνιση: μήνυμα</string>
+    <string name="ui_element">Στοιχείο οθόνης</string>
+    <string name="ui_value">Τιμή</string>
+    <string name="ui_maximum">Μέγιστο</string>
+    <string name="ui_minimum">Ελάχιστο</string>
+    <string name="ui_label">Κείμενο</string>
+    <string name="ui_label_none">χωρίς κείμενο</string>
+    <string name="ui_label_both">τιμή και μέγιστο</string>
+    <string name="ui_label_percent">ποσοστό</string>
+    <string name="ui_hearts">καρδιές</string>
+    <string name="ui_stars">αστέρια</string>
+    <string name="ui_coins">νομίσματα</string>
+    <string name="ui_lightning">κεραυνοί</string>
+    <string name="ui_gems">πετράδια</string>
+    <string name="ui_shields">ασπίδες</string>
+    <string name="ui_width">Πλάτος</string>
+    <string name="ui_seconds">Δευτερόλεπτα</string>
+    <string name="ui_middle">στη μέση</string>
+    <string name="ui_move">Μετακίνηση σε</string>
+    <string name="ui_set_size">Ορισμός μεγέθους</string>
+    <string name="ui_set_style">Ορισμός στιλ</string>
+    <string name="ui_part_main">κύριο χρώμα</string>
+    <string name="ui_part_border">περίγραμμα</string>
+    <string name="ui_style_round">στρογγυλό</string>
+    <string name="ui_style_flat">γωνιώδες</string>
+    <string name="ui_style_game">όπως στα παιχνίδια</string>
+    <string name="ui_style_parts">σε μέρη</string>
+    <string name="ui_style_outline">μόνο γραμμή</string>
+    <string name="ui_animation_pulse">πάλλεται</string>
+    <string name="ui_animation_shake">τρέμει</string>
+    <string name="ui_animation_jump">πηδά</string>
+    <string name="ui_animation_blink">αναβοσβήνει</string>
+    <string name="ui_animation_swing">κουνιέται</string>
+    <string name="ui_remove">Αφαίρεση</string>
+    <string name="ui_remove_one">μόνο αυτό το στοιχείο</string>
+    <string name="ui_remove_all">όλα τα στοιχεία</string>
+    <string name="ui_when">Όταν το στοιχείο οθόνης</string>
+    <string name="ui_event_tapped">πατηθεί</string>
+    <string name="ui_event_pressed">αγγιχτεί</string>
+    <string name="ui_event_released">αφεθεί</string>
+    <string name="ui_event_changed">αλλάξει</string>
+    <string name="ui_event_time_over">φτάσει στο 0</string>
+    <string name="three_graphics">Γραφικά</string>
+    <string name="three_graphics_cartoon">κινούμενα σχέδια</string>
+    <string name="three_graphics_realistic">ρεαλιστικά</string>
+    <string name="three_graphics_best">ρεαλιστικά, καλύτερη ποιότητα</string>
+</resources>

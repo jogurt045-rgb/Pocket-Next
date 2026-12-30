@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Erakutsi barra</string>
+    <string name="ui_ring">Erakutsi eraztuna</string>
+    <string name="ui_icons">Erakutsi ikonoak</string>
+    <string name="ui_text">Erakutsi testua</string>
+    <string name="ui_counter">Erakutsi kontagailua</string>
+    <string name="ui_timer">Erakutsi atzerako kontua</string>
+    <string name="ui_button">Erakutsi botoia</string>
+    <string name="ui_switch">Erakutsi etengailua</string>
+    <string name="ui_slider">Erakutsi graduatzailea</string>
+    <string name="ui_panel">Erakutsi panela</string>
+    <string name="ui_picture">Erakutsi irudia</string>
+    <string name="ui_message">Erakutsi mezua</string>
+    <string name="ui_element">Pantailako elementua</string>
+    <string name="ui_value">Balioa</string>
+    <string name="ui_maximum">Gehienekoa</string>
+    <string name="ui_minimum">Gutxienekoa</string>
+    <string name="ui_label">Testua</string>
+    <string name="ui_label_none">testurik ez</string>
+    <string name="ui_label_both">balioa eta gehienekoa</string>
+    <string name="ui_label_percent">ehunekoa</string>
+    <string name="ui_hearts">bihotzak</string>
+    <string name="ui_stars">izarrak</string>
+    <string name="ui_coins">txanponak</string>
+    <string name="ui_lightning">tximistak</string>
+    <string name="ui_gems">harribitxiak</string>
+    <string name="ui_shields">ezkutuak</string>
+    <string name="ui_width">Zabalera</string>
+    <string name="ui_seconds">Segundoak</string>
+    <string name="ui_middle">erdian</string>
+    <string name="ui_move">Mugitu hona</string>
+    <string name="ui_set_size">Ezarri tamaina</string>
+    <string name="ui_set_style">Ezarri estiloa</string>
+    <string name="ui_part_main">kolore nagusia</string>
+    <string name="ui_part_border">ertza</string>
+    <string name="ui_style_round">biribila</string>
+    <string name="ui_style_flat">angeluduna</string>
+    <string name="ui_style_game">jokoetan bezala</string>
+    <string name="ui_style_parts">zatika</string>
+    <string name="ui_style_outline">ingerada soilik</string>
+    <string name="ui_animation_pulse">taupadaka</string>
+    <string name="ui_animation_shake">dardarka</string>
+    <string name="ui_animation_jump">jauzika</string>
+    <string name="ui_animation_blink">keinuka</string>
+    <string name="ui_animation_swing">kulunkan</string>
+    <string name="ui_remove">Kendu</string>
+    <string name="ui_remove_one">elementu hau soilik</string>
+    <string name="ui_remove_all">elementu guztiak</string>
+    <string name="ui_when">Pantailako elementua</string>
+    <string name="ui_event_tapped">sakatzean</string>
+    <string name="ui_event_pressed">ukitzean</string>
+    <string name="ui_event_released">askatzean</string>
+    <string name="ui_event_changed">aldatzean</string>
+    <string name="ui_event_time_over">0ra iristean</string>
+    <string name="three_graphics">Grafikoak</string>
+    <string name="three_graphics_cartoon">marrazki bizidunak</string>
+    <string name="three_graphics_realistic">errealistak</string>
+    <string name="three_graphics_best">errealistak, kalitate onena</string>
+</resources>

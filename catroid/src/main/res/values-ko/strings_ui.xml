@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">막대 표시</string>
+    <string name="ui_ring">고리 표시</string>
+    <string name="ui_icons">아이콘 표시</string>
+    <string name="ui_text">텍스트 표시</string>
+    <string name="ui_counter">카운터 표시</string>
+    <string name="ui_timer">카운트다운 표시</string>
+    <string name="ui_button">버튼 표시</string>
+    <string name="ui_switch">스위치 표시</string>
+    <string name="ui_slider">슬라이더 표시</string>
+    <string name="ui_panel">패널 표시</string>
+    <string name="ui_picture">그림 표시</string>
+    <string name="ui_message">메시지 표시</string>
+    <string name="ui_element">화면 요소</string>
+    <string name="ui_value">값</string>
+    <string name="ui_maximum">최대</string>
+    <string name="ui_minimum">최소</string>
+    <string name="ui_label">텍스트</string>
+    <string name="ui_label_none">텍스트 없음</string>
+    <string name="ui_label_both">값과 최대</string>
+    <string name="ui_label_percent">퍼센트</string>
+    <string name="ui_hearts">하트</string>
+    <string name="ui_stars">별</string>
+    <string name="ui_coins">동전</string>
+    <string name="ui_lightning">번개</string>
+    <string name="ui_gems">보석</string>
+    <string name="ui_shields">방패</string>
+    <string name="ui_width">너비</string>
+    <string name="ui_seconds">초</string>
+    <string name="ui_middle">가운데에</string>
+    <string name="ui_move">다음으로 이동</string>
+    <string name="ui_set_size">크기 설정</string>
+    <string name="ui_set_style">스타일 설정</string>
+    <string name="ui_part_main">기본 색</string>
+    <string name="ui_part_border">테두리</string>
+    <string name="ui_style_round">둥근</string>
+    <string name="ui_style_flat">각진</string>
+    <string name="ui_style_game">게임처럼</string>
+    <string name="ui_style_parts">나눠서</string>
+    <string name="ui_style_outline">윤곽선만</string>
+    <string name="ui_animation_pulse">두근거림</string>
+    <string name="ui_animation_shake">떨림</string>
+    <string name="ui_animation_jump">뜀</string>
+    <string name="ui_animation_blink">깜박임</string>
+    <string name="ui_animation_swing">흔들림</string>
+    <string name="ui_remove">제거</string>
+    <string name="ui_remove_one">이 요소만</string>
+    <string name="ui_remove_all">모든 요소</string>
+    <string name="ui_when">화면 요소가 다음일 때</string>
+    <string name="ui_event_tapped">눌림</string>
+    <string name="ui_event_pressed">닿음</string>
+    <string name="ui_event_released">놓임</string>
+    <string name="ui_event_changed">변경됨</string>
+    <string name="ui_event_time_over">0이 됨</string>
+    <string name="three_graphics">그래픽</string>
+    <string name="three_graphics_cartoon">만화</string>
+    <string name="three_graphics_realistic">사실적</string>
+    <string name="three_graphics_best">사실적, 최고 품질</string>
+</resources>

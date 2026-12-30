@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Gosi ogwe</string>
+    <string name="ui_ring">Gosi mgbanaka</string>
+    <string name="ui_icons">Gosi akara ngosi</string>
+    <string name="ui_text">Gosi ederede</string>
+    <string name="ui_counter">Gosi ihe ọgụgụ</string>
+    <string name="ui_timer">Gosi ọgụgụ azụ</string>
+    <string name="ui_button">Gosi bọtịnụ</string>
+    <string name="ui_switch">Gosi mgba ọkụ</string>
+    <string name="ui_slider">Gosi ihe mmịfe</string>
+    <string name="ui_panel">Gosi ogwe njikwa</string>
+    <string name="ui_picture">Gosi foto</string>
+    <string name="ui_message">Gosi ozi</string>
+    <string name="ui_element">Ihe ihuenyo</string>
+    <string name="ui_value">Uru</string>
+    <string name="ui_maximum">Kacha elu</string>
+    <string name="ui_minimum">Kacha ala</string>
+    <string name="ui_label">Ederede</string>
+    <string name="ui_label_none">enweghị ederede</string>
+    <string name="ui_label_both">uru na kacha elu</string>
+    <string name="ui_label_percent">pasent</string>
+    <string name="ui_hearts">obi</string>
+    <string name="ui_stars">kpakpando</string>
+    <string name="ui_coins">mkpụrụ ego</string>
+    <string name="ui_lightning">àmụ̀mà</string>
+    <string name="ui_gems">nkume ọma</string>
+    <string name="ui_shields">ọta</string>
+    <string name="ui_width">Obosara</string>
+    <string name="ui_seconds">Sekọnd</string>
+    <string name="ui_middle">n\'etiti</string>
+    <string name="ui_move">Bugharịa gaa</string>
+    <string name="ui_set_size">Tọọ nha</string>
+    <string name="ui_set_style">Tọọ ụdị</string>
+    <string name="ui_part_main">isi agba</string>
+    <string name="ui_part_border">oke</string>
+    <string name="ui_style_round">okirikiri</string>
+    <string name="ui_style_flat">nwere nkuku</string>
+    <string name="ui_style_game">dị ka n\'egwuregwu</string>
+    <string name="ui_style_parts">n\'akụkụ</string>
+    <string name="ui_style_outline">naanị ahịrị</string>
+    <string name="ui_animation_pulse">na-akụ</string>
+    <string name="ui_animation_shake">na-ama jijiji</string>
+    <string name="ui_animation_jump">na-awụ elu</string>
+    <string name="ui_animation_blink">na-enwu</string>
+    <string name="ui_animation_swing">na-efegharị</string>
+    <string name="ui_remove">Wepụ</string>
+    <string name="ui_remove_one">naanị ihe a</string>
+    <string name="ui_remove_all">ihe niile</string>
+    <string name="ui_when">Mgbe ihe ihuenyo</string>
+    <string name="ui_event_tapped">a pịrị ya</string>
+    <string name="ui_event_pressed">a metụrụ ya</string>
+    <string name="ui_event_released">a hapụrụ ya</string>
+    <string name="ui_event_changed">gbanwere</string>
+    <string name="ui_event_time_over">ruru 0</string>
+    <string name="three_graphics">Eserese</string>
+    <string name="three_graphics_cartoon">katuunu</string>
+    <string name="three_graphics_realistic">dị ka eziokwu</string>
+    <string name="three_graphics_best">dị ka eziokwu, ogo kacha mma</string>
+</resources>

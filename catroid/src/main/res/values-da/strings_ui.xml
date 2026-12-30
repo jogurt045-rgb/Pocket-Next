@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Vis bjælke</string>
+    <string name="ui_ring">Vis ring</string>
+    <string name="ui_icons">Vis ikoner</string>
+    <string name="ui_text">Vis tekst</string>
+    <string name="ui_counter">Vis tæller</string>
+    <string name="ui_timer">Vis nedtælling</string>
+    <string name="ui_button">Vis knap</string>
+    <string name="ui_switch">Vis kontakt</string>
+    <string name="ui_slider">Vis skyder</string>
+    <string name="ui_panel">Vis panel</string>
+    <string name="ui_picture">Vis billede</string>
+    <string name="ui_message">Vis besked</string>
+    <string name="ui_element">Skærmelement</string>
+    <string name="ui_value">Værdi</string>
+    <string name="ui_maximum">Maksimum</string>
+    <string name="ui_minimum">Minimum</string>
+    <string name="ui_label">Tekst</string>
+    <string name="ui_label_none">ingen tekst</string>
+    <string name="ui_label_both">værdi og maksimum</string>
+    <string name="ui_label_percent">procent</string>
+    <string name="ui_hearts">hjerter</string>
+    <string name="ui_stars">stjerner</string>
+    <string name="ui_coins">mønter</string>
+    <string name="ui_lightning">lyn</string>
+    <string name="ui_gems">ædelsten</string>
+    <string name="ui_shields">skjolde</string>
+    <string name="ui_width">Bredde</string>
+    <string name="ui_seconds">Sekunder</string>
+    <string name="ui_middle">i midten</string>
+    <string name="ui_move">Flyt til</string>
+    <string name="ui_set_size">Indstil størrelse</string>
+    <string name="ui_set_style">Indstil stil</string>
+    <string name="ui_part_main">hovedfarve</string>
+    <string name="ui_part_border">kant</string>
+    <string name="ui_style_round">rund</string>
+    <string name="ui_style_flat">kantet</string>
+    <string name="ui_style_game">som i spil</string>
+    <string name="ui_style_parts">i dele</string>
+    <string name="ui_style_outline">kun omrids</string>
+    <string name="ui_animation_pulse">pulserer</string>
+    <string name="ui_animation_shake">ryster</string>
+    <string name="ui_animation_jump">hopper</string>
+    <string name="ui_animation_blink">blinker</string>
+    <string name="ui_animation_swing">svinger</string>
+    <string name="ui_remove">Fjern</string>
+    <string name="ui_remove_one">kun dette element</string>
+    <string name="ui_remove_all">alle elementer</string>
+    <string name="ui_when">Når skærmelement</string>
+    <string name="ui_event_tapped">trykkes på</string>
+    <string name="ui_event_pressed">berøres</string>
+    <string name="ui_event_released">slippes</string>
+    <string name="ui_event_changed">ændres</string>
+    <string name="ui_event_time_over">når 0</string>
+    <string name="three_graphics">Grafik</string>
+    <string name="three_graphics_cartoon">tegnefilm</string>
+    <string name="three_graphics_realistic">realistisk</string>
+    <string name="three_graphics_best">realistisk, bedste kvalitet</string>
+</resources>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">הצג פס</string>
+    <string name="ui_ring">הצג טבעת</string>
+    <string name="ui_icons">הצג סמלים</string>
+    <string name="ui_text">הצג טקסט</string>
+    <string name="ui_counter">הצג מונה</string>
+    <string name="ui_timer">הצג ספירה לאחור</string>
+    <string name="ui_button">הצג כפתור</string>
+    <string name="ui_switch">הצג מתג</string>
+    <string name="ui_slider">הצג מחוון</string>
+    <string name="ui_panel">הצג לוח</string>
+    <string name="ui_picture">הצג תמונה</string>
+    <string name="ui_message">הצג הודעה</string>
+    <string name="ui_element">רכיב מסך</string>
+    <string name="ui_value">ערך</string>
+    <string name="ui_maximum">מקסימום</string>
+    <string name="ui_minimum">מינימום</string>
+    <string name="ui_label">טקסט</string>
+    <string name="ui_label_none">ללא טקסט</string>
+    <string name="ui_label_both">ערך ומקסימום</string>
+    <string name="ui_label_percent">אחוזים</string>
+    <string name="ui_hearts">לבבות</string>
+    <string name="ui_stars">כוכבים</string>
+    <string name="ui_coins">מטבעות</string>
+    <string name="ui_lightning">ברקים</string>
+    <string name="ui_gems">אבני חן</string>
+    <string name="ui_shields">מגנים</string>
+    <string name="ui_width">רוחב</string>
+    <string name="ui_seconds">שניות</string>
+    <string name="ui_middle">באמצע</string>
+    <string name="ui_move">הזז אל</string>
+    <string name="ui_set_size">קבע גודל</string>
+    <string name="ui_set_style">קבע סגנון</string>
+    <string name="ui_part_main">צבע ראשי</string>
+    <string name="ui_part_border">מסגרת</string>
+    <string name="ui_style_round">עגול</string>
+    <string name="ui_style_flat">זוויתי</string>
+    <string name="ui_style_game">כמו במשחקים</string>
+    <string name="ui_style_parts">בחלקים</string>
+    <string name="ui_style_outline">קו מתאר בלבד</string>
+    <string name="ui_animation_pulse">פועם</string>
+    <string name="ui_animation_shake">רועד</string>
+    <string name="ui_animation_jump">קופץ</string>
+    <string name="ui_animation_blink">מהבהב</string>
+    <string name="ui_animation_swing">מתנדנד</string>
+    <string name="ui_remove">הסר</string>
+    <string name="ui_remove_one">רק רכיב זה</string>
+    <string name="ui_remove_all">כל הרכיבים</string>
+    <string name="ui_when">כאשר רכיב מסך</string>
+    <string name="ui_event_tapped">נלחץ</string>
+    <string name="ui_event_pressed">נוגעים בו</string>
+    <string name="ui_event_released">משוחרר</string>
+    <string name="ui_event_changed">משתנה</string>
+    <string name="ui_event_time_over">מגיע ל-0</string>
+    <string name="three_graphics">גרפיקה</string>
+    <string name="three_graphics_cartoon">מצוירת</string>
+    <string name="three_graphics_realistic">מציאותית</string>
+    <string name="three_graphics_best">מציאותית, האיכות הטובה ביותר</string>
+</resources>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Показати смужку</string>
+    <string name="ui_ring">Показати кільце</string>
+    <string name="ui_icons">Показати значки</string>
+    <string name="ui_text">Показати текст</string>
+    <string name="ui_counter">Показати лічильник</string>
+    <string name="ui_timer">Показати зворотний відлік</string>
+    <string name="ui_button">Показати кнопку</string>
+    <string name="ui_switch">Показати перемикач</string>
+    <string name="ui_slider">Показати повзунок</string>
+    <string name="ui_panel">Показати панель</string>
+    <string name="ui_picture">Показати картинку</string>
+    <string name="ui_message">Показати повідомлення</string>
+    <string name="ui_element">Елемент екрана</string>
+    <string name="ui_value">Значення</string>
+    <string name="ui_maximum">Максимум</string>
+    <string name="ui_minimum">Мінімум</string>
+    <string name="ui_label">Текст</string>
+    <string name="ui_label_none">без тексту</string>
+    <string name="ui_label_both">значення і максимум</string>
+    <string name="ui_label_percent">відсотки</string>
+    <string name="ui_hearts">сердечка</string>
+    <string name="ui_stars">зірки</string>
+    <string name="ui_coins">монети</string>
+    <string name="ui_lightning">блискавки</string>
+    <string name="ui_gems">кристали</string>
+    <string name="ui_shields">щити</string>
+    <string name="ui_width">Ширина</string>
+    <string name="ui_seconds">Секунди</string>
+    <string name="ui_middle">посередині</string>
+    <string name="ui_move">Перемістити до</string>
+    <string name="ui_set_size">Задати розмір</string>
+    <string name="ui_set_style">Задати стиль</string>
+    <string name="ui_part_main">основний колір</string>
+    <string name="ui_part_border">рамка</string>
+    <string name="ui_style_round">круглий</string>
+    <string name="ui_style_flat">кутастий</string>
+    <string name="ui_style_game">як в іграх</string>
+    <string name="ui_style_parts">частинами</string>
+    <string name="ui_style_outline">лише контур</string>
+    <string name="ui_animation_pulse">пульсує</string>
+    <string name="ui_animation_shake">тремтить</string>
+    <string name="ui_animation_jump">стрибає</string>
+    <string name="ui_animation_blink">блимає</string>
+    <string name="ui_animation_swing">гойдається</string>
+    <string name="ui_remove">Видалити</string>
+    <string name="ui_remove_one">лише цей елемент</string>
+    <string name="ui_remove_all">усі елементи</string>
+    <string name="ui_when">Коли елемент екрана</string>
+    <string name="ui_event_tapped">натиснуто</string>
+    <string name="ui_event_pressed">торкнулися пальцем</string>
+    <string name="ui_event_released">відпустили</string>
+    <string name="ui_event_changed">змінено</string>
+    <string name="ui_event_time_over">дійшов до 0</string>
+    <string name="three_graphics">Графіка</string>
+    <string name="three_graphics_cartoon">мультяшна</string>
+    <string name="three_graphics_realistic">реалістична</string>
+    <string name="three_graphics_best">реалістична, найкраща якість</string>
+</resources>

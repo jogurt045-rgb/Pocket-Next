@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Onyesha upau</string>
+    <string name="ui_ring">Onyesha pete</string>
+    <string name="ui_icons">Onyesha ikoni</string>
+    <string name="ui_text">Onyesha maandishi</string>
+    <string name="ui_counter">Onyesha kihesabu</string>
+    <string name="ui_timer">Onyesha kuhesabu kurudi</string>
+    <string name="ui_button">Onyesha kitufe</string>
+    <string name="ui_switch">Onyesha swichi</string>
+    <string name="ui_slider">Onyesha kitelezi</string>
+    <string name="ui_panel">Onyesha paneli</string>
+    <string name="ui_picture">Onyesha picha</string>
+    <string name="ui_message">Onyesha ujumbe</string>
+    <string name="ui_element">Kipengele cha skrini</string>
+    <string name="ui_value">Thamani</string>
+    <string name="ui_maximum">Kiwango cha juu</string>
+    <string name="ui_minimum">Kiwango cha chini</string>
+    <string name="ui_label">Maandishi</string>
+    <string name="ui_label_none">bila maandishi</string>
+    <string name="ui_label_both">thamani na kiwango cha juu</string>
+    <string name="ui_label_percent">asilimia</string>
+    <string name="ui_hearts">mioyo</string>
+    <string name="ui_stars">nyota</string>
+    <string name="ui_coins">sarafu</string>
+    <string name="ui_lightning">radi</string>
+    <string name="ui_gems">vito</string>
+    <string name="ui_shields">ngao</string>
+    <string name="ui_width">Upana</string>
+    <string name="ui_seconds">Sekunde</string>
+    <string name="ui_middle">katikati</string>
+    <string name="ui_move">Sogeza hadi</string>
+    <string name="ui_set_size">Weka ukubwa</string>
+    <string name="ui_set_style">Weka mtindo</string>
+    <string name="ui_part_main">rangi kuu</string>
+    <string name="ui_part_border">mpaka</string>
+    <string name="ui_style_round">mviringo</string>
+    <string name="ui_style_flat">wenye pembe</string>
+    <string name="ui_style_game">kama kwenye michezo</string>
+    <string name="ui_style_parts">kwa sehemu</string>
+    <string name="ui_style_outline">muhtasari tu</string>
+    <string name="ui_animation_pulse">hudunda</string>
+    <string name="ui_animation_shake">hutetemeka</string>
+    <string name="ui_animation_jump">huruka</string>
+    <string name="ui_animation_blink">humweka</string>
+    <string name="ui_animation_swing">huyumba</string>
+    <string name="ui_remove">Ondoa</string>
+    <string name="ui_remove_one">kipengele hiki tu</string>
+    <string name="ui_remove_all">vipengele vyote</string>
+    <string name="ui_when">Kipengele cha skrini</string>
+    <string name="ui_event_tapped">kinapogongwa</string>
+    <string name="ui_event_pressed">kinapoguswa</string>
+    <string name="ui_event_released">kinapoachiliwa</string>
+    <string name="ui_event_changed">kinapobadilishwa</string>
+    <string name="ui_event_time_over">kinapofika 0</string>
+    <string name="three_graphics">Michoro</string>
+    <string name="three_graphics_cartoon">katuni</string>
+    <string name="three_graphics_realistic">halisi</string>
+    <string name="three_graphics_best">halisi, ubora bora zaidi</string>
+</resources>

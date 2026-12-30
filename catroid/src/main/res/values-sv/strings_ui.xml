@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Visa stapel</string>
+    <string name="ui_ring">Visa ring</string>
+    <string name="ui_icons">Visa ikoner</string>
+    <string name="ui_text">Visa text</string>
+    <string name="ui_counter">Visa räknare</string>
+    <string name="ui_timer">Visa nedräkning</string>
+    <string name="ui_button">Visa knapp</string>
+    <string name="ui_switch">Visa strömbrytare</string>
+    <string name="ui_slider">Visa reglage</string>
+    <string name="ui_panel">Visa panel</string>
+    <string name="ui_picture">Visa bild</string>
+    <string name="ui_message">Visa meddelande</string>
+    <string name="ui_element">Skärmelement</string>
+    <string name="ui_value">Värde</string>
+    <string name="ui_maximum">Maximum</string>
+    <string name="ui_minimum">Minimum</string>
+    <string name="ui_label">Text</string>
+    <string name="ui_label_none">ingen text</string>
+    <string name="ui_label_both">värde och maximum</string>
+    <string name="ui_label_percent">procent</string>
+    <string name="ui_hearts">hjärtan</string>
+    <string name="ui_stars">stjärnor</string>
+    <string name="ui_coins">mynt</string>
+    <string name="ui_lightning">blixtar</string>
+    <string name="ui_gems">ädelstenar</string>
+    <string name="ui_shields">sköldar</string>
+    <string name="ui_width">Bredd</string>
+    <string name="ui_seconds">Sekunder</string>
+    <string name="ui_middle">i mitten</string>
+    <string name="ui_move">Flytta till</string>
+    <string name="ui_set_size">Ställ in storlek</string>
+    <string name="ui_set_style">Ställ in stil</string>
+    <string name="ui_part_main">huvudfärg</string>
+    <string name="ui_part_border">kant</string>
+    <string name="ui_style_round">rund</string>
+    <string name="ui_style_flat">kantig</string>
+    <string name="ui_style_game">som i spel</string>
+    <string name="ui_style_parts">i delar</string>
+    <string name="ui_style_outline">bara kontur</string>
+    <string name="ui_animation_pulse">pulserar</string>
+    <string name="ui_animation_shake">skakar</string>
+    <string name="ui_animation_jump">hoppar</string>
+    <string name="ui_animation_blink">blinkar</string>
+    <string name="ui_animation_swing">gungar</string>
+    <string name="ui_remove">Ta bort</string>
+    <string name="ui_remove_one">bara detta element</string>
+    <string name="ui_remove_all">alla element</string>
+    <string name="ui_when">När skärmelement</string>
+    <string name="ui_event_tapped">trycks på</string>
+    <string name="ui_event_pressed">berörs</string>
+    <string name="ui_event_released">släpps</string>
+    <string name="ui_event_changed">ändras</string>
+    <string name="ui_event_time_over">når 0</string>
+    <string name="three_graphics">Grafik</string>
+    <string name="three_graphics_cartoon">tecknad</string>
+    <string name="three_graphics_realistic">realistisk</string>
+    <string name="three_graphics_best">realistisk, bästa kvalitet</string>
+</resources>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Покажи лента</string>
+    <string name="ui_ring">Покажи пръстен</string>
+    <string name="ui_icons">Покажи икони</string>
+    <string name="ui_text">Покажи текст</string>
+    <string name="ui_counter">Покажи брояч</string>
+    <string name="ui_timer">Покажи обратно броене</string>
+    <string name="ui_button">Покажи бутон</string>
+    <string name="ui_switch">Покажи превключвател</string>
+    <string name="ui_slider">Покажи плъзгач</string>
+    <string name="ui_panel">Покажи панел</string>
+    <string name="ui_picture">Покажи картина</string>
+    <string name="ui_message">Покажи съобщение</string>
+    <string name="ui_element">Елемент на екрана</string>
+    <string name="ui_value">Стойност</string>
+    <string name="ui_maximum">Максимум</string>
+    <string name="ui_minimum">Минимум</string>
+    <string name="ui_label">Текст</string>
+    <string name="ui_label_none">без текст</string>
+    <string name="ui_label_both">стойност и максимум</string>
+    <string name="ui_label_percent">процент</string>
+    <string name="ui_hearts">сърца</string>
+    <string name="ui_stars">звезди</string>
+    <string name="ui_coins">монети</string>
+    <string name="ui_lightning">светкавици</string>
+    <string name="ui_gems">скъпоценни камъни</string>
+    <string name="ui_shields">щитове</string>
+    <string name="ui_width">Ширина</string>
+    <string name="ui_seconds">Секунди</string>
+    <string name="ui_middle">в средата</string>
+    <string name="ui_move">Премести до</string>
+    <string name="ui_set_size">Задай размер</string>
+    <string name="ui_set_style">Задай стил</string>
+    <string name="ui_part_main">основен цвят</string>
+    <string name="ui_part_border">рамка</string>
+    <string name="ui_style_round">кръгъл</string>
+    <string name="ui_style_flat">ъгловат</string>
+    <string name="ui_style_game">като в игрите</string>
+    <string name="ui_style_parts">на части</string>
+    <string name="ui_style_outline">само контур</string>
+    <string name="ui_animation_pulse">пулсира</string>
+    <string name="ui_animation_shake">трепери</string>
+    <string name="ui_animation_jump">скача</string>
+    <string name="ui_animation_blink">мига</string>
+    <string name="ui_animation_swing">люлее се</string>
+    <string name="ui_remove">Премахни</string>
+    <string name="ui_remove_one">само този елемент</string>
+    <string name="ui_remove_all">всички елементи</string>
+    <string name="ui_when">Когато елемент на екрана</string>
+    <string name="ui_event_tapped">е натиснат</string>
+    <string name="ui_event_pressed">е докоснат</string>
+    <string name="ui_event_released">е пуснат</string>
+    <string name="ui_event_changed">е променен</string>
+    <string name="ui_event_time_over">стигне 0</string>
+    <string name="three_graphics">Графика</string>
+    <string name="three_graphics_cartoon">анимационна</string>
+    <string name="three_graphics_realistic">реалистична</string>
+    <string name="three_graphics_best">реалистична, най-добро качество</string>
+</resources>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Zolaq göstər</string>
+    <string name="ui_ring">Halqa göstər</string>
+    <string name="ui_icons">İkonlar göstər</string>
+    <string name="ui_text">Mətn göstər</string>
+    <string name="ui_counter">Sayğac göstər</string>
+    <string name="ui_timer">Geri sayım göstər</string>
+    <string name="ui_button">Düymə göstər</string>
+    <string name="ui_switch">Açar göstər</string>
+    <string name="ui_slider">Sürüşdürücü göstər</string>
+    <string name="ui_panel">Panel göstər</string>
+    <string name="ui_picture">Şəkil göstər</string>
+    <string name="ui_message">Mesaj göstər</string>
+    <string name="ui_element">Ekran elementi</string>
+    <string name="ui_value">Qiymət</string>
+    <string name="ui_maximum">Maksimum</string>
+    <string name="ui_minimum">Minimum</string>
+    <string name="ui_label">Mətn</string>
+    <string name="ui_label_none">mətnsiz</string>
+    <string name="ui_label_both">qiymət və maksimum</string>
+    <string name="ui_label_percent">faiz</string>
+    <string name="ui_hearts">ürəklər</string>
+    <string name="ui_stars">ulduzlar</string>
+    <string name="ui_coins">sikkələr</string>
+    <string name="ui_lightning">ildırımlar</string>
+    <string name="ui_gems">daş-qaşlar</string>
+    <string name="ui_shields">qalxanlar</string>
+    <string name="ui_width">En</string>
+    <string name="ui_seconds">Saniyə</string>
+    <string name="ui_middle">ortada</string>
+    <string name="ui_move">Buraya köçür</string>
+    <string name="ui_set_size">Ölçünü təyin et</string>
+    <string name="ui_set_style">Üslubu təyin et</string>
+    <string name="ui_part_main">əsas rəng</string>
+    <string name="ui_part_border">çərçivə</string>
+    <string name="ui_style_round">dairəvi</string>
+    <string name="ui_style_flat">bucaqlı</string>
+    <string name="ui_style_game">oyunlardakı kimi</string>
+    <string name="ui_style_parts">hissələrlə</string>
+    <string name="ui_style_outline">yalnız kontur</string>
+    <string name="ui_animation_pulse">döyünür</string>
+    <string name="ui_animation_shake">titrəyir</string>
+    <string name="ui_animation_jump">tullanır</string>
+    <string name="ui_animation_blink">yanıb-sönür</string>
+    <string name="ui_animation_swing">yellənir</string>
+    <string name="ui_remove">Sil</string>
+    <string name="ui_remove_one">yalnız bu element</string>
+    <string name="ui_remove_all">bütün elementlər</string>
+    <string name="ui_when">Ekran elementi</string>
+    <string name="ui_event_tapped">toxunulub buraxılanda</string>
+    <string name="ui_event_pressed">basılanda</string>
+    <string name="ui_event_released">buraxılanda</string>
+    <string name="ui_event_changed">dəyişəndə</string>
+    <string name="ui_event_time_over">0 olanda</string>
+    <string name="three_graphics">Qrafika</string>
+    <string name="three_graphics_cartoon">cizgi filmi</string>
+    <string name="three_graphics_realistic">realistik</string>
+    <string name="three_graphics_best">realistik, ən yaxşı keyfiyyət</string>
+</resources>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">پٹی دکھائیں</string>
+    <string name="ui_ring">چھلا دکھائیں</string>
+    <string name="ui_icons">علامات دکھائیں</string>
+    <string name="ui_text">متن دکھائیں</string>
+    <string name="ui_counter">شمار کنندہ دکھائیں</string>
+    <string name="ui_timer">الٹی گنتی دکھائیں</string>
+    <string name="ui_button">بٹن دکھائیں</string>
+    <string name="ui_switch">سوئچ دکھائیں</string>
+    <string name="ui_slider">سلائیڈر دکھائیں</string>
+    <string name="ui_panel">پینل دکھائیں</string>
+    <string name="ui_picture">تصویر دکھائیں</string>
+    <string name="ui_message">پیغام دکھائیں</string>
+    <string name="ui_element">اسکرین کا عنصر</string>
+    <string name="ui_value">قدر</string>
+    <string name="ui_maximum">زیادہ سے زیادہ</string>
+    <string name="ui_minimum">کم سے کم</string>
+    <string name="ui_label">متن</string>
+    <string name="ui_label_none">بغیر متن</string>
+    <string name="ui_label_both">قدر اور زیادہ سے زیادہ</string>
+    <string name="ui_label_percent">فیصد</string>
+    <string name="ui_hearts">دل</string>
+    <string name="ui_stars">ستارے</string>
+    <string name="ui_coins">سکے</string>
+    <string name="ui_lightning">بجلیاں</string>
+    <string name="ui_gems">جواہرات</string>
+    <string name="ui_shields">ڈھالیں</string>
+    <string name="ui_width">چوڑائی</string>
+    <string name="ui_seconds">سیکنڈ</string>
+    <string name="ui_middle">درمیان میں</string>
+    <string name="ui_move">یہاں منتقل کریں</string>
+    <string name="ui_set_size">سائز مقرر کریں</string>
+    <string name="ui_set_style">انداز مقرر کریں</string>
+    <string name="ui_part_main">بنیادی رنگ</string>
+    <string name="ui_part_border">کنارہ</string>
+    <string name="ui_style_round">گول</string>
+    <string name="ui_style_flat">نوکیلا</string>
+    <string name="ui_style_game">گیمز کی طرح</string>
+    <string name="ui_style_parts">حصوں میں</string>
+    <string name="ui_style_outline">صرف خاکہ</string>
+    <string name="ui_animation_pulse">دھڑکتا ہے</string>
+    <string name="ui_animation_shake">کانپتا ہے</string>
+    <string name="ui_animation_jump">اچھلتا ہے</string>
+    <string name="ui_animation_blink">ٹمٹماتا ہے</string>
+    <string name="ui_animation_swing">جھولتا ہے</string>
+    <string name="ui_remove">ہٹائیں</string>
+    <string name="ui_remove_one">صرف یہ عنصر</string>
+    <string name="ui_remove_all">تمام عناصر</string>
+    <string name="ui_when">جب اسکرین کا عنصر</string>
+    <string name="ui_event_tapped">ٹیپ ہو</string>
+    <string name="ui_event_pressed">چھوا جائے</string>
+    <string name="ui_event_released">چھوڑا جائے</string>
+    <string name="ui_event_changed">بدلے</string>
+    <string name="ui_event_time_over">0 تک پہنچے</string>
+    <string name="three_graphics">گرافکس</string>
+    <string name="three_graphics_cartoon">کارٹون</string>
+    <string name="three_graphics_realistic">حقیقت پسندانہ</string>
+    <string name="three_graphics_best">حقیقت پسندانہ، بہترین معیار</string>
+</resources>

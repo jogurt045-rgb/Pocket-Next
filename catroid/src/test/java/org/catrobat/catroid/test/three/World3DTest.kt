@@ -41,6 +41,7 @@ import org.catrobat.catroid.three.World3D
 import org.catrobat.catroid.three.model.Shape
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertSame
@@ -337,14 +338,17 @@ class World3DTest {
         val files = Gdx.files
         Gdx.files = mock(Files::class.java)
         `when`(Gdx.files.classpath(anyString())).thenAnswer { object : FileHandle(it.getArgument<String>(0), Files.FileType.Classpath) {} }
-        val shader = try {
-            Look3D.fragmentShader()
+        val (cartoon, realistic) = try {
+            listOf(false, true).map { Look3D.fragmentShader(it) }
         } finally {
             Gdx.files = files
         }
-        assertEquals(1, Regex("float getOldShadow\\(\\)").findAll(shader).count())
-        assertTrue(shader.lastIndexOf("float getShadow()") > shader.indexOf("float getOldShadow()"))
-        assertTrue(shader.contains("float edge = 1.0 - NdotV;"))
+        listOf(cartoon, realistic).forEach { shader ->
+            assertEquals(1, Regex("float getOldShadow\\(\\)").findAll(shader).count())
+            assertTrue(shader.lastIndexOf("float getShadow()") > shader.indexOf("float getOldShadow()"))
+        }
+        assertTrue(cartoon.contains("float edge = 1.0 - NdotV;"))
+        assertNotEquals(cartoon, realistic)
     }
 
     @Test

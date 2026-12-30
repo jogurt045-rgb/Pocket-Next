@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">பட்டை காட்டு</string>
+    <string name="ui_ring">வளையம் காட்டு</string>
+    <string name="ui_icons">சின்னங்கள் காட்டு</string>
+    <string name="ui_text">உரை காட்டு</string>
+    <string name="ui_counter">எண்ணி காட்டு</string>
+    <string name="ui_timer">இறங்கு எண்ணிக்கை காட்டு</string>
+    <string name="ui_button">பொத்தான் காட்டு</string>
+    <string name="ui_switch">சுவிட்ச் காட்டு</string>
+    <string name="ui_slider">நகர்த்தி காட்டு</string>
+    <string name="ui_panel">பலகம் காட்டு</string>
+    <string name="ui_picture">படம் காட்டு</string>
+    <string name="ui_message">செய்தி காட்டு</string>
+    <string name="ui_element">திரை உறுப்பு</string>
+    <string name="ui_value">மதிப்பு</string>
+    <string name="ui_maximum">அதிகபட்சம்</string>
+    <string name="ui_minimum">குறைந்தபட்சம்</string>
+    <string name="ui_label">உரை</string>
+    <string name="ui_label_none">உரை இல்லை</string>
+    <string name="ui_label_both">மதிப்பும் அதிகபட்சமும்</string>
+    <string name="ui_label_percent">சதவீதம்</string>
+    <string name="ui_hearts">இதயங்கள்</string>
+    <string name="ui_stars">நட்சத்திரங்கள்</string>
+    <string name="ui_coins">நாணயங்கள்</string>
+    <string name="ui_lightning">மின்னல்கள்</string>
+    <string name="ui_gems">ரத்தினங்கள்</string>
+    <string name="ui_shields">கேடயங்கள்</string>
+    <string name="ui_width">அகலம்</string>
+    <string name="ui_seconds">வினாடிகள்</string>
+    <string name="ui_middle">நடுவில்</string>
+    <string name="ui_move">இங்கே நகர்த்து</string>
+    <string name="ui_set_size">அளவை அமை</string>
+    <string name="ui_set_style">பாணியை அமை</string>
+    <string name="ui_part_main">முதன்மை நிறம்</string>
+    <string name="ui_part_border">விளிம்பு</string>
+    <string name="ui_style_round">வட்டமானது</string>
+    <string name="ui_style_flat">கோணமானது</string>
+    <string name="ui_style_game">விளையாட்டுகளில் போல</string>
+    <string name="ui_style_parts">பகுதிகளாக</string>
+    <string name="ui_style_outline">வெளிக்கோடு மட்டும்</string>
+    <string name="ui_animation_pulse">துடிக்கிறது</string>
+    <string name="ui_animation_shake">நடுங்குகிறது</string>
+    <string name="ui_animation_jump">குதிக்கிறது</string>
+    <string name="ui_animation_blink">மினுமினுக்கிறது</string>
+    <string name="ui_animation_swing">ஆடுகிறது</string>
+    <string name="ui_remove">நீக்கு</string>
+    <string name="ui_remove_one">இந்த உறுப்பு மட்டும்</string>
+    <string name="ui_remove_all">எல்லா உறுப்புகளும்</string>
+    <string name="ui_when">திரை உறுப்பு</string>
+    <string name="ui_event_tapped">தட்டப்படும்போது</string>
+    <string name="ui_event_pressed">தொடப்படும்போது</string>
+    <string name="ui_event_released">விடப்படும்போது</string>
+    <string name="ui_event_changed">மாற்றப்படும்போது</string>
+    <string name="ui_event_time_over">0 ஆகும்போது</string>
+    <string name="three_graphics">வரைகலை</string>
+    <string name="three_graphics_cartoon">கார்ட்டூன்</string>
+    <string name="three_graphics_realistic">யதார்த்தமான</string>
+    <string name="three_graphics_best">யதார்த்தமான, சிறந்த தரம்</string>
+</resources>

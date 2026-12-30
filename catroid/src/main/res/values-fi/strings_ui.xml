@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">Näytä palkki</string>
+    <string name="ui_ring">Näytä rengas</string>
+    <string name="ui_icons">Näytä kuvakkeet</string>
+    <string name="ui_text">Näytä teksti</string>
+    <string name="ui_counter">Näytä laskuri</string>
+    <string name="ui_timer">Näytä lähtölaskenta</string>
+    <string name="ui_button">Näytä painike</string>
+    <string name="ui_switch">Näytä kytkin</string>
+    <string name="ui_slider">Näytä liukusäädin</string>
+    <string name="ui_panel">Näytä paneeli</string>
+    <string name="ui_picture">Näytä kuva</string>
+    <string name="ui_message">Näytä viesti</string>
+    <string name="ui_element">Näytön osa</string>
+    <string name="ui_value">Arvo</string>
+    <string name="ui_maximum">Enimmäisarvo</string>
+    <string name="ui_minimum">Vähimmäisarvo</string>
+    <string name="ui_label">Teksti</string>
+    <string name="ui_label_none">ei tekstiä</string>
+    <string name="ui_label_both">arvo ja enimmäisarvo</string>
+    <string name="ui_label_percent">prosentti</string>
+    <string name="ui_hearts">sydämet</string>
+    <string name="ui_stars">tähdet</string>
+    <string name="ui_coins">kolikot</string>
+    <string name="ui_lightning">salamat</string>
+    <string name="ui_gems">jalokivet</string>
+    <string name="ui_shields">kilvet</string>
+    <string name="ui_width">Leveys</string>
+    <string name="ui_seconds">Sekunnit</string>
+    <string name="ui_middle">keskellä</string>
+    <string name="ui_move">Siirrä kohtaan</string>
+    <string name="ui_set_size">Aseta koko</string>
+    <string name="ui_set_style">Aseta tyyli</string>
+    <string name="ui_part_main">pääväri</string>
+    <string name="ui_part_border">reunus</string>
+    <string name="ui_style_round">pyöreä</string>
+    <string name="ui_style_flat">kulmikas</string>
+    <string name="ui_style_game">kuin peleissä</string>
+    <string name="ui_style_parts">osissa</string>
+    <string name="ui_style_outline">vain ääriviiva</string>
+    <string name="ui_animation_pulse">sykkii</string>
+    <string name="ui_animation_shake">tärisee</string>
+    <string name="ui_animation_jump">hyppii</string>
+    <string name="ui_animation_blink">vilkkuu</string>
+    <string name="ui_animation_swing">keinuu</string>
+    <string name="ui_remove">Poista</string>
+    <string name="ui_remove_one">vain tämä osa</string>
+    <string name="ui_remove_all">kaikki osat</string>
+    <string name="ui_when">Kun näytön osaa</string>
+    <string name="ui_event_tapped">napautetaan</string>
+    <string name="ui_event_pressed">kosketetaan</string>
+    <string name="ui_event_released">ei enää kosketa</string>
+    <string name="ui_event_changed">muutetaan</string>
+    <string name="ui_event_time_over">on 0</string>
+    <string name="three_graphics">Grafiikka</string>
+    <string name="three_graphics_cartoon">piirretty</string>
+    <string name="three_graphics_realistic">realistinen</string>
+    <string name="three_graphics_best">realistinen, paras laatu</string>
+</resources>

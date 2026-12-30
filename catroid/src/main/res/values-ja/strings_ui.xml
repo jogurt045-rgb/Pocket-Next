@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="ui_bar">バーを表示</string>
+    <string name="ui_ring">リングを表示</string>
+    <string name="ui_icons">アイコンを表示</string>
+    <string name="ui_text">テキストを表示</string>
+    <string name="ui_counter">カウンターを表示</string>
+    <string name="ui_timer">カウントダウンを表示</string>
+    <string name="ui_button">ボタンを表示</string>
+    <string name="ui_switch">スイッチを表示</string>
+    <string name="ui_slider">スライダーを表示</string>
+    <string name="ui_panel">パネルを表示</string>
+    <string name="ui_picture">画像を表示</string>
+    <string name="ui_message">メッセージを表示</string>
+    <string name="ui_element">画面の要素</string>
+    <string name="ui_value">値</string>
+    <string name="ui_maximum">最大</string>
+    <string name="ui_minimum">最小</string>
+    <string name="ui_label">テキスト</string>
+    <string name="ui_label_none">テキストなし</string>
+    <string name="ui_label_both">値と最大</string>
+    <string name="ui_label_percent">パーセント</string>
+    <string name="ui_hearts">ハート</string>
+    <string name="ui_stars">星</string>
+    <string name="ui_coins">コイン</string>
+    <string name="ui_lightning">稲妻</string>
+    <string name="ui_gems">宝石</string>
+    <string name="ui_shields">盾</string>
+    <string name="ui_width">幅</string>
+    <string name="ui_seconds">秒</string>
+    <string name="ui_middle">中央</string>
+    <string name="ui_move">次へ移動</string>
+    <string name="ui_set_size">大きさを設定</string>
+    <string name="ui_set_style">スタイルを設定</string>
+    <string name="ui_part_main">メインの色</string>
+    <string name="ui_part_border">枠</string>
+    <string name="ui_style_round">丸い</string>
+    <string name="ui_style_flat">角ばった</string>
+    <string name="ui_style_game">ゲーム風</string>
+    <string name="ui_style_parts">分割</string>
+    <string name="ui_style_outline">輪郭だけ</string>
+    <string name="ui_animation_pulse">脈打つ</string>
+    <string name="ui_animation_shake">震える</string>
+    <string name="ui_animation_jump">跳ねる</string>
+    <string name="ui_animation_blink">点滅する</string>
+    <string name="ui_animation_swing">揺れる</string>
+    <string name="ui_remove">削除</string>
+    <string name="ui_remove_one">この要素だけ</string>
+    <string name="ui_remove_all">すべての要素</string>
+    <string name="ui_when">画面の要素が次のとき</string>
+    <string name="ui_event_tapped">タップされた</string>
+    <string name="ui_event_pressed">触れられた</string>
+    <string name="ui_event_released">離された</string>
+    <string name="ui_event_changed">変更された</string>
+    <string name="ui_event_time_over">0になった</string>
+    <string name="three_graphics">グラフィック</string>
+    <string name="three_graphics_cartoon">アニメ風</string>
+    <string name="three_graphics_realistic">リアル</string>
+    <string name="three_graphics_best">リアル、最高品質</string>
+</resources>

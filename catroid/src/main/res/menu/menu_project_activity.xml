@@ -78,6 +78,11 @@
         app:showAsAction="never"
         android:icon="@drawable/ic_three_pos"/>
     <item
+        android:id="@+id/tutorial"
+        android:title="@string/tutorial"
+        app:showAsAction="never"
+        android:icon="@drawable/ic_main_menu_help" />
+    <item
         android:id="@+id/project_options"
         android:title="@string/project_options"
         app:showAsAction="never"

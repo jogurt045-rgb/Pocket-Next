@@ -49,4 +49,8 @@
         android:id="@+id/project_files"
         android:title="@string/project_files"
         app:showAsAction="never" />
+    <item
+        android:id="@+id/tutorial"
+        android:title="@string/tutorial"
+        app:showAsAction="never" />
 </menu>

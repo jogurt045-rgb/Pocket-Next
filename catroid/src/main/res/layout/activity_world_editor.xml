@@ -29,6 +29,11 @@
 
     <include layout="@layout/toolbar" />
 
+    <include
+        android:id="@+id/guide"
+        layout="@layout/editor_guide"
+        android:visibility="gone" />
+
     <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -39,15 +44,30 @@
             android:layout_width="match_parent"
             android:layout_height="match_parent" />
 
-        <TextView
+        <LinearLayout
             android:id="@+id/world_hint"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:gravity="center"
-            android:padding="24dp"
-            android:text="@string/three_hint"
-            android:textColor="@color/md_on_surface"
-            android:textSize="?attr/large" />
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="@string/three_hint"
+                android:textColor="@color/md_on_surface"
+                android:textSize="?attr/large" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/show_me"
+                style="@style/Widget.Material3Expressive.Button.TonalButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/tutorial_show_me" />
+        </LinearLayout>
 
         <com.google.android.material.chip.Chip
             android:id="@+id/selected_object"

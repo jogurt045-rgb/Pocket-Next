@@ -38,6 +38,7 @@ import org.catrobat.catroid.stage.three.ModelProblems
 import org.catrobat.catroid.three.Placement
 import org.catrobat.catroid.three.SceneContent
 import org.catrobat.catroid.three.editor.Editor3D
+import org.catrobat.catroid.three.editor.EditorLook
 import org.catrobat.catroid.three.editor.EditorState
 
 /** The part of the 3D editor that is drawn by the graphics chip. */
@@ -50,6 +51,7 @@ class WorldEditorFragment : AndroidFragmentApplication() {
         /** The only object that can be moved, if not everything can be edited. */
         val pinned: Placement? get() = null
         fun onEditorChanged(state: EditorState, content: SceneContent)
+        fun onEditorLook(look: EditorLook) = Unit
         fun onProblem(problem: org.catrobat.catroid.three.model.ModelException.Problem?, detail: String)
     }
 
@@ -78,7 +80,7 @@ class WorldEditorFragment : AndroidFragmentApplication() {
         override fun create() {
             val problems = ModelProblems { _, problem, detail -> host.onProblem(problem, detail) }
             val models = ModelLibrary(ProjectFiles.ofCurrentProject(), problems).also { library = it }
-            editor = Editor3D(models, host.startContent, host.editorBackground) { state ->
+            editor = Editor3D(models, host.startContent, host.editorBackground, host::onEditorLook) { state ->
                 editor?.let { host.onEditorChanged(state, it.content()) }
             }.also {
                 Gdx.input.inputProcessor = it

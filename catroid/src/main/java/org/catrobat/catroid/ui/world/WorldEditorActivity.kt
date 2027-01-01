@@ -22,6 +22,7 @@
  */
 package org.catrobat.catroid.ui.world
 
+import android.content.Context
 import android.content.Intent
 import android.graphics.drawable.Drawable
 import android.os.Bundle
@@ -48,11 +49,14 @@ import org.catrobat.catroid.three.SceneContent
 import org.catrobat.catroid.three.SceneFile
 import org.catrobat.catroid.three.editor.EditMode
 import org.catrobat.catroid.three.editor.Editor3D
+import org.catrobat.catroid.three.editor.EditorLook
 import org.catrobat.catroid.three.editor.EditorState
 import org.catrobat.catroid.three.model.ModelException
 import org.catrobat.catroid.three.model.Shape
 import org.catrobat.catroid.ui.BaseActivity
 import org.catrobat.catroid.ui.ProjectFilesActivity
+import org.catrobat.catroid.ui.tutorial.EditorGuide
+import org.catrobat.catroid.ui.tutorial.TutorialActivity
 import org.catrobat.catroid.utils.ToastUtil
 import org.catrobat.catroid.utils.setVisibleOrGone
 import org.catrobat.paintroid.colorpicker.ColorPickerDialog
@@ -66,7 +70,13 @@ import java.util.Locale
 open class WorldEditorActivity : BaseActivity(), WorldEditorFragment.Host {
     private val projectManager: ProjectManager by inject()
     private lateinit var binding: ActivityWorldEditorBinding
-    private lateinit var directory: File
+
+    /** Nothing is saved without a directory. */
+    private var directory: File? = null
+
+    /** In the practice one tries the editor out, and nothing of a project is changed. */
+    private val isPractice get() = intent.getBooleanExtra(EXTRA_PRACTICE, false)
+    private var guide: EditorGuide? = null
     private var state = EditorState()
 
     /** What was changed since the last time it was saved. */
@@ -80,22 +90,25 @@ open class WorldEditorActivity : BaseActivity(), WorldEditorFragment.Host {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(null)
-        val scene = projectManager.currentlyEditedScene
-        if (isFinishing || projectManager.currentProject == null || scene == null) {
+        val scene = projectManager.currentlyEditedScene.takeUnless { isPractice }
+        if (isFinishing || !isPractice && (projectManager.currentProject == null || scene == null)) {
             finish()
             return
         }
-        directory = scene.directory
-        startContent = SceneFile(directory).load()
+        directory = scene?.directory
+        startContent = scene?.let { SceneFile(it.directory).load() } ?: SceneContent(sky = SKY.cpy())
         binding = ActivityWorldEditorBinding.inflate(layoutInflater)
         setContentView(binding.root)
         setSupportActionBar(findViewById(R.id.toolbar))
         supportActionBar?.setDisplayHomeAsUpEnabled(true)
-        supportActionBar?.setTitle(R.string.three_editor)
-        supportActionBar?.subtitle = scene.name.takeIf { projectManager.currentProject.sceneList.size > 1 }
+        supportActionBar?.setTitle(if (isPractice) R.string.tutorial_practice_title else R.string.three_editor)
+        supportActionBar?.subtitle = scene?.name?.takeIf { projectManager.currentProject.sceneList.size > 1 }
         setUpButtons()
         show(state)
         showEditor()
+        if (isPractice) {
+            guide = EditorGuide(binding.guide, binding.root, startContent)
+        }
     }
 
     protected open fun showEditor() {
@@ -119,6 +132,7 @@ open class WorldEditorActivity : BaseActivity(), WorldEditorFragment.Host {
                 edit { it.mode = mode }
             }
         }
+        binding.showMe.setOnClickListener { startActivity(practice(this)) }
         binding.modeSize.text = getString(R.string.formula_editor_object_size).capitalized()
         binding.snapToGrid.addOnCheckedChangeListener { _, isChecked -> edit { it.isSnapping = isChecked } }
         binding.dropObject.setOnClickListener { edit(Editor3D::drop) }
@@ -138,12 +152,18 @@ open class WorldEditorActivity : BaseActivity(), WorldEditorFragment.Host {
         }
         isFirstChange = false
         show(state)
+        guide?.onChanged(content, state.canRedo)
+    }
+
+    override fun onEditorLook(look: EditorLook) {
+        val guide = guide ?: return
+        runOnUiThread { if (look == EditorLook.TURNED) guide.onTurned() else guide.onZoomed() }
     }
 
     fun show(state: EditorState) {
         this.state = state
         val selected = state.selected
-        binding.worldHint.setVisibleOrGone(state.ids.isEmpty())
+        binding.worldHint.setVisibleOrGone(state.ids.isEmpty() && !isPractice)
         binding.selectedObject.setVisibleOrGone(state.ids.isNotEmpty())
         binding.selectedObject.text = selected?.id ?: "…"
         listOf(binding.dropObject, binding.duplicateObject, binding.deleteObject, binding.editObject).forEach {
@@ -192,7 +212,7 @@ open class WorldEditorActivity : BaseActivity(), WorldEditorFragment.Host {
             Choice(name, R.drawable.ic_three_pos) { edit { it.add(Appearance(shape), name) } }
         }
         val more = Choice(getString(R.string.project_files), R.drawable.ic_plus, ::showProjectFiles)
-        choose(R.string.three_add, files + shapes + more)
+        choose(R.string.three_add, files + shapes + listOfNotNull(more.takeUnless { isPractice }))
     }
 
     private fun nameOf(shape: Shape) = when (shape) {
@@ -236,6 +256,7 @@ open class WorldEditorActivity : BaseActivity(), WorldEditorFragment.Host {
             isEnabled = state.canRedo
             setIcon(if (state.canRedo) R.drawable.icon_redo else R.drawable.icon_redo_disabled)
         }
+        listOf(R.id.project_files, R.id.tutorial).forEach { menu.findItem(it).isVisible = !isPractice }
         return super.onPrepareOptionsMenu(menu)
     }
 
@@ -248,6 +269,7 @@ open class WorldEditorActivity : BaseActivity(), WorldEditorFragment.Host {
             R.id.three_show_all -> edit(Editor3D::showStart)
             R.id.three_sky -> changeSky()
             R.id.project_files -> showProjectFiles()
+            R.id.tutorial -> startActivity(TutorialActivity.intent(this, true))
             else -> return super.onOptionsItemSelected(item)
         }
         return true
@@ -263,8 +285,14 @@ open class WorldEditorActivity : BaseActivity(), WorldEditorFragment.Host {
         super.onPause()
     }
 
+    override fun onDestroy() {
+        guide?.close()
+        super.onDestroy()
+    }
+
     private fun save() {
         val content = unsaved ?: return
+        val directory = directory ?: return
         try {
             SceneFile(directory).save(content)
             unsaved = null
@@ -275,10 +303,15 @@ open class WorldEditorActivity : BaseActivity(), WorldEditorFragment.Host {
         }
     }
 
-    private companion object {
-        const val INACTIVE = 0.4f
-        val SKY: Color = Color.valueOf("87CEEB")
-        val TAG: String = WorldEditorActivity::class.java.simpleName
+    companion object {
+        private const val INACTIVE = 0.4f
+        private const val EXTRA_PRACTICE = "practice"
+        private val SKY: Color = Color.valueOf("87CEEB")
+        private val TAG: String = WorldEditorActivity::class.java.simpleName
+
+        /** An empty world with hints that lead through the editor. */
+        fun practice(context: Context): Intent =
+            Intent(context, WorldEditorActivity::class.java).putExtra(EXTRA_PRACTICE, true)
     }
 }
 

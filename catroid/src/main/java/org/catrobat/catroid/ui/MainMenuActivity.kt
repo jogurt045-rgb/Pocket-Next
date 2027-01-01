@@ -57,6 +57,7 @@ import org.catrobat.catroid.ui.dialogs.TermsOfUseDialogFragment
 import org.catrobat.catroid.ui.recyclerview.dialog.AboutDialogFragment
 import org.catrobat.catroid.ui.recyclerview.fragment.MainMenuFragment
 import org.catrobat.catroid.ui.settingsfragments.SettingsFragment
+import org.catrobat.catroid.ui.tutorial.TutorialActivity
 import org.catrobat.catroid.utils.FileMetaDataExtractor
 import org.catrobat.catroid.utils.ScreenValueHandler
 import org.catrobat.catroid.utils.ToastUtil
@@ -229,6 +230,7 @@ class MainMenuActivity : BaseCastActivity(), ProjectLoadListener {
                 supportFragmentManager,
                 AboutDialogFragment.TAG
             )
+            R.id.tutorial -> startActivity(TutorialActivity.intent(this, false))
             R.id.settings -> startActivity(Intent(this, SettingsActivity::class.java))
             R.id.menu_help -> startActivity(
                 Intent(

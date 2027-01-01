@@ -55,12 +55,16 @@ data class EditorState(
     val canRedo: Boolean = false
 )
 
+/** How the user changed the view: with one finger around the scene, or with two to another place or nearer. */
+enum class EditorLook { TURNED, MOVED }
+
 /**
  * The editor in which 3D objects are placed with the fingers. One finger moves the selected object or turns
  * the camera, two fingers move the camera and bring it nearer. Everything here runs on the thread that draws.
  */
 class Editor3D(
-    models: ModelSource, content: SceneContent, private val background: Color, private val onChange: (EditorState) -> Unit
+    models: ModelSource, content: SceneContent, private val background: Color,
+    private val onLook: (EditorLook) -> Unit = {}, private val onChange: (EditorState) -> Unit
 ) : InputAdapter(), Disposable {
     val world = World3D(models)
     var mode = EditMode.MOVE
@@ -419,11 +423,13 @@ class Editor3D(
             edit(point)
         } else if (fingers.size == 1) {
             camera.orbit((point.x - finger.x) / height, (point.y - finger.y) / height)
+            onLook(EditorLook.TURNED)
         } else {
             wasMoved = true
             val other = fingers.entries.first { it.key != pointer }.value
             camera.pan((point.x - finger.x) / height / 2, (point.y - finger.y) / height / 2)
             camera.zoom(point.dst(other).coerceAtLeast(1f) / finger.dst(other).coerceAtLeast(1f))
+            onLook(EditorLook.MOVED)
         }
         finger.set(point)
         return true

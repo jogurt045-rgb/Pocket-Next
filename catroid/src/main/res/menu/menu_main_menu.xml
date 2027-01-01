@@ -36,6 +36,11 @@
         app:showAsAction="ifRoom" />
 
     <item
+        android:id="@+id/tutorial"
+        android:title="@string/tutorial"
+        app:showAsAction="never"
+        android:icon="@drawable/ic_main_menu_help" />
+    <item
         android:id="@+id/menu_rate_app"
         android:title="@string/main_menu_rate_app"
         app:showAsAction="never"

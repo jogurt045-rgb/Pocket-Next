@@ -55,7 +55,7 @@
     <string name="tutorial_game_box">جعبه %1$d</string>
     <string name="tutorial_game_score">امتیاز</string>
     <string name="tutorial_game_note_start">شیءها در ویرایشگر 3D چیده شده‌اند. این بلوک‌ها به قهرمان جان می‌دهند.</string>
-    <string name="tutorial_game_note_jump">ضربه کنار دستهٔ بازی قهرمان را می‌پراند.</string>
+    <string name="tutorial_game_note_jump">ضربه کنار دستهٔ حرکت قهرمان را می‌پراند.</string>
     <string name="tutorial_game_note_coin">صبر می‌کند تا قهرمان به سکه برسد، سپس سکه ناپدید می‌شود.</string>
     <string name="tutorial_world">جهان 3D چیست؟</string>
     <string name="tutorial_world_summary">محورها، اندازه‌ها و جای همه چیز</string>
@@ -131,10 +131,10 @@
     <string name="tutorial_motion_1_text">آسانسور یا در در چند ثانیه به جای تازه می‌لغزد. «%1$s» به سویی می‌رود که شیء نگاه می‌کند. «%2$s» را در حلقه بگذار تا سکه بچرخد.</string>
     <string name="tutorial_motion_2">افتادن و پریدن</string>
     <string name="tutorial_motion_2_text">قهرمان رفتار «%1$s» و زمین‌ها و جعبه‌ها «%2$s» لازم دارند. قهرمان فقط وقتی روی چیزی ایستاده می‌پرد. هیچ چیز زیر y 0 نمی‌افتد.</string>
-    <string name="tutorial_joystick">دستهٔ بازی</string>
+    <string name="tutorial_joystick">دستهٔ حرکت</string>
     <string name="tutorial_joystick_summary">راه رفتن و نشانه‌گیری</string>
     <string name="tutorial_joystick_1">راه رفتن</string>
-    <string name="tutorial_joystick_1_text">یک بلوک کافی است، فقط یک بار در آغاز و نه در حلقه. دستهٔ بازی خودش پیدا می‌شود. قهرمان به سویی که هل می‌دهی می‌رود و به همان سو می‌چرخد.</string>
+    <string name="tutorial_joystick_1_text">یک بلوک کافی است، فقط یک بار در آغاز و نه در حلقه. دستهٔ حرکت خودش پیدا می‌شود. قهرمان به سویی که هل می‌دهی می‌رود و به همان سو می‌چرخد.</string>
     <string name="tutorial_joystick_2">نشانه‌گیری با دستهٔ دیگر</string>
     <string name="tutorial_joystick_2_text">با دستهٔ دوم قهرمان می‌تواند به یک سو برود و به سوی دیگر نگاه کند. بازی‌های تیراندازی همین‌طورند.</string>
     <string name="tutorial_animation">پویانمایی‌ها</string>
@@ -150,7 +150,7 @@
     <string name="tutorial_camera_2">از بالا</string>
     <string name="tutorial_camera_2_text">نمای بسیاری از بازی‌های میدانی همین است. شیب تعیین می‌کند چقدر از کنار دیده شود.</string>
     <string name="tutorial_camera_3">بگذار دوربین بچرخد</string>
-    <string name="tutorial_camera_3_text">در بازی دوربین با انگشت یا دستهٔ بازی می‌چرخد.</string>
+    <string name="tutorial_camera_3_text">در بازی دوربین با انگشت یا دستهٔ حرکت می‌چرخد.</string>
     <string name="tutorial_beauty">گرافیک زیبا</string>
     <string name="tutorial_beauty_summary">نور، سایه و واقع‌نمایی</string>
     <string name="tutorial_beauty_1">نور و سایه</string>
@@ -174,7 +174,7 @@
     <string name="tutorial_game">اولین بازی 3D تو</string>
     <string name="tutorial_game_summary">نمونه‌ای آماده که می‌توانی تغییرش دهی</string>
     <string name="tutorial_game_1">چه چیزهایی دارد</string>
-    <string name="tutorial_game_1_text">قهرمانی با دستهٔ بازی، جعبه‌هایی برای پریدن، پنج سکه و امتیاز. دکمهٔ پایین آن را به شکل پروژهٔ تازه می‌سازد.</string>
+    <string name="tutorial_game_1_text">قهرمانی با دستهٔ حرکت، جعبه‌هایی برای پریدن، پنج سکه و امتیاز. دکمهٔ پایین آن را به شکل پروژهٔ تازه می‌سازد.</string>
     <string name="tutorial_game_2">مال خودت کن</string>
     <string name="tutorial_game_2_text">اول بازی کن. بعد «%1$s» را باز کن و جعبه‌ها را جابه‌جا کن، سکه اضافه کن یا مدل خودت را جای قهرمان بگذار. به بلوک‌ها نگاه کن تا ببینی چطور کار می‌کند.</string>
 </resources>

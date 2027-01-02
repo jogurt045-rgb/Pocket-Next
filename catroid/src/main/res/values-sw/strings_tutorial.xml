@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">Mafunzo ya 3D</string>
+    <string name="tutorial_intro">Jifunze hatua kwa hatua kutengeneza michezo ya 3D. Anza na somo la kwanza au fungua unalohitaji.</string>
+    <string name="tutorial_progress">Masomo yaliyokamilika: %1$d kati ya %2$d</string>
+    <string name="tutorial_practice">Fanya mazoezi katika kihariri cha 3D</string>
+    <string name="tutorial_practice_summary">Unafanya kila kitu mwenyewe na programu inaonyesha hatua inayofuata. Miradi yako inabaki ilivyo.</string>
+    <string name="tutorial_practice_title">Mazoezi</string>
+    <string name="tutorial_show_me">Nionyeshe jinsi</string>
+    <string name="tutorial_page">Hatua %1$d kati ya %2$d</string>
+    <string name="tutorial_done">Somo limekamilika</string>
+    <string name="tutorial_back">Rudi</string>
+    <string name="tutorial_create_game">Tengeneza mchezo wa mfano</string>
+    <string name="tutorial_game_error">Mchezo wa mfano haukuweza kutengenezwa.</string>
+    <string name="tutorial_close">Funga vidokezo</string>
+    <string name="tutorial_guide_add">Gusa + na uchague “%1$s”.</string>
+    <string name="tutorial_guide_look">Tazama pande zote: buruta kidole kimoja kando ya mchemraba.</string>
+    <string name="tutorial_guide_zoom">Weka vidole viwili kwenye skrini. Vitenganishe ili kusogea karibu, visogeze vyote ili kuhamisha mwonekano.</string>
+    <string name="tutorial_guide_move">Buruta mchemraba sakafuni, au vuta mshale wake mwekundu au wa bluu.</string>
+    <string name="tutorial_guide_raise">Sasa vuta mshale wa kijani: mchemraba unapanda.</string>
+    <string name="tutorial_guide_turn">Gusa “%1$s” na uburute mojawapo ya pete za rangi.</string>
+    <string name="tutorial_guide_size">Gusa “%1$s” na uburute mchemraba juu au chini.</string>
+    <string name="tutorial_guide_copy">Gusa kitufe cha “%1$s” chini. Mchemraba wa pili unaonekana.</string>
+    <string name="tutorial_guide_exact">Gusa penseli chini. Kwenye “%1$s” chagua “%2$s” na uhifadhi.</string>
+    <string name="tutorial_guide_undo">Umekosea? Gusa mshale wa kutendua juu.</string>
+    <string name="tutorial_guide_end">Vizuri sana! Sasa unaweza kujenga ulimwengu wako wa 3D. Endelea kujaribu hapa au rudi.</string>
+    <string name="tutorial_legend_undo">Tendua na rudia</string>
+    <string name="tutorial_legend_exact">Thamani kamili</string>
+    <string name="tutorial_game_name">Mchezo wangu wa kwanza wa 3D</string>
+    <string name="tutorial_game_hero">Shujaa</string>
+    <string name="tutorial_game_coins">Sarafu</string>
+    <string name="tutorial_game_coin">Sarafu %1$d</string>
+    <string name="tutorial_game_box">Sanduku %1$d</string>
+    <string name="tutorial_game_score">Alama</string>
+    <string name="tutorial_game_note_start">Vitu vimewekwa katika kihariri cha 3D. Vipande hivi vinampa shujaa uhai.</string>
+    <string name="tutorial_game_note_jump">Kugusa kando ya kijiti kunamfanya shujaa aruke.</string>
+    <string name="tutorial_game_note_coin">Inasubiri hadi shujaa aguse sarafu, kisha sarafu inatoweka.</string>
+    <string name="tutorial_world">Ulimwengu wa 3D ni nini?</string>
+    <string name="tutorial_world_summary">Mihimili, ukubwa na mahali pa kila kitu</string>
+    <string name="tutorial_world_1">Nambari tatu kwa kila mahali</string>
+    <string name="tutorial_world_1_text">x huenda kulia, y juu na z kuelekea kwako. Sakafu ni pale y ni 0. Katika kihariri chote x ni nyekundu, y kijani na z bluu.</string>
+    <string name="tutorial_world_2">Ni kubwa kiasi gani?</string>
+    <string formatted="false" name="tutorial_world_2_text">Mraba mmoja wa gridi ni kizio 1. Mchemraba wa ukubwa wa 100 % ni vizio 2. Modeli zako pia hurekebishwa: upande mrefu zaidi unakuwa vizio 2, bila kujali faili inasema nini.</string>
+    <string name="tutorial_world_3">Mahali pa kuipata</string>
+    <string name="tutorial_world_3_text">Fungua mradi na uguse nukta tatu juu. Huko kuna “%1$s” na “%2$s”. Vipande viko katika kategoria ya “%3$s”.</string>
+    <string name="tutorial_files">Leta modeli</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX na OBJ katika faili za mradi</string>
+    <string name="tutorial_files_1">Faili zipi zinafanya kazi?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX na OBJ. GLB ndiyo rahisi zaidi: umbo, rangi na uhuishaji viko katika faili moja. Blender na programu nyingi za 3D zinaweza kuitoa.</string>
+    <string name="tutorial_files_2">Ongeza faili</string>
+    <string name="tutorial_files_2_text">Katika mradi gusa nukta tatu, kisha “%1$s”, kisha “%2$s”. Chagua modeli kwenye simu yako.</string>
+    <string name="tutorial_files_3">Modeli zenye faili nyingi</string>
+    <string name="tutorial_files_3_text">Modeli za GLTF na OBJ mara nyingi zina faili zaidi, kama .bin, .mtl na picha. Zichague zote pamoja: shikilia ya kwanza, kisha gusa nyingine. Bila hizo modeli haina rangi au haifunguki.</string>
+    <string name="tutorial_files_4">Kila faili ina ID</string>
+    <string name="tutorial_files_4_text">ID ni jina fupi ambalo vipande hutumia kupata faili, kama “shujaa”. Gusa faili ili kubadilisha au kunakili ID yake.</string>
+    <string name="tutorial_files_5">Toleo bora la modeli yako</string>
+    <string name="tutorial_files_5_text">Gusa faili na uchague “%1$s”. ID inabaki ileile, hivyo modeli mpya inaonekana kila mahali na huhitaji kubadilisha kipande chochote.</string>
+    <string name="tutorial_editor">Kihariri cha 3D</string>
+    <string name="tutorial_editor_summary">Fungua, ongeza vitu na utazame pande zote</string>
+    <string name="tutorial_editor_1">Fungua kihariri</string>
+    <string name="tutorial_editor_1_text">Katika mradi gusa nukta tatu, kisha “%1$s”. Kila onyesho lina ulimwengu wake wa 3D. Huhitaji kuhifadhi: hufanyika unapotoka kwenye kihariri.</string>
+    <string name="tutorial_editor_2">Ongeza kitu</string>
+    <string name="tutorial_editor_2_text">Gusa +. Juu ya orodha kuna modeli zako za faili za mradi, chini kuna maumbo rahisi: “%1$s”, “%2$s”, “%3$s”, “%4$s” na “%5$s”.</string>
+    <string name="tutorial_editor_3">Tazama pande zote</string>
+    <string name="tutorial_editor_3_text">Buruta kidole kimoja mahali patupu ili kuzungusha mwonekano.</string>
+    <string name="tutorial_editor_4">Karibu na mbali</string>
+    <string name="tutorial_editor_4_text">Tenganisha vidole viwili ili kusogea karibu, vibane ili kwenda mbali. Visogeze pamoja ili kuhamisha mwonekano.</string>
+    <string name="tutorial_editor_5">Chagua kitu</string>
+    <string name="tutorial_editor_5_text">Gusa kitu nacho kinapata fremu ya njano. Kikiwa kimefichwa au kiko mbali, gusa jina juu kushoto na ukichague kwenye orodha. Mwonekano unakiendea.</string>
+    <string name="tutorial_place">Weka vitu kwa vidole vyako</string>
+    <string name="tutorial_place_summary">Sogeza, zungusha, badilisha ukubwa, nakili</string>
+    <string name="tutorial_place_1">Sogeza</string>
+    <string name="tutorial_place_1_text">Buruta kitu kilichochaguliwa nacho kinateleza sakafuni. Mshale hukisogeza upande mmoja tu. Mshale wa kijani hukiinua.</string>
+    <string name="tutorial_place_2">Zungusha</string>
+    <string name="tutorial_place_2_text">Gusa “%1$s” na uburute pete. Au buruta kitu chenyewe kando, kinazunguka kama kwenye sahani.</string>
+    <string name="tutorial_place_3">Badilisha ukubwa</string>
+    <string name="tutorial_place_3_text">Gusa “%1$s” na uburute kitu juu ili kukikuza na chini ili kukipunguza.</string>
+    <string name="tutorial_place_4">Vitufe muhimu</string>
+    <string name="tutorial_place_4_text">Vitufe hivi viko chini ya kihariri, mishale ya kutendua iko juu.</string>
+    <string name="tutorial_place_5">Jenga haraka</string>
+    <string name="tutorial_place_5_text">Tengeneza mti mmoja au kipande cha ukuta na ukinakili. Gridi ikiwa imewashwa vipande vinalingana kabisa. Zima gridi kwa miondoko midogo sana.</string>
+    <string name="tutorial_exact">Majina, rangi na tabia</string>
+    <string name="tutorial_exact_summary">Kila kitu nyuma ya penseli</string>
+    <string name="tutorial_exact_1">Penseli</string>
+    <string name="tutorial_exact_1_text">Chagua kitu na uguse penseli. Hapa unaandika mahali, mzunguko na ukubwa kamili na kuchagua uhuishaji unaocheza tangu mwanzo.</string>
+    <string name="tutorial_exact_2">Toa jina zuri</string>
+    <string name="tutorial_exact_2_text">ID ya kitu ni jina lake kwa vipande. “shujaa” au “mlango 1” ni rahisi kukumbuka kuliko “mchemraba 7”. Vitu viwili haviwezi kuwa na ID moja.</string>
+    <string name="tutorial_exact_3">Rangi</string>
+    <string name="tutorial_exact_3_text">Rangi hupaka kitu kizima. Nyeupe huonyesha modeli kama ilivyotengenezwa.</string>
+    <string name="tutorial_exact_4">Tabia</string>
+    <string name="tutorial_exact_4_text">“%1$s”: ukuta au sakafu inayozuia wengine. “%2$s”: shujaa, anayeanguka na kuzuiwa na vitu vigumu. “%3$s”: sarafu na mapambo.</string>
+    <string name="tutorial_view">Mwonekano wa kuanzia na anga</string>
+    <string name="tutorial_view_summary">Kinachoonekana kwanza</string>
+    <string name="tutorial_view_1">Kamera inapoanzia</string>
+    <string name="tutorial_view_1_text">Zungusha mwonekano hadi uupende. Kisha gusa nukta tatu katika kihariri na “%1$s”. Mchezo unaanza hivyo hivyo. “%2$s” inakurudisha hapo.</string>
+    <string name="tutorial_view_2">Anga</string>
+    <string name="tutorial_view_2_text">Katika menyu hiyo hiyo kuna “%1$s”. Bila anga unaona mandharinyuma ya onyesho nyuma ya vitu vya 3D, hivyo unaweza pia kuchora yako.</string>
+    <string name="tutorial_blocks">Vipande vya 3D na ID</string>
+    <string name="tutorial_blocks_summary">Jinsi vipande vinavyopata vitu</string>
+    <string name="tutorial_blocks_1">Kihariri na vipande hufanya kazi pamoja</string>
+    <string name="tutorial_blocks_1_text">Kila kitu cha kihariri kipo mara onyesho linapoanza. Ili kufanya jambo na kitu, andika ID yake kwenye kipande.</string>
+    <string name="tutorial_blocks_2">Vitu vinavyoonekana baadaye</string>
+    <string name="tutorial_blocks_2_text">Kwa vipande hivi unaongeza vitu wakati wa mchezo, kama maadui. Kipande cha kwanza kinaonyesha modeli ya faili za mradi: andika ID ya faili ndani yake.</string>
+    <string name="tutorial_blocks_3">Chagua mahali kwa macho</string>
+    <string name="tutorial_blocks_3_text">Huhitaji kukisia nambari. Gusa x, y au z katika mojawapo ya vipande hivi na uchague “%1$s”. Sogeza kitu unapotaka na uthibitishe juu kulia. Kipande kinachukua nambari.</string>
+    <string name="tutorial_motion">Mwendo na fizikia</string>
+    <string name="tutorial_motion_summary">Teleza, zunguka, anguka, ruka</string>
+    <string name="tutorial_motion_1">Fanya vitu visogee</string>
+    <string name="tutorial_motion_1_text">Lifti au mlango huteleza hadi mahali papya kwa sekunde chache. “%1$s” huenda kitu kinapotazama. Weka “%2$s” kwenye kitanzi na sarafu inazunguka.</string>
+    <string name="tutorial_motion_2">Kuanguka na kuruka</string>
+    <string name="tutorial_motion_2_text">Shujaa anahitaji tabia ya “%1$s”, sakafu na masanduku yanahitaji “%2$s”. Shujaa huruka tu akiwa amesimama juu ya kitu. Hakuna kinachoanguka chini ya y 0.</string>
+    <string name="tutorial_joystick">Kijiti cha kuongoza</string>
+    <string name="tutorial_joystick_summary">Kutembea na kulenga</string>
+    <string name="tutorial_joystick_1">Kutembea</string>
+    <string name="tutorial_joystick_1_text">Kipande kimoja kinatosha, mara moja mwanzoni na si kwenye kitanzi. Kijiti huonekana chenyewe. Shujaa hutembea unaposukuma na kugeukia huko.</string>
+    <string name="tutorial_joystick_2">Lenga kwa kijiti kingine</string>
+    <string name="tutorial_joystick_2_text">Kwa kijiti cha pili shujaa anaweza kutembea upande mmoja na kutazama mwingine. Hivyo ndivyo michezo ya kufyatua inavyofanya kazi.</string>
+    <string name="tutorial_animation">Uhuishaji</string>
+    <string name="tutorial_animation_summary">Kutembea, kusimama, kushambulia</string>
+    <string name="tutorial_animation_1">Cheza uhuishaji</string>
+    <string name="tutorial_animation_1_text">Uhuishaji huja na modeli. Gusa sehemu ya uhuishaji kwenye kipande: programu hupata uhuishaji wote wa modeli na kuuonyesha kama orodha.</string>
+    <string name="tutorial_animation_2">Orodha ni tupu?</string>
+    <string name="tutorial_animation_2_text">Basi modeli haina uhuishaji. Itoe tena pamoja na uhuishaji, bora kama GLB, na ubadilishe faili katika “%1$s”.</string>
+    <string name="tutorial_camera">Kamera</string>
+    <string name="tutorial_camera_summary">Mfuate shujaa, tazama kutoka juu</string>
+    <string name="tutorial_camera_1">Mfuate shujaa</string>
+    <string name="tutorial_camera_1_text">Tumia kipande hiki mara moja mwanzoni. Kamera hubaki nyuma ya shujaa, upande uleule daima, au hutazama kupitia macho yake.</string>
+    <string name="tutorial_camera_2">Kutoka juu</string>
+    <string name="tutorial_camera_2_text">Huu ndio mwonekano wa michezo mingi ya uwanjani. Mwinamo huamua unaona kiasi gani kutoka kando.</string>
+    <string name="tutorial_camera_3">Ruhusu kamera kuzungushwa</string>
+    <string name="tutorial_camera_3_text">Katika mchezo kamera huzungushwa kwa kidole au kijiti.</string>
+    <string name="tutorial_beauty">Michoro mizuri</string>
+    <string name="tutorial_beauty_summary">Mwanga, vivuli na uhalisia</string>
+    <string name="tutorial_beauty_1">Mwanga na vivuli</string>
+    <string name="tutorial_beauty_1_text">Ung’avu na mwelekeo wa mwanga hufanya asubuhi, mchana au jioni. Anga inayofaa hufanya mengine.</string>
+    <string name="tutorial_beauty_2">Chagua mtindo</string>
+    <string name="tutorial_beauty_2_text">“%1$s” ni angavu na ya haraka. “%2$s” huonyesha chuma, mng’ao na uakisi. “%3$s” ndiyo nzuri zaidi, lakini inahitaji simu yenye nguvu.</string>
+    <string name="tutorial_touch">Kusanya, gonga, gusa</string>
+    <string name="tutorial_touch_summary">Kinachotokea vitu vinapokutana</string>
+    <string name="tutorial_touch_1">Okota sarafu</string>
+    <string name="tutorial_touch_1_text">Katika kihariri cha fomula fungua “%1$s”. Katika kikundi cha “%2$s” kuna “%3$s”. Andika ID mbili ndani yake. Sarafu inatoweka mara shujaa anapoigusa.</string>
+    <string name="tutorial_touch_2">Maswali zaidi kwa ulimwengu</string>
+    <string name="tutorial_touch_2_text">“%1$s” husema kama adui yuko karibu. “%2$s” hufanya kitu kuwa kitufe. “%3$s” husema kama shujaa anaweza kuruka.</string>
+    <string name="tutorial_help">Kuna kitu hakifanyi kazi?</string>
+    <string name="tutorial_help_summary">Matatizo ya kawaida zaidi</string>
+    <string name="tutorial_help_1">Hakuna modeli au rangi</string>
+    <string name="tutorial_help_1_text">Programu ikisema faili inakosekana, ongeza faili hiyo hiyo kwenye “%1$s”. Modeli ikiwa nyeupe, picha zake zinakosekana. Rahisi zaidi ni faili moja ya GLB.</string>
+    <string name="tutorial_help_2">Shujaa anapita ukutani</string>
+    <string name="tutorial_help_2_text">Kuta zinahitaji tabia ya “%1$s” na shujaa “%2$s”. Angalia pia kama ID kwenye kipande imeandikwa sawasawa na kwenye kihariri.</string>
+    <string name="tutorial_help_3">Mchezo ni wa polepole</string>
+    <string name="tutorial_help_3_text">Chagua michoro ya “%1$s”, zima vivuli na utumie modeli zenye pembetatu chache. Ondoa vitu usivyohitaji tena.</string>
+    <string name="tutorial_game">Mchezo wako wa kwanza wa 3D</string>
+    <string name="tutorial_game_summary">Mfano uliokamilika unaoweza kuubadilisha</string>
+    <string name="tutorial_game_1">Kilichomo</string>
+    <string name="tutorial_game_1_text">Shujaa mwenye kijiti, masanduku ya kurukia, sarafu tano na alama. Kitufe cha chini kinautengeneza kama mradi mpya.</string>
+    <string name="tutorial_game_2">Ufanye uwe wako</string>
+    <string name="tutorial_game_2_text">Ucheze kwanza. Kisha fungua “%1$s” na usogeze masanduku, uongeze sarafu au ubadilishe shujaa kwa modeli yako. Tazama vipande ili kuona unavyofanya kazi.</string>
+</resources>

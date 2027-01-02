@@ -32,7 +32,10 @@ import android.text.style.StyleSpan
 import android.util.Log
 import android.view.MenuItem
 import android.view.ViewGroup
+import android.widget.TextView
 import androidx.activity.addCallback
+import androidx.appcompat.widget.Toolbar
+import androidx.core.view.children
 import androidx.recyclerview.widget.RecyclerView
 import androidx.viewpager2.widget.ViewPager2
 import org.catrobat.catroid.ProjectManager
@@ -69,9 +72,18 @@ class LessonActivity : BaseActivity() {
         lesson = wanted
         binding = ActivityLessonBinding.inflate(layoutInflater)
         setContentView(binding.root)
-        setSupportActionBar(findViewById(R.id.toolbar))
+        val toolbar = findViewById<Toolbar>(R.id.toolbar)
+        setSupportActionBar(toolbar)
         supportActionBar?.setDisplayHomeAsUpEnabled(true)
         supportActionBar?.setTitle(lesson.title)
+        // Some languages need two lines for the name of a lesson
+        toolbar.children.filterIsInstance<TextView>().forEach {
+            it.isSingleLine = false
+            it.maxLines = 2
+        }
+        val space = resources.getDimensionPixelSize(R.dimen.material_design_spacing_small)
+        toolbar.clipToPadding = false
+        toolbar.setPadding(toolbar.paddingLeft, space, toolbar.paddingRight, space)
         binding.pages.adapter = PagesAdapter()
         binding.pages.registerOnPageChangeCallback(object : ViewPager2.OnPageChangeCallback() {
             override fun onPageSelected(position: Int) = showPosition(position)

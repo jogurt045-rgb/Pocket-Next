@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">د 3D زده‌کړه</string>
+    <string name="tutorial_intro">د 3D لوبو جوړول ګام په ګام زده کړه. له لومړي لوست پیل کړه یا هغه پرانیزه چې ورته اړتیا لرې.</string>
+    <string name="tutorial_progress">بشپړ شوي لوستونه: %1$d له %2$d</string>
+    <string name="tutorial_practice">په 3D سمونګر کې تمرین وکړه</string>
+    <string name="tutorial_practice_summary">هر څه پخپله کوې او اپ بل ګام ښيي. ستا پروژې همداسې پاتې کېږي.</string>
+    <string name="tutorial_practice_title">تمرین</string>
+    <string name="tutorial_show_me">راوښیه چې څنګه</string>
+    <string name="tutorial_page">ګام %1$d له %2$d</string>
+    <string name="tutorial_done">لوست بشپړ شو</string>
+    <string name="tutorial_back">شاته</string>
+    <string name="tutorial_create_game">د بېلګې لوبه جوړه کړه</string>
+    <string name="tutorial_game_error">د بېلګې لوبه جوړه نه شوه.</string>
+    <string name="tutorial_close">لارښوونې وتړه</string>
+    <string name="tutorial_guide_add">+ ووهه او «%1$s» وټاکه.</string>
+    <string name="tutorial_guide_look">شاوخوا وګوره: یوه ګوته د مکعب تر څنګ راکاږه.</string>
+    <string name="tutorial_guide_zoom">دوه ګوتې پر پرده کېږده. د نږدې کېدو لپاره یې پرانیزه، د لید د خوځولو لپاره دواړه وخوځوه.</string>
+    <string name="tutorial_guide_move">مکعب پر ځمکه راکاږه، یا یې سور یا شین اسماني غشی راکاږه.</string>
+    <string name="tutorial_guide_raise">اوس زرغون غشی راکاږه: مکعب پورته کېږي.</string>
+    <string name="tutorial_guide_turn">«%1$s» ووهه او یوه رنګه کړۍ راکاږه.</string>
+    <string name="tutorial_guide_size">«%1$s» ووهه او مکعب پورته یا ښکته راکاږه.</string>
+    <string name="tutorial_guide_copy">ښکته د «%1$s» تڼۍ ووهه. دویم مکعب ښکاره کېږي.</string>
+    <string name="tutorial_guide_exact">ښکته پنسل ووهه. په «%1$s» کې «%2$s» وټاکه او خوندي یې کړه.</string>
+    <string name="tutorial_guide_undo">تېروتنه وشوه؟ پورته د بېرته کولو غشی ووهه.</string>
+    <string name="tutorial_guide_end">شاباس! اوس کولای شې خپله 3D نړۍ جوړه کړې. دلته نور هم وازمویه یا بېرته لاړ شه.</string>
+    <string name="tutorial_legend_undo">بېرته کول او بیا کول</string>
+    <string name="tutorial_legend_exact">کره ارزښتونه</string>
+    <string name="tutorial_game_name">زما لومړۍ 3D لوبه</string>
+    <string name="tutorial_game_hero">اتل</string>
+    <string name="tutorial_game_coins">سکې</string>
+    <string name="tutorial_game_coin">سکه %1$d</string>
+    <string name="tutorial_game_box">بکس %1$d</string>
+    <string name="tutorial_game_score">نمرې</string>
+    <string name="tutorial_game_note_start">شیان په 3D سمونګر کې اېښودل شوي. دا بلاکونه اتل ته ژوند ورکوي.</string>
+    <string name="tutorial_game_note_jump">د جای‌سټیک تر څنګ وهل اتل ټوپوي.</string>
+    <string name="tutorial_game_note_coin">تر هغې انتظار کوي چې اتل سکې ته ورسېږي، بیا سکه ورکېږي.</string>
+    <string name="tutorial_world">3D نړۍ څه ده؟</string>
+    <string name="tutorial_world_summary">محورونه، اندازې او هر څه چېرته دي</string>
+    <string name="tutorial_world_1">د هر ځای لپاره درې شمېرې</string>
+    <string name="tutorial_world_1_text">x ښي لور ته، y پورته او z ستا پر لور ځي. ځمکه هلته ده چې y پکې 0 وي. په ټول سمونګر کې x سور، y زرغون او z آبي دی.</string>
+    <string name="tutorial_world_2">دا څومره لوی دی؟</string>
+    <string formatted="false" name="tutorial_world_2_text">د جال یوه خونه 1 واحد ده. د 100 % اندازې مکعب 2 واحده دی. ستا موډلونه هم برابرېږي: په دوتنه کې چې هر څه وي، تر ټولو اوږد اړخ 2 واحده کېږي.</string>
+    <string name="tutorial_world_3">چېرته یې مومې</string>
+    <string name="tutorial_world_3_text">پروژه پرانیزه او پورته درې ټکي ووهه. هلته «%1$s» او «%2$s» دي. بلاکونه د «%3$s» په کټګورۍ کې دي.</string>
+    <string name="tutorial_files">د موډلونو راوړل</string>
+    <string name="tutorial_files_summary">د پروژې په دوتنو کې GLB، GLTF، FBX او OBJ</string>
+    <string name="tutorial_files_1">کومې دوتنې کار کوي؟</string>
+    <string name="tutorial_files_1_text">GLB، GLTF، FBX او OBJ. تر ټولو اسانه GLB ده: بڼه، رنګونه او خوځښتونه ټول په یوه دوتنه کې. Blender او ډېر نور 3D پروګرامونه یې صادرولای شي.</string>
+    <string name="tutorial_files_2">دوتنه ورزیاته کړه</string>
+    <string name="tutorial_files_2_text">په پروژه کې درې ټکي، بیا «%1$s»، بیا «%2$s» ووهه. له تلیفونه موډل وټاکه.</string>
+    <string name="tutorial_files_3">د څو دوتنو موډلونه</string>
+    <string name="tutorial_files_3_text">GLTF او OBJ موډلونه ډېر ځله نورې دوتنې هم لري، لکه .bin، .mtl او انځورونه. ټول یوځای وټاکه: لومړۍ ونیسه، بیا نورې ووهه. پرته له دې موډل رنګ نه لري یا نه پرانیستل کېږي.</string>
+    <string name="tutorial_files_4">هره دوتنه ID لري</string>
+    <string name="tutorial_files_4_text">ID هغه لنډ نوم دی چې بلاکونه پرې دوتنه مومي، لکه «اتل». د ID د بدلولو یا کاپي کولو لپاره دوتنه ووهه.</string>
+    <string name="tutorial_files_5">د موډل غوره نسخه</string>
+    <string name="tutorial_files_5_text">دوتنه ووهه او «%1$s» وټاکه. ID هماغه پاتې کېږي، نو نوی موډل هر ځای ښکاره کېږي او د هېڅ بلاک بدلولو ته اړتیا نشته.</string>
+    <string name="tutorial_editor">3D سمونګر</string>
+    <string name="tutorial_editor_summary">پرانیستل، شیان زیاتول او شاوخوا کتل</string>
+    <string name="tutorial_editor_1">سمونګر پرانیزه</string>
+    <string name="tutorial_editor_1_text">په پروژه کې درې ټکي، بیا «%1$s» ووهه. هره صحنه خپله 3D نړۍ لري. خوندي کولو ته اړتیا نشته: له سمونګر د وتلو پر مهال پخپله کېږي.</string>
+    <string name="tutorial_editor_2">شی ورزیات کړه</string>
+    <string name="tutorial_editor_2_text">+ ووهه. د لېست په سر کې ستا د پروژې موډلونه دي او لاندې ساده بڼې: «%1$s»، «%2$s»، «%3$s»، «%4$s» او «%5$s».</string>
+    <string name="tutorial_editor_3">شاوخوا وګوره</string>
+    <string name="tutorial_editor_3_text">د لید د څرخولو لپاره یوه ګوته پر تش ځای راکاږه.</string>
+    <string name="tutorial_editor_4">نږدې او لرې</string>
+    <string name="tutorial_editor_4_text">د نږدې کېدو لپاره دوه ګوتې پرانیزه، د لرې کېدو لپاره یې راټولې کړه. د لید د خوځولو لپاره دواړه یوځای وخوځوه.</string>
+    <string name="tutorial_editor_5">شی وټاکه</string>
+    <string name="tutorial_editor_5_text">شی ووهه، ژېړ چوکاټ پرې راځي. که پټ یا لرې وي، پورته کیڼ لور ته نوم ووهه او له لېسته یې وټاکه. لید هلته ځي.</string>
+    <string name="tutorial_place">شیان په ګوتو کېږده</string>
+    <string name="tutorial_place_summary">خوځول، څرخول، اندازه، کاپي</string>
+    <string name="tutorial_place_1">خوځول</string>
+    <string name="tutorial_place_1_text">ټاکلی شی راکاږه، پر ځمکه ښویېږي. غشی یې یوازې یوه لور ته خوځوي. زرغون غشی یې پورته کوي.</string>
+    <string name="tutorial_place_2">څرخول</string>
+    <string name="tutorial_place_2_text">«%1$s» ووهه او کړۍ راکاږه. یا پخپله شی اړخ ته راکاږه، لکه پر غاب څرخېږي.</string>
+    <string name="tutorial_place_3">اندازه بدلول</string>
+    <string name="tutorial_place_3_text">«%1$s» ووهه او شی د لویولو لپاره پورته، د کوچني کولو لپاره ښکته راکاږه.</string>
+    <string name="tutorial_place_4">ګټورې تڼۍ</string>
+    <string name="tutorial_place_4_text">دا تڼۍ د سمونګر په ښکته برخه کې دي، د بېرته کولو غشي پورته دي.</string>
+    <string name="tutorial_place_5">ژر یې جوړ کړه</string>
+    <string name="tutorial_place_5_text">یوه ونه یا د دېوال یوه ټوټه جوړه او کاپي کړه. چې جال چالان وي، ټوټې کره سره نښلي. د ډېرو نریو خوځښتونو لپاره جال بند کړه.</string>
+    <string name="tutorial_exact">نومونه، رنګونه او چلند</string>
+    <string name="tutorial_exact_summary">هر څه چې تر پنسل شاته دي</string>
+    <string name="tutorial_exact_1">پنسل</string>
+    <string name="tutorial_exact_1_text">شی وټاکه او پنسل ووهه. دلته کره ځای، څرخښت او اندازه لیکې او هغه خوځښت ټاکې چې له پیله روان وي.</string>
+    <string name="tutorial_exact_2">ښه نوم ورکړه</string>
+    <string name="tutorial_exact_2_text">د شي ID د بلاکونو لپاره د هغه نوم دی. «اتل» یا «دروازه 1» تر «مکعب 7» اسانه په یاد پاتې کېږي. دوه شیان یو شان ID نه شي لرلای.</string>
+    <string name="tutorial_exact_3">رنګ</string>
+    <string name="tutorial_exact_3_text">رنګ ټول شی رنګوي. سپین موډل هماغسې ښيي لکه څنګه چې جوړ شوی.</string>
+    <string name="tutorial_exact_4">چلند</string>
+    <string name="tutorial_exact_4_text">«%1$s»: دېوال یا ځمکه چې نور دروي. «%2$s»: اتل چې لوېږي او کلک شیان یې دروي. «%3$s»: سکې او سینګار.</string>
+    <string name="tutorial_view">د پیل لید او اسمان</string>
+    <string name="tutorial_view_summary">لومړی څه ښکاري</string>
+    <string name="tutorial_view_1">کمره له کومه ځایه پیل کوي</string>
+    <string name="tutorial_view_1_text">لید وڅرخوه تر څو دې خوښ شي. بیا په سمونګر کې درې ټکي او «%1$s» ووهه. لوبه کټ مټ همداسې پیلېږي. «%2$s» دې بېرته هلته بیايي.</string>
+    <string name="tutorial_view_2">اسمان</string>
+    <string name="tutorial_view_2_text">په همدې مېنو کې «%1$s» دی. بې اسمانه د 3D شیانو تر شا د صحنې شالید ښکاري، نو خپل هم انځورولای شې.</string>
+    <string name="tutorial_blocks">3D بلاکونه او ID</string>
+    <string name="tutorial_blocks_summary">بلاکونه شیان څنګه مومي</string>
+    <string name="tutorial_blocks_1">سمونګر او بلاکونه یوځای کار کوي</string>
+    <string name="tutorial_blocks_1_text">د صحنې په پیل سره د سمونګر هر څه هلته وي. له شي سره د کار لپاره یې ID په بلاک کې ولیکه.</string>
+    <string name="tutorial_blocks_2">وروسته راتلونکي شیان</string>
+    <string name="tutorial_blocks_2_text">په دې بلاکونو د لوبې پر مهال شیان زیاتوې، لکه دښمنان. لومړی بلاک د پروژې له دوتنو موډل ښيي: د دوتنې ID پکې ولیکه.</string>
+    <string name="tutorial_blocks_3">ځای په سترګو وټاکه</string>
+    <string name="tutorial_blocks_3_text">د شمېرو اټکل ته اړتیا نشته. په دې بلاکونو کې x، y یا z ووهه او «%1$s» وټاکه. شی خوښ ځای ته یوسه او پورته ښي لور ته یې تایید کړه. بلاک شمېرې اخلي.</string>
+    <string name="tutorial_motion">خوځښت او فزیک</string>
+    <string name="tutorial_motion_summary">ښویېدل، څرخېدل، لوېدل، ټوپ</string>
+    <string name="tutorial_motion_1">شیان وخوځوه</string>
+    <string name="tutorial_motion_1_text">لفټ یا دروازه په څو ثانیو کې نوي ځای ته ښویېږي. «%1$s» هغې خوا ته ځي چې شی ورته ګوري. «%2$s» په تکرار کې کېږده، سکه څرخېږي.</string>
+    <string name="tutorial_motion_2">لوېدل او ټوپ</string>
+    <string name="tutorial_motion_2_text">اتل د «%1$s» چلند ته اړتیا لري، ځمکې او بکسونه «%2$s» ته. اتل یوازې هغه مهال ټوپ وهي چې پر یو څه ولاړ وي. تر y 0 لاندې هېڅ نه لوېږي.</string>
+    <string name="tutorial_joystick">جای‌سټیک</string>
+    <string name="tutorial_joystick_summary">تګ او نښه نیول</string>
+    <string name="tutorial_joystick_1">تګ</string>
+    <string name="tutorial_joystick_1_text">یو بلاک بس دی، په پیل کې یو ځل، نه په تکرار کې. جای‌سټیک پخپله راځي. اتل هغې خوا ته ځي او اوړي چې ته یې ټېل وهې.</string>
+    <string name="tutorial_joystick_2">په بل جای‌سټیک نښه ونیسه</string>
+    <string name="tutorial_joystick_2_text">له دویم جای‌سټیک سره اتل کولای شي یوې خوا ته لاړ شي او بلې ته وګوري. د ویشتلو لوبې همداسې کار کوي.</string>
+    <string name="tutorial_animation">خوځښتونه</string>
+    <string name="tutorial_animation_summary">تګ، ولاړه، برید</string>
+    <string name="tutorial_animation_1">خوځښت وچلوه</string>
+    <string name="tutorial_animation_1_text">خوځښتونه له موډل سره راځي. په بلاک کې د خوځښت ځای ووهه: اپ د موډل ټول خوځښتونه مومي او په لېست کې یې ښيي.</string>
+    <string name="tutorial_animation_2">لېست تش دی؟</string>
+    <string name="tutorial_animation_2_text">نو موډل خوځښت نه لري. له خوځښتونو سره یې بیا صادر کړه، GLB غوره ده، او دوتنه په «%1$s» کې بدله کړه.</string>
+    <string name="tutorial_camera">کمره</string>
+    <string name="tutorial_camera_summary">پر اتل پسې تګ، له پورته کتل</string>
+    <string name="tutorial_camera_1">پر اتل پسې لاړ شه</string>
+    <string name="tutorial_camera_1_text">دا بلاک په پیل کې یو ځل وکاروه. کمره د اتل تر شا، تل پر یوه اړخ پاتې کېږي، یا د هغه له سترګو ګوري.</string>
+    <string name="tutorial_camera_2">له پورته</string>
+    <string name="tutorial_camera_2_text">د ډېرو میداني لوبو لید همدا دی. کوږوالی ټاکي چې له اړخه څومره ښکاري.</string>
+    <string name="tutorial_camera_3">پرېږده چې کمره وڅرخول شي</string>
+    <string name="tutorial_camera_3_text">په لوبه کې کمره په ګوته یا جای‌سټیک څرخول کېږي.</string>
+    <string name="tutorial_beauty">ښکلي ګرافیک</string>
+    <string name="tutorial_beauty_summary">رڼا، سیوري او رښتینوالی</string>
+    <string name="tutorial_beauty_1">رڼا او سیوري</string>
+    <string name="tutorial_beauty_1_text">د رڼا ځلا او لور سهار، غرمه یا ماښام جوړوي. پاتې کار مناسب اسمان کوي.</string>
+    <string name="tutorial_beauty_2">سبک وټاکه</string>
+    <string name="tutorial_beauty_2_text">«%1$s» روښانه او چټک دی. «%2$s» فلز، ځلا او انعکاس ښيي. «%3$s» تر ټولو ښکلی دی، خو پیاوړی تلیفون غواړي.</string>
+    <string name="tutorial_touch">راټولول، لګېدل، وهل</string>
+    <string name="tutorial_touch_summary">چې شیان سره ولګېږي څه کېږي</string>
+    <string name="tutorial_touch_1">سکه واخله</string>
+    <string name="tutorial_touch_1_text">په فورمول سمونګر کې «%1$s» پرانیزه. په «%2$s» ډله کې «%3$s» دی. دواړه ID پکې ولیکه. چې اتل ورسېږي، سکه سمدستي ورکېږي.</string>
+    <string name="tutorial_touch_2">له نړۍ نورې پوښتنې</string>
+    <string name="tutorial_touch_2_text">«%1$s» وايي چې دښمن نږدې دی که نه. «%2$s» شی تڼۍ کوي. «%3$s» وايي چې اتل ټوپ وهلای شي که نه.</string>
+    <string name="tutorial_help">څه کار نه کوي؟</string>
+    <string name="tutorial_help_summary">تر ټولو عامې ستونزې</string>
+    <string name="tutorial_help_1">موډل یا رنګ نشته</string>
+    <string name="tutorial_help_1_text">که اپ وايي چې دوتنه نشته، همغه دوتنه «%1$s» ته ورزیاته کړه. که موډل سپین وي، انځورونه یې نشته. تر ټولو اسانه یوه GLB دوتنه ده.</string>
+    <string name="tutorial_help_2">اتل له دېوالونو تېرېږي</string>
+    <string name="tutorial_help_2_text">دېوالونه د «%1$s» چلند او اتل «%2$s» ته اړتیا لري. دا هم وګوره چې په بلاک کې ID کټ مټ د سمونګر په څېر لیکل شوی وي.</string>
+    <string name="tutorial_help_3">لوبه ورو ده</string>
+    <string name="tutorial_help_3_text">د «%1$s» ګرافیک وټاکه، سیوري بند کړه او د لږو مثلثونو موډلونه وکاروه. هغه شیان لرې کړه چې نور پکار نه دي.</string>
+    <string name="tutorial_game">ستا لومړۍ 3D لوبه</string>
+    <string name="tutorial_game_summary">چمتو بېلګه چې بدلولای یې شې</string>
+    <string name="tutorial_game_1">څه پکې دي</string>
+    <string name="tutorial_game_1_text">اتل له جای‌سټیک سره، د ټوپ بکسونه، پنځه سکې او نمرې. لاندې تڼۍ یې د نوې پروژې په توګه جوړوي.</string>
+    <string name="tutorial_game_2">خپله یې کړه</string>
+    <string name="tutorial_game_2_text">لومړی ولوبېږه. بیا «%1$s» پرانیزه او بکسونه وخوځوه، سکې زیاتې کړه یا د اتل پر ځای خپل موډل کېږده. بلاکونه وګوره چې څنګه کار کوي.</string>
+</resources>

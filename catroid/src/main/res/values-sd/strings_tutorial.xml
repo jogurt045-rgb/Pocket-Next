@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D سکيا</string>
+    <string name="tutorial_intro">قدم بہ قدم 3D رانديون ٺاهڻ سکو. پهرين سبق کان شروع ڪريو يا اهو کوليو جيڪو گهرجي.</string>
+    <string name="tutorial_progress">پورا ٿيل سبق: %2$d مان %1$d</string>
+    <string name="tutorial_practice">3D ايڊيٽر ۾ مشق ڪريو</string>
+    <string name="tutorial_practice_summary">سڀ ڪجهه توهان پاڻ ڪريو ٿا ۽ ايپ ايندڙ قدم ڏيکاري ٿي. توهان جا پروجيڪٽ ساڳيا رهن ٿا.</string>
+    <string name="tutorial_practice_title">مشق</string>
+    <string name="tutorial_show_me">ڪري ڏيکاريو</string>
+    <string name="tutorial_page">قدم %1$d، ڪل %2$d</string>
+    <string name="tutorial_done">سبق پورو ٿيو</string>
+    <string name="tutorial_back">واپس</string>
+    <string name="tutorial_create_game">نموني جي راند ٺاهيو</string>
+    <string name="tutorial_game_error">نموني جي راند ٺهي نه سگهي.</string>
+    <string name="tutorial_close">اشارا بند ڪريو</string>
+    <string name="tutorial_guide_add">+ کي ڇهو ۽ ”%1$s“ چونڊيو.</string>
+    <string name="tutorial_guide_look">چوڌاري ڏسو: مڪعب جي ڀرسان هڪ آڱر گهليو.</string>
+    <string name="tutorial_guide_zoom">اسڪرين تي ٻه آڱريون رکو. ويجهو اچڻ لاءِ ڦهلايو، ڏيک سيرڻ لاءِ ٻئي چوريو.</string>
+    <string name="tutorial_guide_move">مڪعب کي فرش تي گهليو، يا ان جو ڳاڙهو يا نيرو تير گهليو.</string>
+    <string name="tutorial_guide_raise">هاڻي سائو تير گهليو: مڪعب مٿي وڃي ٿو.</string>
+    <string name="tutorial_guide_turn">”%1$s“ کي ڇهو ۽ هڪ رنگين ڇلو گهليو.</string>
+    <string name="tutorial_guide_size">”%1$s“ کي ڇهو ۽ مڪعب کي مٿي يا هيٺ گهليو.</string>
+    <string name="tutorial_guide_copy">هيٺ ”%1$s“ بٽڻ کي ڇهو. ٻيو مڪعب ظاهر ٿئي ٿو.</string>
+    <string name="tutorial_guide_exact">هيٺ پينسل کي ڇهو. ”%1$s“ ۾ ”%2$s“ چونڊيو ۽ محفوظ ڪريو.</string>
+    <string name="tutorial_guide_undo">غلطي ٿي؟ مٿي واپس ڪرڻ واري تير کي ڇهو.</string>
+    <string name="tutorial_guide_end">شاباس! هاڻي توهان پنهنجي 3D دنيا ٺاهي سگهو ٿا. هتي وڌيڪ آزمايو يا واپس وڃو.</string>
+    <string name="tutorial_legend_undo">واپس ڪرڻ ۽ ٻيهر ڪرڻ</string>
+    <string name="tutorial_legend_exact">درست قدر</string>
+    <string name="tutorial_game_name">منهنجي پهرين 3D راند</string>
+    <string name="tutorial_game_hero">هيرو</string>
+    <string name="tutorial_game_coins">سڪا</string>
+    <string name="tutorial_game_coin">سڪو %1$d</string>
+    <string name="tutorial_game_box">دٻو %1$d</string>
+    <string name="tutorial_game_score">اسڪور</string>
+    <string name="tutorial_game_note_start">شيون 3D ايڊيٽر ۾ رکيل آهن. هي بلاڪ هيرو ۾ ساهه وجهن ٿا.</string>
+    <string name="tutorial_game_note_jump">جوائس اسٽڪ جي ڀرسان ڇهڻ سان هيرو ٽپو ڏئي ٿو.</string>
+    <string name="tutorial_game_note_coin">هيرو جي سڪي کي ڇهڻ تائين ترسي ٿو، پوءِ سڪو غائب ٿي وڃي ٿو.</string>
+    <string name="tutorial_world">3D دنيا ڇا آهي؟</string>
+    <string name="tutorial_world_summary">محور، سائيز ۽ ڇا ڪٿي آهي</string>
+    <string name="tutorial_world_1">هر جاءِ لاءِ ٽي انگ</string>
+    <string name="tutorial_world_1_text">x ساڄي، y مٿي ۽ z توهان ڏانهن وڃي ٿو. فرش اتي آهي جتي y 0 آهي. سڄي ايڊيٽر ۾ x ڳاڙهو، y سائو ۽ z نيرو آهي.</string>
+    <string name="tutorial_world_2">اهو ڪيڏو وڏو آهي؟</string>
+    <string formatted="false" name="tutorial_world_2_text">گرڊ جو هڪ خانو 1 ايڪو آهي. 100 % سائيز جو مڪعب 2 ايڪا آهي. توهان جا ماڊل به ٺهڪايا وڃن ٿا: فائل ۾ ڪجهه به هجي، سڀ کان ڊگهو پاسو 2 ايڪا ٿئي ٿو.</string>
+    <string name="tutorial_world_3">ڪٿي ملندو</string>
+    <string name="tutorial_world_3_text">پروجيڪٽ کوليو ۽ مٿي ٽن نقطن کي ڇهو. اتي ”%1$s“ ۽ ”%2$s“ آهن. بلاڪ ”%3$s“ درجي ۾ آهن.</string>
+    <string name="tutorial_files">ماڊل درآمد ڪريو</string>
+    <string name="tutorial_files_summary">پروجيڪٽ فائلن ۾ GLB، GLTF، FBX ۽ OBJ</string>
+    <string name="tutorial_files_1">ڪهڙيون فائلون هلن ٿيون؟</string>
+    <string name="tutorial_files_1_text">GLB، GLTF، FBX ۽ OBJ. GLB سڀ کان سولو آهي: شڪل، رنگ ۽ اينيميشن هڪ ئي فائل ۾. Blender ۽ ٻيا ڪيترائي 3D پروگرام ان کي برآمد ڪري سگهن ٿا.</string>
+    <string name="tutorial_files_2">فائل شامل ڪريو</string>
+    <string name="tutorial_files_2_text">پروجيڪٽ ۾ ٽن نقطن، پوءِ ”%1$s“، پوءِ ”%2$s“ کي ڇهو. فون مان ماڊل چونڊيو.</string>
+    <string name="tutorial_files_3">ڪيترين فائلن وارا ماڊل</string>
+    <string name="tutorial_files_3_text">GLTF ۽ OBJ ماڊلن سان اڪثر ٻيون فائلون به هونديون آهن، جيئن .bin، .mtl ۽ تصويرون. سڀ گڏ چونڊيو: پهرين کي دٻائي رکو، پوءِ باقين کي ڇهو. انهن کان سواءِ ماڊل بي رنگ هوندو يا نه کلندو.</string>
+    <string name="tutorial_files_4">هر فائل جو هڪ ID آهي</string>
+    <string name="tutorial_files_4_text">ID اهو ننڍو نالو آهي جنهن سان بلاڪ فائل ڳولين ٿا، جيئن ”هيرو“. ID بدلائڻ يا ڪاپي ڪرڻ لاءِ فائل کي ڇهو.</string>
+    <string name="tutorial_files_5">ماڊل جو بهتر نسخو</string>
+    <string name="tutorial_files_5_text">فائل کي ڇهو ۽ ”%1$s“ چونڊيو. ID ساڳيو رهي ٿو، تنهنڪري نئون ماڊل هر هنڌ ڏسجي ٿو ۽ ڪو بلاڪ بدلائڻو نٿو پوي.</string>
+    <string name="tutorial_editor">3D ايڊيٽر</string>
+    <string name="tutorial_editor_summary">کولڻ، شيون شامل ڪرڻ ۽ چوڌاري ڏسڻ</string>
+    <string name="tutorial_editor_1">ايڊيٽر کوليو</string>
+    <string name="tutorial_editor_1_text">پروجيڪٽ ۾ ٽن نقطن، پوءِ ”%1$s“ کي ڇهو. هر منظر جي پنهنجي 3D دنيا آهي. محفوظ ڪرڻ جي ضرورت ناهي: ايڊيٽر ڇڏڻ سان پاڻ ٿئي ٿو.</string>
+    <string name="tutorial_editor_2">شيءِ شامل ڪريو</string>
+    <string name="tutorial_editor_2_text">+ کي ڇهو. فهرست ۾ مٿي پروجيڪٽ فائلن جا ماڊل آهن، هيٺ ساديون شڪليون: ”%1$s“، ”%2$s“، ”%3$s“، ”%4$s“ ۽ ”%5$s“.</string>
+    <string name="tutorial_editor_3">چوڌاري ڏسو</string>
+    <string name="tutorial_editor_3_text">ڏيک ڦيرائڻ لاءِ خالي جاءِ تي هڪ آڱر گهليو.</string>
+    <string name="tutorial_editor_4">ويجهو ۽ پري</string>
+    <string name="tutorial_editor_4_text">ويجهو اچڻ لاءِ ٻه آڱريون ڦهلايو، پري وڃڻ لاءِ ملايو. ڏيک سيرڻ لاءِ ٻئي گڏ چوريو.</string>
+    <string name="tutorial_editor_5">شيءِ چونڊيو</string>
+    <string name="tutorial_editor_5_text">شيءِ کي ڇهو، ان کي پيلو فريم ملي ٿو. لڪل يا پري هجي ته مٿي کاٻي نالي کي ڇهي فهرست مان چونڊيو. ڏيک اتي وڃي ٿو.</string>
+    <string name="tutorial_place">آڱرين سان شيون رکو</string>
+    <string name="tutorial_place_summary">سيرڻ، ڦيرائڻ، سائيز، ڪاپي</string>
+    <string name="tutorial_place_1">سيريو</string>
+    <string name="tutorial_place_1_text">چونڊيل شيءِ گهليو، اها فرش تي ترڪي ٿي. تير ان کي رڳو هڪ طرف چوري ٿو. سائو تير ان کي کڻي ٿو.</string>
+    <string name="tutorial_place_2">ڦيرايو</string>
+    <string name="tutorial_place_2_text">”%1$s“ کي ڇهي ڇلو گهليو. يا شيءِ کي ئي پاسي ڏانهن گهليو، اها ٿالهي تي رکيل وانگر ڦري ٿي.</string>
+    <string name="tutorial_place_3">سائيز بدلايو</string>
+    <string name="tutorial_place_3_text">”%1$s“ کي ڇهو، وڏي ڪرڻ لاءِ شيءِ کي مٿي ۽ ننڍي ڪرڻ لاءِ هيٺ گهليو.</string>
+    <string name="tutorial_place_4">ڪم جا بٽڻ</string>
+    <string name="tutorial_place_4_text">هي بٽڻ ايڊيٽر ۾ هيٺ آهن، واپس ڪرڻ وارا تير مٿي آهن.</string>
+    <string name="tutorial_place_5">جلدي ٺاهيو</string>
+    <string name="tutorial_place_5_text">هڪ وڻ يا ڀت جو ٽڪرو ٺاهي ڪاپي ڪريو. گرڊ هلندڙ هجي ته ٽڪرا صحيح ملن ٿا. تمام سنهي چرپر لاءِ گرڊ بند ڪريو.</string>
+    <string name="tutorial_exact">نالا، رنگ ۽ ورتاءُ</string>
+    <string name="tutorial_exact_summary">پينسل جي پويان سڀ ڪجهه</string>
+    <string name="tutorial_exact_1">پينسل</string>
+    <string name="tutorial_exact_1_text">شيءِ چونڊي پينسل کي ڇهو. هتي درست جاءِ، ڦيرو ۽ سائيز لکو ٿا ۽ شروع کان هلندڙ اينيميشن چونڊيو ٿا.</string>
+    <string name="tutorial_exact_2">سٺو نالو ڏيو</string>
+    <string name="tutorial_exact_2_text">شيءِ جو ID بلاڪن لاءِ ان جو نالو آهي. ”هيرو“ يا ”دروازو 1“ ياد رکڻ ”مڪعب 7“ کان سولو آهي. ٻن شين جو ساڳيو ID نٿو ٿي سگهي.</string>
+    <string name="tutorial_exact_3">رنگ</string>
+    <string name="tutorial_exact_3_text">رنگ سڄي شيءِ کي رنگي ٿو. اڇو ماڊل کي ائين ئي ڏيکاري ٿو جيئن ٺاهيو ويو.</string>
+    <string name="tutorial_exact_4">ورتاءُ</string>
+    <string name="tutorial_exact_4_text">”%1$s“: ڀت يا فرش جيڪو ٻين کي روڪي. ”%2$s“: هيرو، جيڪو ڪري ٿو ۽ مضبوط شين سان رڪجي ٿو. ”%3$s“: سڪا ۽ سينگار.</string>
+    <string name="tutorial_view">شروعاتي ڏيک ۽ آسمان</string>
+    <string name="tutorial_view_summary">پهرين ڇا ڏسجي ٿو</string>
+    <string name="tutorial_view_1">ڪئميرا ڪٿان شروع ٿئي ٿي</string>
+    <string name="tutorial_view_1_text">پسند اچڻ تائين ڏيک ڦيرايو. پوءِ ايڊيٽر ۾ ٽن نقطن ۽ ”%1$s“ کي ڇهو. راند بلڪل ائين ئي شروع ٿئي ٿي. ”%2$s“ توهان کي اتي واپس آڻي ٿو.</string>
+    <string name="tutorial_view_2">آسمان</string>
+    <string name="tutorial_view_2_text">ساڳئي مينيو ۾ ”%1$s“ آهي. آسمان کان سواءِ 3D شين جي پويان منظر جو پس منظر ڏسجي ٿو، تنهنڪري پنهنجو به ٺاهي سگهو ٿا.</string>
+    <string name="tutorial_blocks">3D بلاڪ ۽ ID</string>
+    <string name="tutorial_blocks_summary">بلاڪ شيون ڪيئن ڳولين ٿا</string>
+    <string name="tutorial_blocks_1">ايڊيٽر ۽ بلاڪ گڏجي ڪم ڪن ٿا</string>
+    <string name="tutorial_blocks_1_text">منظر شروع ٿيندي ئي ايڊيٽر جي هر شيءِ اتي هوندي آهي. شيءِ سان ڪجهه ڪرڻ لاءِ بلاڪ ۾ ان جو ID لکو.</string>
+    <string name="tutorial_blocks_2">پوءِ ايندڙ شيون</string>
+    <string name="tutorial_blocks_2_text">هنن بلاڪن سان راند دوران شيون شامل ڪريو ٿا، جيئن دشمن. پهريون بلاڪ پروجيڪٽ فائلن جو ماڊل ڏيکاري ٿو: ان ۾ فائل جو ID لکو.</string>
+    <string name="tutorial_blocks_3">جاءِ ڏسي چونڊيو</string>
+    <string name="tutorial_blocks_3_text">انگن جو اندازو لڳائڻ جي ضرورت ناهي. هنن مان ڪنهن بلاڪ ۾ x، y يا z کي ڇهي ”%1$s“ چونڊيو. شيءِ کي پسند جي جاءِ تي کڻي وڃو ۽ مٿي ساڄي تصديق ڪريو. بلاڪ انگ وٺي ٿو.</string>
+    <string name="tutorial_motion">چرپر ۽ فزڪس</string>
+    <string name="tutorial_motion_summary">ترڪڻ، ڦرڻ، ڪرڻ، ٽپو</string>
+    <string name="tutorial_motion_1">شين کي چوريو</string>
+    <string name="tutorial_motion_1_text">لفٽ يا دروازو ڪجهه سيڪنڊن ۾ نئين جاءِ تي ترڪي ٿو. ”%1$s“ اوڏانهن وڃي ٿو جيڏانهن شيءِ ڏسي ٿي. ”%2$s“ کي لوپ ۾ رکو ته سڪو ڦري ٿو.</string>
+    <string name="tutorial_motion_2">ڪرڻ ۽ ٽپو ڏيڻ</string>
+    <string name="tutorial_motion_2_text">هيرو کي ”%1$s“ ورتاءُ گهرجي، فرش ۽ دٻن کي ”%2$s“. هيرو تڏهن ئي ٽپو ڏئي ٿو جڏهن ڪنهن شيءِ تي بيٺل هجي. y 0 کان هيٺ ڪجهه نٿو ڪري.</string>
+    <string name="tutorial_joystick">جوائس اسٽڪ</string>
+    <string name="tutorial_joystick_summary">هلڻ ۽ نشانو وٺڻ</string>
+    <string name="tutorial_joystick_1">هلڻ</string>
+    <string name="tutorial_joystick_1_text">هڪ بلاڪ ڪافي آهي، شروع ۾ رڳو هڪ ڀيرو، لوپ ۾ نه. جوائس اسٽڪ پاڻ ظاهر ٿئي ٿي. هيرو اوڏانهن هلي ۽ مڙي ٿو جيڏانهن توهان ڌڪيو ٿا.</string>
+    <string name="tutorial_joystick_2">ٻي جوائس اسٽڪ سان نشانو</string>
+    <string name="tutorial_joystick_2_text">ٻي جوائس اسٽڪ سان هيرو هڪ پاسي هلي ٻئي پاسي ڏسي سگهي ٿو. شوٽر رانديون ائين ئي هلن ٿيون.</string>
+    <string name="tutorial_animation">اينيميشن</string>
+    <string name="tutorial_animation_summary">هلڻ، بيهڻ، حملو</string>
+    <string name="tutorial_animation_1">اينيميشن هلايو</string>
+    <string name="tutorial_animation_1_text">اينيميشن ماڊل سان گڏ اچي ٿي. بلاڪ ۾ اينيميشن جي خاني کي ڇهو: ايپ ماڊل جون سڀ اينيميشنون ڳولي فهرست ۾ ڏيکاري ٿي.</string>
+    <string name="tutorial_animation_2">فهرست خالي آهي؟</string>
+    <string name="tutorial_animation_2_text">ته ماڊل ۾ اينيميشن ناهي. ان کي اينيميشن سميت ٻيهر برآمد ڪريو، GLB بهترين آهي، ۽ ”%1$s“ ۾ فائل بدلايو.</string>
+    <string name="tutorial_camera">ڪئميرا</string>
+    <string name="tutorial_camera_summary">هيرو جي پويان هلڻ، مٿان ڏسڻ</string>
+    <string name="tutorial_camera_1">هيرو جي پويان هلو</string>
+    <string name="tutorial_camera_1_text">هي بلاڪ شروع ۾ هڪ ڀيرو لڳايو. ڪئميرا هيرو جي پويان، هميشه ساڳئي پاسي رهي ٿي، يا هيرو جي اکين سان ڏسي ٿي.</string>
+    <string name="tutorial_camera_2">مٿان کان</string>
+    <string name="tutorial_camera_2_text">ڪيتريون ئي ايرينا رانديون ائين ڏسجن ٿيون. لاڙو طئي ڪري ٿو ته پاسي کان ڪيترو ڏسجي.</string>
+    <string name="tutorial_camera_3">ڪئميرا ڦيرائڻ ڏيو</string>
+    <string name="tutorial_camera_3_text">راند ۾ ڪئميرا آڱر يا جوائس اسٽڪ سان ڦيرائي ويندي آهي.</string>
+    <string name="tutorial_beauty">سهڻا گرافڪس</string>
+    <string name="tutorial_beauty_summary">روشني، پاڇا ۽ حقيقت</string>
+    <string name="tutorial_beauty_1">روشني ۽ پاڇا</string>
+    <string name="tutorial_beauty_1_text">روشني جي چمڪ ۽ رخ صبح، منجهند يا شام ٺاهي ٿو. باقي ڪم مناسب آسمان ڪري ٿو.</string>
+    <string name="tutorial_beauty_2">انداز چونڊيو</string>
+    <string name="tutorial_beauty_2_text">”%1$s“ روشن ۽ تيز آهي. ”%2$s“ ڌاتو، چمڪ ۽ عڪس ڏيکاري ٿو. ”%3$s“ سڀ کان سهڻو آهي پر طاقتور فون گهرجي.</string>
+    <string name="tutorial_touch">گڏ ڪرڻ، لڳڻ، ڇهڻ</string>
+    <string name="tutorial_touch_summary">شيون ملن ته ڇا ٿئي ٿو</string>
+    <string name="tutorial_touch_1">سڪو کڻو</string>
+    <string name="tutorial_touch_1_text">فارمولا ايڊيٽر ۾ ”%1$s“ کوليو. ”%2$s“ گروپ ۾ ”%3$s“ آهي. ان ۾ ٻئي ID لکو. هيرو جي ڇهڻ سان ئي سڪو غائب ٿي وڃي ٿو.</string>
+    <string name="tutorial_touch_2">دنيا کان وڌيڪ سوال</string>
+    <string name="tutorial_touch_2_text">”%1$s“ ٻڌائي ٿو ته دشمن ويجهو آهي يا نه. ”%2$s“ شيءِ کي بٽڻ بڻائي ٿو. ”%3$s“ ٻڌائي ٿو ته هيرو ٽپو ڏئي سگهي ٿو يا نه.</string>
+    <string name="tutorial_help">ڪجهه ڪم نٿو ڪري؟</string>
+    <string name="tutorial_help_summary">سڀ کان عام مسئلا</string>
+    <string name="tutorial_help_1">ماڊل يا رنگ ناهن</string>
+    <string name="tutorial_help_1_text">ايپ چوي ته فائل ناهي، ته ساڳي ئي فائل ”%1$s“ ۾ شامل ڪريو. ماڊل اڇو آهي ته ان جون تصويرون ناهن. سڀ کان سولي هڪ GLB فائل آهي.</string>
+    <string name="tutorial_help_2">هيرو ڀتين مان لنگهي ٿو</string>
+    <string name="tutorial_help_2_text">ڀتين کي ”%1$s“ ورتاءُ ۽ هيرو کي ”%2$s“ گهرجي. اهو به ڏسو ته بلاڪ ۾ ID بلڪل ايڊيٽر وانگر لکيل آهي.</string>
+    <string name="tutorial_help_3">راند سست آهي</string>
+    <string name="tutorial_help_3_text">”%1$s“ گرافڪس چونڊيو، پاڇا بند ڪريو ۽ گهٽ ٽڪنڊن وارا ماڊل استعمال ڪريو. جيڪي شيون نه گهرجن سي هٽايو.</string>
+    <string name="tutorial_game">توهان جي پهرين 3D راند</string>
+    <string name="tutorial_game_summary">تيار نمونو جيڪو توهان بدلائي سگهو ٿا</string>
+    <string name="tutorial_game_1">ان ۾ ڇا آهي</string>
+    <string name="tutorial_game_1_text">جوائس اسٽڪ وارو هيرو، ٽپي لاءِ دٻا، پنج سڪا ۽ اسڪور. هيٺيون بٽڻ ان کي نئين پروجيڪٽ طور ٺاهي ٿو.</string>
+    <string name="tutorial_game_2">ان کي پنهنجو بڻايو</string>
+    <string name="tutorial_game_2_text">پهرين کيڏو. پوءِ ”%1$s“ کوليو ۽ دٻا سيريو، سڪا شامل ڪريو يا هيرو جي جاءِ تي پنهنجو ماڊل رکو. بلاڪ ڏسو ته اهو ڪيئن هلي ٿو.</string>
+</resources>

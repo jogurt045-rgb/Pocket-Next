@@ -23,6 +23,7 @@
 
 package org.catrobat.catroid.ui;
 
+import android.animation.AnimatorInflater;
 import android.content.Context;
 import android.content.res.Resources;
 import android.content.res.TypedArray;
@@ -101,6 +102,9 @@ public class BrickLayout extends ViewGroup {
 	private void setLayoutDirection(Context context) {
 		if (context.getResources().getConfiguration().getLayoutDirection() == View.LAYOUT_DIRECTION_RTL) {
 			layoutDirection = -1;
+			if (getStateListAnimator() != null) {
+				setStateListAnimator(AnimatorInflater.loadStateListAnimator(context, R.animator.press_squish_mirrored));
+			}
 		}
 	}
 

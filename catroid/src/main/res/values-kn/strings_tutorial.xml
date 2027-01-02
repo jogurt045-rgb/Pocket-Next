@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D ಟ್ಯುಟೋರಿಯಲ್</string>
+    <string name="tutorial_intro">ಹಂತ ಹಂತವಾಗಿ 3D ಗೇಮ್ ಮಾಡಲು ಕಲಿ. ಮೊದಲ ಪಾಠದಿಂದ ಆರಂಭಿಸು ಅಥವಾ ಬೇಕಾದದ್ದನ್ನು ತೆರೆ.</string>
+    <string name="tutorial_progress">ಮುಗಿದ ಪಾಠಗಳು: %1$d / %2$d</string>
+    <string name="tutorial_practice">3D ಎಡಿಟರ್‌ನಲ್ಲಿ ಅಭ್ಯಾಸ ಮಾಡು</string>
+    <string name="tutorial_practice_summary">ಎಲ್ಲವನ್ನೂ ನೀನೇ ಮಾಡುತ್ತೀಯ, ಆ್ಯಪ್ ಮುಂದಿನ ಹಂತ ತೋರಿಸುತ್ತದೆ. ನಿನ್ನ ಪ್ರಾಜೆಕ್ಟ್‌ಗಳು ಹಾಗೆಯೇ ಇರುತ್ತವೆ.</string>
+    <string name="tutorial_practice_title">ಅಭ್ಯಾಸ</string>
+    <string name="tutorial_show_me">ಹೇಗೆಂದು ತೋರಿಸು</string>
+    <string name="tutorial_page">ಹಂತ %1$d / %2$d</string>
+    <string name="tutorial_done">ಪಾಠ ಮುಗಿಯಿತು</string>
+    <string name="tutorial_back">ಹಿಂದೆ</string>
+    <string name="tutorial_create_game">ಮಾದರಿ ಗೇಮ್ ರಚಿಸು</string>
+    <string name="tutorial_game_error">ಮಾದರಿ ಗೇಮ್ ರಚಿಸಲಾಗಲಿಲ್ಲ.</string>
+    <string name="tutorial_close">ಸುಳಿವುಗಳನ್ನು ಮುಚ್ಚು</string>
+    <string name="tutorial_guide_add">+ ಒತ್ತಿ “%1$s” ಆಯ್ಕೆಮಾಡು.</string>
+    <string name="tutorial_guide_look">ಸುತ್ತಲೂ ನೋಡು: ಘನದ ಪಕ್ಕದಲ್ಲಿ ಒಂದು ಬೆರಳು ಎಳೆ.</string>
+    <string name="tutorial_guide_zoom">ಪರದೆಯ ಮೇಲೆ ಎರಡು ಬೆರಳು ಇಡು. ಹತ್ತಿರ ಬರಲು ಹರಡು, ನೋಟ ಸರಿಸಲು ಎರಡನ್ನೂ ಚಲಿಸು.</string>
+    <string name="tutorial_guide_move">ಘನವನ್ನು ನೆಲದ ಮೇಲೆ ಎಳೆ, ಅಥವಾ ಅದರ ಕೆಂಪು ಅಥವಾ ನೀಲಿ ಬಾಣ ಎಳೆ.</string>
+    <string name="tutorial_guide_raise">ಈಗ ಹಸಿರು ಬಾಣ ಎಳೆ: ಘನ ಮೇಲಕ್ಕೆ ಹೋಗುತ್ತದೆ.</string>
+    <string name="tutorial_guide_turn">“%1$s” ಒತ್ತಿ ಒಂದು ಬಣ್ಣದ ಉಂಗುರ ಎಳೆ.</string>
+    <string name="tutorial_guide_size">“%1$s” ಒತ್ತಿ ಘನವನ್ನು ಮೇಲೆ ಅಥವಾ ಕೆಳಗೆ ಎಳೆ.</string>
+    <string name="tutorial_guide_copy">ಕೆಳಗಿನ “%1$s” ಬಟನ್ ಒತ್ತು. ಎರಡನೇ ಘನ ಕಾಣಿಸುತ್ತದೆ.</string>
+    <string name="tutorial_guide_exact">ಕೆಳಗಿನ ಪೆನ್ಸಿಲ್ ಒತ್ತು. “%1$s” ಅಡಿಯಲ್ಲಿ “%2$s” ಆಯ್ಕೆಮಾಡಿ ಉಳಿಸು.</string>
+    <string name="tutorial_guide_undo">ತಪ್ಪಾಯಿತೇ? ಮೇಲಿನ ರದ್ದು ಬಾಣ ಒತ್ತು.</string>
+    <string name="tutorial_guide_end">ಶಭಾಷ್! ಈಗ ನಿನ್ನದೇ 3D ಜಗತ್ತು ಕಟ್ಟಬಹುದು. ಇಲ್ಲೇ ಇನ್ನಷ್ಟು ಪ್ರಯತ್ನಿಸು ಅಥವಾ ಹಿಂದೆ ಹೋಗು.</string>
+    <string name="tutorial_legend_undo">ರದ್ದು ಮತ್ತು ಮತ್ತೆ ಮಾಡು</string>
+    <string name="tutorial_legend_exact">ನಿಖರ ಮೌಲ್ಯಗಳು</string>
+    <string name="tutorial_game_name">ನನ್ನ ಮೊದಲ 3D ಗೇಮ್</string>
+    <string name="tutorial_game_hero">ಹೀರೋ</string>
+    <string name="tutorial_game_coins">ನಾಣ್ಯಗಳು</string>
+    <string name="tutorial_game_coin">ನಾಣ್ಯ %1$d</string>
+    <string name="tutorial_game_box">ಪೆಟ್ಟಿಗೆ %1$d</string>
+    <string name="tutorial_game_score">ಅಂಕ</string>
+    <string name="tutorial_game_note_start">ವಸ್ತುಗಳನ್ನು 3D ಎಡಿಟರ್‌ನಲ್ಲಿ ಇಡಲಾಗಿದೆ. ಈ ಬ್ಲಾಕ್‌ಗಳು ಹೀರೋಗೆ ಜೀವ ತುಂಬುತ್ತವೆ.</string>
+    <string name="tutorial_game_note_jump">ಜಾಯ್‌ಸ್ಟಿಕ್ ಪಕ್ಕ ಒತ್ತಿದರೆ ಹೀರೋ ಜಿಗಿಯುತ್ತಾನೆ.</string>
+    <string name="tutorial_game_note_coin">ಹೀರೋ ನಾಣ್ಯ ಮುಟ್ಟುವವರೆಗೆ ಕಾಯುತ್ತದೆ, ನಂತರ ನಾಣ್ಯ ಮಾಯವಾಗುತ್ತದೆ.</string>
+    <string name="tutorial_world">3D ಜಗತ್ತು ಎಂದರೇನು?</string>
+    <string name="tutorial_world_summary">ಅಕ್ಷಗಳು, ಗಾತ್ರಗಳು, ಯಾವುದು ಎಲ್ಲಿ</string>
+    <string name="tutorial_world_1">ಪ್ರತಿ ಸ್ಥಳಕ್ಕೂ ಮೂರು ಸಂಖ್ಯೆ</string>
+    <string name="tutorial_world_1_text">x ಬಲಕ್ಕೆ, y ಮೇಲಕ್ಕೆ, z ನಿನ್ನ ಕಡೆಗೆ ಹೋಗುತ್ತದೆ. y 0 ಇರುವಲ್ಲಿ ನೆಲವಿದೆ. ಎಡಿಟರ್ ಪೂರ್ತಿ x ಕೆಂಪು, y ಹಸಿರು, z ನೀಲಿ.</string>
+    <string name="tutorial_world_2">ಇದು ಎಷ್ಟು ದೊಡ್ಡದು?</string>
+    <string formatted="false" name="tutorial_world_2_text">ಗ್ರಿಡ್‌ನ ಒಂದು ಚೌಕ 1 ಘಟಕ. 100 % ಗಾತ್ರದ ಘನ 2 ಘಟಕ. ನಿನ್ನ ಮಾದರಿಗಳನ್ನೂ ಹೊಂದಿಸಲಾಗುತ್ತದೆ: ಫೈಲ್‌ನಲ್ಲಿ ಏನೇ ಇದ್ದರೂ ಅತಿ ಉದ್ದದ ಬದಿ 2 ಘಟಕ ಆಗುತ್ತದೆ.</string>
+    <string name="tutorial_world_3">ಎಲ್ಲಿ ಸಿಗುತ್ತದೆ</string>
+    <string name="tutorial_world_3_text">ಪ್ರಾಜೆಕ್ಟ್ ತೆರೆದು ಮೇಲಿನ ಮೂರು ಚುಕ್ಕೆ ಒತ್ತು. ಅಲ್ಲಿ “%1$s” ಮತ್ತು “%2$s” ಇವೆ. ಬ್ಲಾಕ್‌ಗಳು “%3$s” ವರ್ಗದಲ್ಲಿವೆ.</string>
+    <string name="tutorial_files">ಮಾದರಿ ಆಮದು</string>
+    <string name="tutorial_files_summary">ಪ್ರಾಜೆಕ್ಟ್ ಫೈಲ್‌ಗಳಲ್ಲಿ GLB, GLTF, FBX, OBJ</string>
+    <string name="tutorial_files_1">ಯಾವ ಫೈಲ್ ಕೆಲಸ ಮಾಡುತ್ತವೆ?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX, OBJ. GLB ಅತಿ ಸುಲಭ: ಆಕಾರ, ಬಣ್ಣ, ಅನಿಮೇಷನ್ ಒಂದೇ ಫೈಲ್‌ನಲ್ಲಿ. Blender ಮತ್ತು ಹಲವು 3D ಪ್ರೋಗ್ರಾಂಗಳು ಇದನ್ನು ರಫ್ತು ಮಾಡಬಲ್ಲವು.</string>
+    <string name="tutorial_files_2">ಫೈಲ್ ಸೇರಿಸು</string>
+    <string name="tutorial_files_2_text">ಪ್ರಾಜೆಕ್ಟ್‌ನಲ್ಲಿ ಮೂರು ಚುಕ್ಕೆ, ನಂತರ “%1$s”, ನಂತರ “%2$s” ಒತ್ತು. ಫೋನ್‌ನಿಂದ ಮಾದರಿ ಆಯ್ಕೆಮಾಡು.</string>
+    <string name="tutorial_files_3">ಹಲವು ಫೈಲ್‌ಗಳ ಮಾದರಿಗಳು</string>
+    <string name="tutorial_files_3_text">GLTF ಮತ್ತು OBJ ಮಾದರಿಗಳ ಜೊತೆ ಹೆಚ್ಚಾಗಿ .bin, .mtl ಮತ್ತು ಚಿತ್ರಗಳಂಥ ಫೈಲ್‌ಗಳಿರುತ್ತವೆ. ಎಲ್ಲವನ್ನೂ ಒಟ್ಟಿಗೆ ಆಯ್ಕೆಮಾಡು: ಮೊದಲನೆಯದನ್ನು ಒತ್ತಿ ಹಿಡಿದು ಉಳಿದವನ್ನು ಒತ್ತು. ಅವಿಲ್ಲದೆ ಮಾದರಿಗೆ ಬಣ್ಣವಿರದು ಅಥವಾ ತೆರೆಯದು.</string>
+    <string name="tutorial_files_4">ಪ್ರತಿ ಫೈಲ್‌ಗೂ ID ಇದೆ</string>
+    <string name="tutorial_files_4_text">ID ಎಂದರೆ ಬ್ಲಾಕ್‌ಗಳು ಫೈಲ್ ಹುಡುಕುವ ಚಿಕ್ಕ ಹೆಸರು, ಉದಾ. “ಹೀರೋ”. ID ಬದಲಿಸಲು ಅಥವಾ ನಕಲಿಸಲು ಫೈಲ್ ಒತ್ತು.</string>
+    <string name="tutorial_files_5">ಮಾದರಿಯ ಉತ್ತಮ ಆವೃತ್ತಿ</string>
+    <string name="tutorial_files_5_text">ಫೈಲ್ ಒತ್ತಿ “%1$s” ಆಯ್ಕೆಮಾಡು. ID ಅದೇ ಉಳಿಯುತ್ತದೆ, ಹಾಗಾಗಿ ಹೊಸ ಮಾದರಿ ಎಲ್ಲೆಡೆ ಕಾಣಿಸುತ್ತದೆ, ಯಾವ ಬ್ಲಾಕ್ ಬದಲಿಸಬೇಕಿಲ್ಲ.</string>
+    <string name="tutorial_editor">3D ಎಡಿಟರ್</string>
+    <string name="tutorial_editor_summary">ತೆರೆ, ವಸ್ತು ಸೇರಿಸು, ಸುತ್ತಲೂ ನೋಡು</string>
+    <string name="tutorial_editor_1">ಎಡಿಟರ್ ತೆರೆ</string>
+    <string name="tutorial_editor_1_text">ಪ್ರಾಜೆಕ್ಟ್‌ನಲ್ಲಿ ಮೂರು ಚುಕ್ಕೆ, ನಂತರ “%1$s” ಒತ್ತು. ಪ್ರತಿ ದೃಶ್ಯಕ್ಕೂ ತನ್ನದೇ 3D ಜಗತ್ತಿದೆ. ಉಳಿಸಬೇಕಿಲ್ಲ: ಎಡಿಟರ್‌ನಿಂದ ಹೊರಬಂದಾಗ ಅದೇ ಉಳಿಯುತ್ತದೆ.</string>
+    <string name="tutorial_editor_2">ವಸ್ತು ಸೇರಿಸು</string>
+    <string name="tutorial_editor_2_text">+ ಒತ್ತು. ಪಟ್ಟಿಯ ಮೇಲೆ ಪ್ರಾಜೆಕ್ಟ್ ಫೈಲ್‌ಗಳ ಮಾದರಿಗಳು, ಕೆಳಗೆ ಸರಳ ಆಕಾರಗಳು: “%1$s”, “%2$s”, “%3$s”, “%4$s” ಮತ್ತು “%5$s”.</string>
+    <string name="tutorial_editor_3">ಸುತ್ತಲೂ ನೋಡು</string>
+    <string name="tutorial_editor_3_text">ನೋಟ ತಿರುಗಿಸಲು ಖಾಲಿ ಜಾಗದಲ್ಲಿ ಒಂದು ಬೆರಳು ಎಳೆ.</string>
+    <string name="tutorial_editor_4">ಹತ್ತಿರ ಮತ್ತು ದೂರ</string>
+    <string name="tutorial_editor_4_text">ಹತ್ತಿರ ಬರಲು ಎರಡು ಬೆರಳು ಹರಡು, ದೂರ ಹೋಗಲು ಕೂಡಿಸು. ನೋಟ ಸರಿಸಲು ಎರಡನ್ನೂ ಒಟ್ಟಿಗೆ ಚಲಿಸು.</string>
+    <string name="tutorial_editor_5">ವಸ್ತು ಆಯ್ಕೆಮಾಡು</string>
+    <string name="tutorial_editor_5_text">ವಸ್ತು ಒತ್ತಿದರೆ ಹಳದಿ ಚೌಕಟ್ಟು ಬರುತ್ತದೆ. ಮರೆಯಾಗಿದ್ದರೆ ಅಥವಾ ದೂರವಿದ್ದರೆ, ಮೇಲೆ ಎಡಗಡೆ ಹೆಸರು ಒತ್ತಿ ಪಟ್ಟಿಯಿಂದ ಆಯ್ಕೆಮಾಡು. ನೋಟ ಅಲ್ಲಿಗೆ ಹೋಗುತ್ತದೆ.</string>
+    <string name="tutorial_place">ಬೆರಳುಗಳಿಂದ ವಸ್ತು ಇಡು</string>
+    <string name="tutorial_place_summary">ಸರಿಸು, ತಿರುಗಿಸು, ಗಾತ್ರ, ನಕಲು</string>
+    <string name="tutorial_place_1">ಸರಿಸು</string>
+    <string name="tutorial_place_1_text">ಆಯ್ದ ವಸ್ತು ಎಳೆದರೆ ನೆಲದ ಮೇಲೆ ಜಾರುತ್ತದೆ. ಬಾಣ ಅದನ್ನು ಒಂದೇ ದಿಕ್ಕಿನಲ್ಲಿ ಸರಿಸುತ್ತದೆ. ಹಸಿರು ಬಾಣ ಮೇಲೆತ್ತುತ್ತದೆ.</string>
+    <string name="tutorial_place_2">ತಿರುಗಿಸು</string>
+    <string name="tutorial_place_2_text">“%1$s” ಒತ್ತಿ ಉಂಗುರ ಎಳೆ. ಅಥವಾ ವಸ್ತುವನ್ನೇ ಪಕ್ಕಕ್ಕೆ ಎಳೆ, ತಟ್ಟೆಯ ಮೇಲಿರುವಂತೆ ತಿರುಗುತ್ತದೆ.</string>
+    <string name="tutorial_place_3">ಗಾತ್ರ ಬದಲಿಸು</string>
+    <string name="tutorial_place_3_text">“%1$s” ಒತ್ತಿ, ದೊಡ್ಡದಾಗಿಸಲು ವಸ್ತುವನ್ನು ಮೇಲೆ, ಚಿಕ್ಕದಾಗಿಸಲು ಕೆಳಗೆ ಎಳೆ.</string>
+    <string name="tutorial_place_4">ಉಪಯುಕ್ತ ಬಟನ್‌ಗಳು</string>
+    <string name="tutorial_place_4_text">ಈ ಬಟನ್‌ಗಳು ಎಡಿಟರ್‌ನ ಕೆಳಗೆ, ರದ್ದು ಬಾಣಗಳು ಮೇಲೆ ಇವೆ.</string>
+    <string name="tutorial_place_5">ಬೇಗ ಕಟ್ಟು</string>
+    <string name="tutorial_place_5_text">ಒಂದು ಮರ ಅಥವಾ ಗೋಡೆ ತುಂಡು ಮಾಡಿ ನಕಲಿಸು. ಗ್ರಿಡ್ ಆನ್ ಇದ್ದರೆ ತುಂಡುಗಳು ಸರಿಯಾಗಿ ಹೊಂದುತ್ತವೆ. ತೀರಾ ಸೂಕ್ಷ್ಮ ಚಲನೆಗೆ ಗ್ರಿಡ್ ಆಫ್ ಮಾಡು.</string>
+    <string name="tutorial_exact">ಹೆಸರು, ಬಣ್ಣ, ವರ್ತನೆ</string>
+    <string name="tutorial_exact_summary">ಪೆನ್ಸಿಲ್ ಹಿಂದಿರುವ ಎಲ್ಲವೂ</string>
+    <string name="tutorial_exact_1">ಪೆನ್ಸಿಲ್</string>
+    <string name="tutorial_exact_1_text">ವಸ್ತು ಆಯ್ದು ಪೆನ್ಸಿಲ್ ಒತ್ತು. ಇಲ್ಲಿ ನಿಖರ ಸ್ಥಾನ, ತಿರುವು, ಗಾತ್ರ ಬರೆದು, ಆರಂಭದಿಂದ ಓಡುವ ಅನಿಮೇಷನ್ ಆಯ್ಕೆಮಾಡಬಹುದು.</string>
+    <string name="tutorial_exact_2">ಒಳ್ಳೆಯ ಹೆಸರಿಡು</string>
+    <string name="tutorial_exact_2_text">ವಸ್ತುವಿನ ID ಬ್ಲಾಕ್‌ಗಳಿಗೆ ಅದರ ಹೆಸರು. “ಘನ 7” ಗಿಂತ “ಹೀರೋ” ಅಥವಾ “ಬಾಗಿಲು 1” ನೆನಪಿಡುವುದು ಸುಲಭ. ಎರಡು ವಸ್ತುಗಳಿಗೆ ಒಂದೇ ID ಇರಲಾಗದು.</string>
+    <string name="tutorial_exact_3">ಬಣ್ಣ</string>
+    <string name="tutorial_exact_3_text">ಬಣ್ಣ ಇಡೀ ವಸ್ತುವಿಗೆ ಬಳಿಯುತ್ತದೆ. ಬಿಳಿ ಮಾದರಿಯನ್ನು ಮಾಡಿದಂತೆಯೇ ತೋರಿಸುತ್ತದೆ.</string>
+    <string name="tutorial_exact_4">ವರ್ತನೆ</string>
+    <string name="tutorial_exact_4_text">“%1$s”: ಇತರರನ್ನು ತಡೆಯುವ ಗೋಡೆ ಅಥವಾ ನೆಲ. “%2$s”: ಬೀಳುವ, ಗಟ್ಟಿ ವಸ್ತುಗಳು ತಡೆಯುವ ಹೀರೋ. “%3$s”: ನಾಣ್ಯ ಮತ್ತು ಅಲಂಕಾರ.</string>
+    <string name="tutorial_view">ಆರಂಭದ ನೋಟ ಮತ್ತು ಆಕಾಶ</string>
+    <string name="tutorial_view_summary">ಮೊದಲು ಕಾಣುವುದು</string>
+    <string name="tutorial_view_1">ಕ್ಯಾಮೆರಾ ಎಲ್ಲಿ ಆರಂಭಿಸುತ್ತದೆ</string>
+    <string name="tutorial_view_1_text">ಇಷ್ಟವಾಗುವವರೆಗೆ ನೋಟ ತಿರುಗಿಸು. ನಂತರ ಎಡಿಟರ್‌ನಲ್ಲಿ ಮೂರು ಚುಕ್ಕೆ ಮತ್ತು “%1$s” ಒತ್ತು. ಗೇಮ್ ಹಾಗೆಯೇ ಆರಂಭವಾಗುತ್ತದೆ. “%2$s” ನಿನ್ನನ್ನು ಅಲ್ಲಿಗೇ ಮರಳಿಸುತ್ತದೆ.</string>
+    <string name="tutorial_view_2">ಆಕಾಶ</string>
+    <string name="tutorial_view_2_text">ಅದೇ ಮೆನುವಿನಲ್ಲಿ “%1$s” ಇದೆ. ಆಕಾಶವಿಲ್ಲದಿದ್ದರೆ 3D ವಸ್ತುಗಳ ಹಿಂದೆ ದೃಶ್ಯದ ಹಿನ್ನೆಲೆ ಕಾಣುತ್ತದೆ, ಹಾಗಾಗಿ ನಿನ್ನದನ್ನೂ ಬಿಡಿಸಬಹುದು.</string>
+    <string name="tutorial_blocks">3D ಬ್ಲಾಕ್ ಮತ್ತು ID</string>
+    <string name="tutorial_blocks_summary">ಬ್ಲಾಕ್‌ಗಳು ವಸ್ತುಗಳನ್ನು ಹೇಗೆ ಹುಡುಕುತ್ತವೆ</string>
+    <string name="tutorial_blocks_1">ಎಡಿಟರ್ ಮತ್ತು ಬ್ಲಾಕ್ ಒಟ್ಟಿಗೆ ಕೆಲಸ ಮಾಡುತ್ತವೆ</string>
+    <string name="tutorial_blocks_1_text">ದೃಶ್ಯ ಆರಂಭವಾದ ಕೂಡಲೇ ಎಡಿಟರ್‌ನಲ್ಲಿರುವ ಎಲ್ಲವೂ ಅಲ್ಲಿರುತ್ತದೆ. ವಸ್ತುವಿನಿಂದ ಏನಾದರೂ ಮಾಡಲು ಅದರ ID ಯನ್ನು ಬ್ಲಾಕ್‌ನಲ್ಲಿ ಬರೆ.</string>
+    <string name="tutorial_blocks_2">ನಂತರ ಕಾಣಿಸುವ ವಸ್ತುಗಳು</string>
+    <string name="tutorial_blocks_2_text">ಈ ಬ್ಲಾಕ್‌ಗಳಿಂದ ಗೇಮ್ ನಡೆಯುವಾಗ ಶತ್ರುಗಳಂಥ ವಸ್ತು ಸೇರಿಸಬಹುದು. ಮೊದಲ ಬ್ಲಾಕ್ ಪ್ರಾಜೆಕ್ಟ್ ಫೈಲ್‌ನ ಮಾದರಿ ತೋರಿಸುತ್ತದೆ: ಅದರಲ್ಲಿ ಫೈಲ್‌ನ ID ಬರೆ.</string>
+    <string name="tutorial_blocks_3">ಕಣ್ಣಿನಿಂದ ಸ್ಥಳ ಆಯ್ಕೆಮಾಡು</string>
+    <string name="tutorial_blocks_3_text">ಸಂಖ್ಯೆ ಊಹಿಸಬೇಕಿಲ್ಲ. ಈ ಬ್ಲಾಕ್‌ಗಳಲ್ಲಿ x, y ಅಥವಾ z ಒತ್ತಿ “%1$s” ಆಯ್ಕೆಮಾಡು. ವಸ್ತುವನ್ನು ಬೇಕಾದಲ್ಲಿಗೆ ಸರಿಸಿ ಮೇಲೆ ಬಲಗಡೆ ದೃಢಪಡಿಸು. ಬ್ಲಾಕ್ ಸಂಖ್ಯೆಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ.</string>
+    <string name="tutorial_motion">ಚಲನೆ ಮತ್ತು ಭೌತಶಾಸ್ತ್ರ</string>
+    <string name="tutorial_motion_summary">ಜಾರು, ತಿರುಗು, ಬೀಳು, ಜಿಗಿ</string>
+    <string name="tutorial_motion_1">ವಸ್ತುಗಳನ್ನು ಚಲಿಸು</string>
+    <string name="tutorial_motion_1_text">ಲಿಫ್ಟ್ ಅಥವಾ ಬಾಗಿಲು ಕೆಲವು ಸೆಕೆಂಡಿನಲ್ಲಿ ಹೊಸ ಸ್ಥಳಕ್ಕೆ ಜಾರುತ್ತದೆ. “%1$s” ವಸ್ತು ನೋಡುವ ಕಡೆ ಹೋಗುತ್ತದೆ. “%2$s” ಅನ್ನು ಲೂಪ್‌ನಲ್ಲಿಟ್ಟರೆ ನಾಣ್ಯ ತಿರುಗುತ್ತದೆ.</string>
+    <string name="tutorial_motion_2">ಬೀಳುವುದು ಮತ್ತು ಜಿಗಿಯುವುದು</string>
+    <string name="tutorial_motion_2_text">ಹೀರೋಗೆ “%1$s” ವರ್ತನೆ, ನೆಲ ಮತ್ತು ಪೆಟ್ಟಿಗೆಗೆ “%2$s” ಬೇಕು. ಯಾವುದರ ಮೇಲಾದರೂ ನಿಂತಾಗ ಮಾತ್ರ ಹೀರೋ ಜಿಗಿಯುತ್ತಾನೆ. y 0 ಕೆಳಗೆ ಏನೂ ಬೀಳದು.</string>
+    <string name="tutorial_joystick">ಜಾಯ್‌ಸ್ಟಿಕ್</string>
+    <string name="tutorial_joystick_summary">ನಡಿಗೆ ಮತ್ತು ಗುರಿ</string>
+    <string name="tutorial_joystick_1">ನಡಿಗೆ</string>
+    <string name="tutorial_joystick_1_text">ಒಂದು ಬ್ಲಾಕ್ ಸಾಕು, ಆರಂಭದಲ್ಲಿ ಒಮ್ಮೆ ಮಾತ್ರ, ಲೂಪ್‌ನಲ್ಲಿ ಬೇಡ. ಜಾಯ್‌ಸ್ಟಿಕ್ ತಾನಾಗಿಯೇ ಬರುತ್ತದೆ. ನೀನು ತಳ್ಳುವ ಕಡೆ ಹೀರೋ ನಡೆದು ಅತ್ತಲೇ ತಿರುಗುತ್ತಾನೆ.</string>
+    <string name="tutorial_joystick_2">ಇನ್ನೊಂದು ಜಾಯ್‌ಸ್ಟಿಕ್‌ನಿಂದ ಗುರಿ</string>
+    <string name="tutorial_joystick_2_text">ಎರಡನೇ ಜಾಯ್‌ಸ್ಟಿಕ್ ಇದ್ದರೆ ಹೀರೋ ಒಂದು ಕಡೆ ನಡೆಯುತ್ತಾ ಇನ್ನೊಂದು ಕಡೆ ನೋಡಬಲ್ಲ. ಶೂಟರ್ ಗೇಮ್‌ಗಳು ಹೀಗೆಯೇ ನಡೆಯುತ್ತವೆ.</string>
+    <string name="tutorial_animation">ಅನಿಮೇಷನ್‌ಗಳು</string>
+    <string name="tutorial_animation_summary">ನಡಿಗೆ, ನಿಲುವು, ದಾಳಿ</string>
+    <string name="tutorial_animation_1">ಅನಿಮೇಷನ್ ನಡೆಸು</string>
+    <string name="tutorial_animation_1_text">ಅನಿಮೇಷನ್‌ಗಳು ಮಾದರಿಯೊಂದಿಗೆ ಬರುತ್ತವೆ. ಬ್ಲಾಕ್‌ನಲ್ಲಿ ಅನಿಮೇಷನ್ ಜಾಗ ಒತ್ತು: ಆ್ಯಪ್ ಮಾದರಿಯ ಎಲ್ಲ ಅನಿಮೇಷನ್ ಹುಡುಕಿ ಪಟ್ಟಿಯಾಗಿ ತೋರಿಸುತ್ತದೆ.</string>
+    <string name="tutorial_animation_2">ಪಟ್ಟಿ ಖಾಲಿಯೇ?</string>
+    <string name="tutorial_animation_2_text">ಹಾಗಾದರೆ ಮಾದರಿಯಲ್ಲಿ ಅನಿಮೇಷನ್ ಇಲ್ಲ. ಅನಿಮೇಷನ್ ಜೊತೆ ಮತ್ತೆ ರಫ್ತು ಮಾಡು, GLB ಉತ್ತಮ, ನಂತರ “%1$s” ನಲ್ಲಿ ಫೈಲ್ ಬದಲಿಸು.</string>
+    <string name="tutorial_camera">ಕ್ಯಾಮೆರಾ</string>
+    <string name="tutorial_camera_summary">ಹೀರೋ ಹಿಂದೆ ಹೋಗು, ಮೇಲಿಂದ ನೋಡು</string>
+    <string name="tutorial_camera_1">ಹೀರೋ ಹಿಂದೆ ಹೋಗು</string>
+    <string name="tutorial_camera_1_text">ಈ ಬ್ಲಾಕ್ ಅನ್ನು ಆರಂಭದಲ್ಲಿ ಒಮ್ಮೆ ಬಳಸು. ಕ್ಯಾಮೆರಾ ಹೀರೋ ಹಿಂದೆ, ಯಾವಾಗಲೂ ಒಂದೇ ಬದಿಯಲ್ಲಿ ಇರುತ್ತದೆ, ಅಥವಾ ಹೀರೋ ಕಣ್ಣಿನಿಂದ ನೋಡುತ್ತದೆ.</string>
+    <string name="tutorial_camera_2">ಮೇಲಿಂದ</string>
+    <string name="tutorial_camera_2_text">ಹಲವು ಅರೀನಾ ಗೇಮ್‌ಗಳ ನೋಟ ಇದು. ಪಕ್ಕದಿಂದ ಎಷ್ಟು ಕಾಣಬೇಕೆಂದು ಓರೆ ನಿರ್ಧರಿಸುತ್ತದೆ.</string>
+    <string name="tutorial_camera_3">ಕ್ಯಾಮೆರಾ ತಿರುಗಿಸಲು ಬಿಡು</string>
+    <string name="tutorial_camera_3_text">ಗೇಮ್‌ನಲ್ಲಿ ಬೆರಳು ಅಥವಾ ಜಾಯ್‌ಸ್ಟಿಕ್‌ನಿಂದ ಕ್ಯಾಮೆರಾ ತಿರುಗಿಸಬಹುದು.</string>
+    <string name="tutorial_beauty">ಸುಂದರ ಗ್ರಾಫಿಕ್ಸ್</string>
+    <string name="tutorial_beauty_summary">ಬೆಳಕು, ನೆರಳು, ನೈಜತೆ</string>
+    <string name="tutorial_beauty_1">ಬೆಳಕು ಮತ್ತು ನೆರಳು</string>
+    <string name="tutorial_beauty_1_text">ಬೆಳಕಿನ ಪ್ರಖರತೆ ಮತ್ತು ದಿಕ್ಕು ಬೆಳಿಗ್ಗೆ, ಮಧ್ಯಾಹ್ನ ಅಥವಾ ಸಂಜೆ ಮಾಡುತ್ತದೆ. ಉಳಿದದ್ದನ್ನು ಹೊಂದುವ ಆಕಾಶ ಮಾಡುತ್ತದೆ.</string>
+    <string name="tutorial_beauty_2">ಶೈಲಿ ಆಯ್ಕೆಮಾಡು</string>
+    <string name="tutorial_beauty_2_text">“%1$s” ಹೊಳಪು ಮತ್ತು ವೇಗ. “%2$s” ಲೋಹ, ಮಿನುಗು, ಪ್ರತಿಬಿಂಬ ತೋರಿಸುತ್ತದೆ. “%3$s” ಅತಿ ಸುಂದರ, ಆದರೆ ಬಲವಾದ ಫೋನ್ ಬೇಕು.</string>
+    <string name="tutorial_touch">ಸಂಗ್ರಹಿಸು, ತಾಗು, ಒತ್ತು</string>
+    <string name="tutorial_touch_summary">ವಸ್ತುಗಳು ಸೇರಿದಾಗ ಏನಾಗುತ್ತದೆ</string>
+    <string name="tutorial_touch_1">ನಾಣ್ಯ ತೆಗೆದುಕೋ</string>
+    <string name="tutorial_touch_1_text">ಸೂತ್ರ ಎಡಿಟರ್‌ನಲ್ಲಿ “%1$s” ತೆರೆ. “%2$s” ಗುಂಪಿನಲ್ಲಿ “%3$s” ಇದೆ. ಅದರಲ್ಲಿ ಎರಡು ID ಬರೆ. ಹೀರೋ ಮುಟ್ಟಿದ ಕೂಡಲೇ ನಾಣ್ಯ ಮಾಯವಾಗುತ್ತದೆ.</string>
+    <string name="tutorial_touch_2">ಜಗತ್ತಿಗೆ ಇನ್ನಷ್ಟು ಪ್ರಶ್ನೆ</string>
+    <string name="tutorial_touch_2_text">“%1$s” ಶತ್ರು ಹತ್ತಿರವಿದ್ದಾನೆಯೇ ಹೇಳುತ್ತದೆ. “%2$s” ವಸ್ತುವನ್ನು ಬಟನ್ ಮಾಡುತ್ತದೆ. “%3$s” ಹೀರೋ ಜಿಗಿಯಬಲ್ಲನೇ ಹೇಳುತ್ತದೆ.</string>
+    <string name="tutorial_help">ಏನಾದರೂ ಕೆಲಸ ಮಾಡುತ್ತಿಲ್ಲವೇ?</string>
+    <string name="tutorial_help_summary">ಅತಿ ಸಾಮಾನ್ಯ ಸಮಸ್ಯೆಗಳು</string>
+    <string name="tutorial_help_1">ಮಾದರಿ ಅಥವಾ ಬಣ್ಣ ಇಲ್ಲ</string>
+    <string name="tutorial_help_1_text">ಫೈಲ್ ಇಲ್ಲ ಎಂದು ಆ್ಯಪ್ ಹೇಳಿದರೆ, ಅದೇ ಫೈಲ್ ಅನ್ನು “%1$s” ಗೆ ಸೇರಿಸು. ಮಾದರಿ ಬಿಳಿಯಾಗಿದ್ದರೆ ಅದರ ಚಿತ್ರಗಳಿಲ್ಲ. ಒಂದೇ GLB ಫೈಲ್ ಅತಿ ಸುಲಭ.</string>
+    <string name="tutorial_help_2">ಹೀರೋ ಗೋಡೆ ಮೂಲಕ ಹೋಗುತ್ತಾನೆ</string>
+    <string name="tutorial_help_2_text">ಗೋಡೆಗಳಿಗೆ “%1$s” ವರ್ತನೆ, ಹೀರೋಗೆ “%2$s” ಬೇಕು. ಬ್ಲಾಕ್‌ನಲ್ಲಿನ ID ಎಡಿಟರ್‌ನಲ್ಲಿರುವಂತೆಯೇ ಬರೆದಿದೆಯೇ ಎಂದೂ ನೋಡು.</string>
+    <string name="tutorial_help_3">ಗೇಮ್ ನಿಧಾನವಾಗಿದೆ</string>
+    <string name="tutorial_help_3_text">“%1$s” ಗ್ರಾಫಿಕ್ಸ್ ಆಯ್ಕೆಮಾಡು, ನೆರಳು ಆಫ್ ಮಾಡು, ಕಡಿಮೆ ತ್ರಿಕೋನಗಳ ಮಾದರಿ ಬಳಸು. ಬೇಡದ ವಸ್ತುಗಳನ್ನು ತೆಗೆದುಹಾಕು.</string>
+    <string name="tutorial_game">ನಿನ್ನ ಮೊದಲ 3D ಗೇಮ್</string>
+    <string name="tutorial_game_summary">ನೀನು ಬದಲಿಸಬಹುದಾದ ಸಿದ್ಧ ಮಾದರಿ</string>
+    <string name="tutorial_game_1">ಅದರಲ್ಲಿ ಏನಿದೆ</string>
+    <string name="tutorial_game_1_text">ಜಾಯ್‌ಸ್ಟಿಕ್ ಇರುವ ಹೀರೋ, ಜಿಗಿಯಲು ಪೆಟ್ಟಿಗೆ, ಐದು ನಾಣ್ಯ ಮತ್ತು ಅಂಕ. ಕೆಳಗಿನ ಬಟನ್ ಇದನ್ನು ಹೊಸ ಪ್ರಾಜೆಕ್ಟ್ ಆಗಿ ರಚಿಸುತ್ತದೆ.</string>
+    <string name="tutorial_game_2">ಅದನ್ನು ನಿನ್ನದಾಗಿಸು</string>
+    <string name="tutorial_game_2_text">ಮೊದಲು ಆಡು. ನಂತರ “%1$s” ತೆರೆದು ಪೆಟ್ಟಿಗೆ ಸರಿಸು, ನಾಣ್ಯ ಸೇರಿಸು ಅಥವಾ ಹೀರೋ ಬದಲು ನಿನ್ನ ಮಾದರಿ ಇಡು. ಹೇಗೆ ನಡೆಯುತ್ತದೆಂದು ಬ್ಲಾಕ್‌ಗಳನ್ನು ನೋಡು.</string>
+</resources>

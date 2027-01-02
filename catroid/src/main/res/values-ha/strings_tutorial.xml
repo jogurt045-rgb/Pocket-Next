@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">Koyarwar 3D</string>
+    <string name="tutorial_intro">Koyi yin wasannin 3D mataki-mataki. Fara da darasi na farko ko ka buɗe wanda kake buƙata.</string>
+    <string name="tutorial_progress">Darussan da aka gama: %1$d cikin %2$d</string>
+    <string name="tutorial_practice">Yi aiki a editan 3D</string>
+    <string name="tutorial_practice_summary">Kai da kanka kake yin komai, manhaja kuma tana nuna mataki na gaba. Ayyukanka suna nan yadda suke.</string>
+    <string name="tutorial_practice_title">Gwaji</string>
+    <string name="tutorial_show_me">Nuna mini yadda ake yi</string>
+    <string name="tutorial_page">Mataki %1$d cikin %2$d</string>
+    <string name="tutorial_done">An gama darasi</string>
+    <string name="tutorial_back">Koma</string>
+    <string name="tutorial_create_game">Ƙirƙiri wasan misali</string>
+    <string name="tutorial_game_error">Ba a iya ƙirƙirar wasan misali ba.</string>
+    <string name="tutorial_close">Rufe shawarwari</string>
+    <string name="tutorial_guide_add">Taɓa + ka zaɓi “%1$s”.</string>
+    <string name="tutorial_guide_look">Duba kewaye: ja yatsa ɗaya kusa da kubu.</string>
+    <string name="tutorial_guide_zoom">Sa yatsu biyu a kan allo. Buɗe su don matsowa, motsa su tare don matsar da gani.</string>
+    <string name="tutorial_guide_move">Ja kubu a kan bene, ko ja kibiyarsa ja ko shuɗi.</string>
+    <string name="tutorial_guide_raise">Yanzu ja koriyar kibiya: kubu yana hawa sama.</string>
+    <string name="tutorial_guide_turn">Taɓa “%1$s” ka ja ɗaya daga cikin zoben masu launi.</string>
+    <string name="tutorial_guide_size">Taɓa “%1$s” ka ja kubu sama ko ƙasa.</string>
+    <string name="tutorial_guide_copy">Taɓa maɓallin “%1$s” a ƙasa. Kubu na biyu zai bayyana.</string>
+    <string name="tutorial_guide_exact">Taɓa fensir a ƙasa. A “%1$s” zaɓi “%2$s” ka adana.</string>
+    <string name="tutorial_guide_undo">Ka yi kuskure? Taɓa kibiyar sokewa a sama.</string>
+    <string name="tutorial_guide_end">Madalla! Yanzu za ka iya gina duniyar 3D taka. Ci gaba da gwadawa a nan ko ka koma.</string>
+    <string name="tutorial_legend_undo">Soke da sake yi</string>
+    <string name="tutorial_legend_exact">Ainihin ƙima</string>
+    <string name="tutorial_game_name">Wasan 3D na na farko</string>
+    <string name="tutorial_game_hero">Jarumi</string>
+    <string name="tutorial_game_coins">Tsabar kuɗi</string>
+    <string name="tutorial_game_coin">Tsaba %1$d</string>
+    <string name="tutorial_game_box">Akwati %1$d</string>
+    <string name="tutorial_game_score">Maki</string>
+    <string name="tutorial_game_note_start">An sa abubuwan a editan 3D. Waɗannan tubalan suna ba jarumi rai.</string>
+    <string name="tutorial_game_note_jump">Taɓawa kusa da sandar sarrafawa tana sa jarumi ya yi tsalle.</string>
+    <string name="tutorial_game_note_coin">Yana jira har jarumi ya taɓa tsabar, sai tsabar ta ɓace.</string>
+    <string name="tutorial_world">Mene ne duniyar 3D?</string>
+    <string name="tutorial_world_summary">Gatari, girma da inda komai yake</string>
+    <string name="tutorial_world_1">Lambobi uku ga kowane wuri</string>
+    <string name="tutorial_world_1_text">x tana zuwa dama, y sama, z kuma wajenka. Bene yana inda y take 0. A cikin edita x ja ce, y kore, z shuɗi.</string>
+    <string name="tutorial_world_2">Yaya girmansa?</string>
+    <string formatted="false" name="tutorial_world_2_text">Murabba’i ɗaya na raga ma’auni 1 ne. Kubu mai girman 100 % ma’auni 2 ne. Ana daidaita samfuranka ma: gefe mafi tsawo yana zama ma’auni 2, komai abin da fayil ya ce.</string>
+    <string name="tutorial_world_3">Inda za ka same shi</string>
+    <string name="tutorial_world_3_text">Buɗe aiki ka taɓa ɗigo uku a sama. A can akwai “%1$s” da “%2$s”. Tubalan suna cikin rukunin “%3$s”.</string>
+    <string name="tutorial_files">Shigo da samfura</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX da OBJ a fayilolin aiki</string>
+    <string name="tutorial_files_1">Waɗanne fayiloli ne suke aiki?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX da OBJ. GLB ya fi sauƙi: siffa, launuka da motsi duk a fayil ɗaya. Blender da sauran shirye-shiryen 3D da yawa suna iya fitar da shi.</string>
+    <string name="tutorial_files_2">Ƙara fayil</string>
+    <string name="tutorial_files_2_text">A cikin aiki taɓa ɗigo uku, sai “%1$s”, sai “%2$s”. Zaɓi samfuri a wayarka.</string>
+    <string name="tutorial_files_3">Samfura masu fayiloli da yawa</string>
+    <string name="tutorial_files_3_text">Samfuran GLTF da OBJ yawanci suna da ƙarin fayiloli, kamar .bin, .mtl da hotuna. Zaɓe su duka tare: danna na farko ka riƙe, sannan ka taɓa sauran. Idan babu su, samfuri ba shi da launi ko ba ya buɗewa.</string>
+    <string name="tutorial_files_4">Kowane fayil yana da ID</string>
+    <string name="tutorial_files_4_text">ID gajeren suna ne da tubalan suke samun fayil da shi, kamar “jarumi”. Taɓa fayil don sauya ko kwafi ID ɗinsa.</string>
+    <string name="tutorial_files_5">Sigar samfuri mafi kyau</string>
+    <string name="tutorial_files_5_text">Taɓa fayil ka zaɓi “%1$s”. ID yana nan yadda yake, saboda haka sabon samfuri yana bayyana ko’ina, ba sai ka sauya wani tubali ba.</string>
+    <string name="tutorial_editor">Editan 3D</string>
+    <string name="tutorial_editor_summary">Buɗewa, ƙara abubuwa da duba kewaye</string>
+    <string name="tutorial_editor_1">Buɗe edita</string>
+    <string name="tutorial_editor_1_text">A cikin aiki taɓa ɗigo uku, sai “%1$s”. Kowane fage yana da duniyar 3D tasa. Ba sai ka adana ba: ana yi idan ka fita daga edita.</string>
+    <string name="tutorial_editor_2">Ƙara abu</string>
+    <string name="tutorial_editor_2_text">Taɓa +. A saman jeri akwai samfuranka daga fayilolin aiki, a ƙasa akwai siffofi masu sauƙi: “%1$s”, “%2$s”, “%3$s”, “%4$s” da “%5$s”.</string>
+    <string name="tutorial_editor_3">Duba kewaye</string>
+    <string name="tutorial_editor_3_text">Ja yatsa ɗaya a wurin da babu komai don juya gani.</string>
+    <string name="tutorial_editor_4">Kusa da nesa</string>
+    <string name="tutorial_editor_4_text">Buɗe yatsu biyu don matsowa, haɗa su don yin nesa. Motsa su tare don matsar da gani.</string>
+    <string name="tutorial_editor_5">Zaɓi abu</string>
+    <string name="tutorial_editor_5_text">Taɓa abu sai ya sami firam mai rawaya. Idan yana ɓoye ko nesa, taɓa suna a sama hagu ka zaɓe shi a jeri. Gani zai je wurinsa.</string>
+    <string name="tutorial_place">Sa abubuwa da yatsunka</string>
+    <string name="tutorial_place_summary">Matsar, juya, sauya girma, kwafi</string>
+    <string name="tutorial_place_1">Matsar</string>
+    <string name="tutorial_place_1_text">Ja abin da ka zaɓa sai ya zame a kan bene. Kibiya tana matsar da shi gefe ɗaya kawai. Koriyar kibiya tana ɗaga shi.</string>
+    <string name="tutorial_place_2">Juya</string>
+    <string name="tutorial_place_2_text">Taɓa “%1$s” ka ja zobe. Ko ka ja abin da kansa gefe, zai juya kamar yana kan faranti.</string>
+    <string name="tutorial_place_3">Sauya girma</string>
+    <string name="tutorial_place_3_text">Taɓa “%1$s” ka ja abu sama don ya yi girma, ƙasa don ya ragu.</string>
+    <string name="tutorial_place_4">Maɓallai masu amfani</string>
+    <string name="tutorial_place_4_text">Waɗannan maɓallan suna ƙasan edita, kibiyoyin sokewa suna sama.</string>
+    <string name="tutorial_place_5">Gina da sauri</string>
+    <string name="tutorial_place_5_text">Yi bishiya ɗaya ko guntun bango ka kwafe shi. Idan raga tana kunne guntaye suna dacewa daidai. Kashe raga don ƙananan motsi sosai.</string>
+    <string name="tutorial_exact">Sunaye, launuka da hali</string>
+    <string name="tutorial_exact_summary">Duk abin da ke bayan fensir</string>
+    <string name="tutorial_exact_1">Fensir</string>
+    <string name="tutorial_exact_1_text">Zaɓi abu ka taɓa fensir. A nan za ka rubuta ainihin wuri, juyi da girma, ka kuma zaɓi motsin da zai fara tun farko.</string>
+    <string name="tutorial_exact_2">Ba shi suna mai kyau</string>
+    <string name="tutorial_exact_2_text">ID na abu shi ne sunansa ga tubalan. “jarumi” ko “ƙofa 1” ya fi sauƙin tunawa fiye da “kubu 7”. Abubuwa biyu ba za su iya samun ID iri ɗaya ba.</string>
+    <string name="tutorial_exact_3">Launi</string>
+    <string name="tutorial_exact_3_text">Launi yana rina abin gaba ɗaya. Fari yana nuna samfuri yadda aka yi shi.</string>
+    <string name="tutorial_exact_4">Hali</string>
+    <string name="tutorial_exact_4_text">“%1$s”: bango ko bene da yake tare wasu. “%2$s”: jarumi, wanda yake faɗuwa kuma abubuwa masu tauri suna tare shi. “%3$s”: tsabar kuɗi da ado.</string>
+    <string name="tutorial_view">Ganin farko da sama</string>
+    <string name="tutorial_view_summary">Abin da ake fara gani</string>
+    <string name="tutorial_view_1">Inda kyamara take farawa</string>
+    <string name="tutorial_view_1_text">Juya gani har ya yi maka kyau. Sannan taɓa ɗigo uku a edita da “%1$s”. Wasa yana farawa haka daidai. “%2$s” yana mayar da kai can.</string>
+    <string name="tutorial_view_2">Sama</string>
+    <string name="tutorial_view_2_text">A wannan menu ɗin akwai “%1$s”. Idan babu sama, ana ganin bangon fage a bayan abubuwan 3D, saboda haka kana iya zana naka.</string>
+    <string name="tutorial_blocks">Tubalan 3D da ID</string>
+    <string name="tutorial_blocks_summary">Yadda tubalan suke samun abubuwa</string>
+    <string name="tutorial_blocks_1">Edita da tubalan suna aiki tare</string>
+    <string name="tutorial_blocks_1_text">Duk abin da ke edita yana nan da zarar fage ya fara. Don yin wani abu da abu, rubuta ID ɗinsa a tubali.</string>
+    <string name="tutorial_blocks_2">Abubuwan da suke bayyana daga baya</string>
+    <string name="tutorial_blocks_2_text">Da waɗannan tubalan kana ƙara abubuwa yayin wasa, kamar maƙiya. Tubali na farko yana nuna samfuri daga fayilolin aiki: rubuta ID na fayil a ciki.</string>
+    <string name="tutorial_blocks_3">Zaɓi wuri da idonka</string>
+    <string name="tutorial_blocks_3_text">Ba sai ka yi hasashen lambobi ba. Taɓa x, y ko z a ɗaya daga cikin waɗannan tubalan ka zaɓi “%1$s”. Matsar da abu inda kake so ka tabbatar a sama dama. Tubali yana ɗaukar lambobin.</string>
+    <string name="tutorial_motion">Motsi da fizis</string>
+    <string name="tutorial_motion_summary">Zamewa, juyawa, faɗuwa, tsalle</string>
+    <string name="tutorial_motion_1">Sa abubuwa su motsa</string>
+    <string name="tutorial_motion_1_text">Lifti ko ƙofa tana zamewa zuwa sabon wuri cikin ’yan daƙiƙu. “%1$s” yana zuwa inda abu yake kallo. Sa “%2$s” a madauki sai tsaba ta juya.</string>
+    <string name="tutorial_motion_2">Faɗuwa da tsalle</string>
+    <string name="tutorial_motion_2_text">Jarumi yana buƙatar halin “%1$s”, benaye da akwatuna suna buƙatar “%2$s”. Jarumi yana tsalle ne kawai idan yana tsaye a kan wani abu. Babu abin da yake faɗuwa ƙasa da y 0.</string>
+    <string name="tutorial_joystick">Sandar sarrafawa</string>
+    <string name="tutorial_joystick_summary">Tafiya da auna hari</string>
+    <string name="tutorial_joystick_1">Tafiya</string>
+    <string name="tutorial_joystick_1_text">Tubali ɗaya ya isa, sau ɗaya a farko, ba a cikin madauki ba. Sandar tana bayyana da kanta. Jarumi yana tafiya inda ka tura kuma yana juyawa can.</string>
+    <string name="tutorial_joystick_2">Auna da ɗayar sandar</string>
+    <string name="tutorial_joystick_2_text">Da sanda ta biyu jarumi yana iya tafiya gefe ɗaya ya kalli wani. Haka wasannin harbi suke aiki.</string>
+    <string name="tutorial_animation">Motsin hoto</string>
+    <string name="tutorial_animation_summary">Tafiya, tsayawa, hari</string>
+    <string name="tutorial_animation_1">Kunna motsi</string>
+    <string name="tutorial_animation_1_text">Motsi yana zuwa tare da samfuri. Taɓa filin motsi a tubali: manhaja tana samo duk motsin samfuri ta nuna su a jeri.</string>
+    <string name="tutorial_animation_2">Jeri babu komai?</string>
+    <string name="tutorial_animation_2_text">To samfuri ba shi da motsi. Sake fitar da shi tare da motsi, GLB ya fi kyau, ka maye gurbin fayil a “%1$s”.</string>
+    <string name="tutorial_camera">Kyamara</string>
+    <string name="tutorial_camera_summary">Bi jarumi, duba daga sama</string>
+    <string name="tutorial_camera_1">Bi jarumi</string>
+    <string name="tutorial_camera_1_text">Yi amfani da wannan tubali sau ɗaya a farko. Kyamara tana bayan jarumi, kullum a gefe ɗaya, ko tana kallo ta idanunsa.</string>
+    <string name="tutorial_camera_2">Daga sama</string>
+    <string name="tutorial_camera_2_text">Haka wasannin fage da yawa suke. Karkata tana ƙayyade yadda ake gani daga gefe.</string>
+    <string name="tutorial_camera_3">Bari a juya kyamara</string>
+    <string name="tutorial_camera_3_text">A wasa ana juya kyamara da yatsa ko da sanda.</string>
+    <string name="tutorial_beauty">Zane mai kyau</string>
+    <string name="tutorial_beauty_summary">Haske, inuwa da kamannin gaske</string>
+    <string name="tutorial_beauty_1">Haske da inuwa</string>
+    <string name="tutorial_beauty_1_text">Ƙarfin haske da inda yake fuskanta suna yin safiya, rana ko yamma. Sama da ta dace tana yin sauran.</string>
+    <string name="tutorial_beauty_2">Zaɓi salo</string>
+    <string name="tutorial_beauty_2_text">“%1$s” yana da haske da sauri. “%2$s” yana nuna ƙarfe, sheƙi da tunani. “%3$s” ya fi kyau, amma yana buƙatar waya mai ƙarfi.</string>
+    <string name="tutorial_touch">Tarawa, bugu, taɓawa</string>
+    <string name="tutorial_touch_summary">Abin da yake faruwa idan abubuwa suka haɗu</string>
+    <string name="tutorial_touch_1">Ɗauki tsaba</string>
+    <string name="tutorial_touch_1_text">A editan dabara buɗe “%1$s”. A rukunin “%2$s” akwai “%3$s”. Rubuta ID biyu a ciki. Tsaba tana ɓacewa da zarar jarumi ya taɓa ta.</string>
+    <string name="tutorial_touch_2">Ƙarin tambayoyi ga duniya</string>
+    <string name="tutorial_touch_2_text">“%1$s” yana faɗin ko maƙiyi yana kusa. “%2$s” yana mai da abu maɓalli. “%3$s” yana faɗin ko jarumi zai iya tsalle.</string>
+    <string name="tutorial_help">Wani abu ba ya aiki?</string>
+    <string name="tutorial_help_summary">Matsalolin da suka fi yawa</string>
+    <string name="tutorial_help_1">Babu samfuri ko launi</string>
+    <string name="tutorial_help_1_text">Idan manhaja ta ce wani fayil ya ɓace, ƙara wannan fayil ɗin a “%1$s”. Idan samfuri fari ne, hotunansa sun ɓace. Mafi sauƙi shi ne fayil ɗin GLB ɗaya.</string>
+    <string name="tutorial_help_2">Jarumi yana wucewa ta bango</string>
+    <string name="tutorial_help_2_text">Bango yana buƙatar halin “%1$s”, jarumi kuma “%2$s”. Duba kuma ko an rubuta ID a tubali daidai yadda yake a edita.</string>
+    <string name="tutorial_help_3">Wasa yana jinkiri</string>
+    <string name="tutorial_help_3_text">Zaɓi zanen “%1$s”, kashe inuwa ka yi amfani da samfura masu ƙarancin alwatika. Cire abubuwan da ba ka buƙata.</string>
+    <string name="tutorial_game">Wasanka na 3D na farko</string>
+    <string name="tutorial_game_summary">Misali cikakke da za ka iya sauyawa</string>
+    <string name="tutorial_game_1">Abin da yake ciki</string>
+    <string name="tutorial_game_1_text">Jarumi mai sandar sarrafawa, akwatunan tsalle, tsaba biyar da maki. Maɓallin ƙasa yana ƙirƙirar sa a matsayin sabon aiki.</string>
+    <string name="tutorial_game_2">Mayar da shi naka</string>
+    <string name="tutorial_game_2_text">Fara wasa shi. Sannan buɗe “%1$s” ka matsar da akwatuna, ƙara tsabar kuɗi ko ka maye gurbin jarumi da samfurinka. Duba tubalan don ganin yadda yake aiki.</string>
+</resources>

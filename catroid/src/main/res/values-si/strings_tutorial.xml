@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D නිබන්ධනය</string>
+    <string name="tutorial_intro">පියවරෙන් පියවර 3D ක්‍රීඩා සෑදීමට ඉගෙන ගන්න. පළමු පාඩමෙන් අරඹන්න, නැත්නම් අවශ්‍ය එක අරින්න.</string>
+    <string name="tutorial_progress">නිම කළ පාඩම්: %1$d / %2$d</string>
+    <string name="tutorial_practice">3D සංස්කාරකයේ පුහුණු වන්න</string>
+    <string name="tutorial_practice_summary">සියල්ල ඔබම කරන අතර යෙදුම ඊළඟ පියවර පෙන්වයි. ඔබේ ව්‍යාපෘති එලෙසම පවතී.</string>
+    <string name="tutorial_practice_title">පුහුණුව</string>
+    <string name="tutorial_show_me">කරන හැටි පෙන්වන්න</string>
+    <string name="tutorial_page">පියවර %1$d / %2$d</string>
+    <string name="tutorial_done">පාඩම නිමයි</string>
+    <string name="tutorial_back">ආපසු</string>
+    <string name="tutorial_create_game">නිදසුන් ක්‍රීඩාව සාදන්න</string>
+    <string name="tutorial_game_error">නිදසුන් ක්‍රීඩාව සෑදිය නොහැකි විය.</string>
+    <string name="tutorial_close">ඉඟි වසන්න</string>
+    <string name="tutorial_guide_add">+ තට්ටු කර “%1$s” තෝරන්න.</string>
+    <string name="tutorial_guide_look">වටපිට බලන්න: ඝනකය අසල එක ඇඟිල්ලක් අදින්න.</string>
+    <string name="tutorial_guide_zoom">තිරය මත ඇඟිලි දෙකක් තබන්න. ළං වීමට විහිදන්න, දර්ශනය ගෙනයාමට දෙකම ගෙනයන්න.</string>
+    <string name="tutorial_guide_move">ඝනකය බිම දිගේ අදින්න, නැත්නම් එහි රතු හෝ නිල් ඊතලය අදින්න.</string>
+    <string name="tutorial_guide_raise">දැන් කොළ ඊතලය අදින්න: ඝනකය ඉහළ යයි.</string>
+    <string name="tutorial_guide_turn">“%1$s” තට්ටු කර වර්ණවත් වළල්ලක් අදින්න.</string>
+    <string name="tutorial_guide_size">“%1$s” තට්ටු කර ඝනකය ඉහළට හෝ පහළට අදින්න.</string>
+    <string name="tutorial_guide_copy">පහළ “%1$s” බොත්තම තට්ටු කරන්න. දෙවන ඝනකයක් පෙනේ.</string>
+    <string name="tutorial_guide_exact">පහළ පැන්සල තට්ටු කරන්න. “%1$s” යටතේ “%2$s” තෝරා සුරකින්න.</string>
+    <string name="tutorial_guide_undo">වැරදුණාද? ඉහළ අහෝසි කිරීමේ ඊතලය තට්ටු කරන්න.</string>
+    <string name="tutorial_guide_end">නියමයි! දැන් ඔබට තමන්ගේම 3D ලෝකයක් ගොඩනැගිය හැක. මෙහිම තව උත්සාහ කරන්න, නැත්නම් ආපසු යන්න.</string>
+    <string name="tutorial_legend_undo">අහෝසි කරන්න, නැවත කරන්න</string>
+    <string name="tutorial_legend_exact">නිවැරදි අගයන්</string>
+    <string name="tutorial_game_name">මගේ පළමු 3D ක්‍රීඩාව</string>
+    <string name="tutorial_game_hero">වීරයා</string>
+    <string name="tutorial_game_coins">කාසි</string>
+    <string name="tutorial_game_coin">කාසිය %1$d</string>
+    <string name="tutorial_game_box">පෙට්ටිය %1$d</string>
+    <string name="tutorial_game_score">ලකුණු</string>
+    <string name="tutorial_game_note_start">වස්තු 3D සංස්කාරකයේ තබා ඇත. මෙම ඛණ්ඩ වීරයාට පණ දෙයි.</string>
+    <string name="tutorial_game_note_jump">ජොයිස්ටික් එක අසල තට්ටු කළ විට වීරයා පනියි.</string>
+    <string name="tutorial_game_note_coin">වීරයා කාසිය ස්පර්ශ කරන තෙක් බලා සිටියි, පසුව කාසිය අතුරුදන් වේ.</string>
+    <string name="tutorial_world">3D ලෝකයක් යනු කුමක්ද?</string>
+    <string name="tutorial_world_summary">අක්ෂ, ප්‍රමාණ සහ සියල්ල ඇති තැන</string>
+    <string name="tutorial_world_1">සෑම තැනකටම සංඛ්‍යා තුනක්</string>
+    <string name="tutorial_world_1_text">x දකුණට, y ඉහළට, z ඔබ දෙසට යයි. y 0 වන තැන බිමයි. සංස්කාරකය පුරා x රතු, y කොළ, z නිල් වේ.</string>
+    <string name="tutorial_world_2">මෙය කොතරම් විශාලද?</string>
+    <string formatted="false" name="tutorial_world_2_text">ජාලයේ එක කොටුවක් ඒකක 1 කි. 100 % ප්‍රමාණයේ ඝනකයක් ඒකක 2 කි. ඔබේ ආකෘතිද ගළපනු ලැබේ: ගොනුවේ කුමක් තිබුණත් දිගම පැත්ත ඒකක 2 ක් වේ.</string>
+    <string name="tutorial_world_3">සොයාගන්නේ කොහෙන්ද</string>
+    <string name="tutorial_world_3_text">ව්‍යාපෘතියක් අරින්න, ඉහළ තිත් තුන තට්ටු කරන්න. එහි “%1$s” සහ “%2$s” ඇත. ඛණ්ඩ “%3$s” කාණ්ඩයේ ඇත.</string>
+    <string name="tutorial_files">ආකෘති ආනයනය</string>
+    <string name="tutorial_files_summary">ව්‍යාපෘති ගොනුවල GLB, GLTF, FBX සහ OBJ</string>
+    <string name="tutorial_files_1">වැඩ කරන ගොනු මොනවාද?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX සහ OBJ. පහසුම GLB ය: හැඩය, වර්ණ සහ සජීවිකරණ එක ගොනුවක ඇත. Blender සහ තවත් බොහෝ 3D වැඩසටහන්වලට එය නිර්යාත කළ හැක.</string>
+    <string name="tutorial_files_2">ගොනුවක් එක් කරන්න</string>
+    <string name="tutorial_files_2_text">ව්‍යාපෘතියේ තිත් තුන, පසුව “%1$s”, පසුව “%2$s” තට්ටු කරන්න. දුරකථනයෙන් ආකෘතිය තෝරන්න.</string>
+    <string name="tutorial_files_3">ගොනු කිහිපයක ආකෘති</string>
+    <string name="tutorial_files_3_text">GLTF සහ OBJ ආකෘති සමඟ බොහෝ විට .bin, .mtl සහ පින්තූර වැනි ගොනු ඇත. සියල්ල එකට තෝරන්න: පළමුවැන්න ඔබාගෙන සිට අනෙක්වා තට්ටු කරන්න. ඒවා නැතිව ආකෘතියට වර්ණ නැත, නැත්නම් එය නොඇරේ.</string>
+    <string name="tutorial_files_4">සෑම ගොනුවකටම ID එකක් ඇත</string>
+    <string name="tutorial_files_4_text">ID යනු ඛණ්ඩ ගොනුව සොයාගන්නා කෙටි නමයි, උදා: “වීරයා”. ID වෙනස් කිරීමට හෝ පිටපත් කිරීමට ගොනුව තට්ටු කරන්න.</string>
+    <string name="tutorial_files_5">ආකෘතියේ වඩා හොඳ පිටපතක්</string>
+    <string name="tutorial_files_5_text">ගොනුව තට්ටු කර “%1$s” තෝරන්න. ID එකම වේ, එබැවින් නව ආකෘතිය සෑම තැනම පෙනේ, කිසිදු ඛණ්ඩයක් වෙනස් කළ යුතු නැත.</string>
+    <string name="tutorial_editor">3D සංස්කාරකය</string>
+    <string name="tutorial_editor_summary">ඇරීම, වස්තු එක් කිරීම, වටපිට බැලීම</string>
+    <string name="tutorial_editor_1">සංස්කාරකය අරින්න</string>
+    <string name="tutorial_editor_1_text">ව්‍යාපෘතියේ තිත් තුන, පසුව “%1$s” තට්ටු කරන්න. සෑම දර්ශනයකටම තමන්ගේ 3D ලෝකයක් ඇත. සුරැකීම අවශ්‍ය නැත: සංස්කාරකයෙන් පිටවන විට එය සිදු වේ.</string>
+    <string name="tutorial_editor_2">වස්තුවක් එක් කරන්න</string>
+    <string name="tutorial_editor_2_text">+ තට්ටු කරන්න. ලැයිස්තුවේ ඉහළින් ව්‍යාපෘති ගොනුවල ආකෘති, පහළින් සරල හැඩ: “%1$s”, “%2$s”, “%3$s”, “%4$s” සහ “%5$s”.</string>
+    <string name="tutorial_editor_3">වටපිට බලන්න</string>
+    <string name="tutorial_editor_3_text">දර්ශනය හැරවීමට හිස් තැනක එක ඇඟිල්ලක් අදින්න.</string>
+    <string name="tutorial_editor_4">ළඟට සහ ඈතට</string>
+    <string name="tutorial_editor_4_text">ළං වීමට ඇඟිලි දෙකක් විහිදන්න, ඈත් වීමට එකතු කරන්න. දර්ශනය ගෙනයාමට දෙකම එකට ගෙනයන්න.</string>
+    <string name="tutorial_editor_5">වස්තුවක් තෝරන්න</string>
+    <string name="tutorial_editor_5_text">වස්තුවක් තට්ටු කළ විට කහ රාමුවක් ලැබේ. එය සැඟවී හෝ ඈත නම්, ඉහළ වම් පස නම තට්ටු කර ලැයිස්තුවෙන් තෝරන්න. දර්ශනය එතැනට යයි.</string>
+    <string name="tutorial_place">ඇඟිලිවලින් වස්තු තබන්න</string>
+    <string name="tutorial_place_summary">ගෙනයාම, හැරවීම, ප්‍රමාණය, පිටපත්</string>
+    <string name="tutorial_place_1">ගෙනයන්න</string>
+    <string name="tutorial_place_1_text">තෝරාගත් වස්තුව අදින්න, එය බිම දිගේ ලිස්සයි. ඊතලයක් එය එක දිශාවකට පමණක් ගෙනයයි. කොළ ඊතලය එය ඔසවයි.</string>
+    <string name="tutorial_place_2">හරවන්න</string>
+    <string name="tutorial_place_2_text">“%1$s” තට්ටු කර වළල්ලක් අදින්න. නැත්නම් වස්තුවම පැත්තට අදින්න, එය තැටියක් මත මෙන් කැරකේ.</string>
+    <string name="tutorial_place_3">ප්‍රමාණය වෙනස් කරන්න</string>
+    <string name="tutorial_place_3_text">“%1$s” තට්ටු කර, විශාල කිරීමට වස්තුව ඉහළට සහ කුඩා කිරීමට පහළට අදින්න.</string>
+    <string name="tutorial_place_4">ප්‍රයෝජනවත් බොත්තම්</string>
+    <string name="tutorial_place_4_text">මෙම බොත්තම් සංස්කාරකයේ පහළ ඇත, අහෝසි කිරීමේ ඊතල ඉහළ ඇත.</string>
+    <string name="tutorial_place_5">ඉක්මනින් ගොඩනගන්න</string>
+    <string name="tutorial_place_5_text">එක ගසක් හෝ බිත්ති කොටසක් සාදා පිටපත් කරන්න. ජාලය ක්‍රියාත්මක විට කොටස් හරියටම ගැළපේ. ඉතා සියුම් චලනයට ජාලය අක්‍රිය කරන්න.</string>
+    <string name="tutorial_exact">නම්, වර්ණ සහ හැසිරීම</string>
+    <string name="tutorial_exact_summary">පැන්සල පිටුපස ඇති සියල්ල</string>
+    <string name="tutorial_exact_1">පැන්සල</string>
+    <string name="tutorial_exact_1_text">වස්තුවක් තෝරා පැන්සල තට්ටු කරන්න. මෙහි නිවැරදි පිහිටීම, හැරවුම සහ ප්‍රමාණය ලියා, මුල සිට ධාවනය වන සජීවිකරණය තෝරන්න.</string>
+    <string name="tutorial_exact_2">හොඳ නමක් දෙන්න</string>
+    <string name="tutorial_exact_2_text">වස්තුවක ID යනු ඛණ්ඩවලට එහි නමයි. “ඝනකය 7” ට වඩා “වීරයා” හෝ “දොර 1” මතක තබාගැනීම පහසුය. වස්තු දෙකකට එකම ID තිබිය නොහැක.</string>
+    <string name="tutorial_exact_3">වර්ණය</string>
+    <string name="tutorial_exact_3_text">වර්ණය මුළු වස්තුවම පාට කරයි. සුදු පැහැය ආකෘතිය සෑදූ ආකාරයටම පෙන්වයි.</string>
+    <string name="tutorial_exact_4">හැසිරීම</string>
+    <string name="tutorial_exact_4_text">“%1$s”: අන් අය නවත්වන බිත්තියක් හෝ බිමක්. “%2$s”: වැටෙන සහ ඝන දේවලින් නවතින වීරයා. “%3$s”: කාසි සහ සැරසිලි.</string>
+    <string name="tutorial_view">ආරම්භක දර්ශනය සහ අහස</string>
+    <string name="tutorial_view_summary">පළමුව පෙනෙන දේ</string>
+    <string name="tutorial_view_1">කැමරාව පටන්ගන්නේ කොහෙන්ද</string>
+    <string name="tutorial_view_1_text">කැමති වන තෙක් දර්ශනය හරවන්න. පසුව සංස්කාරකයේ තිත් තුන සහ “%1$s” තට්ටු කරන්න. ක්‍රීඩාව හරියටම එසේ ඇරඹේ. “%2$s” ඔබව එතැනට ආපසු ගෙනෙයි.</string>
+    <string name="tutorial_view_2">අහස</string>
+    <string name="tutorial_view_2_text">එම මෙනුවේම “%1$s” ඇත. අහසක් නැති විට 3D වස්තු පිටුපස දර්ශනයේ පසුබිම පෙනේ, එබැවින් ඔබටම ඇඳිය හැක.</string>
+    <string name="tutorial_blocks">3D ඛණ්ඩ සහ ID</string>
+    <string name="tutorial_blocks_summary">ඛණ්ඩ වස්තු සොයාගන්නා හැටි</string>
+    <string name="tutorial_blocks_1">සංස්කාරකය සහ ඛණ්ඩ එකට වැඩ කරයි</string>
+    <string name="tutorial_blocks_1_text">දර්ශනය ඇරඹුණු සැණින් සංස්කාරකයේ සියල්ල එහි ඇත. වස්තුවකින් යමක් කිරීමට එහි ID ඛණ්ඩයේ ලියන්න.</string>
+    <string name="tutorial_blocks_2">පසුව පෙනෙන වස්තු</string>
+    <string name="tutorial_blocks_2_text">මෙම ඛණ්ඩවලින් ක්‍රීඩාව අතරතුර සතුරන් වැනි වස්තු එක් කරයි. පළමු ඛණ්ඩය ව්‍යාපෘති ගොනුවක ආකෘතියක් පෙන්වයි: එහි ගොනුවේ ID ලියන්න.</string>
+    <string name="tutorial_blocks_3">ඇසින් බලා තැන තෝරන්න</string>
+    <string name="tutorial_blocks_3_text">සංඛ්‍යා අනුමාන කළ යුතු නැත. මෙම ඛණ්ඩයක x, y හෝ z තට්ටු කර “%1$s” තෝරන්න. වස්තුව කැමති තැනට ගෙනගොස් ඉහළ දකුණේ තහවුරු කරන්න. ඛණ්ඩය සංඛ්‍යා ගනී.</string>
+    <string name="tutorial_motion">චලනය සහ භෞතිකය</string>
+    <string name="tutorial_motion_summary">ලිස්සීම, කැරකීම, වැටීම, පැනීම</string>
+    <string name="tutorial_motion_1">දේවල් චලනය කරන්න</string>
+    <string name="tutorial_motion_1_text">සෝපානයක් හෝ දොරක් තත්පර කිහිපයකින් නව තැනකට ලිස්සයි. “%1$s” වස්තුව බලන දෙසට යයි. “%2$s” ලූපයක දැමූ විට කාසිය කැරකේ.</string>
+    <string name="tutorial_motion_2">වැටීම සහ පැනීම</string>
+    <string name="tutorial_motion_2_text">වීරයාට “%1$s” හැසිරීමද, බිමට සහ පෙට්ටිවලට “%2$s” ද අවශ්‍යය. වීරයා පනින්නේ යමක් මත සිටින විට පමණි. y 0 ට පහළට කිසිවක් නොවැටේ.</string>
+    <string name="tutorial_joystick">ජොයිස්ටික්</string>
+    <string name="tutorial_joystick_summary">ඇවිදීම සහ ඉලක්කය</string>
+    <string name="tutorial_joystick_1">ඇවිදීම</string>
+    <string name="tutorial_joystick_1_text">එක ඛණ්ඩයක් ප්‍රමාණවත්ය, ආරම්භයේ එක් වරක් පමණි, ලූපයක නොවේ. ජොයිස්ටික් එක ඉබේම පෙනේ. ඔබ තල්ලු කරන දෙසට වීරයා ඇවිද හැරේ.</string>
+    <string name="tutorial_joystick_2">අනෙක් ජොයිස්ටික් එකෙන් ඉලක්ක කරන්න</string>
+    <string name="tutorial_joystick_2_text">දෙවන ජොයිස්ටික් එකක් සමඟ වීරයාට එක දෙසකට ඇවිදිමින් වෙනත් දෙසක් බැලිය හැක. වෙඩි තබන ක්‍රීඩා එසේය.</string>
+    <string name="tutorial_animation">සජීවිකරණ</string>
+    <string name="tutorial_animation_summary">ඇවිදීම, සිටීම, පහරදීම</string>
+    <string name="tutorial_animation_1">සජීවිකරණයක් ධාවනය</string>
+    <string name="tutorial_animation_1_text">සජීවිකරණ ආකෘතිය සමඟ එයි. ඛණ්ඩයේ සජීවිකරණ කොටුව තට්ටු කරන්න: යෙදුම ආකෘතියේ සියලු සජීවිකරණ සොයා ලැයිස්තුවක් ලෙස පෙන්වයි.</string>
+    <string name="tutorial_animation_2">ලැයිස්තුව හිස්ද?</string>
+    <string name="tutorial_animation_2_text">එසේනම් ආකෘතියේ සජීවිකරණ නැත. ඒවා සමඟ නැවත නිර්යාත කරන්න, GLB වඩා හොඳය, පසුව “%1$s” හි ගොනුව මාරු කරන්න.</string>
+    <string name="tutorial_camera">කැමරාව</string>
+    <string name="tutorial_camera_summary">වීරයා පසුපස යාම, ඉහළින් බැලීම</string>
+    <string name="tutorial_camera_1">වීරයා පසුපස යන්න</string>
+    <string name="tutorial_camera_1_text">මෙම ඛණ්ඩය ආරම්භයේ එක් වරක් යොදන්න. කැමරාව වීරයා පිටුපස, සැමවිට එකම පැත්තේ, නැත්නම් වීරයාගේ ඇස් හරහා බලයි.</string>
+    <string name="tutorial_camera_2">ඉහළින්</string>
+    <string name="tutorial_camera_2_text">බොහෝ අරීනා ක්‍රීඩාවල දර්ශනය මෙයයි. පැත්තෙන් කොපමණ පෙනේද යන්න ඇලය තීරණය කරයි.</string>
+    <string name="tutorial_camera_3">කැමරාව හැරවීමට ඉඩ දෙන්න</string>
+    <string name="tutorial_camera_3_text">ක්‍රීඩාවේ කැමරාව ඇඟිල්ලෙන් හෝ ජොයිස්ටික් එකෙන් හැරවිය හැක.</string>
+    <string name="tutorial_beauty">ලස්සන චිත්‍රක</string>
+    <string name="tutorial_beauty_summary">ආලෝකය, සෙවණැලි සහ යථාර්ථය</string>
+    <string name="tutorial_beauty_1">ආලෝකය සහ සෙවණැලි</string>
+    <string name="tutorial_beauty_1_text">ආලෝකයේ දීප්තිය සහ දිශාව උදේ, දහවල් හෝ සවස සාදයි. ඉතිරිය ගැළපෙන අහසක් කරයි.</string>
+    <string name="tutorial_beauty_2">විලාසය තෝරන්න</string>
+    <string name="tutorial_beauty_2_text">“%1$s” දීප්තිමත් සහ වේගවත්ය. “%2$s” ලෝහ, දිලිසුම සහ පරාවර්තන පෙන්වයි. “%3$s” ලස්සනම වුවත් බලවත් දුරකථනයක් අවශ්‍යය.</string>
+    <string name="tutorial_touch">එකතු කිරීම, වැදීම, තට්ටු කිරීම</string>
+    <string name="tutorial_touch_summary">වස්තු හමු වූ විට සිදුවන දේ</string>
+    <string name="tutorial_touch_1">කාසියක් ගන්න</string>
+    <string name="tutorial_touch_1_text">සූත්‍ර සංස්කාරකයේ “%1$s” අරින්න. “%2$s” කණ්ඩායමේ “%3$s” ඇත. එහි ID දෙක ලියන්න. වීරයා ස්පර්ශ කළ සැණින් කාසිය අතුරුදන් වේ.</string>
+    <string name="tutorial_touch_2">ලෝකයට තවත් ප්‍රශ්න</string>
+    <string name="tutorial_touch_2_text">“%1$s” සතුරෙක් ළඟදැයි කියයි. “%2$s” වස්තුවක් බොත්තමක් කරයි. “%3$s” වීරයාට පැනිය හැකිදැයි කියයි.</string>
+    <string name="tutorial_help">යමක් වැඩ නොකරයිද?</string>
+    <string name="tutorial_help_summary">බහුලම ගැටලු</string>
+    <string name="tutorial_help_1">ආකෘතියක් හෝ වර්ණ නැත</string>
+    <string name="tutorial_help_1_text">ගොනුවක් නැතැයි යෙදුම කියයි නම්, එම ගොනුවම “%1$s” ට එක් කරන්න. ආකෘතිය සුදු නම් එහි පින්තූර නැත. පහසුම දෙය එක GLB ගොනුවකි.</string>
+    <string name="tutorial_help_2">වීරයා බිත්ති හරහා යයි</string>
+    <string name="tutorial_help_2_text">බිත්තිවලට “%1$s” හැසිරීමද වීරයාට “%2$s” ද අවශ්‍යය. ඛණ්ඩයේ ID සංස්කාරකයේ මෙන්ම ලියා ඇත්දැයිද බලන්න.</string>
+    <string name="tutorial_help_3">ක්‍රීඩාව මන්දගාමීය</string>
+    <string name="tutorial_help_3_text">“%1$s” චිත්‍රක තෝරන්න, සෙවණැලි අක්‍රිය කරන්න, ත්‍රිකෝණ අඩු ආකෘති යොදන්න. තවදුරටත් අවශ්‍ය නැති වස්තු ඉවත් කරන්න.</string>
+    <string name="tutorial_game">ඔබේ පළමු 3D ක්‍රීඩාව</string>
+    <string name="tutorial_game_summary">ඔබට වෙනස් කළ හැකි නිම නිදසුනක්</string>
+    <string name="tutorial_game_1">එහි ඇත්තේ මොනවාද</string>
+    <string name="tutorial_game_1_text">ජොයිස්ටික් සහිත වීරයා, පැනීමට පෙට්ටි, කාසි පහක් සහ ලකුණු. පහළ බොත්තම එය නව ව්‍යාපෘතියක් ලෙස සාදයි.</string>
+    <string name="tutorial_game_2">එය ඔබේ කරගන්න</string>
+    <string name="tutorial_game_2_text">පළමුව ක්‍රීඩා කරන්න. පසුව “%1$s” ඇර පෙට්ටි ගෙනයන්න, කාසි එක් කරන්න හෝ වීරයා වෙනුවට ඔබේ ආකෘතිය දමන්න. වැඩ කරන හැටි බැලීමට ඛණ්ඩ බලන්න.</string>
+</resources>

@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D გაკვეთილები</string>
+    <string name="tutorial_intro">ისწავლე 3D თამაშების შექმნა ნაბიჯ-ნაბიჯ. დაიწყე პირველი გაკვეთილით ან გახსენი ის, რომელიც გჭირდება.</string>
+    <string name="tutorial_progress">დასრულებული გაკვეთილები: %1$d / %2$d</string>
+    <string name="tutorial_practice">ივარჯიშე 3D რედაქტორში</string>
+    <string name="tutorial_practice_summary">ყველაფერს თავად აკეთებ, აპი კი შემდეგ ნაბიჯს გაჩვენებს. შენი პროექტები უცვლელი რჩება.</string>
+    <string name="tutorial_practice_title">ვარჯიში</string>
+    <string name="tutorial_show_me">მაჩვენე როგორ</string>
+    <string name="tutorial_page">ნაბიჯი %1$d / %2$d</string>
+    <string name="tutorial_done">გაკვეთილი დასრულდა</string>
+    <string name="tutorial_back">უკან</string>
+    <string name="tutorial_create_game">სანიმუშო თამაშის შექმნა</string>
+    <string name="tutorial_game_error">სანიმუშო თამაში ვერ შეიქმნა.</string>
+    <string name="tutorial_close">მინიშნებების დახურვა</string>
+    <string name="tutorial_guide_add">შეეხე +-ს და აირჩიე „%1$s“.</string>
+    <string name="tutorial_guide_look">მიმოიხედე: გაასრიალე ერთი თითი კუბის გვერდით.</string>
+    <string name="tutorial_guide_zoom">დაადე ეკრანს ორი თითი. გაშალე მისაახლოებლად, ორივე ერთად გაასრიალე ხედის გადასაადგილებლად.</string>
+    <string name="tutorial_guide_move">გადაათრიე კუბი იატაკზე, ან მოქაჩე მის წითელ ან ლურჯ ისარს.</string>
+    <string name="tutorial_guide_raise">ახლა მოქაჩე მწვანე ისარს: კუბი მაღლა აიწევს.</string>
+    <string name="tutorial_guide_turn">შეეხე „%1$s“-ს და გადაათრიე ერთ-ერთი ფერადი რგოლი.</string>
+    <string name="tutorial_guide_size">შეეხე „%1$s“-ს და გადაათრიე კუბი ზემოთ ან ქვემოთ.</string>
+    <string name="tutorial_guide_copy">შეეხე ქვემოთ ღილაკს „%1$s“. გამოჩნდება მეორე კუბი.</string>
+    <string name="tutorial_guide_exact">შეეხე ქვემოთ ფანქარს. „%1$s“-ში აირჩიე „%2$s“ და შეინახე.</string>
+    <string name="tutorial_guide_undo">შეგეშალა? შეეხე ზემოთ გაუქმების ისარს.</string>
+    <string name="tutorial_guide_end">ყოჩაღ! ახლა შეგიძლია საკუთარი 3D სამყარო ააშენო. სცადე კიდევ აქ ან დაბრუნდი უკან.</string>
+    <string name="tutorial_legend_undo">გაუქმება და გამეორება</string>
+    <string name="tutorial_legend_exact">ზუსტი მნიშვნელობები</string>
+    <string name="tutorial_game_name">ჩემი პირველი 3D თამაში</string>
+    <string name="tutorial_game_hero">გმირი</string>
+    <string name="tutorial_game_coins">მონეტები</string>
+    <string name="tutorial_game_coin">მონეტა %1$d</string>
+    <string name="tutorial_game_box">ყუთი %1$d</string>
+    <string name="tutorial_game_score">ქულა</string>
+    <string name="tutorial_game_note_start">ობიექტები 3D რედაქტორშია განლაგებული. ეს ბლოკები გმირს აცოცხლებს.</string>
+    <string name="tutorial_game_note_jump">ჯოისტიკის გვერდით შეხება გმირს ახტუნებს.</string>
+    <string name="tutorial_game_note_coin">ელოდება, სანამ გმირი მონეტას შეეხება, შემდეგ მონეტა ქრება.</string>
+    <string name="tutorial_world">რა არის 3D სამყარო?</string>
+    <string name="tutorial_world_summary">ღერძები, ზომები და სად რა არის</string>
+    <string name="tutorial_world_1">სამი რიცხვი ყოველი ადგილისთვის</string>
+    <string name="tutorial_world_1_text">x მიდის მარჯვნივ, y ზემოთ, z შენკენ. იატაკი იქაა, სადაც y არის 0. მთელ რედაქტორში x წითელია, y მწვანე, z ლურჯი.</string>
+    <string name="tutorial_world_2">რა ზომისაა?</string>
+    <string formatted="false" name="tutorial_world_2_text">ბადის ერთი უჯრა 1 ერთეულია. 100 % ზომის კუბი 2 ერთეულია. შენი მოდელებიც მორგებულია: უგრძესი მხარე 2 ერთეული ხდება, რაც არ უნდა ეწეროს ფაილში.</string>
+    <string name="tutorial_world_3">სად იპოვი</string>
+    <string name="tutorial_world_3_text">გახსენი პროექტი და შეეხე ზემოთ სამ წერტილს. იქ არის „%1$s“ და „%2$s“. ბლოკები კატეგორიაშია „%3$s“.</string>
+    <string name="tutorial_files">მოდელების იმპორტი</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX და OBJ პროექტის ფაილებში</string>
+    <string name="tutorial_files_1">რომელი ფაილები მუშაობს?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX და OBJ. ყველაზე მარტივი GLB-ია: ფორმა, ფერები და ანიმაციები ერთ ფაილშია. მის ექსპორტს Blender და ბევრი სხვა 3D პროგრამა აკეთებს.</string>
+    <string name="tutorial_files_2">ფაილის დამატება</string>
+    <string name="tutorial_files_2_text">პროექტში შეეხე სამ წერტილს, მერე „%1$s“-ს და „%2$s“-ს. აირჩიე მოდელი ტელეფონში.</string>
+    <string name="tutorial_files_3">რამდენიმე ფაილიანი მოდელები</string>
+    <string name="tutorial_files_3_text">GLTF და OBJ მოდელებს ხშირად სხვა ფაილებიც ახლავს, მაგალითად .bin, .mtl და სურათები. აირჩიე ყველა ერთად: პირველს ხანგრძლივად დააჭირე, დანარჩენებს შეეხე. მათ გარეშე მოდელს ფერები არ აქვს ან არ იხსნება.</string>
+    <string name="tutorial_files_4">ყველა ფაილს აქვს ID</string>
+    <string name="tutorial_files_4_text">ID მოკლე სახელია, რომლითაც ბლოკები ფაილს პოულობს, მაგალითად „გმირი“. შეეხე ფაილს, რომ ID შეცვალო ან დააკოპირო.</string>
+    <string name="tutorial_files_5">მოდელის უკეთესი ვერსია</string>
+    <string name="tutorial_files_5_text">შეეხე ფაილს და აირჩიე „%1$s“. ID იგივე რჩება, ამიტომ ახალი მოდელი ყველგან ჩნდება და არც ერთი ბლოკის შეცვლა არ არის საჭირო.</string>
+    <string name="tutorial_editor">3D რედაქტორი</string>
+    <string name="tutorial_editor_summary">გახსნა, ობიექტების დამატება და მიმოხედვა</string>
+    <string name="tutorial_editor_1">გახსენი რედაქტორი</string>
+    <string name="tutorial_editor_1_text">პროექტში შეეხე სამ წერტილს, მერე „%1$s“-ს. ყოველ სცენას საკუთარი 3D სამყარო აქვს. შენახვა არ არის საჭირო: ეს რედაქტორიდან გასვლისას ხდება.</string>
+    <string name="tutorial_editor_2">ობიექტის დამატება</string>
+    <string name="tutorial_editor_2_text">შეეხე +-ს. სიის თავში შენი მოდელებია პროექტის ფაილებიდან, ქვემოთ მარტივი ფორმები: „%1$s“, „%2$s“, „%3$s“, „%4$s“ და „%5$s“.</string>
+    <string name="tutorial_editor_3">მიმოიხედე</string>
+    <string name="tutorial_editor_3_text">ხედის დასატრიალებლად გაასრიალე ერთი თითი ცარიელ ადგილას.</string>
+    <string name="tutorial_editor_4">ახლოს და შორს</string>
+    <string name="tutorial_editor_4_text">გაშალე ორი თითი მისაახლოებლად, შეკარი დასაშორებლად. ორივე ერთად გაასრიალე ხედის გადასაადგილებლად.</string>
+    <string name="tutorial_editor_5">ობიექტის არჩევა</string>
+    <string name="tutorial_editor_5_text">შეეხე ობიექტს, მას ყვითელი ჩარჩო გაუჩნდება. თუ დამალულია ან შორსაა, შეეხე სახელს ზემოთ მარცხნივ და აირჩიე სიიდან. ხედი მასთან გადავა.</string>
+    <string name="tutorial_place">ობიექტების განლაგება თითებით</string>
+    <string name="tutorial_place_summary">გადატანა, ტრიალი, ზომა, კოპირება</string>
+    <string name="tutorial_place_1">გადატანა</string>
+    <string name="tutorial_place_1_text">გადაათრიე არჩეული ობიექტი და ის იატაკზე გასრიალდება. ისარი მას მხოლოდ ერთი მიმართულებით ამოძრავებს. მწვანე ისარი მაღლა სწევს.</string>
+    <string name="tutorial_place_2">ტრიალი</string>
+    <string name="tutorial_place_2_text">შეეხე „%1$s“-ს და გადაათრიე რგოლი. ან თავად ობიექტი გასწიე გვერდზე, ის თეფშზე დადებულივით დატრიალდება.</string>
+    <string name="tutorial_place_3">ზომის შეცვლა</string>
+    <string name="tutorial_place_3_text">შეეხე „%1$s“-ს და გადაათრიე ობიექტი ზემოთ გასადიდებლად, ქვემოთ დასაპატარავებლად.</string>
+    <string name="tutorial_place_4">სასარგებლო ღილაკები</string>
+    <string name="tutorial_place_4_text">ეს ღილაკები რედაქტორის ქვედა ნაწილშია, გაუქმების ისრები კი ზემოთ.</string>
+    <string name="tutorial_place_5">ააშენე სწრაფად</string>
+    <string name="tutorial_place_5_text">გააკეთე ერთი ხე ან კედლის ნაწილი და დააკოპირე. ჩართული ბადით ნაწილები ზუსტად ერგება. ძალიან ფაქიზი მოძრაობისთვის ბადე გამორთე.</string>
+    <string name="tutorial_exact">სახელები, ფერები და ქცევა</string>
+    <string name="tutorial_exact_summary">ყველაფერი, რაც ფანქრის უკანაა</string>
+    <string name="tutorial_exact_1">ფანქარი</string>
+    <string name="tutorial_exact_1_text">აირჩიე ობიექტი და შეეხე ფანქარს. აქ წერ ზუსტ ადგილს, ბრუნსა და ზომას და ირჩევ ანიმაციას, რომელიც თავიდანვე ირთვება.</string>
+    <string name="tutorial_exact_2">დაარქვი კარგი სახელი</string>
+    <string name="tutorial_exact_2_text">ობიექტის ID მისი სახელია ბლოკებისთვის. „გმირი“ ან „კარი 1“ უფრო ადვილი დასამახსოვრებელია, ვიდრე „კუბი 7“. ორ ობიექტს ერთნაირი ID ვერ ექნება.</string>
+    <string name="tutorial_exact_3">ფერი</string>
+    <string name="tutorial_exact_3_text">ფერი მთელ ობიექტს ღებავს. თეთრი მოდელს ისე აჩვენებს, როგორც შექმნეს.</string>
+    <string name="tutorial_exact_4">ქცევა</string>
+    <string name="tutorial_exact_4_text">„%1$s“: კედელი ან იატაკი, რომელიც სხვებს აჩერებს. „%2$s“: გმირი, რომელიც ვარდება და მყარი საგნები აჩერებს. „%3$s“: მონეტები და დეკორაცია.</string>
+    <string name="tutorial_view">საწყისი ხედი და ცა</string>
+    <string name="tutorial_view_summary">რა ჩანს თავდაპირველად</string>
+    <string name="tutorial_view_1">სად იწყებს კამერა</string>
+    <string name="tutorial_view_1_text">ატრიალე ხედი, სანამ მოგეწონება. მერე შეეხე რედაქტორში სამ წერტილს და „%1$s“-ს. თამაში ზუსტად ასე დაიწყება. „%2$s“ იქვე დაგაბრუნებს.</string>
+    <string name="tutorial_view_2">ცა</string>
+    <string name="tutorial_view_2_text">იმავე მენიუშია „%1$s“. ცის გარეშე 3D ობიექტების უკან სცენის ფონი ჩანს, ამიტომ საკუთარის დახატვაც შეგიძლია.</string>
+    <string name="tutorial_blocks">3D ბლოკები და ID</string>
+    <string name="tutorial_blocks_summary">როგორ პოულობს ბლოკები ობიექტებს</string>
+    <string name="tutorial_blocks_1">რედაქტორი და ბლოკები ერთად მუშაობს</string>
+    <string name="tutorial_blocks_1_text">სცენის დაწყებისთანავე რედაქტორის ყველაფერი იქაა. ობიექტთან რამის გასაკეთებლად ჩაწერე მისი ID ბლოკში.</string>
+    <string name="tutorial_blocks_2">მოგვიანებით გაჩენილი ობიექტები</string>
+    <string name="tutorial_blocks_2_text">ამ ბლოკებით თამაშის დროს ამატებ ობიექტებს, მაგალითად მტრებს. პირველი ბლოკი პროექტის ფაილების მოდელს აჩვენებს: ჩაწერე მასში ფაილის ID.</string>
+    <string name="tutorial_blocks_3">აირჩიე ადგილი თვალით</string>
+    <string name="tutorial_blocks_3_text">რიცხვების გამოცნობა არ გჭირდება. ერთ-ერთ ამ ბლოკში შეეხე x-ს, y-ს ან z-ს და აირჩიე „%1$s“. გადაიტანე ობიექტი სასურველ ადგილას და დაადასტურე ზემოთ მარჯვნივ. ბლოკი რიცხვებს აიღებს.</string>
+    <string name="tutorial_motion">მოძრაობა და ფიზიკა</string>
+    <string name="tutorial_motion_summary">სრიალი, ტრიალი, ვარდნა, ხტომა</string>
+    <string name="tutorial_motion_1">ამოძრავე საგნები</string>
+    <string name="tutorial_motion_1_text">ლიფტი ან კარი ახალ ადგილას რამდენიმე წამში სრიალდება. „%1$s“ მიდის იქით, საითაც ობიექტი იყურება. ჩასვი „%2$s“ ციკლში და მონეტა დატრიალდება.</string>
+    <string name="tutorial_motion_2">ვარდნა და ხტომა</string>
+    <string name="tutorial_motion_2_text">გმირს სჭირდება ქცევა „%1$s“, იატაკებსა და ყუთებს „%2$s“. გმირი მხოლოდ მაშინ ხტება, როცა რამეზე დგას. y 0-ის ქვემოთ არაფერი ვარდება.</string>
+    <string name="tutorial_joystick">ჯოისტიკი</string>
+    <string name="tutorial_joystick_summary">სიარული და დამიზნება</string>
+    <string name="tutorial_joystick_1">სიარული</string>
+    <string name="tutorial_joystick_1_text">ერთი ბლოკი საკმარისია, ერთხელ დასაწყისში და არა ციკლში. ჯოისტიკი თავისით ჩნდება. გმირი მიდის იქით, საითაც უბიძგებ, და იქითვე ტრიალდება.</string>
+    <string name="tutorial_joystick_2">დაუმიზნე მეორე ჯოისტიკით</string>
+    <string name="tutorial_joystick_2_text">მეორე ჯოისტიკით გმირს შეუძლია ერთ მხარეს იაროს და მეორე მხარეს იყუროს. ასე მუშაობს სროლის თამაშები.</string>
+    <string name="tutorial_animation">ანიმაციები</string>
+    <string name="tutorial_animation_summary">სიარული, დგომა, შეტევა</string>
+    <string name="tutorial_animation_1">ჩართე ანიმაცია</string>
+    <string name="tutorial_animation_1_text">ანიმაციები მოდელს მოჰყვება. შეეხე ბლოკში ანიმაციის ველს: აპი მოდელის ყველა ანიმაციას პოულობს და სიად აჩვენებს.</string>
+    <string name="tutorial_animation_2">სია ცარიელია?</string>
+    <string name="tutorial_animation_2_text">მაშინ მოდელს ანიმაციები არ აქვს. გააკეთე ხელახალი ექსპორტი ანიმაციებით, უმჯობესია GLB, და შეცვალე ფაილი „%1$s“-ში.</string>
+    <string name="tutorial_camera">კამერა</string>
+    <string name="tutorial_camera_summary">მიჰყევი გმირს, უყურე ზემოდან</string>
+    <string name="tutorial_camera_1">მიჰყევი გმირს</string>
+    <string name="tutorial_camera_1_text">გამოიყენე ეს ბლოკი ერთხელ დასაწყისში. კამერა გმირის უკან რჩება, მუდამ ერთსა და იმავე მხარეს, ან მისი თვალით იყურება.</string>
+    <string name="tutorial_camera_2">ზემოდან</string>
+    <string name="tutorial_camera_2_text">ასე გამოიყურება ბევრი არენის თამაში. დახრა განსაზღვრავს, რამდენი ჩანს გვერდიდან.</string>
+    <string name="tutorial_camera_3">კამერის დატრიალების უფლება</string>
+    <string name="tutorial_camera_3_text">თამაშში კამერა თითით ან ჯოისტიკით ტრიალდება.</string>
+    <string name="tutorial_beauty">ლამაზი გრაფიკა</string>
+    <string name="tutorial_beauty_summary">სინათლე, ჩრდილები და რეალიზმი</string>
+    <string name="tutorial_beauty_1">სინათლე და ჩრდილები</string>
+    <string name="tutorial_beauty_1_text">სინათლის სიკაშკაშე და მიმართულება ქმნის დილას, შუადღეს ან საღამოს. დანარჩენს შესაბამისი ცა აკეთებს.</string>
+    <string name="tutorial_beauty_2">აირჩიე სტილი</string>
+    <string name="tutorial_beauty_2_text">„%1$s“ კაშკაშა და სწრაფია. „%2$s“ აჩვენებს ლითონს, ბზინვასა და არეკვლას. „%3$s“ ულამაზესია, მაგრამ ძლიერი ტელეფონი სჭირდება.</string>
+    <string name="tutorial_touch">შეგროვება, დარტყმა, შეხება</string>
+    <string name="tutorial_touch_summary">რა ხდება, როცა ობიექტები ხვდება</string>
+    <string name="tutorial_touch_1">აიღე მონეტა</string>
+    <string name="tutorial_touch_1_text">ფორმულის რედაქტორში გახსენი „%1$s“. ჯგუფში „%2$s“ არის „%3$s“. ჩაწერე მასში ორი ID. მონეტა ქრება, როგორც კი გმირი შეეხება.</string>
+    <string name="tutorial_touch_2">სხვა კითხვები სამყაროს</string>
+    <string name="tutorial_touch_2_text">„%1$s“ გეუბნება, ახლოსაა თუ არა მტერი. „%2$s“ ობიექტს ღილაკად აქცევს. „%3$s“ გეუბნება, შეუძლია თუ არა გმირს ხტომა.</string>
+    <string name="tutorial_help">რამე არ მუშაობს?</string>
+    <string name="tutorial_help_summary">ყველაზე ხშირი პრობლემები</string>
+    <string name="tutorial_help_1">არ არის მოდელი ან ფერები</string>
+    <string name="tutorial_help_1_text">თუ აპი ამბობს, რომ ფაილი აკლია, დაამატე სწორედ ეს ფაილი „%1$s“-ში. თუ მოდელი თეთრია, სურათები აკლია. ყველაზე მარტივია ერთი GLB ფაილი.</string>
+    <string name="tutorial_help_2">გმირი კედლებში გადის</string>
+    <string name="tutorial_help_2_text">კედლებს სჭირდება ქცევა „%1$s“, გმირს კი „%2$s“. შეამოწმე ისიც, რომ ID ბლოკში ზუსტად ისე წერია, როგორც რედაქტორში.</string>
+    <string name="tutorial_help_3">თამაში ნელია</string>
+    <string name="tutorial_help_3_text">აირჩიე გრაფიკა „%1$s“, გამორთე ჩრდილები და გამოიყენე ნაკლებსამკუთხედიანი მოდელები. წაშალე ობიექტები, რომლებიც აღარ გჭირდება.</string>
+    <string name="tutorial_game">შენი პირველი 3D თამაში</string>
+    <string name="tutorial_game_summary">მზა ნიმუში, რომლის შეცვლაც შეგიძლია</string>
+    <string name="tutorial_game_1">რა არის მასში</string>
+    <string name="tutorial_game_1_text">გმირი ჯოისტიკით, ყუთები სახტომად, ხუთი მონეტა და ქულა. ქვედა ღილაკი მას ახალ პროექტად ქმნის.</string>
+    <string name="tutorial_game_2">გაიხადე შენი</string>
+    <string name="tutorial_game_2_text">ჯერ ითამაშე. მერე გახსენი „%1$s“ და გადაადგილე ყუთები, დაამატე მონეტები ან გმირი შენი მოდელით შეცვალე. ნახე ბლოკები, რომ გაიგო, როგორ მუშაობს.</string>
+</resources>

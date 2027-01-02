@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D adesua</string>
+    <string name="tutorial_intro">Sua sɛnea wɔyɛ 3D agorɔ anammɔn anammɔn. Fi adesua a edi kan ase anaa bue nea wohia.</string>
+    <string name="tutorial_progress">Adesua a woawie: %1$d wɔ %2$d mu</string>
+    <string name="tutorial_practice">Yɛ adeyɛ wɔ 3D nsesaeɛ no mu</string>
+    <string name="tutorial_practice_summary">Wo ara na woyɛ ne nyinaa, na app no kyerɛ anammɔn a edi so. Wo nnwuma te sɛnea ɛte no ara.</string>
+    <string name="tutorial_practice_title">Adeyɛ</string>
+    <string name="tutorial_show_me">Kyerɛ me sɛnea wɔyɛ</string>
+    <string name="tutorial_page">Anammɔn %1$d wɔ %2$d mu</string>
+    <string name="tutorial_done">Adesua no awie</string>
+    <string name="tutorial_back">San kɔ</string>
+    <string name="tutorial_create_game">Yɛ nhwɛso agorɔ no</string>
+    <string name="tutorial_game_error">Antumi anyɛ nhwɛso agorɔ no.</string>
+    <string name="tutorial_close">To afotuo no mu</string>
+    <string name="tutorial_guide_add">Mia + na paw “%1$s”.</string>
+    <string name="tutorial_guide_look">Hwɛ wo ho: twe nsateaa baako wɔ adaka no nkyɛn.</string>
+    <string name="tutorial_guide_zoom">Fa nsateaa mmienu to skrin no so. Trɛ mu na bɛn ho, pia mmienu no nyinaa na sesa nea wohu no.</string>
+    <string name="tutorial_guide_move">Twe adaka no wɔ fam, anaa twe ne bɛmma kɔkɔɔ anaa bruu no.</string>
+    <string name="tutorial_guide_raise">Afei twe bɛmma ahabammono no: adaka no kɔ soro.</string>
+    <string name="tutorial_guide_turn">Mia “%1$s” na twe nkaa a ɛwɔ kɔla no baako.</string>
+    <string name="tutorial_guide_size">Mia “%1$s” na twe adaka no kɔ soro anaa fam.</string>
+    <string name="tutorial_guide_copy">Mia “%1$s” bɔtom wɔ ase hɔ. Adaka a ɛtɔ so mmienu pue.</string>
+    <string name="tutorial_guide_exact">Mia pɛnsere no wɔ ase hɔ. Wɔ “%1$s” mu paw “%2$s” na kora so.</string>
+    <string name="tutorial_guide_undo">Woayɛ mfomsoɔ? Mia bɛmma a ɛsan kɔ akyi no wɔ soro.</string>
+    <string name="tutorial_guide_end">Mo! Seesei wubetumi asi w’ankasa 3D wiase. Kɔ so sɔ hwɛ wɔ ha anaa san kɔ.</string>
+    <string name="tutorial_legend_undo">San kɔ akyi ne yɛ bio</string>
+    <string name="tutorial_legend_exact">Nɔma pɔtee</string>
+    <string name="tutorial_game_name">Me 3D agorɔ a edi kan</string>
+    <string name="tutorial_game_hero">Ɔkatakyie</string>
+    <string name="tutorial_game_coins">Sika pɛsewa</string>
+    <string name="tutorial_game_coin">Pɛsewa %1$d</string>
+    <string name="tutorial_game_box">Adaka %1$d</string>
+    <string name="tutorial_game_score">Nkontaabuo</string>
+    <string name="tutorial_game_note_start">Wɔde nneɛma no agu 3D nsesaeɛ no mu. Blɔk yi ma ɔkatakyie no nya nkwa.</string>
+    <string name="tutorial_game_note_jump">Sɛ womia akwankyerɛ dua no nkyɛn a, ɔkatakyie no huri.</string>
+    <string name="tutorial_game_note_coin">Ɛtwɛn kɔsi sɛ ɔkatakyie no de ne ho bɛka pɛsewa no, na pɛsewa no ayera.</string>
+    <string name="tutorial_world">Dɛn ne 3D wiase?</string>
+    <string name="tutorial_world_summary">Akwan, kɛseɛ ne baabi a biribiara wɔ</string>
+    <string name="tutorial_world_1">Nɔma mmiɛnsa ma baabiara</string>
+    <string name="tutorial_world_1_text">x kɔ nifa, y kɔ soro, z ba wo nkyɛn. Fam ne baabi a y yɛ 0. Wɔ nsesaeɛ no nyinaa mu, x yɛ kɔkɔɔ, y yɛ ahabammono, z yɛ bruu.</string>
+    <string name="tutorial_world_2">Ɛso sɛn?</string>
+    <string formatted="false" name="tutorial_world_2_text">Grid no adaka baako yɛ 1. Adaka a ne kɛseɛ yɛ 100 % no yɛ 2. Yɛsiesie wo mfonini nso: afa a ɛware paa no bɛyɛ 2, ɛmfa ho nea ɛwɔ fael no mu.</string>
+    <string name="tutorial_world_3">Baabi a wobɛhu</string>
+    <string name="tutorial_world_3_text">Bue adwuma bi na mia ntɔkwa mmiɛnsa no wɔ soro. “%1$s” ne “%2$s” wɔ hɔ. Blɔk no wɔ “%3$s” kuo no mu.</string>
+    <string name="tutorial_files">Fa mfonini bra mu</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX ne OBJ wɔ adwuma fael mu</string>
+    <string name="tutorial_files_1">Fael bɛn na ɛyɛ adwuma?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX ne OBJ. GLB na ɛyɛ mmerɛ paa: bɔbea, kɔla ne nkekaeɛ nyinaa wɔ fael baako mu. Blender ne 3D dwumadie foforɔ pii tumi yi ma.</string>
+    <string name="tutorial_files_2">Fa fael ka ho</string>
+    <string name="tutorial_files_2_text">Wɔ adwuma no mu mia ntɔkwa mmiɛnsa no, afei “%1$s”, afei “%2$s”. Paw mfonini no wɔ wo fon so.</string>
+    <string name="tutorial_files_3">Mfonini a ɛwɔ fael pii</string>
+    <string name="tutorial_files_3_text">GLTF ne OBJ mfonini taa wɔ fael foforɔ te sɛ .bin, .mtl ne mfoni. Paw ne nyinaa bom: mia deɛ edi kan no so kyɛ, na mia nkaeɛ no. Sɛ ɛnni hɔ a, mfonini no nni kɔla anaa ɛmmue.</string>
+    <string name="tutorial_files_4">Fael biara wɔ ID</string>
+    <string name="tutorial_files_4_text">ID ne din tiawa a blɔk de hu fael no, te sɛ “ɔkatakyie”. Mia fael no na sesa ne ID anaa kɔpi.</string>
+    <string name="tutorial_files_5">Wo mfonini no foforɔ a ɛyɛ</string>
+    <string name="tutorial_files_5_text">Mia fael no na paw “%1$s”. ID no nsesa, enti mfonini foforɔ no pue baabiara na ɛho nhia sɛ wosesa blɔk biara.</string>
+    <string name="tutorial_editor">3D nsesaeɛ no</string>
+    <string name="tutorial_editor_summary">Bue, fa nneɛma ka ho na hwɛ wo ho</string>
+    <string name="tutorial_editor_1">Bue nsesaeɛ no</string>
+    <string name="tutorial_editor_1_text">Wɔ adwuma no mu mia ntɔkwa mmiɛnsa no, afei “%1$s”. Adekyerɛ biara wɔ n’ankasa 3D wiase. Ɛho nhia sɛ wokora so: sɛ wufi mu a ɛkora ne ho so.</string>
+    <string name="tutorial_editor_2">Fa adeɛ ka ho</string>
+    <string name="tutorial_editor_2_text">Mia +. Wo mfonini a ɛfiri adwuma fael mu wɔ soro, na bɔbea a ɛyɛ mmerɛ wɔ ase: “%1$s”, “%2$s”, “%3$s”, “%4$s” ne “%5$s”.</string>
+    <string name="tutorial_editor_3">Hwɛ wo ho</string>
+    <string name="tutorial_editor_3_text">Twe nsateaa baako wɔ baabi a hwee nni hɔ na dane nea wohu no.</string>
+    <string name="tutorial_editor_4">Bɛn ne akyirikyiri</string>
+    <string name="tutorial_editor_4_text">Trɛ nsateaa mmienu mu na bɛn ho, ka bom na kɔ akyiri. Pia mmienu no bom na sesa nea wohu no.</string>
+    <string name="tutorial_editor_5">Paw adeɛ</string>
+    <string name="tutorial_editor_5_text">Mia adeɛ bi so na ɛnya ahyehyɛdeɛ akokɔsradeɛ. Sɛ ahintaw anaa ɛwɔ akyiri a, mia edin no wɔ soro benkum na paw no wɔ nkyerɛwdeɛ no mu. Wo ani kɔ so.</string>
+    <string name="tutorial_place">Fa wo nsateaa gyina nneɛma</string>
+    <string name="tutorial_place_summary">Pia, dane, sesa kɛseɛ, kɔpi</string>
+    <string name="tutorial_place_1">Pia</string>
+    <string name="tutorial_place_1_text">Twe adeɛ a woapaw no na ɛbɛworo so wɔ fam. Bɛmma pia no kwan baako pɛ so. Bɛmma ahabammono no ma no so.</string>
+    <string name="tutorial_place_2">Dane</string>
+    <string name="tutorial_place_2_text">Mia “%1$s” na twe nkaa no baako. Anaa twe adeɛ no ankasa kɔ nkyɛn, na ɛbɛdane te sɛ nea ɛda prɛte so.</string>
+    <string name="tutorial_place_3">Sesa ne kɛseɛ</string>
+    <string name="tutorial_place_3_text">Mia “%1$s” na twe adeɛ no kɔ soro na ayɛ kɛseɛ, kɔ fam na ayɛ ketewa.</string>
+    <string name="tutorial_place_4">Bɔtom a ɛho wɔ mfasoɔ</string>
+    <string name="tutorial_place_4_text">Bɔtom yi wɔ nsesaeɛ no ase, na bɛmma a ɛsan kɔ akyi no wɔ soro.</string>
+    <string name="tutorial_place_5">Si ntɛm</string>
+    <string name="tutorial_place_5_text">Yɛ dua baako anaa ban fa na kɔpi. Sɛ grid no so a, afaafa no hyɛ mu pɛpɛɛpɛ. Dum grid no ma nkekaeɛ nketenkete.</string>
+    <string name="tutorial_exact">Din, kɔla ne nneyɛeɛ</string>
+    <string name="tutorial_exact_summary">Biribiara a ɛwɔ pɛnsere no akyi</string>
+    <string name="tutorial_exact_1">Pɛnsere no</string>
+    <string name="tutorial_exact_1_text">Paw adeɛ na mia pɛnsere no. Ɛha na wokyerɛw baabi pɔtee, ɔdane ne kɛseɛ, na wopaw nkekaeɛ a ɛfiri aseɛ.</string>
+    <string name="tutorial_exact_2">Ma no din pa</string>
+    <string name="tutorial_exact_2_text">Adeɛ bi ID ne ne din ma blɔk no. “ɔkatakyie” anaa “ɛpono 1” yɛ mmerɛ sɛ wobɛkae sene “adaka 7”. Nneɛma mmienu ntumi nnya ID baako.</string>
+    <string name="tutorial_exact_3">Kɔla</string>
+    <string name="tutorial_exact_3_text">Kɔla no ka adeɛ no nyinaa. Fitaa kyerɛ mfonini no sɛnea wɔyɛeɛ no.</string>
+    <string name="tutorial_exact_4">Nneyɛeɛ</string>
+    <string name="tutorial_exact_4_text">“%1$s”: ban anaa fam a ɛsiw afoforɔ kwan. “%2$s”: ɔkatakyie no, ɔhwe ase na nneɛma a ɛyɛ den siw no. “%3$s”: pɛsewa ne ahyehyɛdeɛ.</string>
+    <string name="tutorial_view">Mfitiaseɛ ne wim</string>
+    <string name="tutorial_view_summary">Nea wodi kan hu</string>
+    <string name="tutorial_view_1">Baabi a kamera no firi aseɛ</string>
+    <string name="tutorial_view_1_text">Dane nea wohu no kɔsi sɛ wobɛpɛ. Afei mia ntɔkwa mmiɛnsa no wɔ nsesaeɛ no mu ne “%1$s”. Agorɔ no firi aseɛ saa ara. “%2$s” de wo san kɔ hɔ.</string>
+    <string name="tutorial_view_2">Wim</string>
+    <string name="tutorial_view_2_text">Wɔ menu no ara mu “%1$s” wɔ hɔ. Sɛ wim nni hɔ a, wohu adekyerɛ no akyi wɔ 3D nneɛma no akyi, enti wubetumi nso adrɔɔ wo deɛ.</string>
+    <string name="tutorial_blocks">3D blɔk ne ID</string>
+    <string name="tutorial_blocks_summary">Sɛnea blɔk hu nneɛma</string>
+    <string name="tutorial_blocks_1">Nsesaeɛ no ne blɔk bom yɛ adwuma</string>
+    <string name="tutorial_blocks_1_text">Biribiara a ɛwɔ nsesaeɛ no mu wɔ hɔ bere a adekyerɛ no firi aseɛ. Sɛ wopɛ sɛ wode adeɛ bi yɛ biribi a, kyerɛw ne ID wɔ blɔk no mu.</string>
+    <string name="tutorial_blocks_2">Nneɛma a epue akyire yi</string>
+    <string name="tutorial_blocks_2_text">Wode blɔk yi ka nneɛma ho bere a agorɔ no rekɔ so, te sɛ atamfo. Blɔk a edi kan no kyerɛ mfonini a ɛfiri adwuma fael mu: kyerɛw fael no ID wɔ mu.</string>
+    <string name="tutorial_blocks_3">Fa w’ani paw baabi</string>
+    <string name="tutorial_blocks_3_text">Ɛho nhia sɛ wobɛbu nɔma ho akontaa. Mia x, y anaa z wɔ blɔk yi baako mu na paw “%1$s”. Pia adeɛ no kɔ baabi a wopɛ na si so dua wɔ soro nifa. Blɔk no fa nɔma no.</string>
+    <string name="tutorial_motion">Nkekaeɛ ne abɔdeɛ mmara</string>
+    <string name="tutorial_motion_summary">Woro so, dane, hwe ase, huri</string>
+    <string name="tutorial_motion_1">Ma nneɛma nkeka</string>
+    <string name="tutorial_motion_1_text">Lift anaa ɛpono woro so kɔ baabi foforɔ wɔ sikɔne kakra mu. “%1$s” kɔ baabi a adeɛ no rehwɛ. Fa “%2$s” hyɛ loop mu na pɛsewa no bɛdane.</string>
+    <string name="tutorial_motion_2">Asehweɛ ne huri</string>
+    <string name="tutorial_motion_2_text">Ɔkatakyie no hia “%1$s” nneyɛeɛ, fam ne nnaka hia “%2$s”. Ɔkatakyie no huri bere a ɔgyina biribi so nko ara. Hwee nhwe ase nkɔ y 0 ase.</string>
+    <string name="tutorial_joystick">Akwankyerɛ dua</string>
+    <string name="tutorial_joystick_summary">Nanteɛ ne aniboa</string>
+    <string name="tutorial_joystick_1">Nanteɛ</string>
+    <string name="tutorial_joystick_1_text">Blɔk baako dɔɔso, prɛko wɔ mfitiaseɛ, ɛnyɛ loop mu. Akwankyerɛ dua no pue ne ho. Ɔkatakyie no nante kɔ baabi a wopia no na ɔdane n’ani kɔ hɔ.</string>
+    <string name="tutorial_joystick_2">Fa akwankyerɛ dua baako no bɔ aniboa</string>
+    <string name="tutorial_joystick_2_text">Sɛ akwankyerɛ dua a ɛtɔ so mmienu wɔ hɔ a, ɔkatakyie no tumi nante kɔ fa baako na ɔhwɛ fa foforɔ. Saa na atuotoɔ agorɔ yɛ adwuma.</string>
+    <string name="tutorial_animation">Mfonini nkekaeɛ</string>
+    <string name="tutorial_animation_summary">Nanteɛ, gyina, ntua</string>
+    <string name="tutorial_animation_1">Ma nkekaeɛ nyɛ adwuma</string>
+    <string name="tutorial_animation_1_text">Nkekaeɛ ne mfonini no na ɛba. Mia nkekaeɛ baabi no wɔ blɔk no mu: app no hu mfonini no nkekaeɛ nyinaa na ɛkyerɛ no nkyerɛwdeɛ mu.</string>
+    <string name="tutorial_animation_2">Hwee nni nkyerɛwdeɛ no mu?</string>
+    <string name="tutorial_animation_2_text">Ɛnde mfonini no nni nkekaeɛ. Yi no bio ne nkekaeɛ, GLB na ɛyɛ paa, na sesa fael no wɔ “%1$s” mu.</string>
+    <string name="tutorial_camera">Kamera</string>
+    <string name="tutorial_camera_summary">Di ɔkatakyie no akyi, hwɛ firi soro</string>
+    <string name="tutorial_camera_1">Di ɔkatakyie no akyi</string>
+    <string name="tutorial_camera_1_text">Fa blɔk yi di dwuma prɛko wɔ mfitiaseɛ. Kamera no tena ɔkatakyie no akyi, afa baako daa, anaa ɛhwɛ firi n’ani mu.</string>
+    <string name="tutorial_camera_2">Firi soro</string>
+    <string name="tutorial_camera_2_text">Saa na arena agorɔ pii teɛ. Nkyeaeɛ no kyerɛ dodoɔ a wohu firi nkyɛn.</string>
+    <string name="tutorial_camera_3">Ma wɔntumi nnane kamera no</string>
+    <string name="tutorial_camera_3_text">Wɔ agorɔ no mu wɔde nsateaa anaa akwankyerɛ dua na ɛdane kamera no.</string>
+    <string name="tutorial_beauty">Mfonini fɛfɛ</string>
+    <string name="tutorial_beauty_summary">Hann, sunsuma ne nokwareyɛ</string>
+    <string name="tutorial_beauty_1">Hann ne sunsuma</string>
+    <string name="tutorial_beauty_1_text">Hann no hyerɛn ne ne kwan yɛ anɔpa, awia anaa anwummerɛ. Wim a ɛfata yɛ nkaeɛ no.</string>
+    <string name="tutorial_beauty_2">Paw ne su</string>
+    <string name="tutorial_beauty_2_text">“%1$s” hyerɛn na ɛyɛ ntɛm. “%2$s” kyerɛ dadeɛ, hyerɛn ne nsanpuei. “%3$s” na ɛyɛ fɛ paa, nanso ehia fon a ɛwɔ ahoɔden.</string>
+    <string name="tutorial_touch">Boaboa ano, bɔ, mia</string>
+    <string name="tutorial_touch_summary">Nea ɛsi bere a nneɛma hyia</string>
+    <string name="tutorial_touch_1">Fa pɛsewa</string>
+    <string name="tutorial_touch_1_text">Wɔ formula nsesaeɛ mu bue “%1$s”. Wɔ “%2$s” kuo no mu “%3$s” wɔ hɔ. Kyerɛw ID mmienu no wɔ mu. Pɛsewa no yera bere a ɔkatakyie no de ne ho ka no ara.</string>
+    <string name="tutorial_touch_2">Nsɛmmisa foforɔ ma wiase no</string>
+    <string name="tutorial_touch_2_text">“%1$s” ka sɛ ɔtamfo bɛn anaa. “%2$s” ma adeɛ yɛ bɔtom. “%3$s” ka sɛ ɔkatakyie no tumi huri anaa.</string>
+    <string name="tutorial_help">Biribi nyɛ adwuma?</string>
+    <string name="tutorial_help_summary">Ɔhaw a ɛtaa ba</string>
+    <string name="tutorial_help_1">Mfonini anaa kɔla nni hɔ</string>
+    <string name="tutorial_help_1_text">Sɛ app no ka sɛ fael bi nni hɔ a, fa fael no ara ka “%1$s” ho. Sɛ mfonini no yɛ fitaa a, na ne mfoni nni hɔ. GLB fael baako na ɛyɛ mmerɛ paa.</string>
+    <string name="tutorial_help_2">Ɔkatakyie no fa ban mu</string>
+    <string name="tutorial_help_2_text">Ban hia “%1$s” nneyɛeɛ na ɔkatakyie no hia “%2$s”. Hwɛ nso sɛ ID a ɛwɔ blɔk no mu te sɛ deɛ ɛwɔ nsesaeɛ no mu pɛpɛɛpɛ.</string>
+    <string name="tutorial_help_3">Agorɔ no yɛ brɛoo</string>
+    <string name="tutorial_help_3_text">Paw “%1$s” mfonini, dum sunsuma na fa mfonini a ɛnni ntwea-mmiɛnsa pii di dwuma. Yi nneɛma a wonhia bio no firi hɔ.</string>
+    <string name="tutorial_game">Wo 3D agorɔ a edi kan</string>
+    <string name="tutorial_game_summary">Nhwɛso a awie a wubetumi asesa</string>
+    <string name="tutorial_game_1">Nea ɛwɔ mu</string>
+    <string name="tutorial_game_1_text">Ɔkatakyie a ɔwɔ akwankyerɛ dua, nnaka a wohuri so, pɛsewa enum ne nkontaabuo. Bɔtom a ɛwɔ ase no yɛ no sɛ adwuma foforɔ.</string>
+    <string name="tutorial_game_2">Ma ɛnyɛ wo deɛ</string>
+    <string name="tutorial_game_2_text">Di kan di agorɔ no. Afei bue “%1$s” na pia nnaka no, fa pɛsewa ka ho anaa fa wo mfonini si ɔkatakyie no anan mu. Hwɛ blɔk no na hu sɛnea ɛyɛ adwuma.</string>
+</resources>

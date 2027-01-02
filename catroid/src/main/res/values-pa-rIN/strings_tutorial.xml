@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D ਟਿਊਟੋਰੀਅਲ</string>
+    <string name="tutorial_intro">ਕਦਮ-ਦਰ-ਕਦਮ 3D ਗੇਮਾਂ ਬਣਾਉਣਾ ਸਿੱਖੋ। ਪਹਿਲੇ ਪਾਠ ਤੋਂ ਸ਼ੁਰੂ ਕਰੋ ਜਾਂ ਉਹ ਖੋਲ੍ਹੋ ਜਿਸਦੀ ਲੋੜ ਹੈ।</string>
+    <string name="tutorial_progress">ਪੂਰੇ ਹੋਏ ਪਾਠ: %2$d ਵਿੱਚੋਂ %1$d</string>
+    <string name="tutorial_practice">3D ਐਡੀਟਰ ਵਿੱਚ ਅਭਿਆਸ ਕਰੋ</string>
+    <string name="tutorial_practice_summary">ਸਭ ਕੁਝ ਤੁਸੀਂ ਆਪ ਕਰਦੇ ਹੋ ਅਤੇ ਐਪ ਅਗਲਾ ਕਦਮ ਦਿਖਾਉਂਦੀ ਹੈ। ਤੁਹਾਡੇ ਪ੍ਰੋਜੈਕਟ ਉਵੇਂ ਹੀ ਰਹਿੰਦੇ ਹਨ।</string>
+    <string name="tutorial_practice_title">ਅਭਿਆਸ</string>
+    <string name="tutorial_show_me">ਕਰਕੇ ਦਿਖਾਓ</string>
+    <string name="tutorial_page">ਕਦਮ %1$d, ਕੁੱਲ %2$d</string>
+    <string name="tutorial_done">ਪਾਠ ਪੂਰਾ ਹੋਇਆ</string>
+    <string name="tutorial_back">ਵਾਪਸ</string>
+    <string name="tutorial_create_game">ਨਮੂਨਾ ਗੇਮ ਬਣਾਓ</string>
+    <string name="tutorial_game_error">ਨਮੂਨਾ ਗੇਮ ਨਹੀਂ ਬਣ ਸਕੀ।</string>
+    <string name="tutorial_close">ਸੰਕੇਤ ਬੰਦ ਕਰੋ</string>
+    <string name="tutorial_guide_add">+ ’ਤੇ ਟੈਪ ਕਰੋ ਅਤੇ “%1$s” ਚੁਣੋ।</string>
+    <string name="tutorial_guide_look">ਆਲੇ-ਦੁਆਲੇ ਦੇਖੋ: ਘਣ ਦੇ ਕੋਲ ਇੱਕ ਉਂਗਲ ਖਿੱਚੋ।</string>
+    <string name="tutorial_guide_zoom">ਸਕ੍ਰੀਨ ’ਤੇ ਦੋ ਉਂਗਲਾਂ ਰੱਖੋ। ਨੇੜੇ ਆਉਣ ਲਈ ਫੈਲਾਓ, ਦ੍ਰਿਸ਼ ਖਿਸਕਾਉਣ ਲਈ ਦੋਵੇਂ ਹਿਲਾਓ।</string>
+    <string name="tutorial_guide_move">ਘਣ ਨੂੰ ਫ਼ਰਸ਼ ’ਤੇ ਖਿੱਚੋ ਜਾਂ ਉਸਦਾ ਲਾਲ ਜਾਂ ਨੀਲਾ ਤੀਰ ਖਿੱਚੋ।</string>
+    <string name="tutorial_guide_raise">ਹੁਣ ਹਰਾ ਤੀਰ ਖਿੱਚੋ: ਘਣ ਉੱਪਰ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="tutorial_guide_turn">“%1$s” ’ਤੇ ਟੈਪ ਕਰੋ ਅਤੇ ਇੱਕ ਰੰਗਦਾਰ ਛੱਲਾ ਖਿੱਚੋ।</string>
+    <string name="tutorial_guide_size">“%1$s” ’ਤੇ ਟੈਪ ਕਰੋ ਅਤੇ ਘਣ ਨੂੰ ਉੱਪਰ ਜਾਂ ਹੇਠਾਂ ਖਿੱਚੋ।</string>
+    <string name="tutorial_guide_copy">ਹੇਠਾਂ “%1$s” ਬਟਨ ’ਤੇ ਟੈਪ ਕਰੋ। ਦੂਜਾ ਘਣ ਦਿਸਦਾ ਹੈ।</string>
+    <string name="tutorial_guide_exact">ਹੇਠਾਂ ਪੈਨਸਿਲ ’ਤੇ ਟੈਪ ਕਰੋ। “%1$s” ਵਿੱਚ “%2$s” ਚੁਣੋ ਅਤੇ ਸੰਭਾਲੋ।</string>
+    <string name="tutorial_guide_undo">ਗਲਤੀ ਹੋਈ? ਉੱਪਰ ਵਾਪਸੀ ਵਾਲੇ ਤੀਰ ’ਤੇ ਟੈਪ ਕਰੋ।</string>
+    <string name="tutorial_guide_end">ਸ਼ਾਬਾਸ਼! ਹੁਣ ਤੁਸੀਂ ਆਪਣੀ 3D ਦੁਨੀਆ ਬਣਾ ਸਕਦੇ ਹੋ। ਇੱਥੇ ਹੋਰ ਅਜ਼ਮਾਓ ਜਾਂ ਵਾਪਸ ਜਾਓ।</string>
+    <string name="tutorial_legend_undo">ਵਾਪਸ ਲਓ ਅਤੇ ਮੁੜ ਕਰੋ</string>
+    <string name="tutorial_legend_exact">ਸਹੀ ਮੁੱਲ</string>
+    <string name="tutorial_game_name">ਮੇਰੀ ਪਹਿਲੀ 3D ਗੇਮ</string>
+    <string name="tutorial_game_hero">ਹੀਰੋ</string>
+    <string name="tutorial_game_coins">ਸਿੱਕੇ</string>
+    <string name="tutorial_game_coin">ਸਿੱਕਾ %1$d</string>
+    <string name="tutorial_game_box">ਡੱਬਾ %1$d</string>
+    <string name="tutorial_game_score">ਸਕੋਰ</string>
+    <string name="tutorial_game_note_start">ਚੀਜ਼ਾਂ 3D ਐਡੀਟਰ ਵਿੱਚ ਰੱਖੀਆਂ ਗਈਆਂ ਹਨ। ਇਹ ਬਲਾਕ ਹੀਰੋ ਵਿੱਚ ਜਾਨ ਪਾਉਂਦੇ ਹਨ।</string>
+    <string name="tutorial_game_note_jump">ਜੌਇਸਟਿਕ ਦੇ ਕੋਲ ਟੈਪ ਕਰਨ ਨਾਲ ਹੀਰੋ ਛਾਲ ਮਾਰਦਾ ਹੈ।</string>
+    <string name="tutorial_game_note_coin">ਹੀਰੋ ਦੇ ਸਿੱਕਾ ਛੂਹਣ ਤੱਕ ਉਡੀਕਦਾ ਹੈ, ਫਿਰ ਸਿੱਕਾ ਗਾਇਬ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="tutorial_world">3D ਦੁਨੀਆ ਕੀ ਹੈ?</string>
+    <string name="tutorial_world_summary">ਧੁਰੇ, ਆਕਾਰ ਅਤੇ ਕੀ ਕਿੱਥੇ ਹੈ</string>
+    <string name="tutorial_world_1">ਹਰ ਥਾਂ ਲਈ ਤਿੰਨ ਅੰਕ</string>
+    <string name="tutorial_world_1_text">x ਸੱਜੇ, y ਉੱਪਰ ਅਤੇ z ਤੁਹਾਡੇ ਵੱਲ ਜਾਂਦਾ ਹੈ। ਫ਼ਰਸ਼ ਉੱਥੇ ਹੈ ਜਿੱਥੇ y 0 ਹੈ। ਪੂਰੇ ਐਡੀਟਰ ਵਿੱਚ x ਲਾਲ, y ਹਰਾ ਅਤੇ z ਨੀਲਾ ਹੈ।</string>
+    <string name="tutorial_world_2">ਇਹ ਕਿੰਨਾ ਵੱਡਾ ਹੈ?</string>
+    <string formatted="false" name="tutorial_world_2_text">ਗਰਿੱਡ ਦਾ ਇੱਕ ਖਾਨਾ 1 ਇਕਾਈ ਹੈ। 100 % ਆਕਾਰ ਦਾ ਘਣ 2 ਇਕਾਈਆਂ ਦਾ ਹੈ। ਤੁਹਾਡੇ ਮਾਡਲ ਵੀ ਢੁਕਵੇਂ ਕੀਤੇ ਜਾਂਦੇ ਹਨ: ਫ਼ਾਈਲ ਵਿੱਚ ਜੋ ਵੀ ਹੋਵੇ, ਸਭ ਤੋਂ ਲੰਮਾ ਪਾਸਾ 2 ਇਕਾਈਆਂ ਹੁੰਦਾ ਹੈ।</string>
+    <string name="tutorial_world_3">ਇਹ ਕਿੱਥੇ ਮਿਲੇਗਾ</string>
+    <string name="tutorial_world_3_text">ਪ੍ਰੋਜੈਕਟ ਖੋਲ੍ਹੋ ਅਤੇ ਉੱਪਰ ਤਿੰਨ ਬਿੰਦੂਆਂ ’ਤੇ ਟੈਪ ਕਰੋ। ਉੱਥੇ “%1$s” ਅਤੇ “%2$s” ਹਨ। ਬਲਾਕ “%3$s” ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਹਨ।</string>
+    <string name="tutorial_files">ਮਾਡਲ ਆਯਾਤ ਕਰੋ</string>
+    <string name="tutorial_files_summary">ਪ੍ਰੋਜੈਕਟ ਫ਼ਾਈਲਾਂ ਵਿੱਚ GLB, GLTF, FBX ਅਤੇ OBJ</string>
+    <string name="tutorial_files_1">ਕਿਹੜੀਆਂ ਫ਼ਾਈਲਾਂ ਚੱਲਦੀਆਂ ਹਨ?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX ਅਤੇ OBJ। GLB ਸਭ ਤੋਂ ਸੌਖਾ ਹੈ: ਸ਼ਕਲ, ਰੰਗ ਅਤੇ ਐਨੀਮੇਸ਼ਨ ਇੱਕੋ ਫ਼ਾਈਲ ਵਿੱਚ। Blender ਅਤੇ ਹੋਰ ਕਈ 3D ਪ੍ਰੋਗਰਾਮ ਇਸਨੂੰ ਨਿਰਯਾਤ ਕਰ ਸਕਦੇ ਹਨ।</string>
+    <string name="tutorial_files_2">ਫ਼ਾਈਲ ਜੋੜੋ</string>
+    <string name="tutorial_files_2_text">ਪ੍ਰੋਜੈਕਟ ਵਿੱਚ ਤਿੰਨ ਬਿੰਦੂਆਂ, ਫਿਰ “%1$s”, ਫਿਰ “%2$s” ’ਤੇ ਟੈਪ ਕਰੋ। ਫ਼ੋਨ ਤੋਂ ਮਾਡਲ ਚੁਣੋ।</string>
+    <string name="tutorial_files_3">ਕਈ ਫ਼ਾਈਲਾਂ ਵਾਲੇ ਮਾਡਲ</string>
+    <string name="tutorial_files_3_text">GLTF ਅਤੇ OBJ ਮਾਡਲਾਂ ਨਾਲ ਅਕਸਰ ਹੋਰ ਫ਼ਾਈਲਾਂ ਹੁੰਦੀਆਂ ਹਨ, ਜਿਵੇਂ .bin, .mtl ਅਤੇ ਤਸਵੀਰਾਂ। ਸਭ ਨੂੰ ਇਕੱਠੇ ਚੁਣੋ: ਪਹਿਲੀ ਨੂੰ ਦਬਾ ਕੇ ਰੱਖੋ, ਫਿਰ ਬਾਕੀਆਂ ’ਤੇ ਟੈਪ ਕਰੋ। ਇਹਨਾਂ ਬਿਨਾਂ ਮਾਡਲ ਬੇਰੰਗ ਹੁੰਦਾ ਹੈ ਜਾਂ ਖੁੱਲ੍ਹਦਾ ਨਹੀਂ।</string>
+    <string name="tutorial_files_4">ਹਰ ਫ਼ਾਈਲ ਦਾ ਇੱਕ ID ਹੈ</string>
+    <string name="tutorial_files_4_text">ID ਉਹ ਛੋਟਾ ਨਾਂ ਹੈ ਜਿਸ ਨਾਲ ਬਲਾਕ ਫ਼ਾਈਲ ਲੱਭਦੇ ਹਨ, ਜਿਵੇਂ “ਹੀਰੋ”। ID ਬਦਲਣ ਜਾਂ ਕਾਪੀ ਕਰਨ ਲਈ ਫ਼ਾਈਲ ’ਤੇ ਟੈਪ ਕਰੋ।</string>
+    <string name="tutorial_files_5">ਮਾਡਲ ਦਾ ਵਧੀਆ ਰੂਪ</string>
+    <string name="tutorial_files_5_text">ਫ਼ਾਈਲ ’ਤੇ ਟੈਪ ਕਰੋ ਅਤੇ “%1$s” ਚੁਣੋ। ID ਉਹੀ ਰਹਿੰਦਾ ਹੈ, ਇਸ ਲਈ ਨਵਾਂ ਮਾਡਲ ਹਰ ਥਾਂ ਦਿਸਦਾ ਹੈ ਅਤੇ ਕੋਈ ਬਲਾਕ ਬਦਲਣਾ ਨਹੀਂ ਪੈਂਦਾ।</string>
+    <string name="tutorial_editor">3D ਐਡੀਟਰ</string>
+    <string name="tutorial_editor_summary">ਖੋਲ੍ਹਣਾ, ਚੀਜ਼ਾਂ ਜੋੜਨਾ ਅਤੇ ਆਲੇ-ਦੁਆਲੇ ਦੇਖਣਾ</string>
+    <string name="tutorial_editor_1">ਐਡੀਟਰ ਖੋਲ੍ਹੋ</string>
+    <string name="tutorial_editor_1_text">ਪ੍ਰੋਜੈਕਟ ਵਿੱਚ ਤਿੰਨ ਬਿੰਦੂਆਂ, ਫਿਰ “%1$s” ’ਤੇ ਟੈਪ ਕਰੋ। ਹਰ ਸੀਨ ਦੀ ਆਪਣੀ 3D ਦੁਨੀਆ ਹੈ। ਸੰਭਾਲਣ ਦੀ ਲੋੜ ਨਹੀਂ: ਐਡੀਟਰ ਛੱਡਣ ’ਤੇ ਆਪੇ ਸੰਭਾਲਿਆ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="tutorial_editor_2">ਚੀਜ਼ ਜੋੜੋ</string>
+    <string name="tutorial_editor_2_text">+ ’ਤੇ ਟੈਪ ਕਰੋ। ਸੂਚੀ ਵਿੱਚ ਉੱਪਰ ਪ੍ਰੋਜੈਕਟ ਫ਼ਾਈਲਾਂ ਦੇ ਮਾਡਲ ਹਨ, ਹੇਠਾਂ ਸਾਦੀਆਂ ਸ਼ਕਲਾਂ: “%1$s”, “%2$s”, “%3$s”, “%4$s” ਅਤੇ “%5$s”।</string>
+    <string name="tutorial_editor_3">ਆਲੇ-ਦੁਆਲੇ ਦੇਖੋ</string>
+    <string name="tutorial_editor_3_text">ਦ੍ਰਿਸ਼ ਘੁਮਾਉਣ ਲਈ ਖਾਲੀ ਥਾਂ ’ਤੇ ਇੱਕ ਉਂਗਲ ਖਿੱਚੋ।</string>
+    <string name="tutorial_editor_4">ਨੇੜੇ ਅਤੇ ਦੂਰ</string>
+    <string name="tutorial_editor_4_text">ਨੇੜੇ ਆਉਣ ਲਈ ਦੋ ਉਂਗਲਾਂ ਫੈਲਾਓ, ਦੂਰ ਜਾਣ ਲਈ ਜੋੜੋ। ਦ੍ਰਿਸ਼ ਖਿਸਕਾਉਣ ਲਈ ਦੋਵੇਂ ਇਕੱਠੇ ਹਿਲਾਓ।</string>
+    <string name="tutorial_editor_5">ਚੀਜ਼ ਚੁਣੋ</string>
+    <string name="tutorial_editor_5_text">ਚੀਜ਼ ’ਤੇ ਟੈਪ ਕਰੋ, ਉਸ ਨੂੰ ਪੀਲਾ ਫ਼ਰੇਮ ਮਿਲਦਾ ਹੈ। ਜੇ ਲੁਕੀ ਜਾਂ ਦੂਰ ਹੈ ਤਾਂ ਉੱਪਰ ਖੱਬੇ ਨਾਂ ’ਤੇ ਟੈਪ ਕਰਕੇ ਸੂਚੀ ਵਿੱਚੋਂ ਚੁਣੋ। ਦ੍ਰਿਸ਼ ਉੱਥੇ ਚਲਾ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="tutorial_place">ਉਂਗਲਾਂ ਨਾਲ ਚੀਜ਼ਾਂ ਰੱਖੋ</string>
+    <string name="tutorial_place_summary">ਹਿਲਾਉਣਾ, ਘੁਮਾਉਣਾ, ਆਕਾਰ, ਕਾਪੀ</string>
+    <string name="tutorial_place_1">ਹਿਲਾਓ</string>
+    <string name="tutorial_place_1_text">ਚੁਣੀ ਚੀਜ਼ ਖਿੱਚੋ, ਉਹ ਫ਼ਰਸ਼ ’ਤੇ ਤਿਲਕਦੀ ਹੈ। ਤੀਰ ਉਸਨੂੰ ਸਿਰਫ਼ ਇੱਕ ਦਿਸ਼ਾ ਵਿੱਚ ਹਿਲਾਉਂਦਾ ਹੈ। ਹਰਾ ਤੀਰ ਉਸਨੂੰ ਚੁੱਕਦਾ ਹੈ।</string>
+    <string name="tutorial_place_2">ਘੁਮਾਓ</string>
+    <string name="tutorial_place_2_text">“%1$s” ’ਤੇ ਟੈਪ ਕਰਕੇ ਛੱਲਾ ਖਿੱਚੋ। ਜਾਂ ਚੀਜ਼ ਨੂੰ ਹੀ ਪਾਸੇ ਵੱਲ ਖਿੱਚੋ, ਉਹ ਥਾਲੀ ’ਤੇ ਰੱਖੀ ਵਾਂਗ ਘੁੰਮਦੀ ਹੈ।</string>
+    <string name="tutorial_place_3">ਆਕਾਰ ਬਦਲੋ</string>
+    <string name="tutorial_place_3_text">“%1$s” ’ਤੇ ਟੈਪ ਕਰੋ, ਵੱਡਾ ਕਰਨ ਲਈ ਚੀਜ਼ ਉੱਪਰ ਅਤੇ ਛੋਟਾ ਕਰਨ ਲਈ ਹੇਠਾਂ ਖਿੱਚੋ।</string>
+    <string name="tutorial_place_4">ਕੰਮ ਦੇ ਬਟਨ</string>
+    <string name="tutorial_place_4_text">ਇਹ ਬਟਨ ਐਡੀਟਰ ਵਿੱਚ ਹੇਠਾਂ ਹਨ, ਵਾਪਸੀ ਵਾਲੇ ਤੀਰ ਉੱਪਰ ਹਨ।</string>
+    <string name="tutorial_place_5">ਛੇਤੀ ਬਣਾਓ</string>
+    <string name="tutorial_place_5_text">ਇੱਕ ਦਰੱਖਤ ਜਾਂ ਕੰਧ ਦਾ ਟੁਕੜਾ ਬਣਾ ਕੇ ਕਾਪੀ ਕਰੋ। ਗਰਿੱਡ ਚਾਲੂ ਹੋਵੇ ਤਾਂ ਟੁਕੜੇ ਠੀਕ ਜੁੜਦੇ ਹਨ। ਬਹੁਤ ਬਰੀਕ ਹਿੱਲਜੁੱਲ ਲਈ ਗਰਿੱਡ ਬੰਦ ਕਰੋ।</string>
+    <string name="tutorial_exact">ਨਾਂ, ਰੰਗ ਅਤੇ ਵਿਹਾਰ</string>
+    <string name="tutorial_exact_summary">ਪੈਨਸਿਲ ਪਿੱਛੇ ਸਭ ਕੁਝ</string>
+    <string name="tutorial_exact_1">ਪੈਨਸਿਲ</string>
+    <string name="tutorial_exact_1_text">ਚੀਜ਼ ਚੁਣੋ ਅਤੇ ਪੈਨਸਿਲ ’ਤੇ ਟੈਪ ਕਰੋ। ਇੱਥੇ ਸਹੀ ਥਾਂ, ਘੁੰਮਾਅ ਅਤੇ ਆਕਾਰ ਲਿਖਦੇ ਹੋ ਅਤੇ ਸ਼ੁਰੂ ਤੋਂ ਚੱਲਣ ਵਾਲੀ ਐਨੀਮੇਸ਼ਨ ਚੁਣਦੇ ਹੋ।</string>
+    <string name="tutorial_exact_2">ਚੰਗਾ ਨਾਂ ਦਿਓ</string>
+    <string name="tutorial_exact_2_text">ਚੀਜ਼ ਦਾ ID ਬਲਾਕਾਂ ਲਈ ਉਸਦਾ ਨਾਂ ਹੈ। “ਹੀਰੋ” ਜਾਂ “ਦਰਵਾਜ਼ਾ 1” ਯਾਦ ਰੱਖਣਾ “ਘਣ 7” ਨਾਲੋਂ ਸੌਖਾ ਹੈ। ਦੋ ਚੀਜ਼ਾਂ ਦਾ ID ਇੱਕੋ ਨਹੀਂ ਹੋ ਸਕਦਾ।</string>
+    <string name="tutorial_exact_3">ਰੰਗ</string>
+    <string name="tutorial_exact_3_text">ਰੰਗ ਪੂਰੀ ਚੀਜ਼ ਨੂੰ ਰੰਗਦਾ ਹੈ। ਚਿੱਟਾ ਮਾਡਲ ਨੂੰ ਉਵੇਂ ਦਿਖਾਉਂਦਾ ਹੈ ਜਿਵੇਂ ਬਣਾਇਆ ਗਿਆ ਸੀ।</string>
+    <string name="tutorial_exact_4">ਵਿਹਾਰ</string>
+    <string name="tutorial_exact_4_text">“%1$s”: ਕੰਧ ਜਾਂ ਫ਼ਰਸ਼ ਜੋ ਦੂਜਿਆਂ ਨੂੰ ਰੋਕੇ। “%2$s”: ਹੀਰੋ, ਜੋ ਡਿੱਗਦਾ ਹੈ ਅਤੇ ਠੋਸ ਚੀਜ਼ਾਂ ਨਾਲ ਰੁਕਦਾ ਹੈ। “%3$s”: ਸਿੱਕੇ ਅਤੇ ਸਜਾਵਟ।</string>
+    <string name="tutorial_view">ਸ਼ੁਰੂਆਤੀ ਦ੍ਰਿਸ਼ ਅਤੇ ਅਸਮਾਨ</string>
+    <string name="tutorial_view_summary">ਪਹਿਲਾਂ ਕੀ ਦਿਸਦਾ ਹੈ</string>
+    <string name="tutorial_view_1">ਕੈਮਰਾ ਕਿੱਥੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ</string>
+    <string name="tutorial_view_1_text">ਪਸੰਦ ਆਉਣ ਤੱਕ ਦ੍ਰਿਸ਼ ਘੁਮਾਓ। ਫਿਰ ਐਡੀਟਰ ਵਿੱਚ ਤਿੰਨ ਬਿੰਦੂਆਂ ਅਤੇ “%1$s” ’ਤੇ ਟੈਪ ਕਰੋ। ਗੇਮ ਬਿਲਕੁਲ ਇਵੇਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ। “%2$s” ਤੁਹਾਨੂੰ ਉੱਥੇ ਵਾਪਸ ਲਿਆਉਂਦਾ ਹੈ।</string>
+    <string name="tutorial_view_2">ਅਸਮਾਨ</string>
+    <string name="tutorial_view_2_text">ਉਸੇ ਮੀਨੂ ਵਿੱਚ “%1$s” ਹੈ। ਅਸਮਾਨ ਬਿਨਾਂ 3D ਚੀਜ਼ਾਂ ਪਿੱਛੇ ਸੀਨ ਦਾ ਪਿਛੋਕੜ ਦਿਸਦਾ ਹੈ, ਇਸ ਲਈ ਤੁਸੀਂ ਆਪਣਾ ਵੀ ਬਣਾ ਸਕਦੇ ਹੋ।</string>
+    <string name="tutorial_blocks">3D ਬਲਾਕ ਅਤੇ ID</string>
+    <string name="tutorial_blocks_summary">ਬਲਾਕ ਚੀਜ਼ਾਂ ਕਿਵੇਂ ਲੱਭਦੇ ਹਨ</string>
+    <string name="tutorial_blocks_1">ਐਡੀਟਰ ਅਤੇ ਬਲਾਕ ਮਿਲ ਕੇ ਕੰਮ ਕਰਦੇ ਹਨ</string>
+    <string name="tutorial_blocks_1_text">ਸੀਨ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹੀ ਐਡੀਟਰ ਦੀ ਹਰ ਚੀਜ਼ ਉੱਥੇ ਹੁੰਦੀ ਹੈ। ਕਿਸੇ ਚੀਜ਼ ਨਾਲ ਕੁਝ ਕਰਨ ਲਈ ਬਲਾਕ ਵਿੱਚ ਉਸਦਾ ID ਲਿਖੋ।</string>
+    <string name="tutorial_blocks_2">ਬਾਅਦ ਵਿੱਚ ਆਉਣ ਵਾਲੀਆਂ ਚੀਜ਼ਾਂ</string>
+    <string name="tutorial_blocks_2_text">ਇਹਨਾਂ ਬਲਾਕਾਂ ਨਾਲ ਗੇਮ ਦੌਰਾਨ ਚੀਜ਼ਾਂ ਜੋੜਦੇ ਹੋ, ਜਿਵੇਂ ਦੁਸ਼ਮਣ। ਪਹਿਲਾ ਬਲਾਕ ਪ੍ਰੋਜੈਕਟ ਫ਼ਾਈਲਾਂ ਦਾ ਮਾਡਲ ਦਿਖਾਉਂਦਾ ਹੈ: ਉਸ ਵਿੱਚ ਫ਼ਾਈਲ ਦਾ ID ਲਿਖੋ।</string>
+    <string name="tutorial_blocks_3">ਥਾਂ ਦੇਖ ਕੇ ਚੁਣੋ</string>
+    <string name="tutorial_blocks_3_text">ਅੰਕਾਂ ਦਾ ਅੰਦਾਜ਼ਾ ਲਾਉਣ ਦੀ ਲੋੜ ਨਹੀਂ। ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਸੇ ਬਲਾਕ ਵਿੱਚ x, y ਜਾਂ z ’ਤੇ ਟੈਪ ਕਰਕੇ “%1$s” ਚੁਣੋ। ਚੀਜ਼ ਨੂੰ ਮਨਚਾਹੀ ਥਾਂ ਲੈ ਜਾਓ ਅਤੇ ਉੱਪਰ ਸੱਜੇ ਪੁਸ਼ਟੀ ਕਰੋ। ਬਲਾਕ ਅੰਕ ਲੈ ਲੈਂਦਾ ਹੈ।</string>
+    <string name="tutorial_motion">ਗਤੀ ਅਤੇ ਭੌਤਿਕੀ</string>
+    <string name="tutorial_motion_summary">ਤਿਲਕਣਾ, ਘੁੰਮਣਾ, ਡਿੱਗਣਾ, ਛਾਲ</string>
+    <string name="tutorial_motion_1">ਚੀਜ਼ਾਂ ਨੂੰ ਚਲਾਓ</string>
+    <string name="tutorial_motion_1_text">ਲਿਫ਼ਟ ਜਾਂ ਦਰਵਾਜ਼ਾ ਕੁਝ ਸਕਿੰਟਾਂ ਵਿੱਚ ਨਵੀਂ ਥਾਂ ਤਿਲਕਦਾ ਹੈ। “%1$s” ਉੱਧਰ ਜਾਂਦਾ ਹੈ ਜਿੱਧਰ ਚੀਜ਼ ਦੇਖਦੀ ਹੈ। “%2$s” ਨੂੰ ਲੂਪ ਵਿੱਚ ਪਾਓ ਤਾਂ ਸਿੱਕਾ ਘੁੰਮਦਾ ਹੈ।</string>
+    <string name="tutorial_motion_2">ਡਿੱਗਣਾ ਅਤੇ ਛਾਲ ਮਾਰਨਾ</string>
+    <string name="tutorial_motion_2_text">ਹੀਰੋ ਨੂੰ “%1$s” ਵਿਹਾਰ ਚਾਹੀਦਾ ਹੈ, ਫ਼ਰਸ਼ਾਂ ਅਤੇ ਡੱਬਿਆਂ ਨੂੰ “%2$s”। ਹੀਰੋ ਤਾਂ ਹੀ ਛਾਲ ਮਾਰਦਾ ਹੈ ਜਦੋਂ ਕਿਸੇ ਚੀਜ਼ ’ਤੇ ਖੜ੍ਹਾ ਹੋਵੇ। y 0 ਤੋਂ ਹੇਠਾਂ ਕੁਝ ਨਹੀਂ ਡਿੱਗਦਾ।</string>
+    <string name="tutorial_joystick">ਜੌਇਸਟਿਕ</string>
+    <string name="tutorial_joystick_summary">ਤੁਰਨਾ ਅਤੇ ਨਿਸ਼ਾਨਾ ਲਾਉਣਾ</string>
+    <string name="tutorial_joystick_1">ਤੁਰਨਾ</string>
+    <string name="tutorial_joystick_1_text">ਇੱਕ ਬਲਾਕ ਕਾਫ਼ੀ ਹੈ, ਸ਼ੁਰੂ ਵਿੱਚ ਸਿਰਫ਼ ਇੱਕ ਵਾਰ, ਲੂਪ ਵਿੱਚ ਨਹੀਂ। ਜੌਇਸਟਿਕ ਆਪੇ ਆ ਜਾਂਦੀ ਹੈ। ਹੀਰੋ ਉੱਧਰ ਤੁਰਦਾ ਅਤੇ ਮੁੜਦਾ ਹੈ ਜਿੱਧਰ ਤੁਸੀਂ ਧੱਕਦੇ ਹੋ।</string>
+    <string name="tutorial_joystick_2">ਦੂਜੀ ਜੌਇਸਟਿਕ ਨਾਲ ਨਿਸ਼ਾਨਾ</string>
+    <string name="tutorial_joystick_2_text">ਦੂਜੀ ਜੌਇਸਟਿਕ ਨਾਲ ਹੀਰੋ ਇੱਕ ਪਾਸੇ ਤੁਰ ਕੇ ਦੂਜੇ ਪਾਸੇ ਦੇਖ ਸਕਦਾ ਹੈ। ਸ਼ੂਟਰ ਗੇਮਾਂ ਇਵੇਂ ਹੀ ਚੱਲਦੀਆਂ ਹਨ।</string>
+    <string name="tutorial_animation">ਐਨੀਮੇਸ਼ਨ</string>
+    <string name="tutorial_animation_summary">ਤੁਰਨਾ, ਖੜ੍ਹਨਾ, ਹਮਲਾ</string>
+    <string name="tutorial_animation_1">ਐਨੀਮੇਸ਼ਨ ਚਲਾਓ</string>
+    <string name="tutorial_animation_1_text">ਐਨੀਮੇਸ਼ਨ ਮਾਡਲ ਦੇ ਨਾਲ ਆਉਂਦੀ ਹੈ। ਬਲਾਕ ਵਿੱਚ ਐਨੀਮੇਸ਼ਨ ਦੇ ਖਾਨੇ ’ਤੇ ਟੈਪ ਕਰੋ: ਐਪ ਮਾਡਲ ਦੀਆਂ ਸਾਰੀਆਂ ਐਨੀਮੇਸ਼ਨਾਂ ਲੱਭ ਕੇ ਸੂਚੀ ਦਿਖਾਉਂਦੀ ਹੈ।</string>
+    <string name="tutorial_animation_2">ਸੂਚੀ ਖਾਲੀ ਹੈ?</string>
+    <string name="tutorial_animation_2_text">ਤਾਂ ਮਾਡਲ ਵਿੱਚ ਐਨੀਮੇਸ਼ਨ ਨਹੀਂ ਹੈ। ਇਸਨੂੰ ਐਨੀਮੇਸ਼ਨਾਂ ਸਮੇਤ ਮੁੜ ਨਿਰਯਾਤ ਕਰੋ, GLB ਸਭ ਤੋਂ ਵਧੀਆ ਹੈ, ਅਤੇ “%1$s” ਵਿੱਚ ਫ਼ਾਈਲ ਬਦਲੋ।</string>
+    <string name="tutorial_camera">ਕੈਮਰਾ</string>
+    <string name="tutorial_camera_summary">ਹੀਰੋ ਦੇ ਪਿੱਛੇ ਚੱਲਣਾ, ਉੱਪਰੋਂ ਦੇਖਣਾ</string>
+    <string name="tutorial_camera_1">ਹੀਰੋ ਦੇ ਪਿੱਛੇ ਚੱਲੋ</string>
+    <string name="tutorial_camera_1_text">ਇਹ ਬਲਾਕ ਸ਼ੁਰੂ ਵਿੱਚ ਇੱਕ ਵਾਰ ਵਰਤੋ। ਕੈਮਰਾ ਹੀਰੋ ਦੇ ਪਿੱਛੇ, ਹਮੇਸ਼ਾ ਇੱਕੋ ਪਾਸੇ ਰਹਿੰਦਾ ਹੈ, ਜਾਂ ਹੀਰੋ ਦੀਆਂ ਅੱਖਾਂ ਰਾਹੀਂ ਦੇਖਦਾ ਹੈ।</string>
+    <string name="tutorial_camera_2">ਉੱਪਰੋਂ</string>
+    <string name="tutorial_camera_2_text">ਕਈ ਅਰੀਨਾ ਗੇਮਾਂ ਇਵੇਂ ਦਿਸਦੀਆਂ ਹਨ। ਝੁਕਾਅ ਤੈਅ ਕਰਦਾ ਹੈ ਕਿ ਪਾਸਿਓਂ ਕਿੰਨਾ ਦਿਸੇ।</string>
+    <string name="tutorial_camera_3">ਕੈਮਰਾ ਘੁਮਾਉਣ ਦਿਓ</string>
+    <string name="tutorial_camera_3_text">ਗੇਮ ਵਿੱਚ ਕੈਮਰਾ ਉਂਗਲ ਜਾਂ ਜੌਇਸਟਿਕ ਨਾਲ ਘੁਮਾਇਆ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="tutorial_beauty">ਸੋਹਣੇ ਗ੍ਰਾਫ਼ਿਕਸ</string>
+    <string name="tutorial_beauty_summary">ਰੌਸ਼ਨੀ, ਪਰਛਾਵੇਂ ਅਤੇ ਅਸਲੀਅਤ</string>
+    <string name="tutorial_beauty_1">ਰੌਸ਼ਨੀ ਅਤੇ ਪਰਛਾਵੇਂ</string>
+    <string name="tutorial_beauty_1_text">ਰੌਸ਼ਨੀ ਦੀ ਚਮਕ ਅਤੇ ਦਿਸ਼ਾ ਸਵੇਰ, ਦੁਪਹਿਰ ਜਾਂ ਸ਼ਾਮ ਬਣਾਉਂਦੀ ਹੈ। ਬਾਕੀ ਕੰਮ ਢੁਕਵਾਂ ਅਸਮਾਨ ਕਰਦਾ ਹੈ।</string>
+    <string name="tutorial_beauty_2">ਸ਼ੈਲੀ ਚੁਣੋ</string>
+    <string name="tutorial_beauty_2_text">“%1$s” ਚਮਕੀਲੀ ਅਤੇ ਤੇਜ਼ ਹੈ। “%2$s” ਧਾਤ, ਚਮਕ ਅਤੇ ਪ੍ਰਤੀਬਿੰਬ ਦਿਖਾਉਂਦੀ ਹੈ। “%3$s” ਸਭ ਤੋਂ ਸੋਹਣੀ ਹੈ ਪਰ ਤਕੜਾ ਫ਼ੋਨ ਚਾਹੀਦਾ ਹੈ।</string>
+    <string name="tutorial_touch">ਇਕੱਠਾ ਕਰਨਾ, ਲੱਗਣਾ, ਟੈਪ ਕਰਨਾ</string>
+    <string name="tutorial_touch_summary">ਚੀਜ਼ਾਂ ਮਿਲਣ ’ਤੇ ਕੀ ਹੁੰਦਾ ਹੈ</string>
+    <string name="tutorial_touch_1">ਸਿੱਕਾ ਚੁੱਕੋ</string>
+    <string name="tutorial_touch_1_text">ਫਾਰਮੂਲਾ ਐਡੀਟਰ ਵਿੱਚ “%1$s” ਖੋਲ੍ਹੋ। “%2$s” ਸਮੂਹ ਵਿੱਚ “%3$s” ਹੈ। ਉਸ ਵਿੱਚ ਦੋਵੇਂ ID ਲਿਖੋ। ਹੀਰੋ ਦੇ ਛੂਹਦੇ ਹੀ ਸਿੱਕਾ ਗਾਇਬ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="tutorial_touch_2">ਦੁਨੀਆ ਨੂੰ ਹੋਰ ਸਵਾਲ</string>
+    <string name="tutorial_touch_2_text">“%1$s” ਦੱਸਦਾ ਹੈ ਕਿ ਦੁਸ਼ਮਣ ਨੇੜੇ ਹੈ ਜਾਂ ਨਹੀਂ। “%2$s” ਚੀਜ਼ ਨੂੰ ਬਟਨ ਬਣਾਉਂਦਾ ਹੈ। “%3$s” ਦੱਸਦਾ ਹੈ ਕਿ ਹੀਰੋ ਛਾਲ ਮਾਰ ਸਕਦਾ ਹੈ ਜਾਂ ਨਹੀਂ।</string>
+    <string name="tutorial_help">ਕੁਝ ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ?</string>
+    <string name="tutorial_help_summary">ਸਭ ਤੋਂ ਆਮ ਸਮੱਸਿਆਵਾਂ</string>
+    <string name="tutorial_help_1">ਮਾਡਲ ਜਾਂ ਰੰਗ ਨਹੀਂ</string>
+    <string name="tutorial_help_1_text">ਜੇ ਐਪ ਕਹੇ ਕਿ ਫ਼ਾਈਲ ਨਹੀਂ ਹੈ, ਤਾਂ ਉਹੀ ਫ਼ਾਈਲ “%1$s” ਵਿੱਚ ਜੋੜੋ। ਮਾਡਲ ਚਿੱਟਾ ਹੈ ਤਾਂ ਉਸਦੀਆਂ ਤਸਵੀਰਾਂ ਨਹੀਂ ਹਨ। ਸਭ ਤੋਂ ਸੌਖੀ ਇੱਕ GLB ਫ਼ਾਈਲ ਹੈ।</string>
+    <string name="tutorial_help_2">ਹੀਰੋ ਕੰਧਾਂ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ</string>
+    <string name="tutorial_help_2_text">ਕੰਧਾਂ ਨੂੰ “%1$s” ਵਿਹਾਰ ਅਤੇ ਹੀਰੋ ਨੂੰ “%2$s” ਚਾਹੀਦਾ ਹੈ। ਇਹ ਵੀ ਦੇਖੋ ਕਿ ਬਲਾਕ ਵਿੱਚ ID ਬਿਲਕੁਲ ਐਡੀਟਰ ਵਾਂਗ ਲਿਖਿਆ ਹੈ।</string>
+    <string name="tutorial_help_3">ਗੇਮ ਹੌਲੀ ਹੈ</string>
+    <string name="tutorial_help_3_text">“%1$s” ਗ੍ਰਾਫ਼ਿਕਸ ਚੁਣੋ, ਪਰਛਾਵੇਂ ਬੰਦ ਕਰੋ ਅਤੇ ਘੱਟ ਤਿਕੋਣਾਂ ਵਾਲੇ ਮਾਡਲ ਵਰਤੋ। ਜਿਹੜੀਆਂ ਚੀਜ਼ਾਂ ਨਹੀਂ ਚਾਹੀਦੀਆਂ ਉਹ ਹਟਾਓ।</string>
+    <string name="tutorial_game">ਤੁਹਾਡੀ ਪਹਿਲੀ 3D ਗੇਮ</string>
+    <string name="tutorial_game_summary">ਤਿਆਰ ਨਮੂਨਾ ਜੋ ਤੁਸੀਂ ਬਦਲ ਸਕਦੇ ਹੋ</string>
+    <string name="tutorial_game_1">ਇਸ ਵਿੱਚ ਕੀ ਹੈ</string>
+    <string name="tutorial_game_1_text">ਜੌਇਸਟਿਕ ਵਾਲਾ ਹੀਰੋ, ਛਾਲ ਲਈ ਡੱਬੇ, ਪੰਜ ਸਿੱਕੇ ਅਤੇ ਸਕੋਰ। ਹੇਠਲਾ ਬਟਨ ਇਸਨੂੰ ਨਵੇਂ ਪ੍ਰੋਜੈਕਟ ਵਜੋਂ ਬਣਾਉਂਦਾ ਹੈ।</string>
+    <string name="tutorial_game_2">ਇਸਨੂੰ ਆਪਣਾ ਬਣਾਓ</string>
+    <string name="tutorial_game_2_text">ਪਹਿਲਾਂ ਖੇਡੋ। ਫਿਰ “%1$s” ਖੋਲ੍ਹੋ ਅਤੇ ਡੱਬੇ ਹਿਲਾਓ, ਸਿੱਕੇ ਜੋੜੋ ਜਾਂ ਹੀਰੋ ਦੀ ਥਾਂ ਆਪਣਾ ਮਾਡਲ ਲਾਓ। ਬਲਾਕ ਦੇਖੋ ਕਿ ਇਹ ਕਿਵੇਂ ਚੱਲਦਾ ਹੈ।</string>
+</resources>

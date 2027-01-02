@@ -22,18 +22,18 @@
   ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
   -->
 <resources>
-    <string name="tutorial">3D 教程</string>
+    <string name="tutorial">3D 教學</string>
     <string name="tutorial_intro">一步一步學習製作 3D 遊戲。從第一課開始，或開啟你需要的那一課。</string>
     <string name="tutorial_progress">已完成課程：%1$d/%2$d</string>
     <string name="tutorial_practice">在 3D 編輯器中練習</string>
-    <string name="tutorial_practice_summary">一切由你親手操作，應用會提示下一步。你的專案不會改變。</string>
+    <string name="tutorial_practice_summary">一切由你親手操作，應用程式會提示下一步。你的專案不會改變。</string>
     <string name="tutorial_practice_title">練習</string>
     <string name="tutorial_show_me">教我怎麼做</string>
     <string name="tutorial_page">第 %1$d 步，共 %2$d 步</string>
     <string name="tutorial_done">本課完成</string>
     <string name="tutorial_back">返回</string>
-    <string name="tutorial_create_game">建立示例遊戲</string>
-    <string name="tutorial_game_error">無法建立示例遊戲。</string>
+    <string name="tutorial_create_game">建立範例遊戲</string>
+    <string name="tutorial_game_error">無法建立範例遊戲。</string>
     <string name="tutorial_close">關閉提示</string>
     <string name="tutorial_guide_add">點一下 +，選擇「%1$s」。</string>
     <string name="tutorial_guide_look">看看四周：在立方體旁邊拖動一根手指。</string>
@@ -140,7 +140,7 @@
     <string name="tutorial_animation">動畫</string>
     <string name="tutorial_animation_summary">行走、站立、攻擊</string>
     <string name="tutorial_animation_1">播放動畫</string>
-    <string name="tutorial_animation_1_text">動畫是模型自帶的。點一下積木中的動畫欄：應用會找到模型的所有動畫並以列表顯示。</string>
+    <string name="tutorial_animation_1_text">動畫是模型內建的。點一下積木中的動畫欄：應用程式會找到模型的所有動畫並以列表顯示。</string>
     <string name="tutorial_animation_2">列表是空的？</string>
     <string name="tutorial_animation_2_text">說明模型沒有動畫。請連同動畫重新匯出，最好是 GLB，然後在「%1$s」中替換檔案。</string>
     <string name="tutorial_camera">相機</string>
@@ -166,13 +166,13 @@
     <string name="tutorial_help">有問題嗎？</string>
     <string name="tutorial_help_summary">最常見的問題</string>
     <string name="tutorial_help_1">沒有模型或沒有顏色</string>
-    <string name="tutorial_help_1_text">如果應用提示缺少某個檔案，就把這個檔案新增到「%1$s」。如果模型是白色的，說明缺少圖片。最簡單的辦法是隻用一個 GLB 檔案。</string>
+    <string name="tutorial_help_1_text">如果應用程式提示缺少某個檔案，就把這個檔案新增到「%1$s」。如果模型是白色的，說明缺少圖片。最簡單的辦法是只用一個 GLB 檔案。</string>
     <string name="tutorial_help_2">英雄穿牆而過</string>
     <string name="tutorial_help_2_text">牆需要「%1$s」行為，英雄需要「%2$s」。還要檢查積木中的 ID 是否和編輯器中寫得完全一樣。</string>
     <string name="tutorial_help_3">遊戲很慢</string>
     <string name="tutorial_help_3_text">選擇「%1$s」畫面，關閉陰影，使用三角形更少的模型。刪除不再需要的物體。</string>
     <string name="tutorial_game">你的第一個 3D 遊戲</string>
-    <string name="tutorial_game_summary">可以隨意修改的完整示例</string>
+    <string name="tutorial_game_summary">可以隨意修改的完整範例</string>
     <string name="tutorial_game_1">裡面有什麼</string>
     <string name="tutorial_game_1_text">帶搖桿的英雄、可以跳上去的箱子、五枚金幣和得分。下面的按鈕會把它建立為新專案。</string>
     <string name="tutorial_game_2">改成你自己的</string>

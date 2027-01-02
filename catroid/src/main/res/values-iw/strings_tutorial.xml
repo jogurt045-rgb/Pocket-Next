@@ -55,7 +55,7 @@
     <string name="tutorial_game_box">ארגז %1$d</string>
     <string name="tutorial_game_score">ניקוד</string>
     <string name="tutorial_game_note_start">העצמים הוצבו בעורך ה-3D. הלבנים האלה מפיחות חיים בגיבור.</string>
-    <string name="tutorial_game_note_jump">הקשה ליד הג׳ויסטיק גורמת לגיבור לקפוץ.</string>
+    <string name="tutorial_game_note_jump">הקשה ליד הג\'ויסטיק גורמת לגיבור לקפוץ.</string>
     <string name="tutorial_game_note_coin">ממתין עד שהגיבור נוגע במטבע, ואז המטבע נעלם.</string>
     <string name="tutorial_world">מהו עולם 3D?</string>
     <string name="tutorial_world_summary">צירים, גדלים והמיקום של כל דבר</string>
@@ -131,12 +131,12 @@
     <string name="tutorial_motion_1_text">מעלית או דלת מחליקה למקום חדש תוך כמה שניות. „%1$s” הולך לאן שהעצם מביט. אם שמים „%2$s” בלולאה, המטבע מסתובב.</string>
     <string name="tutorial_motion_2">נפילה וקפיצה</string>
     <string name="tutorial_motion_2_text">הגיבור צריך את ההתנהגות „%1$s”, ורצפות וארגזים צריכים „%2$s”. הגיבור קופץ רק כשהוא עומד על משהו. דבר לא נופל מתחת ל-y 0.</string>
-    <string name="tutorial_joystick">ג׳ויסטיק</string>
+    <string name="tutorial_joystick">ג\'ויסטיק</string>
     <string name="tutorial_joystick_summary">הליכה וכיוון</string>
     <string name="tutorial_joystick_1">הליכה</string>
-    <string name="tutorial_joystick_1_text">לבנה אחת מספיקה, פעם אחת בהתחלה ולא בלולאה. הג׳ויסטיק מופיע מעצמו. הגיבור הולך לכיוון הדחיפה וגם פונה לשם.</string>
-    <string name="tutorial_joystick_2">כיוון בג׳ויסטיק השני</string>
-    <string name="tutorial_joystick_2_text">עם ג׳ויסטיק שני הגיבור יכול ללכת לצד אחד ולהביט לצד אחר. כך פועלים משחקי ירי.</string>
+    <string name="tutorial_joystick_1_text">לבנה אחת מספיקה, פעם אחת בהתחלה ולא בלולאה. הג\'ויסטיק מופיע מעצמו. הגיבור הולך לכיוון הדחיפה וגם פונה לשם.</string>
+    <string name="tutorial_joystick_2">כיוון בג\'ויסטיק השני</string>
+    <string name="tutorial_joystick_2_text">עם ג\'ויסטיק שני הגיבור יכול ללכת לצד אחד ולהביט לצד אחר. כך פועלים משחקי ירי.</string>
     <string name="tutorial_animation">הנפשות</string>
     <string name="tutorial_animation_summary">הליכה, עמידה, התקפה</string>
     <string name="tutorial_animation_1">הפעלת הנפשה</string>
@@ -150,7 +150,7 @@
     <string name="tutorial_camera_2">מלמעלה</string>
     <string name="tutorial_camera_2_text">זה המבט של הרבה משחקי זירה. ההטיה קובעת כמה רואים מהצד.</string>
     <string name="tutorial_camera_3">לאפשר לסובב את המצלמה</string>
-    <string name="tutorial_camera_3_text">במשחק מסובבים את המצלמה באצבע או בג׳ויסטיק.</string>
+    <string name="tutorial_camera_3_text">במשחק מסובבים את המצלמה באצבע או בג\'ויסטיק.</string>
     <string name="tutorial_beauty">גרפיקה יפה</string>
     <string name="tutorial_beauty_summary">אור, צללים וריאליזם</string>
     <string name="tutorial_beauty_1">אור וצללים</string>
@@ -174,7 +174,7 @@
     <string name="tutorial_game">משחק ה-3D הראשון שלך</string>
     <string name="tutorial_game_summary">דוגמה מוכנה שאפשר לשנות</string>
     <string name="tutorial_game_1">מה יש בו</string>
-    <string name="tutorial_game_1_text">גיבור עם ג׳ויסטיק, ארגזים לקפוץ עליהם, חמישה מטבעות וניקוד. הכפתור למטה יוצר אותו כפרויקט חדש.</string>
+    <string name="tutorial_game_1_text">גיבור עם ג\'ויסטיק, ארגזים לקפוץ עליהם, חמישה מטבעות וניקוד. הכפתור למטה יוצר אותו כפרויקט חדש.</string>
     <string name="tutorial_game_2">להפוך אותו לשלך</string>
     <string name="tutorial_game_2_text">קודם משחקים. אחר כך פותחים „%1$s” ומזיזים את הארגזים, מוסיפים מטבעות או מחליפים את הגיבור בדגם משלך. הלבנים מראות איך זה עובד.</string>
 </resources>

@@ -55,7 +55,7 @@
     <string name="tutorial_game_box">sanduk %1$d</string>
     <string name="tutorial_game_score">Bodovi</string>
     <string name="tutorial_game_note_start">Objekti su postavljeni u 3D uređivaču. Ovi blokovi oživljavaju junaka.</string>
-    <string name="tutorial_game_note_jump">Dodir pored joysticka tjera junaka da skoči.</string>
+    <string name="tutorial_game_note_jump">Dodir pored džojstika tjera junaka da skoči.</string>
     <string name="tutorial_game_note_coin">Čeka da junak dodirne novčić, a onda novčić nestaje.</string>
     <string name="tutorial_world">Šta je 3D svijet?</string>
     <string name="tutorial_world_summary">Osi, veličine i gdje je šta</string>
@@ -131,12 +131,12 @@
     <string name="tutorial_motion_1_text">Lift ili vrata klize na novo mjesto za nekoliko sekundi. „%1$s” ide tamo kamo objekat gleda. Stavi „%2$s” u petlju i novčić se vrti.</string>
     <string name="tutorial_motion_2">Padanje i skakanje</string>
     <string name="tutorial_motion_2_text">Junaku treba ponašanje „%1$s”, a podovima i sanducima „%2$s”. Junak skače samo kad na nečemu stoji. Ništa ne pada ispod y 0.</string>
-    <string name="tutorial_joystick">Joystick</string>
+    <string name="tutorial_joystick">Džojstik</string>
     <string name="tutorial_joystick_summary">Hodanje i ciljanje</string>
     <string name="tutorial_joystick_1">Hodanje</string>
-    <string name="tutorial_joystick_1_text">Dovoljan je jedan blok, samo jednom na početku, ne u petlji. Joystick se pojavljuje sam. Junak ide kamo guraš i tamo se okreće.</string>
-    <string name="tutorial_joystick_2">Ciljaj drugim joystickom</string>
-    <string name="tutorial_joystick_2_text">S drugim joystickom junak može hodati na jednu stranu, a gledati na drugu. Tako rade pucačine.</string>
+    <string name="tutorial_joystick_1_text">Dovoljan je jedan blok, samo jednom na početku, ne u petlji. Džojstik se pojavljuje sam. Junak ide kamo guraš i tamo se okreće.</string>
+    <string name="tutorial_joystick_2">Ciljaj drugim džojstikom</string>
+    <string name="tutorial_joystick_2_text">S drugim džojstikom junak može hodati na jednu stranu, a gledati na drugu. Tako rade pucačine.</string>
     <string name="tutorial_animation">Animacije</string>
     <string name="tutorial_animation_summary">Hodanje, stajanje, napad</string>
     <string name="tutorial_animation_1">Pokreni animaciju</string>
@@ -150,7 +150,7 @@
     <string name="tutorial_camera_2">Odozgo</string>
     <string name="tutorial_camera_2_text">Tako izgledaju mnoge igre u areni. Nagib određuje koliko se vidi sa strane.</string>
     <string name="tutorial_camera_3">Neka se kamera okreće</string>
-    <string name="tutorial_camera_3_text">U igri se kamera okreće prstom ili joystickom.</string>
+    <string name="tutorial_camera_3_text">U igri se kamera okreće prstom ili džojstikom.</string>
     <string name="tutorial_beauty">Lijepa grafika</string>
     <string name="tutorial_beauty_summary">Svjetlo, sjene i realizam</string>
     <string name="tutorial_beauty_1">Svjetlo i sjene</string>
@@ -174,7 +174,7 @@
     <string name="tutorial_game">Tvoja prva 3D igra</string>
     <string name="tutorial_game_summary">Gotov primjer koji možeš mijenjati</string>
     <string name="tutorial_game_1">Šta je u njoj</string>
-    <string name="tutorial_game_1_text">Junak s joystickom, sanduci za skakanje, pet novčića i bodovi. Dugme ispod stvara je kao novi projekat.</string>
+    <string name="tutorial_game_1_text">Junak s džojstikom, sanduci za skakanje, pet novčića i bodovi. Dugme ispod stvara je kao novi projekat.</string>
     <string name="tutorial_game_2">Učini je svojom</string>
     <string name="tutorial_game_2_text">Prvo zaigraj. Zatim otvori „%1$s” i pomakni sanduke, dodaj novčiće ili zamijeni junaka svojim modelom. Pogledaj blokove da vidiš kako radi.</string>
 </resources>

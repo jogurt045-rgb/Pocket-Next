@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D ട്യൂട്ടോറിയൽ</string>
+    <string name="tutorial_intro">പടിപടിയായി 3D ഗെയിമുകൾ ഉണ്ടാക്കാൻ പഠിക്കൂ. ആദ്യ പാഠത്തിൽ തുടങ്ങൂ അല്ലെങ്കിൽ വേണ്ടത് തുറക്കൂ.</string>
+    <string name="tutorial_progress">തീർന്ന പാഠങ്ങൾ: %1$d / %2$d</string>
+    <string name="tutorial_practice">3D എഡിറ്ററിൽ പരിശീലിക്കൂ</string>
+    <string name="tutorial_practice_summary">എല്ലാം നിങ്ങൾ തന്നെ ചെയ്യുന്നു, ആപ്പ് അടുത്ത പടി കാണിക്കും. നിങ്ങളുടെ പ്രോജക്റ്റുകൾ മാറില്ല.</string>
+    <string name="tutorial_practice_title">പരിശീലനം</string>
+    <string name="tutorial_show_me">എങ്ങനെയെന്ന് കാണിക്കൂ</string>
+    <string name="tutorial_page">പടി %1$d / %2$d</string>
+    <string name="tutorial_done">പാഠം തീർന്നു</string>
+    <string name="tutorial_back">തിരികെ</string>
+    <string name="tutorial_create_game">ഉദാഹരണ ഗെയിം ഉണ്ടാക്കൂ</string>
+    <string name="tutorial_game_error">ഉദാഹരണ ഗെയിം ഉണ്ടാക്കാനായില്ല.</string>
+    <string name="tutorial_close">സൂചനകൾ അടയ്ക്കൂ</string>
+    <string name="tutorial_guide_add">+ തൊട്ട് “%1$s” തിരഞ്ഞെടുക്കൂ.</string>
+    <string name="tutorial_guide_look">ചുറ്റും നോക്കൂ: ഘനത്തിനരികിൽ ഒരു വിരൽ വലിക്കൂ.</string>
+    <string name="tutorial_guide_zoom">സ്ക്രീനിൽ രണ്ട് വിരൽ വയ്ക്കൂ. അടുത്തുവരാൻ വിടർത്തൂ, കാഴ്ച നീക്കാൻ രണ്ടും നീക്കൂ.</string>
+    <string name="tutorial_guide_move">ഘനം തറയിലൂടെ വലിക്കൂ, അല്ലെങ്കിൽ ചുവപ്പോ നീലയോ അമ്പടയാളം വലിക്കൂ.</string>
+    <string name="tutorial_guide_raise">ഇനി പച്ച അമ്പടയാളം വലിക്കൂ: ഘനം മുകളിലേക്ക് പോകും.</string>
+    <string name="tutorial_guide_turn">“%1$s” തൊട്ട് ഒരു നിറമുള്ള വളയം വലിക്കൂ.</string>
+    <string name="tutorial_guide_size">“%1$s” തൊട്ട് ഘനം മുകളിലേക്കോ താഴേക്കോ വലിക്കൂ.</string>
+    <string name="tutorial_guide_copy">താഴെ “%1$s” ബട്ടൺ തൊടൂ. രണ്ടാമത്തെ ഘനം വരും.</string>
+    <string name="tutorial_guide_exact">താഴെ പെൻസിൽ തൊടൂ. “%1$s” എന്നതിൽ “%2$s” തിരഞ്ഞെടുത്ത് സേവ് ചെയ്യൂ.</string>
+    <string name="tutorial_guide_undo">തെറ്റിയോ? മുകളിലെ പഴയപടിയാക്കൽ അമ്പടയാളം തൊടൂ.</string>
+    <string name="tutorial_guide_end">കൊള്ളാം! ഇനി സ്വന്തം 3D ലോകം പണിയാം. ഇവിടെ തുടർന്ന് ശ്രമിക്കൂ അല്ലെങ്കിൽ തിരികെ പോകൂ.</string>
+    <string name="tutorial_legend_undo">പഴയപടിയാക്കൂ, വീണ്ടും ചെയ്യൂ</string>
+    <string name="tutorial_legend_exact">കൃത്യമായ മൂല്യങ്ങൾ</string>
+    <string name="tutorial_game_name">എന്റെ ആദ്യ 3D ഗെയിം</string>
+    <string name="tutorial_game_hero">നായകൻ</string>
+    <string name="tutorial_game_coins">നാണയങ്ങൾ</string>
+    <string name="tutorial_game_coin">നാണയം %1$d</string>
+    <string name="tutorial_game_box">പെട്ടി %1$d</string>
+    <string name="tutorial_game_score">സ്കോർ</string>
+    <string name="tutorial_game_note_start">വസ്തുക്കൾ 3D എഡിറ്ററിൽ വച്ചതാണ്. ഈ ബ്ലോക്കുകൾ നായകന് ജീവൻ നൽകുന്നു.</string>
+    <string name="tutorial_game_note_jump">ജോയ്സ്റ്റിക്കിനരികിൽ തൊട്ടാൽ നായകൻ ചാടും.</string>
+    <string name="tutorial_game_note_coin">നായകൻ നാണയം തൊടുംവരെ കാത്തിരിക്കും, പിന്നെ നാണയം മറയും.</string>
+    <string name="tutorial_world">എന്താണ് 3D ലോകം?</string>
+    <string name="tutorial_world_summary">അക്ഷങ്ങൾ, വലുപ്പങ്ങൾ, എന്ത് എവിടെ</string>
+    <string name="tutorial_world_1">ഓരോ സ്ഥലത്തിനും മൂന്ന് സംഖ്യ</string>
+    <string name="tutorial_world_1_text">x വലത്തേക്കും y മുകളിലേക്കും z നിങ്ങളുടെ നേർക്കും പോകുന്നു. y 0 ആയ ഇടമാണ് തറ. എഡിറ്ററിൽ എല്ലായിടത്തും x ചുവപ്പ്, y പച്ച, z നീല.</string>
+    <string name="tutorial_world_2">എത്ര വലുതാണ്?</string>
+    <string formatted="false" name="tutorial_world_2_text">ഗ്രിഡിലെ ഒരു കള്ളി 1 യൂണിറ്റ്. 100 % വലുപ്പമുള്ള ഘനം 2 യൂണിറ്റ്. നിങ്ങളുടെ മോഡലുകളും പാകപ്പെടുത്തും: ഫയലിൽ എന്തായാലും ഏറ്റവും നീണ്ട വശം 2 യൂണിറ്റാകും.</string>
+    <string name="tutorial_world_3">എവിടെ കാണാം</string>
+    <string name="tutorial_world_3_text">പ്രോജക്റ്റ് തുറന്ന് മുകളിലെ മൂന്ന് കുത്തുകൾ തൊടൂ. അവിടെ “%1$s”, “%2$s” ഉണ്ട്. ബ്ലോക്കുകൾ “%3$s” വിഭാഗത്തിലാണ്.</string>
+    <string name="tutorial_files">മോഡലുകൾ ഇറക്കുമതി</string>
+    <string name="tutorial_files_summary">പ്രോജക്റ്റ് ഫയലുകളിൽ GLB, GLTF, FBX, OBJ</string>
+    <string name="tutorial_files_1">ഏതൊക്കെ ഫയലുകൾ പറ്റും?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX, OBJ. GLB ആണ് ഏറ്റവും എളുപ്പം: രൂപവും നിറവും ആനിമേഷനും ഒറ്റ ഫയലിൽ. Blender ഉം മറ്റു പല 3D പ്രോഗ്രാമുകളും ഇത് കയറ്റുമതി ചെയ്യും.</string>
+    <string name="tutorial_files_2">ഫയൽ ചേർക്കൂ</string>
+    <string name="tutorial_files_2_text">പ്രോജക്റ്റിൽ മൂന്ന് കുത്തുകൾ, പിന്നെ “%1$s”, പിന്നെ “%2$s” തൊടൂ. ഫോണിലെ മോഡൽ തിരഞ്ഞെടുക്കൂ.</string>
+    <string name="tutorial_files_3">പല ഫയലുകളുള്ള മോഡലുകൾ</string>
+    <string name="tutorial_files_3_text">GLTF, OBJ മോഡലുകൾക്കൊപ്പം പലപ്പോഴും .bin, .mtl, ചിത്രങ്ങൾ പോലുള്ള ഫയലുകളുണ്ട്. എല്ലാം ഒരുമിച്ച് തിരഞ്ഞെടുക്കൂ: ആദ്യത്തേത് അമർത്തിപ്പിടിച്ച് മറ്റുള്ളവ തൊടൂ. ഇല്ലെങ്കിൽ മോഡലിന് നിറമുണ്ടാകില്ല, അല്ലെങ്കിൽ തുറക്കില്ല.</string>
+    <string name="tutorial_files_4">ഓരോ ഫയലിനും ID ഉണ്ട്</string>
+    <string name="tutorial_files_4_text">ബ്ലോക്കുകൾ ഫയൽ കണ്ടെത്തുന്ന ചെറിയ പേരാണ് ID, ഉദാ. “നായകൻ”. ID മാറ്റാനോ പകർത്താനോ ഫയൽ തൊടൂ.</string>
+    <string name="tutorial_files_5">മോഡലിന്റെ മികച്ച പതിപ്പ്</string>
+    <string name="tutorial_files_5_text">ഫയൽ തൊട്ട് “%1$s” തിരഞ്ഞെടുക്കൂ. ID മാറില്ല, അതിനാൽ പുതിയ മോഡൽ എല്ലായിടത്തും വരും; ഒരു ബ്ലോക്കും മാറ്റേണ്ട.</string>
+    <string name="tutorial_editor">3D എഡിറ്റർ</string>
+    <string name="tutorial_editor_summary">തുറക്കൂ, വസ്തു ചേർക്കൂ, ചുറ്റും നോക്കൂ</string>
+    <string name="tutorial_editor_1">എഡിറ്റർ തുറക്കൂ</string>
+    <string name="tutorial_editor_1_text">പ്രോജക്റ്റിൽ മൂന്ന് കുത്തുകൾ, പിന്നെ “%1$s” തൊടൂ. ഓരോ രംഗത്തിനും സ്വന്തം 3D ലോകമുണ്ട്. സേവ് ചെയ്യേണ്ട: എഡിറ്റർ വിടുമ്പോൾ അത് നടക്കും.</string>
+    <string name="tutorial_editor_2">വസ്തു ചേർക്കൂ</string>
+    <string name="tutorial_editor_2_text">+ തൊടൂ. പട്ടികയുടെ മുകളിൽ പ്രോജക്റ്റ് ഫയലുകളിലെ മോഡലുകൾ, താഴെ ലളിത രൂപങ്ങൾ: “%1$s”, “%2$s”, “%3$s”, “%4$s”, “%5$s”.</string>
+    <string name="tutorial_editor_3">ചുറ്റും നോക്കൂ</string>
+    <string name="tutorial_editor_3_text">കാഴ്ച തിരിക്കാൻ ഒഴിഞ്ഞ ഇടത്ത് ഒരു വിരൽ വലിക്കൂ.</string>
+    <string name="tutorial_editor_4">അടുത്തും അകലെയും</string>
+    <string name="tutorial_editor_4_text">അടുത്തുവരാൻ രണ്ട് വിരൽ വിടർത്തൂ, അകലാൻ അടുപ്പിക്കൂ. കാഴ്ച നീക്കാൻ രണ്ടും ഒരുമിച്ച് നീക്കൂ.</string>
+    <string name="tutorial_editor_5">വസ്തു തിരഞ്ഞെടുക്കൂ</string>
+    <string name="tutorial_editor_5_text">വസ്തു തൊട്ടാൽ മഞ്ഞ ചട്ടം വരും. മറഞ്ഞോ അകലെയോ ആണെങ്കിൽ മുകളിൽ ഇടത്തെ പേര് തൊട്ട് പട്ടികയിൽ തിരഞ്ഞെടുക്കൂ. കാഴ്ച അവിടേക്ക് പോകും.</string>
+    <string name="tutorial_place">വിരലുകൊണ്ട് വസ്തുക്കൾ വയ്ക്കൂ</string>
+    <string name="tutorial_place_summary">നീക്കൂ, തിരിക്കൂ, വലുപ്പം, പകർപ്പ്</string>
+    <string name="tutorial_place_1">നീക്കൂ</string>
+    <string name="tutorial_place_1_text">തിരഞ്ഞെടുത്ത വസ്തു വലിച്ചാൽ തറയിലൂടെ തെന്നും. അമ്പടയാളം ഒരു ദിശയിൽ മാത്രം നീക്കും. പച്ച അമ്പടയാളം ഉയർത്തും.</string>
+    <string name="tutorial_place_2">തിരിക്കൂ</string>
+    <string name="tutorial_place_2_text">“%1$s” തൊട്ട് ഒരു വളയം വലിക്കൂ. അല്ലെങ്കിൽ വസ്തുവിനെത്തന്നെ വശത്തേക്ക് വലിക്കൂ, തളികയിലെന്നപോലെ തിരിയും.</string>
+    <string name="tutorial_place_3">വലുപ്പം മാറ്റൂ</string>
+    <string name="tutorial_place_3_text">“%1$s” തൊട്ട്, വലുതാക്കാൻ വസ്തു മുകളിലേക്കും ചെറുതാക്കാൻ താഴേക്കും വലിക്കൂ.</string>
+    <string name="tutorial_place_4">ഉപകാരമുള്ള ബട്ടണുകൾ</string>
+    <string name="tutorial_place_4_text">ഈ ബട്ടണുകൾ എഡിറ്ററിന്റെ താഴെയും പഴയപടിയാക്കൽ അമ്പടയാളങ്ങൾ മുകളിലുമാണ്.</string>
+    <string name="tutorial_place_5">വേഗം പണിയൂ</string>
+    <string name="tutorial_place_5_text">ഒരു മരമോ മതിൽക്കഷണമോ ഉണ്ടാക്കി പകർത്തൂ. ഗ്രിഡ് ഓണാണെങ്കിൽ കഷണങ്ങൾ കൃത്യമായി ചേരും. വളരെ സൂക്ഷ്മമായി നീക്കാൻ ഗ്രിഡ് ഓഫാക്കൂ.</string>
+    <string name="tutorial_exact">പേര്, നിറം, പെരുമാറ്റം</string>
+    <string name="tutorial_exact_summary">പെൻസിലിന് പിന്നിലുള്ളതെല്ലാം</string>
+    <string name="tutorial_exact_1">പെൻസിൽ</string>
+    <string name="tutorial_exact_1_text">വസ്തു തിരഞ്ഞെടുത്ത് പെൻസിൽ തൊടൂ. ഇവിടെ കൃത്യമായ സ്ഥാനവും തിരിവും വലുപ്പവും എഴുതാം, തുടക്കം മുതലുള്ള ആനിമേഷനും തിരഞ്ഞെടുക്കാം.</string>
+    <string name="tutorial_exact_2">നല്ല പേരിടൂ</string>
+    <string name="tutorial_exact_2_text">വസ്തുവിന്റെ ID ബ്ലോക്കുകൾക്ക് അതിന്റെ പേരാണ്. “ഘനം 7” എന്നതിനെക്കാൾ “നായകൻ”, “വാതിൽ 1” ഓർക്കാൻ എളുപ്പം. രണ്ട് വസ്തുക്കൾക്ക് ഒരേ ID പറ്റില്ല.</string>
+    <string name="tutorial_exact_3">നിറം</string>
+    <string name="tutorial_exact_3_text">നിറം വസ്തുവിനാകെ ചായം നൽകും. വെള്ള മോഡലിനെ ഉണ്ടാക്കിയതുപോലെ കാണിക്കും.</string>
+    <string name="tutorial_exact_4">പെരുമാറ്റം</string>
+    <string name="tutorial_exact_4_text">“%1$s”: മറ്റുള്ളവരെ തടയുന്ന മതിലോ തറയോ. “%2$s”: വീഴുകയും ഉറച്ച വസ്തുക്കൾ തടയുകയും ചെയ്യുന്ന നായകൻ. “%3$s”: നാണയങ്ങളും അലങ്കാരവും.</string>
+    <string name="tutorial_view">തുടക്കക്കാഴ്ചയും ആകാശവും</string>
+    <string name="tutorial_view_summary">ആദ്യം കാണുന്നത്</string>
+    <string name="tutorial_view_1">ക്യാമറ എവിടെ തുടങ്ങുന്നു</string>
+    <string name="tutorial_view_1_text">ഇഷ്ടപ്പെടുംവരെ കാഴ്ച തിരിക്കൂ. പിന്നെ എഡിറ്ററിൽ മൂന്ന് കുത്തുകളും “%1$s” ഉം തൊടൂ. ഗെയിം അങ്ങനെതന്നെ തുടങ്ങും. “%2$s” നിങ്ങളെ അവിടേക്ക് തിരികെ കൊണ്ടുവരും.</string>
+    <string name="tutorial_view_2">ആകാശം</string>
+    <string name="tutorial_view_2_text">അതേ മെനുവിൽ “%1$s” ഉണ്ട്. ആകാശമില്ലെങ്കിൽ 3D വസ്തുക്കൾക്ക് പിന്നിൽ രംഗത്തിന്റെ പശ്ചാത്തലം കാണാം, അതിനാൽ സ്വന്തമായി വരയ്ക്കുകയും ചെയ്യാം.</string>
+    <string name="tutorial_blocks">3D ബ്ലോക്കുകളും ID യും</string>
+    <string name="tutorial_blocks_summary">ബ്ലോക്കുകൾ വസ്തുക്കൾ കണ്ടെത്തുന്നത് എങ്ങനെ</string>
+    <string name="tutorial_blocks_1">എഡിറ്ററും ബ്ലോക്കുകളും ഒരുമിച്ച്</string>
+    <string name="tutorial_blocks_1_text">രംഗം തുടങ്ങിയാലുടൻ എഡിറ്ററിലുള്ളതെല്ലാം അവിടെയുണ്ട്. ഒരു വസ്തുകൊണ്ട് എന്തെങ്കിലും ചെയ്യാൻ അതിന്റെ ID ബ്ലോക്കിൽ എഴുതൂ.</string>
+    <string name="tutorial_blocks_2">പിന്നീട് വരുന്ന വസ്തുക്കൾ</string>
+    <string name="tutorial_blocks_2_text">ഗെയിം നടക്കുമ്പോൾ ശത്രുക്കളെപ്പോലുള്ള വസ്തുക്കൾ ഈ ബ്ലോക്കുകൾകൊണ്ട് ചേർക്കാം. ആദ്യ ബ്ലോക്ക് പ്രോജക്റ്റ് ഫയലിലെ മോഡൽ കാണിക്കും: അതിൽ ഫയലിന്റെ ID എഴുതൂ.</string>
+    <string name="tutorial_blocks_3">കണ്ടുകൊണ്ട് സ്ഥലം തിരഞ്ഞെടുക്കൂ</string>
+    <string name="tutorial_blocks_3_text">സംഖ്യകൾ ഊഹിക്കേണ്ട. ഈ ബ്ലോക്കുകളിലൊന്നിൽ x, y അല്ലെങ്കിൽ z തൊട്ട് “%1$s” തിരഞ്ഞെടുക്കൂ. വസ്തു വേണ്ടിടത്തേക്ക് നീക്കി മുകളിൽ വലത്ത് ഉറപ്പിക്കൂ. ബ്ലോക്ക് സംഖ്യകൾ എടുക്കും.</string>
+    <string name="tutorial_motion">ചലനവും ഭൗതികവും</string>
+    <string name="tutorial_motion_summary">തെന്നൽ, തിരിയൽ, വീഴ്ച, ചാട്ടം</string>
+    <string name="tutorial_motion_1">വസ്തുക്കളെ ചലിപ്പിക്കൂ</string>
+    <string name="tutorial_motion_1_text">ലിഫ്റ്റോ വാതിലോ ഏതാനും സെക്കൻഡിൽ പുതിയ സ്ഥലത്തേക്ക് തെന്നും. “%1$s” വസ്തു നോക്കുന്നിടത്തേക്ക് പോകും. “%2$s” ലൂപ്പിൽ ഇട്ടാൽ നാണയം കറങ്ങും.</string>
+    <string name="tutorial_motion_2">വീഴലും ചാടലും</string>
+    <string name="tutorial_motion_2_text">നായകന് “%1$s” പെരുമാറ്റം വേണം, തറകൾക്കും പെട്ടികൾക്കും “%2$s”. എന്തിന്റെയെങ്കിലും മേൽ നിൽക്കുമ്പോഴേ നായകൻ ചാടൂ. y 0 നു താഴെ ഒന്നും വീഴില്ല.</string>
+    <string name="tutorial_joystick">ജോയ്സ്റ്റിക്ക്</string>
+    <string name="tutorial_joystick_summary">നടക്കലും ഉന്നം പിടിക്കലും</string>
+    <string name="tutorial_joystick_1">നടക്കൽ</string>
+    <string name="tutorial_joystick_1_text">ഒരു ബ്ലോക്ക് മതി, തുടക്കത്തിൽ ഒരിക്കൽ മാത്രം, ലൂപ്പിൽ വേണ്ട. ജോയ്സ്റ്റിക്ക് തനിയെ വരും. നിങ്ങൾ തള്ളുന്നിടത്തേക്ക് നായകൻ നടന്ന് അങ്ങോട്ട് തിരിയും.</string>
+    <string name="tutorial_joystick_2">മറ്റേ ജോയ്സ്റ്റിക്കുകൊണ്ട് ഉന്നം</string>
+    <string name="tutorial_joystick_2_text">രണ്ടാമത്തെ ജോയ്സ്റ്റിക്കുണ്ടെങ്കിൽ നായകന് ഒരു വശത്തേക്ക് നടന്ന് മറ്റൊരു വശത്തേക്ക് നോക്കാം. ഷൂട്ടർ ഗെയിമുകൾ അങ്ങനെയാണ്.</string>
+    <string name="tutorial_animation">ആനിമേഷനുകൾ</string>
+    <string name="tutorial_animation_summary">നടത്തം, നിൽപ്പ്, ആക്രമണം</string>
+    <string name="tutorial_animation_1">ആനിമേഷൻ ഓടിക്കൂ</string>
+    <string name="tutorial_animation_1_text">ആനിമേഷനുകൾ മോഡലിനൊപ്പം വരുന്നു. ബ്ലോക്കിലെ ആനിമേഷൻ കള്ളി തൊടൂ: ആപ്പ് മോഡലിലെ എല്ലാ ആനിമേഷനും കണ്ടെത്തി പട്ടികയായി കാണിക്കും.</string>
+    <string name="tutorial_animation_2">പട്ടിക ശൂന്യമാണോ?</string>
+    <string name="tutorial_animation_2_text">എങ്കിൽ മോഡലിൽ ആനിമേഷനില്ല. ആനിമേഷനോടെ വീണ്ടും കയറ്റുമതി ചെയ്യൂ, GLB ആണ് നല്ലത്, പിന്നെ “%1$s” എന്നതിൽ ഫയൽ മാറ്റൂ.</string>
+    <string name="tutorial_camera">ക്യാമറ</string>
+    <string name="tutorial_camera_summary">നായകനെ പിന്തുടരൂ, മുകളിൽനിന്ന് നോക്കൂ</string>
+    <string name="tutorial_camera_1">നായകനെ പിന്തുടരൂ</string>
+    <string name="tutorial_camera_1_text">ഈ ബ്ലോക്ക് തുടക്കത്തിൽ ഒരിക്കൽ ഉപയോഗിക്കൂ. ക്യാമറ നായകന്റെ പിന്നിൽ, എപ്പോഴും ഒരേ വശത്ത്, അല്ലെങ്കിൽ നായകന്റെ കണ്ണിലൂടെ നോക്കും.</string>
+    <string name="tutorial_camera_2">മുകളിൽനിന്ന്</string>
+    <string name="tutorial_camera_2_text">പല അരീന ഗെയിമുകളുടെയും കാഴ്ചയാണിത്. വശത്തുനിന്ന് എത്ര കാണണമെന്ന് ചരിവ് തീരുമാനിക്കും.</string>
+    <string name="tutorial_camera_3">ക്യാമറ തിരിക്കാൻ അനുവദിക്കൂ</string>
+    <string name="tutorial_camera_3_text">ഗെയിമിൽ വിരലോ ജോയ്സ്റ്റിക്കോ കൊണ്ട് ക്യാമറ തിരിക്കാം.</string>
+    <string name="tutorial_beauty">മനോഹര ഗ്രാഫിക്സ്</string>
+    <string name="tutorial_beauty_summary">വെളിച്ചം, നിഴൽ, യാഥാർഥ്യം</string>
+    <string name="tutorial_beauty_1">വെളിച്ചവും നിഴലും</string>
+    <string name="tutorial_beauty_1_text">വെളിച്ചത്തിന്റെ തെളിച്ചവും ദിശയും രാവിലെയോ ഉച്ചയോ വൈകുന്നേരമോ ഉണ്ടാക്കും. ബാക്കി ചേരുന്ന ആകാശം ചെയ്യും.</string>
+    <string name="tutorial_beauty_2">ശൈലി തിരഞ്ഞെടുക്കൂ</string>
+    <string name="tutorial_beauty_2_text">“%1$s” തെളിച്ചവും വേഗവുമുള്ളതാണ്. “%2$s” ലോഹവും തിളക്കവും പ്രതിഫലനവും കാണിക്കും. “%3$s” ഏറ്റവും ഭംഗി, പക്ഷേ ശക്തമായ ഫോൺ വേണം.</string>
+    <string name="tutorial_touch">ശേഖരിക്കൂ, തട്ടൂ, തൊടൂ</string>
+    <string name="tutorial_touch_summary">വസ്തുക്കൾ കൂട്ടിമുട്ടുമ്പോൾ</string>
+    <string name="tutorial_touch_1">നാണയം എടുക്കൂ</string>
+    <string name="tutorial_touch_1_text">ഫോർമുല എഡിറ്ററിൽ “%1$s” തുറക്കൂ. “%2$s” ഗ്രൂപ്പിൽ “%3$s” ഉണ്ട്. അതിൽ രണ്ട് ID എഴുതൂ. നായകൻ തൊട്ടാലുടൻ നാണയം മറയും.</string>
+    <string name="tutorial_touch_2">ലോകത്തോട് കൂടുതൽ ചോദ്യങ്ങൾ</string>
+    <string name="tutorial_touch_2_text">“%1$s” ശത്രു അടുത്തുണ്ടോ എന്ന് പറയും. “%2$s” വസ്തുവിനെ ബട്ടണാക്കും. “%3$s” നായകന് ചാടാനാകുമോ എന്ന് പറയും.</string>
+    <string name="tutorial_help">എന്തെങ്കിലും പ്രവർത്തിക്കുന്നില്ലേ?</string>
+    <string name="tutorial_help_summary">ഏറ്റവും സാധാരണ പ്രശ്നങ്ങൾ</string>
+    <string name="tutorial_help_1">മോഡലോ നിറമോ ഇല്ല</string>
+    <string name="tutorial_help_1_text">ഫയൽ ഇല്ലെന്ന് ആപ്പ് പറഞ്ഞാൽ അതേ ഫയൽ “%1$s” എന്നതിൽ ചേർക്കൂ. മോഡൽ വെളുത്തതാണെങ്കിൽ ചിത്രങ്ങളില്ല. ഒറ്റ GLB ഫയലാണ് ഏറ്റവും എളുപ്പം.</string>
+    <string name="tutorial_help_2">നായകൻ മതിലിലൂടെ കടക്കുന്നു</string>
+    <string name="tutorial_help_2_text">മതിലുകൾക്ക് “%1$s” പെരുമാറ്റവും നായകന് “%2$s” ഉം വേണം. ബ്ലോക്കിലെ ID എഡിറ്ററിലേതുപോലെ തന്നെയാണോ എന്നും നോക്കൂ.</string>
+    <string name="tutorial_help_3">ഗെയിം പതുക്കെയാണ്</string>
+    <string name="tutorial_help_3_text">“%1$s” ഗ്രാഫിക്സ് തിരഞ്ഞെടുക്കൂ, നിഴൽ ഓഫാക്കൂ, ത്രികോണങ്ങൾ കുറഞ്ഞ മോഡലുകൾ ഉപയോഗിക്കൂ. ഇനി വേണ്ടാത്ത വസ്തുക്കൾ നീക്കൂ.</string>
+    <string name="tutorial_game">നിങ്ങളുടെ ആദ്യ 3D ഗെയിം</string>
+    <string name="tutorial_game_summary">മാറ്റാവുന്ന പൂർണ്ണ ഉദാഹരണം</string>
+    <string name="tutorial_game_1">അതിൽ എന്തുണ്ട്</string>
+    <string name="tutorial_game_1_text">ജോയ്സ്റ്റിക്കുള്ള നായകൻ, ചാടാൻ പെട്ടികൾ, അഞ്ച് നാണയം, സ്കോർ. താഴത്തെ ബട്ടൺ ഇത് പുതിയ പ്രോജക്റ്റായി ഉണ്ടാക്കും.</string>
+    <string name="tutorial_game_2">ഇത് നിങ്ങളുടേതാക്കൂ</string>
+    <string name="tutorial_game_2_text">ആദ്യം കളിക്കൂ. പിന്നെ “%1$s” തുറന്ന് പെട്ടികൾ നീക്കൂ, നാണയം ചേർക്കൂ അല്ലെങ്കിൽ നായകനു പകരം സ്വന്തം മോഡൽ വയ്ക്കൂ. എങ്ങനെയെന്നറിയാൻ ബ്ലോക്കുകൾ നോക്കൂ.</string>
+</resources>

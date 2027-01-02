@@ -140,9 +140,10 @@ object Motion {
         if (view == null || !isEnabled) {
             return
         }
+        val side = if (view.scaleX < 0) -1f else 1f // blocks are mirrored in languages written from right to left
         ObjectAnimator.ofPropertyValuesHolder(
             view,
-            PropertyValuesHolder.ofFloat(View.SCALE_X, 1.05f, 0.97f, 1.015f, 1f),
+            PropertyValuesHolder.ofFloat(View.SCALE_X, side * 1.05f, side * 0.97f, side * 1.015f, side),
             PropertyValuesHolder.ofFloat(View.SCALE_Y, 1.08f, 0.92f, 1.03f, 1f)
         ).setDuration(LAND_DURATION).start()
         shine(view)

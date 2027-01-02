@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D ટ્યુટોરિયલ</string>
+    <string name="tutorial_intro">પગલે પગલે 3D ગેમ બનાવતાં શીખો. પહેલા પાઠથી શરૂ કરો અથવા જરૂરી પાઠ ખોલો.</string>
+    <string name="tutorial_progress">પૂરા થયેલા પાઠ: %2$dમાંથી %1$d</string>
+    <string name="tutorial_practice">3D એડિટરમાં અભ્યાસ કરો</string>
+    <string name="tutorial_practice_summary">બધું તમે જાતે કરો છો અને ઍપ આગળનું પગલું બતાવે છે. તમારા પ્રોજેક્ટ એમના એમ રહે છે.</string>
+    <string name="tutorial_practice_title">અભ્યાસ</string>
+    <string name="tutorial_show_me">કરીને બતાવો</string>
+    <string name="tutorial_page">પગલું %1$d, કુલ %2$d</string>
+    <string name="tutorial_done">પાઠ પૂરો થયો</string>
+    <string name="tutorial_back">પાછા</string>
+    <string name="tutorial_create_game">નમૂના ગેમ બનાવો</string>
+    <string name="tutorial_game_error">નમૂના ગેમ બની શકી નહીં.</string>
+    <string name="tutorial_close">સંકેતો બંધ કરો</string>
+    <string name="tutorial_guide_add">+ પર ટૅપ કરો અને “%1$s” પસંદ કરો.</string>
+    <string name="tutorial_guide_look">આસપાસ જુઓ: ઘનની બાજુમાં એક આંગળી ખેંચો.</string>
+    <string name="tutorial_guide_zoom">સ્ક્રીન પર બે આંગળી મૂકો. નજીક આવવા ફેલાવો, દૃશ્ય ખસેડવા બંને હલાવો.</string>
+    <string name="tutorial_guide_move">ઘનને ફરસ પર ખેંચો અથવા તેનું લાલ કે વાદળી તીર ખેંચો.</string>
+    <string name="tutorial_guide_raise">હવે લીલું તીર ખેંચો: ઘન ઉપર જાય છે.</string>
+    <string name="tutorial_guide_turn">“%1$s” પર ટૅપ કરો અને એક રંગીન વલય ખેંચો.</string>
+    <string name="tutorial_guide_size">“%1$s” પર ટૅપ કરો અને ઘનને ઉપર કે નીચે ખેંચો.</string>
+    <string name="tutorial_guide_copy">નીચે “%1$s” બટન પર ટૅપ કરો. બીજો ઘન દેખાય છે.</string>
+    <string name="tutorial_guide_exact">નીચે પેન્સિલ પર ટૅપ કરો. “%1$s”માં “%2$s” પસંદ કરી સાચવો.</string>
+    <string name="tutorial_guide_undo">ભૂલ થઈ? ઉપર પૂર્વવત્ તીર પર ટૅપ કરો.</string>
+    <string name="tutorial_guide_end">શાબાશ! હવે તમે પોતાની 3D દુનિયા બનાવી શકો છો. અહીં વધુ અજમાવો અથવા પાછા જાઓ.</string>
+    <string name="tutorial_legend_undo">પૂર્વવત્ અને ફરી કરો</string>
+    <string name="tutorial_legend_exact">ચોક્કસ મૂલ્યો</string>
+    <string name="tutorial_game_name">મારી પહેલી 3D ગેમ</string>
+    <string name="tutorial_game_hero">હીરો</string>
+    <string name="tutorial_game_coins">સિક્કા</string>
+    <string name="tutorial_game_coin">સિક્કો %1$d</string>
+    <string name="tutorial_game_box">ડબ્બો %1$d</string>
+    <string name="tutorial_game_score">સ્કોર</string>
+    <string name="tutorial_game_note_start">વસ્તુઓ 3D એડિટરમાં મૂકેલી છે. આ બ્લોક હીરોમાં જીવ રેડે છે.</string>
+    <string name="tutorial_game_note_jump">જોયસ્ટિકની બાજુમાં ટૅપ કરવાથી હીરો કૂદે છે.</string>
+    <string name="tutorial_game_note_coin">હીરો સિક્કાને અડે ત્યાં સુધી રાહ જુએ છે, પછી સિક્કો ગાયબ થાય છે.</string>
+    <string name="tutorial_world">3D દુનિયા શું છે?</string>
+    <string name="tutorial_world_summary">અક્ષ, કદ અને શું ક્યાં છે</string>
+    <string name="tutorial_world_1">દરેક જગ્યા માટે ત્રણ સંખ્યા</string>
+    <string name="tutorial_world_1_text">x જમણે, y ઉપર અને z તમારી તરફ જાય છે. જ્યાં y 0 છે ત્યાં ફરસ છે. આખા એડિટરમાં x લાલ, y લીલો અને z વાદળી છે.</string>
+    <string name="tutorial_world_2">આ કેટલું મોટું છે?</string>
+    <string formatted="false" name="tutorial_world_2_text">ગ્રિડનું એક ખાનું 1 એકમ છે. 100 % કદનો ઘન 2 એકમ છે. તમારા મૉડલ પણ બંધબેસતા કરાય છે: ફાઇલમાં ગમે તે હોય, સૌથી લાંબી બાજુ 2 એકમ થાય છે.</string>
+    <string name="tutorial_world_3">આ ક્યાં મળશે</string>
+    <string name="tutorial_world_3_text">પ્રોજેક્ટ ખોલો અને ઉપર ત્રણ ટપકાં પર ટૅપ કરો. ત્યાં “%1$s” અને “%2$s” છે. બ્લોક “%3$s” શ્રેણીમાં છે.</string>
+    <string name="tutorial_files">મૉડલ આયાત કરો</string>
+    <string name="tutorial_files_summary">પ્રોજેક્ટ ફાઇલોમાં GLB, GLTF, FBX અને OBJ</string>
+    <string name="tutorial_files_1">કઈ ફાઇલો ચાલે છે?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX અને OBJ. GLB સૌથી સહેલું છે: આકાર, રંગ અને ઍનિમેશન એક જ ફાઇલમાં. Blender અને ઘણા 3D પ્રોગ્રામ તેને નિકાસ કરી શકે છે.</string>
+    <string name="tutorial_files_2">ફાઇલ ઉમેરો</string>
+    <string name="tutorial_files_2_text">પ્રોજેક્ટમાં ત્રણ ટપકાં, પછી “%1$s”, પછી “%2$s” પર ટૅપ કરો. ફોનમાંથી મૉડલ પસંદ કરો.</string>
+    <string name="tutorial_files_3">ઘણી ફાઇલોવાળા મૉડલ</string>
+    <string name="tutorial_files_3_text">GLTF અને OBJ મૉડલ સાથે ઘણી વાર બીજી ફાઇલો હોય છે, જેમ કે .bin, .mtl અને ચિત્રો. બધી એકસાથે પસંદ કરો: પહેલી દબાવી રાખો, પછી બાકીની પર ટૅપ કરો. તેમના વિના મૉડલમાં રંગ હોતા નથી કે તે ખૂલતું નથી.</string>
+    <string name="tutorial_files_4">દરેક ફાઇલનો ID છે</string>
+    <string name="tutorial_files_4_text">ID એ ટૂંકું નામ છે જેનાથી બ્લોક ફાઇલ શોધે છે, જેમ કે “હીરો”. ID બદલવા કે કૉપિ કરવા ફાઇલ પર ટૅપ કરો.</string>
+    <string name="tutorial_files_5">મૉડલનું વધુ સારું રૂપ</string>
+    <string name="tutorial_files_5_text">ફાઇલ પર ટૅપ કરો અને “%1$s” પસંદ કરો. ID એ જ રહે છે, તેથી નવું મૉડલ બધે દેખાય છે અને કોઈ બ્લોક બદલવો પડતો નથી.</string>
+    <string name="tutorial_editor">3D એડિટર</string>
+    <string name="tutorial_editor_summary">ખોલવું, વસ્તુ ઉમેરવી અને આસપાસ જોવું</string>
+    <string name="tutorial_editor_1">એડિટર ખોલો</string>
+    <string name="tutorial_editor_1_text">પ્રોજેક્ટમાં ત્રણ ટપકાં, પછી “%1$s” પર ટૅપ કરો. દરેક દૃશ્યની પોતાની 3D દુનિયા છે. સાચવવાની જરૂર નથી: એડિટર છોડતાં જ સચવાય છે.</string>
+    <string name="tutorial_editor_2">વસ્તુ ઉમેરો</string>
+    <string name="tutorial_editor_2_text">+ પર ટૅપ કરો. યાદીમાં ઉપર પ્રોજેક્ટ ફાઇલોના મૉડલ છે, નીચે સાદા આકાર: “%1$s”, “%2$s”, “%3$s”, “%4$s” અને “%5$s”.</string>
+    <string name="tutorial_editor_3">આસપાસ જુઓ</string>
+    <string name="tutorial_editor_3_text">દૃશ્ય ફેરવવા ખાલી જગ્યા પર એક આંગળી ખેંચો.</string>
+    <string name="tutorial_editor_4">નજીક અને દૂર</string>
+    <string name="tutorial_editor_4_text">નજીક આવવા બે આંગળી ફેલાવો, દૂર જવા ભેગી કરો. દૃશ્ય ખસેડવા બંને સાથે હલાવો.</string>
+    <string name="tutorial_editor_5">વસ્તુ પસંદ કરો</string>
+    <string name="tutorial_editor_5_text">વસ્તુ પર ટૅપ કરો, તેને પીળી ફ્રેમ મળે છે. તે છુપાયેલી કે દૂર હોય તો ઉપર ડાબે નામ પર ટૅપ કરી યાદીમાંથી પસંદ કરો. દૃશ્ય ત્યાં જાય છે.</string>
+    <string name="tutorial_place">આંગળીથી વસ્તુઓ મૂકો</string>
+    <string name="tutorial_place_summary">ખસેડો, ફેરવો, કદ બદલો, કૉપિ કરો</string>
+    <string name="tutorial_place_1">ખસેડો</string>
+    <string name="tutorial_place_1_text">પસંદ કરેલી વસ્તુ ખેંચો, તે ફરસ પર સરકે છે. તીર તેને માત્ર એક દિશામાં ખસેડે છે. લીલું તીર તેને ઊંચકે છે.</string>
+    <string name="tutorial_place_2">ફેરવો</string>
+    <string name="tutorial_place_2_text">“%1$s” પર ટૅપ કરી વલય ખેંચો. અથવા વસ્તુને જ બાજુ પર ખેંચો, તે થાળી પર હોય એમ ફરે છે.</string>
+    <string name="tutorial_place_3">કદ બદલો</string>
+    <string name="tutorial_place_3_text">“%1$s” પર ટૅપ કરો, મોટી કરવા વસ્તુને ઉપર અને નાની કરવા નીચે ખેંચો.</string>
+    <string name="tutorial_place_4">ઉપયોગી બટન</string>
+    <string name="tutorial_place_4_text">આ બટન એડિટરમાં નીચે છે, પૂર્વવત્ તીર ઉપર છે.</string>
+    <string name="tutorial_place_5">ઝડપથી બનાવો</string>
+    <string name="tutorial_place_5_text">એક ઝાડ કે દીવાલનો ટુકડો બનાવી કૉપિ કરો. ગ્રિડ ચાલુ હોય તો ટુકડા બરાબર જોડાય છે. ખૂબ ઝીણી હિલચાલ માટે ગ્રિડ બંધ કરો.</string>
+    <string name="tutorial_exact">નામ, રંગ અને વર્તન</string>
+    <string name="tutorial_exact_summary">પેન્સિલ પાછળનું બધું</string>
+    <string name="tutorial_exact_1">પેન્સિલ</string>
+    <string name="tutorial_exact_1_text">વસ્તુ પસંદ કરી પેન્સિલ પર ટૅપ કરો. અહીં ચોક્કસ સ્થાન, ફેરવણ અને કદ લખો અને શરૂઆતથી ચાલતું ઍનિમેશન પસંદ કરો.</string>
+    <string name="tutorial_exact_2">સારું નામ આપો</string>
+    <string name="tutorial_exact_2_text">વસ્તુનો ID બ્લોક માટે તેનું નામ છે. “ઘન 7” કરતાં “હીરો” કે “દરવાજો 1” યાદ રાખવું સહેલું છે. બે વસ્તુનો ID સરખો ન હોઈ શકે.</string>
+    <string name="tutorial_exact_3">રંગ</string>
+    <string name="tutorial_exact_3_text">રંગ આખી વસ્તુને રંગે છે. સફેદ મૉડલને બનાવ્યું હતું તેવું જ બતાવે છે.</string>
+    <string name="tutorial_exact_4">વર્તન</string>
+    <string name="tutorial_exact_4_text">“%1$s”: બીજાને રોકતી દીવાલ કે ફરસ. “%2$s”: હીરો, જે પડે છે અને નક્કર વસ્તુથી અટકે છે. “%3$s”: સિક્કા અને સજાવટ.</string>
+    <string name="tutorial_view">શરૂઆતનું દૃશ્ય અને આકાશ</string>
+    <string name="tutorial_view_summary">પહેલાં શું દેખાય છે</string>
+    <string name="tutorial_view_1">કૅમેરો ક્યાંથી શરૂ થાય છે</string>
+    <string name="tutorial_view_1_text">ગમે ત્યાં સુધી દૃશ્ય ફેરવો. પછી એડિટરમાં ત્રણ ટપકાં અને “%1$s” પર ટૅપ કરો. ગેમ બરાબર આમ જ શરૂ થાય છે. “%2$s” તમને ત્યાં પાછા લાવે છે.</string>
+    <string name="tutorial_view_2">આકાશ</string>
+    <string name="tutorial_view_2_text">એ જ મેનૂમાં “%1$s” છે. આકાશ વિના 3D વસ્તુઓ પાછળ દૃશ્યની પૃષ્ઠભૂમિ દેખાય છે, તેથી તમે પોતાની પણ દોરી શકો.</string>
+    <string name="tutorial_blocks">3D બ્લોક અને ID</string>
+    <string name="tutorial_blocks_summary">બ્લોક વસ્તુઓ કેવી રીતે શોધે છે</string>
+    <string name="tutorial_blocks_1">એડિટર અને બ્લોક સાથે કામ કરે છે</string>
+    <string name="tutorial_blocks_1_text">દૃશ્ય શરૂ થતાં જ એડિટરનું બધું ત્યાં હોય છે. વસ્તુ સાથે કંઈ કરવા બ્લોકમાં તેનો ID લખો.</string>
+    <string name="tutorial_blocks_2">પછી દેખાતી વસ્તુઓ</string>
+    <string name="tutorial_blocks_2_text">આ બ્લોકથી ગેમ દરમિયાન વસ્તુઓ ઉમેરો છો, જેમ કે દુશ્મનો. પહેલો બ્લોક પ્રોજેક્ટ ફાઇલનું મૉડલ બતાવે છે: તેમાં ફાઇલનો ID લખો.</string>
+    <string name="tutorial_blocks_3">જગ્યા જોઈને પસંદ કરો</string>
+    <string name="tutorial_blocks_3_text">સંખ્યા ધારવાની જરૂર નથી. આમાંના કોઈ બ્લોકમાં x, y કે z પર ટૅપ કરી “%1$s” પસંદ કરો. વસ્તુને ગમતી જગ્યાએ લઈ જાઓ અને ઉપર જમણે ખાતરી કરો. બ્લોક સંખ્યા લઈ લે છે.</string>
+    <string name="tutorial_motion">ગતિ અને ભૌતિકશાસ્ત્ર</string>
+    <string name="tutorial_motion_summary">સરકવું, ફરવું, પડવું, કૂદવું</string>
+    <string name="tutorial_motion_1">વસ્તુઓને ગતિમાં લાવો</string>
+    <string name="tutorial_motion_1_text">લિફ્ટ કે દરવાજો થોડી સેકન્ડમાં નવી જગ્યાએ સરકે છે. “%1$s” વસ્તુ જુએ છે તે તરફ જાય છે. “%2$s”ને લૂપમાં મૂકો તો સિક્કો ફરે છે.</string>
+    <string name="tutorial_motion_2">પડવું અને કૂદવું</string>
+    <string name="tutorial_motion_2_text">હીરોને “%1$s” વર્તન જોઈએ, ફરસ અને ડબ્બાને “%2$s”. હીરો કશા પર ઊભો હોય ત્યારે જ કૂદે છે. y 0ની નીચે કશું પડતું નથી.</string>
+    <string name="tutorial_joystick">જોયસ્ટિક</string>
+    <string name="tutorial_joystick_summary">ચાલવું અને નિશાન લેવું</string>
+    <string name="tutorial_joystick_1">ચાલવું</string>
+    <string name="tutorial_joystick_1_text">એક બ્લોક પૂરતો છે, શરૂઆતમાં માત્ર એક વાર, લૂપમાં નહીં. જોયસ્ટિક આપમેળે આવે છે. તમે ધકેલો તે તરફ હીરો ચાલે છે અને ફરે છે.</string>
+    <string name="tutorial_joystick_2">બીજી જોયસ્ટિકથી નિશાન</string>
+    <string name="tutorial_joystick_2_text">બીજી જોયસ્ટિકથી હીરો એક તરફ ચાલીને બીજી તરફ જોઈ શકે છે. શૂટર ગેમ આમ જ ચાલે છે.</string>
+    <string name="tutorial_animation">ઍનિમેશન</string>
+    <string name="tutorial_animation_summary">ચાલવું, ઊભા રહેવું, હુમલો</string>
+    <string name="tutorial_animation_1">ઍનિમેશન ચલાવો</string>
+    <string name="tutorial_animation_1_text">ઍનિમેશન મૉડલ સાથે આવે છે. બ્લોકમાં ઍનિમેશનના ખાના પર ટૅપ કરો: ઍપ મૉડલનાં બધાં ઍનિમેશન શોધી યાદીમાં બતાવે છે.</string>
+    <string name="tutorial_animation_2">યાદી ખાલી છે?</string>
+    <string name="tutorial_animation_2_text">તો મૉડલમાં ઍનિમેશન નથી. તેને ઍનિમેશન સાથે ફરી નિકાસ કરો, GLB શ્રેષ્ઠ છે, અને “%1$s”માં ફાઇલ બદલો.</string>
+    <string name="tutorial_camera">કૅમેરો</string>
+    <string name="tutorial_camera_summary">હીરોની પાછળ જવું, ઉપરથી જોવું</string>
+    <string name="tutorial_camera_1">હીરોની પાછળ જાઓ</string>
+    <string name="tutorial_camera_1_text">આ બ્લોક શરૂઆતમાં એક વાર વાપરો. કૅમેરો હીરોની પાછળ, હંમેશાં એક જ બાજુ રહે છે, અથવા હીરોની આંખોથી જુએ છે.</string>
+    <string name="tutorial_camera_2">ઉપરથી</string>
+    <string name="tutorial_camera_2_text">ઘણી અરીના ગેમ આવી દેખાય છે. નમણ નક્કી કરે છે કે બાજુથી કેટલું દેખાય.</string>
+    <string name="tutorial_camera_3">કૅમેરો ફેરવવા દો</string>
+    <string name="tutorial_camera_3_text">ગેમમાં કૅમેરો આંગળી કે જોયસ્ટિકથી ફેરવાય છે.</string>
+    <string name="tutorial_beauty">સુંદર ગ્રાફિક્સ</string>
+    <string name="tutorial_beauty_summary">પ્રકાશ, પડછાયા અને વાસ્તવિકતા</string>
+    <string name="tutorial_beauty_1">પ્રકાશ અને પડછાયા</string>
+    <string name="tutorial_beauty_1_text">પ્રકાશની તેજસ્વિતા અને દિશા સવાર, બપોર કે સાંજ બનાવે છે. બાકીનું બંધબેસતું આકાશ કરે છે.</string>
+    <string name="tutorial_beauty_2">શૈલી પસંદ કરો</string>
+    <string name="tutorial_beauty_2_text">“%1$s” ચમકદાર અને ઝડપી છે. “%2$s” ધાતુ, ચમક અને પ્રતિબિંબ બતાવે છે. “%3$s” સૌથી સુંદર છે, પણ શક્તિશાળી ફોન જોઈએ.</string>
+    <string name="tutorial_touch">ભેગું કરવું, અથડાવું, ટૅપ કરવું</string>
+    <string name="tutorial_touch_summary">વસ્તુઓ મળે ત્યારે શું થાય છે</string>
+    <string name="tutorial_touch_1">સિક્કો લો</string>
+    <string name="tutorial_touch_1_text">ફૉર્મ્યુલા એડિટરમાં “%1$s” ખોલો. “%2$s” જૂથમાં “%3$s” છે. તેમાં બંને ID લખો. હીરો અડતાં જ સિક્કો ગાયબ થાય છે.</string>
+    <string name="tutorial_touch_2">દુનિયાને વધુ પ્રશ્નો</string>
+    <string name="tutorial_touch_2_text">“%1$s” કહે છે કે દુશ્મન નજીક છે કે નહીં. “%2$s” વસ્તુને બટન બનાવે છે. “%3$s” કહે છે કે હીરો કૂદી શકે કે નહીં.</string>
+    <string name="tutorial_help">કંઈક ચાલતું નથી?</string>
+    <string name="tutorial_help_summary">સૌથી સામાન્ય સમસ્યાઓ</string>
+    <string name="tutorial_help_1">મૉડલ કે રંગ નથી</string>
+    <string name="tutorial_help_1_text">ઍપ કહે કે ફાઇલ ખૂટે છે, તો એ જ ફાઇલ “%1$s”માં ઉમેરો. મૉડલ સફેદ હોય તો તેનાં ચિત્રો ખૂટે છે. સૌથી સહેલી એક GLB ફાઇલ છે.</string>
+    <string name="tutorial_help_2">હીરો દીવાલની આરપાર જાય છે</string>
+    <string name="tutorial_help_2_text">દીવાલોને “%1$s” વર્તન અને હીરોને “%2$s” જોઈએ. બ્લોકમાં ID એડિટર જેવો જ લખ્યો છે કે નહીં તે પણ જુઓ.</string>
+    <string name="tutorial_help_3">ગેમ ધીમી છે</string>
+    <string name="tutorial_help_3_text">“%1$s” ગ્રાફિક્સ પસંદ કરો, પડછાયા બંધ કરો અને ઓછા ત્રિકોણવાળા મૉડલ વાપરો. હવે જરૂર નથી તે વસ્તુઓ દૂર કરો.</string>
+    <string name="tutorial_game">તમારી પહેલી 3D ગેમ</string>
+    <string name="tutorial_game_summary">તૈયાર નમૂનો જે તમે બદલી શકો</string>
+    <string name="tutorial_game_1">એમાં શું છે</string>
+    <string name="tutorial_game_1_text">જોયસ્ટિકવાળો હીરો, કૂદવા માટે ડબ્બા, પાંચ સિક્કા અને સ્કોર. નીચેનું બટન તેને નવા પ્રોજેક્ટ તરીકે બનાવે છે.</string>
+    <string name="tutorial_game_2">તેને પોતાની બનાવો</string>
+    <string name="tutorial_game_2_text">પહેલાં રમો. પછી “%1$s” ખોલો અને ડબ્બા ખસેડો, સિક્કા ઉમેરો અથવા હીરોની જગ્યાએ પોતાનું મૉડલ મૂકો. આ કેવી રીતે ચાલે છે તે જોવા બ્લોક જુઓ.</string>
+</resources>

@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">Alɣuɣ 3D</string>
+    <string name="tutorial_intro">Lmed asnulfu n wuraren 3D s yisurifen. Bdu s temsirt tamezwarut neɣ ldi tin i tesriḍ.</string>
+    <string name="tutorial_progress">Timsirin yemmden: %1$d seg %2$d</string>
+    <string name="tutorial_practice">Sluɣmu deg umaẓrag 3D</string>
+    <string name="tutorial_practice_summary">Txeddmeḍ kullec s ufus-ik, asnas yeskan-d asurif d-iteddun. Isenfaren-ik qqimen akken llan.</string>
+    <string name="tutorial_practice_title">Aluɣmu</string>
+    <string name="tutorial_show_me">Sken-iyi-d amek</string>
+    <string name="tutorial_page">Asurif %1$d seg %2$d</string>
+    <string name="tutorial_done">Tamsirt temmed</string>
+    <string name="tutorial_back">Uɣal</string>
+    <string name="tutorial_create_game">Snulfu-d urar n umedya</string>
+    <string name="tutorial_game_error">Ur yezmir ara ad d-yettwasnulfu wurar n umedya.</string>
+    <string name="tutorial_close">Mdel iwellihen</string>
+    <string name="tutorial_guide_add">Sit ɣef + sakin fren “%1$s”.</string>
+    <string name="tutorial_guide_look">Wali akk idisan: zuɣer yiwen uḍad ɣer tama n ukubi.</string>
+    <string name="tutorial_guide_zoom">Sers sin iḍudan ɣef ugdil. Ldi-ten akken ad tqerbeḍ, smutti-ten i sin akken ad tesmuttiḍ tamuɣli.</string>
+    <string name="tutorial_guide_move">Zuɣer akubi ɣef tmurt, neɣ jbed aneccab-is azeggaɣ neɣ amidadi.</string>
+    <string name="tutorial_guide_raise">Tura jbed aneccab azegzaw: akubi ad yali.</string>
+    <string name="tutorial_guide_turn">Sit ɣef “%1$s” sakin zuɣer yiwet n txatemt yesɛan ini.</string>
+    <string name="tutorial_guide_size">Sit ɣef “%1$s” sakin zuɣer akubi d asawen neɣ d akesser.</string>
+    <string name="tutorial_guide_copy">Sit ɣef tqeffalt “%1$s” ukessar. Ad d-iban ukubi wis sin.</string>
+    <string name="tutorial_guide_exact">Sit ɣef ukeryun ukessar. Deg “%1$s” fren “%2$s” sakin sekles.</string>
+    <string name="tutorial_guide_undo">Teɣleḍ? Sit ɣef uneccab n usemmet ufella.</string>
+    <string name="tutorial_guide_end">Igerrez! Tura tzemreḍ ad tebnuḍ amaḍal-ik 3D. Kemmel da neɣ uɣal.</string>
+    <string name="tutorial_legend_undo">Semmet d wales</string>
+    <string name="tutorial_legend_exact">Azalen iseddiyen</string>
+    <string name="tutorial_game_name">Urar-iw 3D amezwaru</string>
+    <string name="tutorial_game_hero">Agerraz</string>
+    <string name="tutorial_game_coins">Tiṣurdiyin</string>
+    <string name="tutorial_game_coin">Taṣurdit %1$d</string>
+    <string name="tutorial_game_box">Tasenduqt %1$d</string>
+    <string name="tutorial_game_score">Agmuḍ</string>
+    <string name="tutorial_game_note_start">Tiɣawsiwin ttwasersent deg umaẓrag 3D. Iblugen-a ttakken tudert i ugerraz.</string>
+    <string name="tutorial_game_note_jump">Asiti ɣer tama n uǧeǧǧiḍ yessnegg agerraz.</string>
+    <string name="tutorial_game_note_coin">Yettraǧu alamma yennul ugerraz taṣurdit, sakin ad teɣab teṣurdit.</string>
+    <string name="tutorial_world">D acu-t umaḍal 3D?</string>
+    <string name="tutorial_world_summary">Igellusen, tiddiwin d wanda tella yal taɣawsa</string>
+    <string name="tutorial_world_1">Kraḍ n yimḍanen i yal amkan</string>
+    <string name="tutorial_world_1_text">x iteddu ɣer uyeffus, y d asawen, z ɣur-k. Tamurt d anda y d 0. Deg umaẓrag x d azeggaɣ, y d azegzaw, z d amidadi.</string>
+    <string name="tutorial_world_2">Acḥal meqqer?</string>
+    <string formatted="false" name="tutorial_world_2_text">Yiwet n texxamt n uẓeṭṭa d 1 n uferdis. Akubi s tiddi 100 % d 2 n yiferdisen. Ula d timudmiwin-ik ttwaseggment: idis aɣezfan akk yettuɣal d 2, ɣas d acu yellan deg ufaylu.</string>
+    <string name="tutorial_world_3">Anda ara t-tafeḍ</string>
+    <string name="tutorial_world_3_text">Ldi asenfar sakin sit ɣef kraḍ n tneqqiḍin ufella. Din llan “%1$s” d “%2$s”. Iblugen llan deg taggayt “%3$s”.</string>
+    <string name="tutorial_files">Kter timudmiwin</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX d OBJ deg yifuyla n usenfar</string>
+    <string name="tutorial_files_1">Anwa ifuyla i iteddun?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX d OBJ. GLB d win isehlen akk: talɣa, initen d yimussuten deg yiwen ufaylu. Blender d waṭas n wahilen 3D zemren ad t-id-sifḍen.</string>
+    <string name="tutorial_files_2">Rnu afaylu</string>
+    <string name="tutorial_files_2_text">Deg usenfar sit ɣef kraḍ n tneqqiḍin, sakin “%1$s”, sakin “%2$s”. Fren tamudemt deg tiliɣri-k.</string>
+    <string name="tutorial_files_3">Timudmiwin s waṭas n yifuyla</string>
+    <string name="tutorial_files_3_text">Timudmiwin GLTF d OBJ sɛant s waṭas ifuyla nniḍen, am .bin, .mtl d tugniwin. Fren-iten akk: ṭṭef amezwaru, sakin sit ɣef wiyaḍ. War-nsen tamudemt ur tesɛi ini neɣ ur tettmeldi ara.</string>
+    <string name="tutorial_files_4">Yal afaylu yesɛa ID</string>
+    <string name="tutorial_files_4_text">ID d isem awezlan s wayes i ttafen yiblugen afaylu, am “agerraz”. Sit ɣef ufaylu akken ad tbeddleḍ neɣ ad tneɣleḍ ID-is.</string>
+    <string name="tutorial_files_5">Lqem igerrzen n tmudemt-ik</string>
+    <string name="tutorial_files_5_text">Sit ɣef ufaylu sakin fren “%1$s”. ID yettɣimi akken, ihi tamudemt tamaynut ad d-tban deg yal amkan, ur ilaq ara ad tbeddleḍ ablug.</string>
+    <string name="tutorial_editor">Amaẓrag 3D</string>
+    <string name="tutorial_editor_summary">Alday, timerna n tɣawsiwin d tmuɣli</string>
+    <string name="tutorial_editor_1">Ldi amaẓrag</string>
+    <string name="tutorial_editor_1_text">Deg usenfar sit ɣef kraḍ n tneqqiḍin, sakin “%1$s”. Yal asayes yesɛa amaḍal-is 3D. Ulayɣer asekles: yettili mi ara teffɣeḍ seg umaẓrag.</string>
+    <string name="tutorial_editor_2">Rnu taɣawsa</string>
+    <string name="tutorial_editor_2_text">Sit ɣef +. Ufella n tebdart llant tmudmiwin-ik n yifuyla n usenfar, ukessar talɣiwin fessusen: “%1$s”, “%2$s”, “%3$s”, “%4$s” d “%5$s”.</string>
+    <string name="tutorial_editor_3">Wali akk idisan</string>
+    <string name="tutorial_editor_3_text">Zuɣer yiwen uḍad ɣef umkan ilem akken ad tezziḍ tamuɣli.</string>
+    <string name="tutorial_editor_4">Qerreb neɣ beɛɛed</string>
+    <string name="tutorial_editor_4_text">Ldi sin iḍudan akken ad tqerbeḍ, smed-iten akken ad tbeɛdeḍ. Smutti-ten lwaḥid akken ad tesmuttiḍ tamuɣli.</string>
+    <string name="tutorial_editor_5">Fren taɣawsa</string>
+    <string name="tutorial_editor_5_text">Sit ɣef tɣawsa, ad as-d-yekk ukatar awraɣ. Ma teffer neɣ tebɛed, sit ɣef yisem ufella s azelmaḍ sakin fren-itt seg tebdart. Tamuɣli ad truḥ ɣur-s.</string>
+    <string name="tutorial_place">Sers tiɣawsiwin s yiḍudan-ik</string>
+    <string name="tutorial_place_summary">Smutti, zzi, beddel tiddi, nɣel</string>
+    <string name="tutorial_place_1">Smutti</string>
+    <string name="tutorial_place_1_text">Zuɣer taɣawsa yettwafernen, ad tecceḍ ɣef tmurt. Aneccab yesmuttuy-itt ɣer yiwet n tnila kan. Aneccab azegzaw yessalay-itt.</string>
+    <string name="tutorial_place_2">Zzi</string>
+    <string name="tutorial_place_2_text">Sit ɣef “%1$s” sakin zuɣer taxatemt. Neɣ zuɣer taɣawsa s timmad-is ɣer tama, ad tezzi am wakken tella ɣef uḍebsi.</string>
+    <string name="tutorial_place_3">Beddel tiddi</string>
+    <string name="tutorial_place_3_text">Sit ɣef “%1$s” sakin zuɣer taɣawsa d asawen akken ad timɣur, d akesser akken ad timẓi.</string>
+    <string name="tutorial_place_4">Tiqeffalin yessenfaɛen</string>
+    <string name="tutorial_place_4_text">Tiqeffalin-a llant ukessar n umaẓrag, ineccaben n usemmet ufella.</string>
+    <string name="tutorial_place_5">Bnu s zzerb</string>
+    <string name="tutorial_place_5_text">Xdem yiwet n ttejra neɣ aceqquf n uɣrab sakin nɣel-it. Mi yermed uẓeṭṭa, iceqqfan ttemsaken akken iwata. Sens aẓeṭṭa i yimussuten meẓẓiyen aṭas.</string>
+    <string name="tutorial_exact">Ismawen, initen d tikli</string>
+    <string name="tutorial_exact_summary">Ayen akk yellan deffir ukeryun</string>
+    <string name="tutorial_exact_1">Akeryun</string>
+    <string name="tutorial_exact_1_text">Fren taɣawsa sakin sit ɣef ukeryun. Da i tettaruḍ amkan, tuzzya d tiddi iseddiyen, tferneḍ amussu ara yebdun seg tazwara.</string>
+    <string name="tutorial_exact_2">Efk isem yelhan</string>
+    <string name="tutorial_exact_2_text">ID n tɣawsa d isem-is i yiblugen. “agerraz” neɣ “tawwurt 1” shel i wesmekti ɣef “akubi 7”. Snat n tɣawsiwin ur zmirent ara ad sɛunt yiwen ID.</string>
+    <string name="tutorial_exact_3">Ini</string>
+    <string name="tutorial_exact_3_text">Ini yesbuɣur akk taɣawsa. Amellal yeskan-d tamudemt akken tettwaxdem.</string>
+    <string name="tutorial_exact_4">Tikli</string>
+    <string name="tutorial_exact_4_text">“%1$s”: aɣrab neɣ tamurt yesseḥbasen wiyaḍ. “%2$s”: agerraz, yeɣelli, tiɣawsiwin yeqquren ssebeddent-t. “%3$s”: tiṣurdiyin d ucebbeḥ.</string>
+    <string name="tutorial_view">Tamuɣli n tazwara d yigenni</string>
+    <string name="tutorial_view_summary">Ayen i d-yettbanen d amezwaru</string>
+    <string name="tutorial_view_1">Anda tbeddu tkamirat</string>
+    <string name="tutorial_view_1_text">Zzi tamuɣli alamma teɛǧeb-ak. Sakin sit ɣef kraḍ n tneqqiḍin deg umaẓrag d “%1$s”. Urar ad yebdu akken kan. “%2$s” ad k-yerr ɣer din.</string>
+    <string name="tutorial_view_2">Igenni</string>
+    <string name="tutorial_view_2_text">Deg wumuɣ-nni yella “%1$s”. War igenni yettban-d ugilal n usayes deffir n tɣawsiwin 3D, ihi tzemreḍ ad tsunɣeḍ win-ik.</string>
+    <string name="tutorial_blocks">Iblugen 3D d ID</string>
+    <string name="tutorial_blocks_summary">Amek ttafen yiblugen tiɣawsiwin</string>
+    <string name="tutorial_blocks_1">Amaẓrag d yiblugen xeddmen lwaḥid</string>
+    <string name="tutorial_blocks_1_text">Ayen akk yellan deg umaẓrag yella din mi yebda usayes. Akken ad txedmeḍ kra s tɣawsa, aru ID-is deg ublug.</string>
+    <string name="tutorial_blocks_2">Tiɣawsiwin i d-yettbanen sakin</string>
+    <string name="tutorial_blocks_2_text">S yiblugen-a tettarnuḍ tiɣawsiwin deg wurar, am yiɛdawen. Ablug amezwaru yeskan-d tamudemt n yifuyla n usenfar: aru deg-s ID n ufaylu.</string>
+    <string name="tutorial_blocks_3">Fren amkan s tiṭ-ik</string>
+    <string name="tutorial_blocks_3_text">Ulayɣer ad tgezmeḍ imḍanen. Sit ɣef x, y neɣ z deg yiwen seg yiblugen-a sakin fren “%1$s”. Smutti taɣawsa anda tebɣiḍ sakin sentem ufella s ayeffus. Ablug ad yeṭṭef imḍanen.</string>
+    <string name="tutorial_motion">Amussu d tfizikt</string>
+    <string name="tutorial_motion_summary">Acraḍ, tuzzya, aɣelluy, aneggez</string>
+    <string name="tutorial_motion_1">Err tiɣawsiwin ad ttḥerrikent</string>
+    <string name="tutorial_motion_1_text">Tasawent neɣ tawwurt tcerreḍ ɣer umkan amaynut deg kra n tasinin. “%1$s” iteddu ɣer wanda tettmuqul tɣawsa. Err “%2$s” deg tineddict, taṣurdit ad tezzi.</string>
+    <string name="tutorial_motion_2">Aɣelluy d uneggez</string>
+    <string name="tutorial_motion_2_text">Agerraz yesra tikli “%1$s”, timura d tsenduqin “%2$s”. Agerraz yettnaggaz kan mi ibedd ɣef kra. Ulac ayen iɣellin ddaw y 0.</string>
+    <string name="tutorial_joystick">Ajeǧǧiḍ</string>
+    <string name="tutorial_joystick_summary">Tikli d uwexxeṛ n yiswi</string>
+    <string name="tutorial_joystick_1">Tikli</string>
+    <string name="tutorial_joystick_1_text">Yiwen ublug yekfa, yiwet n tikkelt deg tazwara, mačči deg tineddict. Ajeǧǧiḍ yettban-d weḥd-s. Agerraz iteddu ɣer wanda i t-tettdemmireḍ, yezzi daɣen ɣer din.</string>
+    <string name="tutorial_joystick_2">Mmel s uǧeǧǧiḍ wis sin</string>
+    <string name="tutorial_joystick_2_text">S uǧeǧǧiḍ wis sin agerraz yezmer ad yeddu ɣer yiwet n tama, ad imuqel ɣer tayeḍ. Akka i teddun wurar n tuqqsa.</string>
+    <string name="tutorial_animation">Imussuten</string>
+    <string name="tutorial_animation_summary">Tikli, ibeddi, amḍebber</string>
+    <string name="tutorial_animation_1">Senker amussu</string>
+    <string name="tutorial_animation_1_text">Imussuten ttasen-d d tmudemt. Sit ɣef urti n umussu deg ublug: asnas ad yaf akk imussuten n tmudemt, ad ten-id-yesken d tabdart.</string>
+    <string name="tutorial_animation_2">Tabdart d tilemt?</string>
+    <string name="tutorial_animation_2_text">Ihi tamudemt ur tesɛi ara imussuten. Sifeḍ-itt-id tikkelt nniḍen s yimussuten, axir s GLB, sakin semselsi afaylu deg “%1$s”.</string>
+    <string name="tutorial_camera">Takamirat</string>
+    <string name="tutorial_camera_summary">Ḍfer agerraz, muqel seg ufella</string>
+    <string name="tutorial_camera_1">Ḍfer agerraz</string>
+    <string name="tutorial_camera_1_text">Seqdec ablug-a yiwet n tikkelt deg tazwara. Takamirat ad teqqim deffir ugerraz, yal tikkelt deg yiwet n tama, neɣ ad tmuqel s wallen-is.</string>
+    <string name="tutorial_camera_2">Seg ufella</string>
+    <string name="tutorial_camera_2_text">Akka i d-ttbanen waṭas n wuraren n unnar. Aknaw yemmal acḥal ara twaliḍ seg yidis.</string>
+    <string name="tutorial_camera_3">Eǧǧ takamirat ad tezzi</string>
+    <string name="tutorial_camera_3_text">Deg wurar takamirat tettezzi s uḍad neɣ s uǧeǧǧiḍ.</string>
+    <string name="tutorial_beauty">Udlifen icebḥen</string>
+    <string name="tutorial_beauty_summary">Tafat, tili d tilawt</string>
+    <string name="tutorial_beauty_1">Tafat d tili</string>
+    <string name="tutorial_beauty_1_text">Tafat d tnila-s xeddmen ṣṣbeḥ, azal neɣ tameddit. Igenni i as-iwatan yettkemmil ayen nniḍen.</string>
+    <string name="tutorial_beauty_2">Fren aɣanib</string>
+    <string name="tutorial_beauty_2_text">“%1$s” yefses, yerna d arurad. “%2$s” yeskan-d uzzal, afeǧǧeǧ d ussikel n tafat. “%3$s” d win icebḥen akk, maca yesra tiliɣri iǧehden.</string>
+    <string name="tutorial_touch">Agmar, anal, asiti</string>
+    <string name="tutorial_touch_summary">Ayen i iḍerrun mi mlalent tɣawsiwin</string>
+    <string name="tutorial_touch_1">Jmeɛ taṣurdit</string>
+    <string name="tutorial_touch_1_text">Deg umaẓrag n tenfaliyin ldi “%1$s”. Deg ugraw “%2$s” yella “%3$s”. Aru deg-s sin n ID. Taṣurdit ad teɣab akken ara tt-yennal ugerraz.</string>
+    <string name="tutorial_touch_2">Isteqsiyen nniḍen i umaḍal</string>
+    <string name="tutorial_touch_2_text">“%1$s” yeqqar-d ma yeqreb uɛdaw. “%2$s” yerra taɣawsa d taqeffalt. “%3$s” yeqqar-d ma yezmer ugerraz ad ineggez.</string>
+    <string name="tutorial_help">Yella wayen ur nteddu ara?</string>
+    <string name="tutorial_help_summary">Uguren yettuɣalen akk</string>
+    <string name="tutorial_help_1">Ulac tamudemt neɣ initen</string>
+    <string name="tutorial_help_1_text">Ma yenna-d usnas ixuṣṣ ufaylu, rnu afaylu-nni s timmad-is ɣer “%1$s”. Ma tamudemt d tamellalt, xuṣṣent tugniwin-is. Isehlen akk d yiwen ufaylu GLB.</string>
+    <string name="tutorial_help_2">Agerraz iɛeddi seg yiɣerban</string>
+    <string name="tutorial_help_2_text">Iɣerban sran tikli “%1$s”, agerraz “%2$s”. Wali daɣen ma ID deg ublug yura akken yella deg umaẓrag.</string>
+    <string name="tutorial_help_3">Urar ẓẓay</string>
+    <string name="tutorial_help_3_text">Fren udlifen “%1$s”, sens tili, seqdec timudmiwin s drus n tkerḍisin. Kkes tiɣawsiwin ur tesriḍ ara.</string>
+    <string name="tutorial_game">Urar-ik 3D amezwaru</string>
+    <string name="tutorial_game_summary">Amedya yemmden i tzemreḍ ad tbeddleḍ</string>
+    <string name="tutorial_game_1">D acu yellan deg-s</string>
+    <string name="tutorial_game_1_text">Agerraz s uǧeǧǧiḍ, tisenduqin i uneggez, semmus n teṣurdiyin d ugmuḍ. Taqeffalt ukessar tesnulfuy-it-id d asenfar amaynut.</string>
+    <string name="tutorial_game_2">Err-it d ayla-k</string>
+    <string name="tutorial_game_2_text">Urar-it uqbel. Sakin ldi “%1$s” sakin smutti tisenduqin, rnu tiṣurdiyin neɣ semselsi agerraz s tmudemt-ik. Muqel iblugen akken ad twaliḍ amek iteddu.</string>
+</resources>

@@ -55,7 +55,7 @@
     <string name="tutorial_game_box">laatikko %1$d</string>
     <string name="tutorial_game_score">Pisteet</string>
     <string name="tutorial_game_note_start">Esineet sijoitettiin 3D-muokkaimessa. Nämä lohkot herättävät sankarin eloon.</string>
-    <string name="tutorial_game_note_jump">Napautus ohjaimen vierestä saa sankarin hyppäämään.</string>
+    <string name="tutorial_game_note_jump">Napautus ohjaussauvan vierestä saa sankarin hyppäämään.</string>
     <string name="tutorial_game_note_coin">Odottaa, että sankari koskee kolikkoon, ja sitten kolikko katoaa.</string>
     <string name="tutorial_world">Mikä on 3D-maailma?</string>
     <string name="tutorial_world_summary">Akselit, koot ja missä mikäkin on</string>
@@ -131,12 +131,12 @@
     <string name="tutorial_motion_1_text">Hissi tai ovi liukuu uuteen paikkaan muutamassa sekunnissa. ”%1$s” menee sinne, minne esine katsoo. Laita ”%2$s” silmukkaan, niin kolikko pyörii.</string>
     <string name="tutorial_motion_2">Putoaminen ja hyppiminen</string>
     <string name="tutorial_motion_2_text">Sankari tarvitsee käytöksen ”%1$s”, lattiat ja laatikot käytöksen ”%2$s”. Sankari hyppää vain, kun se seisoo jonkin päällä. Mikään ei putoa alle y 0:n.</string>
-    <string name="tutorial_joystick">Ohjain</string>
+    <string name="tutorial_joystick">Ohjaussauva</string>
     <string name="tutorial_joystick_summary">Kävele ja tähtää</string>
     <string name="tutorial_joystick_1">Kävele</string>
-    <string name="tutorial_joystick_1_text">Yksi lohko riittää, vain kerran alussa, ei silmukassa. Ohjain ilmestyy itsestään. Sankari kävelee sinne, minne työnnät, ja kääntyy myös sinne.</string>
-    <string name="tutorial_joystick_2">Tähtää toisella ohjaimella</string>
-    <string name="tutorial_joystick_2_text">Toisen ohjaimen avulla sankari voi kävellä yhteen suuntaan ja katsoa toiseen. Näin ammuntapelit toimivat.</string>
+    <string name="tutorial_joystick_1_text">Yksi lohko riittää, vain kerran alussa, ei silmukassa. Ohjaussauva ilmestyy itsestään. Sankari kävelee sinne, minne työnnät, ja kääntyy myös sinne.</string>
+    <string name="tutorial_joystick_2">Tähtää toisella ohjaussauvalla</string>
+    <string name="tutorial_joystick_2_text">Toisen ohjaussauvan avulla sankari voi kävellä yhteen suuntaan ja katsoa toiseen. Näin ammuntapelit toimivat.</string>
     <string name="tutorial_animation">Animaatiot</string>
     <string name="tutorial_animation_summary">Kävely, seisominen, hyökkäys</string>
     <string name="tutorial_animation_1">Toista animaatio</string>
@@ -150,7 +150,7 @@
     <string name="tutorial_camera_2">Ylhäältä</string>
     <string name="tutorial_camera_2_text">Tältä monet areenapelit näyttävät. Kallistus määrää, kuinka paljon näkyy sivulta.</string>
     <string name="tutorial_camera_3">Anna kääntää kameraa</string>
-    <string name="tutorial_camera_3_text">Pelissä kameraa käännetään sormella tai ohjaimella.</string>
+    <string name="tutorial_camera_3_text">Pelissä kameraa käännetään sormella tai ohjaussauvalla.</string>
     <string name="tutorial_beauty">Kaunis grafiikka</string>
     <string name="tutorial_beauty_summary">Valo, varjot ja realismi</string>
     <string name="tutorial_beauty_1">Valo ja varjot</string>
@@ -174,7 +174,7 @@
     <string name="tutorial_game">Ensimmäinen 3D-pelisi</string>
     <string name="tutorial_game_summary">Valmis esimerkki, jota voit muuttaa</string>
     <string name="tutorial_game_1">Mitä siinä on</string>
-    <string name="tutorial_game_1_text">Sankari ja ohjain, laatikoita hyppimiseen, viisi kolikkoa ja pisteet. Alla oleva painike luo sen uutena projektina.</string>
+    <string name="tutorial_game_1_text">Sankari ja ohjaussauva, laatikoita hyppimiseen, viisi kolikkoa ja pisteet. Alla oleva painike luo sen uutena projektina.</string>
     <string name="tutorial_game_2">Tee siitä omasi</string>
     <string name="tutorial_game_2_text">Pelaa ensin. Avaa sitten ”%1$s” ja siirrä laatikoita, lisää kolikoita tai vaihda sankari omaan malliisi. Katso lohkoista, miten se toimii.</string>
 </resources>

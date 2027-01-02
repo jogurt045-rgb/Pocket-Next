@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">Nkuzi 3D</string>
+    <string name="tutorial_intro">Mụta ime egwuregwu 3D nzọụkwụ nzọụkwụ. Malite na nkuzi mbụ ma ọ bụ mepee nke ị chọrọ.</string>
+    <string name="tutorial_progress">Nkuzi emechara: %1$d n’ime %2$d</string>
+    <string name="tutorial_practice">Mụọ n’ime onye ndezi 3D</string>
+    <string name="tutorial_practice_summary">Ị na-eme ihe niile n’onwe gị, ngwa na-egosi nzọụkwụ na-esote. Ọrụ gị na-adị otú ọ dị.</string>
+    <string name="tutorial_practice_title">Omume</string>
+    <string name="tutorial_show_me">Gosi m otú e si eme ya</string>
+    <string name="tutorial_page">Nzọụkwụ %1$d n’ime %2$d</string>
+    <string name="tutorial_done">Nkuzi agwụla</string>
+    <string name="tutorial_back">Laghachi</string>
+    <string name="tutorial_create_game">Mepụta egwuregwu ihe atụ</string>
+    <string name="tutorial_game_error">Enweghị ike ịmepụta egwuregwu ihe atụ.</string>
+    <string name="tutorial_close">Mechie ndụmọdụ</string>
+    <string name="tutorial_guide_add">Pịa + wee họrọ “%1$s”.</string>
+    <string name="tutorial_guide_look">Lee gburugburu: dọọ otu mkpịsị aka n’akụkụ cube ahụ.</string>
+    <string name="tutorial_guide_zoom">Tinye mkpịsị aka abụọ na ihuenyo. Gbasaa ha ka ị bịaruo nso, bugharịa ha abụọ ka ị kwaga nlele.</string>
+    <string name="tutorial_guide_move">Dọọ cube n’ala, ma ọ bụ dọọ akụ ya uhie ma ọ bụ nke anụnụ anụnụ.</string>
+    <string name="tutorial_guide_raise">Ugbu a dọọ akụ ndụ ndụ: cube na-arịgo.</string>
+    <string name="tutorial_guide_turn">Pịa “%1$s” wee dọọ otu n’ime mgbanaka agba.</string>
+    <string name="tutorial_guide_size">Pịa “%1$s” wee dọọ cube elu ma ọ bụ ala.</string>
+    <string name="tutorial_guide_copy">Pịa bọtịnụ “%1$s” n’ala. Cube nke abụọ na-apụta.</string>
+    <string name="tutorial_guide_exact">Pịa pensụl n’ala. Na “%1$s” họrọ “%2$s” wee chekwaa.</string>
+    <string name="tutorial_guide_undo">Ị mehiere? Pịa akụ imegharị azụ n’elu.</string>
+    <string name="tutorial_guide_end">Ọ dị mma! Ugbu a ị nwere ike iwu ụwa 3D nke gị. Nwalekwuo ebe a ma ọ bụ laghachi.</string>
+    <string name="tutorial_legend_undo">Megharịa azụ na meghachi</string>
+    <string name="tutorial_legend_exact">Ọnụọgụ ziri ezi</string>
+    <string name="tutorial_game_name">Egwuregwu 3D mbụ m</string>
+    <string name="tutorial_game_hero">Dike</string>
+    <string name="tutorial_game_coins">Mkpụrụ ego</string>
+    <string name="tutorial_game_coin">Mkpụrụ ego %1$d</string>
+    <string name="tutorial_game_box">Igbe %1$d</string>
+    <string name="tutorial_game_score">Akara</string>
+    <string name="tutorial_game_note_start">E debere ihe ndị ahụ n’ime onye ndezi 3D. Blọk ndị a na-enye dike ndụ.</string>
+    <string name="tutorial_game_note_jump">Ịpị n’akụkụ osisi njikwa na-eme ka dike wụlie elu.</string>
+    <string name="tutorial_game_note_coin">Na-echere ruo mgbe dike metụrụ mkpụrụ ego, mkpụrụ ego wee pụọ.</string>
+    <string name="tutorial_world">Gịnị bụ ụwa 3D?</string>
+    <string name="tutorial_world_summary">Axis, nha na ebe ihe niile dị</string>
+    <string name="tutorial_world_1">Ọnụọgụ atọ maka ebe ọ bụla</string>
+    <string name="tutorial_world_1_text">x na-aga n’aka nri, y elu, z na-abịakwute gị. Ala dị ebe y bụ 0. N’ime onye ndezi x bụ uhie, y ndụ ndụ, z anụnụ anụnụ.</string>
+    <string name="tutorial_world_2">Olee otú o si buo ibu?</string>
+    <string formatted="false" name="tutorial_world_2_text">Otu igbe nke grid bụ otu unit 1. Cube nha 100 % bụ unit 2. A na-ahazikwa model gị: akụkụ kacha ogologo na-aghọ unit 2, n’agbanyeghị ihe dị na faịlụ.</string>
+    <string name="tutorial_world_3">Ebe ị ga-ahụ ya</string>
+    <string name="tutorial_world_3_text">Mepee ọrụ wee pịa ntụpọ atọ n’elu. “%1$s” na “%2$s” dị ebe ahụ. Blọk dị na ngalaba “%3$s”.</string>
+    <string name="tutorial_files">Bubata model</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX na OBJ na faịlụ ọrụ</string>
+    <string name="tutorial_files_1">Kedu faịlụ na-arụ ọrụ?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX na OBJ. GLB kacha mfe: ọdịdị, agba na mmegharị dị n’otu faịlụ. Blender na ọtụtụ mmemme 3D ndị ọzọ nwere ike ibupụ ya.</string>
+    <string name="tutorial_files_2">Tinye faịlụ</string>
+    <string name="tutorial_files_2_text">N’ime ọrụ pịa ntụpọ atọ, wee pịa “%1$s”, wee pịa “%2$s”. Họrọ model na ekwentị gị.</string>
+    <string name="tutorial_files_3">Model nwere ọtụtụ faịlụ</string>
+    <string name="tutorial_files_3_text">Model GLTF na OBJ na-enwekarị faịlụ ndị ọzọ, dịka .bin, .mtl na foto. Họrọ ha niile ọnụ: jide nke mbụ, wee pịa ndị ọzọ. Ma ọ bụrụ na ha adịghị, model enweghị agba ma ọ bụ anaghị emepe.</string>
+    <string name="tutorial_files_4">Faịlụ ọ bụla nwere ID</string>
+    <string name="tutorial_files_4_text">ID bụ aha mkpirisi blọk ji achọta faịlụ, dịka “dike”. Pịa faịlụ ka ịgbanwee ma ọ bụ detuo ID ya.</string>
+    <string name="tutorial_files_5">Ụdị model ka mma</string>
+    <string name="tutorial_files_5_text">Pịa faịlụ wee họrọ “%1$s”. ID na-adị otu ahụ, ya mere model ọhụrụ na-apụta ebe niile, ịgaghị agbanwe blọk ọ bụla.</string>
+    <string name="tutorial_editor">Onye ndezi 3D</string>
+    <string name="tutorial_editor_summary">Imepe, itinye ihe na ile gburugburu</string>
+    <string name="tutorial_editor_1">Mepee onye ndezi</string>
+    <string name="tutorial_editor_1_text">N’ime ọrụ pịa ntụpọ atọ, wee pịa “%1$s”. Ihe nkiri ọ bụla nwere ụwa 3D nke ya. Ịchekwa adịghị mkpa: ọ na-eme mgbe ị pụrụ n’onye ndezi.</string>
+    <string name="tutorial_editor_2">Tinye ihe</string>
+    <string name="tutorial_editor_2_text">Pịa +. N’elu ndepụta bụ model gị si na faịlụ ọrụ, n’okpuru bụ ọdịdị dị mfe: “%1$s”, “%2$s”, “%3$s”, “%4$s” na “%5$s”.</string>
+    <string name="tutorial_editor_3">Lee gburugburu</string>
+    <string name="tutorial_editor_3_text">Dọọ otu mkpịsị aka n’ebe tọgbọ chakoo ka ị tụgharịa nlele.</string>
+    <string name="tutorial_editor_4">Nso na anya</string>
+    <string name="tutorial_editor_4_text">Gbasaa mkpịsị aka abụọ ka ị bịaruo nso, kpokọta ha ka ị gaa anya. Bugharịa ha ọnụ ka ị kwaga nlele.</string>
+    <string name="tutorial_editor_5">Họrọ ihe</string>
+    <string name="tutorial_editor_5_text">Pịa ihe, ọ na-enweta okpokolo edo edo. Ọ bụrụ na ọ zoro ezo ma ọ bụ dị anya, pịa aha n’elu aka ekpe wee họrọ ya na ndepụta. Nlele na-aga ebe ahụ.</string>
+    <string name="tutorial_place">Jiri mkpịsị aka gị debe ihe</string>
+    <string name="tutorial_place_summary">Bugharịa, tụgharịa, gbanwee nha, detuo</string>
+    <string name="tutorial_place_1">Bugharịa</string>
+    <string name="tutorial_place_1_text">Dọọ ihe ahọpụtara, ọ na-amị amị n’ala. Akụ na-ebuga ya naanị n’otu ụzọ. Akụ ndụ ndụ na-ebuli ya.</string>
+    <string name="tutorial_place_2">Tụgharịa</string>
+    <string name="tutorial_place_2_text">Pịa “%1$s” wee dọọ mgbanaka. Ma ọ bụ dọọ ihe ahụ n’onwe ya n’akụkụ, ọ na-atụgharị ka ọ nọ n’efere.</string>
+    <string name="tutorial_place_3">Gbanwee nha</string>
+    <string name="tutorial_place_3_text">Pịa “%1$s” wee dọọ ihe elu ka o buo ibu, ala ka o belata.</string>
+    <string name="tutorial_place_4">Bọtịnụ bara uru</string>
+    <string name="tutorial_place_4_text">Bọtịnụ ndị a dị n’ala onye ndezi, akụ imegharị azụ dị n’elu.</string>
+    <string name="tutorial_place_5">Wuo ngwa ngwa</string>
+    <string name="tutorial_place_5_text">Mee otu osisi ma ọ bụ iberibe mgbidi wee detuo ya. Mgbe grid na-arụ ọrụ, iberibe na-adaba nke ọma. Gbanyụọ grid maka mmegharị dị ntakịrị.</string>
+    <string name="tutorial_exact">Aha, agba na omume</string>
+    <string name="tutorial_exact_summary">Ihe niile dị n’azụ pensụl</string>
+    <string name="tutorial_exact_1">Pensụl</string>
+    <string name="tutorial_exact_1_text">Họrọ ihe wee pịa pensụl. Ebe a ka ị na-ede ọnọdụ, ntụgharị na nha ziri ezi, na-ahọrọkwa mmegharị na-amalite site na mbido.</string>
+    <string name="tutorial_exact_2">Nye ya aha ọma</string>
+    <string name="tutorial_exact_2_text">ID nke ihe bụ aha ya nye blọk. “dike” ma ọ bụ “ụzọ 1” dị mfe icheta karịa “cube 7”. Ihe abụọ enweghị ike inwe otu ID.</string>
+    <string name="tutorial_exact_3">Agba</string>
+    <string name="tutorial_exact_3_text">Agba na-ete ihe ahụ dum. Ọcha na-egosi model otú e si mee ya.</string>
+    <string name="tutorial_exact_4">Omume</string>
+    <string name="tutorial_exact_4_text">“%1$s”: mgbidi ma ọ bụ ala na-egbochi ndị ọzọ. “%2$s”: dike, nke na-ada ma ihe siri ike na-egbochi ya. “%3$s”: mkpụrụ ego na ihe ịchọ mma.</string>
+    <string name="tutorial_view">Nlele mmalite na eluigwe</string>
+    <string name="tutorial_view_summary">Ihe a na-ebu ụzọ ahụ</string>
+    <string name="tutorial_view_1">Ebe igwefoto na-amalite</string>
+    <string name="tutorial_view_1_text">Tụgharịa nlele ruo mgbe ọ masịrị gị. Wee pịa ntụpọ atọ n’onye ndezi na “%1$s”. Egwuregwu na-amalite otú ahụ kpọmkwem. “%2$s” na-eweghachi gị ebe ahụ.</string>
+    <string name="tutorial_view_2">Eluigwe</string>
+    <string name="tutorial_view_2_text">N’otu menu ahụ “%1$s” dị. Na-enweghị eluigwe, ị na-ahụ ndabere ihe nkiri n’azụ ihe 3D, ya mere ị nwekwara ike ise nke gị.</string>
+    <string name="tutorial_blocks">Blọk 3D na ID</string>
+    <string name="tutorial_blocks_summary">Otú blọk si achọta ihe</string>
+    <string name="tutorial_blocks_1">Onye ndezi na blọk na-arụkọ ọrụ</string>
+    <string name="tutorial_blocks_1_text">Ihe niile dị n’onye ndezi nọ ebe ahụ ozugbo ihe nkiri malitere. Iji mee ihe na otu ihe, dee ID ya na blọk.</string>
+    <string name="tutorial_blocks_2">Ihe na-apụta mgbe e mesịrị</string>
+    <string name="tutorial_blocks_2_text">Ị na-eji blọk ndị a etinye ihe n’oge egwuregwu, dịka ndị iro. Blọk mbụ na-egosi model sitere na faịlụ ọrụ: dee ID faịlụ n’ime ya.</string>
+    <string name="tutorial_blocks_3">Jiri anya họrọ ebe</string>
+    <string name="tutorial_blocks_3_text">Ịkọ nkọ ọnụọgụ adịghị mkpa. Pịa x, y ma ọ bụ z n’otu n’ime blọk ndị a wee họrọ “%1$s”. Buga ihe ebe ịchọrọ wee kwado n’elu aka nri. Blọk na-ewere ọnụọgụ.</string>
+    <string name="tutorial_motion">Mmegharị na physics</string>
+    <string name="tutorial_motion_summary">Ịmị amị, ntụgharị, ịda, ịwụ elu</string>
+    <string name="tutorial_motion_1">Mee ka ihe megharịa</string>
+    <string name="tutorial_motion_1_text">Igwe mbuli ma ọ bụ ụzọ na-amị amị gaa ebe ọhụrụ n’ime sekọnd ole na ole. “%1$s” na-aga ebe ihe ahụ chere ihu. Tinye “%2$s” na loop, mkpụrụ ego wee na-atụgharị.</string>
+    <string name="tutorial_motion_2">Ịda na ịwụ elu</string>
+    <string name="tutorial_motion_2_text">Dike chọrọ omume “%1$s”, ala na igbe chọrọ “%2$s”. Dike na-awụ elu naanị mgbe o guzo n’elu ihe. Ọ dịghị ihe na-ada n’okpuru y 0.</string>
+    <string name="tutorial_joystick">Osisi njikwa</string>
+    <string name="tutorial_joystick_summary">Ịga ije na ịtụ anya</string>
+    <string name="tutorial_joystick_1">Ịga ije</string>
+    <string name="tutorial_joystick_1_text">Otu blọk zuru, otu ugboro na mmalite, ọ bụghị na loop. Osisi njikwa na-apụta n’onwe ya. Dike na-aga ebe ị na-akwagharị ma na-echekwa ihu ebe ahụ.</string>
+    <string name="tutorial_joystick_2">Jiri osisi njikwa nke ọzọ tụọ anya</string>
+    <string name="tutorial_joystick_2_text">Site na osisi njikwa nke abụọ dike nwere ike ịga otu akụkụ wee lee ebe ọzọ. Otú ahụ ka egwuregwu ịgba égbè si arụ ọrụ.</string>
+    <string name="tutorial_animation">Mmegharị ihe osise</string>
+    <string name="tutorial_animation_summary">Ịga ije, iguzo, ọgụ</string>
+    <string name="tutorial_animation_1">Kpọọ mmegharị</string>
+    <string name="tutorial_animation_1_text">Mmegharị na-eso model abịa. Pịa oghere mmegharị na blọk: ngwa na-achọta mmegharị niile nke model wee gosi ha na ndepụta.</string>
+    <string name="tutorial_animation_2">Ndepụta ahụ tọgbọ chakoo?</string>
+    <string name="tutorial_animation_2_text">Mgbe ahụ model enweghị mmegharị. Bupụkwa ya na mmegharị, GLB kacha mma, wee dochie faịlụ na “%1$s”.</string>
+    <string name="tutorial_camera">Igwefoto</string>
+    <string name="tutorial_camera_summary">Soro dike, lee site n’elu</string>
+    <string name="tutorial_camera_1">Soro dike</string>
+    <string name="tutorial_camera_1_text">Jiri blọk a otu ugboro na mmalite. Igwefoto na-anọ n’azụ dike, n’otu akụkụ mgbe niile, ma ọ bụ na-ele site n’anya ya.</string>
+    <string name="tutorial_camera_2">Site n’elu</string>
+    <string name="tutorial_camera_2_text">Otú a ka ọtụtụ egwuregwu arena dị. Mgbada na-ekpebi ole a na-ahụ site n’akụkụ.</string>
+    <string name="tutorial_camera_3">Kwe ka a tụgharịa igwefoto</string>
+    <string name="tutorial_camera_3_text">N’egwuregwu, a na-eji mkpịsị aka ma ọ bụ osisi njikwa atụgharị igwefoto.</string>
+    <string name="tutorial_beauty">Eserese mara mma</string>
+    <string name="tutorial_beauty_summary">Ìhè, onyinyo na ịdị adị</string>
+    <string name="tutorial_beauty_1">Ìhè na onyinyo</string>
+    <string name="tutorial_beauty_1_text">Nchapụta na ụzọ ìhè na-eme ụtụtụ, ehihie ma ọ bụ mgbede. Eluigwe dabara adaba na-eme ndị ọzọ.</string>
+    <string name="tutorial_beauty_2">Họrọ ụdị</string>
+    <string name="tutorial_beauty_2_text">“%1$s” na-enwu ma dị ngwa. “%2$s” na-egosi ígwè, ọnwụnwụ na ntụgharị ìhè. “%3$s” kacha maa mma, mana ọ chọrọ ekwentị siri ike.</string>
+    <string name="tutorial_touch">Ịchịkọta, ịkụ, ịpị</string>
+    <string name="tutorial_touch_summary">Ihe na-eme mgbe ihe zutere</string>
+    <string name="tutorial_touch_1">Tụtụrụ mkpụrụ ego</string>
+    <string name="tutorial_touch_1_text">N’onye ndezi usoro mepee “%1$s”. N’otu “%2$s” “%3$s” dị. Dee ID abụọ n’ime ya. Mkpụrụ ego na-apụ ozugbo dike metụrụ ya.</string>
+    <string name="tutorial_touch_2">Ajụjụ ndị ọzọ nye ụwa</string>
+    <string name="tutorial_touch_2_text">“%1$s” na-ekwu ma onye iro ọ nọ nso. “%2$s” na-eme ihe ka ọ bụrụ bọtịnụ. “%3$s” na-ekwu ma dike ọ nwere ike ịwụ elu.</string>
+    <string name="tutorial_help">Ihe anaghị arụ ọrụ?</string>
+    <string name="tutorial_help_summary">Nsogbu ndị kacha eme</string>
+    <string name="tutorial_help_1">Enweghị model ma ọ bụ agba</string>
+    <string name="tutorial_help_1_text">Ọ bụrụ na ngwa kwuru na faịlụ efuola, tinye kpọmkwem faịlụ ahụ na “%1$s”. Ọ bụrụ na model dị ọcha, foto ya adịghị. Nke kacha mfe bụ otu faịlụ GLB.</string>
+    <string name="tutorial_help_2">Dike na-agafe na mgbidi</string>
+    <string name="tutorial_help_2_text">Mgbidi chọrọ omume “%1$s”, dike chọrọ “%2$s”. Lelekwa ma e dere ID na blọk kpọmkwem otú ọ dị n’onye ndezi.</string>
+    <string name="tutorial_help_3">Egwuregwu na-adị nwayọ</string>
+    <string name="tutorial_help_3_text">Họrọ eserese “%1$s”, gbanyụọ onyinyo wee jiri model nwere triangle ole na ole. Wepụ ihe ndị na-adịghịzi mkpa.</string>
+    <string name="tutorial_game">Egwuregwu 3D mbụ gị</string>
+    <string name="tutorial_game_summary">Ihe atụ zuru ezu ị nwere ike ịgbanwe</string>
+    <string name="tutorial_game_1">Ihe dị n’ime ya</string>
+    <string name="tutorial_game_1_text">Dike nwere osisi njikwa, igbe ịwụ elu, mkpụrụ ego ise na akara. Bọtịnụ dị n’okpuru na-emepụta ya dịka ọrụ ọhụrụ.</string>
+    <string name="tutorial_game_2">Mee ya nke gị</string>
+    <string name="tutorial_game_2_text">Buru ụzọ gwuo ya. Wee mepee “%1$s” ma bugharịa igbe, tinye mkpụrụ ego ma ọ bụ jiri model gị dochie dike. Lee blọk ka ị hụ otú o si arụ ọrụ.</string>
+</resources>

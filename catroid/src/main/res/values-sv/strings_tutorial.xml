@@ -55,7 +55,7 @@
     <string name="tutorial_game_box">låda %1$d</string>
     <string name="tutorial_game_score">Poäng</string>
     <string name="tutorial_game_note_start">Objekten placerades i 3D-redigeraren. De här blocken ger hjälten liv.</string>
-    <string name="tutorial_game_note_jump">Ett tryck bredvid joysticken får hjälten att hoppa.</string>
+    <string name="tutorial_game_note_jump">Ett tryck bredvid styrspaken får hjälten att hoppa.</string>
     <string name="tutorial_game_note_coin">Väntar tills hjälten rör myntet, sedan försvinner myntet.</string>
     <string name="tutorial_world">Vad är en 3D-värld?</string>
     <string name="tutorial_world_summary">Axlar, storlekar och var allt finns</string>
@@ -131,12 +131,12 @@
     <string name="tutorial_motion_1_text">En hiss eller dörr glider till en ny plats på några sekunder. ”%1$s” går dit objektet tittar. Lägg ”%2$s” i en loop så snurrar ett mynt.</string>
     <string name="tutorial_motion_2">Falla och hoppa</string>
     <string name="tutorial_motion_2_text">Hjälten behöver beteendet ”%1$s”, golv och lådor behöver ”%2$s”. Hjälten hoppar bara när hen står på något. Inget faller under y 0.</string>
-    <string name="tutorial_joystick">Joystick</string>
+    <string name="tutorial_joystick">Styrspak</string>
     <string name="tutorial_joystick_summary">Gå och sikta</string>
     <string name="tutorial_joystick_1">Gå</string>
-    <string name="tutorial_joystick_1_text">Ett block räcker, och bara en gång i början, inte i en loop. Joysticken dyker upp av sig själv. Hjälten går dit du trycker och vänder sig också dit.</string>
-    <string name="tutorial_joystick_2">Sikta med den andra joysticken</string>
-    <string name="tutorial_joystick_2_text">Med en andra joystick kan hjälten gå åt ett håll och titta åt ett annat. Så fungerar skjutspel.</string>
+    <string name="tutorial_joystick_1_text">Ett block räcker, och bara en gång i början, inte i en loop. Styrspaken dyker upp av sig själv. Hjälten går dit du trycker och vänder sig också dit.</string>
+    <string name="tutorial_joystick_2">Sikta med den andra styrspaken</string>
+    <string name="tutorial_joystick_2_text">Med en andra styrspak kan hjälten gå åt ett håll och titta åt ett annat. Så fungerar skjutspel.</string>
     <string name="tutorial_animation">Animationer</string>
     <string name="tutorial_animation_summary">Gå, stå, anfalla</string>
     <string name="tutorial_animation_1">Spela en animation</string>
@@ -150,7 +150,7 @@
     <string name="tutorial_camera_2">Uppifrån</string>
     <string name="tutorial_camera_2_text">Så ser många arenaspel ut. Lutningen avgör hur mycket man ser från sidan.</string>
     <string name="tutorial_camera_3">Låt kameran vridas</string>
-    <string name="tutorial_camera_3_text">I spelet vrider man kameran med ett finger eller med en joystick.</string>
+    <string name="tutorial_camera_3_text">I spelet vrider man kameran med ett finger eller med en styrspak.</string>
     <string name="tutorial_beauty">Vacker grafik</string>
     <string name="tutorial_beauty_summary">Ljus, skuggor och realism</string>
     <string name="tutorial_beauty_1">Ljus och skuggor</string>
@@ -174,7 +174,7 @@
     <string name="tutorial_game">Ditt första 3D-spel</string>
     <string name="tutorial_game_summary">Ett färdigt exempel som du kan ändra</string>
     <string name="tutorial_game_1">Vad som finns i det</string>
-    <string name="tutorial_game_1_text">En hjälte med joystick, lådor att hoppa på, fem mynt och poäng. Knappen nedan skapar det som ett nytt projekt.</string>
+    <string name="tutorial_game_1_text">En hjälte med styrspak, lådor att hoppa på, fem mynt och poäng. Knappen nedan skapar det som ett nytt projekt.</string>
     <string name="tutorial_game_2">Gör det till ditt</string>
     <string name="tutorial_game_2_text">Spela det först. Öppna sedan ”%1$s” och flytta lådorna, lägg till fler mynt eller byt hjälten mot din egen modell. Titta på blocken för att se hur det fungerar.</string>
 </resources>

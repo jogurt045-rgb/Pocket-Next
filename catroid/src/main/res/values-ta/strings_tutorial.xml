@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D பயிற்சி</string>
+    <string name="tutorial_intro">படிப்படியாக 3D கேம் செய்யக் கற்றுக்கொள். முதல் பாடத்தில் தொடங்கு அல்லது தேவையானதைத் திற.</string>
+    <string name="tutorial_progress">முடிந்த பாடங்கள்: %1$d / %2$d</string>
+    <string name="tutorial_practice">3D திருத்தியில் பயிற்சி செய்</string>
+    <string name="tutorial_practice_summary">எல்லாவற்றையும் நீயே செய்கிறாய், செயலி அடுத்த படியைக் காட்டும். உன் திட்டங்கள் மாறாது.</string>
+    <string name="tutorial_practice_title">பயிற்சி</string>
+    <string name="tutorial_show_me">எப்படி என்று காட்டு</string>
+    <string name="tutorial_page">படி %1$d / %2$d</string>
+    <string name="tutorial_done">பாடம் முடிந்தது</string>
+    <string name="tutorial_back">பின்செல்</string>
+    <string name="tutorial_create_game">எடுத்துக்காட்டு கேமை உருவாக்கு</string>
+    <string name="tutorial_game_error">எடுத்துக்காட்டு கேமை உருவாக்க முடியவில்லை.</string>
+    <string name="tutorial_close">குறிப்புகளை மூடு</string>
+    <string name="tutorial_guide_add">+ ஐத் தட்டி “%1$s” ஐத் தேர்ந்தெடு.</string>
+    <string name="tutorial_guide_look">சுற்றிப் பார்: கனசதுரத்தின் அருகே ஒரு விரலை இழு.</string>
+    <string name="tutorial_guide_zoom">திரையில் இரண்டு விரல்களை வை. அருகே வர விரி, காட்சியை நகர்த்த இரண்டையும் நகர்த்து.</string>
+    <string name="tutorial_guide_move">கனசதுரத்தைத் தரையில் இழு, அல்லது அதன் சிவப்பு அல்லது நீல அம்பை இழு.</string>
+    <string name="tutorial_guide_raise">இப்போது பச்சை அம்பை இழு: கனசதுரம் மேலே செல்லும்.</string>
+    <string name="tutorial_guide_turn">“%1$s” ஐத் தட்டி ஒரு வண்ண வளையத்தை இழு.</string>
+    <string name="tutorial_guide_size">“%1$s” ஐத் தட்டி கனசதுரத்தை மேலே அல்லது கீழே இழு.</string>
+    <string name="tutorial_guide_copy">கீழே உள்ள “%1$s” பொத்தானைத் தட்டு. இரண்டாவது கனசதுரம் தோன்றும்.</string>
+    <string name="tutorial_guide_exact">கீழே உள்ள பென்சிலைத் தட்டு. “%1$s” இல் “%2$s” ஐத் தேர்ந்து சேமி.</string>
+    <string name="tutorial_guide_undo">தவறா? மேலே உள்ள செயல்தவிர் அம்பைத் தட்டு.</string>
+    <string name="tutorial_guide_end">அருமை! இனி உன் சொந்த 3D உலகைக் கட்டலாம். இங்கேயே மேலும் முயற்சி செய் அல்லது பின்செல்.</string>
+    <string name="tutorial_legend_undo">செயல்தவிர், மீண்டும் செய்</string>
+    <string name="tutorial_legend_exact">துல்லியமான மதிப்புகள்</string>
+    <string name="tutorial_game_name">என் முதல் 3D கேம்</string>
+    <string name="tutorial_game_hero">வீரர்</string>
+    <string name="tutorial_game_coins">நாணயங்கள்</string>
+    <string name="tutorial_game_coin">நாணயம் %1$d</string>
+    <string name="tutorial_game_box">பெட்டி %1$d</string>
+    <string name="tutorial_game_score">மதிப்பெண்</string>
+    <string name="tutorial_game_note_start">பொருட்கள் 3D திருத்தியில் வைக்கப்பட்டன. இந்தத் தொகுதிகள் வீரருக்கு உயிர் தருகின்றன.</string>
+    <string name="tutorial_game_note_jump">ஜாய்ஸ்டிக் அருகே தட்டினால் வீரர் குதிப்பார்.</string>
+    <string name="tutorial_game_note_coin">வீரர் நாணயத்தைத் தொடும் வரை காத்திருக்கும், பிறகு நாணயம் மறையும்.</string>
+    <string name="tutorial_world">3D உலகம் என்றால் என்ன?</string>
+    <string name="tutorial_world_summary">அச்சுகள், அளவுகள், எது எங்கே</string>
+    <string name="tutorial_world_1">ஒவ்வொரு இடத்துக்கும் மூன்று எண்கள்</string>
+    <string name="tutorial_world_1_text">x வலப்புறம், y மேலே, z உன்னை நோக்கி வரும். y 0 ஆக இருக்கும் இடமே தரை. திருத்தி முழுவதும் x சிவப்பு, y பச்சை, z நீலம்.</string>
+    <string name="tutorial_world_2">இது எவ்வளவு பெரியது?</string>
+    <string formatted="false" name="tutorial_world_2_text">கட்டத்தின் ஒரு சதுரம் 1 அலகு. 100 % அளவுள்ள கனசதுரம் 2 அலகு. உன் மாடல்களும் பொருத்தப்படும்: கோப்பில் என்ன இருந்தாலும் மிக நீளமான பக்கம் 2 அலகாகும்.</string>
+    <string name="tutorial_world_3">எங்கே கிடைக்கும்</string>
+    <string name="tutorial_world_3_text">திட்டத்தைத் திறந்து மேலே மூன்று புள்ளிகளைத் தட்டு. அங்கே “%1$s”, “%2$s” இருக்கும். தொகுதிகள் “%3$s” வகையில் உள்ளன.</string>
+    <string name="tutorial_files">மாடல்களை இறக்குமதி செய்</string>
+    <string name="tutorial_files_summary">திட்டக் கோப்புகளில் GLB, GLTF, FBX, OBJ</string>
+    <string name="tutorial_files_1">எந்தக் கோப்புகள் இயங்கும்?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX, OBJ. GLB மிக எளிது: வடிவம், நிறங்கள், அசைவூட்டங்கள் ஒரே கோப்பில். Blender மற்றும் பல 3D நிரல்கள் இதை ஏற்றுமதி செய்யும்.</string>
+    <string name="tutorial_files_2">கோப்பைச் சேர்</string>
+    <string name="tutorial_files_2_text">திட்டத்தில் மூன்று புள்ளிகள், பிறகு “%1$s”, பிறகு “%2$s” ஐத் தட்டு. ஃபோனில் உள்ள மாடலைத் தேர்ந்தெடு.</string>
+    <string name="tutorial_files_3">பல கோப்புகள் கொண்ட மாடல்கள்</string>
+    <string name="tutorial_files_3_text">GLTF, OBJ மாடல்களுடன் .bin, .mtl, படங்கள் போன்ற கோப்புகளும் வரும். எல்லாவற்றையும் சேர்த்துத் தேர்ந்தெடு: முதலாவதை அழுத்திப் பிடித்து மற்றவற்றைத் தட்டு. இல்லாவிட்டால் மாடலுக்கு நிறம் இருக்காது அல்லது திறக்காது.</string>
+    <string name="tutorial_files_4">ஒவ்வொரு கோப்புக்கும் ID உண்டு</string>
+    <string name="tutorial_files_4_text">ID என்பது தொகுதிகள் கோப்பைக் கண்டறியும் குறுகிய பெயர், எ.கா. “வீரர்”. ID ஐ மாற்ற அல்லது நகலெடுக்க கோப்பைத் தட்டு.</string>
+    <string name="tutorial_files_5">மாடலின் சிறந்த பதிப்பு</string>
+    <string name="tutorial_files_5_text">கோப்பைத் தட்டி “%1$s” ஐத் தேர்ந்தெடு. ID மாறாது, எனவே புதிய மாடல் எல்லா இடத்திலும் தோன்றும்; எந்தத் தொகுதியையும் மாற்ற வேண்டாம்.</string>
+    <string name="tutorial_editor">3D திருத்தி</string>
+    <string name="tutorial_editor_summary">திறந்து, பொருள் சேர்த்து, சுற்றிப் பார்</string>
+    <string name="tutorial_editor_1">திருத்தியைத் திற</string>
+    <string name="tutorial_editor_1_text">திட்டத்தில் மூன்று புள்ளிகள், பிறகு “%1$s” ஐத் தட்டு. ஒவ்வொரு காட்சிக்கும் தனி 3D உலகம் உண்டு. சேமிக்கத் தேவையில்லை: திருத்தியை விட்டு வெளியேறும்போது சேமிக்கப்படும்.</string>
+    <string name="tutorial_editor_2">பொருளைச் சேர்</string>
+    <string name="tutorial_editor_2_text">+ ஐத் தட்டு. பட்டியலின் மேலே திட்டக் கோப்புகளின் மாடல்கள், கீழே எளிய வடிவங்கள்: “%1$s”, “%2$s”, “%3$s”, “%4$s”, “%5$s”.</string>
+    <string name="tutorial_editor_3">சுற்றிப் பார்</string>
+    <string name="tutorial_editor_3_text">காட்சியைத் திருப்ப வெற்று இடத்தில் ஒரு விரலை இழு.</string>
+    <string name="tutorial_editor_4">அருகே, தொலைவே</string>
+    <string name="tutorial_editor_4_text">அருகே வர இரண்டு விரல்களை விரி, விலகக் குவி. காட்சியை நகர்த்த இரண்டையும் சேர்த்து நகர்த்து.</string>
+    <string name="tutorial_editor_5">பொருளைத் தேர்ந்தெடு</string>
+    <string name="tutorial_editor_5_text">பொருளைத் தட்டினால் மஞ்சள் சட்டம் வரும். மறைந்தோ தொலைவிலோ இருந்தால், மேலே இடப்புறம் உள்ள பெயரைத் தட்டிப் பட்டியலில் தேர்ந்தெடு. காட்சி அங்கே செல்லும்.</string>
+    <string name="tutorial_place">விரல்களால் பொருட்களை வை</string>
+    <string name="tutorial_place_summary">நகர்த்து, திருப்பு, அளவு மாற்று, நகலெடு</string>
+    <string name="tutorial_place_1">நகர்த்து</string>
+    <string name="tutorial_place_1_text">தேர்ந்தெடுத்த பொருளை இழுத்தால் தரையில் சறுக்கும். அம்பு அதை ஒரே திசையில் நகர்த்தும். பச்சை அம்பு அதைத் தூக்கும்.</string>
+    <string name="tutorial_place_2">திருப்பு</string>
+    <string name="tutorial_place_2_text">“%1$s” ஐத் தட்டி வளையத்தை இழு. அல்லது பொருளையே பக்கவாட்டில் இழு, தட்டின் மேல் இருப்பதுபோல் சுழலும்.</string>
+    <string name="tutorial_place_3">அளவு மாற்று</string>
+    <string name="tutorial_place_3_text">“%1$s” ஐத் தட்டி, பெரிதாக்க பொருளை மேலேயும் சிறிதாக்கக் கீழேயும் இழு.</string>
+    <string name="tutorial_place_4">பயனுள்ள பொத்தான்கள்</string>
+    <string name="tutorial_place_4_text">இந்தப் பொத்தான்கள் திருத்தியின் கீழே, செயல்தவிர் அம்புகள் மேலே உள்ளன.</string>
+    <string name="tutorial_place_5">வேகமாகக் கட்டு</string>
+    <string name="tutorial_place_5_text">ஒரு மரம் அல்லது சுவர்த் துண்டைச் செய்து நகலெடு. கட்டம் இயக்கத்தில் இருந்தால் துண்டுகள் சரியாகப் பொருந்தும். மிக நுண்ணிய நகர்வுக்குக் கட்டத்தை அணை.</string>
+    <string name="tutorial_exact">பெயர்கள், நிறங்கள், நடத்தை</string>
+    <string name="tutorial_exact_summary">பென்சிலின் பின்னால் உள்ள எல்லாம்</string>
+    <string name="tutorial_exact_1">பென்சில்</string>
+    <string name="tutorial_exact_1_text">பொருளைத் தேர்ந்து பென்சிலைத் தட்டு. இங்கே துல்லியமான இடம், சுழற்சி, அளவை எழுதி, தொடக்கம் முதல் ஓடும் அசைவூட்டத்தைத் தேர்ந்தெடுக்கலாம்.</string>
+    <string name="tutorial_exact_2">நல்ல பெயர் வை</string>
+    <string name="tutorial_exact_2_text">பொருளின் ID தொகுதிகளுக்கான அதன் பெயர். “கனசதுரம் 7” ஐவிட “வீரர்” அல்லது “கதவு 1” நினைவில் நிற்கும். இரண்டு பொருட்களுக்கு ஒரே ID இருக்க முடியாது.</string>
+    <string name="tutorial_exact_3">நிறம்</string>
+    <string name="tutorial_exact_3_text">நிறம் முழுப் பொருளுக்கும் சாயமிடும். வெள்ளை, மாடலை உருவாக்கியபடியே காட்டும்.</string>
+    <string name="tutorial_exact_4">நடத்தை</string>
+    <string name="tutorial_exact_4_text">“%1$s”: மற்றவற்றைத் தடுக்கும் சுவர் அல்லது தரை. “%2$s”: விழும், திடப் பொருட்களால் தடுக்கப்படும் வீரர். “%3$s”: நாணயங்கள், அலங்காரம்.</string>
+    <string name="tutorial_view">தொடக்கக் காட்சியும் வானமும்</string>
+    <string name="tutorial_view_summary">முதலில் தெரிவது</string>
+    <string name="tutorial_view_1">கேமரா எங்கே தொடங்கும்</string>
+    <string name="tutorial_view_1_text">பிடிக்கும் வரை காட்சியைத் திருப்பு. பிறகு திருத்தியில் மூன்று புள்ளிகளையும் “%1$s” ஐயும் தட்டு. கேம் அப்படியே தொடங்கும். “%2$s” உன்னை அதற்கே திருப்பி அனுப்பும்.</string>
+    <string name="tutorial_view_2">வானம்</string>
+    <string name="tutorial_view_2_text">அதே மெனுவில் “%1$s” உள்ளது. வானம் இல்லாவிட்டால் 3D பொருட்களுக்குப் பின்னால் காட்சியின் பின்னணி தெரியும், எனவே நீயே வரையவும் செய்யலாம்.</string>
+    <string name="tutorial_blocks">3D தொகுதிகளும் ID யும்</string>
+    <string name="tutorial_blocks_summary">தொகுதிகள் பொருட்களைக் கண்டறிவது எப்படி</string>
+    <string name="tutorial_blocks_1">திருத்தியும் தொகுதிகளும் சேர்ந்து இயங்கும்</string>
+    <string name="tutorial_blocks_1_text">காட்சி தொடங்கியதும் திருத்தியில் உள்ள எல்லாம் அங்கே இருக்கும். ஒரு பொருளைக் கொண்டு ஏதாவது செய்ய, அதன் ID ஐத் தொகுதியில் எழுது.</string>
+    <string name="tutorial_blocks_2">பிறகு தோன்றும் பொருட்கள்</string>
+    <string name="tutorial_blocks_2_text">இந்தத் தொகுதிகளால் கேம் ஓடும்போது எதிரிகள் போன்ற பொருட்களைச் சேர்க்கலாம். முதல் தொகுதி திட்டக் கோப்பின் மாடலைக் காட்டும்: அதில் கோப்பின் ID ஐ எழுது.</string>
+    <string name="tutorial_blocks_3">கண்ணால் பார்த்து இடம் தேர்ந்தெடு</string>
+    <string name="tutorial_blocks_3_text">எண்களை ஊகிக்க வேண்டாம். இந்தத் தொகுதிகளில் x, y அல்லது z ஐத் தட்டி “%1$s” ஐத் தேர்ந்தெடு. பொருளை விரும்பிய இடத்துக்கு நகர்த்தி மேலே வலப்புறம் உறுதிசெய். தொகுதி எண்களை எடுத்துக்கொள்ளும்.</string>
+    <string name="tutorial_motion">இயக்கமும் இயற்பியலும்</string>
+    <string name="tutorial_motion_summary">சறுக்கு, சுழல், விழு, குதி</string>
+    <string name="tutorial_motion_1">பொருட்களை இயக்கு</string>
+    <string name="tutorial_motion_1_text">லிஃப்ட் அல்லது கதவு சில நொடிகளில் புதிய இடத்துக்குச் சறுக்கும். “%1$s” பொருள் பார்க்கும் திசையில் செல்லும். “%2$s” ஐச் சுழற்சியில் வைத்தால் நாணயம் சுழலும்.</string>
+    <string name="tutorial_motion_2">விழுதலும் குதித்தலும்</string>
+    <string name="tutorial_motion_2_text">வீரருக்கு “%1$s” நடத்தை, தரைகளுக்கும் பெட்டிகளுக்கும் “%2$s” தேவை. ஏதாவது ஒன்றின் மேல் நின்றால் மட்டுமே வீரர் குதிப்பார். y 0 க்குக் கீழே எதுவும் விழாது.</string>
+    <string name="tutorial_joystick">ஜாய்ஸ்டிக்</string>
+    <string name="tutorial_joystick_summary">நடத்தலும் குறிவைத்தலும்</string>
+    <string name="tutorial_joystick_1">நடத்தல்</string>
+    <string name="tutorial_joystick_1_text">ஒரு தொகுதி போதும், தொடக்கத்தில் ஒரு முறை மட்டும், சுழற்சியில் வேண்டாம். ஜாய்ஸ்டிக் தானாகத் தோன்றும். நீ தள்ளும் திசையில் வீரர் நடந்து அங்கேயே திரும்புவார்.</string>
+    <string name="tutorial_joystick_2">மற்ற ஜாய்ஸ்டிக்கால் குறிவை</string>
+    <string name="tutorial_joystick_2_text">இரண்டாவது ஜாய்ஸ்டிக் இருந்தால் வீரர் ஒரு பக்கம் நடந்து வேறு பக்கம் பார்க்கலாம். சுடும் கேம்கள் இப்படித்தான் இயங்கும்.</string>
+    <string name="tutorial_animation">அசைவூட்டங்கள்</string>
+    <string name="tutorial_animation_summary">நடை, நிற்றல், தாக்குதல்</string>
+    <string name="tutorial_animation_1">அசைவூட்டத்தை இயக்கு</string>
+    <string name="tutorial_animation_1_text">அசைவூட்டங்கள் மாடலுடன் வரும். தொகுதியில் அசைவூட்டப் புலத்தைத் தட்டு: செயலி மாடலின் எல்லா அசைவூட்டங்களையும் கண்டறிந்து பட்டியலாகக் காட்டும்.</string>
+    <string name="tutorial_animation_2">பட்டியல் காலியா?</string>
+    <string name="tutorial_animation_2_text">அப்படியானால் மாடலில் அசைவூட்டம் இல்லை. அசைவூட்டங்களுடன் மீண்டும் ஏற்றுமதி செய், GLB சிறந்தது, பிறகு “%1$s” இல் கோப்பை மாற்று.</string>
+    <string name="tutorial_camera">கேமரா</string>
+    <string name="tutorial_camera_summary">வீரரைப் பின்தொடர், மேலிருந்து பார்</string>
+    <string name="tutorial_camera_1">வீரரைப் பின்தொடர்</string>
+    <string name="tutorial_camera_1_text">இந்தத் தொகுதியைத் தொடக்கத்தில் ஒரு முறை பயன்படுத்து. கேமரா வீரரின் பின்னால், எப்போதும் ஒரே பக்கத்தில், அல்லது அவர் கண்கள் வழியாகப் பார்க்கும்.</string>
+    <string name="tutorial_camera_2">மேலிருந்து</string>
+    <string name="tutorial_camera_2_text">பல அரீனா கேம்களின் காட்சி இது. பக்கவாட்டில் எவ்வளவு தெரியும் என்பதைச் சாய்வு முடிவு செய்யும்.</string>
+    <string name="tutorial_camera_3">கேமராவைத் திருப்ப விடு</string>
+    <string name="tutorial_camera_3_text">கேமில் விரல் அல்லது ஜாய்ஸ்டிக்கால் கேமராவைத் திருப்பலாம்.</string>
+    <string name="tutorial_beauty">அழகான கிராபிக்ஸ்</string>
+    <string name="tutorial_beauty_summary">ஒளி, நிழல், யதார்த்தம்</string>
+    <string name="tutorial_beauty_1">ஒளியும் நிழலும்</string>
+    <string name="tutorial_beauty_1_text">ஒளியின் பிரகாசமும் திசையும் காலை, நண்பகல் அல்லது மாலையை உருவாக்கும். மீதியைப் பொருத்தமான வானம் செய்யும்.</string>
+    <string name="tutorial_beauty_2">பாணியைத் தேர்ந்தெடு</string>
+    <string name="tutorial_beauty_2_text">“%1$s” பளிச்சென்று வேகமானது. “%2$s” உலோகம், பளபளப்பு, பிரதிபலிப்பைக் காட்டும். “%3$s” மிக அழகு, ஆனால் வலுவான ஃபோன் தேவை.</string>
+    <string name="tutorial_touch">சேகரி, மோது, தட்டு</string>
+    <string name="tutorial_touch_summary">பொருட்கள் சந்திக்கும்போது நடப்பது</string>
+    <string name="tutorial_touch_1">நாணயத்தை எடு</string>
+    <string name="tutorial_touch_1_text">சூத்திரத் திருத்தியில் “%1$s” ஐத் திற. “%2$s” குழுவில் “%3$s” உள்ளது. அதில் இரண்டு ID களை எழுது. வீரர் தொட்டதும் நாணயம் மறையும்.</string>
+    <string name="tutorial_touch_2">உலகிடம் மேலும் கேள்விகள்</string>
+    <string name="tutorial_touch_2_text">“%1$s” எதிரி அருகே உள்ளாரா என்று சொல்லும். “%2$s” பொருளைப் பொத்தானாக்கும். “%3$s” வீரர் குதிக்க முடியுமா என்று சொல்லும்.</string>
+    <string name="tutorial_help">ஏதாவது இயங்கவில்லையா?</string>
+    <string name="tutorial_help_summary">மிகப் பொதுவான சிக்கல்கள்</string>
+    <string name="tutorial_help_1">மாடலோ நிறமோ இல்லை</string>
+    <string name="tutorial_help_1_text">கோப்பு இல்லை என்று செயலி சொன்னால், அதே கோப்பை “%1$s” இல் சேர். மாடல் வெள்ளையாக இருந்தால் அதன் படங்கள் இல்லை. ஒரே GLB கோப்பே மிக எளிது.</string>
+    <string name="tutorial_help_2">வீரர் சுவரை ஊடுருவுகிறார்</string>
+    <string name="tutorial_help_2_text">சுவர்களுக்கு “%1$s” நடத்தை, வீரருக்கு “%2$s” தேவை. தொகுதியில் உள்ள ID திருத்தியில் உள்ளதுபோலவே எழுதப்பட்டதா என்றும் பார்.</string>
+    <string name="tutorial_help_3">கேம் மெதுவாக உள்ளது</string>
+    <string name="tutorial_help_3_text">“%1$s” கிராபிக்ஸைத் தேர்ந்து, நிழல்களை அணைத்து, குறைந்த முக்கோணங்கள் கொண்ட மாடல்களைப் பயன்படுத்து. தேவையற்ற பொருட்களை நீக்கு.</string>
+    <string name="tutorial_game">உன் முதல் 3D கேம்</string>
+    <string name="tutorial_game_summary">நீ மாற்றக்கூடிய முழு எடுத்துக்காட்டு</string>
+    <string name="tutorial_game_1">அதில் என்ன உள்ளது</string>
+    <string name="tutorial_game_1_text">ஜாய்ஸ்டிக் கொண்ட வீரர், குதிக்கப் பெட்டிகள், ஐந்து நாணயங்கள், மதிப்பெண். கீழே உள்ள பொத்தான் அதைப் புதிய திட்டமாக உருவாக்கும்.</string>
+    <string name="tutorial_game_2">உன்னுடையதாக்கு</string>
+    <string name="tutorial_game_2_text">முதலில் விளையாடு. பிறகு “%1$s” ஐத் திறந்து பெட்டிகளை நகர்த்து, நாணயங்களைச் சேர் அல்லது வீரருக்குப் பதில் உன் மாடலை வை. எப்படி இயங்குகிறது என்று தொகுதிகளைப் பார்.</string>
+</resources>

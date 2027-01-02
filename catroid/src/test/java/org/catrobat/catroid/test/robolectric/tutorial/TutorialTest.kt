@@ -40,6 +40,8 @@ import org.catrobat.catroid.three.SceneFile
 import org.catrobat.catroid.three.editor.EditorLook
 import org.catrobat.catroid.three.editor.EditorState
 import org.catrobat.catroid.three.model.Shape
+import org.catrobat.catroid.ui.BrickLayout
+import org.catrobat.catroid.ui.settingsfragments.SettingsFragment
 import org.catrobat.catroid.ui.tutorial.LESSONS
 import org.catrobat.catroid.ui.tutorial.LessonActivity
 import org.catrobat.catroid.ui.tutorial.TutorialActivity
@@ -73,6 +75,12 @@ class TutorialTest(private val language: String) {
         projectManager.currentProject = null
     }
 
+    private fun blocksIn(view: View): List<BrickLayout> = when (view) {
+        is BrickLayout -> listOf(view)
+        is ViewGroup -> (0 until view.childCount).flatMap { blocksIn(view.getChildAt(it)) }
+        else -> emptyList()
+    }
+
     private fun idle() = shadowOf(Looper.getMainLooper()).idle()
 
     private fun textsIn(view: View): List<String> = when (view) {
@@ -83,10 +91,12 @@ class TutorialTest(private val language: String) {
 
     @Test
     fun `every page of every lesson can be read`() {
-        RuntimeEnvironment.setQualifiers(language)
+        SettingsFragment.setLanguageSharedPreference(RuntimeEnvironment.getApplication(), language)
         LESSONS.forEach { lesson ->
             val intent = LessonActivity.intent(RuntimeEnvironment.getApplication(), lesson, true)
             val activity = Robolectric.buildActivity(LessonActivity::class.java, intent).setup().get()
+            assertEquals(language, activity.resources.configuration.locales[0].language)
+            val isRightToLeft = activity.resources.configuration.layoutDirection == View.LAYOUT_DIRECTION_RTL
             val pages = activity.findViewById<ViewPager2>(R.id.pages)
             lesson.pages.forEachIndexed { index, page ->
                 idle()
@@ -95,6 +105,8 @@ class TutorialTest(private val language: String) {
                 assertTrue(activity.getString(page.title) in texts)
                 texts.forEach { text -> assertFalse(text, text.any { it < ' ' && it != '\n' } || "%1$" in text || "%%" in text) }
                 assertEquals(page.bricks().size, pages.findViewById<ViewGroup>(R.id.bricks).childCount)
+                shadowOf(Looper.getMainLooper()).idleFor(Duration.ofSeconds(1))
+                blocksIn(pages).forEach { assertEquals(if (isRightToLeft) -1f else 1f, it.scaleX) }
                 val isLast = index == lesson.pages.lastIndex
                 assertEquals(isLast && lesson.action != null, activity.findViewById<View>(R.id.action).visibility == View.VISIBLE)
                 activity.findViewById<View>(R.id.next).performClick()
@@ -109,7 +121,7 @@ class TutorialTest(private val language: String) {
 
     @Test
     fun `the practice goes on when something was done and changes no project`() {
-        RuntimeEnvironment.setQualifiers(language)
+        SettingsFragment.setLanguageSharedPreference(RuntimeEnvironment.getApplication(), language)
         val project = Project(RuntimeEnvironment.getApplication(), "test").apply { directory = folder.root }
         projectManager.currentProject = project
         projectManager.currentlyEditedScene = project.defaultScene
@@ -170,6 +182,6 @@ class TutorialTest(private val language: String) {
     companion object {
         @JvmStatic
         @ParameterizedRobolectricTestRunner.Parameters(name = "{0}")
-        fun data() = listOf(arrayOf("en"), arrayOf("uk"), arrayOf("ar"))
+        fun data() = listOf(arrayOf("en"), arrayOf("uk"), arrayOf("ar"), arrayOf("de"), arrayOf("ja"), arrayOf("ta"), arrayOf("fa"), arrayOf("ur"), arrayOf("hi"))
     }
 }

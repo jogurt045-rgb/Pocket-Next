@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D ట్యుటోరియల్</string>
+    <string name="tutorial_intro">అడుగడుగునా 3D గేమ్‌లు చేయడం నేర్చుకో. మొదటి పాఠంతో మొదలుపెట్టు లేదా కావలసినది తెరువు.</string>
+    <string name="tutorial_progress">పూర్తయిన పాఠాలు: %1$d / %2$d</string>
+    <string name="tutorial_practice">3D ఎడిటర్‌లో సాధన చేయి</string>
+    <string name="tutorial_practice_summary">అన్నీ నువ్వే చేస్తావు, యాప్ తర్వాతి అడుగు చూపిస్తుంది. నీ ప్రాజెక్ట్‌లు అలాగే ఉంటాయి.</string>
+    <string name="tutorial_practice_title">సాధన</string>
+    <string name="tutorial_show_me">ఎలా చేయాలో చూపించు</string>
+    <string name="tutorial_page">అడుగు %1$d / %2$d</string>
+    <string name="tutorial_done">పాఠం పూర్తయింది</string>
+    <string name="tutorial_back">వెనుకకు</string>
+    <string name="tutorial_create_game">ఉదాహరణ గేమ్ సృష్టించు</string>
+    <string name="tutorial_game_error">ఉదాహరణ గేమ్‌ను సృష్టించలేకపోయాం.</string>
+    <string name="tutorial_close">సూచనలు మూసివేయి</string>
+    <string name="tutorial_guide_add">+ నొక్కి “%1$s” ఎంచుకో.</string>
+    <string name="tutorial_guide_look">చుట్టూ చూడు: ఘనం పక్కన ఒక వేలు లాగు.</string>
+    <string name="tutorial_guide_zoom">స్క్రీన్‌పై రెండు వేళ్లు ఉంచు. దగ్గరకు రావడానికి చాపు, దృశ్యం జరపడానికి రెండింటినీ కదిలించు.</string>
+    <string name="tutorial_guide_move">ఘనాన్ని నేలపై లాగు, లేదా దాని ఎరుపు లేదా నీలం బాణాన్ని లాగు.</string>
+    <string name="tutorial_guide_raise">ఇప్పుడు ఆకుపచ్చ బాణాన్ని లాగు: ఘనం పైకి వెళ్తుంది.</string>
+    <string name="tutorial_guide_turn">“%1$s” నొక్కి ఒక రంగు వలయాన్ని లాగు.</string>
+    <string name="tutorial_guide_size">“%1$s” నొక్కి ఘనాన్ని పైకి లేదా కిందికి లాగు.</string>
+    <string name="tutorial_guide_copy">కింద “%1$s” బటన్ నొక్కు. రెండో ఘనం కనిపిస్తుంది.</string>
+    <string name="tutorial_guide_exact">కింద పెన్సిల్ నొక్కు. “%1$s”లో “%2$s” ఎంచుకొని సేవ్ చేయి.</string>
+    <string name="tutorial_guide_undo">తప్పు జరిగిందా? పైన అన్‌డూ బాణం నొక్కు.</string>
+    <string name="tutorial_guide_end">శభాష్! ఇక నీ సొంత 3D ప్రపంచాన్ని కట్టవచ్చు. ఇక్కడే ఇంకా ప్రయత్నించు లేదా వెనుకకు వెళ్లు.</string>
+    <string name="tutorial_legend_undo">అన్‌డూ, రీడూ</string>
+    <string name="tutorial_legend_exact">ఖచ్చితమైన విలువలు</string>
+    <string name="tutorial_game_name">నా మొదటి 3D గేమ్</string>
+    <string name="tutorial_game_hero">హీరో</string>
+    <string name="tutorial_game_coins">నాణేలు</string>
+    <string name="tutorial_game_coin">నాణెం %1$d</string>
+    <string name="tutorial_game_box">పెట్టె %1$d</string>
+    <string name="tutorial_game_score">స్కోరు</string>
+    <string name="tutorial_game_note_start">వస్తువులను 3D ఎడిటర్‌లో ఉంచారు. ఈ బ్లాక్‌లు హీరోకు ప్రాణం పోస్తాయి.</string>
+    <string name="tutorial_game_note_jump">జాయ్‌స్టిక్ పక్కన నొక్కితే హీరో దూకుతాడు.</string>
+    <string name="tutorial_game_note_coin">హీరో నాణేన్ని తాకే వరకు ఆగుతుంది, తర్వాత నాణెం మాయమవుతుంది.</string>
+    <string name="tutorial_world">3D ప్రపంచం అంటే ఏమిటి?</string>
+    <string name="tutorial_world_summary">అక్షాలు, పరిమాణాలు, ఏది ఎక్కడ</string>
+    <string name="tutorial_world_1">ప్రతి చోటుకూ మూడు సంఖ్యలు</string>
+    <string name="tutorial_world_1_text">x కుడికి, y పైకి, z నీ వైపుకు వెళ్తాయి. y 0 ఉన్న చోటే నేల. ఎడిటర్ అంతటా x ఎరుపు, y ఆకుపచ్చ, z నీలం.</string>
+    <string name="tutorial_world_2">ఇది ఎంత పెద్దది?</string>
+    <string formatted="false" name="tutorial_world_2_text">గ్రిడ్‌లో ఒక గడి 1 యూనిట్. 100 % పరిమాణం ఉన్న ఘనం 2 యూనిట్లు. నీ మోడళ్లనూ సరిపెడతాం: ఫైల్‌లో ఏమున్నా, అతి పొడవైన వైపు 2 యూనిట్లు అవుతుంది.</string>
+    <string name="tutorial_world_3">ఎక్కడ దొరుకుతుంది</string>
+    <string name="tutorial_world_3_text">ప్రాజెక్ట్ తెరిచి పైన మూడు చుక్కలు నొక్కు. అక్కడ “%1$s”, “%2$s” ఉంటాయి. బ్లాక్‌లు “%3$s” వర్గంలో ఉన్నాయి.</string>
+    <string name="tutorial_files">మోడళ్ల దిగుమతి</string>
+    <string name="tutorial_files_summary">ప్రాజెక్ట్ ఫైళ్లలో GLB, GLTF, FBX, OBJ</string>
+    <string name="tutorial_files_1">ఏ ఫైళ్లు పనిచేస్తాయి?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX, OBJ. GLB అన్నిటికన్నా సులువు: ఆకారం, రంగులు, యానిమేషన్లు ఒకే ఫైల్‌లో. Blender, ఇంకా చాలా 3D ప్రోగ్రామ్‌లు దీన్ని ఎగుమతి చేస్తాయి.</string>
+    <string name="tutorial_files_2">ఫైల్ జోడించు</string>
+    <string name="tutorial_files_2_text">ప్రాజెక్ట్‌లో మూడు చుక్కలు, తర్వాత “%1$s”, తర్వాత “%2$s” నొక్కు. ఫోన్‌లోని మోడల్ ఎంచుకో.</string>
+    <string name="tutorial_files_3">చాలా ఫైళ్లు ఉన్న మోడళ్లు</string>
+    <string name="tutorial_files_3_text">GLTF, OBJ మోడళ్లతో తరచుగా .bin, .mtl, చిత్రాల వంటి ఫైళ్లు వస్తాయి. అన్నీ కలిపి ఎంచుకో: మొదటిదాన్ని నొక్కి పట్టి, మిగతావి నొక్కు. అవి లేకపోతే మోడల్‌కు రంగులు ఉండవు లేదా తెరుచుకోదు.</string>
+    <string name="tutorial_files_4">ప్రతి ఫైల్‌కు ID ఉంటుంది</string>
+    <string name="tutorial_files_4_text">ID అంటే బ్లాక్‌లు ఫైల్‌ను కనుగొనే చిన్న పేరు, ఉదా. “హీరో”. ID మార్చడానికి లేదా కాపీ చేయడానికి ఫైల్ నొక్కు.</string>
+    <string name="tutorial_files_5">మోడల్ మెరుగైన రూపం</string>
+    <string name="tutorial_files_5_text">ఫైల్ నొక్కి “%1$s” ఎంచుకో. ID అలాగే ఉంటుంది, కాబట్టి కొత్త మోడల్ అన్నిచోట్లా కనిపిస్తుంది, ఏ బ్లాక్ మార్చాల్సిన పనిలేదు.</string>
+    <string name="tutorial_editor">3D ఎడిటర్</string>
+    <string name="tutorial_editor_summary">తెరువు, వస్తువులు జోడించు, చుట్టూ చూడు</string>
+    <string name="tutorial_editor_1">ఎడిటర్ తెరువు</string>
+    <string name="tutorial_editor_1_text">ప్రాజెక్ట్‌లో మూడు చుక్కలు, తర్వాత “%1$s” నొక్కు. ప్రతి సన్నివేశానికి సొంత 3D ప్రపంచం ఉంది. సేవ్ చేయనక్కర్లేదు: ఎడిటర్ నుంచి బయటకు వస్తే అదే సేవ్ అవుతుంది.</string>
+    <string name="tutorial_editor_2">వస్తువు జోడించు</string>
+    <string name="tutorial_editor_2_text">+ నొక్కు. జాబితా పైన ప్రాజెక్ట్ ఫైళ్లలోని మోడళ్లు, కింద సాధారణ ఆకారాలు: “%1$s”, “%2$s”, “%3$s”, “%4$s”, “%5$s”.</string>
+    <string name="tutorial_editor_3">చుట్టూ చూడు</string>
+    <string name="tutorial_editor_3_text">దృశ్యం తిప్పడానికి ఖాళీ చోట ఒక వేలు లాగు.</string>
+    <string name="tutorial_editor_4">దగ్గరగా, దూరంగా</string>
+    <string name="tutorial_editor_4_text">దగ్గరకు రావడానికి రెండు వేళ్లు చాపు, దూరం వెళ్లడానికి దగ్గర చేయి. దృశ్యం జరపడానికి రెండింటినీ కలిపి కదిలించు.</string>
+    <string name="tutorial_editor_5">వస్తువును ఎంచుకో</string>
+    <string name="tutorial_editor_5_text">వస్తువును నొక్కితే పసుపు ఫ్రేమ్ వస్తుంది. దాగి ఉన్నా, దూరంగా ఉన్నా, పైన ఎడమవైపు పేరు నొక్కి జాబితాలో ఎంచుకో. దృశ్యం అక్కడికి వెళ్తుంది.</string>
+    <string name="tutorial_place">వేళ్లతో వస్తువులు ఉంచు</string>
+    <string name="tutorial_place_summary">జరుపు, తిప్పు, పరిమాణం, కాపీ</string>
+    <string name="tutorial_place_1">జరుపు</string>
+    <string name="tutorial_place_1_text">ఎంచుకున్న వస్తువును లాగితే నేలపై జారుతుంది. బాణం దాన్ని ఒకే దిశలో కదిలిస్తుంది. ఆకుపచ్చ బాణం దాన్ని ఎత్తుతుంది.</string>
+    <string name="tutorial_place_2">తిప్పు</string>
+    <string name="tutorial_place_2_text">“%1$s” నొక్కి వలయాన్ని లాగు. లేదా వస్తువునే పక్కకు లాగు, పళ్లెంపై ఉన్నట్టు తిరుగుతుంది.</string>
+    <string name="tutorial_place_3">పరిమాణం మార్చు</string>
+    <string name="tutorial_place_3_text">“%1$s” నొక్కి, పెద్దది చేయడానికి వస్తువును పైకి, చిన్నది చేయడానికి కిందికి లాగు.</string>
+    <string name="tutorial_place_4">ఉపయోగకరమైన బటన్లు</string>
+    <string name="tutorial_place_4_text">ఈ బటన్లు ఎడిటర్ కింద, అన్‌డూ బాణాలు పైన ఉన్నాయి.</string>
+    <string name="tutorial_place_5">వేగంగా కట్టు</string>
+    <string name="tutorial_place_5_text">ఒక చెట్టు లేదా గోడ ముక్క చేసి కాపీ చేయి. గ్రిడ్ ఆన్‌లో ఉంటే ముక్కలు సరిగ్గా అమరుతాయి. చాలా సూక్ష్మ కదలికలకు గ్రిడ్ ఆపు.</string>
+    <string name="tutorial_exact">పేర్లు, రంగులు, ప్రవర్తన</string>
+    <string name="tutorial_exact_summary">పెన్సిల్ వెనుక ఉన్నవన్నీ</string>
+    <string name="tutorial_exact_1">పెన్సిల్</string>
+    <string name="tutorial_exact_1_text">వస్తువును ఎంచుకొని పెన్సిల్ నొక్కు. ఇక్కడ ఖచ్చితమైన చోటు, తిప్పుడు, పరిమాణం రాసి, మొదటి నుంచి నడిచే యానిమేషన్ ఎంచుకోవచ్చు.</string>
+    <string name="tutorial_exact_2">మంచి పేరు పెట్టు</string>
+    <string name="tutorial_exact_2_text">వస్తువు ID బ్లాక్‌లకు దాని పేరు. “ఘనం 7” కన్నా “హీరో” లేదా “తలుపు 1” గుర్తుంచుకోవడం సులువు. రెండు వస్తువులకు ఒకే ID ఉండకూడదు.</string>
+    <string name="tutorial_exact_3">రంగు</string>
+    <string name="tutorial_exact_3_text">రంగు మొత్తం వస్తువుకు అద్దుకుంటుంది. తెలుపు మోడల్‌ను చేసినట్టే చూపిస్తుంది.</string>
+    <string name="tutorial_exact_4">ప్రవర్తన</string>
+    <string name="tutorial_exact_4_text">“%1$s”: ఇతరులను ఆపే గోడ లేదా నేల. “%2$s”: పడిపోయే, గట్టి వస్తువులు ఆపే హీరో. “%3$s”: నాణేలు, అలంకరణ.</string>
+    <string name="tutorial_view">ప్రారంభ దృశ్యం, ఆకాశం</string>
+    <string name="tutorial_view_summary">మొదట కనిపించేది</string>
+    <string name="tutorial_view_1">కెమెరా ఎక్కడ మొదలవుతుంది</string>
+    <string name="tutorial_view_1_text">నచ్చే వరకు దృశ్యం తిప్పు. తర్వాత ఎడిటర్‌లో మూడు చుక్కలు, “%1$s” నొక్కు. గేమ్ సరిగ్గా అలాగే మొదలవుతుంది. “%2$s” నిన్ను మళ్లీ అక్కడికే తెస్తుంది.</string>
+    <string name="tutorial_view_2">ఆకాశం</string>
+    <string name="tutorial_view_2_text">అదే మెనూలో “%1$s” ఉంది. ఆకాశం లేకపోతే 3D వస్తువుల వెనుక సన్నివేశ నేపథ్యం కనిపిస్తుంది, కాబట్టి నీదే గీసుకోవచ్చు.</string>
+    <string name="tutorial_blocks">3D బ్లాక్‌లు, ID</string>
+    <string name="tutorial_blocks_summary">బ్లాక్‌లు వస్తువులను ఎలా కనుగొంటాయి</string>
+    <string name="tutorial_blocks_1">ఎడిటర్, బ్లాక్‌లు కలిసి పనిచేస్తాయి</string>
+    <string name="tutorial_blocks_1_text">సన్నివేశం మొదలవగానే ఎడిటర్‌లోనివన్నీ అక్కడ ఉంటాయి. వస్తువుతో ఏదైనా చేయడానికి దాని ID బ్లాక్‌లో రాయి.</string>
+    <string name="tutorial_blocks_2">తర్వాత కనిపించే వస్తువులు</string>
+    <string name="tutorial_blocks_2_text">ఈ బ్లాక్‌లతో గేమ్ నడుస్తుండగా శత్రువుల వంటి వస్తువులు జోడించవచ్చు. మొదటి బ్లాక్ ప్రాజెక్ట్ ఫైల్ మోడల్ చూపిస్తుంది: అందులో ఫైల్ ID రాయి.</string>
+    <string name="tutorial_blocks_3">కంటితో చూసి చోటు ఎంచుకో</string>
+    <string name="tutorial_blocks_3_text">సంఖ్యలు ఊహించనక్కర్లేదు. ఈ బ్లాక్‌లలో ఒకదానిలో x, y లేదా z నొక్కి “%1$s” ఎంచుకో. వస్తువును కావలసిన చోటికి జరిపి పైన కుడివైపు నిర్ధారించు. బ్లాక్ సంఖ్యలు తీసుకుంటుంది.</string>
+    <string name="tutorial_motion">కదలిక, భౌతికశాస్త్రం</string>
+    <string name="tutorial_motion_summary">జారు, తిరుగు, పడు, దూకు</string>
+    <string name="tutorial_motion_1">వస్తువులను కదిలించు</string>
+    <string name="tutorial_motion_1_text">లిఫ్ట్ లేదా తలుపు కొన్ని సెకన్లలో కొత్త చోటికి జారుతుంది. “%1$s” వస్తువు చూసే వైపు వెళ్తుంది. “%2$s”ను లూప్‌లో పెడితే నాణెం తిరుగుతుంది.</string>
+    <string name="tutorial_motion_2">పడటం, దూకడం</string>
+    <string name="tutorial_motion_2_text">హీరోకు “%1$s” ప్రవర్తన, నేలలకు, పెట్టెలకు “%2$s” కావాలి. ఏదైనా మీద నిలబడితేనే హీరో దూకుతాడు. y 0 కన్నా కిందికి ఏదీ పడదు.</string>
+    <string name="tutorial_joystick">జాయ్‌స్టిక్</string>
+    <string name="tutorial_joystick_summary">నడక, గురి</string>
+    <string name="tutorial_joystick_1">నడక</string>
+    <string name="tutorial_joystick_1_text">ఒక బ్లాక్ చాలు, మొదట ఒక్కసారే, లూప్‌లో వద్దు. జాయ్‌స్టిక్ తానే కనిపిస్తుంది. నువ్వు నెట్టే వైపు హీరో నడిచి అటే తిరుగుతాడు.</string>
+    <string name="tutorial_joystick_2">మరో జాయ్‌స్టిక్‌తో గురి</string>
+    <string name="tutorial_joystick_2_text">రెండో జాయ్‌స్టిక్‌తో హీరో ఒక వైపు నడుస్తూ మరో వైపు చూడగలడు. షూటర్ గేమ్‌లు ఇలాగే పనిచేస్తాయి.</string>
+    <string name="tutorial_animation">యానిమేషన్లు</string>
+    <string name="tutorial_animation_summary">నడక, నిలబడటం, దాడి</string>
+    <string name="tutorial_animation_1">యానిమేషన్ నడిపించు</string>
+    <string name="tutorial_animation_1_text">యానిమేషన్లు మోడల్‌తో వస్తాయి. బ్లాక్‌లో యానిమేషన్ గడి నొక్కు: యాప్ మోడల్ యానిమేషన్లన్నీ కనుగొని జాబితాగా చూపిస్తుంది.</string>
+    <string name="tutorial_animation_2">జాబితా ఖాళీగా ఉందా?</string>
+    <string name="tutorial_animation_2_text">అంటే మోడల్‌లో యానిమేషన్లు లేవు. యానిమేషన్లతో మళ్లీ ఎగుమతి చేయి, GLB ఉత్తమం, తర్వాత “%1$s”లో ఫైల్ మార్చు.</string>
+    <string name="tutorial_camera">కెమెరా</string>
+    <string name="tutorial_camera_summary">హీరోను అనుసరించు, పై నుంచి చూడు</string>
+    <string name="tutorial_camera_1">హీరోను అనుసరించు</string>
+    <string name="tutorial_camera_1_text">ఈ బ్లాక్‌ను మొదట ఒకసారి వాడు. కెమెరా హీరో వెనుక, ఎప్పుడూ ఒకే వైపు ఉంటుంది, లేదా హీరో కళ్లతో చూస్తుంది.</string>
+    <string name="tutorial_camera_2">పై నుంచి</string>
+    <string name="tutorial_camera_2_text">చాలా అరీనా గేమ్‌లు ఇలాగే కనిపిస్తాయి. పక్క నుంచి ఎంత కనిపించాలో వంపు నిర్ణయిస్తుంది.</string>
+    <string name="tutorial_camera_3">కెమెరా తిప్పనివ్వు</string>
+    <string name="tutorial_camera_3_text">గేమ్‌లో వేలితో లేదా జాయ్‌స్టిక్‌తో కెమెరా తిప్పవచ్చు.</string>
+    <string name="tutorial_beauty">అందమైన గ్రాఫిక్స్</string>
+    <string name="tutorial_beauty_summary">వెలుగు, నీడలు, వాస్తవికత</string>
+    <string name="tutorial_beauty_1">వెలుగు, నీడలు</string>
+    <string name="tutorial_beauty_1_text">వెలుగు ప్రకాశం, దిశ ఉదయం, మధ్యాహ్నం లేదా సాయంత్రాన్ని సృష్టిస్తాయి. మిగతాది సరిపోయే ఆకాశం చేస్తుంది.</string>
+    <string name="tutorial_beauty_2">శైలి ఎంచుకో</string>
+    <string name="tutorial_beauty_2_text">“%1$s” ప్రకాశవంతం, వేగం. “%2$s” లోహం, మెరుపు, ప్రతిబింబాలు చూపిస్తుంది. “%3$s” అన్నిటికన్నా అందం, కానీ బలమైన ఫోన్ కావాలి.</string>
+    <string name="tutorial_touch">సేకరించు, తగులు, నొక్కు</string>
+    <string name="tutorial_touch_summary">వస్తువులు కలిసినప్పుడు ఏమవుతుంది</string>
+    <string name="tutorial_touch_1">నాణెం తీసుకో</string>
+    <string name="tutorial_touch_1_text">ఫార్ములా ఎడిటర్‌లో “%1$s” తెరువు. “%2$s” సమూహంలో “%3$s” ఉంది. అందులో రెండు ID లు రాయి. హీరో తాకగానే నాణెం మాయమవుతుంది.</string>
+    <string name="tutorial_touch_2">ప్రపంచానికి మరిన్ని ప్రశ్నలు</string>
+    <string name="tutorial_touch_2_text">“%1$s” శత్రువు దగ్గర ఉన్నాడా అని చెబుతుంది. “%2$s” వస్తువును బటన్ చేస్తుంది. “%3$s” హీరో దూకగలడా అని చెబుతుంది.</string>
+    <string name="tutorial_help">ఏదైనా పనిచేయడం లేదా?</string>
+    <string name="tutorial_help_summary">అతి సాధారణ సమస్యలు</string>
+    <string name="tutorial_help_1">మోడల్ లేదా రంగులు లేవు</string>
+    <string name="tutorial_help_1_text">ఫైల్ లేదని యాప్ చెబితే, సరిగ్గా అదే ఫైల్‌ను “%1$s”కు జోడించు. మోడల్ తెల్లగా ఉంటే దాని చిత్రాలు లేవు. ఒకే GLB ఫైల్ అన్నిటికన్నా సులువు.</string>
+    <string name="tutorial_help_2">హీరో గోడల గుండా వెళ్తున్నాడు</string>
+    <string name="tutorial_help_2_text">గోడలకు “%1$s” ప్రవర్తన, హీరోకు “%2$s” కావాలి. బ్లాక్‌లో ID ఎడిటర్‌లో ఉన్నట్టే రాశావో లేదో కూడా చూడు.</string>
+    <string name="tutorial_help_3">గేమ్ నెమ్మదిగా ఉంది</string>
+    <string name="tutorial_help_3_text">“%1$s” గ్రాఫిక్స్ ఎంచుకో, నీడలు ఆపు, తక్కువ త్రిభుజాల మోడళ్లు వాడు. ఇక అక్కర్లేని వస్తువులు తీసేయి.</string>
+    <string name="tutorial_game">నీ మొదటి 3D గేమ్</string>
+    <string name="tutorial_game_summary">నువ్వు మార్చగల పూర్తి ఉదాహరణ</string>
+    <string name="tutorial_game_1">అందులో ఏముంది</string>
+    <string name="tutorial_game_1_text">జాయ్‌స్టిక్ ఉన్న హీరో, దూకడానికి పెట్టెలు, ఐదు నాణేలు, స్కోరు. కింది బటన్ దీన్ని కొత్త ప్రాజెక్ట్‌గా సృష్టిస్తుంది.</string>
+    <string name="tutorial_game_2">దాన్ని నీదిగా చేసుకో</string>
+    <string name="tutorial_game_2_text">ముందు ఆడు. తర్వాత “%1$s” తెరిచి పెట్టెలు జరుపు, నాణేలు జోడించు లేదా హీరో బదులు నీ మోడల్ పెట్టు. ఎలా పనిచేస్తుందో బ్లాక్‌లు చూడు.</string>
+</resources>

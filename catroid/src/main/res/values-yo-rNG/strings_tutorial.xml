@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">Ẹ̀kọ́ 3D</string>
+    <string name="tutorial_intro">Kọ́ bí a ṣe ń ṣe eré 3D ní ìgbésẹ̀-ìgbésẹ̀. Bẹ̀rẹ̀ pẹ̀lú ẹ̀kọ́ àkọ́kọ́ tàbí ṣí èyí tí o nílò.</string>
+    <string name="tutorial_progress">Ẹ̀kọ́ tó ti parí: %1$d nínú %2$d</string>
+    <string name="tutorial_practice">Ṣe ìdánrawò nínú olóòtú 3D</string>
+    <string name="tutorial_practice_summary">Ìwọ fúnra rẹ ni o ń ṣe gbogbo rẹ̀, áàpù sì ń fi ìgbésẹ̀ tó kàn hàn. Àwọn iṣẹ́ rẹ wà bí wọ́n ṣe wà.</string>
+    <string name="tutorial_practice_title">Ìdánrawò</string>
+    <string name="tutorial_show_me">Fi bí a ṣe ń ṣe é hàn mí</string>
+    <string name="tutorial_page">Ìgbésẹ̀ %1$d nínú %2$d</string>
+    <string name="tutorial_done">Ẹ̀kọ́ ti parí</string>
+    <string name="tutorial_back">Padà</string>
+    <string name="tutorial_create_game">Ṣẹ̀dá eré àpẹẹrẹ</string>
+    <string name="tutorial_game_error">A kò lè ṣẹ̀dá eré àpẹẹrẹ.</string>
+    <string name="tutorial_close">Pa àwọn ìmọ̀ràn dé</string>
+    <string name="tutorial_guide_add">Tẹ + kí o sì yan “%1$s”.</string>
+    <string name="tutorial_guide_look">Wo àyíká: fa ìka kan lẹ́gbẹ̀ẹ́ kúbù náà.</string>
+    <string name="tutorial_guide_zoom">Fi ìka méjì sí ojú ìbòjú. Tẹ́ wọn láti súnmọ́, gbé méjèèjì láti yí ìwò padà.</string>
+    <string name="tutorial_guide_move">Fa kúbù lórí ilẹ̀, tàbí fa ọfà rẹ̀ pupa tàbí búlúù.</string>
+    <string name="tutorial_guide_raise">Nísinsìnyí fa ọfà aláwọ̀ ewé: kúbù ń lọ sókè.</string>
+    <string name="tutorial_guide_turn">Tẹ “%1$s” kí o sì fa ọ̀kan nínú àwọn òrùka aláwọ̀.</string>
+    <string name="tutorial_guide_size">Tẹ “%1$s” kí o sì fa kúbù sókè tàbí sísàlẹ̀.</string>
+    <string name="tutorial_guide_copy">Tẹ bọ́tìnì “%1$s” nísàlẹ̀. Kúbù kejì yóò hàn.</string>
+    <string name="tutorial_guide_exact">Tẹ pẹ́ńsù nísàlẹ̀. Ní “%1$s” yan “%2$s” kí o sì fi pamọ́.</string>
+    <string name="tutorial_guide_undo">O ṣe àṣìṣe? Tẹ ọfà ìdápadà lókè.</string>
+    <string name="tutorial_guide_end">O ṣe dáadáa! Ní báyìí o lè kọ́ ayé 3D tìrẹ. Tún gbìyànjú níhìn-ín tàbí padà.</string>
+    <string name="tutorial_legend_undo">Dá padà àti tún ṣe</string>
+    <string name="tutorial_legend_exact">Iye gan-an</string>
+    <string name="tutorial_game_name">Eré 3D mi àkọ́kọ́</string>
+    <string name="tutorial_game_hero">Akọni</string>
+    <string name="tutorial_game_coins">Owó ẹyọ</string>
+    <string name="tutorial_game_coin">Owó ẹyọ %1$d</string>
+    <string name="tutorial_game_box">Àpótí %1$d</string>
+    <string name="tutorial_game_score">Àmì</string>
+    <string name="tutorial_game_note_start">A gbé àwọn ohun náà sí inú olóòtú 3D. Àwọn búlọ́ọ̀kù wọ̀nyí ń fún akọni ní ẹ̀mí.</string>
+    <string name="tutorial_game_note_jump">Títẹ ẹ̀gbẹ́ ọ̀pá ìdarí ń mú kí akọni fò.</string>
+    <string name="tutorial_game_note_coin">Ó ń dúró títí akọni yóò fi kan owó ẹyọ, lẹ́yìn náà owó ẹyọ á pòórá.</string>
+    <string name="tutorial_world">Kí ni ayé 3D?</string>
+    <string name="tutorial_world_summary">Ọ̀pá ìwọ̀n, ìtóbi àti ibi tí ohun gbogbo wà</string>
+    <string name="tutorial_world_1">Nọ́ńbà mẹ́ta fún ibi kọ̀ọ̀kan</string>
+    <string name="tutorial_world_1_text">x ń lọ sí ọ̀tún, y sókè, z sọ́dọ̀ rẹ. Ilẹ̀ wà níbi tí y jẹ́ 0. Nínú olóòtú, x jẹ́ pupa, y ewé, z búlúù.</string>
+    <string name="tutorial_world_2">Báwo ló ṣe tóbi tó?</string>
+    <string formatted="false" name="tutorial_world_2_text">Onígun kan nínú àwọ̀n jẹ́ ìwọ̀n 1. Kúbù onítóbi 100 % jẹ́ ìwọ̀n 2. A tún ń mú àwọn àwòṣe rẹ bára mu: ẹ̀gbẹ́ tó gùn jù á di ìwọ̀n 2, ohun yòówù tó wà nínú fáìlì.</string>
+    <string name="tutorial_world_3">Ibi tí o ti lè rí i</string>
+    <string name="tutorial_world_3_text">Ṣí iṣẹ́ kan kí o sì tẹ àmì mẹ́ta lókè. “%1$s” àti “%2$s” wà níbẹ̀. Àwọn búlọ́ọ̀kù wà nínú ẹ̀ka “%3$s”.</string>
+    <string name="tutorial_files">Mú àwòṣe wọlé</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX àti OBJ nínú fáìlì iṣẹ́</string>
+    <string name="tutorial_files_1">Fáìlì wo ló ń ṣiṣẹ́?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX àti OBJ. GLB ló rọrùn jù: ìrísí, àwọ̀ àti ìṣípòpadà wà nínú fáìlì kan. Blender àti ọ̀pọ̀ ètò 3D mìíràn lè gbé e jáde.</string>
+    <string name="tutorial_files_2">Fi fáìlì kún un</string>
+    <string name="tutorial_files_2_text">Nínú iṣẹ́ tẹ àmì mẹ́ta, lẹ́yìn náà “%1$s”, lẹ́yìn náà “%2$s”. Yan àwòṣe lórí fóònù rẹ.</string>
+    <string name="tutorial_files_3">Àwòṣe oní fáìlì púpọ̀</string>
+    <string name="tutorial_files_3_text">Àwòṣe GLTF àti OBJ sábà máa ń ní fáìlì mìíràn, bíi .bin, .mtl àti àwòrán. Yan gbogbo wọn papọ̀: di àkọ́kọ́ mú, lẹ́yìn náà tẹ àwọn yòókù. Láìsí wọn àwòṣe kò ní àwọ̀ tàbí kò ní ṣí.</string>
+    <string name="tutorial_files_4">Fáìlì kọ̀ọ̀kan ní ID</string>
+    <string name="tutorial_files_4_text">ID ni orúkọ kúkúrú tí búlọ́ọ̀kù fi ń rí fáìlì, bíi “akọni”. Tẹ fáìlì láti yí ID rẹ̀ padà tàbí ṣe ẹ̀dà rẹ̀.</string>
+    <string name="tutorial_files_5">Ẹ̀yà àwòṣe tó dára jù</string>
+    <string name="tutorial_files_5_text">Tẹ fáìlì kí o sì yan “%1$s”. ID kò yí padà, nítorí náà àwòṣe tuntun ń hàn níbi gbogbo, o kò ní láti yí búlọ́ọ̀kù kankan padà.</string>
+    <string name="tutorial_editor">Olóòtú 3D</string>
+    <string name="tutorial_editor_summary">Ṣíṣí, fífi ohun kún un àti wíwo àyíká</string>
+    <string name="tutorial_editor_1">Ṣí olóòtú</string>
+    <string name="tutorial_editor_1_text">Nínú iṣẹ́ tẹ àmì mẹ́ta, lẹ́yìn náà “%1$s”. Ìran kọ̀ọ̀kan ní ayé 3D tirẹ̀. Kò sí ìdí láti fi pamọ́: ó ń ṣẹlẹ̀ nígbà tí o bá jáde nínú olóòtú.</string>
+    <string name="tutorial_editor_2">Fi ohun kan kún un</string>
+    <string name="tutorial_editor_2_text">Tẹ +. Ní orí àtòkọ ni àwọn àwòṣe rẹ láti inú fáìlì iṣẹ́, nísàlẹ̀ ni àwọn ìrísí rírọrùn: “%1$s”, “%2$s”, “%3$s”, “%4$s” àti “%5$s”.</string>
+    <string name="tutorial_editor_3">Wo àyíká</string>
+    <string name="tutorial_editor_3_text">Fa ìka kan lórí ibi òfìfo láti yí ìwò ká.</string>
+    <string name="tutorial_editor_4">Súnmọ́ àti jìnnà</string>
+    <string name="tutorial_editor_4_text">Tẹ́ ìka méjì láti súnmọ́, pa wọ́n pọ̀ láti jìnnà. Gbé méjèèjì papọ̀ láti sún ìwò.</string>
+    <string name="tutorial_editor_5">Yan ohun kan</string>
+    <string name="tutorial_editor_5_text">Tẹ ohun kan, yóò ní férémù yẹ́lò. Bí ó bá farapamọ́ tàbí jìnnà, tẹ orúkọ lókè ní òsì kí o yan án nínú àtòkọ. Ìwò á lọ síbẹ̀.</string>
+    <string name="tutorial_place">Fi ìka gbé àwọn ohun kalẹ̀</string>
+    <string name="tutorial_place_summary">Sún, yí, yí ìtóbi padà, ṣe ẹ̀dà</string>
+    <string name="tutorial_place_1">Sún</string>
+    <string name="tutorial_place_1_text">Fa ohun tí o yàn, yóò yọ̀ lórí ilẹ̀. Ọfà ń sún un sí ọ̀nà kan ṣoṣo. Ọfà aláwọ̀ ewé ń gbé e sókè.</string>
+    <string name="tutorial_place_2">Yí</string>
+    <string name="tutorial_place_2_text">Tẹ “%1$s” kí o sì fa òrùka kan. Tàbí fa ohun náà fúnra rẹ̀ sí ẹ̀gbẹ́, yóò yí bí ẹni pé ó wà lórí àwo.</string>
+    <string name="tutorial_place_3">Yí ìtóbi padà</string>
+    <string name="tutorial_place_3_text">Tẹ “%1$s” kí o sì fa ohun sókè láti mú un tóbi, sísàlẹ̀ láti mú un kéré.</string>
+    <string name="tutorial_place_4">Àwọn bọ́tìnì tó wúlò</string>
+    <string name="tutorial_place_4_text">Àwọn bọ́tìnì wọ̀nyí wà nísàlẹ̀ olóòtú, àwọn ọfà ìdápadà wà lókè.</string>
+    <string name="tutorial_place_5">Kọ́ kíákíá</string>
+    <string name="tutorial_place_5_text">Ṣe igi kan tàbí ègé ògiri kí o sì ṣe ẹ̀dà rẹ̀. Bí àwọ̀n bá wà ní títàn, àwọn ègé á bára mu gẹ́lẹ́. Pa àwọ̀n fún ìṣípòpadà kékeré gan-an.</string>
+    <string name="tutorial_exact">Orúkọ, àwọ̀ àti ìwà</string>
+    <string name="tutorial_exact_summary">Gbogbo ohun tó wà lẹ́yìn pẹ́ńsù</string>
+    <string name="tutorial_exact_1">Pẹ́ńsù</string>
+    <string name="tutorial_exact_1_text">Yan ohun kan kí o sì tẹ pẹ́ńsù. Níhìn-ín ni o ti ń kọ ipò, yíyí àti ìtóbi gan-an, tí o sì ń yan ìṣípòpadà tó ń bẹ̀rẹ̀ láti ìbẹ̀rẹ̀.</string>
+    <string name="tutorial_exact_2">Fún un ní orúkọ rere</string>
+    <string name="tutorial_exact_2_text">ID ohun kan ni orúkọ rẹ̀ fún àwọn búlọ́ọ̀kù. “akọni” tàbí “ilẹ̀kùn 1” rọrùn láti rántí ju “kúbù 7” lọ. Ohun méjì kò lè ní ID kan náà.</string>
+    <string name="tutorial_exact_3">Àwọ̀</string>
+    <string name="tutorial_exact_3_text">Àwọ̀ ń kun gbogbo ohun náà. Funfun ń fi àwòṣe hàn bí a ṣe ṣe é.</string>
+    <string name="tutorial_exact_4">Ìwà</string>
+    <string name="tutorial_exact_4_text">“%1$s”: ògiri tàbí ilẹ̀ tó ń dá àwọn mìíràn dúró. “%2$s”: akọni, tó ń ṣubú tí ohun líle sì ń dá dúró. “%3$s”: owó ẹyọ àti ọ̀ṣọ́.</string>
+    <string name="tutorial_view">Ìwò ìbẹ̀rẹ̀ àti ojú ọ̀run</string>
+    <string name="tutorial_view_summary">Ohun tí a kọ́kọ́ rí</string>
+    <string name="tutorial_view_1">Ibi tí kámẹ́rà ti ń bẹ̀rẹ̀</string>
+    <string name="tutorial_view_1_text">Yí ìwò títí yóò fi wù ọ́. Lẹ́yìn náà tẹ àmì mẹ́ta nínú olóòtú àti “%1$s”. Eré ń bẹ̀rẹ̀ bẹ́ẹ̀ gẹ́lẹ́. “%2$s” ń mú ọ padà síbẹ̀.</string>
+    <string name="tutorial_view_2">Ojú ọ̀run</string>
+    <string name="tutorial_view_2_text">Nínú àkójọ kan náà ni “%1$s” wà. Láìsí ojú ọ̀run, o ń rí ẹ̀yìn ìran lẹ́yìn àwọn ohun 3D, nítorí náà o tún lè ya tìrẹ.</string>
+    <string name="tutorial_blocks">Búlọ́ọ̀kù 3D àti ID</string>
+    <string name="tutorial_blocks_summary">Bí búlọ́ọ̀kù ṣe ń rí àwọn ohun</string>
+    <string name="tutorial_blocks_1">Olóòtú àti búlọ́ọ̀kù ń ṣiṣẹ́ papọ̀</string>
+    <string name="tutorial_blocks_1_text">Gbogbo ohun inú olóòtú wà níbẹ̀ ní kété tí ìran bá bẹ̀rẹ̀. Láti fi ohun kan ṣe nǹkan, kọ ID rẹ̀ sínú búlọ́ọ̀kù.</string>
+    <string name="tutorial_blocks_2">Àwọn ohun tó ń hàn lẹ́yìn náà</string>
+    <string name="tutorial_blocks_2_text">Pẹ̀lú àwọn búlọ́ọ̀kù wọ̀nyí o ń fi ohun kún un nígbà eré, bíi ọ̀tá. Búlọ́ọ̀kù àkọ́kọ́ ń fi àwòṣe láti inú fáìlì iṣẹ́ hàn: kọ ID fáìlì sínú rẹ̀.</string>
+    <string name="tutorial_blocks_3">Fi ojú yan ibi</string>
+    <string name="tutorial_blocks_3_text">O kò ní láti méfò nọ́ńbà. Tẹ x, y tàbí z nínú ọ̀kan lára àwọn búlọ́ọ̀kù wọ̀nyí kí o yan “%1$s”. Sún ohun síbi tí o fẹ́ kí o sì jẹ́rìí lókè ní ọ̀tún. Búlọ́ọ̀kù á gba àwọn nọ́ńbà náà.</string>
+    <string name="tutorial_motion">Ìṣípòpadà àti físíìsì</string>
+    <string name="tutorial_motion_summary">Yíyọ̀, yíyí, ṣíṣubú, fífò</string>
+    <string name="tutorial_motion_1">Mú kí àwọn ohun máa rìn</string>
+    <string name="tutorial_motion_1_text">Ẹ̀rọ agbéniròkè tàbí ilẹ̀kùn ń yọ̀ sí ibi tuntun ní ìṣẹ́jú àáyá díẹ̀. “%1$s” ń lọ síbi tí ohun náà ń wò. Fi “%2$s” sínú àtúnṣe, owó ẹyọ á máa yí.</string>
+    <string name="tutorial_motion_2">Ṣíṣubú àti fífò</string>
+    <string name="tutorial_motion_2_text">Akọni nílò ìwà “%1$s”, ilẹ̀ àti àpótí nílò “%2$s”. Akọni ń fò nígbà tó bá dúró lórí nǹkan nìkan. Kò sí ohun tó ń ṣubú sísàlẹ̀ y 0.</string>
+    <string name="tutorial_joystick">Ọ̀pá ìdarí</string>
+    <string name="tutorial_joystick_summary">Rírìn àti fífojúsùn</string>
+    <string name="tutorial_joystick_1">Rírìn</string>
+    <string name="tutorial_joystick_1_text">Búlọ́ọ̀kù kan tó, lẹ́ẹ̀kan ní ìbẹ̀rẹ̀, kì í ṣe nínú àtúnṣe. Ọ̀pá ìdarí ń hàn fúnra rẹ̀. Akọni ń rìn síbi tí o bá tì í, ó sì ń yíjú síbẹ̀.</string>
+    <string name="tutorial_joystick_2">Fi ọ̀pá kejì fojúsùn</string>
+    <string name="tutorial_joystick_2_text">Pẹ̀lú ọ̀pá ìdarí kejì akọni lè rìn sí apá kan kí ó sì wo ibòmíràn. Bẹ́ẹ̀ ni eré ìbọn ṣe ń ṣiṣẹ́.</string>
+    <string name="tutorial_animation">Ìṣípòpadà àwòrán</string>
+    <string name="tutorial_animation_summary">Rírìn, dídúró, ìkọlù</string>
+    <string name="tutorial_animation_1">Mú ìṣípòpadà ṣiṣẹ́</string>
+    <string name="tutorial_animation_1_text">Ìṣípòpadà ń bá àwòṣe wá. Tẹ àyè ìṣípòpadà nínú búlọ́ọ̀kù: áàpù ń rí gbogbo ìṣípòpadà àwòṣe, ó sì ń fi wọ́n hàn nínú àtòkọ.</string>
+    <string name="tutorial_animation_2">Ṣé àtòkọ ṣófo?</string>
+    <string name="tutorial_animation_2_text">Nígbà náà àwòṣe kò ní ìṣípòpadà. Tún gbé e jáde pẹ̀lú ìṣípòpadà, GLB ló dára jù, kí o sì rọ́pò fáìlì ní “%1$s”.</string>
+    <string name="tutorial_camera">Kámẹ́rà</string>
+    <string name="tutorial_camera_summary">Tẹ̀lé akọni, wo láti òkè</string>
+    <string name="tutorial_camera_1">Tẹ̀lé akọni</string>
+    <string name="tutorial_camera_1_text">Lo búlọ́ọ̀kù yìí lẹ́ẹ̀kan ní ìbẹ̀rẹ̀. Kámẹ́rà á wà lẹ́yìn akọni, ní ẹ̀gbẹ́ kan náà nígbà gbogbo, tàbí á wo láti ojú rẹ̀.</string>
+    <string name="tutorial_camera_2">Láti òkè</string>
+    <string name="tutorial_camera_2_text">Báyìí ni ọ̀pọ̀ eré pápá ìjà ṣe rí. Ìtẹ̀sí ń pinnu bí o ṣe ń rí tó láti ẹ̀gbẹ́.</string>
+    <string name="tutorial_camera_3">Jẹ́ kí a yí kámẹ́rà</string>
+    <string name="tutorial_camera_3_text">Nínú eré a ń fi ìka tàbí ọ̀pá ìdarí yí kámẹ́rà.</string>
+    <string name="tutorial_beauty">Àwòrán tó rẹwà</string>
+    <string name="tutorial_beauty_summary">Ìmọ́lẹ̀, òjìji àti bí ti gidi</string>
+    <string name="tutorial_beauty_1">Ìmọ́lẹ̀ àti òjìji</string>
+    <string name="tutorial_beauty_1_text">Ìtànṣán àti ọ̀nà ìmọ́lẹ̀ ń ṣe àárọ̀, ọ̀sán tàbí ìrọ̀lẹ́. Ojú ọ̀run tó bá a mu ń ṣe ìyókù.</string>
+    <string name="tutorial_beauty_2">Yan àṣà</string>
+    <string name="tutorial_beauty_2_text">“%1$s” mọ́lẹ̀, ó sì yára. “%2$s” ń fi irin, dídán àti ìtànpadà hàn. “%3$s” ló rẹwà jù, ṣùgbọ́n ó nílò fóònù alágbára.</string>
+    <string name="tutorial_touch">Kíkó jọ, kíkàn, títẹ̀</string>
+    <string name="tutorial_touch_summary">Ohun tó ń ṣẹlẹ̀ nígbà tí àwọn ohun bá pàdé</string>
+    <string name="tutorial_touch_1">Mú owó ẹyọ</string>
+    <string name="tutorial_touch_1_text">Nínú olóòtú àgbékalẹ̀ ṣí “%1$s”. Nínú ẹgbẹ́ “%2$s” ni “%3$s” wà. Kọ ID méjèèjì sínú rẹ̀. Owó ẹyọ á pòórá ní kété tí akọni bá kàn án.</string>
+    <string name="tutorial_touch_2">Ìbéèrè mìíràn fún ayé</string>
+    <string name="tutorial_touch_2_text">“%1$s” ń sọ bóyá ọ̀tá wà nítòsí. “%2$s” ń sọ ohun di bọ́tìnì. “%3$s” ń sọ bóyá akọni lè fò.</string>
+    <string name="tutorial_help">Nǹkan kan kò ṣiṣẹ́?</string>
+    <string name="tutorial_help_summary">Àwọn ìṣòro tó wọ́pọ̀ jù</string>
+    <string name="tutorial_help_1">Kò sí àwòṣe tàbí àwọ̀</string>
+    <string name="tutorial_help_1_text">Bí áàpù bá sọ pé fáìlì kan kò sí, fi fáìlì yẹn gan-an kún “%1$s”. Bí àwòṣe bá funfun, àwòrán rẹ̀ kò sí. Fáìlì GLB kan ló rọrùn jù.</string>
+    <string name="tutorial_help_2">Akọni ń kọjá nínú ògiri</string>
+    <string name="tutorial_help_2_text">Ògiri nílò ìwà “%1$s”, akọni nílò “%2$s”. Tún wò ó bóyá a kọ ID nínú búlọ́ọ̀kù gẹ́lẹ́ bíi ti inú olóòtú.</string>
+    <string name="tutorial_help_3">Eré ń lọ́ra</string>
+    <string name="tutorial_help_3_text">Yan àwòrán “%1$s”, pa òjìji kí o sì lo àwòṣe tí onígun mẹ́ta rẹ̀ kéré. Yọ àwọn ohun tí o kò nílò mọ́ kúrò.</string>
+    <string name="tutorial_game">Eré 3D rẹ àkọ́kọ́</string>
+    <string name="tutorial_game_summary">Àpẹẹrẹ pípé tí o lè yí padà</string>
+    <string name="tutorial_game_1">Ohun tó wà nínú rẹ̀</string>
+    <string name="tutorial_game_1_text">Akọni pẹ̀lú ọ̀pá ìdarí, àpótí láti fò lé, owó ẹyọ márùn-ún àti àmì. Bọ́tìnì ìsàlẹ̀ ń ṣẹ̀dá rẹ̀ bí iṣẹ́ tuntun.</string>
+    <string name="tutorial_game_2">Sọ ọ́ di tìrẹ</string>
+    <string name="tutorial_game_2_text">Kọ́kọ́ ṣeré rẹ̀. Lẹ́yìn náà ṣí “%1$s” kí o sún àpótí, fi owó ẹyọ kún un tàbí fi àwòṣe rẹ rọ́pò akọni. Wo àwọn búlọ́ọ̀kù láti rí bó ṣe ń ṣiṣẹ́.</string>
+</resources>

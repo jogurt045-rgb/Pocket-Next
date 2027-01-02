@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D tutoriál</string>
+    <string name="tutorial_intro">Nauč sa krok za krokom robiť 3D hry. Začni prvou lekciou alebo otvor tú, ktorú potrebuješ.</string>
+    <string name="tutorial_progress">Hotové lekcie: %1$d z %2$d</string>
+    <string name="tutorial_practice">Precvičiť v 3D editore</string>
+    <string name="tutorial_practice_summary">Všetko robíš samostatne a aplikácia ukazuje ďalší krok. Tvoje projekty zostanú, ako sú.</string>
+    <string name="tutorial_practice_title">Precvičovanie</string>
+    <string name="tutorial_show_me">Ukáž mi, ako na to</string>
+    <string name="tutorial_page">Krok %1$d z %2$d</string>
+    <string name="tutorial_done">Lekcia hotová</string>
+    <string name="tutorial_back">Späť</string>
+    <string name="tutorial_create_game">Vytvoriť ukážkovú hru</string>
+    <string name="tutorial_game_error">Ukážkovú hru sa nepodarilo vytvoriť.</string>
+    <string name="tutorial_close">Zavrieť rady</string>
+    <string name="tutorial_guide_add">Ťukni na + a vyber „%1$s“.</string>
+    <string name="tutorial_guide_look">Poobzeraj sa: ťahaj prstom vedľa kocky.</string>
+    <string name="tutorial_guide_zoom">Polož na obrazovku dva prsty. Roztiahni ich pre priblíženie, posuň oba pre posunutie pohľadu.</string>
+    <string name="tutorial_guide_move">Ťahaj kocku po podlahe alebo potiahni jej červenú či modrú šípku.</string>
+    <string name="tutorial_guide_raise">Teraz potiahni zelenú šípku: kocka stúpa.</string>
+    <string name="tutorial_guide_turn">Ťukni na „%1$s“ a ťahaj jeden z farebných kruhov.</string>
+    <string name="tutorial_guide_size">Ťukni na „%1$s“ a ťahaj kocku hore alebo dolu.</string>
+    <string name="tutorial_guide_copy">Ťukni dolu na tlačidlo „%1$s“. Objaví sa druhá kocka.</string>
+    <string name="tutorial_guide_exact">Ťukni dolu na ceruzku. Pri „%1$s“ vyber „%2$s“ a ulož.</string>
+    <string name="tutorial_guide_undo">Chyba? Ťukni hore na šípku späť.</string>
+    <string name="tutorial_guide_end">Výborne! Teraz môžeš postaviť vlastný 3D svet. Skúšaj tu ďalej alebo sa vráť.</string>
+    <string name="tutorial_legend_undo">Späť a znova</string>
+    <string name="tutorial_legend_exact">Presné hodnoty</string>
+    <string name="tutorial_game_name">Moja prvá 3D hra</string>
+    <string name="tutorial_game_hero">Hrdina</string>
+    <string name="tutorial_game_coins">Mince</string>
+    <string name="tutorial_game_coin">minca %1$d</string>
+    <string name="tutorial_game_box">debna %1$d</string>
+    <string name="tutorial_game_score">Skóre</string>
+    <string name="tutorial_game_note_start">Objekty boli umiestnené v 3D editore. Tieto bloky oživia hrdinu.</string>
+    <string name="tutorial_game_note_jump">Ťuknutie vedľa joysticku spôsobí, že hrdina skočí.</string>
+    <string name="tutorial_game_note_coin">Čaká, kým sa hrdina dotkne mince, potom minca zmizne.</string>
+    <string name="tutorial_world">Čo je 3D svet?</string>
+    <string name="tutorial_world_summary">Osi, veľkosti a kde čo je</string>
+    <string name="tutorial_world_1">Tri čísla pre každé miesto</string>
+    <string name="tutorial_world_1_text">x vedie doprava, y nahor a z smerom k tebe. Podlaha je tam, kde y je 0. Všade v editore je x červené, y zelené a z modré.</string>
+    <string name="tutorial_world_2">Aké je to veľké?</string>
+    <string formatted="false" name="tutorial_world_2_text">Jeden štvorec mriežky je 1 jednotka. Kocka s veľkosťou 100 % má 2 jednotky. Tvoje modely sa tiež prispôsobia: najdlhšia strana má 2 jednotky, nech je v súbore čokoľvek.</string>
+    <string name="tutorial_world_3">Kde to nájdeš</string>
+    <string name="tutorial_world_3_text">Otvor projekt a ťukni hore na tri bodky. Tam je „%1$s“ a „%2$s“. Bloky sú v kategórii „%3$s“.</string>
+    <string name="tutorial_files">Import modelov</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX a OBJ v súboroch projektu</string>
+    <string name="tutorial_files_1">Ktoré súbory fungujú?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX a OBJ. Najľahší je GLB: tvar, farby aj animácie sú v jednom súbore. Vie ho exportovať Blender a mnoho ďalších 3D programov.</string>
+    <string name="tutorial_files_2">Pridaj súbor</string>
+    <string name="tutorial_files_2_text">V projekte ťukni na tri bodky, potom na „%1$s“ a potom na „%2$s“. Vyber model v telefóne.</string>
+    <string name="tutorial_files_3">Modely z viacerých súborov</string>
+    <string name="tutorial_files_3_text">K modelom GLTF a OBJ často patria ďalšie súbory, napríklad .bin, .mtl a obrázky. Vyber ich všetky naraz: podrž prvý a ťukni na ostatné. Bez nich nemá model farby alebo sa neotvorí.</string>
+    <string name="tutorial_files_4">Každý súbor má ID</string>
+    <string name="tutorial_files_4_text">ID je krátky názov, podľa ktorého bloky nájdu súbor, napríklad „hrdina“. Ťuknutím na súbor jeho ID zmeníš alebo skopíruješ.</string>
+    <string name="tutorial_files_5">Lepšia verzia modelu</string>
+    <string name="tutorial_files_5_text">Ťukni na súbor a vyber „%1$s“. ID zostane rovnaké, takže sa nový model objaví všade a žiadny blok netreba meniť.</string>
+    <string name="tutorial_editor">3D editor</string>
+    <string name="tutorial_editor_summary">Otvorenie, pridanie objektov a obzeranie</string>
+    <string name="tutorial_editor_1">Otvor editor</string>
+    <string name="tutorial_editor_1_text">V projekte ťukni na tri bodky, potom na „%1$s“. Každá scéna má vlastný 3D svet. Nemusíš ukladať: stane sa to pri odchode z editora.</string>
+    <string name="tutorial_editor_2">Pridaj objekt</string>
+    <string name="tutorial_editor_2_text">Ťukni na +. Hore v zozname sú tvoje modely zo súborov projektu, pod nimi jednoduché tvary: „%1$s“, „%2$s“, „%3$s“, „%4$s“ a „%5$s“.</string>
+    <string name="tutorial_editor_3">Poobzeraj sa</string>
+    <string name="tutorial_editor_3_text">Ťahaj prstom cez prázdne miesto a pohľad sa otočí.</string>
+    <string name="tutorial_editor_4">Bližšie a ďalej</string>
+    <string name="tutorial_editor_4_text">Roztiahni dva prsty pre priblíženie a stiahni ich k sebe pre oddialenie. Posuň oba spolu pre posunutie pohľadu.</string>
+    <string name="tutorial_editor_5">Vyber objekt</string>
+    <string name="tutorial_editor_5_text">Ťukni na objekt a dostane žltý rámik. Ak je skrytý alebo ďaleko, ťukni vľavo hore na názov a vyber ho zo zoznamu. Pohľad k nemu prejde.</string>
+    <string name="tutorial_place">Umiestňuj objekty prstami</string>
+    <string name="tutorial_place_summary">Presun, otočenie, veľkosť, kópia</string>
+    <string name="tutorial_place_1">Presun</string>
+    <string name="tutorial_place_1_text">Ťahaj vybraný objekt a bude kĺzať po podlahe. Šípka ho posunie len jedným smerom. Zelená šípka ho zdvihne.</string>
+    <string name="tutorial_place_2">Otočenie</string>
+    <string name="tutorial_place_2_text">Ťukni na „%1$s“ a ťahaj kruh. Alebo ťahaj samotný objekt do strany a otočí sa ako na tanieri.</string>
+    <string name="tutorial_place_3">Zmena veľkosti</string>
+    <string name="tutorial_place_3_text">Ťukni na „%1$s“ a ťahaj objekt nahor pre zväčšenie a nadol pre zmenšenie.</string>
+    <string name="tutorial_place_4">Užitočné tlačidlá</string>
+    <string name="tutorial_place_4_text">Tieto tlačidlá sú v editore dolu, šípky späť sú hore.</string>
+    <string name="tutorial_place_5">Stavaj rýchlo</string>
+    <string name="tutorial_place_5_text">Urob jeden strom alebo kus steny a skopíruj ho. So zapnutou mriežkou diely presne zapadnú. Na veľmi jemné pohyby mriežku vypni.</string>
+    <string name="tutorial_exact">Názvy, farby a správanie</string>
+    <string name="tutorial_exact_summary">Všetko, čo sa skrýva za ceruzkou</string>
+    <string name="tutorial_exact_1">Ceruzka</string>
+    <string name="tutorial_exact_1_text">Vyber objekt a ťukni na ceruzku. Tu zadáš presnú polohu, otočenie a veľkosť a vyberieš animáciu, ktorá beží od začiatku.</string>
+    <string name="tutorial_exact_2">Daj mu dobrý názov</string>
+    <string name="tutorial_exact_2_text">ID objektu je jeho meno pre bloky. „hrdina“ alebo „dvere 1“ sa pamätá ľahšie ako „kocka 7“. Dva objekty nemôžu mať rovnaké ID.</string>
+    <string name="tutorial_exact_3">Farba</string>
+    <string name="tutorial_exact_3_text">Farba zafarbí celý objekt. Biela ukáže model tak, ako bol vytvorený.</string>
+    <string name="tutorial_exact_4">Správanie</string>
+    <string name="tutorial_exact_4_text">„%1$s“: stena alebo podlaha, ktorá zastaví ostatných. „%2$s“: hrdina, ktorý padá a zastavia ho pevné veci. „%3$s“: mince a ozdoby.</string>
+    <string name="tutorial_view">Začiatočný pohľad a obloha</string>
+    <string name="tutorial_view_summary">Čo vidno ako prvé</string>
+    <string name="tutorial_view_1">Kde začína kamera</string>
+    <string name="tutorial_view_1_text">Otáčaj pohľad, kým sa ti nepáči. Potom ťukni v editore na tri bodky a na „%1$s“. Presne tak hra začne. „%2$s“ ťa k nemu vráti.</string>
+    <string name="tutorial_view_2">Obloha</string>
+    <string name="tutorial_view_2_text">V rovnakej ponuke je „%1$s“. Bez oblohy vidno za 3D objektmi pozadie scény, takže si môžeš nakresliť aj vlastné.</string>
+    <string name="tutorial_blocks">3D bloky a ID</string>
+    <string name="tutorial_blocks_summary">Ako bloky nájdu objekty</string>
+    <string name="tutorial_blocks_1">Editor a bloky spolupracujú</string>
+    <string name="tutorial_blocks_1_text">Všetko z editora je na mieste, len čo scéna začne. Ak chceš s objektom niečo urobiť, napíš do bloku jeho ID.</string>
+    <string name="tutorial_blocks_2">Objekty, ktoré sa objavia neskôr</string>
+    <string name="tutorial_blocks_2_text">Týmito blokmi pridáš objekty počas hry, napríklad nepriateľov. Prvý blok ukáže model zo súborov projektu: napíš doň ID súboru.</string>
+    <string name="tutorial_blocks_3">Vyber miesto očami</string>
+    <string name="tutorial_blocks_3_text">Čísla nemusíš hádať. Ťukni v niektorom z týchto blokov na x, y alebo z a vyber „%1$s“. Presuň objekt, kam chceš, a potvrď vpravo hore. Blok prevezme čísla.</string>
+    <string name="tutorial_motion">Pohyb a fyzika</string>
+    <string name="tutorial_motion_summary">Kĺzanie, otáčanie, pád, skok</string>
+    <string name="tutorial_motion_1">Uveď veci do pohybu</string>
+    <string name="tutorial_motion_1_text">Výťah alebo dvere sa dokĺžu na nové miesto za pár sekúnd. „%1$s“ ide tam, kam sa objekt pozerá. Daj „%2$s“ do slučky a minca sa bude točiť.</string>
+    <string name="tutorial_motion_2">Padanie a skákanie</string>
+    <string name="tutorial_motion_2_text">Hrdina potrebuje správanie „%1$s“, podlahy a debny „%2$s“. Hrdina skočí, len keď na niečom stojí. Nič nespadne pod y 0.</string>
+    <string name="tutorial_joystick">Joystick</string>
+    <string name="tutorial_joystick_summary">Chôdza a mierenie</string>
+    <string name="tutorial_joystick_1">Chôdza</string>
+    <string name="tutorial_joystick_1_text">Stačí jeden blok, len raz na začiatku, nie v slučke. Joystick sa objaví sám. Hrdina ide tam, kam tlačíš, a tiež sa tam otočí.</string>
+    <string name="tutorial_joystick_2">Mier druhým joystickom</string>
+    <string name="tutorial_joystick_2_text">S druhým joystickom môže hrdina ísť na jednu stranu a pozerať na druhú. Tak fungujú strieľačky.</string>
+    <string name="tutorial_animation">Animácie</string>
+    <string name="tutorial_animation_summary">Chôdza, státie, útok</string>
+    <string name="tutorial_animation_1">Prehraj animáciu</string>
+    <string name="tutorial_animation_1_text">Animácie sú súčasťou modelu. Ťukni v bloku na pole animácie: aplikácia nájde všetky animácie modelu a ukáže ich v zozname.</string>
+    <string name="tutorial_animation_2">Je zoznam prázdny?</string>
+    <string name="tutorial_animation_2_text">Potom model nemá animácie. Exportuj ho znova aj s animáciami, najlepšie ako GLB, a nahraď súbor v „%1$s“.</string>
+    <string name="tutorial_camera">Kamera</string>
+    <string name="tutorial_camera_summary">Sledovanie hrdinu, pohľad zhora</string>
+    <string name="tutorial_camera_1">Sleduj hrdinu</string>
+    <string name="tutorial_camera_1_text">Použi tento blok raz na začiatku. Kamera je za hrdinom, vždy na rovnakej strane, alebo sa pozerá jeho očami.</string>
+    <string name="tutorial_camera_2">Zhora</string>
+    <string name="tutorial_camera_2_text">Takto vyzerá veľa arénových hier. Náklon určuje, koľko vidno zo strany.</string>
+    <string name="tutorial_camera_3">Nechaj kameru otáčať</string>
+    <string name="tutorial_camera_3_text">V hre sa kamera otáča prstom alebo joystickom.</string>
+    <string name="tutorial_beauty">Krásna grafika</string>
+    <string name="tutorial_beauty_summary">Svetlo, tiene a realizmus</string>
+    <string name="tutorial_beauty_1">Svetlo a tiene</string>
+    <string name="tutorial_beauty_1_text">Jas a smer svetla vytvoria ráno, poludnie alebo večer. Zvyšok zariadi vhodná obloha.</string>
+    <string name="tutorial_beauty_2">Vyber štýl</string>
+    <string name="tutorial_beauty_2_text">„%1$s“ je pestrý a rýchly. „%2$s“ ukazuje kov, lesk a odrazy. „%3$s“ vyzerá najlepšie, ale potrebuje silný telefón.</string>
+    <string name="tutorial_touch">Zbieranie, zásah, ťuknutie</string>
+    <string name="tutorial_touch_summary">Čo sa stane, keď sa objekty stretnú</string>
+    <string name="tutorial_touch_1">Zober mincu</string>
+    <string name="tutorial_touch_1_text">V editore vzorcov otvor „%1$s“. V skupine „%2$s“ je „%3$s“. Napíš doň obe ID. Minca zmizne, len čo sa jej hrdina dotkne.</string>
+    <string name="tutorial_touch_2">Ďalšie otázky na svet</string>
+    <string name="tutorial_touch_2_text">„%1$s“ povie, či je nepriateľ blízko. „%2$s“ urobí z objektu tlačidlo. „%3$s“ povie, či hrdina môže skočiť.</string>
+    <string name="tutorial_help">Niečo nefunguje?</string>
+    <string name="tutorial_help_summary">Najčastejšie problémy</string>
+    <string name="tutorial_help_1">Chýba model alebo farby</string>
+    <string name="tutorial_help_1_text">Ak aplikácia hlási, že chýba súbor, pridaj práve tento súbor do „%1$s“. Ak je model biely, chýbajú jeho obrázky. Najjednoduchší je jediný súbor GLB.</string>
+    <string name="tutorial_help_2">Hrdina prechádza stenami</string>
+    <string name="tutorial_help_2_text">Steny potrebujú správanie „%1$s“ a hrdina „%2$s“. Skontroluj aj, či je ID v bloku napísané presne ako v editore.</string>
+    <string name="tutorial_help_3">Hra je pomalá</string>
+    <string name="tutorial_help_3_text">Vyber grafiku „%1$s“, vypni tiene a používaj modely s menším počtom trojuholníkov. Odstráň objekty, ktoré už netreba.</string>
+    <string name="tutorial_game">Tvoja prvá 3D hra</string>
+    <string name="tutorial_game_summary">Hotový príklad, ktorý môžeš zmeniť</string>
+    <string name="tutorial_game_1">Čo v nej je</string>
+    <string name="tutorial_game_1_text">Hrdina s joystickom, debny na skákanie, päť mincí a skóre. Tlačidlo nižšie ju vytvorí ako nový projekt.</string>
+    <string name="tutorial_game_2">Uprav si ju</string>
+    <string name="tutorial_game_2_text">Najprv si ju zahraj. Potom otvor „%1$s“ a presuň debny, pridaj mince alebo nahraď hrdinu vlastným modelom. Pozri si bloky, ako to funguje.</string>
+</resources>

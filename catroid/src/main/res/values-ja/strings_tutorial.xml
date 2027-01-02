@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3Dチュートリアル</string>
+    <string name="tutorial_intro">3Dゲームの作り方を一歩ずつ学びましょう。最初のレッスンから始めるか、必要なものを開いてください。</string>
+    <string name="tutorial_progress">完了したレッスン：%1$d／%2$d</string>
+    <string name="tutorial_practice">3Dエディターで練習</string>
+    <string name="tutorial_practice_summary">自分で操作すると、アプリが次にすることを教えてくれます。プロジェクトは変わりません。</string>
+    <string name="tutorial_practice_title">練習</string>
+    <string name="tutorial_show_me">やり方を見せて</string>
+    <string name="tutorial_page">ステップ %1$d／%2$d</string>
+    <string name="tutorial_done">レッスン完了</string>
+    <string name="tutorial_back">戻る</string>
+    <string name="tutorial_create_game">サンプルゲームを作る</string>
+    <string name="tutorial_game_error">サンプルゲームを作れませんでした。</string>
+    <string name="tutorial_close">ヒントを閉じる</string>
+    <string name="tutorial_guide_add">+ をタップして「%1$s」を選びましょう。</string>
+    <string name="tutorial_guide_look">見回してみましょう。立方体の横を1本指でドラッグします。</string>
+    <string name="tutorial_guide_zoom">画面に2本の指を置きます。広げると近づき、両方動かすと視点がずれます。</string>
+    <string name="tutorial_guide_move">立方体を床の上でドラッグするか、赤か青の矢印を引っぱりましょう。</string>
+    <string name="tutorial_guide_raise">今度は緑の矢印を引っぱりましょう。立方体が上がります。</string>
+    <string name="tutorial_guide_turn">「%1$s」をタップして、色つきの輪をドラッグしましょう。</string>
+    <string name="tutorial_guide_size">「%1$s」をタップして、立方体を上か下にドラッグしましょう。</string>
+    <string name="tutorial_guide_copy">下の「%1$s」ボタンをタップします。2つ目の立方体が出てきます。</string>
+    <string name="tutorial_guide_exact">下の鉛筆をタップします。「%1$s」で「%2$s」を選んで保存しましょう。</string>
+    <string name="tutorial_guide_undo">間違えましたか？上の「元に戻す」矢印をタップしましょう。</string>
+    <string name="tutorial_guide_end">よくできました！これで自分の3Dワールドを作れます。ここで続けて試すか、戻りましょう。</string>
+    <string name="tutorial_legend_undo">元に戻す・やり直す</string>
+    <string name="tutorial_legend_exact">正確な数値</string>
+    <string name="tutorial_game_name">はじめての3Dゲーム</string>
+    <string name="tutorial_game_hero">ヒーロー</string>
+    <string name="tutorial_game_coins">コイン</string>
+    <string name="tutorial_game_coin">コイン%1$d</string>
+    <string name="tutorial_game_box">箱%1$d</string>
+    <string name="tutorial_game_score">スコア</string>
+    <string name="tutorial_game_note_start">オブジェクトは3Dエディターで置きました。このブロックがヒーローを動かします。</string>
+    <string name="tutorial_game_note_jump">ジョイスティックの横をタップするとヒーローがジャンプします。</string>
+    <string name="tutorial_game_note_coin">ヒーローがコインに触れるまで待ち、その後コインが消えます。</string>
+    <string name="tutorial_world">3Dワールドとは？</string>
+    <string name="tutorial_world_summary">軸、大きさ、ものの位置</string>
+    <string name="tutorial_world_1">どの場所も3つの数で</string>
+    <string name="tutorial_world_1_text">xは右、yは上、zは手前に進みます。yが0のところが床です。エディターではいつもxが赤、yが緑、zが青です。</string>
+    <string name="tutorial_world_2">どのくらいの大きさ？</string>
+    <string formatted="false" name="tutorial_world_2_text">グリッドの1マスが1単位です。大きさ100 %の立方体は2単位です。モデルも調整され、ファイルの内容に関係なく一番長い辺が2単位になります。</string>
+    <string name="tutorial_world_3">どこにある？</string>
+    <string name="tutorial_world_3_text">プロジェクトを開いて上の3つの点をタップします。「%1$s」と「%2$s」があります。ブロックは「%3$s」カテゴリーにあります。</string>
+    <string name="tutorial_files">モデルのインポート</string>
+    <string name="tutorial_files_summary">プロジェクトファイルのGLB、GLTF、FBX、OBJ</string>
+    <string name="tutorial_files_1">使えるファイルは？</string>
+    <string name="tutorial_files_1_text">GLB、GLTF、FBX、OBJです。一番簡単なのはGLBで、形、色、アニメーションが1つのファイルに入っています。Blenderなど多くの3Dソフトで書き出せます。</string>
+    <string name="tutorial_files_2">ファイルを追加</string>
+    <string name="tutorial_files_2_text">プロジェクトで3つの点、「%1$s」、「%2$s」の順にタップします。スマホの中のモデルを選びましょう。</string>
+    <string name="tutorial_files_3">複数のファイルでできたモデル</string>
+    <string name="tutorial_files_3_text">GLTFやOBJのモデルには、.bin、.mtl、画像などのファイルもよく付いています。最初のファイルを長押しし、残りをタップして全部まとめて選びます。足りないと色がつかないか、開けません。</string>
+    <string name="tutorial_files_4">どのファイルにもIDがある</string>
+    <string name="tutorial_files_4_text">IDはブロックがファイルを見つけるための短い名前です（例：「ヒーロー」）。ファイルをタップするとIDの変更やコピーができます。</string>
+    <string name="tutorial_files_5">モデルを新しくする</string>
+    <string name="tutorial_files_5_text">ファイルをタップして「%1$s」を選びます。IDは同じままなので、新しいモデルがすべての場所に現れ、ブロックを直す必要はありません。</string>
+    <string name="tutorial_editor">3Dエディター</string>
+    <string name="tutorial_editor_summary">開く、オブジェクトを追加、見回す</string>
+    <string name="tutorial_editor_1">エディターを開く</string>
+    <string name="tutorial_editor_1_text">プロジェクトで3つの点、「%1$s」の順にタップします。シーンごとに3Dワールドがあります。保存は不要で、エディターを出るときに保存されます。</string>
+    <string name="tutorial_editor_2">オブジェクトを追加</string>
+    <string name="tutorial_editor_2_text">+ をタップします。リストの上にはプロジェクトファイルのモデル、その下に簡単な形「%1$s」「%2$s」「%3$s」「%4$s」「%5$s」があります。</string>
+    <string name="tutorial_editor_3">見回す</string>
+    <string name="tutorial_editor_3_text">何もない場所を1本指でドラッグすると視点が回ります。</string>
+    <string name="tutorial_editor_4">近づく・離れる</string>
+    <string name="tutorial_editor_4_text">2本の指を広げると近づき、つまむと離れます。2本一緒に動かすと視点がずれます。</string>
+    <string name="tutorial_editor_5">オブジェクトを選ぶ</string>
+    <string name="tutorial_editor_5_text">オブジェクトをタップすると黄色い枠が付きます。隠れていたり遠いときは、左上の名前をタップしてリストから選びます。視点がそこへ移ります。</string>
+    <string name="tutorial_place">指でオブジェクトを置く</string>
+    <string name="tutorial_place_summary">移動、回転、大きさ、コピー</string>
+    <string name="tutorial_place_1">移動</string>
+    <string name="tutorial_place_1_text">選んだオブジェクトをドラッグすると床の上をすべります。矢印は1方向だけに動かします。緑の矢印は持ち上げます。</string>
+    <string name="tutorial_place_2">回転</string>
+    <string name="tutorial_place_2_text">「%1$s」をタップして輪をドラッグします。オブジェクト自体を横にドラッグすると、お皿の上のように回ります。</string>
+    <string name="tutorial_place_3">大きさを変える</string>
+    <string name="tutorial_place_3_text">「%1$s」をタップして、上にドラッグすると大きく、下にドラッグすると小さくなります。</string>
+    <string name="tutorial_place_4">便利なボタン</string>
+    <string name="tutorial_place_4_text">このボタンはエディターの下に、元に戻す矢印は上にあります。</string>
+    <string name="tutorial_place_5">すばやく作る</string>
+    <string name="tutorial_place_5_text">木や壁を1つ作ってコピーしましょう。グリッドがオンならぴったり合います。細かく動かすときはグリッドをオフにします。</string>
+    <string name="tutorial_exact">名前、色、ふるまい</string>
+    <string name="tutorial_exact_summary">鉛筆の中にあるすべて</string>
+    <string name="tutorial_exact_1">鉛筆</string>
+    <string name="tutorial_exact_1_text">オブジェクトを選んで鉛筆をタップします。正確な位置、回転、大きさを入力し、最初から動くアニメーションを選べます。</string>
+    <string name="tutorial_exact_2">わかりやすい名前をつける</string>
+    <string name="tutorial_exact_2_text">オブジェクトのIDはブロックで使う名前です。「立方体7」より「ヒーロー」や「ドア1」の方が覚えやすいです。同じIDは2つ使えません。</string>
+    <string name="tutorial_exact_3">色</string>
+    <string name="tutorial_exact_3_text">色はオブジェクト全体につきます。白ならモデルの元の色のままです。</string>
+    <string name="tutorial_exact_4">ふるまい</string>
+    <string name="tutorial_exact_4_text">「%1$s」：ほかのものを止める壁や床。「%2$s」：落ちて、固いもので止まるヒーロー。「%3$s」：コインや飾り。</string>
+    <string name="tutorial_view">最初の視点と空</string>
+    <string name="tutorial_view_summary">最初に見えるもの</string>
+    <string name="tutorial_view_1">カメラの始まりの位置</string>
+    <string name="tutorial_view_1_text">気に入るまで視点を回します。次にエディターの3つの点と「%1$s」をタップします。ゲームはその視点で始まります。「%2$s」でそこに戻れます。</string>
+    <string name="tutorial_view_2">空</string>
+    <string name="tutorial_view_2_text">同じメニューに「%1$s」があります。空がないと3Dオブジェクトの後ろにシーンの背景が見えるので、自分で描くこともできます。</string>
+    <string name="tutorial_blocks">3DブロックとID</string>
+    <string name="tutorial_blocks_summary">ブロックがオブジェクトを見つけるしくみ</string>
+    <string name="tutorial_blocks_1">エディターとブロックは一緒に働く</string>
+    <string name="tutorial_blocks_1_text">シーンが始まると、エディターで置いたものはすべてそこにあります。オブジェクトを動かすには、ブロックにそのIDを書きます。</string>
+    <string name="tutorial_blocks_2">あとから出てくるオブジェクト</string>
+    <string name="tutorial_blocks_2_text">このブロックで、敵などをゲーム中に追加できます。最初のブロックはプロジェクトファイルのモデルを表示します。ファイルのIDを書きましょう。</string>
+    <string name="tutorial_blocks_3">場所を目で見て選ぶ</string>
+    <string name="tutorial_blocks_3_text">数を当てる必要はありません。このブロックのx、y、zのどれかをタップして「%1$s」を選びます。オブジェクトを好きな場所に動かし、右上で確定すると、数がブロックに入ります。</string>
+    <string name="tutorial_motion">動きと物理</string>
+    <string name="tutorial_motion_summary">すべる、回る、落ちる、ジャンプ</string>
+    <string name="tutorial_motion_1">ものを動かす</string>
+    <string name="tutorial_motion_1_text">エレベーターやドアは数秒で新しい場所へすべります。「%1$s」はオブジェクトの向いている方へ進みます。「%2$s」をループに入れるとコインが回ります。</string>
+    <string name="tutorial_motion_2">落ちる・ジャンプする</string>
+    <string name="tutorial_motion_2_text">ヒーローには「%1$s」、床や箱には「%2$s」のふるまいが必要です。ヒーローは何かの上に立っているときだけジャンプします。y 0より下には落ちません。</string>
+    <string name="tutorial_joystick">ジョイスティック</string>
+    <string name="tutorial_joystick_summary">歩く、ねらう</string>
+    <string name="tutorial_joystick_1">歩く</string>
+    <string name="tutorial_joystick_1_text">ブロックは1つで十分です。最初に1回だけ使い、ループには入れません。ジョイスティックは自動で出ます。ヒーローは倒した方へ歩き、そちらを向きます。</string>
+    <string name="tutorial_joystick_2">もう1本のジョイスティックでねらう</string>
+    <string name="tutorial_joystick_2_text">2本目のジョイスティックがあれば、歩く方向と見る方向を別にできます。シューティングゲームのしくみです。</string>
+    <string name="tutorial_animation">アニメーション</string>
+    <string name="tutorial_animation_summary">歩く、立つ、攻撃</string>
+    <string name="tutorial_animation_1">アニメーションを再生</string>
+    <string name="tutorial_animation_1_text">アニメーションはモデルに入っています。ブロックのアニメーション欄をタップすると、アプリが全部見つけてリストで表示します。</string>
+    <string name="tutorial_animation_2">リストが空？</string>
+    <string name="tutorial_animation_2_text">モデルにアニメーションがありません。アニメーション付きで、できればGLBで書き出し直し、「%1$s」でファイルを置き換えましょう。</string>
+    <string name="tutorial_camera">カメラ</string>
+    <string name="tutorial_camera_summary">ヒーローを追う、上から見る</string>
+    <string name="tutorial_camera_1">ヒーローを追う</string>
+    <string name="tutorial_camera_1_text">このブロックを最初に1回使います。カメラはヒーローの後ろ、いつも同じ側、またはヒーローの目線になります。</string>
+    <string name="tutorial_camera_2">上から</string>
+    <string name="tutorial_camera_2_text">多くのアリーナゲームの視点です。傾きで、横からどれだけ見えるかが決まります。</string>
+    <string name="tutorial_camera_3">カメラを回せるようにする</string>
+    <string name="tutorial_camera_3_text">ゲーム中に指やジョイスティックでカメラを回せます。</string>
+    <string name="tutorial_beauty">きれいなグラフィック</string>
+    <string name="tutorial_beauty_summary">光、影、リアルさ</string>
+    <string name="tutorial_beauty_1">光と影</string>
+    <string name="tutorial_beauty_1_text">光の明るさと向きで朝、昼、夕方を作れます。あとは合う空を選ぶだけです。</string>
+    <string name="tutorial_beauty_2">スタイルを選ぶ</string>
+    <string name="tutorial_beauty_2_text">「%1$s」は明るくて速いです。「%2$s」は金属、つや、反射を表します。「%3$s」は一番きれいですが、強力なスマホが必要です。</string>
+    <string name="tutorial_touch">集める、当てる、タップする</string>
+    <string name="tutorial_touch_summary">オブジェクトが出会うと何が起こるか</string>
+    <string name="tutorial_touch_1">コインを集める</string>
+    <string name="tutorial_touch_1_text">数式エディターで「%1$s」を開きます。「%2$s」グループに「%3$s」があります。2つのIDを書きましょう。ヒーローが触れるとすぐコインが消えます。</string>
+    <string name="tutorial_touch_2">ワールドへのほかの質問</string>
+    <string name="tutorial_touch_2_text">「%1$s」は敵が近いかを教えます。「%2$s」はオブジェクトをボタンにします。「%3$s」はヒーローがジャンプできるかを教えます。</string>
+    <string name="tutorial_help">うまくいかない？</string>
+    <string name="tutorial_help_summary">よくある問題</string>
+    <string name="tutorial_help_1">モデルや色が出ない</string>
+    <string name="tutorial_help_1_text">ファイルが足りないと表示されたら、そのファイルを「%1$s」に追加します。モデルが白いときは画像が足りません。1つのGLBファイルを使うのが一番簡単です。</string>
+    <string name="tutorial_help_2">ヒーローが壁を通り抜ける</string>
+    <string name="tutorial_help_2_text">壁には「%1$s」、ヒーローには「%2$s」のふるまいが必要です。ブロックのIDがエディターとまったく同じかも確かめましょう。</string>
+    <string name="tutorial_help_3">ゲームが遅い</string>
+    <string name="tutorial_help_3_text">グラフィックを「%1$s」にし、影をオフにして、三角形の少ないモデルを使います。いらなくなったオブジェクトは消しましょう。</string>
+    <string name="tutorial_game">はじめての3Dゲーム</string>
+    <string name="tutorial_game_summary">自由に変えられる完成サンプル</string>
+    <string name="tutorial_game_1">入っているもの</string>
+    <string name="tutorial_game_1_text">ジョイスティックで動くヒーロー、飛び乗る箱、5枚のコイン、スコア。下のボタンで新しいプロジェクトとして作られます。</string>
+    <string name="tutorial_game_2">自分のゲームにする</string>
+    <string name="tutorial_game_2_text">まず遊んでみましょう。次に「%1$s」を開き、箱を動かしたり、コインを増やしたり、ヒーローを自分のモデルに替えたりします。ブロックを見るとしくみがわかります。</string>
+</resources>

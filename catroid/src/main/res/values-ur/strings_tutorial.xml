@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D ٹیوٹوریل</string>
+    <string name="tutorial_intro">قدم بہ قدم 3D گیم بنانا سیکھیں۔ پہلے سبق سے شروع کریں یا وہ کھولیں جس کی ضرورت ہے۔</string>
+    <string name="tutorial_progress">مکمل اسباق: %2$d میں سے %1$d</string>
+    <string name="tutorial_practice">3D ایڈیٹر میں مشق کریں</string>
+    <string name="tutorial_practice_summary">سب کچھ آپ خود کرتے ہیں اور ایپ اگلا قدم دکھاتی ہے۔ آپ کے پروجیکٹ ویسے ہی رہتے ہیں۔</string>
+    <string name="tutorial_practice_title">مشق</string>
+    <string name="tutorial_show_me">کر کے دکھائیں</string>
+    <string name="tutorial_page">قدم %1$d، کل %2$d</string>
+    <string name="tutorial_done">سبق مکمل</string>
+    <string name="tutorial_back">واپس</string>
+    <string name="tutorial_create_game">نمونہ گیم بنائیں</string>
+    <string name="tutorial_game_error">نمونہ گیم نہیں بن سکی۔</string>
+    <string name="tutorial_close">اشارے بند کریں</string>
+    <string name="tutorial_guide_add">+ پر ٹیپ کریں اور ”%1$s“ چنیں۔</string>
+    <string name="tutorial_guide_look">ارد گرد دیکھیں: مکعب کے پاس ایک انگلی کھینچیں۔</string>
+    <string name="tutorial_guide_zoom">اسکرین پر دو انگلیاں رکھیں۔ قریب آنے کے لیے پھیلائیں، منظر سرکانے کے لیے دونوں ہلائیں۔</string>
+    <string name="tutorial_guide_move">مکعب کو فرش پر کھینچیں یا اس کا سرخ یا نیلا تیر کھینچیں۔</string>
+    <string name="tutorial_guide_raise">اب سبز تیر کھینچیں: مکعب اوپر جاتا ہے۔</string>
+    <string name="tutorial_guide_turn">”%1$s“ پر ٹیپ کریں اور ایک رنگین چھلا کھینچیں۔</string>
+    <string name="tutorial_guide_size">”%1$s“ پر ٹیپ کریں اور مکعب کو اوپر یا نیچے کھینچیں۔</string>
+    <string name="tutorial_guide_copy">نیچے ”%1$s“ بٹن پر ٹیپ کریں۔ دوسرا مکعب ظاہر ہوتا ہے۔</string>
+    <string name="tutorial_guide_exact">نیچے پنسل پر ٹیپ کریں۔ ”%1$s“ میں ”%2$s“ چنیں اور محفوظ کریں۔</string>
+    <string name="tutorial_guide_undo">غلطی ہوئی؟ اوپر کالعدم والے تیر پر ٹیپ کریں۔</string>
+    <string name="tutorial_guide_end">شاباش! اب آپ اپنی 3D دنیا بنا سکتے ہیں۔ یہیں مزید آزمائیں یا واپس جائیں۔</string>
+    <string name="tutorial_legend_undo">کالعدم اور دوبارہ</string>
+    <string name="tutorial_legend_exact">درست قدریں</string>
+    <string name="tutorial_game_name">میری پہلی 3D گیم</string>
+    <string name="tutorial_game_hero">ہیرو</string>
+    <string name="tutorial_game_coins">سکے</string>
+    <string name="tutorial_game_coin">سکہ %1$d</string>
+    <string name="tutorial_game_box">ڈبہ %1$d</string>
+    <string name="tutorial_game_score">اسکور</string>
+    <string name="tutorial_game_note_start">چیزیں 3D ایڈیٹر میں رکھی گئی ہیں۔ یہ بلاک ہیرو میں جان ڈالتے ہیں۔</string>
+    <string name="tutorial_game_note_jump">جوائے اسٹک کے پاس ٹیپ کرنے سے ہیرو چھلانگ لگاتا ہے۔</string>
+    <string name="tutorial_game_note_coin">ہیرو کے سکہ چھونے تک رکتا ہے، پھر سکہ غائب ہو جاتا ہے۔</string>
+    <string name="tutorial_world">3D دنیا کیا ہے؟</string>
+    <string name="tutorial_world_summary">محور، سائز اور کیا کہاں ہے</string>
+    <string name="tutorial_world_1">ہر جگہ کے لیے تین عدد</string>
+    <string name="tutorial_world_1_text">x دائیں، y اوپر اور z آپ کی طرف جاتا ہے۔ فرش وہاں ہے جہاں y صفر (0) ہے۔ پورے ایڈیٹر میں x سرخ، y سبز اور z نیلا ہے۔</string>
+    <string name="tutorial_world_2">یہ کتنا بڑا ہے؟</string>
+    <string formatted="false" name="tutorial_world_2_text">گرڈ کا ایک خانہ 1 اکائی ہے۔ 100 % سائز کا مکعب 2 اکائی ہے۔ آپ کے ماڈل بھی موافق کیے جاتے ہیں: فائل میں کچھ بھی ہو، سب سے لمبی طرف 2 اکائی ہو جاتی ہے۔</string>
+    <string name="tutorial_world_3">یہ کہاں ملے گا</string>
+    <string name="tutorial_world_3_text">پروجیکٹ کھولیں اور اوپر تین نقطوں پر ٹیپ کریں۔ وہاں ”%1$s“ اور ”%2$s“ ہیں۔ بلاک ”%3$s“ زمرے میں ہیں۔</string>
+    <string name="tutorial_files">ماڈل درآمد کریں</string>
+    <string name="tutorial_files_summary">پروجیکٹ فائلوں میں GLB، GLTF، FBX اور OBJ</string>
+    <string name="tutorial_files_1">کون سی فائلیں چلتی ہیں؟</string>
+    <string name="tutorial_files_1_text">GLB، GLTF، FBX اور OBJ۔ GLB سب سے آسان ہے: شکل، رنگ اور اینیمیشن ایک ہی فائل میں۔ Blender اور بہت سے 3D پروگرام اسے برآمد کر سکتے ہیں۔</string>
+    <string name="tutorial_files_2">فائل شامل کریں</string>
+    <string name="tutorial_files_2_text">پروجیکٹ میں تین نقطوں، پھر ”%1$s“، پھر ”%2$s“ پر ٹیپ کریں۔ فون سے ماڈل چنیں۔</string>
+    <string name="tutorial_files_3">کئی فائلوں والے ماڈل</string>
+    <string name="tutorial_files_3_text">GLTF اور OBJ ماڈل کے ساتھ اکثر اور فائلیں ہوتی ہیں، مثلاً .bin، .mtl اور تصویریں۔ سب کو اکٹھا چنیں: پہلی کو دبائے رکھیں، پھر باقی پر ٹیپ کریں۔ ان کے بغیر ماڈل بے رنگ ہوتا ہے یا کھلتا نہیں۔</string>
+    <string name="tutorial_files_4">ہر فائل کا ایک ID ہے</string>
+    <string name="tutorial_files_4_text">ID وہ مختصر نام ہے جس سے بلاک فائل ڈھونڈتے ہیں، مثلاً ”ہیرو“۔ ID بدلنے یا کاپی کرنے کے لیے فائل پر ٹیپ کریں۔</string>
+    <string name="tutorial_files_5">ماڈل کا بہتر ورژن</string>
+    <string name="tutorial_files_5_text">فائل پر ٹیپ کریں اور ”%1$s“ چنیں۔ ID وہی رہتا ہے، اس لیے نیا ماڈل ہر جگہ نظر آتا ہے اور کوئی بلاک نہیں بدلنا پڑتا۔</string>
+    <string name="tutorial_editor">3D ایڈیٹر</string>
+    <string name="tutorial_editor_summary">کھولنا، چیزیں شامل کرنا اور ارد گرد دیکھنا</string>
+    <string name="tutorial_editor_1">ایڈیٹر کھولیں</string>
+    <string name="tutorial_editor_1_text">پروجیکٹ میں تین نقطوں، پھر ”%1$s“ پر ٹیپ کریں۔ ہر منظر کی اپنی 3D دنیا ہے۔ محفوظ کرنے کی ضرورت نہیں: ایڈیٹر سے نکلتے ہی ہو جاتا ہے۔</string>
+    <string name="tutorial_editor_2">چیز شامل کریں</string>
+    <string name="tutorial_editor_2_text">+ پر ٹیپ کریں۔ فہرست میں اوپر پروجیکٹ فائلوں کے ماڈل ہیں، نیچے سادہ شکلیں: ”%1$s“، ”%2$s“، ”%3$s“، ”%4$s“ اور ”%5$s“۔</string>
+    <string name="tutorial_editor_3">ارد گرد دیکھیں</string>
+    <string name="tutorial_editor_3_text">منظر گھمانے کے لیے خالی جگہ پر ایک انگلی کھینچیں۔</string>
+    <string name="tutorial_editor_4">قریب اور دور</string>
+    <string name="tutorial_editor_4_text">قریب آنے کے لیے دو انگلیاں پھیلائیں، دور جانے کے لیے ملائیں۔ منظر سرکانے کے لیے دونوں کو ساتھ ہلائیں۔</string>
+    <string name="tutorial_editor_5">چیز چنیں</string>
+    <string name="tutorial_editor_5_text">چیز پر ٹیپ کریں، اس پر پیلا فریم آتا ہے۔ چھپی یا دور ہو تو اوپر بائیں نام پر ٹیپ کر کے فہرست سے چنیں۔ منظر وہاں پہنچ جاتا ہے۔</string>
+    <string name="tutorial_place">انگلیوں سے چیزیں رکھیں</string>
+    <string name="tutorial_place_summary">ہٹانا، گھمانا، سائز، کاپی</string>
+    <string name="tutorial_place_1">ہٹائیں</string>
+    <string name="tutorial_place_1_text">چنی ہوئی چیز کھینچیں، وہ فرش پر پھسلتی ہے۔ تیر اسے صرف ایک سمت لے جاتا ہے۔ سبز تیر اسے اٹھاتا ہے۔</string>
+    <string name="tutorial_place_2">گھمائیں</string>
+    <string name="tutorial_place_2_text">”%1$s“ پر ٹیپ کر کے چھلا کھینچیں۔ یا چیز ہی کو ایک طرف کھینچیں، وہ پلیٹ پر رکھی چیز کی طرح گھومتی ہے۔</string>
+    <string name="tutorial_place_3">سائز بدلیں</string>
+    <string name="tutorial_place_3_text">”%1$s“ پر ٹیپ کریں، بڑا کرنے کے لیے چیز کو اوپر اور چھوٹا کرنے کے لیے نیچے کھینچیں۔</string>
+    <string name="tutorial_place_4">کام کے بٹن</string>
+    <string name="tutorial_place_4_text">یہ بٹن ایڈیٹر میں نیچے ہیں، کالعدم والے تیر اوپر ہیں۔</string>
+    <string name="tutorial_place_5">جلدی بنائیں</string>
+    <string name="tutorial_place_5_text">ایک درخت یا دیوار کا ٹکڑا بنا کر کاپی کریں۔ گرڈ آن ہو تو ٹکڑے ٹھیک ٹھیک جڑتے ہیں۔ بہت باریک حرکت کے لیے گرڈ بند کریں۔</string>
+    <string name="tutorial_exact">نام، رنگ اور رویہ</string>
+    <string name="tutorial_exact_summary">پنسل کے پیچھے سب کچھ</string>
+    <string name="tutorial_exact_1">پنسل</string>
+    <string name="tutorial_exact_1_text">چیز چن کر پنسل پر ٹیپ کریں۔ یہاں درست جگہ، گھماؤ اور سائز لکھتے ہیں اور شروع سے چلنے والی اینیمیشن چنتے ہیں۔</string>
+    <string name="tutorial_exact_2">اچھا نام دیں</string>
+    <string name="tutorial_exact_2_text">چیز کا ID بلاکوں کے لیے اس کا نام ہے۔ ”ہیرو“ یا ”دروازہ 1“ یاد رکھنا ”مکعب 7“ سے آسان ہے۔ دو چیزوں کا ID ایک نہیں ہو سکتا۔</string>
+    <string name="tutorial_exact_3">رنگ</string>
+    <string name="tutorial_exact_3_text">رنگ پوری چیز کو رنگتا ہے۔ سفید ماڈل کو ویسا ہی دکھاتا ہے جیسا بنایا گیا۔</string>
+    <string name="tutorial_exact_4">رویہ</string>
+    <string name="tutorial_exact_4_text">”%1$s“: دیوار یا فرش جو دوسروں کو روکے۔ ”%2$s“: ہیرو، جو گرتا ہے اور ٹھوس چیزوں سے رکتا ہے۔ ”%3$s“: سکے اور سجاوٹ۔</string>
+    <string name="tutorial_view">ابتدائی منظر اور آسمان</string>
+    <string name="tutorial_view_summary">پہلے کیا نظر آتا ہے</string>
+    <string name="tutorial_view_1">کیمرا کہاں سے شروع ہوتا ہے</string>
+    <string name="tutorial_view_1_text">پسند آنے تک منظر گھمائیں۔ پھر ایڈیٹر میں تین نقطوں اور ”%1$s“ پر ٹیپ کریں۔ گیم بالکل ایسے ہی شروع ہوتی ہے۔ ”%2$s“ آپ کو وہیں واپس لاتا ہے۔</string>
+    <string name="tutorial_view_2">آسمان</string>
+    <string name="tutorial_view_2_text">اسی مینو میں ”%1$s“ ہے۔ آسمان کے بغیر 3D چیزوں کے پیچھے منظر کا پس منظر نظر آتا ہے، اس لیے آپ اپنا بھی بنا سکتے ہیں۔</string>
+    <string name="tutorial_blocks">3D بلاک اور ID</string>
+    <string name="tutorial_blocks_summary">بلاک چیزیں کیسے ڈھونڈتے ہیں</string>
+    <string name="tutorial_blocks_1">ایڈیٹر اور بلاک مل کر کام کرتے ہیں</string>
+    <string name="tutorial_blocks_1_text">منظر شروع ہوتے ہی ایڈیٹر کی ہر چیز وہاں ہوتی ہے۔ کسی چیز کے ساتھ کچھ کرنے کے لیے بلاک میں اس کا ID لکھیں۔</string>
+    <string name="tutorial_blocks_2">بعد میں آنے والی چیزیں</string>
+    <string name="tutorial_blocks_2_text">ان بلاکوں سے گیم کے دوران چیزیں شامل کرتے ہیں، مثلاً دشمن۔ پہلا بلاک پروجیکٹ فائلوں کا ماڈل دکھاتا ہے: اس میں فائل کا ID لکھیں۔</string>
+    <string name="tutorial_blocks_3">جگہ دیکھ کر چنیں</string>
+    <string name="tutorial_blocks_3_text">عدد کا اندازہ لگانا ضروری نہیں۔ ان میں سے کسی بلاک میں x، y یا z پر ٹیپ کر کے ”%1$s“ چنیں۔ چیز کو مرضی کی جگہ لے جائیں اور اوپر دائیں تصدیق کریں۔ بلاک عدد لے لیتا ہے۔</string>
+    <string name="tutorial_motion">حرکت اور طبیعیات</string>
+    <string name="tutorial_motion_summary">پھسلنا، گھومنا، گرنا، چھلانگ</string>
+    <string name="tutorial_motion_1">چیزوں کو حرکت دیں</string>
+    <string name="tutorial_motion_1_text">لفٹ یا دروازہ چند سیکنڈ میں نئی جگہ پھسلتا ہے۔ ”%1$s“ ادھر جاتا ہے جدھر چیز دیکھتی ہے۔ ”%2$s“ کو لوپ میں رکھیں تو سکہ گھومتا ہے۔</string>
+    <string name="tutorial_motion_2">گرنا اور چھلانگ</string>
+    <string name="tutorial_motion_2_text">ہیرو کو ”%1$s“ رویہ چاہیے، فرش اور ڈبوں کو ”%2$s“۔ ہیرو تب ہی چھلانگ لگاتا ہے جب کسی چیز پر کھڑا ہو۔ y 0 سے نیچے کچھ نہیں گرتا۔</string>
+    <string name="tutorial_joystick">جوائے اسٹک</string>
+    <string name="tutorial_joystick_summary">چلنا اور نشانہ لگانا</string>
+    <string name="tutorial_joystick_1">چلنا</string>
+    <string name="tutorial_joystick_1_text">ایک بلاک کافی ہے، شروع میں صرف ایک بار، لوپ میں نہیں۔ جوائے اسٹک خود آ جاتی ہے۔ ہیرو ادھر چلتا اور مڑتا ہے جدھر آپ دھکیلیں۔</string>
+    <string name="tutorial_joystick_2">دوسری جوائے اسٹک سے نشانہ</string>
+    <string name="tutorial_joystick_2_text">دوسری جوائے اسٹک سے ہیرو ایک طرف چل کر دوسری طرف دیکھ سکتا ہے۔ شوٹر گیمیں ایسے ہی چلتی ہیں۔</string>
+    <string name="tutorial_animation">اینیمیشن</string>
+    <string name="tutorial_animation_summary">چلنا، کھڑا ہونا، حملہ</string>
+    <string name="tutorial_animation_1">اینیمیشن چلائیں</string>
+    <string name="tutorial_animation_1_text">اینیمیشن ماڈل کے ساتھ آتی ہے۔ بلاک میں اینیمیشن کے خانے پر ٹیپ کریں: ایپ ماڈل کی سب اینیمیشن ڈھونڈ کر فہرست میں دکھاتی ہے۔</string>
+    <string name="tutorial_animation_2">فہرست خالی ہے؟</string>
+    <string name="tutorial_animation_2_text">تو ماڈل میں اینیمیشن نہیں ہے۔ اسے اینیمیشن کے ساتھ دوبارہ برآمد کریں، GLB بہترین ہے، اور ”%1$s“ میں فائل بدلیں۔</string>
+    <string name="tutorial_camera">کیمرا</string>
+    <string name="tutorial_camera_summary">ہیرو کے پیچھے چلنا، اوپر سے دیکھنا</string>
+    <string name="tutorial_camera_1">ہیرو کے پیچھے چلیں</string>
+    <string name="tutorial_camera_1_text">یہ بلاک شروع میں ایک بار لگائیں۔ کیمرا ہیرو کے پیچھے، ہمیشہ ایک ہی طرف رہتا ہے، یا ہیرو کی آنکھوں سے دیکھتا ہے۔</string>
+    <string name="tutorial_camera_2">اوپر سے</string>
+    <string name="tutorial_camera_2_text">بہت سی ایرینا گیمیں ایسے نظر آتی ہیں۔ جھکاؤ طے کرتا ہے کہ پہلو سے کتنا نظر آئے۔</string>
+    <string name="tutorial_camera_3">کیمرا گھمانے دیں</string>
+    <string name="tutorial_camera_3_text">گیم میں کیمرا انگلی یا جوائے اسٹک سے گھمایا جاتا ہے۔</string>
+    <string name="tutorial_beauty">خوبصورت گرافکس</string>
+    <string name="tutorial_beauty_summary">روشنی، سائے اور حقیقت</string>
+    <string name="tutorial_beauty_1">روشنی اور سائے</string>
+    <string name="tutorial_beauty_1_text">روشنی کی چمک اور سمت صبح، دوپہر یا شام بناتی ہے۔ باقی کام موزوں آسمان کرتا ہے۔</string>
+    <string name="tutorial_beauty_2">انداز چنیں</string>
+    <string name="tutorial_beauty_2_text">”%1$s“ روشن اور تیز ہے۔ ”%2$s“ دھات، چمک اور عکس دکھاتا ہے۔ ”%3$s“ سب سے خوبصورت ہے مگر طاقتور فون چاہیے۔</string>
+    <string name="tutorial_touch">جمع کرنا، لگنا، ٹیپ کرنا</string>
+    <string name="tutorial_touch_summary">چیزیں ملنے پر کیا ہوتا ہے</string>
+    <string name="tutorial_touch_1">سکہ اٹھائیں</string>
+    <string name="tutorial_touch_1_text">فارمولا ایڈیٹر میں ”%1$s“ کھولیں۔ ”%2$s“ گروپ میں ”%3$s“ ہے۔ اس میں دونوں ID لکھیں۔ ہیرو کے چھوتے ہی سکہ غائب ہو جاتا ہے۔</string>
+    <string name="tutorial_touch_2">دنیا سے مزید سوال</string>
+    <string name="tutorial_touch_2_text">”%1$s“ بتاتا ہے کہ دشمن قریب ہے یا نہیں۔ ”%2$s“ چیز کو بٹن بناتا ہے۔ ”%3$s“ بتاتا ہے کہ ہیرو چھلانگ لگا سکتا ہے یا نہیں۔</string>
+    <string name="tutorial_help">کچھ کام نہیں کر رہا؟</string>
+    <string name="tutorial_help_summary">سب سے عام مسائل</string>
+    <string name="tutorial_help_1">ماڈل یا رنگ نہیں</string>
+    <string name="tutorial_help_1_text">ایپ کہے کہ فائل نہیں ہے تو بالکل وہی فائل ”%1$s“ میں شامل کریں۔ ماڈل سفید ہو تو اس کی تصویریں نہیں ہیں۔ سب سے آسان ایک GLB فائل ہے۔</string>
+    <string name="tutorial_help_2">ہیرو دیوار سے گزر جاتا ہے</string>
+    <string name="tutorial_help_2_text">دیواروں کو ”%1$s“ رویہ چاہیے اور ہیرو کو ”%2$s“۔ یہ بھی دیکھیں کہ بلاک میں ID بالکل ایڈیٹر جیسا لکھا ہے۔</string>
+    <string name="tutorial_help_3">گیم سست ہے</string>
+    <string name="tutorial_help_3_text">”%1$s“ گرافکس چنیں، سائے بند کریں اور کم مثلثوں والے ماڈل لیں۔ جن چیزوں کی ضرورت نہیں انہیں ہٹا دیں۔</string>
+    <string name="tutorial_game">آپ کی پہلی 3D گیم</string>
+    <string name="tutorial_game_summary">تیار نمونہ جسے آپ بدل سکتے ہیں</string>
+    <string name="tutorial_game_1">اس میں کیا ہے</string>
+    <string name="tutorial_game_1_text">جوائے اسٹک والا ہیرو، چھلانگ کے لیے ڈبے، پانچ سکے اور اسکور۔ نیچے کا بٹن اسے نئے پروجیکٹ کے طور پر بناتا ہے۔</string>
+    <string name="tutorial_game_2">اسے اپنا بنائیں</string>
+    <string name="tutorial_game_2_text">پہلے کھیلیں۔ پھر ”%1$s“ کھولیں اور ڈبے ہٹائیں، سکے شامل کریں یا ہیرو کی جگہ اپنا ماڈل لگائیں۔ بلاک دیکھیں کہ یہ کیسے چلتا ہے۔</string>
+</resources>

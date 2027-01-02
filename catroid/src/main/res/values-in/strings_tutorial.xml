@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">Tutorial 3D</string>
+    <string name="tutorial_intro">Belajar membuat game 3D langkah demi langkah. Mulai dari pelajaran pertama atau buka yang kamu perlukan.</string>
+    <string name="tutorial_progress">Pelajaran selesai: %1$d dari %2$d</string>
+    <string name="tutorial_practice">Berlatih di editor 3D</string>
+    <string name="tutorial_practice_summary">Kamu melakukan semuanya sendiri, dan aplikasi menunjukkan langkah berikutnya. Proyekmu tetap seperti semula.</string>
+    <string name="tutorial_practice_title">Latihan</string>
+    <string name="tutorial_show_me">Tunjukkan caranya</string>
+    <string name="tutorial_page">Langkah %1$d dari %2$d</string>
+    <string name="tutorial_done">Pelajaran selesai</string>
+    <string name="tutorial_back">Kembali</string>
+    <string name="tutorial_create_game">Buat game contoh</string>
+    <string name="tutorial_game_error">Game contoh tidak dapat dibuat.</string>
+    <string name="tutorial_close">Tutup petunjuk</string>
+    <string name="tutorial_guide_add">Ketuk + dan pilih “%1$s”.</string>
+    <string name="tutorial_guide_look">Lihat sekeliling: geser satu jari di samping kubus.</string>
+    <string name="tutorial_guide_zoom">Letakkan dua jari di layar. Renggangkan untuk mendekat, gerakkan keduanya untuk menggeser pandangan.</string>
+    <string name="tutorial_guide_move">Geser kubus di lantai, atau tarik panah merah atau birunya.</string>
+    <string name="tutorial_guide_raise">Sekarang tarik panah hijau: kubus naik.</string>
+    <string name="tutorial_guide_turn">Ketuk “%1$s” dan tarik salah satu cincin berwarna.</string>
+    <string name="tutorial_guide_size">Ketuk “%1$s” dan tarik kubus ke atas atau ke bawah.</string>
+    <string name="tutorial_guide_copy">Ketuk tombol “%1$s” di bawah. Kubus kedua muncul.</string>
+    <string name="tutorial_guide_exact">Ketuk pensil di bawah. Di “%1$s” pilih “%2$s” lalu simpan.</string>
+    <string name="tutorial_guide_undo">Salah? Ketuk panah urungkan di atas.</string>
+    <string name="tutorial_guide_end">Bagus! Sekarang kamu bisa membangun dunia 3D sendiri. Terus mencoba di sini atau kembali.</string>
+    <string name="tutorial_legend_undo">Urungkan dan ulangi</string>
+    <string name="tutorial_legend_exact">Nilai tepat</string>
+    <string name="tutorial_game_name">Game 3D pertamaku</string>
+    <string name="tutorial_game_hero">Pahlawan</string>
+    <string name="tutorial_game_coins">Koin</string>
+    <string name="tutorial_game_coin">koin %1$d</string>
+    <string name="tutorial_game_box">kotak %1$d</string>
+    <string name="tutorial_game_score">Skor</string>
+    <string name="tutorial_game_note_start">Objek-objek ditempatkan di editor 3D. Blok-blok ini menghidupkan pahlawan.</string>
+    <string name="tutorial_game_note_jump">Ketukan di samping joystick membuat pahlawan melompat.</string>
+    <string name="tutorial_game_note_coin">Menunggu sampai pahlawan menyentuh koin, lalu koin menghilang.</string>
+    <string name="tutorial_world">Apa itu dunia 3D?</string>
+    <string name="tutorial_world_summary">Sumbu, ukuran, dan letak segalanya</string>
+    <string name="tutorial_world_1">Tiga angka untuk setiap tempat</string>
+    <string name="tutorial_world_1_text">x ke kanan, y ke atas, dan z ke arahmu. Lantai ada di tempat y bernilai 0. Di seluruh editor, x merah, y hijau, dan z biru.</string>
+    <string name="tutorial_world_2">Seberapa besar?</string>
+    <string formatted="false" name="tutorial_world_2_text">Satu kotak pada kisi adalah 1 satuan. Kubus berukuran 100 % besarnya 2 satuan. Modelmu juga disesuaikan: sisi terpanjang menjadi 2 satuan, apa pun isi berkasnya.</string>
+    <string name="tutorial_world_3">Di mana menemukannya</string>
+    <string name="tutorial_world_3_text">Buka proyek dan ketuk tiga titik di atas. Di sana ada “%1$s” dan “%2$s”. Blok-bloknya ada di kategori “%3$s”.</string>
+    <string name="tutorial_files">Impor model</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX, dan OBJ di berkas proyek</string>
+    <string name="tutorial_files_1">Berkas apa yang bisa?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX, dan OBJ. GLB paling mudah: bentuk, warna, dan animasi ada dalam satu berkas. Blender dan banyak program 3D lain bisa mengekspornya.</string>
+    <string name="tutorial_files_2">Tambah berkas</string>
+    <string name="tutorial_files_2_text">Di proyek ketuk tiga titik, lalu “%1$s”, lalu “%2$s”. Pilih model di ponselmu.</string>
+    <string name="tutorial_files_3">Model dengan banyak berkas</string>
+    <string name="tutorial_files_3_text">Model GLTF dan OBJ sering punya berkas lain, misalnya .bin, .mtl, dan gambar. Pilih semuanya bersama: tahan yang pertama, lalu ketuk yang lain. Tanpa itu model tidak berwarna atau tidak terbuka.</string>
+    <string name="tutorial_files_4">Setiap berkas punya ID</string>
+    <string name="tutorial_files_4_text">ID adalah nama pendek yang dipakai blok untuk menemukan berkas, misalnya “pahlawan”. Ketuk berkas untuk mengubah atau menyalin ID-nya.</string>
+    <string name="tutorial_files_5">Versi model yang lebih baik</string>
+    <string name="tutorial_files_5_text">Ketuk berkas dan pilih “%1$s”. ID tetap sama, jadi model baru muncul di mana-mana dan tidak ada blok yang perlu diubah.</string>
+    <string name="tutorial_editor">Editor 3D</string>
+    <string name="tutorial_editor_summary">Membuka, menambah objek, dan melihat sekeliling</string>
+    <string name="tutorial_editor_1">Buka editor</string>
+    <string name="tutorial_editor_1_text">Di proyek ketuk tiga titik, lalu “%1$s”. Setiap adegan punya dunia 3D sendiri. Tidak perlu menyimpan: itu terjadi saat kamu keluar dari editor.</string>
+    <string name="tutorial_editor_2">Tambah objek</string>
+    <string name="tutorial_editor_2_text">Ketuk +. Di atas daftar ada modelmu dari berkas proyek, di bawahnya bentuk sederhana: “%1$s”, “%2$s”, “%3$s”, “%4$s”, dan “%5$s”.</string>
+    <string name="tutorial_editor_3">Lihat sekeliling</string>
+    <string name="tutorial_editor_3_text">Geser satu jari di tempat kosong untuk memutar pandangan.</string>
+    <string name="tutorial_editor_4">Lebih dekat dan lebih jauh</string>
+    <string name="tutorial_editor_4_text">Renggangkan dua jari untuk mendekat dan rapatkan untuk menjauh. Gerakkan keduanya bersama untuk menggeser pandangan.</string>
+    <string name="tutorial_editor_5">Pilih objek</string>
+    <string name="tutorial_editor_5_text">Ketuk objek dan ia mendapat bingkai kuning. Jika tersembunyi atau jauh, ketuk nama di kiri atas dan pilih dari daftar. Pandangan akan menuju ke sana.</string>
+    <string name="tutorial_place">Tempatkan objek dengan jari</string>
+    <string name="tutorial_place_summary">Pindahkan, putar, ubah ukuran, salin</string>
+    <string name="tutorial_place_1">Pindahkan</string>
+    <string name="tutorial_place_1_text">Tarik objek terpilih dan ia meluncur di lantai. Satu panah hanya memindahkannya ke satu arah. Panah hijau mengangkatnya.</string>
+    <string name="tutorial_place_2">Putar</string>
+    <string name="tutorial_place_2_text">Ketuk “%1$s” dan tarik sebuah cincin. Atau tarik objeknya ke samping, dan ia berputar seperti di atas piring.</string>
+    <string name="tutorial_place_3">Ubah ukuran</string>
+    <string name="tutorial_place_3_text">Ketuk “%1$s” dan tarik objek ke atas untuk memperbesar atau ke bawah untuk memperkecil.</string>
+    <string name="tutorial_place_4">Tombol yang berguna</string>
+    <string name="tutorial_place_4_text">Tombol-tombol ini ada di bawah editor, panah urungkan ada di atas.</string>
+    <string name="tutorial_place_5">Bangun dengan cepat</string>
+    <string name="tutorial_place_5_text">Buat satu pohon atau sepotong dinding lalu salin. Dengan kisi menyala, potongannya pas. Matikan kisi untuk gerakan sangat halus.</string>
+    <string name="tutorial_exact">Nama, warna, dan perilaku</string>
+    <string name="tutorial_exact_summary">Semua yang ada di balik pensil</string>
+    <string name="tutorial_exact_1">Pensil</string>
+    <string name="tutorial_exact_1_text">Pilih objek dan ketuk pensil. Di sini kamu mengisi posisi, putaran, dan ukuran yang tepat serta memilih animasi yang berjalan sejak awal.</string>
+    <string name="tutorial_exact_2">Beri nama yang baik</string>
+    <string name="tutorial_exact_2_text">ID objek adalah namanya bagi blok. “pahlawan” atau “pintu 1” lebih mudah diingat daripada “kubus 7”. Dua objek tidak boleh punya ID yang sama.</string>
+    <string name="tutorial_exact_3">Warna</string>
+    <string name="tutorial_exact_3_text">Warna mewarnai seluruh objek. Putih menampilkan model sebagaimana dibuat.</string>
+    <string name="tutorial_exact_4">Perilaku</string>
+    <string name="tutorial_exact_4_text">“%1$s”: dinding atau lantai yang menahan yang lain. “%2$s”: pahlawan, yang jatuh dan ditahan benda padat. “%3$s”: koin dan hiasan.</string>
+    <string name="tutorial_view">Pandangan awal dan langit</string>
+    <string name="tutorial_view_summary">Yang pertama terlihat</string>
+    <string name="tutorial_view_1">Tempat kamera mulai</string>
+    <string name="tutorial_view_1_text">Putar pandangan sampai kamu suka. Lalu ketuk tiga titik di editor dan “%1$s”. Game dimulai persis seperti itu. “%2$s” membawamu kembali ke sana.</string>
+    <string name="tutorial_view_2">Langit</string>
+    <string name="tutorial_view_2_text">Di menu yang sama ada “%1$s”. Tanpa langit, latar adegan terlihat di belakang objek 3D, jadi kamu juga bisa menggambar sendiri.</string>
+    <string name="tutorial_blocks">Blok 3D dan ID</string>
+    <string name="tutorial_blocks_summary">Cara blok menemukan objek</string>
+    <string name="tutorial_blocks_1">Editor dan blok bekerja sama</string>
+    <string name="tutorial_blocks_1_text">Semua dari editor sudah ada begitu adegan dimulai. Untuk melakukan sesuatu dengan objek, tulis ID-nya di blok.</string>
+    <string name="tutorial_blocks_2">Objek yang muncul nanti</string>
+    <string name="tutorial_blocks_2_text">Dengan blok ini kamu menambah objek saat game berjalan, misalnya musuh. Blok pertama menampilkan model dari berkas proyek: tulis ID berkas di dalamnya.</string>
+    <string name="tutorial_blocks_3">Pilih tempat secara visual</string>
+    <string name="tutorial_blocks_3_text">Kamu tak perlu menebak angka. Ketuk x, y, atau z di salah satu blok ini dan pilih “%1$s”. Pindahkan objek ke tempat yang kamu mau dan konfirmasi di kanan atas. Blok mengambil angkanya.</string>
+    <string name="tutorial_motion">Gerak dan fisika</string>
+    <string name="tutorial_motion_summary">Meluncur, berputar, jatuh, melompat</string>
+    <string name="tutorial_motion_1">Buat benda bergerak</string>
+    <string name="tutorial_motion_1_text">Lift atau pintu meluncur ke tempat baru dalam beberapa detik. “%1$s” menuju arah pandang objek. Masukkan “%2$s” ke perulangan dan koin berputar.</string>
+    <string name="tutorial_motion_2">Jatuh dan melompat</string>
+    <string name="tutorial_motion_2_text">Pahlawan butuh perilaku “%1$s”, lantai dan kotak butuh “%2$s”. Pahlawan hanya melompat saat berdiri di atas sesuatu. Tidak ada yang jatuh di bawah y 0.</string>
+    <string name="tutorial_joystick">Joystick</string>
+    <string name="tutorial_joystick_summary">Berjalan dan membidik</string>
+    <string name="tutorial_joystick_1">Berjalan</string>
+    <string name="tutorial_joystick_1_text">Satu blok cukup, sekali saja di awal, bukan dalam perulangan. Joystick muncul sendiri. Pahlawan berjalan ke arah dorongan dan juga menghadap ke sana.</string>
+    <string name="tutorial_joystick_2">Membidik dengan joystick lain</string>
+    <string name="tutorial_joystick_2_text">Dengan joystick kedua pahlawan bisa berjalan ke satu sisi dan melihat ke sisi lain. Begitulah game tembak-menembak.</string>
+    <string name="tutorial_animation">Animasi</string>
+    <string name="tutorial_animation_summary">Berjalan, berdiri, menyerang</string>
+    <string name="tutorial_animation_1">Putar animasi</string>
+    <string name="tutorial_animation_1_text">Animasi datang bersama model. Ketuk kolom animasi di blok: aplikasi menemukan semua animasi model dan menampilkannya sebagai daftar.</string>
+    <string name="tutorial_animation_2">Daftarnya kosong?</string>
+    <string name="tutorial_animation_2_text">Berarti model tidak punya animasi. Ekspor lagi bersama animasinya, sebaiknya sebagai GLB, dan ganti berkas di “%1$s”.</string>
+    <string name="tutorial_camera">Kamera</string>
+    <string name="tutorial_camera_summary">Ikuti pahlawan, lihat dari atas</string>
+    <string name="tutorial_camera_1">Ikuti pahlawan</string>
+    <string name="tutorial_camera_1_text">Pakai blok ini sekali di awal. Kamera tetap di belakang pahlawan, selalu di sisi yang sama, atau melihat lewat matanya.</string>
+    <string name="tutorial_camera_2">Dari atas</string>
+    <string name="tutorial_camera_2_text">Inilah pandangan banyak game arena. Kemiringan menentukan seberapa banyak terlihat dari samping.</string>
+    <string name="tutorial_camera_3">Biarkan kamera diputar</string>
+    <string name="tutorial_camera_3_text">Dalam game, kamera diputar dengan jari atau joystick.</string>
+    <string name="tutorial_beauty">Grafis indah</string>
+    <string name="tutorial_beauty_summary">Cahaya, bayangan, dan realisme</string>
+    <string name="tutorial_beauty_1">Cahaya dan bayangan</string>
+    <string name="tutorial_beauty_1_text">Kecerahan dan arah cahaya menciptakan pagi, siang, atau malam. Sisanya dikerjakan langit yang cocok.</string>
+    <string name="tutorial_beauty_2">Pilih gaya</string>
+    <string name="tutorial_beauty_2_text">“%1$s” cerah dan cepat. “%2$s” menampilkan logam, kilap, dan pantulan. “%3$s” paling indah, tetapi butuh ponsel yang kuat.</string>
+    <string name="tutorial_touch">Kumpulkan, kenai, ketuk</string>
+    <string name="tutorial_touch_summary">Yang terjadi saat objek bertemu</string>
+    <string name="tutorial_touch_1">Ambil koin</string>
+    <string name="tutorial_touch_1_text">Di editor rumus buka “%1$s”. Di grup “%2$s” ada “%3$s”. Tulis kedua ID di dalamnya. Koin menghilang begitu pahlawan menyentuhnya.</string>
+    <string name="tutorial_touch_2">Pertanyaan lain kepada dunia</string>
+    <string name="tutorial_touch_2_text">“%1$s” memberi tahu apakah musuh dekat. “%2$s” menjadikan objek sebuah tombol. “%3$s” memberi tahu apakah pahlawan bisa melompat.</string>
+    <string name="tutorial_help">Ada yang tidak jalan?</string>
+    <string name="tutorial_help_summary">Masalah yang paling sering</string>
+    <string name="tutorial_help_1">Tidak ada model atau warna</string>
+    <string name="tutorial_help_1_text">Jika aplikasi bilang ada berkas hilang, tambahkan persis berkas itu ke “%1$s”. Jika model putih, gambarnya tidak ada. Paling mudah pakai satu berkas GLB.</string>
+    <string name="tutorial_help_2">Pahlawan menembus dinding</string>
+    <string name="tutorial_help_2_text">Dinding butuh perilaku “%1$s” dan pahlawan butuh “%2$s”. Periksa juga apakah ID di blok ditulis persis seperti di editor.</string>
+    <string name="tutorial_help_3">Game berjalan lambat</string>
+    <string name="tutorial_help_3_text">Pilih grafis “%1$s”, matikan bayangan, dan pakai model dengan lebih sedikit segitiga. Hapus objek yang tidak diperlukan lagi.</string>
+    <string name="tutorial_game">Game 3D pertamamu</string>
+    <string name="tutorial_game_summary">Contoh jadi yang bisa kamu ubah</string>
+    <string name="tutorial_game_1">Apa isinya</string>
+    <string name="tutorial_game_1_text">Pahlawan dengan joystick, kotak untuk dilompati, lima koin, dan skor. Tombol di bawah membuatnya sebagai proyek baru.</string>
+    <string name="tutorial_game_2">Jadikan milikmu</string>
+    <string name="tutorial_game_2_text">Mainkan dulu. Lalu buka “%1$s” dan pindahkan kotak, tambah koin, atau ganti pahlawan dengan modelmu sendiri. Lihat blok-bloknya untuk tahu cara kerjanya.</string>
+</resources>

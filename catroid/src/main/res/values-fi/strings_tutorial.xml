@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D-opas</string>
+    <string name="tutorial_intro">Opi askel askeleelta tekemään 3D-pelejä. Aloita ensimmäisestä oppitunnista tai avaa se, jota tarvitset.</string>
+    <string name="tutorial_progress">Oppitunteja tehty: %1$d/%2$d</string>
+    <string name="tutorial_practice">Harjoittele 3D-muokkaimessa</string>
+    <string name="tutorial_practice_summary">Teet kaiken itse, ja sovellus näyttää seuraavan vaiheen. Projektisi pysyvät ennallaan.</string>
+    <string name="tutorial_practice_title">Harjoitus</string>
+    <string name="tutorial_show_me">Näytä, miten se tehdään</string>
+    <string name="tutorial_page">Vaihe %1$d/%2$d</string>
+    <string name="tutorial_done">Oppitunti valmis</string>
+    <string name="tutorial_back">Takaisin</string>
+    <string name="tutorial_create_game">Luo esimerkkipeli</string>
+    <string name="tutorial_game_error">Esimerkkipeliä ei voitu luoda.</string>
+    <string name="tutorial_close">Sulje vinkit</string>
+    <string name="tutorial_guide_add">Napauta + ja valitse ”%1$s”.</string>
+    <string name="tutorial_guide_look">Katso ympärillesi: vedä yhdellä sormella kuution vierestä.</string>
+    <string name="tutorial_guide_zoom">Laita kaksi sormea näytölle. Levitä ne päästäksesi lähemmäs, siirrä molempia siirtääksesi näkymää.</string>
+    <string name="tutorial_guide_move">Vedä kuutiota lattiaa pitkin tai vedä sen punaisesta tai sinisestä nuolesta.</string>
+    <string name="tutorial_guide_raise">Vedä nyt vihreästä nuolesta: kuutio nousee.</string>
+    <string name="tutorial_guide_turn">Napauta ”%1$s” ja vedä yhtä värillisistä renkaista.</string>
+    <string name="tutorial_guide_size">Napauta ”%1$s” ja vedä kuutiota ylös tai alas.</string>
+    <string name="tutorial_guide_copy">Napauta alhaalta painiketta ”%1$s”. Toinen kuutio ilmestyy.</string>
+    <string name="tutorial_guide_exact">Napauta alhaalta kynää. Valitse kohdasta ”%1$s” vaihtoehto ”%2$s” ja tallenna.</string>
+    <string name="tutorial_guide_undo">Tuliko virhe? Napauta ylhäältä kumoamisnuolta.</string>
+    <string name="tutorial_guide_end">Hienoa! Nyt voit rakentaa oman 3D-maailmasi. Kokeile lisää täällä tai palaa takaisin.</string>
+    <string name="tutorial_legend_undo">Kumoa ja tee uudelleen</string>
+    <string name="tutorial_legend_exact">Tarkat arvot</string>
+    <string name="tutorial_game_name">Ensimmäinen 3D-pelini</string>
+    <string name="tutorial_game_hero">Sankari</string>
+    <string name="tutorial_game_coins">Kolikot</string>
+    <string name="tutorial_game_coin">kolikko %1$d</string>
+    <string name="tutorial_game_box">laatikko %1$d</string>
+    <string name="tutorial_game_score">Pisteet</string>
+    <string name="tutorial_game_note_start">Esineet sijoitettiin 3D-muokkaimessa. Nämä lohkot herättävät sankarin eloon.</string>
+    <string name="tutorial_game_note_jump">Napautus ohjaimen vierestä saa sankarin hyppäämään.</string>
+    <string name="tutorial_game_note_coin">Odottaa, että sankari koskee kolikkoon, ja sitten kolikko katoaa.</string>
+    <string name="tutorial_world">Mikä on 3D-maailma?</string>
+    <string name="tutorial_world_summary">Akselit, koot ja missä mikäkin on</string>
+    <string name="tutorial_world_1">Kolme lukua joka paikalle</string>
+    <string name="tutorial_world_1_text">x kulkee oikealle, y ylös ja z sinua kohti. Lattia on siellä, missä y on 0. Kaikkialla muokkaimessa x on punainen, y vihreä ja z sininen.</string>
+    <string name="tutorial_world_2">Kuinka suuri se on?</string>
+    <string formatted="false" name="tutorial_world_2_text">Yksi ruudukon ruutu on 1 yksikkö. Kuutio, jonka koko on 100 %, on 2 yksikköä. Myös mallisi sovitetaan: pisimmästä sivusta tulee 2 yksikköä, sanoi tiedosto mitä tahansa.</string>
+    <string name="tutorial_world_3">Mistä sen löytää</string>
+    <string name="tutorial_world_3_text">Avaa projekti ja napauta ylhäältä kolmea pistettä. Sieltä löytyvät ”%1$s” ja ”%2$s”. Lohkot ovat luokassa ”%3$s”.</string>
+    <string name="tutorial_files">Mallien tuonti</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX ja OBJ projektin tiedostoissa</string>
+    <string name="tutorial_files_1">Mitkä tiedostot toimivat?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX ja OBJ. GLB on helpoin: muoto, värit ja animaatiot ovat yhdessä tiedostossa. Blender ja monet muut 3D-ohjelmat osaavat viedä sen.</string>
+    <string name="tutorial_files_2">Lisää tiedosto</string>
+    <string name="tutorial_files_2_text">Napauta projektissa kolmea pistettä, sitten ”%1$s” ja sitten ”%2$s”. Valitse malli puhelimestasi.</string>
+    <string name="tutorial_files_3">Mallit, joissa on monta tiedostoa</string>
+    <string name="tutorial_files_3_text">GLTF- ja OBJ-malleihin kuuluu usein muitakin tiedostoja, esimerkiksi .bin, .mtl ja kuvia. Valitse ne kaikki yhdessä: pidä ensimmäistä painettuna ja napauta muita. Ilman niitä mallissa ei ole värejä tai se ei avaudu.</string>
+    <string name="tutorial_files_4">Joka tiedostolla on ID</string>
+    <string name="tutorial_files_4_text">ID on lyhyt nimi, jolla lohkot löytävät tiedoston, esimerkiksi ”sankari”. Napauta tiedostoa, kun haluat muuttaa tai kopioida sen ID:n.</string>
+    <string name="tutorial_files_5">Parempi versio mallista</string>
+    <string name="tutorial_files_5_text">Napauta tiedostoa ja valitse ”%1$s”. ID pysyy samana, joten uusi malli ilmestyy kaikkialle eikä yhtään lohkoa tarvitse muuttaa.</string>
+    <string name="tutorial_editor">3D-muokkain</string>
+    <string name="tutorial_editor_summary">Avaa se, lisää esineitä ja katso ympärillesi</string>
+    <string name="tutorial_editor_1">Avaa muokkain</string>
+    <string name="tutorial_editor_1_text">Napauta projektissa kolmea pistettä ja sitten ”%1$s”. Joka kohtauksella on oma 3D-maailmansa. Tallentaa ei tarvitse: se tapahtuu, kun poistut muokkaimesta.</string>
+    <string name="tutorial_editor_2">Lisää esine</string>
+    <string name="tutorial_editor_2_text">Napauta +. Luettelon alussa ovat mallisi projektin tiedostoista, niiden alla yksinkertaiset muodot: ”%1$s”, ”%2$s”, ”%3$s”, ”%4$s” ja ”%5$s”.</string>
+    <string name="tutorial_editor_3">Katso ympärillesi</string>
+    <string name="tutorial_editor_3_text">Vedä yhdellä sormella tyhjästä kohdasta, niin näkymä kääntyy.</string>
+    <string name="tutorial_editor_4">Lähemmäs ja kauemmas</string>
+    <string name="tutorial_editor_4_text">Levitä kaksi sormea päästäksesi lähemmäs ja nipistä ne yhteen päästäksesi kauemmas. Siirrä molempia yhdessä siirtääksesi näkymää.</string>
+    <string name="tutorial_editor_5">Valitse esine</string>
+    <string name="tutorial_editor_5_text">Napauta esinettä, niin se saa keltaisen kehyksen. Jos se on piilossa tai kaukana, napauta nimeä vasemmalta ylhäältä ja valitse se luettelosta. Näkymä siirtyy sen luo.</string>
+    <string name="tutorial_place">Sijoita esineitä sormilla</string>
+    <string name="tutorial_place_summary">Siirrä, käännä, muuta kokoa, kopioi</string>
+    <string name="tutorial_place_1">Siirrä</string>
+    <string name="tutorial_place_1_text">Vedä valittua esinettä, niin se liukuu lattiaa pitkin. Nuoli siirtää sitä vain yhteen suuntaan. Vihreä nuoli nostaa sitä.</string>
+    <string name="tutorial_place_2">Käännä</string>
+    <string name="tutorial_place_2_text">Napauta ”%1$s” ja vedä rengasta. Tai vedä itse esinettä sivulle, niin se kääntyy kuin lautasella.</string>
+    <string name="tutorial_place_3">Muuta kokoa</string>
+    <string name="tutorial_place_3_text">Napauta ”%1$s” ja vedä esinettä ylös, niin se suurenee, tai alas, niin se pienenee.</string>
+    <string name="tutorial_place_4">Hyödyllisiä painikkeita</string>
+    <string name="tutorial_place_4_text">Nämä painikkeet ovat muokkaimen alareunassa, kumoamisnuolet yläreunassa.</string>
+    <string name="tutorial_place_5">Rakenna nopeasti</string>
+    <string name="tutorial_place_5_text">Tee yksi puu tai seinänpala ja kopioi se. Kun ruudukko on päällä, palat sopivat tarkasti yhteen. Ota ruudukko pois hyvin pieniä siirtoja varten.</string>
+    <string name="tutorial_exact">Nimet, värit ja käytös</string>
+    <string name="tutorial_exact_summary">Kaikki, mitä kynän takana on</string>
+    <string name="tutorial_exact_1">Kynä</string>
+    <string name="tutorial_exact_1_text">Valitse esine ja napauta kynää. Täällä annat tarkan paikan, kierron ja koon ja valitset animaation, joka pyörii alusta asti.</string>
+    <string name="tutorial_exact_2">Anna hyvä nimi</string>
+    <string name="tutorial_exact_2_text">Esineen ID on sen nimi lohkoille. ”sankari” tai ”ovi 1” on helpompi muistaa kuin ”kuutio 7”. Kahdella esineellä ei voi olla samaa ID:tä.</string>
+    <string name="tutorial_exact_3">Väri</string>
+    <string name="tutorial_exact_3_text">Väri sävyttää koko esineen. Valkoinen näyttää mallin sellaisena kuin se tehtiin.</string>
+    <string name="tutorial_exact_4">Käytös</string>
+    <string name="tutorial_exact_4_text">”%1$s”: seinä tai lattia, joka pysäyttää muut. ”%2$s”: sankari, joka putoaa ja jonka kiinteät esineet pysäyttävät. ”%3$s”: kolikot ja koristeet.</string>
+    <string name="tutorial_view">Alkunäkymä ja taivas</string>
+    <string name="tutorial_view_summary">Mitä näkyy ensin</string>
+    <string name="tutorial_view_1">Mistä kamera aloittaa</string>
+    <string name="tutorial_view_1_text">Käännä näkymää, kunnes pidät siitä. Napauta sitten muokkaimessa kolmea pistettä ja ”%1$s”. Peli alkaa juuri näin. ”%2$s” tuo sinut takaisin siihen.</string>
+    <string name="tutorial_view_2">Taivas</string>
+    <string name="tutorial_view_2_text">Samassa valikossa on ”%1$s”. Ilman taivasta 3D-esineiden takana näkyy kohtauksen tausta, joten voit myös piirtää oman.</string>
+    <string name="tutorial_blocks">3D-lohkot ja ID:t</string>
+    <string name="tutorial_blocks_summary">Miten lohkot löytävät esineet</string>
+    <string name="tutorial_blocks_1">Muokkain ja lohkot toimivat yhdessä</string>
+    <string name="tutorial_blocks_1_text">Kaikki muokkaimesta on paikalla heti, kun kohtaus alkaa. Kun haluat tehdä esineelle jotain, kirjoita sen ID lohkoon.</string>
+    <string name="tutorial_blocks_2">Myöhemmin ilmestyvät esineet</string>
+    <string name="tutorial_blocks_2_text">Näillä lohkoilla lisäät esineitä pelin aikana, esimerkiksi vihollisia. Ensimmäinen lohko näyttää mallin projektin tiedostoista: kirjoita siihen tiedoston ID.</string>
+    <string name="tutorial_blocks_3">Valitse paikka silmin</string>
+    <string name="tutorial_blocks_3_text">Lukuja ei tarvitse arvata. Napauta jossakin näistä lohkoista x, y tai z ja valitse ”%1$s”. Siirrä esine haluamaasi paikkaan ja vahvista oikealta ylhäältä. Lohko ottaa luvut käyttöön.</string>
+    <string name="tutorial_motion">Liike ja fysiikka</string>
+    <string name="tutorial_motion_summary">Liu\'u, käänny, putoa, hyppää</string>
+    <string name="tutorial_motion_1">Pane esineet liikkeelle</string>
+    <string name="tutorial_motion_1_text">Hissi tai ovi liukuu uuteen paikkaan muutamassa sekunnissa. ”%1$s” menee sinne, minne esine katsoo. Laita ”%2$s” silmukkaan, niin kolikko pyörii.</string>
+    <string name="tutorial_motion_2">Putoaminen ja hyppiminen</string>
+    <string name="tutorial_motion_2_text">Sankari tarvitsee käytöksen ”%1$s”, lattiat ja laatikot käytöksen ”%2$s”. Sankari hyppää vain, kun se seisoo jonkin päällä. Mikään ei putoa alle y 0:n.</string>
+    <string name="tutorial_joystick">Ohjain</string>
+    <string name="tutorial_joystick_summary">Kävele ja tähtää</string>
+    <string name="tutorial_joystick_1">Kävele</string>
+    <string name="tutorial_joystick_1_text">Yksi lohko riittää, vain kerran alussa, ei silmukassa. Ohjain ilmestyy itsestään. Sankari kävelee sinne, minne työnnät, ja kääntyy myös sinne.</string>
+    <string name="tutorial_joystick_2">Tähtää toisella ohjaimella</string>
+    <string name="tutorial_joystick_2_text">Toisen ohjaimen avulla sankari voi kävellä yhteen suuntaan ja katsoa toiseen. Näin ammuntapelit toimivat.</string>
+    <string name="tutorial_animation">Animaatiot</string>
+    <string name="tutorial_animation_summary">Kävely, seisominen, hyökkäys</string>
+    <string name="tutorial_animation_1">Toista animaatio</string>
+    <string name="tutorial_animation_1_text">Animaatiot tulevat mallin mukana. Napauta lohkossa animaation kenttää: sovellus etsii kaikki mallin animaatiot ja näyttää ne luettelona.</string>
+    <string name="tutorial_animation_2">Onko luettelo tyhjä?</string>
+    <string name="tutorial_animation_2_text">Silloin mallissa ei ole animaatioita. Vie se uudelleen animaatioineen, mieluiten GLB-muodossa, ja korvaa tiedosto kohdassa ”%1$s”.</string>
+    <string name="tutorial_camera">Kamera</string>
+    <string name="tutorial_camera_summary">Seuraa sankaria, katso ylhäältä</string>
+    <string name="tutorial_camera_1">Seuraa sankaria</string>
+    <string name="tutorial_camera_1_text">Käytä tätä lohkoa kerran alussa. Kamera pysyy sankarin takana, aina samalla puolella, tai katsoo sankarin silmin.</string>
+    <string name="tutorial_camera_2">Ylhäältä</string>
+    <string name="tutorial_camera_2_text">Tältä monet areenapelit näyttävät. Kallistus määrää, kuinka paljon näkyy sivulta.</string>
+    <string name="tutorial_camera_3">Anna kääntää kameraa</string>
+    <string name="tutorial_camera_3_text">Pelissä kameraa käännetään sormella tai ohjaimella.</string>
+    <string name="tutorial_beauty">Kaunis grafiikka</string>
+    <string name="tutorial_beauty_summary">Valo, varjot ja realismi</string>
+    <string name="tutorial_beauty_1">Valo ja varjot</string>
+    <string name="tutorial_beauty_1_text">Valon kirkkaus ja suunta tekevät aamun, keskipäivän tai illan. Sopiva taivas hoitaa loput.</string>
+    <string name="tutorial_beauty_2">Valitse tyyli</string>
+    <string name="tutorial_beauty_2_text">”%1$s” on kirkas ja nopea. ”%2$s” näyttää metallin, kiillon ja heijastukset. ”%3$s” on hienoin, mutta vaatii tehokkaan puhelimen.</string>
+    <string name="tutorial_touch">Kerää, osu, napauta</string>
+    <string name="tutorial_touch_summary">Mitä tapahtuu, kun esineet kohtaavat</string>
+    <string name="tutorial_touch_1">Kerää kolikko</string>
+    <string name="tutorial_touch_1_text">Avaa kaavamuokkaimessa ”%1$s”. Ryhmässä ”%2$s” on ”%3$s”. Kirjoita siihen kaksi ID:tä. Kolikko katoaa heti, kun sankari koskee siihen.</string>
+    <string name="tutorial_touch_2">Lisää kysymyksiä maailmalle</string>
+    <string name="tutorial_touch_2_text">”%1$s” kertoo, onko vihollinen lähellä. ”%2$s” tekee esineestä painikkeen. ”%3$s” kertoo, voiko sankari hypätä.</string>
+    <string name="tutorial_help">Eikö jokin toimi?</string>
+    <string name="tutorial_help_summary">Yleisimmät ongelmat</string>
+    <string name="tutorial_help_1">Ei mallia tai ei värejä</string>
+    <string name="tutorial_help_1_text">Jos sovellus sanoo, että tiedosto puuttuu, lisää juuri se tiedosto kohtaan ”%1$s”. Jos malli on valkoinen, sen kuvat puuttuvat. Helpointa on käyttää yhtä GLB-tiedostoa.</string>
+    <string name="tutorial_help_2">Sankari kävelee seinien läpi</string>
+    <string name="tutorial_help_2_text">Seinät tarvitsevat käytöksen ”%1$s” ja sankari käytöksen ”%2$s”. Tarkista myös, että lohkon ID on kirjoitettu täsmälleen kuten muokkaimessa.</string>
+    <string name="tutorial_help_3">Peli on hidas</string>
+    <string name="tutorial_help_3_text">Valitse grafiikka ”%1$s”, ota varjot pois ja käytä malleja, joissa on vähemmän kolmioita. Poista esineet, joita ei enää tarvita.</string>
+    <string name="tutorial_game">Ensimmäinen 3D-pelisi</string>
+    <string name="tutorial_game_summary">Valmis esimerkki, jota voit muuttaa</string>
+    <string name="tutorial_game_1">Mitä siinä on</string>
+    <string name="tutorial_game_1_text">Sankari ja ohjain, laatikoita hyppimiseen, viisi kolikkoa ja pisteet. Alla oleva painike luo sen uutena projektina.</string>
+    <string name="tutorial_game_2">Tee siitä omasi</string>
+    <string name="tutorial_game_2_text">Pelaa ensin. Avaa sitten ”%1$s” ja siirrä laatikoita, lisää kolikoita tai vaihda sankari omaan malliisi. Katso lohkoista, miten se toimii.</string>
+</resources>

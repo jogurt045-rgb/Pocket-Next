@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D tutorial</string>
+    <string name="tutorial_intro">Matutong gumawa ng mga 3D na laro, hakbang-hakbang. Magsimula sa unang aralin o buksan ang kailangan mo.</string>
+    <string name="tutorial_progress">Tapos na aralin: %1$d sa %2$d</string>
+    <string name="tutorial_practice">Magsanay sa 3D editor</string>
+    <string name="tutorial_practice_summary">Ikaw ang gagawa ng lahat, at ipapakita ng app ang susunod na hakbang. Mananatili ang mga proyekto mo.</string>
+    <string name="tutorial_practice_title">Pagsasanay</string>
+    <string name="tutorial_show_me">Ipakita kung paano</string>
+    <string name="tutorial_page">Hakbang %1$d sa %2$d</string>
+    <string name="tutorial_done">Tapos na ang aralin</string>
+    <string name="tutorial_back">Bumalik</string>
+    <string name="tutorial_create_game">Gawin ang halimbawang laro</string>
+    <string name="tutorial_game_error">Hindi nagawa ang halimbawang laro.</string>
+    <string name="tutorial_close">Isara ang mga tip</string>
+    <string name="tutorial_guide_add">I-tap ang + at piliin ang “%1$s”.</string>
+    <string name="tutorial_guide_look">Tumingin sa paligid: i-drag ang isang daliri sa tabi ng kubo.</string>
+    <string name="tutorial_guide_zoom">Ilagay ang dalawang daliri sa screen. Ibuka para lumapit, igalaw ang dalawa para ilipat ang tanaw.</string>
+    <string name="tutorial_guide_move">I-drag ang kubo sa sahig, o hilahin ang pula o asul na arrow nito.</string>
+    <string name="tutorial_guide_raise">Ngayon hilahin ang berdeng arrow: tataas ang kubo.</string>
+    <string name="tutorial_guide_turn">I-tap ang “%1$s” at i-drag ang isa sa mga may-kulay na singsing.</string>
+    <string name="tutorial_guide_size">I-tap ang “%1$s” at i-drag ang kubo pataas o pababa.</string>
+    <string name="tutorial_guide_copy">I-tap ang button na “%1$s” sa ibaba. Lilitaw ang ikalawang kubo.</string>
+    <string name="tutorial_guide_exact">I-tap ang lapis sa ibaba. Sa “%1$s” piliin ang “%2$s” at i-save.</string>
+    <string name="tutorial_guide_undo">Nagkamali? I-tap ang arrow na pang-undo sa itaas.</string>
+    <string name="tutorial_guide_end">Magaling! Kaya mo nang gumawa ng sarili mong 3D na mundo. Sumubok pa rito o bumalik.</string>
+    <string name="tutorial_legend_undo">I-undo at i-redo</string>
+    <string name="tutorial_legend_exact">Eksaktong halaga</string>
+    <string name="tutorial_game_name">Ang una kong 3D na laro</string>
+    <string name="tutorial_game_hero">Bayani</string>
+    <string name="tutorial_game_coins">Mga barya</string>
+    <string name="tutorial_game_coin">barya %1$d</string>
+    <string name="tutorial_game_box">kahon %1$d</string>
+    <string name="tutorial_game_score">Iskor</string>
+    <string name="tutorial_game_note_start">Inilagay ang mga bagay sa 3D editor. Binibigyang-buhay ng mga block na ito ang bayani.</string>
+    <string name="tutorial_game_note_jump">Tatalon ang bayani kapag nag-tap sa tabi ng joystick.</string>
+    <string name="tutorial_game_note_coin">Naghihintay hanggang mahawakan ng bayani ang barya, saka ito mawawala.</string>
+    <string name="tutorial_world">Ano ang 3D na mundo?</string>
+    <string name="tutorial_world_summary">Mga axis, laki at kung nasaan ang lahat</string>
+    <string name="tutorial_world_1">Tatlong numero sa bawat lugar</string>
+    <string name="tutorial_world_1_text">Pakanan ang x, pataas ang y at papunta sa iyo ang z. Ang sahig ay kung saan 0 ang y. Sa buong editor, pula ang x, berde ang y at asul ang z.</string>
+    <string name="tutorial_world_2">Gaano ito kalaki?</string>
+    <string formatted="false" name="tutorial_world_2_text">Ang isang parisukat ng grid ay 1 yunit. Ang kubong may laking 100 % ay 2 yunit. Inaakma rin ang mga modelo mo: nagiging 2 yunit ang pinakamahabang gilid, anuman ang nasa file.</string>
+    <string name="tutorial_world_3">Saan ito makikita</string>
+    <string name="tutorial_world_3_text">Magbukas ng proyekto at i-tap ang tatlong tuldok sa itaas. Naroon ang “%1$s” at “%2$s”. Nasa kategoryang “%3$s” ang mga block.</string>
+    <string name="tutorial_files">Mag-import ng modelo</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX at OBJ sa mga file ng proyekto</string>
+    <string name="tutorial_files_1">Aling mga file ang gumagana?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX at OBJ. Pinakamadali ang GLB: nasa isang file ang hugis, kulay at animation. Kaya itong i-export ng Blender at marami pang 3D na programa.</string>
+    <string name="tutorial_files_2">Magdagdag ng file</string>
+    <string name="tutorial_files_2_text">Sa proyekto i-tap ang tatlong tuldok, saka “%1$s”, saka “%2$s”. Piliin ang modelo sa telepono mo.</string>
+    <string name="tutorial_files_3">Mga modelong maraming file</string>
+    <string name="tutorial_files_3_text">Madalas may iba pang file ang mga modelong GLTF at OBJ, halimbawa .bin, .mtl at mga larawan. Piliin lahat nang sabay: diinan ang una, saka i-tap ang iba. Kung wala ang mga ito, walang kulay ang modelo o hindi ito bubukas.</string>
+    <string name="tutorial_files_4">May ID ang bawat file</string>
+    <string name="tutorial_files_4_text">Ang ID ang maikling pangalan na ginagamit ng mga block para mahanap ang file, halimbawa “bayani”. I-tap ang file para palitan o kopyahin ang ID nito.</string>
+    <string name="tutorial_files_5">Mas magandang bersyon ng modelo</string>
+    <string name="tutorial_files_5_text">I-tap ang file at piliin ang “%1$s”. Pareho pa rin ang ID, kaya lilitaw ang bagong modelo sa lahat ng lugar at walang block na babaguhin.</string>
+    <string name="tutorial_editor">Ang 3D editor</string>
+    <string name="tutorial_editor_summary">Buksan, magdagdag ng bagay at tumingin sa paligid</string>
+    <string name="tutorial_editor_1">Buksan ang editor</string>
+    <string name="tutorial_editor_1_text">Sa proyekto i-tap ang tatlong tuldok, saka “%1$s”. May sariling 3D na mundo ang bawat eksena. Hindi kailangang mag-save: nangyayari ito paglabas mo sa editor.</string>
+    <string name="tutorial_editor_2">Magdagdag ng bagay</string>
+    <string name="tutorial_editor_2_text">I-tap ang +. Nasa itaas ng listahan ang mga modelo mo mula sa mga file ng proyekto, at sa ibaba ang mga simpleng hugis: “%1$s”, “%2$s”, “%3$s”, “%4$s” at “%5$s”.</string>
+    <string name="tutorial_editor_3">Tumingin sa paligid</string>
+    <string name="tutorial_editor_3_text">I-drag ang isang daliri sa bakanteng lugar para iikot ang tanaw.</string>
+    <string name="tutorial_editor_4">Mas malapit at mas malayo</string>
+    <string name="tutorial_editor_4_text">Ibuka ang dalawang daliri para lumapit at ipitin para lumayo. Igalaw nang sabay para ilipat ang tanaw.</string>
+    <string name="tutorial_editor_5">Pumili ng bagay</string>
+    <string name="tutorial_editor_5_text">I-tap ang bagay at magkakaroon ito ng dilaw na kuwadro. Kung nakatago o malayo, i-tap ang pangalan sa kaliwang itaas at piliin ito sa listahan. Pupunta roon ang tanaw.</string>
+    <string name="tutorial_place">Ilagay ang mga bagay gamit ang daliri</string>
+    <string name="tutorial_place_summary">Ilipat, iikot, baguhin ang laki, kopyahin</string>
+    <string name="tutorial_place_1">Ilipat</string>
+    <string name="tutorial_place_1_text">I-drag ang napiling bagay at dudulas ito sa sahig. Sa isang direksyon lang ito inililipat ng arrow. Itinataas ito ng berdeng arrow.</string>
+    <string name="tutorial_place_2">Iikot</string>
+    <string name="tutorial_place_2_text">I-tap ang “%1$s” at i-drag ang singsing. O i-drag ang mismong bagay patagilid, at iikot ito na parang nasa plato.</string>
+    <string name="tutorial_place_3">Baguhin ang laki</string>
+    <string name="tutorial_place_3_text">I-tap ang “%1$s” at i-drag ang bagay pataas para lumaki at pababa para lumiit.</string>
+    <string name="tutorial_place_4">Mga kapaki-pakinabang na button</string>
+    <string name="tutorial_place_4_text">Nasa ibaba ng editor ang mga button na ito, nasa itaas ang mga arrow na pang-undo.</string>
+    <string name="tutorial_place_5">Mabilis na magtayo</string>
+    <string name="tutorial_place_5_text">Gumawa ng isang puno o piraso ng pader at kopyahin ito. Kapag bukas ang grid, sakto ang mga piraso. Patayin ang grid para sa napakapinong galaw.</string>
+    <string name="tutorial_exact">Pangalan, kulay at kilos</string>
+    <string name="tutorial_exact_summary">Lahat ng nasa likod ng lapis</string>
+    <string name="tutorial_exact_1">Ang lapis</string>
+    <string name="tutorial_exact_1_text">Pumili ng bagay at i-tap ang lapis. Dito mo ilalagay ang eksaktong posisyon, ikot at laki, at pipiliin ang animation na tumatakbo mula sa simula.</string>
+    <string name="tutorial_exact_2">Bigyan ng magandang pangalan</string>
+    <string name="tutorial_exact_2_text">Ang ID ng bagay ang pangalan nito para sa mga block. Mas madaling tandaan ang “bayani” o “pinto 1” kaysa “kubo 7”. Hindi puwedeng magkapareho ng ID ang dalawang bagay.</string>
+    <string name="tutorial_exact_3">Kulay</string>
+    <string name="tutorial_exact_3_text">Kinukulayan ng kulay ang buong bagay. Ipinapakita ng puti ang modelo ayon sa pagkakagawa.</string>
+    <string name="tutorial_exact_4">Kilos</string>
+    <string name="tutorial_exact_4_text">“%1$s”: pader o sahig na pumipigil sa iba. “%2$s”: ang bayani, na nahuhulog at pinipigilan ng matitigas na bagay. “%3$s”: mga barya at palamuti.</string>
+    <string name="tutorial_view">Unang tanaw at langit</string>
+    <string name="tutorial_view_summary">Ang unang makikita</string>
+    <string name="tutorial_view_1">Saan nagsisimula ang camera</string>
+    <string name="tutorial_view_1_text">Iikot ang tanaw hanggang magustuhan mo. Saka i-tap ang tatlong tuldok sa editor at “%1$s”. Ganito mismo magsisimula ang laro. Ibabalik ka roon ng “%2$s”.</string>
+    <string name="tutorial_view_2">Ang langit</string>
+    <string name="tutorial_view_2_text">Nasa parehong menu ang “%1$s”. Kung walang langit, makikita ang background ng eksena sa likod ng mga 3D na bagay, kaya puwede ka ring gumuhit ng sarili mo.</string>
+    <string name="tutorial_blocks">Mga 3D block at ID</string>
+    <string name="tutorial_blocks_summary">Paano nahahanap ng mga block ang mga bagay</string>
+    <string name="tutorial_blocks_1">Magkatuwang ang editor at mga block</string>
+    <string name="tutorial_blocks_1_text">Naroon ang lahat mula sa editor pagsimula ng eksena. Para may gawin sa isang bagay, isulat ang ID nito sa block.</string>
+    <string name="tutorial_blocks_2">Mga bagay na lilitaw mamaya</string>
+    <string name="tutorial_blocks_2_text">Sa mga block na ito nagdaragdag ka ng bagay habang tumatakbo ang laro, halimbawa mga kalaban. Ipinapakita ng unang block ang isang modelo mula sa mga file ng proyekto: isulat doon ang ID ng file.</string>
+    <string name="tutorial_blocks_3">Piliin ang lugar gamit ang mata</string>
+    <string name="tutorial_blocks_3_text">Hindi kailangang hulaan ang mga numero. I-tap ang x, y o z sa isa sa mga block na ito at piliin ang “%1$s”. Ilipat ang bagay kung saan mo gusto at kumpirmahin sa kanang itaas. Kukunin ng block ang mga numero.</string>
+    <string name="tutorial_motion">Galaw at pisika</string>
+    <string name="tutorial_motion_summary">Dumulas, umikot, mahulog, tumalon</string>
+    <string name="tutorial_motion_1">Pagalawin ang mga bagay</string>
+    <string name="tutorial_motion_1_text">Dumudulas ang elevator o pinto sa bagong lugar sa loob ng ilang segundo. Pumupunta ang “%1$s” kung saan nakatingin ang bagay. Ilagay ang “%2$s” sa loop at iikot ang barya.</string>
+    <string name="tutorial_motion_2">Pagkahulog at pagtalon</string>
+    <string name="tutorial_motion_2_text">Kailangan ng bayani ang kilos na “%1$s”, at ng mga sahig at kahon ang “%2$s”. Tumatalon lang ang bayani kapag nakatayo sa isang bagay. Walang nahuhulog nang mas mababa sa y 0.</string>
+    <string name="tutorial_joystick">Joystick</string>
+    <string name="tutorial_joystick_summary">Maglakad at tumutok</string>
+    <string name="tutorial_joystick_1">Maglakad</string>
+    <string name="tutorial_joystick_1_text">Sapat ang isang block, isang beses lang sa simula, hindi sa loop. Kusang lilitaw ang joystick. Lumalakad ang bayani kung saan mo itulak at doon din humaharap.</string>
+    <string name="tutorial_joystick_2">Tumutok gamit ang isa pang joystick</string>
+    <string name="tutorial_joystick_2_text">Sa ikalawang joystick, kayang lumakad ng bayani sa isang panig at tumingin sa iba. Ganito gumagana ang mga larong barilan.</string>
+    <string name="tutorial_animation">Mga animation</string>
+    <string name="tutorial_animation_summary">Paglakad, pagtayo, pag-atake</string>
+    <string name="tutorial_animation_1">Magpatugtog ng animation</string>
+    <string name="tutorial_animation_1_text">Kasama ng modelo ang mga animation. I-tap ang field ng animation sa block: hahanapin ng app ang lahat ng animation ng modelo at ipapakita bilang listahan.</string>
+    <string name="tutorial_animation_2">Walang laman ang listahan?</string>
+    <string name="tutorial_animation_2_text">Ibig sabihin, walang animation ang modelo. I-export itong muli kasama ang mga animation, mas mabuti bilang GLB, at palitan ang file sa “%1$s”.</string>
+    <string name="tutorial_camera">Camera</string>
+    <string name="tutorial_camera_summary">Sundan ang bayani, tumingin mula sa itaas</string>
+    <string name="tutorial_camera_1">Sundan ang bayani</string>
+    <string name="tutorial_camera_1_text">Gamitin ang block na ito nang isang beses sa simula. Nasa likod ng bayani ang camera, laging sa parehong panig, o tumitingin sa mga mata niya.</string>
+    <string name="tutorial_camera_2">Mula sa itaas</string>
+    <string name="tutorial_camera_2_text">Ganito ang tanaw ng maraming larong arena. Ang hilig ang nagtatakda kung gaano karami ang nakikita mula sa gilid.</string>
+    <string name="tutorial_camera_3">Hayaang iikot ang camera</string>
+    <string name="tutorial_camera_3_text">Sa laro, iniikot ang camera gamit ang daliri o joystick.</string>
+    <string name="tutorial_beauty">Magandang graphics</string>
+    <string name="tutorial_beauty_summary">Ilaw, anino at pagiging makatotohanan</string>
+    <string name="tutorial_beauty_1">Ilaw at anino</string>
+    <string name="tutorial_beauty_1_text">Ang liwanag at direksyon ng ilaw ang gumagawa ng umaga, tanghali o gabi. Bahala na sa iba ang bagay na langit.</string>
+    <string name="tutorial_beauty_2">Piliin ang istilo</string>
+    <string name="tutorial_beauty_2_text">Maliwanag at mabilis ang “%1$s”. Ipinapakita ng “%2$s” ang metal, kintab at repleksyon. Pinakamaganda ang “%3$s” pero kailangan ng malakas na telepono.</string>
+    <string name="tutorial_touch">Mangolekta, tumama, mag-tap</string>
+    <string name="tutorial_touch_summary">Ano ang nangyayari kapag nagtagpo ang mga bagay</string>
+    <string name="tutorial_touch_1">Kunin ang barya</string>
+    <string name="tutorial_touch_1_text">Sa formula editor buksan ang “%1$s”. Nasa grupong “%2$s” ang “%3$s”. Isulat doon ang dalawang ID. Mawawala ang barya paghawak ng bayani.</string>
+    <string name="tutorial_touch_2">Iba pang tanong sa mundo</string>
+    <string name="tutorial_touch_2_text">Sinasabi ng “%1$s” kung may malapit na kalaban. Ginagawang button ng “%2$s” ang isang bagay. Sinasabi ng “%3$s” kung kayang tumalon ng bayani.</string>
+    <string name="tutorial_help">May hindi gumagana?</string>
+    <string name="tutorial_help_summary">Ang pinakakaraniwang problema</string>
+    <string name="tutorial_help_1">Walang modelo o walang kulay</string>
+    <string name="tutorial_help_1_text">Kung sinasabi ng app na may kulang na file, idagdag mismo ang file na iyon sa “%1$s”. Kung puti ang modelo, kulang ang mga larawan nito. Pinakamadali ang isang GLB na file.</string>
+    <string name="tutorial_help_2">Tumatagos sa pader ang bayani</string>
+    <string name="tutorial_help_2_text">Kailangan ng mga pader ang kilos na “%1$s” at ng bayani ang “%2$s”. Tingnan din kung eksaktong pareho ang ID sa block at sa editor.</string>
+    <string name="tutorial_help_3">Mabagal ang laro</string>
+    <string name="tutorial_help_3_text">Piliin ang graphics na “%1$s”, patayin ang mga anino at gumamit ng mga modelong mas kaunti ang tatsulok. Alisin ang mga bagay na hindi na kailangan.</string>
+    <string name="tutorial_game">Ang una mong 3D na laro</string>
+    <string name="tutorial_game_summary">Tapos na halimbawang puwede mong baguhin</string>
+    <string name="tutorial_game_1">Ano ang laman nito</string>
+    <string name="tutorial_game_1_text">Isang bayaning may joystick, mga kahong tatalunan, limang barya at iskor. Gagawin ito ng button sa ibaba bilang bagong proyekto.</string>
+    <string name="tutorial_game_2">Gawin itong iyo</string>
+    <string name="tutorial_game_2_text">Laruin muna. Saka buksan ang “%1$s” at ilipat ang mga kahon, magdagdag ng barya o palitan ang bayani ng sarili mong modelo. Tingnan ang mga block para makita kung paano ito gumagana.</string>
+</resources>

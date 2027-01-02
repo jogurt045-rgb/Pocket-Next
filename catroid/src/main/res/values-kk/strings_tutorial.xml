@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D оқулық</string>
+    <string name="tutorial_intro">3D ойын жасауды қадам-қадаммен үйрен. Бірінші сабақтан баста немесе керегін аш.</string>
+    <string name="tutorial_progress">Аяқталған сабақтар: %1$d / %2$d</string>
+    <string name="tutorial_practice">3D редакторда жаттығу</string>
+    <string name="tutorial_practice_summary">Бәрін өзің жасайсың, ал қолданба келесі қадамды көрсетеді. Жобаларың өзгермейді.</string>
+    <string name="tutorial_practice_title">Жаттығу</string>
+    <string name="tutorial_show_me">Қалай жасалатынын көрсет</string>
+    <string name="tutorial_page">%1$d-қадам, барлығы %2$d</string>
+    <string name="tutorial_done">Сабақ аяқталды</string>
+    <string name="tutorial_back">Артқа</string>
+    <string name="tutorial_create_game">Үлгі ойынды жасау</string>
+    <string name="tutorial_game_error">Үлгі ойынды жасау мүмкін болмады.</string>
+    <string name="tutorial_close">Кеңестерді жабу</string>
+    <string name="tutorial_guide_add">+ түймесін басып, «%1$s» таңда.</string>
+    <string name="tutorial_guide_look">Айналаңа қара: текшенің жанында бір саусағыңды сырғыт.</string>
+    <string name="tutorial_guide_zoom">Экранға екі саусақ қой. Жақындау үшін оларды ажырат, көріністі жылжыту үшін екеуін де қозғалт.</string>
+    <string name="tutorial_guide_move">Текшені еденмен сырғыт немесе қызыл не көк көрсеткісін тарт.</string>
+    <string name="tutorial_guide_raise">Енді жасыл көрсеткіні тарт: текше жоғары көтеріледі.</string>
+    <string name="tutorial_guide_turn">«%1$s» басып, түсті сақиналардың бірін тарт.</string>
+    <string name="tutorial_guide_size">«%1$s» басып, текшені жоғары не төмен тарт.</string>
+    <string name="tutorial_guide_copy">Төмендегі «%1$s» түймесін бас. Екінші текше пайда болады.</string>
+    <string name="tutorial_guide_exact">Төмендегі қарындашты бас. «%1$s» ішінен «%2$s» таңдап, сақта.</string>
+    <string name="tutorial_guide_undo">Қате кетті ме? Жоғарыдағы болдырмау көрсеткісін бас.</string>
+    <string name="tutorial_guide_end">Жарайсың! Енді өз 3D әлеміңді сала аласың. Осында әрі қарай байқап көр немесе артқа қайт.</string>
+    <string name="tutorial_legend_undo">Болдырмау және қайталау</string>
+    <string name="tutorial_legend_exact">Нақты мәндер</string>
+    <string name="tutorial_game_name">Менің алғашқы 3D ойыным</string>
+    <string name="tutorial_game_hero">Батыр</string>
+    <string name="tutorial_game_coins">Тиындар</string>
+    <string name="tutorial_game_coin">тиын %1$d</string>
+    <string name="tutorial_game_box">жәшік %1$d</string>
+    <string name="tutorial_game_score">Ұпай</string>
+    <string name="tutorial_game_note_start">Нысандар 3D редакторда қойылған. Бұл блоктар батырға жан бітіреді.</string>
+    <string name="tutorial_game_note_jump">Джойстиктің жанын басқанда батыр секіреді.</string>
+    <string name="tutorial_game_note_coin">Батыр тиынға тигенше күтеді, содан кейін тиын жоғалады.</string>
+    <string name="tutorial_world">3D әлем деген не?</string>
+    <string name="tutorial_world_summary">Осьтер, өлшемдер және не қайда тұр</string>
+    <string name="tutorial_world_1">Әр орынға үш сан</string>
+    <string name="tutorial_world_1_text">x оңға, y жоғары, ал z саған қарай бағытталған. Еден y 0 болатын жерде. Редактордың барлық жерінде x қызыл, y жасыл, z көк.</string>
+    <string name="tutorial_world_2">Бұл қаншалықты үлкен?</string>
+    <string formatted="false" name="tutorial_world_2_text">Тордың бір шаршысы 1 бірлік. Өлшемі 100 % текше 2 бірлік. Модельдерің де бейімделеді: файлда не жазылса да, ең ұзын қабырғасы 2 бірлік болады.</string>
+    <string name="tutorial_world_3">Қайдан табуға болады</string>
+    <string name="tutorial_world_3_text">Жобаны ашып, жоғарыдағы үш нүктені бас. Онда «%1$s» және «%2$s» бар. Блоктар «%3$s» санатында.</string>
+    <string name="tutorial_files">Модельдерді импорттау</string>
+    <string name="tutorial_files_summary">Жоба файлдарындағы GLB, GLTF, FBX және OBJ</string>
+    <string name="tutorial_files_1">Қандай файлдар жарайды?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX және OBJ. Ең оңайы GLB: пішін, түстер және анимациялар бір файлда. Оны Blender және басқа да көп 3D бағдарлама экспорттай алады.</string>
+    <string name="tutorial_files_2">Файл қосу</string>
+    <string name="tutorial_files_2_text">Жобада үш нүктені, сосын «%1$s», сосын «%2$s» бас. Телефоныңдағы модельді таңда.</string>
+    <string name="tutorial_files_3">Бірнеше файлдан тұратын модельдер</string>
+    <string name="tutorial_files_3_text">GLTF және OBJ модельдерінде көбіне басқа файлдар да болады, мысалы .bin, .mtl және суреттер. Бәрін бірге таңда: біріншісін басып тұр да, қалғандарын бас. Оларсыз модель түссіз болады не ашылмайды.</string>
+    <string name="tutorial_files_4">Әр файлдың ID-і бар</string>
+    <string name="tutorial_files_4_text">ID — блоктар файлды табатын қысқа ат, мысалы «батыр». ID-ді өзгерту не көшіру үшін файлды бас.</string>
+    <string name="tutorial_files_5">Модельдің жақсырақ нұсқасы</string>
+    <string name="tutorial_files_5_text">Файлды басып, «%1$s» таңда. ID сол күйі қалады, сондықтан жаңа модель барлық жерде пайда болады, бірде-бір блокты өзгертпейсің.</string>
+    <string name="tutorial_editor">3D редактор</string>
+    <string name="tutorial_editor_summary">Ашу, нысан қосу және айналаны қарау</string>
+    <string name="tutorial_editor_1">Редакторды аш</string>
+    <string name="tutorial_editor_1_text">Жобада үш нүктені, сосын «%1$s» бас. Әр сахнаның өз 3D әлемі бар. Сақтаудың керегі жоқ: редактордан шыққанда өзі сақталады.</string>
+    <string name="tutorial_editor_2">Нысан қос</string>
+    <string name="tutorial_editor_2_text">+ түймесін бас. Тізімнің басында жоба файлдарындағы модельдерің, астында қарапайым пішіндер: «%1$s», «%2$s», «%3$s», «%4$s» және «%5$s».</string>
+    <string name="tutorial_editor_3">Айналаңа қара</string>
+    <string name="tutorial_editor_3_text">Көріністі бұру үшін бос жерде бір саусағыңды сырғыт.</string>
+    <string name="tutorial_editor_4">Жақынырақ және алысырақ</string>
+    <string name="tutorial_editor_4_text">Жақындау үшін екі саусағыңды ажырат, алыстау үшін жақындат. Көріністі жылжыту үшін екеуін бірге қозғалт.</string>
+    <string name="tutorial_editor_5">Нысанды таңда</string>
+    <string name="tutorial_editor_5_text">Нысанды басса, ол сары жақтау алады. Ол жасырын не алыс болса, сол жақ жоғарыдағы атты басып, тізімнен таңда. Көрініс соған барады.</string>
+    <string name="tutorial_place">Нысандарды саусақпен орналастыр</string>
+    <string name="tutorial_place_summary">Жылжыту, бұру, өлшем, көшіру</string>
+    <string name="tutorial_place_1">Жылжыту</string>
+    <string name="tutorial_place_1_text">Таңдалған нысанды тартсаң, ол еденмен сырғиды. Көрсеткі оны тек бір бағытта жылжытады. Жасыл көрсеткі оны көтереді.</string>
+    <string name="tutorial_place_2">Бұру</string>
+    <string name="tutorial_place_2_text">«%1$s» басып, сақинаны тарт. Немесе нысанның өзін бүйірге тарт, ол тәрелкедегідей айналады.</string>
+    <string name="tutorial_place_3">Өлшемін өзгерту</string>
+    <string name="tutorial_place_3_text">«%1$s» басып, үлкейту үшін нысанды жоғары, кішірейту үшін төмен тарт.</string>
+    <string name="tutorial_place_4">Пайдалы түймелер</string>
+    <string name="tutorial_place_4_text">Бұл түймелер редактордың төменгі жағында, ал болдырмау көрсеткілері жоғарыда.</string>
+    <string name="tutorial_place_5">Тез сал</string>
+    <string name="tutorial_place_5_text">Бір ағаш не қабырға бөлігін жасап, көшір. Тор қосулы болса, бөліктер дәл түйіседі. Өте нәзік қозғалыс үшін торды өшір.</string>
+    <string name="tutorial_exact">Аттар, түстер және мінез</string>
+    <string name="tutorial_exact_summary">Қарындаштың артындағы бәрі</string>
+    <string name="tutorial_exact_1">Қарындаш</string>
+    <string name="tutorial_exact_1_text">Нысанды таңдап, қарындашты бас. Мұнда нақты орнын, бұрылуын және өлшемін жазасың, басынан ойнайтын анимацияны таңдайсың.</string>
+    <string name="tutorial_exact_2">Жақсы ат қой</string>
+    <string name="tutorial_exact_2_text">Нысанның ID-і — оның блоктарға арналған аты. «батыр» не «есік 1» дегенді «текше 7» дегеннен есте сақтау оңай. Екі нысанның ID-і бірдей бола алмайды.</string>
+    <string name="tutorial_exact_3">Түс</string>
+    <string name="tutorial_exact_3_text">Түс бүкіл нысанды бояйды. Ақ түс модельді қалай жасалса, солай көрсетеді.</string>
+    <string name="tutorial_exact_4">Мінез</string>
+    <string name="tutorial_exact_4_text">«%1$s»: басқаларды тоқтататын қабырға не еден. «%2$s»: құлайтын және қатты заттар тоқтататын батыр. «%3$s»: тиындар мен әшекейлер.</string>
+    <string name="tutorial_view">Бастапқы көрініс және аспан</string>
+    <string name="tutorial_view_summary">Ең алдымен не көрінеді</string>
+    <string name="tutorial_view_1">Камера қайдан бастайды</string>
+    <string name="tutorial_view_1_text">Көрініс ұнағанша бұра бер. Сосын редакторда үш нүктені және «%1$s» бас. Ойын дәл осылай басталады. «%2$s» сені соған қайтарады.</string>
+    <string name="tutorial_view_2">Аспан</string>
+    <string name="tutorial_view_2_text">Сол мәзірде «%1$s» бар. Аспан болмаса, 3D нысандардың артынан сахнаның фоны көрінеді, сондықтан өзің де сала аласың.</string>
+    <string name="tutorial_blocks">3D блоктар және ID</string>
+    <string name="tutorial_blocks_summary">Блоктар нысандарды қалай табады</string>
+    <string name="tutorial_blocks_1">Редактор мен блоктар бірге жұмыс істейді</string>
+    <string name="tutorial_blocks_1_text">Редактордағының бәрі сахна басталысымен орнында болады. Нысанмен бірдеңе істеу үшін оның ID-ін блокқа жаз.</string>
+    <string name="tutorial_blocks_2">Кейінірек пайда болатын нысандар</string>
+    <string name="tutorial_blocks_2_text">Бұл блоктармен ойын кезінде нысан қосасың, мысалы жауларды. Бірінші блок жоба файлдарындағы модельді көрсетеді: оған файлдың ID-ін жаз.</string>
+    <string name="tutorial_blocks_3">Орынды көзбен таңда</string>
+    <string name="tutorial_blocks_3_text">Сандарды болжаудың керегі жоқ. Осы блоктардың бірінде x, y не z басып, «%1$s» таңда. Нысанды қалаған жеріңе жылжытып, оң жақ жоғарыдан раста. Блок сандарды алады.</string>
+    <string name="tutorial_motion">Қозғалыс және физика</string>
+    <string name="tutorial_motion_summary">Сырғу, бұрылу, құлау, секіру</string>
+    <string name="tutorial_motion_1">Заттарды қозғалысқа келтір</string>
+    <string name="tutorial_motion_1_text">Лифт не есік бірнеше секундта жаңа орынға сырғиды. «%1$s» нысан қараған жаққа барады. «%2$s» блогын циклге қойсаң, тиын айналады.</string>
+    <string name="tutorial_motion_2">Құлау және секіру</string>
+    <string name="tutorial_motion_2_text">Батырға «%1$s» мінезі, еден мен жәшіктерге «%2$s» керек. Батыр бір нәрсенің үстінде тұрғанда ғана секіреді. Ештеңе y 0-ден төмен құламайды.</string>
+    <string name="tutorial_joystick">Джойстик</string>
+    <string name="tutorial_joystick_summary">Жүру және көздеу</string>
+    <string name="tutorial_joystick_1">Жүру</string>
+    <string name="tutorial_joystick_1_text">Бір блок жетеді, тек басында бір рет, циклде емес. Джойстик өзі пайда болады. Батыр сен итерген жаққа жүреді және солай қарай бұрылады.</string>
+    <string name="tutorial_joystick_2">Басқа джойстикпен көзде</string>
+    <string name="tutorial_joystick_2_text">Екінші джойстикпен батыр бір жаққа жүріп, басқа жаққа қарай алады. Атыс ойындары осылай жұмыс істейді.</string>
+    <string name="tutorial_animation">Анимациялар</string>
+    <string name="tutorial_animation_summary">Жүру, тұру, шабуыл</string>
+    <string name="tutorial_animation_1">Анимацияны ойнат</string>
+    <string name="tutorial_animation_1_text">Анимациялар модельмен бірге келеді. Блоктағы анимация өрісін бас: қолданба модельдің барлық анимациясын тауып, тізіммен көрсетеді.</string>
+    <string name="tutorial_animation_2">Тізім бос па?</string>
+    <string name="tutorial_animation_2_text">Онда модельде анимация жоқ. Оны анимацияларымен бірге, дұрысы GLB түрінде қайта экспортта да, «%1$s» ішіндегі файлды ауыстыр.</string>
+    <string name="tutorial_camera">Камера</string>
+    <string name="tutorial_camera_summary">Батырға ілесу, жоғарыдан қарау</string>
+    <string name="tutorial_camera_1">Батырға ілес</string>
+    <string name="tutorial_camera_1_text">Бұл блокты басында бір рет қолдан. Камера батырдың артында қалады, әрқашан бір жағынан қарайды немесе оның көзімен көреді.</string>
+    <string name="tutorial_camera_2">Жоғарыдан</string>
+    <string name="tutorial_camera_2_text">Көп арена ойындары осылай көрінеді. Еңістік бүйірден қанша көрінетінін анықтайды.</string>
+    <string name="tutorial_camera_3">Камераны бұруға мүмкіндік бер</string>
+    <string name="tutorial_camera_3_text">Ойында камера саусақпен не джойстикпен бұрылады.</string>
+    <string name="tutorial_beauty">Әдемі графика</string>
+    <string name="tutorial_beauty_summary">Жарық, көлеңке және шынайылық</string>
+    <string name="tutorial_beauty_1">Жарық және көлеңке</string>
+    <string name="tutorial_beauty_1_text">Жарықтың күші мен бағыты таңды, түсті не кешті жасайды. Қалғанын лайықты аспан істейді.</string>
+    <string name="tutorial_beauty_2">Стильді таңда</string>
+    <string name="tutorial_beauty_2_text">«%1$s» жарқын әрі жылдам. «%2$s» металды, жылтырды және шағылуды көрсетеді. «%3$s» ең әдемісі, бірақ күшті телефон керек.</string>
+    <string name="tutorial_touch">Жинау, тигізу, басу</string>
+    <string name="tutorial_touch_summary">Нысандар кездескенде не болады</string>
+    <string name="tutorial_touch_1">Тиынды ал</string>
+    <string name="tutorial_touch_1_text">Формула редакторында «%1$s» аш. «%2$s» тобында «%3$s» бар. Оған екі ID-ді жаз. Батыр тиген бойда тиын жоғалады.</string>
+    <string name="tutorial_touch_2">Әлемге тағы сұрақтар</string>
+    <string name="tutorial_touch_2_text">«%1$s» жаудың жақын-алысын айтады. «%2$s» нысанды түймеге айналдырады. «%3$s» батырдың секіре алатынын айтады.</string>
+    <string name="tutorial_help">Бірдеңе істемей ме?</string>
+    <string name="tutorial_help_summary">Ең жиі кездесетін мәселелер</string>
+    <string name="tutorial_help_1">Модель не түстер жоқ</string>
+    <string name="tutorial_help_1_text">Қолданба файл жетіспейді десе, дәл сол файлды «%1$s» ішіне қос. Модель ақ болса, суреттері жетіспейді. Ең оңайы — бір ғана GLB файлы.</string>
+    <string name="tutorial_help_2">Батыр қабырғадан өтіп кетеді</string>
+    <string name="tutorial_help_2_text">Қабырғаларға «%1$s», батырға «%2$s» мінезі керек. Блоктағы ID редактордағыдай дәл жазылғанын да тексер.</string>
+    <string name="tutorial_help_3">Ойын баяу</string>
+    <string name="tutorial_help_3_text">«%1$s» графикасын таңда, көлеңкені өшір және үшбұрышы азырақ модельдерді қолдан. Енді керек емес нысандарды алып таста.</string>
+    <string name="tutorial_game">Алғашқы 3D ойының</string>
+    <string name="tutorial_game_summary">Өзгертуге болатын дайын үлгі</string>
+    <string name="tutorial_game_1">Онда не бар</string>
+    <string name="tutorial_game_1_text">Джойстигі бар батыр, секіретін жәшіктер, бес тиын және ұпай. Төмендегі түйме оны жаңа жоба етіп жасайды.</string>
+    <string name="tutorial_game_2">Оны өзіңше жаса</string>
+    <string name="tutorial_game_2_text">Алдымен ойна. Сосын «%1$s» ашып, жәшіктерді жылжыт, тиын қос немесе батырды өз модельіңе ауыстыр. Қалай жұмыс істейтінін көру үшін блоктарға қара.</string>
+</resources>

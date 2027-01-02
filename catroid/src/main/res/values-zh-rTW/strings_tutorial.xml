@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D 教程</string>
+    <string name="tutorial_intro">一步一步學習製作 3D 遊戲。從第一課開始，或開啟你需要的那一課。</string>
+    <string name="tutorial_progress">已完成課程：%1$d/%2$d</string>
+    <string name="tutorial_practice">在 3D 編輯器中練習</string>
+    <string name="tutorial_practice_summary">一切由你親手操作，應用會提示下一步。你的專案不會改變。</string>
+    <string name="tutorial_practice_title">練習</string>
+    <string name="tutorial_show_me">教我怎麼做</string>
+    <string name="tutorial_page">第 %1$d 步，共 %2$d 步</string>
+    <string name="tutorial_done">本課完成</string>
+    <string name="tutorial_back">返回</string>
+    <string name="tutorial_create_game">建立示例遊戲</string>
+    <string name="tutorial_game_error">無法建立示例遊戲。</string>
+    <string name="tutorial_close">關閉提示</string>
+    <string name="tutorial_guide_add">點一下 +，選擇「%1$s」。</string>
+    <string name="tutorial_guide_look">看看四周：在立方體旁邊拖動一根手指。</string>
+    <string name="tutorial_guide_zoom">把兩根手指放在螢幕上。張開可以靠近，一起移動可以平移視角。</string>
+    <string name="tutorial_guide_move">在地面上拖動立方體，或拉動它的紅色或藍色箭頭。</string>
+    <string name="tutorial_guide_raise">現在拉動綠色箭頭：立方體會上升。</string>
+    <string name="tutorial_guide_turn">點一下「%1$s」，拖動其中一個彩色圓環。</string>
+    <string name="tutorial_guide_size">點一下「%1$s」，向上或向下拖動立方體。</string>
+    <string name="tutorial_guide_copy">點一下下方的「%1$s」按鈕，會出現第二個立方體。</string>
+    <string name="tutorial_guide_exact">點一下下方的鉛筆。在「%1$s」中選擇「%2$s」並儲存。</string>
+    <string name="tutorial_guide_undo">做錯了？點一下上方的復原箭頭。</string>
+    <string name="tutorial_guide_end">做得好！現在你可以搭建自己的 3D 世界了。繼續在這裡嘗試，或者返回。</string>
+    <string name="tutorial_legend_undo">復原和重做</string>
+    <string name="tutorial_legend_exact">精確數值</string>
+    <string name="tutorial_game_name">我的第一個 3D 遊戲</string>
+    <string name="tutorial_game_hero">英雄</string>
+    <string name="tutorial_game_coins">金幣</string>
+    <string name="tutorial_game_coin">金幣 %1$d</string>
+    <string name="tutorial_game_box">箱子 %1$d</string>
+    <string name="tutorial_game_score">得分</string>
+    <string name="tutorial_game_note_start">物體是在 3D 編輯器中擺放的。這些積木讓英雄動起來。</string>
+    <string name="tutorial_game_note_jump">點一下搖桿旁邊會讓英雄跳躍。</string>
+    <string name="tutorial_game_note_coin">等待英雄碰到金幣，然後金幣消失。</string>
+    <string name="tutorial_world">什麼是 3D 世界？</string>
+    <string name="tutorial_world_summary">座標軸、大小和物體的位置</string>
+    <string name="tutorial_world_1">用三個數字表示每個位置</string>
+    <string name="tutorial_world_1_text">x 向右，y 向上，z 朝向你。y 為 0 的地方就是地面。在編輯器中，x 始終是紅色，y 是綠色，z 是藍色。</string>
+    <string name="tutorial_world_2">它有多大？</string>
+    <string formatted="false" name="tutorial_world_2_text">網格的一格是 1 個單位。大小為 100 % 的立方體是 2 個單位。你的模型也會自動適配：無論檔案怎麼寫，最長的邊都會變成 2 個單位。</string>
+    <string name="tutorial_world_3">在哪裡找到</string>
+    <string name="tutorial_world_3_text">開啟一個專案，點一下上方的三個點。那裡有「%1$s」和「%2$s」。積木在「%3$s」類別中。</string>
+    <string name="tutorial_files">匯入模型</string>
+    <string name="tutorial_files_summary">專案檔案中的 GLB、GLTF、FBX 和 OBJ</string>
+    <string name="tutorial_files_1">哪些檔案可以用？</string>
+    <string name="tutorial_files_1_text">GLB、GLTF、FBX 和 OBJ。GLB 最簡單：形狀、顏色和動畫都在一個檔案裡。Blender 和許多其他 3D 軟體都能匯出它。</string>
+    <string name="tutorial_files_2">新增檔案</string>
+    <string name="tutorial_files_2_text">在專案中點一下三個點，然後點一下「%1$s」，再點一下「%2$s」。選擇手機上的模型。</string>
+    <string name="tutorial_files_3">由多個檔案組成的模型</string>
+    <string name="tutorial_files_3_text">GLTF 和 OBJ 模型常常還帶有其他檔案，例如 .bin、.mtl 和圖片。請一起全選：長按第一個，再點一下其他的。缺少它們，模型會沒有顏色或打不開。</string>
+    <string name="tutorial_files_4">每個檔案都有 ID</string>
+    <string name="tutorial_files_4_text">ID 是積木用來找到檔案的短名稱，例如「英雄」。點一下檔案可以更改或複製它的 ID。</string>
+    <string name="tutorial_files_5">換成更好的模型</string>
+    <string name="tutorial_files_5_text">點一下檔案，選擇「%1$s」。ID 保持不變，所以新模型會出現在所有地方，不用修改任何積木。</string>
+    <string name="tutorial_editor">3D 編輯器</string>
+    <string name="tutorial_editor_summary">開啟、新增物體、檢視四周</string>
+    <string name="tutorial_editor_1">開啟編輯器</string>
+    <string name="tutorial_editor_1_text">在專案中點一下三個點，然後點一下「%1$s」。每個場景都有自己的 3D 世界。不需要儲存：離開編輯器時會自動儲存。</string>
+    <string name="tutorial_editor_2">新增物體</string>
+    <string name="tutorial_editor_2_text">點一下 +。列表上方是專案檔案中的模型，下方是簡單形狀：「%1$s」「%2$s」「%3$s」「%4$s」和「%5$s」。</string>
+    <string name="tutorial_editor_3">檢視四周</string>
+    <string name="tutorial_editor_3_text">在空白處拖動一根手指，即可轉動視角。</string>
+    <string name="tutorial_editor_4">靠近和遠離</string>
+    <string name="tutorial_editor_4_text">張開兩指靠近，捏合遠離。兩指一起移動可以平移視角。</string>
+    <string name="tutorial_editor_5">選擇物體</string>
+    <string name="tutorial_editor_5_text">點一下物體，它會出現黃色邊框。如果它被擋住或很遠，點一下左上角的名稱，從列表中選擇，視角就會移到那裡。</string>
+    <string name="tutorial_place">用手指擺放物體</string>
+    <string name="tutorial_place_summary">移動、旋轉、縮放、複製</string>
+    <string name="tutorial_place_1">移動</string>
+    <string name="tutorial_place_1_text">拖動選中的物體，它會在地面上滑動。箭頭只讓它朝一個方向移動。綠色箭頭把它抬高。</string>
+    <string name="tutorial_place_2">旋轉</string>
+    <string name="tutorial_place_2_text">點一下「%1$s」並拖動圓環。或者把物體本身向旁邊拖動，它會像在盤子上一樣轉動。</string>
+    <string name="tutorial_place_3">縮放</string>
+    <string name="tutorial_place_3_text">點一下「%1$s」，向上拖動物體可放大，向下拖動可縮小。</string>
+    <string name="tutorial_place_4">實用按鈕</string>
+    <string name="tutorial_place_4_text">這些按鈕在編輯器下方，復原箭頭在上方。</string>
+    <string name="tutorial_place_5">快速搭建</string>
+    <string name="tutorial_place_5_text">做好一棵樹或一段牆，然後複製。開啟網格後，各部分會精確對齊。需要非常細微的移動時，請關閉網格。</string>
+    <string name="tutorial_exact">名稱、顏色和行為</string>
+    <string name="tutorial_exact_summary">鉛筆裡的全部內容</string>
+    <string name="tutorial_exact_1">鉛筆</string>
+    <string name="tutorial_exact_1_text">選擇物體並點一下鉛筆。在這裡可以輸入精確的位置、旋轉和大小，並選擇從一開始就播放的動畫。</string>
+    <string name="tutorial_exact_2">取個好名字</string>
+    <string name="tutorial_exact_2_text">物體的 ID 就是它在積木中的名字。「英雄」或「門 1」比「立方體 7」更好記。兩個物體不能有相同的 ID。</string>
+    <string name="tutorial_exact_3">顏色</string>
+    <string name="tutorial_exact_3_text">顏色會給整個物體著色。白色則按模型原來的樣子顯示。</string>
+    <string name="tutorial_exact_4">行為</string>
+    <string name="tutorial_exact_4_text">「%1$s」：能擋住別人的牆或地面。「%2$s」：會下落並被堅固物體擋住的英雄。「%3$s」：金幣和裝飾。</string>
+    <string name="tutorial_view">起始視角和天空</string>
+    <string name="tutorial_view_summary">最先看到的畫面</string>
+    <string name="tutorial_view_1">相機從哪裡開始</string>
+    <string name="tutorial_view_1_text">轉動視角直到滿意。然後點一下編輯器中的三個點和「%1$s」。遊戲就會這樣開始。「%2$s」會帶你回到這個視角。</string>
+    <string name="tutorial_view_2">天空</string>
+    <string name="tutorial_view_2_text">同一選單中有「%1$s」。沒有天空時，3D 物體後面會顯示場景的背景，所以你也可以自己畫。</string>
+    <string name="tutorial_blocks">3D 積木和 ID</string>
+    <string name="tutorial_blocks_summary">積木如何找到物體</string>
+    <string name="tutorial_blocks_1">編輯器和積木一起工作</string>
+    <string name="tutorial_blocks_1_text">場景一開始，編輯器裡的一切就都在了。想操作某個物體，就在積木中寫上它的 ID。</string>
+    <string name="tutorial_blocks_2">稍後出現的物體</string>
+    <string name="tutorial_blocks_2_text">用這些積木可以在遊戲執行時新增物體，例如敵人。第一個積木顯示專案檔案中的模型：在裡面寫上檔案的 ID。</string>
+    <string name="tutorial_blocks_3">直觀地選擇位置</string>
+    <string name="tutorial_blocks_3_text">不用猜數字。在這些積木中點一下 x、y 或 z，選擇「%1$s」。把物體移到想要的地方，在右上角確認，積木就會採用這些數字。</string>
+    <string name="tutorial_motion">運動和物理</string>
+    <string name="tutorial_motion_summary">滑動、轉動、下落、跳躍</string>
+    <string name="tutorial_motion_1">讓物體動起來</string>
+    <string name="tutorial_motion_1_text">電梯或門會在幾秒內滑到新位置。「%1$s」會朝物體面向的方向走。把「%2$s」放進迴圈，金幣就會旋轉。</string>
+    <string name="tutorial_motion_2">下落和跳躍</string>
+    <string name="tutorial_motion_2_text">英雄需要「%1$s」行為，地面和箱子需要「%2$s」。英雄只有站在東西上才能跳。沒有東西會掉到 y 0 以下。</string>
+    <string name="tutorial_joystick">搖桿</string>
+    <string name="tutorial_joystick_summary">行走和瞄準</string>
+    <string name="tutorial_joystick_1">行走</string>
+    <string name="tutorial_joystick_1_text">一個積木就夠了，只在開始時執行一次，不要放進迴圈。搖桿會自動出現。英雄朝你推的方向走，也會轉向那邊。</string>
+    <string name="tutorial_joystick_2">用另一個搖桿瞄準</string>
+    <string name="tutorial_joystick_2_text">有了第二個搖桿，英雄可以朝一邊走，同時看向另一邊。射擊遊戲就是這樣做的。</string>
+    <string name="tutorial_animation">動畫</string>
+    <string name="tutorial_animation_summary">行走、站立、攻擊</string>
+    <string name="tutorial_animation_1">播放動畫</string>
+    <string name="tutorial_animation_1_text">動畫是模型自帶的。點一下積木中的動畫欄：應用會找到模型的所有動畫並以列表顯示。</string>
+    <string name="tutorial_animation_2">列表是空的？</string>
+    <string name="tutorial_animation_2_text">說明模型沒有動畫。請連同動畫重新匯出，最好是 GLB，然後在「%1$s」中替換檔案。</string>
+    <string name="tutorial_camera">相機</string>
+    <string name="tutorial_camera_summary">跟隨英雄，從上方看</string>
+    <string name="tutorial_camera_1">跟隨英雄</string>
+    <string name="tutorial_camera_1_text">在開始時使用一次這個積木。相機會一直在英雄身後、始終在同一側，或者從英雄的眼睛看出去。</string>
+    <string name="tutorial_camera_2">從上方看</string>
+    <string name="tutorial_camera_2_text">許多競技場遊戲都是這個視角。傾斜度決定能看到多少側面。</string>
+    <string name="tutorial_camera_3">讓相機可以轉動</string>
+    <string name="tutorial_camera_3_text">遊戲中可以用手指或搖桿轉動相機。</string>
+    <string name="tutorial_beauty">漂亮的畫面</string>
+    <string name="tutorial_beauty_summary">光線、陰影和真實感</string>
+    <string name="tutorial_beauty_1">光線和陰影</string>
+    <string name="tutorial_beauty_1_text">光的亮度和方向可以做出早晨、中午或傍晚。再配上合適的天空就好了。</string>
+    <string name="tutorial_beauty_2">選擇風格</string>
+    <string name="tutorial_beauty_2_text">「%1$s」明亮又流暢。「%2$s」能顯示金屬、光澤和反射。「%3$s」最好看，但需要效能強的手機。</string>
+    <string name="tutorial_touch">收集、擊中、點一下</string>
+    <string name="tutorial_touch_summary">物體相遇時會發生什麼</string>
+    <string name="tutorial_touch_1">收集金幣</string>
+    <string name="tutorial_touch_1_text">在公式編輯器中開啟「%1$s」。在「%2$s」組裡有「%3$s」。在裡面寫上兩個 ID。英雄一碰到金幣，它就會消失。</string>
+    <string name="tutorial_touch_2">向世界提更多問題</string>
+    <string name="tutorial_touch_2_text">「%1$s」告訴你敵人是否在附近。「%2$s」把物體變成按鈕。「%3$s」告訴你英雄能不能跳。</string>
+    <string name="tutorial_help">有問題嗎？</string>
+    <string name="tutorial_help_summary">最常見的問題</string>
+    <string name="tutorial_help_1">沒有模型或沒有顏色</string>
+    <string name="tutorial_help_1_text">如果應用提示缺少某個檔案，就把這個檔案新增到「%1$s」。如果模型是白色的，說明缺少圖片。最簡單的辦法是隻用一個 GLB 檔案。</string>
+    <string name="tutorial_help_2">英雄穿牆而過</string>
+    <string name="tutorial_help_2_text">牆需要「%1$s」行為，英雄需要「%2$s」。還要檢查積木中的 ID 是否和編輯器中寫得完全一樣。</string>
+    <string name="tutorial_help_3">遊戲很慢</string>
+    <string name="tutorial_help_3_text">選擇「%1$s」畫面，關閉陰影，使用三角形更少的模型。刪除不再需要的物體。</string>
+    <string name="tutorial_game">你的第一個 3D 遊戲</string>
+    <string name="tutorial_game_summary">可以隨意修改的完整示例</string>
+    <string name="tutorial_game_1">裡面有什麼</string>
+    <string name="tutorial_game_1_text">帶搖桿的英雄、可以跳上去的箱子、五枚金幣和得分。下面的按鈕會把它建立為新專案。</string>
+    <string name="tutorial_game_2">改成你自己的</string>
+    <string name="tutorial_game_2_text">先玩一玩。然後開啟「%1$s」，移動箱子、新增金幣，或把英雄換成你自己的模型。看看積木，就知道它是怎麼工作的。</string>
+</resources>

@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D-vejledning</string>
+    <string name="tutorial_intro">Lær trin for trin at lave 3D-spil. Begynd med den første lektion, eller åbn den, du har brug for.</string>
+    <string name="tutorial_progress">Færdige lektioner: %1$d af %2$d</string>
+    <string name="tutorial_practice">Øv dig i 3D-editoren</string>
+    <string name="tutorial_practice_summary">Du gør alt selv, og appen viser næste trin. Dine projekter forbliver, som de er.</string>
+    <string name="tutorial_practice_title">Øvelse</string>
+    <string name="tutorial_show_me">Vis mig hvordan</string>
+    <string name="tutorial_page">Trin %1$d af %2$d</string>
+    <string name="tutorial_done">Lektionen er færdig</string>
+    <string name="tutorial_back">Tilbage</string>
+    <string name="tutorial_create_game">Opret eksempelspillet</string>
+    <string name="tutorial_game_error">Eksempelspillet kunne ikke oprettes.</string>
+    <string name="tutorial_close">Luk tipsene</string>
+    <string name="tutorial_guide_add">Tryk på +, og vælg »%1$s«.</string>
+    <string name="tutorial_guide_look">Se dig omkring: træk en finger ved siden af terningen.</string>
+    <string name="tutorial_guide_zoom">Sæt to fingre på skærmen. Spred dem for at komme nærmere, flyt begge for at forskyde visningen.</string>
+    <string name="tutorial_guide_move">Træk terningen hen over gulvet, eller træk i dens røde eller blå pil.</string>
+    <string name="tutorial_guide_raise">Træk nu i den grønne pil: terningen stiger op.</string>
+    <string name="tutorial_guide_turn">Tryk på »%1$s«, og træk i en af de farvede ringe.</string>
+    <string name="tutorial_guide_size">Tryk på »%1$s«, og træk terningen op eller ned.</string>
+    <string name="tutorial_guide_copy">Tryk på knappen »%1$s« forneden. En terning mere dukker op.</string>
+    <string name="tutorial_guide_exact">Tryk på blyanten forneden. Vælg »%2$s« under »%1$s«, og gem.</string>
+    <string name="tutorial_guide_undo">Lavede du en fejl? Tryk på fortryd-pilen foroven.</string>
+    <string name="tutorial_guide_end">Godt gået! Nu kan du bygge din egen 3D-verden. Prøv videre her, eller gå tilbage.</string>
+    <string name="tutorial_legend_undo">Fortryd og gentag</string>
+    <string name="tutorial_legend_exact">Præcise værdier</string>
+    <string name="tutorial_game_name">Mit første 3D-spil</string>
+    <string name="tutorial_game_hero">Helt</string>
+    <string name="tutorial_game_coins">Mønter</string>
+    <string name="tutorial_game_coin">mønt %1$d</string>
+    <string name="tutorial_game_box">kasse %1$d</string>
+    <string name="tutorial_game_score">Point</string>
+    <string name="tutorial_game_note_start">Objekterne blev placeret i 3D-editoren. Disse blokke giver helten liv.</string>
+    <string name="tutorial_game_note_jump">Et tryk ved siden af joysticket får helten til at hoppe.</string>
+    <string name="tutorial_game_note_coin">Venter, til helten rører mønten, og så forsvinder mønten.</string>
+    <string name="tutorial_world">Hvad er en 3D-verden?</string>
+    <string name="tutorial_world_summary">Akser, størrelser og hvor alting er</string>
+    <string name="tutorial_world_1">Tre tal for hvert sted</string>
+    <string name="tutorial_world_1_text">x går til højre, y går op, og z kommer hen mod dig. Gulvet er der, hvor y er 0. Overalt i editoren er x rød, y grøn og z blå.</string>
+    <string name="tutorial_world_2">Hvor stort er det?</string>
+    <string formatted="false" name="tutorial_world_2_text">Et felt i gitteret er 1 enhed. En terning med størrelsen 100 % er 2 enheder stor. Dine modeller tilpasses også: den længste side bliver 2 enheder, uanset hvad filen siger.</string>
+    <string name="tutorial_world_3">Hvor du finder det</string>
+    <string name="tutorial_world_3_text">Åbn et projekt, og tryk på de tre prikker foroven. Der er »%1$s« og »%2$s«. Blokkene er i kategorien »%3$s«.</string>
+    <string name="tutorial_files">Importér modeller</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX og OBJ i projektfilerne</string>
+    <string name="tutorial_files_1">Hvilke filer virker?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX og OBJ. GLB er lettest: form, farver og animationer er i én fil. Blender og mange andre 3D-programmer kan eksportere den.</string>
+    <string name="tutorial_files_2">Tilføj en fil</string>
+    <string name="tutorial_files_2_text">Tryk på de tre prikker i projektet, så »%1$s« og så »%2$s«. Vælg modellen på din telefon.</string>
+    <string name="tutorial_files_3">Modeller af flere filer</string>
+    <string name="tutorial_files_3_text">GLTF- og OBJ-modeller har ofte flere filer, for eksempel .bin, .mtl og billeder. Vælg dem alle sammen: hold på den første, og tryk på de andre. Uden dem har modellen ingen farver eller kan ikke åbnes.</string>
+    <string name="tutorial_files_4">Hver fil har et ID</string>
+    <string name="tutorial_files_4_text">ID er det korte navn, som blokkene finder filen med, for eksempel »helt«. Tryk på en fil for at ændre eller kopiere dens ID.</string>
+    <string name="tutorial_files_5">En bedre version af modellen</string>
+    <string name="tutorial_files_5_text">Tryk på filen, og vælg »%1$s«. ID forbliver det samme, så den nye model vises overalt, og ingen blok skal ændres.</string>
+    <string name="tutorial_editor">3D-editoren</string>
+    <string name="tutorial_editor_summary">Åbn den, tilføj objekter, og se dig omkring</string>
+    <string name="tutorial_editor_1">Åbn editoren</string>
+    <string name="tutorial_editor_1_text">Tryk på de tre prikker i projektet og så »%1$s«. Hver scene har sin egen 3D-verden. Du behøver ikke gemme: det sker, når du forlader editoren.</string>
+    <string name="tutorial_editor_2">Tilføj et objekt</string>
+    <string name="tutorial_editor_2_text">Tryk på +. Øverst på listen er dine modeller fra projektfilerne, under dem enkle former: »%1$s«, »%2$s«, »%3$s«, »%4$s« og »%5$s«.</string>
+    <string name="tutorial_editor_3">Se dig omkring</string>
+    <string name="tutorial_editor_3_text">Træk en finger hen over et tomt sted for at dreje visningen.</string>
+    <string name="tutorial_editor_4">Nærmere og længere væk</string>
+    <string name="tutorial_editor_4_text">Spred to fingre for at komme nærmere, og knib dem sammen for at komme væk. Flyt begge sammen for at forskyde visningen.</string>
+    <string name="tutorial_editor_5">Vælg et objekt</string>
+    <string name="tutorial_editor_5_text">Tryk på et objekt, så får det en gul ramme. Er det skjult eller langt væk, så tryk på navnet øverst til venstre, og vælg det på listen. Visningen går så derhen.</string>
+    <string name="tutorial_place">Placer objekter med fingrene</string>
+    <string name="tutorial_place_summary">Flyt, drej, ændr størrelse, kopiér</string>
+    <string name="tutorial_place_1">Flyt</string>
+    <string name="tutorial_place_1_text">Træk et valgt objekt, så glider det hen over gulvet. En pil flytter det kun i én retning. Den grønne pil løfter det.</string>
+    <string name="tutorial_place_2">Drej</string>
+    <string name="tutorial_place_2_text">Tryk på »%1$s«, og træk i en ring. Eller træk selve objektet til siden, så drejer det som på en tallerken.</string>
+    <string name="tutorial_place_3">Ændr størrelse</string>
+    <string name="tutorial_place_3_text">Tryk på »%1$s«, og træk objektet op for at gøre det større og ned for at gøre det mindre.</string>
+    <string name="tutorial_place_4">Nyttige knapper</string>
+    <string name="tutorial_place_4_text">Knapperne er nederst i editoren, fortryd-pilene er øverst.</string>
+    <string name="tutorial_place_5">Byg hurtigt</string>
+    <string name="tutorial_place_5_text">Lav et træ eller et stykke mur, og kopiér det. Med gitteret slået til passer stykkerne præcist sammen. Slå gitteret fra til meget fine bevægelser.</string>
+    <string name="tutorial_exact">Navne, farver og opførsel</string>
+    <string name="tutorial_exact_summary">Alt bag blyanten</string>
+    <string name="tutorial_exact_1">Blyanten</string>
+    <string name="tutorial_exact_1_text">Vælg et objekt, og tryk på blyanten. Her skriver du præcis placering, drejning og størrelse og vælger animationen, der kører fra starten.</string>
+    <string name="tutorial_exact_2">Giv det et godt navn</string>
+    <string name="tutorial_exact_2_text">Et objekts ID er dets navn for blokkene. »helt« eller »dør 1« er lettere at huske end »terning 7«. To objekter kan ikke have samme ID.</string>
+    <string name="tutorial_exact_3">Farve</string>
+    <string name="tutorial_exact_3_text">Farven toner hele objektet. Hvid viser modellen, som den blev lavet.</string>
+    <string name="tutorial_exact_4">Opførsel</string>
+    <string name="tutorial_exact_4_text">»%1$s«: en væg eller et gulv, der stopper andre. »%2$s«: helten, som falder og stoppes af faste ting. »%3$s«: mønter og pynt.</string>
+    <string name="tutorial_view">Startvisning og himmel</string>
+    <string name="tutorial_view_summary">Det man ser først</string>
+    <string name="tutorial_view_1">Hvor kameraet starter</string>
+    <string name="tutorial_view_1_text">Drej visningen, til du kan lide den. Tryk så på de tre prikker i editoren og »%1$s«. Præcis sådan starter spillet. »%2$s« bringer dig tilbage dertil.</string>
+    <string name="tutorial_view_2">Himlen</string>
+    <string name="tutorial_view_2_text">I samme menu er »%1$s«. Uden himmel ser man scenens baggrund bag 3D-objekterne, så du kan også tegne din egen.</string>
+    <string name="tutorial_blocks">3D-blokke og ID</string>
+    <string name="tutorial_blocks_summary">Hvordan blokke finder objekter</string>
+    <string name="tutorial_blocks_1">Editor og blokke arbejder sammen</string>
+    <string name="tutorial_blocks_1_text">Alt fra editoren er der, så snart scenen starter. Vil du gøre noget med et objekt, så skriv dets ID i blokken.</string>
+    <string name="tutorial_blocks_2">Objekter, der dukker op senere</string>
+    <string name="tutorial_blocks_2_text">Med disse blokke tilføjer du objekter, mens spillet kører, for eksempel fjender. Den første blok viser en model fra projektfilerne: skriv filens ID i den.</string>
+    <string name="tutorial_blocks_3">Vælg stedet med øjnene</string>
+    <string name="tutorial_blocks_3_text">Du behøver ikke gætte tal. Tryk på x, y eller z i en af disse blokke, og vælg »%1$s«. Flyt objektet derhen, hvor du vil have det, og bekræft øverst til højre. Blokken overtager tallene.</string>
+    <string name="tutorial_motion">Bevægelse og fysik</string>
+    <string name="tutorial_motion_summary">Glide, dreje, falde, hoppe</string>
+    <string name="tutorial_motion_1">Sæt ting i bevægelse</string>
+    <string name="tutorial_motion_1_text">En elevator eller dør glider til et nyt sted på nogle sekunder. »%1$s« går derhen, hvor objektet kigger. Læg »%2$s« i en løkke, så snurrer en mønt.</string>
+    <string name="tutorial_motion_2">Falde og hoppe</string>
+    <string name="tutorial_motion_2_text">Helten skal have opførslen »%1$s«, gulve og kasser skal have »%2$s«. Helten hopper kun, når den står på noget. Intet falder under y 0.</string>
+    <string name="tutorial_joystick">Joystick</string>
+    <string name="tutorial_joystick_summary">Gå og sigte</string>
+    <string name="tutorial_joystick_1">Gå</string>
+    <string name="tutorial_joystick_1_text">Én blok er nok, og kun én gang i starten, ikke i en løkke. Joysticket dukker op af sig selv. Helten går derhen, hvor du skubber, og vender sig også derhen.</string>
+    <string name="tutorial_joystick_2">Sigt med det andet joystick</string>
+    <string name="tutorial_joystick_2_text">Med et andet joystick kan helten gå til én side og kigge til en anden. Sådan virker skydespil.</string>
+    <string name="tutorial_animation">Animationer</string>
+    <string name="tutorial_animation_summary">Gå, stå, angribe</string>
+    <string name="tutorial_animation_1">Afspil en animation</string>
+    <string name="tutorial_animation_1_text">Animationer følger med modellen. Tryk på feltet for animationen i blokken: appen finder alle modellens animationer og viser dem på en liste.</string>
+    <string name="tutorial_animation_2">Er listen tom?</string>
+    <string name="tutorial_animation_2_text">Så har modellen ingen animationer. Eksportér den igen med animationerne, helst som GLB, og erstat filen i »%1$s«.</string>
+    <string name="tutorial_camera">Kamera</string>
+    <string name="tutorial_camera_summary">Følg helten, se ovenfra</string>
+    <string name="tutorial_camera_1">Følg helten</string>
+    <string name="tutorial_camera_1_text">Brug blokken én gang i starten. Kameraet bliver bag helten, altid på samme side, eller ser gennem heltens øjne.</string>
+    <string name="tutorial_camera_2">Ovenfra</string>
+    <string name="tutorial_camera_2_text">Sådan ser mange arenaspil ud. Hældningen bestemmer, hvor meget man ser fra siden.</string>
+    <string name="tutorial_camera_3">Lad kameraet dreje</string>
+    <string name="tutorial_camera_3_text">I spillet drejer man kameraet med en finger eller et joystick.</string>
+    <string name="tutorial_beauty">Smuk grafik</string>
+    <string name="tutorial_beauty_summary">Lys, skygger og realisme</string>
+    <string name="tutorial_beauty_1">Lys og skygger</string>
+    <string name="tutorial_beauty_1_text">Lysets styrke og retning giver morgen, middag eller aften. En passende himmel gør resten.</string>
+    <string name="tutorial_beauty_2">Vælg stilen</string>
+    <string name="tutorial_beauty_2_text">»%1$s« er farverig og hurtig. »%2$s« viser metal, glans og spejlinger. »%3$s« er flottest, men kræver en stærk telefon.</string>
+    <string name="tutorial_touch">Saml, ram, tryk</string>
+    <string name="tutorial_touch_summary">Hvad der sker, når objekter mødes</string>
+    <string name="tutorial_touch_1">Saml en mønt</string>
+    <string name="tutorial_touch_1_text">Åbn »%1$s« i formeleditoren. I gruppen »%2$s« er »%3$s«. Skriv de to ID\'er i den. Mønten forsvinder, så snart helten rører den.</string>
+    <string name="tutorial_touch_2">Flere spørgsmål til verdenen</string>
+    <string name="tutorial_touch_2_text">»%1$s« siger, om en fjende er nær. »%2$s« gør et objekt til en knap. »%3$s« siger, om helten kan hoppe.</string>
+    <string name="tutorial_help">Er der noget, der ikke virker?</string>
+    <string name="tutorial_help_summary">De mest almindelige problemer</string>
+    <string name="tutorial_help_1">Ingen model eller ingen farver</string>
+    <string name="tutorial_help_1_text">Siger appen, at en fil mangler, så føj netop den fil til »%1$s«. Er modellen hvid, mangler dens billeder. Det letteste er én GLB-fil.</string>
+    <string name="tutorial_help_2">Helten går gennem vægge</string>
+    <string name="tutorial_help_2_text">Væggene skal have opførslen »%1$s« og helten »%2$s«. Tjek også, at ID i blokken er skrevet præcis som i editoren.</string>
+    <string name="tutorial_help_3">Spillet er langsomt</string>
+    <string name="tutorial_help_3_text">Vælg grafikken »%1$s«, slå skyggerne fra, og brug modeller med færre trekanter. Fjern objekter, der ikke længere bruges.</string>
+    <string name="tutorial_game">Dit første 3D-spil</string>
+    <string name="tutorial_game_summary">Et færdigt eksempel, du kan ændre</string>
+    <string name="tutorial_game_1">Hvad der er i det</string>
+    <string name="tutorial_game_1_text">En helt med joystick, kasser at hoppe på, fem mønter og point. Knappen nedenfor opretter det som et nyt projekt.</string>
+    <string name="tutorial_game_2">Gør det til dit eget</string>
+    <string name="tutorial_game_2_text">Spil det først. Åbn så »%1$s«, og flyt kasserne, tilføj flere mønter, eller erstat helten med din egen model. Se på blokkene for at forstå, hvordan det virker.</string>
+</resources>

@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">آموزش 3D</string>
+    <string name="tutorial_intro">ساختن بازی‌های 3D را گام به گام یاد بگیر. از درس اول شروع کن یا درسی را که لازم داری باز کن.</string>
+    <string name="tutorial_progress">درس‌های تمام‌شده: %1$d از %2$d</string>
+    <string name="tutorial_practice">تمرین در ویرایشگر 3D</string>
+    <string name="tutorial_practice_summary">همه کار را خودت انجام می‌دهی و برنامه گام بعدی را نشان می‌دهد. پروژه‌هایت همان‌طور می‌مانند.</string>
+    <string name="tutorial_practice_title">تمرین</string>
+    <string name="tutorial_show_me">نشانم بده چطور</string>
+    <string name="tutorial_page">گام %1$d از %2$d</string>
+    <string name="tutorial_done">درس تمام شد</string>
+    <string name="tutorial_back">بازگشت</string>
+    <string name="tutorial_create_game">ساختن بازی نمونه</string>
+    <string name="tutorial_game_error">بازی نمونه ساخته نشد.</string>
+    <string name="tutorial_close">بستن راهنمایی‌ها</string>
+    <string name="tutorial_guide_add">+ را بزن و «%1$s» را انتخاب کن.</string>
+    <string name="tutorial_guide_look">به اطراف نگاه کن: یک انگشت را کنار مکعب بکش.</string>
+    <string name="tutorial_guide_zoom">دو انگشت روی صفحه بگذار. برای نزدیک شدن بازشان کن و برای جابه‌جایی نما هر دو را حرکت بده.</string>
+    <string name="tutorial_guide_move">مکعب را روی زمین بکش یا پیکان قرمز یا آبی آن را بکش.</string>
+    <string name="tutorial_guide_raise">حالا پیکان سبز را بکش: مکعب بالا می‌رود.</string>
+    <string name="tutorial_guide_turn">«%1$s» را بزن و یکی از حلقه‌های رنگی را بکش.</string>
+    <string name="tutorial_guide_size">«%1$s» را بزن و مکعب را بالا یا پایین بکش.</string>
+    <string name="tutorial_guide_copy">دکمهٔ «%1$s» را در پایین بزن. مکعب دوم پیدا می‌شود.</string>
+    <string name="tutorial_guide_exact">مداد پایین را بزن. در «%1$s» گزینهٔ «%2$s» را انتخاب و ذخیره کن.</string>
+    <string name="tutorial_guide_undo">اشتباه شد؟ پیکان واگرد بالا را بزن.</string>
+    <string name="tutorial_guide_end">آفرین! حالا می‌توانی جهان 3D خودت را بسازی. همین‌جا بیشتر امتحان کن یا برگرد.</string>
+    <string name="tutorial_legend_undo">واگرد و ازنو</string>
+    <string name="tutorial_legend_exact">مقدارهای دقیق</string>
+    <string name="tutorial_game_name">اولین بازی 3D من</string>
+    <string name="tutorial_game_hero">قهرمان</string>
+    <string name="tutorial_game_coins">سکه‌ها</string>
+    <string name="tutorial_game_coin">سکه %1$d</string>
+    <string name="tutorial_game_box">جعبه %1$d</string>
+    <string name="tutorial_game_score">امتیاز</string>
+    <string name="tutorial_game_note_start">شیءها در ویرایشگر 3D چیده شده‌اند. این بلوک‌ها به قهرمان جان می‌دهند.</string>
+    <string name="tutorial_game_note_jump">ضربه کنار دستهٔ بازی قهرمان را می‌پراند.</string>
+    <string name="tutorial_game_note_coin">صبر می‌کند تا قهرمان به سکه برسد، سپس سکه ناپدید می‌شود.</string>
+    <string name="tutorial_world">جهان 3D چیست؟</string>
+    <string name="tutorial_world_summary">محورها، اندازه‌ها و جای همه چیز</string>
+    <string name="tutorial_world_1">سه عدد برای هر جا</string>
+    <string name="tutorial_world_1_text">x به راست، y به بالا و z به سوی تو می‌آید. زمین جایی است که y برابر 0 است. در همهٔ ویرایشگر x قرمز، y سبز و z آبی است.</string>
+    <string name="tutorial_world_2">چقدر بزرگ است؟</string>
+    <string formatted="false" name="tutorial_world_2_text">یک خانهٔ شبکه 1 واحد است. مکعبی با اندازهٔ 100 % برابر 2 واحد است. مدل‌های تو هم تنظیم می‌شوند: بلندترین ضلع 2 واحد می‌شود، هرچه در فایل باشد.</string>
+    <string name="tutorial_world_3">کجا پیدایش کنی</string>
+    <string name="tutorial_world_3_text">پروژه‌ای باز کن و سه نقطهٔ بالا را بزن. آنجا «%1$s» و «%2$s» هست. بلوک‌ها در دستهٔ «%3$s» هستند.</string>
+    <string name="tutorial_files">وارد کردن مدل</string>
+    <string name="tutorial_files_summary">GLB، GLTF، FBX و OBJ در فایل‌های پروژه</string>
+    <string name="tutorial_files_1">کدام فایل‌ها کار می‌کنند؟</string>
+    <string name="tutorial_files_1_text">GLB، GLTF، FBX و OBJ. ساده‌ترین GLB است: شکل، رنگ‌ها و پویانمایی‌ها همه در یک فایل‌اند. Blender و بسیاری از برنامه‌های 3D دیگر آن را خروجی می‌دهند.</string>
+    <string name="tutorial_files_2">افزودن فایل</string>
+    <string name="tutorial_files_2_text">در پروژه سه نقطه، سپس «%1$s» و سپس «%2$s» را بزن. مدل را در گوشی انتخاب کن.</string>
+    <string name="tutorial_files_3">مدل‌های چندفایلی</string>
+    <string name="tutorial_files_3_text">مدل‌های GLTF و OBJ اغلب فایل‌های دیگری هم دارند، مثل .bin، .mtl و تصویرها. همه را با هم انتخاب کن: اولی را نگه دار و بقیه را بزن. بدون آن‌ها مدل رنگ ندارد یا باز نمی‌شود.</string>
+    <string name="tutorial_files_4">هر فایل یک ID دارد</string>
+    <string name="tutorial_files_4_text">ID نام کوتاهی است که بلوک‌ها با آن فایل را پیدا می‌کنند، مثل «قهرمان». برای تغییر یا کپی ID روی فایل بزن.</string>
+    <string name="tutorial_files_5">نسخهٔ بهتر مدل</string>
+    <string name="tutorial_files_5_text">روی فایل بزن و «%1$s» را انتخاب کن. ID همان می‌ماند، پس مدل تازه همه جا پیدا می‌شود و لازم نیست هیچ بلوکی را عوض کنی.</string>
+    <string name="tutorial_editor">ویرایشگر 3D</string>
+    <string name="tutorial_editor_summary">باز کردن، افزودن شیء و نگاه به اطراف</string>
+    <string name="tutorial_editor_1">باز کردن ویرایشگر</string>
+    <string name="tutorial_editor_1_text">در پروژه سه نقطه و سپس «%1$s» را بزن. هر صحنه جهان 3D خودش را دارد. لازم نیست ذخیره کنی: هنگام خروج از ویرایشگر انجام می‌شود.</string>
+    <string name="tutorial_editor_2">افزودن شیء</string>
+    <string name="tutorial_editor_2_text">+ را بزن. بالای فهرست مدل‌های تو از فایل‌های پروژه و زیر آن‌ها شکل‌های ساده‌اند: «%1$s»، «%2$s»، «%3$s»، «%4$s» و «%5$s».</string>
+    <string name="tutorial_editor_3">نگاه به اطراف</string>
+    <string name="tutorial_editor_3_text">برای چرخاندن نما یک انگشت را روی جای خالی بکش.</string>
+    <string name="tutorial_editor_4">نزدیک‌تر و دورتر</string>
+    <string name="tutorial_editor_4_text">برای نزدیک شدن دو انگشت را باز کن و برای دور شدن جمع کن. برای جابه‌جایی نما هر دو را با هم حرکت بده.</string>
+    <string name="tutorial_editor_5">انتخاب شیء</string>
+    <string name="tutorial_editor_5_text">روی شیء بزن تا قاب زرد بگیرد. اگر پنهان یا دور است، نام بالا سمت چپ را بزن و از فهرست انتخابش کن. نما به سوی آن می‌رود.</string>
+    <string name="tutorial_place">چیدن شیءها با انگشت</string>
+    <string name="tutorial_place_summary">حرکت، چرخش، اندازه، کپی</string>
+    <string name="tutorial_place_1">حرکت</string>
+    <string name="tutorial_place_1_text">شیء انتخاب‌شده را بکش تا روی زمین بلغزد. هر پیکان آن را فقط در یک جهت می‌برد. پیکان سبز بلندش می‌کند.</string>
+    <string name="tutorial_place_2">چرخش</string>
+    <string name="tutorial_place_2_text">«%1$s» را بزن و یک حلقه را بکش. یا خود شیء را به کنار بکش تا مثل روی بشقاب بچرخد.</string>
+    <string name="tutorial_place_3">تغییر اندازه</string>
+    <string name="tutorial_place_3_text">«%1$s» را بزن و شیء را برای بزرگ شدن بالا و برای کوچک شدن پایین بکش.</string>
+    <string name="tutorial_place_4">دکمه‌های مفید</string>
+    <string name="tutorial_place_4_text">این دکمه‌ها پایین ویرایشگر هستند و پیکان‌های واگرد بالا.</string>
+    <string name="tutorial_place_5">سریع بساز</string>
+    <string name="tutorial_place_5_text">یک درخت یا تکه‌ای دیوار بساز و کپی کن. با شبکهٔ روشن تکه‌ها دقیق جفت می‌شوند. برای حرکت‌های خیلی ریز شبکه را خاموش کن.</string>
+    <string name="tutorial_exact">نام‌ها، رنگ‌ها و رفتار</string>
+    <string name="tutorial_exact_summary">هر چه پشت مداد است</string>
+    <string name="tutorial_exact_1">مداد</string>
+    <string name="tutorial_exact_1_text">شیء را انتخاب کن و مداد را بزن. اینجا جا، چرخش و اندازهٔ دقیق را وارد و پویانمایی آغاز را انتخاب می‌کنی.</string>
+    <string name="tutorial_exact_2">نام خوب بگذار</string>
+    <string name="tutorial_exact_2_text">ID شیء نام آن برای بلوک‌هاست. «قهرمان» یا «در 1» آسان‌تر از «مکعب 7» به یاد می‌ماند. دو شیء نمی‌توانند ID یکسان داشته باشند.</string>
+    <string name="tutorial_exact_3">رنگ</string>
+    <string name="tutorial_exact_3_text">رنگ همهٔ شیء را می‌پوشاند. سفید مدل را همان‌طور که ساخته شده نشان می‌دهد.</string>
+    <string name="tutorial_exact_4">رفتار</string>
+    <string name="tutorial_exact_4_text">«%1$s»: دیوار یا زمینی که دیگران را نگه می‌دارد. «%2$s»: قهرمان که می‌افتد و چیزهای سفت جلویش را می‌گیرند. «%3$s»: سکه‌ها و تزئین‌ها.</string>
+    <string name="tutorial_view">نمای آغاز و آسمان</string>
+    <string name="tutorial_view_summary">آنچه اول دیده می‌شود</string>
+    <string name="tutorial_view_1">دوربین از کجا شروع می‌کند</string>
+    <string name="tutorial_view_1_text">نما را بچرخان تا خوشت بیاید. سپس سه نقطهٔ ویرایشگر و «%1$s» را بزن. بازی دقیقاً همین‌طور شروع می‌شود. «%2$s» تو را به آن برمی‌گرداند.</string>
+    <string name="tutorial_view_2">آسمان</string>
+    <string name="tutorial_view_2_text">در همان منو «%1$s» هست. بدون آسمان پشت شیءهای 3D پس‌زمینهٔ صحنه دیده می‌شود، پس می‌توانی خودت هم نقاشی کنی.</string>
+    <string name="tutorial_blocks">بلوک‌های 3D و ID</string>
+    <string name="tutorial_blocks_summary">بلوک‌ها چگونه شیءها را پیدا می‌کنند</string>
+    <string name="tutorial_blocks_1">ویرایشگر و بلوک‌ها با هم کار می‌کنند</string>
+    <string name="tutorial_blocks_1_text">همه چیز ویرایشگر با شروع صحنه آنجاست. برای کار با یک شیء، ID آن را در بلوک بنویس.</string>
+    <string name="tutorial_blocks_2">شیءهایی که بعداً پیدا می‌شوند</string>
+    <string name="tutorial_blocks_2_text">با این بلوک‌ها هنگام بازی شیء اضافه می‌کنی، مثلاً دشمن. بلوک اول مدلی از فایل‌های پروژه نشان می‌دهد: ID فایل را در آن بنویس.</string>
+    <string name="tutorial_blocks_3">جا را با چشم انتخاب کن</string>
+    <string name="tutorial_blocks_3_text">لازم نیست عددها را حدس بزنی. در یکی از این بلوک‌ها x، y یا z را بزن و «%1$s» را انتخاب کن. شیء را هر جا می‌خواهی ببر و بالا سمت راست تأیید کن. بلوک عددها را می‌گیرد.</string>
+    <string name="tutorial_motion">حرکت و فیزیک</string>
+    <string name="tutorial_motion_summary">لغزیدن، چرخیدن، افتادن، پریدن</string>
+    <string name="tutorial_motion_1">چیزها را به حرکت درآور</string>
+    <string name="tutorial_motion_1_text">آسانسور یا در در چند ثانیه به جای تازه می‌لغزد. «%1$s» به سویی می‌رود که شیء نگاه می‌کند. «%2$s» را در حلقه بگذار تا سکه بچرخد.</string>
+    <string name="tutorial_motion_2">افتادن و پریدن</string>
+    <string name="tutorial_motion_2_text">قهرمان رفتار «%1$s» و زمین‌ها و جعبه‌ها «%2$s» لازم دارند. قهرمان فقط وقتی روی چیزی ایستاده می‌پرد. هیچ چیز زیر y 0 نمی‌افتد.</string>
+    <string name="tutorial_joystick">دستهٔ بازی</string>
+    <string name="tutorial_joystick_summary">راه رفتن و نشانه‌گیری</string>
+    <string name="tutorial_joystick_1">راه رفتن</string>
+    <string name="tutorial_joystick_1_text">یک بلوک کافی است، فقط یک بار در آغاز و نه در حلقه. دستهٔ بازی خودش پیدا می‌شود. قهرمان به سویی که هل می‌دهی می‌رود و به همان سو می‌چرخد.</string>
+    <string name="tutorial_joystick_2">نشانه‌گیری با دستهٔ دیگر</string>
+    <string name="tutorial_joystick_2_text">با دستهٔ دوم قهرمان می‌تواند به یک سو برود و به سوی دیگر نگاه کند. بازی‌های تیراندازی همین‌طورند.</string>
+    <string name="tutorial_animation">پویانمایی‌ها</string>
+    <string name="tutorial_animation_summary">راه رفتن، ایستادن، حمله</string>
+    <string name="tutorial_animation_1">پخش پویانمایی</string>
+    <string name="tutorial_animation_1_text">پویانمایی‌ها همراه مدل می‌آیند. در بلوک روی خانهٔ پویانمایی بزن: برنامه همهٔ پویانمایی‌های مدل را پیدا و فهرست می‌کند.</string>
+    <string name="tutorial_animation_2">فهرست خالی است؟</string>
+    <string name="tutorial_animation_2_text">پس مدل پویانمایی ندارد. آن را دوباره با پویانمایی‌ها، بهتر است به شکل GLB، خروجی بگیر و فایل را در «%1$s» جایگزین کن.</string>
+    <string name="tutorial_camera">دوربین</string>
+    <string name="tutorial_camera_summary">دنبال قهرمان، نگاه از بالا</string>
+    <string name="tutorial_camera_1">دنبال قهرمان</string>
+    <string name="tutorial_camera_1_text">این بلوک را یک بار در آغاز به کار ببر. دوربین پشت قهرمان، همیشه در یک سمت، یا از چشم او نگاه می‌کند.</string>
+    <string name="tutorial_camera_2">از بالا</string>
+    <string name="tutorial_camera_2_text">نمای بسیاری از بازی‌های میدانی همین است. شیب تعیین می‌کند چقدر از کنار دیده شود.</string>
+    <string name="tutorial_camera_3">بگذار دوربین بچرخد</string>
+    <string name="tutorial_camera_3_text">در بازی دوربین با انگشت یا دستهٔ بازی می‌چرخد.</string>
+    <string name="tutorial_beauty">گرافیک زیبا</string>
+    <string name="tutorial_beauty_summary">نور، سایه و واقع‌نمایی</string>
+    <string name="tutorial_beauty_1">نور و سایه</string>
+    <string name="tutorial_beauty_1_text">روشنایی و جهت نور صبح، ظهر یا عصر را می‌سازد. بقیه‌اش با آسمان مناسب است.</string>
+    <string name="tutorial_beauty_2">سبک را انتخاب کن</string>
+    <string name="tutorial_beauty_2_text">«%1$s» شاد و سریع است. «%2$s» فلز، درخشش و بازتاب را نشان می‌دهد. «%3$s» زیباترین است اما گوشی قوی می‌خواهد.</string>
+    <string name="tutorial_touch">جمع کردن، برخورد، ضربه</string>
+    <string name="tutorial_touch_summary">وقتی شیءها به هم می‌رسند چه می‌شود</string>
+    <string name="tutorial_touch_1">سکه بردار</string>
+    <string name="tutorial_touch_1_text">در ویرایشگر فرمول «%1$s» را باز کن. در گروه «%2$s» گزینهٔ «%3$s» هست. دو ID را در آن بنویس. سکه با تماس قهرمان ناپدید می‌شود.</string>
+    <string name="tutorial_touch_2">پرسش‌های بیشتر از جهان</string>
+    <string name="tutorial_touch_2_text">«%1$s» می‌گوید دشمن نزدیک است یا نه. «%2$s» شیء را دکمه می‌کند. «%3$s» می‌گوید قهرمان می‌تواند بپرد یا نه.</string>
+    <string name="tutorial_help">چیزی کار نمی‌کند؟</string>
+    <string name="tutorial_help_summary">رایج‌ترین مشکلات</string>
+    <string name="tutorial_help_1">مدل یا رنگ نیست</string>
+    <string name="tutorial_help_1_text">اگر برنامه می‌گوید فایلی کم است، همان فایل را به «%1$s» اضافه کن. اگر مدل سفید است، تصویرهایش کم است. ساده‌ترین راه یک فایل GLB است.</string>
+    <string name="tutorial_help_2">قهرمان از دیوار رد می‌شود</string>
+    <string name="tutorial_help_2_text">دیوارها رفتار «%1$s» و قهرمان «%2$s» لازم دارند. ببین ID در بلوک دقیقاً مثل ویرایشگر نوشته شده باشد.</string>
+    <string name="tutorial_help_3">بازی کند است</string>
+    <string name="tutorial_help_3_text">گرافیک «%1$s» را انتخاب کن، سایه‌ها را خاموش کن و مدل‌هایی با مثلث کمتر به کار ببر. شیءهای غیرلازم را حذف کن.</string>
+    <string name="tutorial_game">اولین بازی 3D تو</string>
+    <string name="tutorial_game_summary">نمونه‌ای آماده که می‌توانی تغییرش دهی</string>
+    <string name="tutorial_game_1">چه چیزهایی دارد</string>
+    <string name="tutorial_game_1_text">قهرمانی با دستهٔ بازی، جعبه‌هایی برای پریدن، پنج سکه و امتیاز. دکمهٔ پایین آن را به شکل پروژهٔ تازه می‌سازد.</string>
+    <string name="tutorial_game_2">مال خودت کن</string>
+    <string name="tutorial_game_2_text">اول بازی کن. بعد «%1$s» را باز کن و جعبه‌ها را جابه‌جا کن، سکه اضافه کن یا مدل خودت را جای قهرمان بگذار. به بلوک‌ها نگاه کن تا ببینی چطور کار می‌کند.</string>
+</resources>

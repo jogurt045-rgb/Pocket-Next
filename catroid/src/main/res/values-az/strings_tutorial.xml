@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D dərslik</string>
+    <string name="tutorial_intro">Addım-addım 3D oyun yaratmağı öyrən. Birinci dərsdən başla və ya lazım olanı aç.</string>
+    <string name="tutorial_progress">Bitmiş dərslər: %1$d / %2$d</string>
+    <string name="tutorial_practice">3D redaktorda məşq et</string>
+    <string name="tutorial_practice_summary">Hər şeyi özün edirsən, tətbiq isə növbəti addımı göstərir. Layihələrin olduğu kimi qalır.</string>
+    <string name="tutorial_practice_title">Məşq</string>
+    <string name="tutorial_show_me">Necə edildiyini göstər</string>
+    <string name="tutorial_page">Addım %1$d / %2$d</string>
+    <string name="tutorial_done">Dərs bitdi</string>
+    <string name="tutorial_back">Geri</string>
+    <string name="tutorial_create_game">Nümunə oyunu yarat</string>
+    <string name="tutorial_game_error">Nümunə oyunu yaratmaq alınmadı.</string>
+    <string name="tutorial_close">İpuclarını bağla</string>
+    <string name="tutorial_guide_add">+ düyməsinə toxun və “%1$s” seç.</string>
+    <string name="tutorial_guide_look">Ətrafa bax: kubun yanında bir barmağını sürüşdür.</string>
+    <string name="tutorial_guide_zoom">Ekrana iki barmaq qoy. Yaxınlaşmaq üçün onları arala, görünüşü sürüşdürmək üçün ikisini də tərpət.</string>
+    <string name="tutorial_guide_move">Kubu döşəmədə sürüşdür və ya qırmızı, yaxud mavi oxunu çək.</string>
+    <string name="tutorial_guide_raise">İndi yaşıl oxu çək: kub yuxarı qalxır.</string>
+    <string name="tutorial_guide_turn">“%1$s” üzərinə toxun və rəngli halqalardan birini çək.</string>
+    <string name="tutorial_guide_size">“%1$s” üzərinə toxun və kubu yuxarı və ya aşağı çək.</string>
+    <string name="tutorial_guide_copy">Aşağıdakı “%1$s” düyməsinə toxun. İkinci kub görünür.</string>
+    <string name="tutorial_guide_exact">Aşağıdakı qələmə toxun. “%1$s” altında “%2$s” seç və saxla.</string>
+    <string name="tutorial_guide_undo">Səhv oldu? Yuxarıdakı geri al oxuna toxun.</string>
+    <string name="tutorial_guide_end">Afərin! İndi öz 3D dünyanı qura bilərsən. Burada sınamağa davam et və ya geri qayıt.</string>
+    <string name="tutorial_legend_undo">Geri al və təkrarla</string>
+    <string name="tutorial_legend_exact">Dəqiq qiymətlər</string>
+    <string name="tutorial_game_name">İlk 3D oyunum</string>
+    <string name="tutorial_game_hero">Qəhrəman</string>
+    <string name="tutorial_game_coins">Sikkələr</string>
+    <string name="tutorial_game_coin">sikkə %1$d</string>
+    <string name="tutorial_game_box">qutu %1$d</string>
+    <string name="tutorial_game_score">Xal</string>
+    <string name="tutorial_game_note_start">Obyektlər 3D redaktorda yerləşdirilib. Bu bloklar qəhrəmana can verir.</string>
+    <string name="tutorial_game_note_jump">Coystikin yanına toxunanda qəhrəman tullanır.</string>
+    <string name="tutorial_game_note_coin">Qəhrəman sikkəyə toxunana qədər gözləyir, sonra sikkə yox olur.</string>
+    <string name="tutorial_world">3D dünya nədir?</string>
+    <string name="tutorial_world_summary">Oxlar, ölçülər və hər şeyin yeri</string>
+    <string name="tutorial_world_1">Hər yer üçün üç ədəd</string>
+    <string name="tutorial_world_1_text">x sağa, y yuxarı, z isə sənə tərəf gedir. Döşəmə y-in 0 olduğu yerdir. Redaktorun hər yerində x qırmızı, y yaşıl, z mavidir.</string>
+    <string name="tutorial_world_2">Nə qədər böyükdür?</string>
+    <string formatted="false" name="tutorial_world_2_text">Torun bir xanası 1 vahiddir. Ölçüsü 100 % olan kub 2 vahiddir. Modellərin də uyğunlaşdırılır: faylda nə yazılsa da, ən uzun tərəf 2 vahid olur.</string>
+    <string name="tutorial_world_3">Harada tapmalı</string>
+    <string name="tutorial_world_3_text">Layihəni aç və yuxarıdakı üç nöqtəyə toxun. Orada “%1$s” və “%2$s” var. Bloklar “%3$s” kateqoriyasındadır.</string>
+    <string name="tutorial_files">Modellərin idxalı</string>
+    <string name="tutorial_files_summary">Layihə fayllarında GLB, GLTF, FBX və OBJ</string>
+    <string name="tutorial_files_1">Hansı fayllar işləyir?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX və OBJ. Ən asanı GLB-dir: forma, rənglər və animasiyalar bir fayldadır. Blender və bir çox başqa 3D proqram onu ixrac edə bilir.</string>
+    <string name="tutorial_files_2">Fayl əlavə et</string>
+    <string name="tutorial_files_2_text">Layihədə üç nöqtəyə, sonra “%1$s”, sonra “%2$s” üzərinə toxun. Telefonundakı modeli seç.</string>
+    <string name="tutorial_files_3">Bir neçə fayldan ibarət modellər</string>
+    <string name="tutorial_files_3_text">GLTF və OBJ modellərinin çox vaxt başqa faylları da olur, məsələn .bin, .mtl və şəkillər. Hamısını birlikdə seç: birincini basılı saxla, sonra digərlərinə toxun. Onlarsız modelin rəngi olmur və ya model açılmır.</string>
+    <string name="tutorial_files_4">Hər faylın ID-si var</string>
+    <string name="tutorial_files_4_text">ID blokların faylı tapdığı qısa addır, məsələn “qəhrəman”. ID-ni dəyişmək və ya köçürmək üçün fayla toxun.</string>
+    <string name="tutorial_files_5">Modelin daha yaxşı versiyası</string>
+    <string name="tutorial_files_5_text">Fayla toxun və “%1$s” seç. ID eyni qalır, ona görə yeni model hər yerdə görünür və heç bir bloku dəyişmək lazım deyil.</string>
+    <string name="tutorial_editor">3D redaktor</string>
+    <string name="tutorial_editor_summary">Aç, obyekt əlavə et və ətrafa bax</string>
+    <string name="tutorial_editor_1">Redaktoru aç</string>
+    <string name="tutorial_editor_1_text">Layihədə üç nöqtəyə, sonra “%1$s” üzərinə toxun. Hər səhnənin öz 3D dünyası var. Saxlamaq lazım deyil: redaktordan çıxanda saxlanır.</string>
+    <string name="tutorial_editor_2">Obyekt əlavə et</string>
+    <string name="tutorial_editor_2_text">+ düyməsinə toxun. Siyahının başında layihə fayllarındakı modellərin, altında sadə fiqurlar var: “%1$s”, “%2$s”, “%3$s”, “%4$s” və “%5$s”.</string>
+    <string name="tutorial_editor_3">Ətrafa bax</string>
+    <string name="tutorial_editor_3_text">Görünüşü döndərmək üçün boş yerdə bir barmağını sürüşdür.</string>
+    <string name="tutorial_editor_4">Daha yaxın və daha uzaq</string>
+    <string name="tutorial_editor_4_text">Yaxınlaşmaq üçün iki barmağını arala, uzaqlaşmaq üçün bir-birinə yaxınlaşdır. Görünüşü sürüşdürmək üçün ikisini birlikdə tərpət.</string>
+    <string name="tutorial_editor_5">Obyekt seç</string>
+    <string name="tutorial_editor_5_text">Obyektə toxun, o, sarı çərçivə alır. Gizlidirsə və ya uzaqdadırsa, sol yuxarıdakı ada toxun və siyahıdan seç. Görünüş ona tərəf gedir.</string>
+    <string name="tutorial_place">Obyektləri barmaqlarınla yerləşdir</string>
+    <string name="tutorial_place_summary">Köçür, döndər, ölçüsünü dəyiş, kopyala</string>
+    <string name="tutorial_place_1">Köçür</string>
+    <string name="tutorial_place_1_text">Seçilmiş obyekti çək, o, döşəmədə sürüşür. Ox onu yalnız bir istiqamətdə aparır. Yaşıl ox onu qaldırır.</string>
+    <string name="tutorial_place_2">Döndər</string>
+    <string name="tutorial_place_2_text">“%1$s” üzərinə toxun və halqanı çək. Və ya obyektin özünü yana çək, o, boşqabdakı kimi fırlanır.</string>
+    <string name="tutorial_place_3">Ölçüsünü dəyiş</string>
+    <string name="tutorial_place_3_text">“%1$s” üzərinə toxun, böyütmək üçün obyekti yuxarı, kiçiltmək üçün aşağı çək.</string>
+    <string name="tutorial_place_4">Faydalı düymələr</string>
+    <string name="tutorial_place_4_text">Bu düymələr redaktorun altında, geri al oxları isə üstündədir.</string>
+    <string name="tutorial_place_5">Tez qur</string>
+    <string name="tutorial_place_5_text">Bir ağac və ya bir divar parçası düzəlt və kopyala. Tor açıq olanda hissələr dəqiq uyğun gəlir. Çox incə hərəkətlər üçün toru söndür.</string>
+    <string name="tutorial_exact">Adlar, rənglər və davranış</string>
+    <string name="tutorial_exact_summary">Qələmin arxasındakı hər şey</string>
+    <string name="tutorial_exact_1">Qələm</string>
+    <string name="tutorial_exact_1_text">Obyekt seç və qələmə toxun. Burada dəqiq yeri, dönməni və ölçünü yazır, əvvəldən oynayan animasiyanı seçirsən.</string>
+    <string name="tutorial_exact_2">Yaxşı ad ver</string>
+    <string name="tutorial_exact_2_text">Obyektin ID-si onun bloklar üçün adıdır. “qəhrəman” və ya “qapı 1” adını “kub 7”dən yadda saxlamaq asandır. İki obyektin eyni ID-si ola bilməz.</string>
+    <string name="tutorial_exact_3">Rəng</string>
+    <string name="tutorial_exact_3_text">Rəng bütün obyekti boyayır. Ağ rəng modeli yaradıldığı kimi göstərir.</string>
+    <string name="tutorial_exact_4">Davranış</string>
+    <string name="tutorial_exact_4_text">“%1$s”: başqalarını saxlayan divar və ya döşəmə. “%2$s”: düşən və bərk şeylərin saxladığı qəhrəman. “%3$s”: sikkələr və bəzəklər.</string>
+    <string name="tutorial_view">Başlanğıc görünüş və səma</string>
+    <string name="tutorial_view_summary">İlk görünən şey</string>
+    <string name="tutorial_view_1">Kamera haradan başlayır</string>
+    <string name="tutorial_view_1_text">Görünüşü bəyənənə qədər döndər. Sonra redaktorda üç nöqtəyə və “%1$s” üzərinə toxun. Oyun məhz belə başlayır. “%2$s” səni ora qaytarır.</string>
+    <string name="tutorial_view_2">Səma</string>
+    <string name="tutorial_view_2_text">Eyni menyuda “%1$s” var. Səma olmasa, 3D obyektlərin arxasında səhnənin fonu görünür, yəni özün də çəkə bilərsən.</string>
+    <string name="tutorial_blocks">3D bloklar və ID-lər</string>
+    <string name="tutorial_blocks_summary">Bloklar obyektləri necə tapır</string>
+    <string name="tutorial_blocks_1">Redaktor və bloklar birlikdə işləyir</string>
+    <string name="tutorial_blocks_1_text">Redaktordakı hər şey səhnə başlayan kimi yerindədir. Obyektlə nəsə etmək üçün onun ID-sini bloka yaz.</string>
+    <string name="tutorial_blocks_2">Sonra görünən obyektlər</string>
+    <string name="tutorial_blocks_2_text">Bu bloklarla oyun zamanı obyekt əlavə edirsən, məsələn düşmənlər. Birinci blok layihə fayllarından model göstərir: içinə faylın ID-sini yaz.</string>
+    <string name="tutorial_blocks_3">Yeri gözlə seç</string>
+    <string name="tutorial_blocks_3_text">Ədədləri təxmin etmək lazım deyil. Bu bloklardan birində x, y və ya z üzərinə toxun və “%1$s” seç. Obyekti istədiyin yerə apar və sağ yuxarıda təsdiqlə. Blok ədədləri götürür.</string>
+    <string name="tutorial_motion">Hərəkət və fizika</string>
+    <string name="tutorial_motion_summary">Sürüş, dön, düş, tullan</string>
+    <string name="tutorial_motion_1">Əşyaları hərəkətə gətir</string>
+    <string name="tutorial_motion_1_text">Lift və ya qapı bir neçə saniyəyə yeni yerə sürüşür. “%1$s” obyektin baxdığı tərəfə gedir. “%2$s” blokunu dövrə qoy və sikkə fırlanır.</string>
+    <string name="tutorial_motion_2">Düşmək və tullanmaq</string>
+    <string name="tutorial_motion_2_text">Qəhrəmana “%1$s” davranışı, döşəmələrə və qutulara “%2$s” lazımdır. Qəhrəman yalnız nəyinsə üstündə duranda tullanır. Heç nə y 0-dan aşağı düşmür.</string>
+    <string name="tutorial_joystick">Coystik</string>
+    <string name="tutorial_joystick_summary">Yeri və nişan al</string>
+    <string name="tutorial_joystick_1">Yeri</string>
+    <string name="tutorial_joystick_1_text">Bir blok kifayətdir, yalnız əvvəldə bir dəfə, dövrdə yox. Coystik özü görünür. Qəhrəman itələdiyin tərəfə yeriyir və ora da dönür.</string>
+    <string name="tutorial_joystick_2">Digər coystiklə nişan al</string>
+    <string name="tutorial_joystick_2_text">İkinci coystiklə qəhrəman bir tərəfə yeriyib başqa tərəfə baxa bilir. Atıcı oyunları belə işləyir.</string>
+    <string name="tutorial_animation">Animasiyalar</string>
+    <string name="tutorial_animation_summary">Yerimək, durmaq, hücum</string>
+    <string name="tutorial_animation_1">Animasiya oynat</string>
+    <string name="tutorial_animation_1_text">Animasiyalar modellə gəlir. Blokda animasiya sahəsinə toxun: tətbiq modelin bütün animasiyalarını tapır və siyahı kimi göstərir.</string>
+    <string name="tutorial_animation_2">Siyahı boşdur?</string>
+    <string name="tutorial_animation_2_text">Deməli, modelin animasiyası yoxdur. Onu animasiyaları ilə birlikdə, ən yaxşısı GLB kimi yenidən ixrac et və “%1$s” içindəki faylı əvəz et.</string>
+    <string name="tutorial_camera">Kamera</string>
+    <string name="tutorial_camera_summary">Qəhrəmanı izlə, yuxarıdan bax</string>
+    <string name="tutorial_camera_1">Qəhrəmanı izlə</string>
+    <string name="tutorial_camera_1_text">Bu bloku əvvəldə bir dəfə işlət. Kamera qəhrəmanın arxasında qalır, həmişə eyni tərəfdən baxır və ya onun gözü ilə görür.</string>
+    <string name="tutorial_camera_2">Yuxarıdan</string>
+    <string name="tutorial_camera_2_text">Bir çox arena oyunu belə görünür. Meyl yandan nə qədər göründüyünü müəyyən edir.</string>
+    <string name="tutorial_camera_3">Kameranı döndərməyə icazə ver</string>
+    <string name="tutorial_camera_3_text">Oyunda kamera barmaqla və ya coystiklə döndərilir.</string>
+    <string name="tutorial_beauty">Gözəl qrafika</string>
+    <string name="tutorial_beauty_summary">İşıq, kölgələr və reallıq</string>
+    <string name="tutorial_beauty_1">İşıq və kölgələr</string>
+    <string name="tutorial_beauty_1_text">İşığın parlaqlığı və istiqaməti səhəri, günortanı və ya axşamı yaradır. Qalanını uyğun səma edir.</string>
+    <string name="tutorial_beauty_2">Üslubu seç</string>
+    <string name="tutorial_beauty_2_text">“%1$s” parlaq və sürətlidir. “%2$s” metalı, parıltını və əksləri göstərir. “%3$s” ən gözəlidir, amma güclü telefon istəyir.</string>
+    <string name="tutorial_touch">Topla, vur, toxun</string>
+    <string name="tutorial_touch_summary">Obyektlər görüşəndə nə baş verir</string>
+    <string name="tutorial_touch_1">Sikkə topla</string>
+    <string name="tutorial_touch_1_text">Düstur redaktorunda “%1$s” aç. “%2$s” qrupunda “%3$s” var. İçinə iki ID-ni yaz. Qəhrəman toxunan kimi sikkə yox olur.</string>
+    <string name="tutorial_touch_2">Dünyaya başqa suallar</string>
+    <string name="tutorial_touch_2_text">“%1$s” düşmənin yaxında olub-olmadığını deyir. “%2$s” obyekti düyməyə çevirir. “%3$s” qəhrəmanın tullana bilib-bilmədiyini deyir.</string>
+    <string name="tutorial_help">Nəsə işləmir?</string>
+    <string name="tutorial_help_summary">Ən çox rast gəlinən problemlər</string>
+    <string name="tutorial_help_1">Model və ya rəng yoxdur</string>
+    <string name="tutorial_help_1_text">Tətbiq faylın çatışmadığını deyirsə, məhz həmin faylı “%1$s” içinə əlavə et. Model ağdırsa, şəkilləri çatışmır. Ən asanı bir GLB faylıdır.</string>
+    <string name="tutorial_help_2">Qəhrəman divarlardan keçir</string>
+    <string name="tutorial_help_2_text">Divarlara “%1$s”, qəhrəmana “%2$s” davranışı lazımdır. Blokdakı ID-nin redaktordakı kimi dəqiq yazıldığını da yoxla.</string>
+    <string name="tutorial_help_3">Oyun yavaşdır</string>
+    <string name="tutorial_help_3_text">“%1$s” qrafikasını seç, kölgələri söndür və daha az üçbucaqlı modellər işlət. Artıq lazım olmayan obyektləri sil.</string>
+    <string name="tutorial_game">İlk 3D oyunun</string>
+    <string name="tutorial_game_summary">Dəyişə biləcəyin hazır nümunə</string>
+    <string name="tutorial_game_1">İçində nə var</string>
+    <string name="tutorial_game_1_text">Coystikli qəhrəman, tullanmaq üçün qutular, beş sikkə və xal. Aşağıdakı düymə onu yeni layihə kimi yaradır.</string>
+    <string name="tutorial_game_2">Onu özününkü et</string>
+    <string name="tutorial_game_2_text">Əvvəlcə oyna. Sonra “%1$s” aç, qutuların yerini dəyiş, sikkə əlavə et və ya qəhrəmanı öz modelinlə əvəz et. Necə işlədiyini görmək üçün bloklara bax.</string>
+</resources>

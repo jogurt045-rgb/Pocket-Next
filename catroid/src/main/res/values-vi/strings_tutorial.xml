@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">Hướng dẫn 3D</string>
+    <string name="tutorial_intro">Học làm trò chơi 3D từng bước. Hãy bắt đầu từ bài đầu tiên hoặc mở bài bạn cần.</string>
+    <string name="tutorial_progress">Bài đã xong: %1$d/%2$d</string>
+    <string name="tutorial_practice">Luyện tập trong trình sửa 3D</string>
+    <string name="tutorial_practice_summary">Bạn tự làm mọi thứ, còn ứng dụng chỉ bước tiếp theo. Các dự án của bạn vẫn giữ nguyên.</string>
+    <string name="tutorial_practice_title">Luyện tập</string>
+    <string name="tutorial_show_me">Chỉ cho tôi cách làm</string>
+    <string name="tutorial_page">Bước %1$d/%2$d</string>
+    <string name="tutorial_done">Đã xong bài</string>
+    <string name="tutorial_back">Quay lại</string>
+    <string name="tutorial_create_game">Tạo trò chơi mẫu</string>
+    <string name="tutorial_game_error">Không tạo được trò chơi mẫu.</string>
+    <string name="tutorial_close">Đóng gợi ý</string>
+    <string name="tutorial_guide_add">Chạm + và chọn “%1$s”.</string>
+    <string name="tutorial_guide_look">Nhìn xung quanh: kéo một ngón tay bên cạnh khối lập phương.</string>
+    <string name="tutorial_guide_zoom">Đặt hai ngón tay lên màn hình. Tách ra để lại gần, di chuyển cả hai để dời góc nhìn.</string>
+    <string name="tutorial_guide_move">Kéo khối lập phương trên sàn, hoặc kéo mũi tên đỏ hay xanh dương của nó.</string>
+    <string name="tutorial_guide_raise">Giờ kéo mũi tên xanh lá: khối lập phương đi lên.</string>
+    <string name="tutorial_guide_turn">Chạm “%1$s” và kéo một trong các vòng màu.</string>
+    <string name="tutorial_guide_size">Chạm “%1$s” và kéo khối lập phương lên hoặc xuống.</string>
+    <string name="tutorial_guide_copy">Chạm nút “%1$s” bên dưới. Khối lập phương thứ hai xuất hiện.</string>
+    <string name="tutorial_guide_exact">Chạm bút chì bên dưới. Ở mục “%1$s” chọn “%2$s” rồi lưu.</string>
+    <string name="tutorial_guide_undo">Làm sai? Chạm mũi tên hoàn tác ở trên.</string>
+    <string name="tutorial_guide_end">Giỏi lắm! Giờ bạn có thể xây thế giới 3D của riêng mình. Hãy thử tiếp ở đây hoặc quay lại.</string>
+    <string name="tutorial_legend_undo">Hoàn tác và làm lại</string>
+    <string name="tutorial_legend_exact">Giá trị chính xác</string>
+    <string name="tutorial_game_name">Trò chơi 3D đầu tiên của tôi</string>
+    <string name="tutorial_game_hero">Anh hùng</string>
+    <string name="tutorial_game_coins">Đồng xu</string>
+    <string name="tutorial_game_coin">đồng xu %1$d</string>
+    <string name="tutorial_game_box">thùng %1$d</string>
+    <string name="tutorial_game_score">Điểm</string>
+    <string name="tutorial_game_note_start">Các vật thể được đặt trong trình sửa 3D. Những khối lệnh này làm anh hùng sống động.</string>
+    <string name="tutorial_game_note_jump">Chạm cạnh cần điều khiển làm anh hùng nhảy.</string>
+    <string name="tutorial_game_note_coin">Chờ đến khi anh hùng chạm đồng xu, rồi đồng xu biến mất.</string>
+    <string name="tutorial_world">Thế giới 3D là gì?</string>
+    <string name="tutorial_world_summary">Trục, kích thước và vị trí của mọi thứ</string>
+    <string name="tutorial_world_1">Ba con số cho mỗi vị trí</string>
+    <string name="tutorial_world_1_text">x đi sang phải, y đi lên và z tiến về phía bạn. Sàn là nơi y bằng 0. Khắp trình sửa, x màu đỏ, y màu xanh lá và z màu xanh dương.</string>
+    <string name="tutorial_world_2">Nó lớn cỡ nào?</string>
+    <string formatted="false" name="tutorial_world_2_text">Một ô lưới là 1 đơn vị. Khối lập phương cỡ 100 % lớn 2 đơn vị. Mô hình của bạn cũng được chỉnh vừa: cạnh dài nhất thành 2 đơn vị, dù tệp ghi gì.</string>
+    <string name="tutorial_world_3">Tìm ở đâu</string>
+    <string name="tutorial_world_3_text">Mở một dự án và chạm ba chấm ở trên. Ở đó có “%1$s” và “%2$s”. Các khối lệnh nằm trong mục “%3$s”.</string>
+    <string name="tutorial_files">Nhập mô hình</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX và OBJ trong tệp dự án</string>
+    <string name="tutorial_files_1">Tệp nào dùng được?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX và OBJ. GLB dễ nhất: hình dạng, màu và hoạt ảnh đều trong một tệp. Blender và nhiều chương trình 3D khác xuất được tệp này.</string>
+    <string name="tutorial_files_2">Thêm tệp</string>
+    <string name="tutorial_files_2_text">Trong dự án chạm ba chấm, rồi “%1$s”, rồi “%2$s”. Chọn mô hình trên điện thoại.</string>
+    <string name="tutorial_files_3">Mô hình gồm nhiều tệp</string>
+    <string name="tutorial_files_3_text">Mô hình GLTF và OBJ thường có thêm tệp, ví dụ .bin, .mtl và ảnh. Chọn tất cả cùng lúc: giữ tệp đầu rồi chạm các tệp khác. Thiếu chúng, mô hình không có màu hoặc không mở được.</string>
+    <string name="tutorial_files_4">Mỗi tệp có một ID</string>
+    <string name="tutorial_files_4_text">ID là tên ngắn để khối lệnh tìm ra tệp, ví dụ “anh hùng”. Chạm một tệp để đổi hoặc sao chép ID của nó.</string>
+    <string name="tutorial_files_5">Bản tốt hơn của mô hình</string>
+    <string name="tutorial_files_5_text">Chạm tệp và chọn “%1$s”. ID vẫn như cũ nên mô hình mới hiện ở mọi nơi và không phải sửa khối lệnh nào.</string>
+    <string name="tutorial_editor">Trình sửa 3D</string>
+    <string name="tutorial_editor_summary">Mở, thêm vật thể và nhìn xung quanh</string>
+    <string name="tutorial_editor_1">Mở trình sửa</string>
+    <string name="tutorial_editor_1_text">Trong dự án chạm ba chấm, rồi “%1$s”. Mỗi cảnh có thế giới 3D riêng. Không cần lưu: việc đó tự diễn ra khi bạn rời trình sửa.</string>
+    <string name="tutorial_editor_2">Thêm vật thể</string>
+    <string name="tutorial_editor_2_text">Chạm +. Đầu danh sách là mô hình của bạn trong tệp dự án, bên dưới là hình đơn giản: “%1$s”, “%2$s”, “%3$s”, “%4$s” và “%5$s”.</string>
+    <string name="tutorial_editor_3">Nhìn xung quanh</string>
+    <string name="tutorial_editor_3_text">Kéo một ngón tay trên chỗ trống để xoay góc nhìn.</string>
+    <string name="tutorial_editor_4">Gần hơn và xa hơn</string>
+    <string name="tutorial_editor_4_text">Tách hai ngón tay để lại gần và chụm lại để ra xa. Di chuyển cả hai cùng lúc để dời góc nhìn.</string>
+    <string name="tutorial_editor_5">Chọn vật thể</string>
+    <string name="tutorial_editor_5_text">Chạm một vật thể, nó sẽ có khung vàng. Nếu nó bị che hoặc ở xa, chạm tên ở góc trên bên trái và chọn trong danh sách. Góc nhìn sẽ đi tới đó.</string>
+    <string name="tutorial_place">Đặt vật thể bằng ngón tay</string>
+    <string name="tutorial_place_summary">Di chuyển, xoay, đổi cỡ, sao chép</string>
+    <string name="tutorial_place_1">Di chuyển</string>
+    <string name="tutorial_place_1_text">Kéo vật thể đã chọn, nó trượt trên sàn. Một mũi tên chỉ di chuyển nó theo một hướng. Mũi tên xanh lá nâng nó lên.</string>
+    <string name="tutorial_place_2">Xoay</string>
+    <string name="tutorial_place_2_text">Chạm “%1$s” và kéo một vòng. Hoặc kéo chính vật thể sang bên, nó sẽ xoay như trên đĩa.</string>
+    <string name="tutorial_place_3">Đổi cỡ</string>
+    <string name="tutorial_place_3_text">Chạm “%1$s” rồi kéo vật thể lên để phóng to và xuống để thu nhỏ.</string>
+    <string name="tutorial_place_4">Các nút hữu ích</string>
+    <string name="tutorial_place_4_text">Các nút này ở dưới trình sửa, mũi tên hoàn tác ở trên.</string>
+    <string name="tutorial_place_5">Xây nhanh</string>
+    <string name="tutorial_place_5_text">Làm một cái cây hoặc một mảnh tường rồi sao chép. Khi bật lưới, các mảnh khớp chính xác. Tắt lưới để di chuyển thật nhỏ.</string>
+    <string name="tutorial_exact">Tên, màu và hành vi</string>
+    <string name="tutorial_exact_summary">Mọi thứ sau cây bút chì</string>
+    <string name="tutorial_exact_1">Bút chì</string>
+    <string name="tutorial_exact_1_text">Chọn một vật thể và chạm bút chì. Ở đây bạn nhập chính xác vị trí, góc xoay, kích thước và chọn hoạt ảnh chạy ngay từ đầu.</string>
+    <string name="tutorial_exact_2">Đặt tên dễ nhớ</string>
+    <string name="tutorial_exact_2_text">ID của vật thể là tên của nó cho các khối lệnh. “anh hùng” hay “cửa 1” dễ nhớ hơn “khối 7”. Hai vật thể không thể có cùng ID.</string>
+    <string name="tutorial_exact_3">Màu</string>
+    <string name="tutorial_exact_3_text">Màu phủ lên cả vật thể. Màu trắng hiện mô hình đúng như khi được tạo.</string>
+    <string name="tutorial_exact_4">Hành vi</string>
+    <string name="tutorial_exact_4_text">“%1$s”: tường hoặc sàn chặn vật khác. “%2$s”: anh hùng, biết rơi và bị vật rắn chặn lại. “%3$s”: đồng xu và đồ trang trí.</string>
+    <string name="tutorial_view">Góc nhìn đầu và bầu trời</string>
+    <string name="tutorial_view_summary">Điều được thấy đầu tiên</string>
+    <string name="tutorial_view_1">Máy quay bắt đầu ở đâu</string>
+    <string name="tutorial_view_1_text">Xoay góc nhìn đến khi bạn thích. Rồi chạm ba chấm trong trình sửa và “%1$s”. Trò chơi bắt đầu đúng như vậy. “%2$s” đưa bạn về đó.</string>
+    <string name="tutorial_view_2">Bầu trời</string>
+    <string name="tutorial_view_2_text">Trong cùng menu có “%1$s”. Không có bầu trời, phía sau vật thể 3D là nền của cảnh, nên bạn cũng có thể tự vẽ.</string>
+    <string name="tutorial_blocks">Khối lệnh 3D và ID</string>
+    <string name="tutorial_blocks_summary">Khối lệnh tìm vật thể thế nào</string>
+    <string name="tutorial_blocks_1">Trình sửa và khối lệnh phối hợp</string>
+    <string name="tutorial_blocks_1_text">Mọi thứ từ trình sửa đều có mặt ngay khi cảnh bắt đầu. Để làm gì đó với một vật thể, hãy ghi ID của nó vào khối lệnh.</string>
+    <string name="tutorial_blocks_2">Vật thể xuất hiện sau</string>
+    <string name="tutorial_blocks_2_text">Với các khối lệnh này bạn thêm vật thể khi trò chơi đang chạy, ví dụ kẻ địch. Khối đầu tiên hiện một mô hình từ tệp dự án: hãy ghi ID của tệp vào đó.</string>
+    <string name="tutorial_blocks_3">Chọn vị trí bằng mắt</string>
+    <string name="tutorial_blocks_3_text">Không cần đoán số. Chạm x, y hoặc z trong một khối lệnh này và chọn “%1$s”. Đưa vật thể đến chỗ bạn muốn và xác nhận ở góc trên bên phải. Khối lệnh sẽ nhận các số đó.</string>
+    <string name="tutorial_motion">Chuyển động và vật lý</string>
+    <string name="tutorial_motion_summary">Trượt, xoay, rơi, nhảy</string>
+    <string name="tutorial_motion_1">Cho mọi thứ chuyển động</string>
+    <string name="tutorial_motion_1_text">Thang máy hay cánh cửa trượt đến chỗ mới trong vài giây. “%1$s” đi về hướng vật thể đang nhìn. Đặt “%2$s” vào vòng lặp và đồng xu sẽ quay.</string>
+    <string name="tutorial_motion_2">Rơi và nhảy</string>
+    <string name="tutorial_motion_2_text">Anh hùng cần hành vi “%1$s”, sàn và thùng cần “%2$s”. Anh hùng chỉ nhảy khi đứng trên vật gì đó. Không gì rơi xuống dưới y 0.</string>
+    <string name="tutorial_joystick">Cần điều khiển</string>
+    <string name="tutorial_joystick_summary">Đi và ngắm</string>
+    <string name="tutorial_joystick_1">Đi</string>
+    <string name="tutorial_joystick_1_text">Một khối lệnh là đủ, chỉ chạy một lần lúc đầu, không đặt trong vòng lặp. Cần điều khiển tự hiện ra. Anh hùng đi theo hướng bạn đẩy và cũng quay về hướng đó.</string>
+    <string name="tutorial_joystick_2">Ngắm bằng cần thứ hai</string>
+    <string name="tutorial_joystick_2_text">Với cần điều khiển thứ hai, anh hùng có thể đi một hướng và nhìn hướng khác. Trò chơi bắn súng hoạt động như vậy.</string>
+    <string name="tutorial_animation">Hoạt ảnh</string>
+    <string name="tutorial_animation_summary">Đi, đứng, tấn công</string>
+    <string name="tutorial_animation_1">Phát hoạt ảnh</string>
+    <string name="tutorial_animation_1_text">Hoạt ảnh đi kèm mô hình. Chạm ô hoạt ảnh trong khối lệnh: ứng dụng tìm mọi hoạt ảnh của mô hình và hiện thành danh sách.</string>
+    <string name="tutorial_animation_2">Danh sách trống?</string>
+    <string name="tutorial_animation_2_text">Vậy là mô hình không có hoạt ảnh. Hãy xuất lại kèm hoạt ảnh, tốt nhất là GLB, và thay tệp trong “%1$s”.</string>
+    <string name="tutorial_camera">Máy quay</string>
+    <string name="tutorial_camera_summary">Theo anh hùng, nhìn từ trên</string>
+    <string name="tutorial_camera_1">Theo anh hùng</string>
+    <string name="tutorial_camera_1_text">Dùng khối lệnh này một lần lúc đầu. Máy quay ở sau anh hùng, luôn ở cùng một phía, hoặc nhìn qua mắt anh hùng.</string>
+    <string name="tutorial_camera_2">Từ trên cao</string>
+    <string name="tutorial_camera_2_text">Đây là góc nhìn của nhiều trò chơi đấu trường. Độ nghiêng quyết định thấy bao nhiêu từ bên cạnh.</string>
+    <string name="tutorial_camera_3">Cho xoay máy quay</string>
+    <string name="tutorial_camera_3_text">Trong trò chơi, máy quay được xoay bằng ngón tay hoặc cần điều khiển.</string>
+    <string name="tutorial_beauty">Đồ họa đẹp</string>
+    <string name="tutorial_beauty_summary">Ánh sáng, bóng và độ chân thực</string>
+    <string name="tutorial_beauty_1">Ánh sáng và bóng</string>
+    <string name="tutorial_beauty_1_text">Độ sáng và hướng sáng tạo nên buổi sáng, trưa hay tối. Phần còn lại nhờ bầu trời phù hợp.</string>
+    <string name="tutorial_beauty_2">Chọn phong cách</string>
+    <string name="tutorial_beauty_2_text">“%1$s” tươi sáng và nhanh. “%2$s” hiện kim loại, độ bóng và phản chiếu. “%3$s” đẹp nhất nhưng cần điện thoại mạnh.</string>
+    <string name="tutorial_touch">Nhặt, trúng, chạm</string>
+    <string name="tutorial_touch_summary">Điều xảy ra khi vật thể gặp nhau</string>
+    <string name="tutorial_touch_1">Nhặt đồng xu</string>
+    <string name="tutorial_touch_1_text">Trong trình sửa công thức mở “%1$s”. Trong nhóm “%2$s” có “%3$s”. Ghi hai ID vào đó. Đồng xu biến mất ngay khi anh hùng chạm vào.</string>
+    <string name="tutorial_touch_2">Thêm câu hỏi cho thế giới</string>
+    <string name="tutorial_touch_2_text">“%1$s” cho biết kẻ địch có ở gần không. “%2$s” biến vật thể thành nút. “%3$s” cho biết anh hùng có nhảy được không.</string>
+    <string name="tutorial_help">Có gì đó không chạy?</string>
+    <string name="tutorial_help_summary">Những vấn đề thường gặp nhất</string>
+    <string name="tutorial_help_1">Không có mô hình hoặc màu</string>
+    <string name="tutorial_help_1_text">Nếu ứng dụng báo thiếu tệp, hãy thêm đúng tệp đó vào “%1$s”. Nếu mô hình trắng, nó thiếu ảnh. Dễ nhất là dùng một tệp GLB.</string>
+    <string name="tutorial_help_2">Anh hùng đi xuyên tường</string>
+    <string name="tutorial_help_2_text">Tường cần hành vi “%1$s” và anh hùng cần “%2$s”. Cũng hãy xem ID trong khối lệnh có viết đúng như trong trình sửa không.</string>
+    <string name="tutorial_help_3">Trò chơi chạy chậm</string>
+    <string name="tutorial_help_3_text">Chọn đồ họa “%1$s”, tắt bóng và dùng mô hình ít tam giác hơn. Xóa những vật thể không còn cần.</string>
+    <string name="tutorial_game">Trò chơi 3D đầu tiên của bạn</string>
+    <string name="tutorial_game_summary">Một ví dụ hoàn chỉnh bạn có thể sửa</string>
+    <string name="tutorial_game_1">Có gì bên trong</string>
+    <string name="tutorial_game_1_text">Anh hùng với cần điều khiển, thùng để nhảy lên, năm đồng xu và điểm số. Nút bên dưới tạo nó thành dự án mới.</string>
+    <string name="tutorial_game_2">Biến nó thành của bạn</string>
+    <string name="tutorial_game_2_text">Hãy chơi trước. Rồi mở “%1$s” và di chuyển thùng, thêm đồng xu hoặc thay anh hùng bằng mô hình của bạn. Xem các khối lệnh để hiểu cách hoạt động.</string>
+</resources>

@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">Tutorial 3D</string>
+    <string name="tutorial_intro">Aprèn pas a pas a fer jocs 3D. Comença per la primera lliçó o obre la que necessitis.</string>
+    <string name="tutorial_progress">Lliçons fetes: %1$d de %2$d</string>
+    <string name="tutorial_practice">Practica a l\'editor 3D</string>
+    <string name="tutorial_practice_summary">Ho fas tot tu i l\'aplicació mostra el pas següent. Els teus projectes queden com estan.</string>
+    <string name="tutorial_practice_title">Pràctica</string>
+    <string name="tutorial_show_me">Mostra\'m com es fa</string>
+    <string name="tutorial_page">Pas %1$d de %2$d</string>
+    <string name="tutorial_done">Lliçó feta</string>
+    <string name="tutorial_back">Enrere</string>
+    <string name="tutorial_create_game">Crea el joc d\'exemple</string>
+    <string name="tutorial_game_error">No s\'ha pogut crear el joc d\'exemple.</string>
+    <string name="tutorial_close">Tanca les indicacions</string>
+    <string name="tutorial_guide_add">Toca + i tria «%1$s».</string>
+    <string name="tutorial_guide_look">Mira al voltant: arrossega un dit al costat del cub.</string>
+    <string name="tutorial_guide_zoom">Posa dos dits a la pantalla. Separa\'ls per acostar-te, mou-los tots dos per desplaçar la vista.</string>
+    <string name="tutorial_guide_move">Arrossega el cub per terra o estira\'n la fletxa vermella o blava.</string>
+    <string name="tutorial_guide_raise">Ara estira la fletxa verda: el cub puja.</string>
+    <string name="tutorial_guide_turn">Toca «%1$s» i arrossega un dels anells de colors.</string>
+    <string name="tutorial_guide_size">Toca «%1$s» i arrossega el cub amunt o avall.</string>
+    <string name="tutorial_guide_copy">Toca a baix el botó «%1$s». Apareix un segon cub.</string>
+    <string name="tutorial_guide_exact">Toca a baix el llapis. A «%1$s» tria «%2$s» i desa.</string>
+    <string name="tutorial_guide_undo">T\'has equivocat? Toca a dalt la fletxa de desfer.</string>
+    <string name="tutorial_guide_end">Molt bé! Ara ja pots construir el teu món 3D. Continua provant aquí o torna enrere.</string>
+    <string name="tutorial_legend_undo">Desfés i refés</string>
+    <string name="tutorial_legend_exact">Valors exactes</string>
+    <string name="tutorial_game_name">El meu primer joc 3D</string>
+    <string name="tutorial_game_hero">Heroi</string>
+    <string name="tutorial_game_coins">Monedes</string>
+    <string name="tutorial_game_coin">moneda %1$d</string>
+    <string name="tutorial_game_box">caixa %1$d</string>
+    <string name="tutorial_game_score">Punts</string>
+    <string name="tutorial_game_note_start">Els objectes es van col·locar a l\'editor 3D. Aquests blocs donen vida a l\'heroi.</string>
+    <string name="tutorial_game_note_jump">Un toc al costat del joystick fa saltar l\'heroi.</string>
+    <string name="tutorial_game_note_coin">Espera que l\'heroi toqui la moneda i llavors la moneda desapareix.</string>
+    <string name="tutorial_world">Què és un món 3D?</string>
+    <string name="tutorial_world_summary">Eixos, mides i on és tot</string>
+    <string name="tutorial_world_1">Tres nombres per a cada lloc</string>
+    <string name="tutorial_world_1_text">x va cap a la dreta, y cap amunt i z ve cap a tu. El terra és on y és 0. A tot l\'editor x és vermell, y és verd i z és blau.</string>
+    <string name="tutorial_world_2">Quina mida té?</string>
+    <string formatted="false" name="tutorial_world_2_text">Un quadre de la quadrícula és 1 unitat. Un cub amb mida 100 % fa 2 unitats. Els teus models també s\'ajusten: el costat més llarg passa a fer 2 unitats, digui el que digui el fitxer.</string>
+    <string name="tutorial_world_3">On es troba</string>
+    <string name="tutorial_world_3_text">Obre un projecte i toca els tres punts de dalt. Hi ha «%1$s» i «%2$s». Els blocs són a la categoria «%3$s».</string>
+    <string name="tutorial_files">Importa models</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX i OBJ als fitxers del projecte</string>
+    <string name="tutorial_files_1">Quins fitxers serveixen?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX i OBJ. GLB és el més fàcil: forma, colors i animacions són en un sol fitxer. El poden exportar Blender i molts altres programes 3D.</string>
+    <string name="tutorial_files_2">Afegeix un fitxer</string>
+    <string name="tutorial_files_2_text">Al projecte toca els tres punts, després «%1$s» i després «%2$s». Tria el model al teu telèfon.</string>
+    <string name="tutorial_files_3">Models de diversos fitxers</string>
+    <string name="tutorial_files_3_text">Els models GLTF i OBJ sovint porten més fitxers, per exemple .bin, .mtl i imatges. Selecciona\'ls tots junts: mantén premut el primer i toca els altres. Sense ells el model no té colors o no s\'obre.</string>
+    <string name="tutorial_files_4">Cada fitxer té un ID</string>
+    <string name="tutorial_files_4_text">L\'ID és el nom curt amb què els blocs troben el fitxer, per exemple «heroi». Toca un fitxer per canviar-ne o copiar-ne l\'ID.</string>
+    <string name="tutorial_files_5">Una versió millor del model</string>
+    <string name="tutorial_files_5_text">Toca el fitxer i tria «%1$s». L\'ID continua igual, així que el model nou apareix a tot arreu i no cal canviar cap bloc.</string>
+    <string name="tutorial_editor">L\'editor 3D</string>
+    <string name="tutorial_editor_summary">Obre\'l, afegeix objectes i mira al voltant</string>
+    <string name="tutorial_editor_1">Obre l\'editor</string>
+    <string name="tutorial_editor_1_text">Al projecte toca els tres punts i després «%1$s». Cada escena té el seu propi món 3D. No cal desar: es fa quan surts de l\'editor.</string>
+    <string name="tutorial_editor_2">Afegeix un objecte</string>
+    <string name="tutorial_editor_2_text">Toca +. Al capdamunt de la llista hi ha els teus models dels fitxers del projecte i a sota formes simples: «%1$s», «%2$s», «%3$s», «%4$s» i «%5$s».</string>
+    <string name="tutorial_editor_3">Mira al voltant</string>
+    <string name="tutorial_editor_3_text">Arrossega un dit per un lloc buit per girar la vista.</string>
+    <string name="tutorial_editor_4">Més a prop i més lluny</string>
+    <string name="tutorial_editor_4_text">Separa dos dits per acostar-te i ajunta\'ls per allunyar-te. Mou-los junts per desplaçar la vista.</string>
+    <string name="tutorial_editor_5">Selecciona un objecte</string>
+    <string name="tutorial_editor_5_text">Toca un objecte i tindrà un marc groc. Si està amagat o lluny, toca el nom a dalt a l\'esquerra i tria\'l a la llista. La vista hi va.</string>
+    <string name="tutorial_place">Col·loca objectes amb els dits</string>
+    <string name="tutorial_place_summary">Mou, gira, canvia la mida, copia</string>
+    <string name="tutorial_place_1">Mou</string>
+    <string name="tutorial_place_1_text">Arrossega un objecte seleccionat i lliscarà per terra. Una fletxa el mou en una sola direcció. La fletxa verda l\'aixeca.</string>
+    <string name="tutorial_place_2">Gira</string>
+    <string name="tutorial_place_2_text">Toca «%1$s» i arrossega un anell. O arrossega el mateix objecte cap a un costat i girarà com en un plat.</string>
+    <string name="tutorial_place_3">Canvia la mida</string>
+    <string name="tutorial_place_3_text">Toca «%1$s» i arrossega l\'objecte amunt per engrandir-lo i avall per fer-lo més petit.</string>
+    <string name="tutorial_place_4">Botons útils</string>
+    <string name="tutorial_place_4_text">Aquests botons són a baix de l\'editor i les fletxes de desfer són a dalt.</string>
+    <string name="tutorial_place_5">Construeix de pressa</string>
+    <string name="tutorial_place_5_text">Fes un arbre o un tros de paret i copia\'l. Amb la quadrícula activada les peces encaixen exactament. Desactiva-la per a moviments molt fins.</string>
+    <string name="tutorial_exact">Noms, colors i comportament</string>
+    <string name="tutorial_exact_summary">Tot el que hi ha darrere del llapis</string>
+    <string name="tutorial_exact_1">El llapis</string>
+    <string name="tutorial_exact_1_text">Selecciona un objecte i toca el llapis. Aquí escrius la posició, el gir i la mida exactes i tries l\'animació que s\'executa des del començament.</string>
+    <string name="tutorial_exact_2">Posa-li un bon nom</string>
+    <string name="tutorial_exact_2_text">L\'ID d\'un objecte és el seu nom per als blocs. «heroi» o «porta 1» es recorda millor que «cub 7». Dos objectes no poden tenir el mateix ID.</string>
+    <string name="tutorial_exact_3">Color</string>
+    <string name="tutorial_exact_3_text">El color tenyeix tot l\'objecte. El blanc mostra el model tal com es va fer.</string>
+    <string name="tutorial_exact_4">Comportament</string>
+    <string name="tutorial_exact_4_text">«%1$s»: una paret o un terra que atura els altres. «%2$s»: l\'heroi, que cau i és aturat per les coses sòlides. «%3$s»: monedes i decoració.</string>
+    <string name="tutorial_view">Vista inicial i cel</string>
+    <string name="tutorial_view_summary">El primer que es veu</string>
+    <string name="tutorial_view_1">On comença la càmera</string>
+    <string name="tutorial_view_1_text">Gira la vista fins que t\'agradi. Després toca els tres punts de l\'editor i «%1$s». El joc comença exactament així. «%2$s» t\'hi torna.</string>
+    <string name="tutorial_view_2">El cel</string>
+    <string name="tutorial_view_2_text">Al mateix menú hi ha «%1$s». Sense cel es veu el fons de l\'escena darrere dels objectes 3D, així que també pots dibuixar el teu.</string>
+    <string name="tutorial_blocks">Blocs 3D i ID</string>
+    <string name="tutorial_blocks_summary">Com troben els blocs els objectes</string>
+    <string name="tutorial_blocks_1">L\'editor i els blocs treballen junts</string>
+    <string name="tutorial_blocks_1_text">Tot el de l\'editor hi és tan bon punt comença l\'escena. Per fer alguna cosa amb un objecte, escriu el seu ID al bloc.</string>
+    <string name="tutorial_blocks_2">Objectes que apareixen més tard</string>
+    <string name="tutorial_blocks_2_text">Amb aquests blocs afegeixes objectes durant el joc, per exemple enemics. El primer bloc mostra un model dels fitxers del projecte: escriu-hi l\'ID del fitxer.</string>
+    <string name="tutorial_blocks_3">Tria el lloc visualment</string>
+    <string name="tutorial_blocks_3_text">No cal endevinar nombres. Toca x, y o z en un d\'aquests blocs i tria «%1$s». Mou l\'objecte on vulguis i confirma a dalt a la dreta. El bloc agafa els nombres.</string>
+    <string name="tutorial_motion">Moviment i física</string>
+    <string name="tutorial_motion_summary">Lliscar, girar, caure, saltar</string>
+    <string name="tutorial_motion_1">Posa les coses en moviment</string>
+    <string name="tutorial_motion_1_text">Un ascensor o una porta llisca a un lloc nou en uns segons. «%1$s» va cap on mira l\'objecte. Posa «%2$s» en un bucle i una moneda girarà.</string>
+    <string name="tutorial_motion_2">Caure i saltar</string>
+    <string name="tutorial_motion_2_text">L\'heroi necessita el comportament «%1$s», i els terres i les caixes «%2$s». L\'heroi només salta quan és damunt d\'alguna cosa. Res no cau per sota de y 0.</string>
+    <string name="tutorial_joystick">Joystick</string>
+    <string name="tutorial_joystick_summary">Caminar i apuntar</string>
+    <string name="tutorial_joystick_1">Caminar</string>
+    <string name="tutorial_joystick_1_text">N\'hi ha prou amb un bloc, una sola vegada al començament, no en un bucle. El joystick apareix sol. L\'heroi camina cap on empenys i també s\'hi gira.</string>
+    <string name="tutorial_joystick_2">Apunta amb l\'altre joystick</string>
+    <string name="tutorial_joystick_2_text">Amb un segon joystick l\'heroi pot caminar cap a un costat i mirar cap a un altre. Així funcionen els jocs de trets.</string>
+    <string name="tutorial_animation">Animacions</string>
+    <string name="tutorial_animation_summary">Caminar, estar quiet, atacar</string>
+    <string name="tutorial_animation_1">Reprodueix una animació</string>
+    <string name="tutorial_animation_1_text">Les animacions venen amb el model. Toca el camp de l\'animació al bloc: l\'aplicació troba totes les animacions del model i les mostra en una llista.</string>
+    <string name="tutorial_animation_2">La llista és buida?</string>
+    <string name="tutorial_animation_2_text">Llavors el model no té animacions. Exporta\'l de nou amb les animacions, millor com a GLB, i substitueix el fitxer a «%1$s».</string>
+    <string name="tutorial_camera">Càmera</string>
+    <string name="tutorial_camera_summary">Segueix l\'heroi, mira des de dalt</string>
+    <string name="tutorial_camera_1">Segueix l\'heroi</string>
+    <string name="tutorial_camera_1_text">Fes servir aquest bloc una vegada al començament. La càmera es queda darrere de l\'heroi, sempre al mateix costat, o mira pels seus ulls.</string>
+    <string name="tutorial_camera_2">Des de dalt</string>
+    <string name="tutorial_camera_2_text">És la vista de molts jocs d\'arena. La inclinació decideix quant es veu de costat.</string>
+    <string name="tutorial_camera_3">Deixa girar la càmera</string>
+    <string name="tutorial_camera_3_text">Durant el joc la càmera es gira amb un dit o amb un joystick.</string>
+    <string name="tutorial_beauty">Gràfics bonics</string>
+    <string name="tutorial_beauty_summary">Llum, ombres i realisme</string>
+    <string name="tutorial_beauty_1">Llum i ombres</string>
+    <string name="tutorial_beauty_1_text">La brillantor i la direcció de la llum fan el matí, el migdia o el vespre. Un cel adequat fa la resta.</string>
+    <string name="tutorial_beauty_2">Tria l\'estil</string>
+    <string name="tutorial_beauty_2_text">«%1$s» és viu i ràpid. «%2$s» mostra metall, lluentor i reflexos. «%3$s» és el més bonic, però necessita un telèfon potent.</string>
+    <string name="tutorial_touch">Recollir, encertar, tocar</string>
+    <string name="tutorial_touch_summary">Què passa quan els objectes es troben</string>
+    <string name="tutorial_touch_1">Recull una moneda</string>
+    <string name="tutorial_touch_1_text">A l\'editor de fórmules obre «%1$s». Al grup «%2$s» hi ha «%3$s». Escriu-hi els dos ID. La moneda desapareix tan bon punt l\'heroi la toca.</string>
+    <string name="tutorial_touch_2">Més preguntes al món</string>
+    <string name="tutorial_touch_2_text">«%1$s» diu si un enemic és a prop. «%2$s» converteix un objecte en un botó. «%3$s» diu si l\'heroi pot saltar.</string>
+    <string name="tutorial_help">Alguna cosa no funciona?</string>
+    <string name="tutorial_help_summary">Els problemes més comuns</string>
+    <string name="tutorial_help_1">Sense model o sense colors</string>
+    <string name="tutorial_help_1_text">Si l\'aplicació diu que falta un fitxer, afegeix exactament aquell fitxer a «%1$s». Si el model és blanc, li falten les imatges. El més fàcil és un sol fitxer GLB.</string>
+    <string name="tutorial_help_2">L\'heroi travessa les parets</string>
+    <string name="tutorial_help_2_text">Les parets necessiten el comportament «%1$s» i l\'heroi «%2$s». Comprova també que l\'ID del bloc estigui escrit exactament com a l\'editor.</string>
+    <string name="tutorial_help_3">El joc va lent</string>
+    <string name="tutorial_help_3_text">Tria els gràfics «%1$s», desactiva les ombres i fes servir models amb menys triangles. Elimina els objectes que ja no calen.</string>
+    <string name="tutorial_game">El teu primer joc 3D</string>
+    <string name="tutorial_game_summary">Un exemple acabat que pots canviar</string>
+    <string name="tutorial_game_1">Què hi ha</string>
+    <string name="tutorial_game_1_text">Un heroi amb joystick, caixes per saltar, cinc monedes i punts. El botó de sota el crea com a projecte nou.</string>
+    <string name="tutorial_game_2">Fes-lo teu</string>
+    <string name="tutorial_game_2_text">Primer juga-hi. Després obre «%1$s» i mou les caixes, afegeix monedes o canvia l\'heroi pel teu propi model. Mira els blocs per veure com funciona.</string>
+</resources>

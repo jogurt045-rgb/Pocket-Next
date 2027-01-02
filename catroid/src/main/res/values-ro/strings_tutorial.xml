@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">Tutorial 3D</string>
+    <string name="tutorial_intro">Învață pas cu pas să faci jocuri 3D. Începe cu prima lecție sau deschide-o pe cea de care ai nevoie.</string>
+    <string name="tutorial_progress">Lecții terminate: %1$d din %2$d</string>
+    <string name="tutorial_practice">Exersează în editorul 3D</string>
+    <string name="tutorial_practice_summary">Faci totul pe cont propriu, iar aplicația arată pasul următor. Proiectele tale rămân așa cum sunt.</string>
+    <string name="tutorial_practice_title">Exercițiu</string>
+    <string name="tutorial_show_me">Arată-mi cum</string>
+    <string name="tutorial_page">Pasul %1$d din %2$d</string>
+    <string name="tutorial_done">Lecție terminată</string>
+    <string name="tutorial_back">Înapoi</string>
+    <string name="tutorial_create_game">Creează jocul exemplu</string>
+    <string name="tutorial_game_error">Jocul exemplu nu a putut fi creat.</string>
+    <string name="tutorial_close">Închide indicațiile</string>
+    <string name="tutorial_guide_add">Atinge + și alege „%1$s”.</string>
+    <string name="tutorial_guide_look">Privește în jur: trage un deget lângă cub.</string>
+    <string name="tutorial_guide_zoom">Pune două degete pe ecran. Depărtează-le ca să te apropii, mișcă-le pe amândouă ca să deplasezi vederea.</string>
+    <string name="tutorial_guide_move">Trage cubul pe podea sau trage de săgeata lui roșie ori albastră.</string>
+    <string name="tutorial_guide_raise">Acum trage de săgeata verde: cubul urcă.</string>
+    <string name="tutorial_guide_turn">Atinge „%1$s” și trage de unul dintre inelele colorate.</string>
+    <string name="tutorial_guide_size">Atinge „%1$s” și trage cubul în sus sau în jos.</string>
+    <string name="tutorial_guide_copy">Atinge jos butonul „%1$s”. Apare un al doilea cub.</string>
+    <string name="tutorial_guide_exact">Atinge jos creionul. La „%1$s” alege „%2$s” și salvează.</string>
+    <string name="tutorial_guide_undo">Ai greșit? Atinge sus săgeata de anulare.</string>
+    <string name="tutorial_guide_end">Foarte bine! Acum poți construi propria ta lume 3D. Mai încearcă aici sau mergi înapoi.</string>
+    <string name="tutorial_legend_undo">Anulează și refă</string>
+    <string name="tutorial_legend_exact">Valori exacte</string>
+    <string name="tutorial_game_name">Primul meu joc 3D</string>
+    <string name="tutorial_game_hero">Erou</string>
+    <string name="tutorial_game_coins">Monede</string>
+    <string name="tutorial_game_coin">moneda %1$d</string>
+    <string name="tutorial_game_box">cutia %1$d</string>
+    <string name="tutorial_game_score">Scor</string>
+    <string name="tutorial_game_note_start">Obiectele au fost așezate în editorul 3D. Aceste blocuri dau viață eroului.</string>
+    <string name="tutorial_game_note_jump">O atingere lângă joystick îl face pe erou să sară.</string>
+    <string name="tutorial_game_note_coin">Așteaptă până când eroul atinge moneda, apoi moneda dispare.</string>
+    <string name="tutorial_world">Ce este o lume 3D?</string>
+    <string name="tutorial_world_summary">Axe, mărimi și unde se află fiecare lucru</string>
+    <string name="tutorial_world_1">Trei numere pentru fiecare loc</string>
+    <string name="tutorial_world_1_text">x merge la dreapta, y în sus, iar z vine spre tine. Podeaua este acolo unde y este 0. Peste tot în editor x este roșu, y este verde și z este albastru.</string>
+    <string name="tutorial_world_2">Cât de mare este?</string>
+    <string formatted="false" name="tutorial_world_2_text">Un pătrat al grilei are 1 unitate. Un cub cu mărimea 100 % are 2 unități. Și modelele tale sunt potrivite: latura cea mai lungă devine 2 unități, orice ar spune fișierul.</string>
+    <string name="tutorial_world_3">Unde se găsește</string>
+    <string name="tutorial_world_3_text">Deschide un proiect și atinge cele trei puncte de sus. Acolo sunt „%1$s” și „%2$s”. Blocurile sunt în categoria „%3$s”.</string>
+    <string name="tutorial_files">Importă modele</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX și OBJ în fișierele proiectului</string>
+    <string name="tutorial_files_1">Ce fișiere merg?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX și OBJ. Cel mai simplu este GLB: forma, culorile și animațiile sunt într-un singur fișier. Îl pot exporta Blender și multe alte programe 3D.</string>
+    <string name="tutorial_files_2">Adaugă un fișier</string>
+    <string name="tutorial_files_2_text">În proiect atinge cele trei puncte, apoi „%1$s”, apoi „%2$s”. Alege modelul din telefon.</string>
+    <string name="tutorial_files_3">Modele din mai multe fișiere</string>
+    <string name="tutorial_files_3_text">Modelele GLTF și OBJ au adesea și alte fișiere, de exemplu .bin, .mtl și imagini. Selectează-le pe toate împreună: ține apăsat pe primul, apoi atinge-le pe celelalte. Fără ele modelul nu are culori sau nu se deschide.</string>
+    <string name="tutorial_files_4">Fiecare fișier are un ID</string>
+    <string name="tutorial_files_4_text">ID-ul este numele scurt după care blocurile găsesc fișierul, de exemplu „erou”. Atinge un fișier ca să-i schimbi sau să-i copiezi ID-ul.</string>
+    <string name="tutorial_files_5">O versiune mai bună a modelului</string>
+    <string name="tutorial_files_5_text">Atinge fișierul și alege „%1$s”. ID-ul rămâne același, așa că noul model apare peste tot și niciun bloc nu trebuie schimbat.</string>
+    <string name="tutorial_editor">Editorul 3D</string>
+    <string name="tutorial_editor_summary">Deschide-l, adaugă obiecte și privește în jur</string>
+    <string name="tutorial_editor_1">Deschide editorul</string>
+    <string name="tutorial_editor_1_text">În proiect atinge cele trei puncte, apoi „%1$s”. Fiecare scenă are propria lume 3D. Nu trebuie să salvezi: se face când ieși din editor.</string>
+    <string name="tutorial_editor_2">Adaugă un obiect</string>
+    <string name="tutorial_editor_2_text">Atinge +. Sus în listă sunt modelele tale din fișierele proiectului, sub ele forme simple: „%1$s”, „%2$s”, „%3$s”, „%4$s” și „%5$s”.</string>
+    <string name="tutorial_editor_3">Privește în jur</string>
+    <string name="tutorial_editor_3_text">Trage un deget pe un loc gol ca să rotești vederea.</string>
+    <string name="tutorial_editor_4">Mai aproape și mai departe</string>
+    <string name="tutorial_editor_4_text">Depărtează două degete ca să te apropii și strânge-le ca să te îndepărtezi. Mișcă-le împreună ca să deplasezi vederea.</string>
+    <string name="tutorial_editor_5">Selectează un obiect</string>
+    <string name="tutorial_editor_5_text">Atinge un obiect și primește un cadru galben. Dacă este ascuns sau departe, atinge numele din stânga sus și alege-l din listă. Vederea merge atunci la el.</string>
+    <string name="tutorial_place">Așază obiecte cu degetele</string>
+    <string name="tutorial_place_summary">Mută, rotește, redimensionează, copiază</string>
+    <string name="tutorial_place_1">Mută</string>
+    <string name="tutorial_place_1_text">Trage un obiect selectat și va aluneca pe podea. O săgeată îl mută într-o singură direcție. Săgeata verde îl ridică.</string>
+    <string name="tutorial_place_2">Rotește</string>
+    <string name="tutorial_place_2_text">Atinge „%1$s” și trage de un inel. Sau trage chiar obiectul într-o parte și se va roti ca pe o farfurie.</string>
+    <string name="tutorial_place_3">Redimensionează</string>
+    <string name="tutorial_place_3_text">Atinge „%1$s” și trage obiectul în sus ca să-l mărești sau în jos ca să-l micșorezi.</string>
+    <string name="tutorial_place_4">Butoane utile</string>
+    <string name="tutorial_place_4_text">Aceste butoane sunt jos în editor, iar săgețile de anulare sunt sus.</string>
+    <string name="tutorial_place_5">Construiește repede</string>
+    <string name="tutorial_place_5_text">Fă un copac sau o bucată de zid și copiaz-o. Cu grila pornită, bucățile se potrivesc exact. Oprește grila pentru mișcări foarte fine.</string>
+    <string name="tutorial_exact">Nume, culori și comportament</string>
+    <string name="tutorial_exact_summary">Tot ce se ascunde în spatele creionului</string>
+    <string name="tutorial_exact_1">Creionul</string>
+    <string name="tutorial_exact_1_text">Selectează un obiect și atinge creionul. Aici introduci poziția, rotația și mărimea exacte și alegi animația care rulează de la început.</string>
+    <string name="tutorial_exact_2">Dă-i un nume bun</string>
+    <string name="tutorial_exact_2_text">ID-ul unui obiect este numele lui pentru blocuri. „erou” sau „ușa 1” se ține minte mai ușor decât „cub 7”. Două obiecte nu pot avea același ID.</string>
+    <string name="tutorial_exact_3">Culoare</string>
+    <string name="tutorial_exact_3_text">Culoarea colorează tot obiectul. Albul arată modelul așa cum a fost făcut.</string>
+    <string name="tutorial_exact_4">Comportament</string>
+    <string name="tutorial_exact_4_text">„%1$s”: un zid sau o podea care îi oprește pe ceilalți. „%2$s”: eroul, care cade și este oprit de lucrurile solide. „%3$s”: monede și decorațiuni.</string>
+    <string name="tutorial_view">Vederea de start și cerul</string>
+    <string name="tutorial_view_summary">Ce se vede mai întâi</string>
+    <string name="tutorial_view_1">De unde începe camera</string>
+    <string name="tutorial_view_1_text">Rotește vederea până îți place. Apoi atinge cele trei puncte din editor și „%1$s”. Jocul începe exact așa. „%2$s” te aduce înapoi acolo.</string>
+    <string name="tutorial_view_2">Cerul</string>
+    <string name="tutorial_view_2_text">În același meniu este „%1$s”. Fără cer se vede fundalul scenei în spatele obiectelor 3D, deci poți desena și unul al tău.</string>
+    <string name="tutorial_blocks">Blocuri 3D și ID-uri</string>
+    <string name="tutorial_blocks_summary">Cum găsesc blocurile obiectele</string>
+    <string name="tutorial_blocks_1">Editorul și blocurile lucrează împreună</string>
+    <string name="tutorial_blocks_1_text">Tot ce vine din editor este acolo imediat ce începe scena. Ca să faci ceva cu un obiect, scrie ID-ul lui în bloc.</string>
+    <string name="tutorial_blocks_2">Obiecte care apar mai târziu</string>
+    <string name="tutorial_blocks_2_text">Cu aceste blocuri adaugi obiecte în timpul jocului, de exemplu inamici. Primul bloc arată un model din fișierele proiectului: scrie în el ID-ul fișierului.</string>
+    <string name="tutorial_blocks_3">Alege locul din ochi</string>
+    <string name="tutorial_blocks_3_text">Nu trebuie să ghicești numere. Atinge x, y sau z în unul dintre aceste blocuri și alege „%1$s”. Mută obiectul unde vrei și confirmă în dreapta sus. Blocul preia numerele.</string>
+    <string name="tutorial_motion">Mișcare și fizică</string>
+    <string name="tutorial_motion_summary">Alunecă, rotește, cazi, sari</string>
+    <string name="tutorial_motion_1">Pune lucrurile în mișcare</string>
+    <string name="tutorial_motion_1_text">Un lift sau o ușă alunecă într-un loc nou în câteva secunde. „%1$s” merge încotro privește obiectul. Pune „%2$s” într-o buclă și o monedă se învârte.</string>
+    <string name="tutorial_motion_2">Cădere și sărituri</string>
+    <string name="tutorial_motion_2_text">Eroul are nevoie de comportamentul „%1$s”, iar podelele și cutiile de „%2$s”. Eroul sare numai când stă pe ceva. Nimic nu cade sub y 0.</string>
+    <string name="tutorial_joystick">Joystick</string>
+    <string name="tutorial_joystick_summary">Mers și țintit</string>
+    <string name="tutorial_joystick_1">Mers</string>
+    <string name="tutorial_joystick_1_text">Ajunge un singur bloc, o singură dată la început, nu într-o buclă. Joystickul apare singur. Eroul merge încotro împingi și se întoarce tot într-acolo.</string>
+    <string name="tutorial_joystick_2">Țintește cu celălalt joystick</string>
+    <string name="tutorial_joystick_2_text">Cu un al doilea joystick eroul poate merge într-o parte și privi în alta. Așa funcționează jocurile de tras.</string>
+    <string name="tutorial_animation">Animații</string>
+    <string name="tutorial_animation_summary">Mers, stat, atac</string>
+    <string name="tutorial_animation_1">Redă o animație</string>
+    <string name="tutorial_animation_1_text">Animațiile vin cu modelul. Atinge câmpul animației din bloc: aplicația găsește toate animațiile modelului și le arată într-o listă.</string>
+    <string name="tutorial_animation_2">Lista este goală?</string>
+    <string name="tutorial_animation_2_text">Atunci modelul nu are animații. Exportă-l din nou împreună cu animațiile, cel mai bine ca GLB, și înlocuiește fișierul în „%1$s”.</string>
+    <string name="tutorial_camera">Cameră</string>
+    <string name="tutorial_camera_summary">Urmărește eroul, privește de sus</string>
+    <string name="tutorial_camera_1">Urmărește eroul</string>
+    <string name="tutorial_camera_1_text">Folosește acest bloc o dată la început. Camera stă în spatele eroului, mereu pe aceeași parte, sau privește prin ochii lui.</string>
+    <string name="tutorial_camera_2">De sus</string>
+    <string name="tutorial_camera_2_text">Așa arată multe jocuri în arenă. Înclinarea hotărăște cât se vede din lateral.</string>
+    <string name="tutorial_camera_3">Lasă camera să se rotească</string>
+    <string name="tutorial_camera_3_text">În joc camera se rotește cu un deget sau cu un joystick.</string>
+    <string name="tutorial_beauty">Grafică frumoasă</string>
+    <string name="tutorial_beauty_summary">Lumină, umbre și realism</string>
+    <string name="tutorial_beauty_1">Lumină și umbre</string>
+    <string name="tutorial_beauty_1_text">Luminozitatea și direcția luminii fac dimineața, amiaza sau seara. Un cer potrivit face restul.</string>
+    <string name="tutorial_beauty_2">Alege stilul</string>
+    <string name="tutorial_beauty_2_text">„%1$s” este viu și rapid. „%2$s” arată metal, luciu și reflexii. „%3$s” arată cel mai bine, dar cere un telefon puternic.</string>
+    <string name="tutorial_touch">Adună, lovește, atinge</string>
+    <string name="tutorial_touch_summary">Ce se întâmplă când se întâlnesc obiectele</string>
+    <string name="tutorial_touch_1">Adună o monedă</string>
+    <string name="tutorial_touch_1_text">În editorul de formule deschide „%1$s”. În grupul „%2$s” găsești „%3$s”. Scrie acolo cele două ID-uri. Moneda dispare imediat ce o atinge eroul.</string>
+    <string name="tutorial_touch_2">Mai multe întrebări pentru lume</string>
+    <string name="tutorial_touch_2_text">„%1$s” spune dacă un inamic este aproape. „%2$s” face dintr-un obiect un buton. „%3$s” spune dacă eroul poate sări.</string>
+    <string name="tutorial_help">Ceva nu merge?</string>
+    <string name="tutorial_help_summary">Cele mai frecvente probleme</string>
+    <string name="tutorial_help_1">Fără model sau fără culori</string>
+    <string name="tutorial_help_1_text">Dacă aplicația spune că lipsește un fișier, adaugă exact acel fișier în „%1$s”. Dacă modelul este alb, îi lipsesc imaginile. Cel mai simplu este un singur fișier GLB.</string>
+    <string name="tutorial_help_2">Eroul trece prin ziduri</string>
+    <string name="tutorial_help_2_text">Zidurile au nevoie de comportamentul „%1$s”, iar eroul de „%2$s”. Verifică și dacă ID-ul din bloc este scris exact ca în editor.</string>
+    <string name="tutorial_help_3">Jocul merge încet</string>
+    <string name="tutorial_help_3_text">Alege grafica „%1$s”, oprește umbrele și folosește modele cu mai puține triunghiuri. Șterge obiectele care nu mai sunt necesare.</string>
+    <string name="tutorial_game">Primul tău joc 3D</string>
+    <string name="tutorial_game_summary">Un exemplu gata făcut pe care îl poți schimba</string>
+    <string name="tutorial_game_1">Ce conține</string>
+    <string name="tutorial_game_1_text">Un erou cu joystick, cutii pe care să sari, cinci monede și un scor. Butonul de mai jos îl creează ca proiect nou.</string>
+    <string name="tutorial_game_2">Fă-l al tău</string>
+    <string name="tutorial_game_2_text">Mai întâi joacă-l. Apoi deschide „%1$s” și mută cutiile, adaugă monede sau înlocuiește eroul cu modelul tău. Uită-te la blocuri ca să vezi cum funcționează.</string>
+</resources>

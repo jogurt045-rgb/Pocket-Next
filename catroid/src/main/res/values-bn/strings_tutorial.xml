@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D টিউটোরিয়াল</string>
+    <string name="tutorial_intro">ধাপে ধাপে 3D গেম বানাতে শেখো। প্রথম পাঠ দিয়ে শুরু করো বা যেটা দরকার সেটা খোলো।</string>
+    <string name="tutorial_progress">শেষ করা পাঠ: %2$dটির মধ্যে %1$dটি</string>
+    <string name="tutorial_practice">3D এডিটরে অনুশীলন করো</string>
+    <string name="tutorial_practice_summary">সব কাজ তুমি নিজে করো, আর অ্যাপ পরের ধাপ দেখায়। তোমার প্রজেক্ট যেমন আছে তেমনই থাকে।</string>
+    <string name="tutorial_practice_title">অনুশীলন</string>
+    <string name="tutorial_show_me">কীভাবে করতে হয় দেখাও</string>
+    <string name="tutorial_page">ধাপ %1$d, মোট %2$d</string>
+    <string name="tutorial_done">পাঠ শেষ</string>
+    <string name="tutorial_back">ফিরে যাও</string>
+    <string name="tutorial_create_game">নমুনা গেম বানাও</string>
+    <string name="tutorial_game_error">নমুনা গেম বানানো গেল না।</string>
+    <string name="tutorial_close">ইঙ্গিত বন্ধ করো</string>
+    <string name="tutorial_guide_add">+ চাপো এবং “%1$s” বেছে নাও।</string>
+    <string name="tutorial_guide_look">চারপাশে দেখো: ঘনকের পাশে এক আঙুল টানো।</string>
+    <string name="tutorial_guide_zoom">পর্দায় দুই আঙুল রাখো। কাছে আসতে ছড়াও, দৃশ্য সরাতে দুটোই একসঙ্গে নাড়াও।</string>
+    <string name="tutorial_guide_move">ঘনকটি মেঝেতে টানো, অথবা তার লাল বা নীল তীর টানো।</string>
+    <string name="tutorial_guide_raise">এবার সবুজ তীর টানো: ঘনক উপরে ওঠে।</string>
+    <string name="tutorial_guide_turn">“%1$s” চাপো এবং একটি রঙিন আংটি টানো।</string>
+    <string name="tutorial_guide_size">“%1$s” চাপো এবং ঘনকটি উপরে বা নিচে টানো।</string>
+    <string name="tutorial_guide_copy">নিচের “%1$s” বোতাম চাপো। দ্বিতীয় ঘনক দেখা দেবে।</string>
+    <string name="tutorial_guide_exact">নিচের পেনসিল চাপো। “%1$s” থেকে “%2$s” বেছে সংরক্ষণ করো।</string>
+    <string name="tutorial_guide_undo">ভুল হয়েছে? উপরের পূর্বাবস্থার তীর চাপো।</string>
+    <string name="tutorial_guide_end">দারুণ! এখন তুমি নিজের 3D জগৎ বানাতে পারো। এখানে আরও চেষ্টা করো বা ফিরে যাও।</string>
+    <string name="tutorial_legend_undo">পূর্বাবস্থা ও আবার করা</string>
+    <string name="tutorial_legend_exact">সঠিক মান</string>
+    <string name="tutorial_game_name">আমার প্রথম 3D গেম</string>
+    <string name="tutorial_game_hero">নায়ক</string>
+    <string name="tutorial_game_coins">মুদ্রা</string>
+    <string name="tutorial_game_coin">মুদ্রা %1$d</string>
+    <string name="tutorial_game_box">বাক্স %1$d</string>
+    <string name="tutorial_game_score">স্কোর</string>
+    <string name="tutorial_game_note_start">বস্তুগুলো 3D এডিটরে বসানো হয়েছে। এই ব্লকগুলো নায়ককে প্রাণ দেয়।</string>
+    <string name="tutorial_game_note_jump">জয়স্টিকের পাশে চাপলে নায়ক লাফ দেয়।</string>
+    <string name="tutorial_game_note_coin">নায়ক মুদ্রা ছোঁয়া পর্যন্ত অপেক্ষা করে, তারপর মুদ্রা মিলিয়ে যায়।</string>
+    <string name="tutorial_world">3D জগৎ কী?</string>
+    <string name="tutorial_world_summary">অক্ষ, আকার আর কোথায় কী আছে</string>
+    <string name="tutorial_world_1">প্রতিটি জায়গার জন্য তিনটি সংখ্যা</string>
+    <string name="tutorial_world_1_text">x ডানে, y উপরে আর z তোমার দিকে যায়। যেখানে y হলো 0 সেখানেই মেঝে। পুরো এডিটরে x লাল, y সবুজ আর z নীল।</string>
+    <string name="tutorial_world_2">এটা কত বড়?</string>
+    <string formatted="false" name="tutorial_world_2_text">গ্রিডের একটি ঘর 1 একক। 100 % আকারের ঘনক 2 একক। তোমার মডেলও মানানসই করা হয়: ফাইলে যা-ই থাকুক, সবচেয়ে লম্বা দিক 2 একক হয়।</string>
+    <string name="tutorial_world_3">কোথায় পাবে</string>
+    <string name="tutorial_world_3_text">একটি প্রজেক্ট খুলে উপরের তিনটি বিন্দু চাপো। সেখানে “%1$s” ও “%2$s” আছে। ব্লকগুলো “%3$s” বিভাগে।</string>
+    <string name="tutorial_files">মডেল আমদানি</string>
+    <string name="tutorial_files_summary">প্রজেক্ট ফাইলে GLB, GLTF, FBX ও OBJ</string>
+    <string name="tutorial_files_1">কোন ফাইল চলে?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX ও OBJ। GLB সবচেয়ে সহজ: আকৃতি, রং আর অ্যানিমেশন এক ফাইলে। Blender ও আরও অনেক 3D প্রোগ্রাম এটি রপ্তানি করতে পারে।</string>
+    <string name="tutorial_files_2">ফাইল যোগ করো</string>
+    <string name="tutorial_files_2_text">প্রজেক্টে তিনটি বিন্দু, তারপর “%1$s”, তারপর “%2$s” চাপো। ফোন থেকে মডেল বেছে নাও।</string>
+    <string name="tutorial_files_3">অনেক ফাইলের মডেল</string>
+    <string name="tutorial_files_3_text">GLTF ও OBJ মডেলের সঙ্গে প্রায়ই আরও ফাইল থাকে, যেমন .bin, .mtl ও ছবি। সব একসঙ্গে বাছো: প্রথমটি চেপে ধরো, তারপর বাকিগুলো চাপো। এগুলো ছাড়া মডেলে রং থাকে না বা খোলে না।</string>
+    <string name="tutorial_files_4">প্রতিটি ফাইলের ID আছে</string>
+    <string name="tutorial_files_4_text">ID হলো ছোট নাম যা দিয়ে ব্লক ফাইল খুঁজে পায়, যেমন “নায়ক”। ID বদলাতে বা কপি করতে ফাইল চাপো।</string>
+    <string name="tutorial_files_5">মডেলের আরও ভালো সংস্করণ</string>
+    <string name="tutorial_files_5_text">ফাইল চেপে “%1$s” বেছে নাও। ID একই থাকে, তাই নতুন মডেল সবখানে দেখা যায় আর কোনো ব্লক বদলাতে হয় না।</string>
+    <string name="tutorial_editor">3D এডিটর</string>
+    <string name="tutorial_editor_summary">খোলা, বস্তু যোগ করা ও চারপাশে দেখা</string>
+    <string name="tutorial_editor_1">এডিটর খোলো</string>
+    <string name="tutorial_editor_1_text">প্রজেক্টে তিনটি বিন্দু, তারপর “%1$s” চাপো। প্রতিটি দৃশ্যের নিজের 3D জগৎ আছে। সংরক্ষণ করতে হয় না: এডিটর ছাড়লেই তা হয়ে যায়।</string>
+    <string name="tutorial_editor_2">বস্তু যোগ করো</string>
+    <string name="tutorial_editor_2_text">+ চাপো। তালিকার উপরে প্রজেক্ট ফাইলের মডেল, নিচে সহজ আকৃতি: “%1$s”, “%2$s”, “%3$s”, “%4$s” ও “%5$s”।</string>
+    <string name="tutorial_editor_3">চারপাশে দেখো</string>
+    <string name="tutorial_editor_3_text">দৃশ্য ঘোরাতে ফাঁকা জায়গায় এক আঙুল টানো।</string>
+    <string name="tutorial_editor_4">কাছে ও দূরে</string>
+    <string name="tutorial_editor_4_text">কাছে আসতে দুই আঙুল ছড়াও, দূরে যেতে কাছে আনো। দৃশ্য সরাতে দুটো একসঙ্গে নাড়াও।</string>
+    <string name="tutorial_editor_5">বস্তু বাছো</string>
+    <string name="tutorial_editor_5_text">বস্তু চাপলে হলুদ ফ্রেম আসে। সেটি ঢাকা বা দূরে থাকলে উপরে বাঁয়ের নাম চেপে তালিকা থেকে বাছো। দৃশ্য সেখানে চলে যায়।</string>
+    <string name="tutorial_place">আঙুল দিয়ে বস্তু বসাও</string>
+    <string name="tutorial_place_summary">সরানো, ঘোরানো, আকার, কপি</string>
+    <string name="tutorial_place_1">সরানো</string>
+    <string name="tutorial_place_1_text">বাছাই করা বস্তু টানো, সেটি মেঝেতে পিছলে যায়। তীর একে শুধু এক দিকে সরায়। সবুজ তীর একে তোলে।</string>
+    <string name="tutorial_place_2">ঘোরানো</string>
+    <string name="tutorial_place_2_text">“%1$s” চেপে একটি আংটি টানো। অথবা বস্তুটিকেই পাশে টানো, সেটি থালার উপরের মতো ঘোরে।</string>
+    <string name="tutorial_place_3">আকার বদলানো</string>
+    <string name="tutorial_place_3_text">“%1$s” চেপে বড় করতে বস্তু উপরে আর ছোট করতে নিচে টানো।</string>
+    <string name="tutorial_place_4">কাজের বোতাম</string>
+    <string name="tutorial_place_4_text">এই বোতামগুলো এডিটরের নিচে, পূর্বাবস্থার তীর উপরে।</string>
+    <string name="tutorial_place_5">দ্রুত বানাও</string>
+    <string name="tutorial_place_5_text">একটি গাছ বা দেয়ালের একটি টুকরো বানিয়ে কপি করো। গ্রিড চালু থাকলে টুকরোগুলো ঠিকঠাক জোড়ে। খুব সূক্ষ্ম নড়াচড়ার জন্য গ্রিড বন্ধ করো।</string>
+    <string name="tutorial_exact">নাম, রং ও আচরণ</string>
+    <string name="tutorial_exact_summary">পেনসিলের পেছনের সব কিছু</string>
+    <string name="tutorial_exact_1">পেনসিল</string>
+    <string name="tutorial_exact_1_text">বস্তু বেছে পেনসিল চাপো। এখানে সঠিক অবস্থান, ঘূর্ণন ও আকার লেখো আর শুরু থেকে চলা অ্যানিমেশন বাছো।</string>
+    <string name="tutorial_exact_2">ভালো নাম দাও</string>
+    <string name="tutorial_exact_2_text">বস্তুর ID হলো ব্লকের কাছে তার নাম। “ঘনক 7”-এর চেয়ে “নায়ক” বা “দরজা 1” মনে রাখা সহজ। দুটি বস্তুর একই ID হতে পারে না।</string>
+    <string name="tutorial_exact_3">রং</string>
+    <string name="tutorial_exact_3_text">রং পুরো বস্তুকে রাঙায়। সাদা মডেলটিকে যেমন বানানো হয়েছে তেমনই দেখায়।</string>
+    <string name="tutorial_exact_4">আচরণ</string>
+    <string name="tutorial_exact_4_text">“%1$s”: দেয়াল বা মেঝে যা অন্যদের থামায়। “%2$s”: নায়ক, যে পড়ে যায় ও শক্ত জিনিসে থামে। “%3$s”: মুদ্রা ও সাজসজ্জা।</string>
+    <string name="tutorial_view">শুরুর দৃশ্য ও আকাশ</string>
+    <string name="tutorial_view_summary">প্রথমে যা দেখা যায়</string>
+    <string name="tutorial_view_1">ক্যামেরা কোথায় শুরু করে</string>
+    <string name="tutorial_view_1_text">পছন্দ না হওয়া পর্যন্ত দৃশ্য ঘোরাও। তারপর এডিটরে তিনটি বিন্দু ও “%1$s” চাপো। গেম ঠিক এভাবেই শুরু হয়। “%2$s” তোমাকে সেখানে ফেরায়।</string>
+    <string name="tutorial_view_2">আকাশ</string>
+    <string name="tutorial_view_2_text">একই মেনুতে “%1$s” আছে। আকাশ না থাকলে 3D বস্তুর পেছনে দৃশ্যের পটভূমি দেখা যায়, তাই নিজেও আঁকতে পারো।</string>
+    <string name="tutorial_blocks">3D ব্লক ও ID</string>
+    <string name="tutorial_blocks_summary">ব্লক কীভাবে বস্তু খুঁজে পায়</string>
+    <string name="tutorial_blocks_1">এডিটর ও ব্লক একসঙ্গে কাজ করে</string>
+    <string name="tutorial_blocks_1_text">দৃশ্য শুরু হলেই এডিটরের সব কিছু সেখানে থাকে। কোনো বস্তু দিয়ে কিছু করতে ব্লকে তার ID লেখো।</string>
+    <string name="tutorial_blocks_2">পরে আসা বস্তু</string>
+    <string name="tutorial_blocks_2_text">এই ব্লকগুলো দিয়ে গেম চলার সময় বস্তু যোগ করো, যেমন শত্রু। প্রথম ব্লক প্রজেক্ট ফাইলের মডেল দেখায়: তাতে ফাইলের ID লেখো।</string>
+    <string name="tutorial_blocks_3">চোখে দেখে জায়গা বাছো</string>
+    <string name="tutorial_blocks_3_text">সংখ্যা আন্দাজ করতে হয় না। এই ব্লকগুলোর একটিতে x, y বা z চেপে “%1$s” বাছো। বস্তুটি পছন্দের জায়গায় নিয়ে উপরে ডানে নিশ্চিত করো। ব্লক সংখ্যাগুলো নিয়ে নেয়।</string>
+    <string name="tutorial_motion">গতি ও পদার্থবিদ্যা</string>
+    <string name="tutorial_motion_summary">পিছলানো, ঘোরা, পড়া, লাফানো</string>
+    <string name="tutorial_motion_1">জিনিস নড়াও</string>
+    <string name="tutorial_motion_1_text">লিফট বা দরজা কয়েক সেকেন্ডে নতুন জায়গায় পিছলে যায়। “%1$s” বস্তু যেদিকে তাকায় সেদিকে যায়। “%2$s” লুপে রাখলে মুদ্রা ঘোরে।</string>
+    <string name="tutorial_motion_2">পড়া ও লাফানো</string>
+    <string name="tutorial_motion_2_text">নায়কের “%1$s” আচরণ দরকার, মেঝে ও বাক্সের “%2$s”। নায়ক কোনো কিছুর উপর দাঁড়ালেই কেবল লাফায়। y 0-এর নিচে কিছু পড়ে না।</string>
+    <string name="tutorial_joystick">জয়স্টিক</string>
+    <string name="tutorial_joystick_summary">হাঁটা ও তাক করা</string>
+    <string name="tutorial_joystick_1">হাঁটা</string>
+    <string name="tutorial_joystick_1_text">একটি ব্লকই যথেষ্ট, শুরুতে শুধু একবার, লুপে নয়। জয়স্টিক নিজে থেকেই আসে। তুমি যেদিকে ঠেলো নায়ক সেদিকে হাঁটে ও ঘোরে।</string>
+    <string name="tutorial_joystick_2">অন্য জয়স্টিকে তাক করো</string>
+    <string name="tutorial_joystick_2_text">দ্বিতীয় জয়স্টিক থাকলে নায়ক এক দিকে হেঁটে অন্য দিকে তাকাতে পারে। শুটার গেম এভাবেই চলে।</string>
+    <string name="tutorial_animation">অ্যানিমেশন</string>
+    <string name="tutorial_animation_summary">হাঁটা, দাঁড়ানো, আক্রমণ</string>
+    <string name="tutorial_animation_1">অ্যানিমেশন চালাও</string>
+    <string name="tutorial_animation_1_text">অ্যানিমেশন মডেলের সঙ্গেই আসে। ব্লকে অ্যানিমেশনের ঘর চাপো: অ্যাপ মডেলের সব অ্যানিমেশন খুঁজে তালিকায় দেখায়।</string>
+    <string name="tutorial_animation_2">তালিকা খালি?</string>
+    <string name="tutorial_animation_2_text">তাহলে মডেলে অ্যানিমেশন নেই। অ্যানিমেশনসহ আবার রপ্তানি করো, GLB হলে সবচেয়ে ভালো, আর “%1$s”-এ ফাইল বদলাও।</string>
+    <string name="tutorial_camera">ক্যামেরা</string>
+    <string name="tutorial_camera_summary">নায়ককে অনুসরণ, উপর থেকে দেখা</string>
+    <string name="tutorial_camera_1">নায়ককে অনুসরণ করো</string>
+    <string name="tutorial_camera_1_text">এই ব্লক শুরুতে একবার ব্যবহার করো। ক্যামেরা নায়কের পেছনে, সবসময় একই পাশে থাকে, বা তার চোখ দিয়ে দেখে।</string>
+    <string name="tutorial_camera_2">উপর থেকে</string>
+    <string name="tutorial_camera_2_text">অনেক অ্যারেনা গেম এভাবেই দেখায়। হেলানো ঠিক করে পাশ থেকে কতটা দেখা যাবে।</string>
+    <string name="tutorial_camera_3">ক্যামেরা ঘোরাতে দাও</string>
+    <string name="tutorial_camera_3_text">গেমে আঙুল বা জয়স্টিক দিয়ে ক্যামেরা ঘোরানো যায়।</string>
+    <string name="tutorial_beauty">সুন্দর গ্রাফিক্স</string>
+    <string name="tutorial_beauty_summary">আলো, ছায়া ও বাস্তবতা</string>
+    <string name="tutorial_beauty_1">আলো ও ছায়া</string>
+    <string name="tutorial_beauty_1_text">আলোর উজ্জ্বলতা ও দিক সকাল, দুপুর বা সন্ধ্যা তৈরি করে। বাকিটা করে মানানসই আকাশ।</string>
+    <string name="tutorial_beauty_2">ধরন বাছো</string>
+    <string name="tutorial_beauty_2_text">“%1$s” উজ্জ্বল ও দ্রুত। “%2$s” ধাতু, চকচকে ভাব ও প্রতিফলন দেখায়। “%3$s” সবচেয়ে সুন্দর, তবে শক্তিশালী ফোন লাগে।</string>
+    <string name="tutorial_touch">সংগ্রহ, আঘাত, চাপ</string>
+    <string name="tutorial_touch_summary">বস্তু মিললে কী হয়</string>
+    <string name="tutorial_touch_1">মুদ্রা নাও</string>
+    <string name="tutorial_touch_1_text">সূত্র এডিটরে “%1$s” খোলো। “%2$s” দলে “%3$s” আছে। তাতে দুটি ID লেখো। নায়ক ছোঁয়ামাত্র মুদ্রা মিলিয়ে যায়।</string>
+    <string name="tutorial_touch_2">জগৎকে আরও প্রশ্ন</string>
+    <string name="tutorial_touch_2_text">“%1$s” বলে শত্রু কাছে কি না। “%2$s” বস্তুকে বোতাম বানায়। “%3$s” বলে নায়ক লাফাতে পারে কি না।</string>
+    <string name="tutorial_help">কিছু কাজ করছে না?</string>
+    <string name="tutorial_help_summary">সবচেয়ে সাধারণ সমস্যা</string>
+    <string name="tutorial_help_1">মডেল বা রং নেই</string>
+    <string name="tutorial_help_1_text">অ্যাপ যদি বলে ফাইল নেই, ঠিক সেই ফাইলটি “%1$s”-এ যোগ করো। মডেল সাদা হলে তার ছবি নেই। একটি GLB ফাইলই সবচেয়ে সহজ।</string>
+    <string name="tutorial_help_2">নায়ক দেয়াল ভেদ করে যায়</string>
+    <string name="tutorial_help_2_text">দেয়ালের “%1$s” আচরণ আর নায়কের “%2$s” দরকার। ব্লকের ID এডিটরের মতো হুবহু লেখা কি না তাও দেখো।</string>
+    <string name="tutorial_help_3">গেম ধীর</string>
+    <string name="tutorial_help_3_text">“%1$s” গ্রাফিক্স বাছো, ছায়া বন্ধ করো আর কম ত্রিভুজের মডেল নাও। যেসব বস্তু আর দরকার নেই সেগুলো সরাও।</string>
+    <string name="tutorial_game">তোমার প্রথম 3D গেম</string>
+    <string name="tutorial_game_summary">তৈরি নমুনা যা তুমি বদলাতে পারো</string>
+    <string name="tutorial_game_1">এতে কী আছে</string>
+    <string name="tutorial_game_1_text">জয়স্টিকসহ নায়ক, লাফানোর বাক্স, পাঁচটি মুদ্রা ও স্কোর। নিচের বোতাম এটিকে নতুন প্রজেক্ট হিসেবে বানায়।</string>
+    <string name="tutorial_game_2">নিজের মতো করো</string>
+    <string name="tutorial_game_2_text">আগে খেলো। তারপর “%1$s” খুলে বাক্স সরাও, মুদ্রা যোগ করো বা নায়কের জায়গায় নিজের মডেল দাও। কীভাবে চলে জানতে ব্লকগুলো দেখো।</string>
+</resources>

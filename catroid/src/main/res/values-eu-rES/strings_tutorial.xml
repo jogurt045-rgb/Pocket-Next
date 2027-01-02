@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D tutoriala</string>
+    <string name="tutorial_intro">Ikasi pausoz pauso 3D jokoak egiten. Hasi lehen ikasgaitik edo ireki behar duzuna.</string>
+    <string name="tutorial_progress">Egindako ikasgaiak: %1$d / %2$d</string>
+    <string name="tutorial_practice">Praktikatu 3D editorean</string>
+    <string name="tutorial_practice_summary">Dena zuk egiten duzu, eta aplikazioak hurrengo pausoa erakusten du. Zure proiektuak dauden bezala geratzen dira.</string>
+    <string name="tutorial_practice_title">Praktika</string>
+    <string name="tutorial_show_me">Erakutsi nola egiten den</string>
+    <string name="tutorial_page">%1$d. pausoa, guztira %2$d</string>
+    <string name="tutorial_done">Ikasgaia eginda</string>
+    <string name="tutorial_back">Atzera</string>
+    <string name="tutorial_create_game">Sortu adibideko jokoa</string>
+    <string name="tutorial_game_error">Ezin izan da adibideko jokoa sortu.</string>
+    <string name="tutorial_close">Itxi aholkuak</string>
+    <string name="tutorial_guide_add">Sakatu + eta aukeratu «%1$s».</string>
+    <string name="tutorial_guide_look">Begiratu ingurura: arrastatu hatz bat kuboaren ondoan.</string>
+    <string name="tutorial_guide_zoom">Jarri bi hatz pantailan. Zabaldu hurbiltzeko, mugitu biak ikuspegia lekuz aldatzeko.</string>
+    <string name="tutorial_guide_move">Arrastatu kuboa zoruan edo tiratu gezi gorritik edo urdinetik.</string>
+    <string name="tutorial_guide_raise">Orain tiratu gezi berdetik: kuboa igo egiten da.</string>
+    <string name="tutorial_guide_turn">Sakatu «%1$s» eta arrastatu koloretako eraztun bat.</string>
+    <string name="tutorial_guide_size">Sakatu «%1$s» eta arrastatu kuboa gora edo behera.</string>
+    <string name="tutorial_guide_copy">Sakatu beheko «%1$s» botoia. Bigarren kubo bat agertzen da.</string>
+    <string name="tutorial_guide_exact">Sakatu beheko arkatza. «%1$s» atalean aukeratu «%2$s» eta gorde.</string>
+    <string name="tutorial_guide_undo">Oker egin duzu? Sakatu goiko desegiteko gezia.</string>
+    <string name="tutorial_guide_end">Oso ondo! Orain zure 3D mundua eraiki dezakezu. Jarraitu hemen probatzen edo joan atzera.</string>
+    <string name="tutorial_legend_undo">Desegin eta berregin</string>
+    <string name="tutorial_legend_exact">Balio zehatzak</string>
+    <string name="tutorial_game_name">Nire lehen 3D jokoa</string>
+    <string name="tutorial_game_hero">Heroia</string>
+    <string name="tutorial_game_coins">Txanponak</string>
+    <string name="tutorial_game_coin">txanpona %1$d</string>
+    <string name="tutorial_game_box">kutxa %1$d</string>
+    <string name="tutorial_game_score">Puntuak</string>
+    <string name="tutorial_game_note_start">Objektuak 3D editorean jarri ziren. Bloke hauek heroiari bizia ematen diote.</string>
+    <string name="tutorial_game_note_jump">Joystickaren ondoan sakatuz gero, heroiak salto egiten du.</string>
+    <string name="tutorial_game_note_coin">Heroiak txanpona ukitu arte itxaroten du, eta orduan txanpona desagertzen da.</string>
+    <string name="tutorial_world">Zer da 3D mundu bat?</string>
+    <string name="tutorial_world_summary">Ardatzak, tamainak eta non dagoen bakoitza</string>
+    <string name="tutorial_world_1">Hiru zenbaki leku bakoitzeko</string>
+    <string name="tutorial_world_1_text">x eskuinera doa, y gora eta z zuregana dator. Zorua y 0 den lekuan dago. Editore osoan x gorria da, y berdea eta z urdina.</string>
+    <string name="tutorial_world_2">Zer tamaina du?</string>
+    <string formatted="false" name="tutorial_world_2_text">Saretako lauki bat unitate 1 da. 100 % tamainako kubo batek 2 unitate ditu. Zure ereduak ere egokitzen dira: alderik luzeena 2 unitate izatera pasatzen da, fitxategiak dioena dioela.</string>
+    <string name="tutorial_world_3">Non aurkitu</string>
+    <string name="tutorial_world_3_text">Ireki proiektu bat eta sakatu goiko hiru puntuak. Hor daude «%1$s» eta «%2$s». Blokeak «%3$s» kategorian daude.</string>
+    <string name="tutorial_files">Ereduak inportatu</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX eta OBJ proiektuko fitxategietan</string>
+    <string name="tutorial_files_1">Zein fitxategik balio dute?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX eta OBJ. Errazena GLB da: forma, koloreak eta animazioak fitxategi bakarrean daude. Blenderrek eta beste 3D programa askok esporta dezakete.</string>
+    <string name="tutorial_files_2">Gehitu fitxategi bat</string>
+    <string name="tutorial_files_2_text">Proiektuan sakatu hiru puntuak, gero «%1$s» eta gero «%2$s». Aukeratu eredua telefonoan.</string>
+    <string name="tutorial_files_3">Fitxategi askoko ereduak</string>
+    <string name="tutorial_files_3_text">GLTF eta OBJ ereduek askotan fitxategi gehiago izaten dituzte, adibidez .bin, .mtl eta irudiak. Hautatu denak batera: eduki sakatuta lehena eta sakatu besteak. Haiek gabe ereduak ez du kolorerik edo ez da irekitzen.</string>
+    <string name="tutorial_files_4">Fitxategi bakoitzak ID bat du</string>
+    <string name="tutorial_files_4_text">IDa blokeek fitxategia aurkitzeko erabiltzen duten izen laburra da, adibidez «heroia». Sakatu fitxategi bat bere IDa aldatzeko edo kopiatzeko.</string>
+    <string name="tutorial_files_5">Ereduaren bertsio hobea</string>
+    <string name="tutorial_files_5_text">Sakatu fitxategia eta aukeratu «%1$s». IDa berdin geratzen da, beraz eredu berria leku guztietan agertzen da eta ez da blokerik aldatu behar.</string>
+    <string name="tutorial_editor">3D editorea</string>
+    <string name="tutorial_editor_summary">Ireki, gehitu objektuak eta begiratu ingurura</string>
+    <string name="tutorial_editor_1">Ireki editorea</string>
+    <string name="tutorial_editor_1_text">Proiektuan sakatu hiru puntuak eta gero «%1$s». Eszena bakoitzak bere 3D mundua du. Ez da gorde behar: editoretik irtetean gordetzen da.</string>
+    <string name="tutorial_editor_2">Gehitu objektu bat</string>
+    <string name="tutorial_editor_2_text">Sakatu +. Zerrendaren hasieran proiektuko fitxategietako zure ereduak daude, eta azpian forma sinpleak: «%1$s», «%2$s», «%3$s», «%4$s» eta «%5$s».</string>
+    <string name="tutorial_editor_3">Begiratu ingurura</string>
+    <string name="tutorial_editor_3_text">Arrastatu hatz bat leku huts batean ikuspegia biratzeko.</string>
+    <string name="tutorial_editor_4">Hurbilago eta urrunago</string>
+    <string name="tutorial_editor_4_text">Zabaldu bi hatz hurbiltzeko eta bildu urruntzeko. Mugitu biak batera ikuspegia lekuz aldatzeko.</string>
+    <string name="tutorial_editor_5">Hautatu objektu bat</string>
+    <string name="tutorial_editor_5_text">Sakatu objektu bat eta marko horia izango du. Ezkutuan edo urrun badago, sakatu goian ezkerreko izena eta aukeratu zerrendan. Ikuspegia harengana doa.</string>
+    <string name="tutorial_place">Jarri objektuak hatzekin</string>
+    <string name="tutorial_place_summary">Mugitu, biratu, tamaina aldatu, kopiatu</string>
+    <string name="tutorial_place_1">Mugitu</string>
+    <string name="tutorial_place_1_text">Arrastatu hautatutako objektu bat eta zoruan irristatuko da. Gezi batek norabide bakarrean mugitzen du. Gezi berdeak altxatu egiten du.</string>
+    <string name="tutorial_place_2">Biratu</string>
+    <string name="tutorial_place_2_text">Sakatu «%1$s» eta arrastatu eraztun bat. Edo arrastatu objektua bera alde batera, eta plater batean bezala biratuko da.</string>
+    <string name="tutorial_place_3">Aldatu tamaina</string>
+    <string name="tutorial_place_3_text">Sakatu «%1$s» eta arrastatu objektua gora handitzeko eta behera txikitzeko.</string>
+    <string name="tutorial_place_4">Botoi erabilgarriak</string>
+    <string name="tutorial_place_4_text">Botoi hauek editorearen behealdean daude, eta desegiteko geziak goialdean.</string>
+    <string name="tutorial_place_5">Eraiki azkar</string>
+    <string name="tutorial_place_5_text">Egin zuhaitz bat edo horma zati bat eta kopiatu. Sareta piztuta, zatiak zehatz ahokatzen dira. Itzali sareta mugimendu oso finetarako.</string>
+    <string name="tutorial_exact">Izenak, koloreak eta portaera</string>
+    <string name="tutorial_exact_summary">Arkatzaren atzean dagoen guztia</string>
+    <string name="tutorial_exact_1">Arkatza</string>
+    <string name="tutorial_exact_1_text">Hautatu objektu bat eta sakatu arkatza. Hemen kokapen, biraketa eta tamaina zehatzak idazten dituzu eta hasieratik dabilen animazioa aukeratzen duzu.</string>
+    <string name="tutorial_exact_2">Jarri izen on bat</string>
+    <string name="tutorial_exact_2_text">Objektu baten IDa blokeentzat duen izena da. «heroia» edo «atea 1» errazago gogoratzen da «kuboa 7» baino. Bi objektuk ezin dute ID bera izan.</string>
+    <string name="tutorial_exact_3">Kolorea</string>
+    <string name="tutorial_exact_3_text">Koloreak objektu osoa tindatzen du. Zuriak eredua egin zen bezala erakusten du.</string>
+    <string name="tutorial_exact_4">Portaera</string>
+    <string name="tutorial_exact_4_text">«%1$s»: besteak geldiarazten dituen horma edo zorua. «%2$s»: heroia, erortzen dena eta gauza solidoek geldiarazten dutena. «%3$s»: txanponak eta apaingarriak.</string>
+    <string name="tutorial_view">Hasierako ikuspegia eta zerua</string>
+    <string name="tutorial_view_summary">Lehenik ikusten dena</string>
+    <string name="tutorial_view_1">Non hasten den kamera</string>
+    <string name="tutorial_view_1_text">Biratu ikuspegia gustatu arte. Gero sakatu editoreko hiru puntuak eta «%1$s». Jokoa horrelaxe hasten da. «%2$s» aukerak hara itzultzen zaitu.</string>
+    <string name="tutorial_view_2">Zerua</string>
+    <string name="tutorial_view_2_text">Menu berean dago «%1$s». Zerurik gabe, 3D objektuen atzean eszenaren atzealdea ikusten da, beraz zurea ere marraz dezakezu.</string>
+    <string name="tutorial_blocks">3D blokeak eta IDak</string>
+    <string name="tutorial_blocks_summary">Nola aurkitzen dituzten blokeek objektuak</string>
+    <string name="tutorial_blocks_1">Editorea eta blokeak elkarrekin</string>
+    <string name="tutorial_blocks_1_text">Editoreko guztia hor dago eszena hasi bezain laster. Objektu batekin zerbait egiteko, idatzi bere IDa blokean.</string>
+    <string name="tutorial_blocks_2">Geroago agertzen diren objektuak</string>
+    <string name="tutorial_blocks_2_text">Bloke hauekin objektuak gehitzen dituzu jokoak dirauen bitartean, adibidez etsaiak. Lehen blokeak proiektuko fitxategietako eredu bat erakusten du: idatzi hor fitxategiaren IDa.</string>
+    <string name="tutorial_blocks_3">Aukeratu lekua begiz</string>
+    <string name="tutorial_blocks_3_text">Ez duzu zenbakirik asmatu behar. Sakatu x, y edo z bloke hauetako batean eta aukeratu «%1$s». Eraman objektua nahi duzun lekura eta berretsi goian eskuinean. Blokeak zenbakiak hartzen ditu.</string>
+    <string name="tutorial_motion">Mugimendua eta fisika</string>
+    <string name="tutorial_motion_summary">Irristatu, biratu, erori, salto egin</string>
+    <string name="tutorial_motion_1">Jarri gauzak mugimenduan</string>
+    <string name="tutorial_motion_1_text">Igogailu edo ate bat leku berri batera irristatzen da segundo batzuetan. «%1$s» objektuak begiratzen duen aldera doa. Jarri «%2$s» begizta batean eta txanpona biraka hasiko da.</string>
+    <string name="tutorial_motion_2">Erori eta salto egin</string>
+    <string name="tutorial_motion_2_text">Heroiak «%1$s» portaera behar du; zoruek eta kutxek «%2$s». Heroiak zerbaiten gainean dagoenean bakarrik egiten du salto. Ezer ez da y 0 azpira erortzen.</string>
+    <string name="tutorial_joystick">Joysticka</string>
+    <string name="tutorial_joystick_summary">Ibili eta apuntatu</string>
+    <string name="tutorial_joystick_1">Ibili</string>
+    <string name="tutorial_joystick_1_text">Bloke bat nahikoa da, hasieran behin bakarrik, ez begizta batean. Joysticka bere kabuz agertzen da. Heroia bultzatzen duzun aldera doa eta hara biratzen da.</string>
+    <string name="tutorial_joystick_2">Apuntatu beste joystickarekin</string>
+    <string name="tutorial_joystick_2_text">Bigarren joystick batekin heroia alde batera ibil daiteke eta bestera begiratu. Horrela dabiltza tiro-jokoak.</string>
+    <string name="tutorial_animation">Animazioak</string>
+    <string name="tutorial_animation_summary">Ibili, geldi egon, eraso</string>
+    <string name="tutorial_animation_1">Erreproduzitu animazio bat</string>
+    <string name="tutorial_animation_1_text">Animazioak ereduarekin datoz. Sakatu blokeko animazioaren eremua: aplikazioak ereduaren animazio guztiak aurkitzen ditu eta zerrenda batean erakusten ditu.</string>
+    <string name="tutorial_animation_2">Zerrenda hutsik dago?</string>
+    <string name="tutorial_animation_2_text">Orduan ereduak ez du animaziorik. Esportatu berriro animazioekin, hobe GLB gisa, eta ordeztu fitxategia «%1$s» atalean.</string>
+    <string name="tutorial_camera">Kamera</string>
+    <string name="tutorial_camera_summary">Jarraitu heroiari, begiratu goitik</string>
+    <string name="tutorial_camera_1">Jarraitu heroiari</string>
+    <string name="tutorial_camera_1_text">Erabili bloke hau behin hasieran. Kamera heroiaren atzean geratzen da, beti alde berean, edo haren begietatik begiratzen du.</string>
+    <string name="tutorial_camera_2">Goitik</string>
+    <string name="tutorial_camera_2_text">Horrelakoak dira arena-joko asko. Inklinazioak erabakitzen du zenbat ikusten den alboetatik.</string>
+    <string name="tutorial_camera_3">Utzi kamera biratzen</string>
+    <string name="tutorial_camera_3_text">Jokoan kamera hatz batekin edo joystick batekin biratzen da.</string>
+    <string name="tutorial_beauty">Grafiko ederrak</string>
+    <string name="tutorial_beauty_summary">Argia, itzalak eta errealismoa</string>
+    <string name="tutorial_beauty_1">Argia eta itzalak</string>
+    <string name="tutorial_beauty_1_text">Argiaren distirak eta norabideak goiza, eguerdia edo arratsa egiten dute. Gainerakoa zeru egoki batek egiten du.</string>
+    <string name="tutorial_beauty_2">Aukeratu estiloa</string>
+    <string name="tutorial_beauty_2_text">«%1$s» bizia eta azkarra da. «%2$s» aukerak metala, distira eta islak erakusten ditu. «%3$s» da ederrena, baina telefono indartsua behar du.</string>
+    <string name="tutorial_touch">Bildu, jo, ukitu</string>
+    <string name="tutorial_touch_summary">Zer gertatzen den objektuek topo egitean</string>
+    <string name="tutorial_touch_1">Bildu txanpon bat</string>
+    <string name="tutorial_touch_1_text">Formula-editorean ireki «%1$s». «%2$s» taldean «%3$s» dago. Idatzi hor bi IDak. Txanpona desagertu egiten da heroiak ukitu bezain laster.</string>
+    <string name="tutorial_touch_2">Galdera gehiago munduari</string>
+    <string name="tutorial_touch_2_text">«%1$s» aukerak etsai bat gertu dagoen esaten du. «%2$s» aukerak objektu bat botoi bihurtzen du. «%3$s» aukerak heroiak salto egin dezakeen esaten du.</string>
+    <string name="tutorial_help">Zerbait ez dabil?</string>
+    <string name="tutorial_help_summary">Arazo ohikoenak</string>
+    <string name="tutorial_help_1">Eredurik edo kolorerik ez</string>
+    <string name="tutorial_help_1_text">Aplikazioak fitxategi bat falta dela badio, gehitu fitxategi hori bera «%1$s» atalera. Eredua zuria bada, irudiak falta zaizkio. Errazena GLB fitxategi bakarra da.</string>
+    <string name="tutorial_help_2">Heroiak hormak zeharkatzen ditu</string>
+    <string name="tutorial_help_2_text">Hormek «%1$s» portaera behar dute eta heroiak «%2$s». Egiaztatu, halaber, blokeko IDa editorean bezala-bezala idatzita dagoela.</string>
+    <string name="tutorial_help_3">Jokoa motela da</string>
+    <string name="tutorial_help_3_text">Aukeratu «%1$s» grafikoak, itzali itzalak eta erabili triangelu gutxiagoko ereduak. Kendu behar ez diren objektuak.</string>
+    <string name="tutorial_game">Zure lehen 3D jokoa</string>
+    <string name="tutorial_game_summary">Alda dezakezun adibide amaitua</string>
+    <string name="tutorial_game_1">Zer dauka</string>
+    <string name="tutorial_game_1_text">Joystickdun heroi bat, salto egiteko kutxak, bost txanpon eta puntuak. Beheko botoiak proiektu berri gisa sortzen du.</string>
+    <string name="tutorial_game_2">Egin zeurea</string>
+    <string name="tutorial_game_2_text">Lehenik jokatu. Gero ireki «%1$s» eta mugitu kutxak, gehitu txanponak edo aldatu heroia zure ereduarekin. Begiratu blokeei nola dabilen ikusteko.</string>
+</resources>

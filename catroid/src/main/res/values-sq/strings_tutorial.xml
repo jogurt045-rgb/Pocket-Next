@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">Mësime 3D</string>
+    <string name="tutorial_intro">Mëso hap pas hapi si bëhen lojërat 3D. Fillo me mësimin e parë ose hap atë që të duhet.</string>
+    <string name="tutorial_progress">Mësime të kryera: %1$d nga %2$d</string>
+    <string name="tutorial_practice">Ushtrohu në redaktuesin 3D</string>
+    <string name="tutorial_practice_summary">Çdo gjë e bën vetë, dhe aplikacioni tregon hapin tjetër. Projektet e tua mbeten siç janë.</string>
+    <string name="tutorial_practice_title">Ushtrim</string>
+    <string name="tutorial_show_me">Më trego si bëhet</string>
+    <string name="tutorial_page">Hapi %1$d nga %2$d</string>
+    <string name="tutorial_done">Mësimi u krye</string>
+    <string name="tutorial_back">Mbrapa</string>
+    <string name="tutorial_create_game">Krijo lojën shembull</string>
+    <string name="tutorial_game_error">Loja shembull nuk mundi të krijohej.</string>
+    <string name="tutorial_close">Mbyll këshillat</string>
+    <string name="tutorial_guide_add">Prek + dhe zgjidh „%1$s”.</string>
+    <string name="tutorial_guide_look">Shiko përreth: tërhiq një gisht pranë kubit.</string>
+    <string name="tutorial_guide_zoom">Vendos dy gishta në ekran. Hapi për t\'u afruar, lëvizi të dy për të zhvendosur pamjen.</string>
+    <string name="tutorial_guide_move">Tërhiqe kubin nëpër dysheme ose tërhiq shigjetën e tij të kuqe a blu.</string>
+    <string name="tutorial_guide_raise">Tani tërhiq shigjetën e gjelbër: kubi ngjitet.</string>
+    <string name="tutorial_guide_turn">Prek „%1$s” dhe tërhiq njërën nga unazat me ngjyra.</string>
+    <string name="tutorial_guide_size">Prek „%1$s” dhe tërhiqe kubin lart ose poshtë.</string>
+    <string name="tutorial_guide_copy">Prek poshtë butonin „%1$s”. Shfaqet një kub i dytë.</string>
+    <string name="tutorial_guide_exact">Prek poshtë lapsin. Te „%1$s” zgjidh „%2$s” dhe ruaje.</string>
+    <string name="tutorial_guide_undo">Gabove? Prek lart shigjetën e zhbërjes.</string>
+    <string name="tutorial_guide_end">Shumë mirë! Tani mund të ndërtosh botën tënde 3D. Vazhdo të provosh këtu ose kthehu mbrapa.</string>
+    <string name="tutorial_legend_undo">Zhbëj dhe ribëj</string>
+    <string name="tutorial_legend_exact">Vlera të sakta</string>
+    <string name="tutorial_game_name">Loja ime e parë 3D</string>
+    <string name="tutorial_game_hero">Heroi</string>
+    <string name="tutorial_game_coins">Monedha</string>
+    <string name="tutorial_game_coin">monedha %1$d</string>
+    <string name="tutorial_game_box">kutia %1$d</string>
+    <string name="tutorial_game_score">Pikët</string>
+    <string name="tutorial_game_note_start">Objektet u vendosën në redaktuesin 3D. Këto blloqe i japin jetë heroit.</string>
+    <string name="tutorial_game_note_jump">Një prekje pranë levës e bën heroin të kërcejë.</string>
+    <string name="tutorial_game_note_coin">Pret derisa heroi të prekë monedhën, pastaj monedha zhduket.</string>
+    <string name="tutorial_world">Çfarë është një botë 3D?</string>
+    <string name="tutorial_world_summary">Boshtet, madhësitë dhe ku ndodhet çdo gjë</string>
+    <string name="tutorial_world_1">Tre numra për çdo vend</string>
+    <string name="tutorial_world_1_text">x shkon djathtas, y lart dhe z vjen drejt teje. Dyshemeja është aty ku y është 0. Kudo në redaktues x është e kuqe, y e gjelbër dhe z blu.</string>
+    <string name="tutorial_world_2">Sa e madhe është?</string>
+    <string formatted="false" name="tutorial_world_2_text">Një katror i rrjetës është 1 njësi. Një kub me madhësi 100 % është 2 njësi. Edhe modelet e tua përshtaten: ana më e gjatë bëhet 2 njësi, çfarëdo që thotë skedari.</string>
+    <string name="tutorial_world_3">Ku gjendet</string>
+    <string name="tutorial_world_3_text">Hap një projekt dhe prek tri pikat lart. Aty janë „%1$s” dhe „%2$s”. Blloqet janë te kategoria „%3$s”.</string>
+    <string name="tutorial_files">Importo modele</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX dhe OBJ në skedarët e projektit</string>
+    <string name="tutorial_files_1">Cilët skedarë punojnë?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX dhe OBJ. Më i lehti është GLB: forma, ngjyrat dhe animacionet janë në një skedar. Blender dhe shumë programe të tjera 3D mund ta eksportojnë.</string>
+    <string name="tutorial_files_2">Shto një skedar</string>
+    <string name="tutorial_files_2_text">Në projekt prek tri pikat, pastaj „%1$s”, pastaj „%2$s”. Zgjidh modelin në telefon.</string>
+    <string name="tutorial_files_3">Modele nga disa skedarë</string>
+    <string name="tutorial_files_3_text">Modelet GLTF dhe OBJ shpesh kanë edhe skedarë të tjerë, për shembull .bin, .mtl dhe figura. Zgjidhi të gjithë bashkë: mbaje shtypur të parin, pastaj prek të tjerët. Pa ta modeli nuk ka ngjyra ose nuk hapet.</string>
+    <string name="tutorial_files_4">Çdo skedar ka një ID</string>
+    <string name="tutorial_files_4_text">ID-ja është emri i shkurtër me të cilin blloqet e gjejnë skedarin, për shembull „heroi”. Prek një skedar për të ndryshuar ose kopjuar ID-në.</string>
+    <string name="tutorial_files_5">Një version më i mirë i modelit</string>
+    <string name="tutorial_files_5_text">Prek skedarin dhe zgjidh „%1$s”. ID-ja mbetet e njëjtë, ndaj modeli i ri shfaqet kudo dhe asnjë bllok s\'ka nevojë të ndryshohet.</string>
+    <string name="tutorial_editor">Redaktuesi 3D</string>
+    <string name="tutorial_editor_summary">Hape, shto objekte dhe shiko përreth</string>
+    <string name="tutorial_editor_1">Hap redaktuesin</string>
+    <string name="tutorial_editor_1_text">Në projekt prek tri pikat, pastaj „%1$s”. Çdo skenë ka botën e vet 3D. Nuk duhet të ruash: kjo ndodh kur del nga redaktuesi.</string>
+    <string name="tutorial_editor_2">Shto një objekt</string>
+    <string name="tutorial_editor_2_text">Prek +. Në krye të listës janë modelet e tua nga skedarët e projektit, poshtë tyre forma të thjeshta: „%1$s”, „%2$s”, „%3$s”, „%4$s” dhe „%5$s”.</string>
+    <string name="tutorial_editor_3">Shiko përreth</string>
+    <string name="tutorial_editor_3_text">Tërhiq një gisht mbi një vend bosh për të rrotulluar pamjen.</string>
+    <string name="tutorial_editor_4">Më afër dhe më larg</string>
+    <string name="tutorial_editor_4_text">Hap dy gishta për t\'u afruar dhe mblidhi për t\'u larguar. Lëvizi bashkë për të zhvendosur pamjen.</string>
+    <string name="tutorial_editor_5">Zgjidh një objekt</string>
+    <string name="tutorial_editor_5_text">Prek një objekt dhe ai merr një kornizë të verdhë. Nëse është i fshehur ose larg, prek emrin lart majtas dhe zgjidhe nga lista. Pamja shkon tek ai.</string>
+    <string name="tutorial_place">Vendosi objektet me gishta</string>
+    <string name="tutorial_place_summary">Lëviz, rrotullo, ndrysho madhësinë, kopjo</string>
+    <string name="tutorial_place_1">Lëviz</string>
+    <string name="tutorial_place_1_text">Tërhiq një objekt të zgjedhur dhe ai rrëshqet nëpër dysheme. Një shigjetë e lëviz vetëm në një drejtim. Shigjeta e gjelbër e ngre.</string>
+    <string name="tutorial_place_2">Rrotullo</string>
+    <string name="tutorial_place_2_text">Prek „%1$s” dhe tërhiq një unazë. Ose tërhiqe vetë objektin anash dhe ai rrotullohet si në pjatë.</string>
+    <string name="tutorial_place_3">Ndrysho madhësinë</string>
+    <string name="tutorial_place_3_text">Prek „%1$s” dhe tërhiqe objektin lart për ta zmadhuar ose poshtë për ta zvogëluar.</string>
+    <string name="tutorial_place_4">Butona të dobishëm</string>
+    <string name="tutorial_place_4_text">Këta butona janë poshtë në redaktues, shigjetat e zhbërjes janë lart.</string>
+    <string name="tutorial_place_5">Ndërto shpejt</string>
+    <string name="tutorial_place_5_text">Bëj një pemë ose një copë muri dhe kopjoje. Me rrjetën të ndezur copat përputhen saktë. Fike rrjetën për lëvizje shumë të imëta.</string>
+    <string name="tutorial_exact">Emrat, ngjyrat dhe sjellja</string>
+    <string name="tutorial_exact_summary">Gjithçka që fshihet pas lapsit</string>
+    <string name="tutorial_exact_1">Lapsi</string>
+    <string name="tutorial_exact_1_text">Zgjidh një objekt dhe prek lapsin. Këtu shkruan vendin, rrotullimin dhe madhësinë e saktë dhe zgjedh animacionin që luan që në fillim.</string>
+    <string name="tutorial_exact_2">Jepi një emër të mirë</string>
+    <string name="tutorial_exact_2_text">ID-ja e një objekti është emri i tij për blloqet. „heroi” ose „dera 1” mbahet mend më lehtë se „kubi 7”. Dy objekte nuk mund të kenë të njëjtën ID.</string>
+    <string name="tutorial_exact_3">Ngjyra</string>
+    <string name="tutorial_exact_3_text">Ngjyra e ngjyros tërë objektin. E bardha e tregon modelin siç është bërë.</string>
+    <string name="tutorial_exact_4">Sjellja</string>
+    <string name="tutorial_exact_4_text">„%1$s”: një mur ose dysheme që i ndal të tjerët. „%2$s”: heroi, që bie dhe e ndalin gjërat e ngurta. „%3$s”: monedha dhe zbukurime.</string>
+    <string name="tutorial_view">Pamja fillestare dhe qielli</string>
+    <string name="tutorial_view_summary">Çfarë shihet e para</string>
+    <string name="tutorial_view_1">Ku fillon kamera</string>
+    <string name="tutorial_view_1_text">Rrotullo pamjen derisa të të pëlqejë. Pastaj prek tri pikat në redaktues dhe „%1$s”. Loja fillon pikërisht kështu. „%2$s” të kthen atje.</string>
+    <string name="tutorial_view_2">Qielli</string>
+    <string name="tutorial_view_2_text">Në të njëjtën meny është „%1$s”. Pa qiell, pas objekteve 3D shihet sfondi i skenës, ndaj mund të vizatosh edhe tëndin.</string>
+    <string name="tutorial_blocks">Blloqe 3D dhe ID</string>
+    <string name="tutorial_blocks_summary">Si i gjejnë blloqet objektet</string>
+    <string name="tutorial_blocks_1">Redaktuesi dhe blloqet punojnë bashkë</string>
+    <string name="tutorial_blocks_1_text">Gjithçka nga redaktuesi është aty sapo nis skena. Për të bërë diçka me një objekt, shkruaj ID-në e tij në bllok.</string>
+    <string name="tutorial_blocks_2">Objekte që shfaqen më vonë</string>
+    <string name="tutorial_blocks_2_text">Me këto blloqe shton objekte gjatë lojës, për shembull armiq. Blloku i parë tregon një model nga skedarët e projektit: shkruaj në të ID-në e skedarit.</string>
+    <string name="tutorial_blocks_3">Zgjidhe vendin me sy</string>
+    <string name="tutorial_blocks_3_text">Nuk ke pse i merr numrat me mend. Prek x, y ose z në njërin nga këto blloqe dhe zgjidh „%1$s”. Çoje objektin ku do dhe konfirmo lart djathtas. Blloku i merr numrat.</string>
+    <string name="tutorial_motion">Lëvizja dhe fizika</string>
+    <string name="tutorial_motion_summary">Rrëshqit, rrotullohu, bjer, kërce</string>
+    <string name="tutorial_motion_1">Vëri gjërat në lëvizje</string>
+    <string name="tutorial_motion_1_text">Një ashensor ose derë rrëshqet në një vend të ri për disa sekonda. „%1$s” shkon nga shikon objekti. Vendos „%2$s” në një cikël dhe monedha rrotullohet.</string>
+    <string name="tutorial_motion_2">Rënia dhe kërcimi</string>
+    <string name="tutorial_motion_2_text">Heroit i duhet sjellja „%1$s”, dyshemeve dhe kutive „%2$s”. Heroi kërcen vetëm kur qëndron mbi diçka. Asgjë nuk bie nën y 0.</string>
+    <string name="tutorial_joystick">Leva</string>
+    <string name="tutorial_joystick_summary">Ec dhe shëno</string>
+    <string name="tutorial_joystick_1">Ec</string>
+    <string name="tutorial_joystick_1_text">Mjafton një bllok, vetëm një herë në fillim, jo në cikël. Leva shfaqet vetë. Heroi ecën nga e shtyn dhe kthehet po andej.</string>
+    <string name="tutorial_joystick_2">Shëno me levën tjetër</string>
+    <string name="tutorial_joystick_2_text">Me një levë të dytë heroi mund të ecë në njërën anë dhe të shohë në tjetrën. Kështu punojnë lojërat me të shtëna.</string>
+    <string name="tutorial_animation">Animacionet</string>
+    <string name="tutorial_animation_summary">Ecja, qëndrimi, sulmi</string>
+    <string name="tutorial_animation_1">Luaj një animacion</string>
+    <string name="tutorial_animation_1_text">Animacionet vijnë me modelin. Prek fushën e animacionit në bllok: aplikacioni i gjen të gjitha animacionet e modelit dhe i tregon në listë.</string>
+    <string name="tutorial_animation_2">Lista është bosh?</string>
+    <string name="tutorial_animation_2_text">Atëherë modeli nuk ka animacione. Eksportoje sërish bashkë me animacionet, më mirë si GLB, dhe zëvendëso skedarin te „%1$s”.</string>
+    <string name="tutorial_camera">Kamera</string>
+    <string name="tutorial_camera_summary">Ndiq heroin, shiko nga lart</string>
+    <string name="tutorial_camera_1">Ndiq heroin</string>
+    <string name="tutorial_camera_1_text">Përdore këtë bllok një herë në fillim. Kamera rri pas heroit, gjithmonë në të njëjtën anë, ose sheh me sytë e tij.</string>
+    <string name="tutorial_camera_2">Nga lart</string>
+    <string name="tutorial_camera_2_text">Kështu duken shumë lojëra në arenë. Pjerrësia vendos sa shihet nga ana.</string>
+    <string name="tutorial_camera_3">Lejo rrotullimin e kamerës</string>
+    <string name="tutorial_camera_3_text">Në lojë kamera rrotullohet me gisht ose me levë.</string>
+    <string name="tutorial_beauty">Grafikë e bukur</string>
+    <string name="tutorial_beauty_summary">Drita, hijet dhe realizmi</string>
+    <string name="tutorial_beauty_1">Drita dhe hijet</string>
+    <string name="tutorial_beauty_1_text">Fuqia dhe drejtimi i dritës bëjnë mëngjesin, mesditën ose mbrëmjen. Pjesën tjetër e bën një qiell i përshtatshëm.</string>
+    <string name="tutorial_beauty_2">Zgjidh stilin</string>
+    <string name="tutorial_beauty_2_text">„%1$s” është i gjallë dhe i shpejtë. „%2$s” tregon metalin, shkëlqimin dhe pasqyrimet. „%3$s” duket më mirë, por do telefon të fuqishëm.</string>
+    <string name="tutorial_touch">Mblidh, godit, prek</string>
+    <string name="tutorial_touch_summary">Çfarë ndodh kur takohen objektet</string>
+    <string name="tutorial_touch_1">Merr një monedhë</string>
+    <string name="tutorial_touch_1_text">Në redaktuesin e formulave hap „%1$s”. Te grupi „%2$s” është „%3$s”. Shkruaj aty të dyja ID-të. Monedha zhduket sapo e prek heroi.</string>
+    <string name="tutorial_touch_2">Pyetje të tjera për botën</string>
+    <string name="tutorial_touch_2_text">„%1$s” tregon nëse një armik është afër. „%2$s” e bën një objekt buton. „%3$s” tregon nëse heroi mund të kërcejë.</string>
+    <string name="tutorial_help">Diçka nuk punon?</string>
+    <string name="tutorial_help_summary">Problemet më të shpeshta</string>
+    <string name="tutorial_help_1">Pa model ose pa ngjyra</string>
+    <string name="tutorial_help_1_text">Nëse aplikacioni thotë se mungon një skedar, shto pikërisht atë skedar te „%1$s”. Nëse modeli është i bardhë, i mungojnë figurat. Më e lehtë është një skedar i vetëm GLB.</string>
+    <string name="tutorial_help_2">Heroi kalon nëpër mure</string>
+    <string name="tutorial_help_2_text">Mureve u duhet sjellja „%1$s” dhe heroit „%2$s”. Shiko edhe nëse ID-ja në bllok është shkruar saktësisht si në redaktues.</string>
+    <string name="tutorial_help_3">Loja është e ngadaltë</string>
+    <string name="tutorial_help_3_text">Zgjidh grafikën „%1$s”, fiki hijet dhe përdor modele me më pak trekëndësha. Hiqi objektet që s\'duhen më.</string>
+    <string name="tutorial_game">Loja jote e parë 3D</string>
+    <string name="tutorial_game_summary">Një shembull i gatshëm që mund ta ndryshosh</string>
+    <string name="tutorial_game_1">Çfarë ka brenda</string>
+    <string name="tutorial_game_1_text">Një hero me levë, kuti për të kërcyer, pesë monedha dhe pikë. Butoni poshtë e krijon si projekt të ri.</string>
+    <string name="tutorial_game_2">Bëje tënden</string>
+    <string name="tutorial_game_2_text">Së pari luaje. Pastaj hap „%1$s” dhe zhvendos kutitë, shto monedha ose zëvendësoje heroin me modelin tënd. Shiko blloqet për të parë si funksionon.</string>
+</resources>

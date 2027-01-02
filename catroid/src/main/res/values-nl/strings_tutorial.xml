@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D-tutorial</string>
+    <string name="tutorial_intro">Leer stap voor stap 3D-spellen maken. Begin met de eerste les of open de les die je nodig hebt.</string>
+    <string name="tutorial_progress">Lessen klaar: %1$d van %2$d</string>
+    <string name="tutorial_practice">Oefenen in de 3D-editor</string>
+    <string name="tutorial_practice_summary">Je doet alles zelf en de app toont de volgende stap. Je projecten blijven zoals ze zijn.</string>
+    <string name="tutorial_practice_title">Oefening</string>
+    <string name="tutorial_show_me">Laat zien hoe het moet</string>
+    <string name="tutorial_page">Stap %1$d van %2$d</string>
+    <string name="tutorial_done">Les klaar</string>
+    <string name="tutorial_back">Terug</string>
+    <string name="tutorial_create_game">Voorbeeldspel maken</string>
+    <string name="tutorial_game_error">Het voorbeeldspel kon niet worden gemaakt.</string>
+    <string name="tutorial_close">Aanwijzingen sluiten</string>
+    <string name="tutorial_guide_add">Tik op + en kies ‘%1$s’.</string>
+    <string name="tutorial_guide_look">Kijk rond: sleep met één vinger naast de kubus.</string>
+    <string name="tutorial_guide_zoom">Zet twee vingers op het scherm. Spreid ze om dichterbij te komen, beweeg beide om het beeld te verschuiven.</string>
+    <string name="tutorial_guide_move">Sleep de kubus over de vloer of trek aan de rode of blauwe pijl.</string>
+    <string name="tutorial_guide_raise">Trek nu aan de groene pijl: de kubus gaat omhoog.</string>
+    <string name="tutorial_guide_turn">Tik op ‘%1$s’ en sleep aan een van de gekleurde ringen.</string>
+    <string name="tutorial_guide_size">Tik op ‘%1$s’ en sleep de kubus omhoog of omlaag.</string>
+    <string name="tutorial_guide_copy">Tik onderaan op ‘%1$s’. Er verschijnt een tweede kubus.</string>
+    <string name="tutorial_guide_exact">Tik onderaan op het potlood. Kies bij ‘%1$s’ voor ‘%2$s’ en sla op.</string>
+    <string name="tutorial_guide_undo">Foutje? Tik bovenaan op de pijl voor ongedaan maken.</string>
+    <string name="tutorial_guide_end">Goed gedaan! Nu kun je je eigen 3D-wereld bouwen. Probeer hier verder of ga terug.</string>
+    <string name="tutorial_legend_undo">Ongedaan maken en opnieuw</string>
+    <string name="tutorial_legend_exact">Exacte waarden</string>
+    <string name="tutorial_game_name">Mijn eerste 3D-spel</string>
+    <string name="tutorial_game_hero">Held</string>
+    <string name="tutorial_game_coins">Munten</string>
+    <string name="tutorial_game_coin">munt %1$d</string>
+    <string name="tutorial_game_box">kist %1$d</string>
+    <string name="tutorial_game_score">Score</string>
+    <string name="tutorial_game_note_start">De objecten zijn in de 3D-editor geplaatst. Deze blokken brengen de held tot leven.</string>
+    <string name="tutorial_game_note_jump">Een tik naast de joystick laat de held springen.</string>
+    <string name="tutorial_game_note_coin">Wacht tot de held de munt aanraakt, daarna verdwijnt de munt.</string>
+    <string name="tutorial_world">Wat is een 3D-wereld?</string>
+    <string name="tutorial_world_summary">Assen, maten en waar alles is</string>
+    <string name="tutorial_world_1">Drie getallen voor elke plek</string>
+    <string name="tutorial_world_1_text">x gaat naar rechts, y gaat omhoog en z komt naar je toe. De vloer is waar y 0 is. Overal in de editor is x rood, y groen en z blauw.</string>
+    <string name="tutorial_world_2">Hoe groot is het?</string>
+    <string formatted="false" name="tutorial_world_2_text">Eén vakje van het raster is 1 eenheid. Een kubus met grootte 100 % is 2 eenheden groot. Ook je modellen worden aangepast: de langste kant wordt 2 eenheden, wat er ook in het bestand staat.</string>
+    <string name="tutorial_world_3">Waar vind je het?</string>
+    <string name="tutorial_world_3_text">Open een project en tik bovenaan op de drie puntjes. Daar vind je ‘%1$s’ en ‘%2$s’. De blokken staan in de categorie ‘%3$s’.</string>
+    <string name="tutorial_files">Modellen importeren</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX en OBJ in de projectbestanden</string>
+    <string name="tutorial_files_1">Welke bestanden werken?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX en OBJ. GLB is het makkelijkst: vorm, kleuren en animaties zitten in één bestand. Blender en veel andere 3D-programma\'s kunnen het exporteren.</string>
+    <string name="tutorial_files_2">Een bestand toevoegen</string>
+    <string name="tutorial_files_2_text">Tik in het project op de drie puntjes, dan op ‘%1$s’ en dan op ‘%2$s’. Kies het model op je telefoon.</string>
+    <string name="tutorial_files_3">Modellen uit meer bestanden</string>
+    <string name="tutorial_files_3_text">Bij GLTF- en OBJ-modellen horen vaak meer bestanden, zoals .bin, .mtl en afbeeldingen. Selecteer ze allemaal samen: houd het eerste ingedrukt en tik op de andere. Zonder die bestanden heeft het model geen kleuren of opent het niet.</string>
+    <string name="tutorial_files_4">Elk bestand heeft een ID</string>
+    <string name="tutorial_files_4_text">De ID is de korte naam waarmee blokken het bestand vinden, bijvoorbeeld ‘held’. Tik op een bestand om de ID te wijzigen of te kopiëren.</string>
+    <string name="tutorial_files_5">Een betere versie van het model</string>
+    <string name="tutorial_files_5_text">Tik op het bestand en kies ‘%1$s’. De ID blijft gelijk, dus het nieuwe model verschijnt overal en geen blok hoeft te veranderen.</string>
+    <string name="tutorial_editor">De 3D-editor</string>
+    <string name="tutorial_editor_summary">Openen, objecten toevoegen en rondkijken</string>
+    <string name="tutorial_editor_1">De editor openen</string>
+    <string name="tutorial_editor_1_text">Tik in het project op de drie puntjes en dan op ‘%1$s’. Elke scène heeft een eigen 3D-wereld. Opslaan hoeft niet: dat gebeurt als je de editor verlaat.</string>
+    <string name="tutorial_editor_2">Een object toevoegen</string>
+    <string name="tutorial_editor_2_text">Tik op +. Bovenaan de lijst staan je modellen uit de projectbestanden, daaronder eenvoudige vormen: ‘%1$s’, ‘%2$s’, ‘%3$s’, ‘%4$s’ en ‘%5$s’.</string>
+    <string name="tutorial_editor_3">Rondkijken</string>
+    <string name="tutorial_editor_3_text">Sleep met één vinger over een lege plek om het beeld te draaien.</string>
+    <string name="tutorial_editor_4">Dichterbij en verder weg</string>
+    <string name="tutorial_editor_4_text">Spreid twee vingers om dichterbij te komen en knijp ze samen om weg te gaan. Beweeg beide samen om het beeld te verschuiven.</string>
+    <string name="tutorial_editor_5">Een object selecteren</string>
+    <string name="tutorial_editor_5_text">Tik op een object en het krijgt een geel kader. Is het verborgen of ver weg, tik dan linksboven op de naam en kies het uit de lijst. Het beeld gaat er dan heen.</string>
+    <string name="tutorial_place">Objecten plaatsen met je vingers</string>
+    <string name="tutorial_place_summary">Verplaatsen, draaien, vergroten, kopiëren</string>
+    <string name="tutorial_place_1">Verplaatsen</string>
+    <string name="tutorial_place_1_text">Sleep een geselecteerd object en het schuift over de vloer. Een pijl beweegt het in maar één richting. De groene pijl tilt het op.</string>
+    <string name="tutorial_place_2">Draaien</string>
+    <string name="tutorial_place_2_text">Tik op ‘%1$s’ en sleep aan een ring. Of sleep het object zelf opzij, dan draait het als op een bord.</string>
+    <string name="tutorial_place_3">Grootte veranderen</string>
+    <string name="tutorial_place_3_text">Tik op ‘%1$s’ en sleep het object omhoog om het groter te maken en omlaag om het kleiner te maken.</string>
+    <string name="tutorial_place_4">Handige knoppen</string>
+    <string name="tutorial_place_4_text">Deze knoppen staan onderaan in de editor, de pijlen voor ongedaan maken bovenaan.</string>
+    <string name="tutorial_place_5">Snel bouwen</string>
+    <string name="tutorial_place_5_text">Maak één boom of één stuk muur en kopieer het. Met het raster aan passen de stukken precies op elkaar. Zet het raster uit voor heel fijne bewegingen.</string>
+    <string name="tutorial_exact">Namen, kleuren en gedrag</string>
+    <string name="tutorial_exact_summary">Alles achter het potlood</string>
+    <string name="tutorial_exact_1">Het potlood</string>
+    <string name="tutorial_exact_1_text">Selecteer een object en tik op het potlood. Hier vul je de exacte plaats, draaiing en grootte in en kies je de animatie die vanaf het begin loopt.</string>
+    <string name="tutorial_exact_2">Geef een goede naam</string>
+    <string name="tutorial_exact_2_text">De ID van een object is de naam voor de blokken. ‘held’ of ‘deur 1’ onthoud je makkelijker dan ‘kubus 7’. Twee objecten kunnen niet dezelfde ID hebben.</string>
+    <string name="tutorial_exact_3">Kleur</string>
+    <string name="tutorial_exact_3_text">De kleur tint het hele object. Wit toont het model zoals het gemaakt is.</string>
+    <string name="tutorial_exact_4">Gedrag</string>
+    <string name="tutorial_exact_4_text">‘%1$s’: een muur of vloer die anderen tegenhoudt. ‘%2$s’: de held, die valt en door vaste dingen wordt tegengehouden. ‘%3$s’: munten en versiering.</string>
+    <string name="tutorial_view">Beginbeeld en lucht</string>
+    <string name="tutorial_view_summary">Wat je als eerste ziet</string>
+    <string name="tutorial_view_1">Waar de camera begint</string>
+    <string name="tutorial_view_1_text">Draai het beeld tot je het mooi vindt. Tik dan in de editor op de drie puntjes en op ‘%1$s’. Precies zo begint het spel. ‘%2$s’ brengt je daar terug.</string>
+    <string name="tutorial_view_2">De lucht</string>
+    <string name="tutorial_view_2_text">In hetzelfde menu staat ‘%1$s’. Zonder lucht zie je achter de 3D-objecten de achtergrond van de scène, dus je kunt er ook zelf een tekenen.</string>
+    <string name="tutorial_blocks">3D-blokken en ID\'s</string>
+    <string name="tutorial_blocks_summary">Hoe blokken objecten vinden</string>
+    <string name="tutorial_blocks_1">Editor en blokken werken samen</string>
+    <string name="tutorial_blocks_1_text">Alles uit de editor is er zodra de scène begint. Wil je iets met een object doen, schrijf dan de ID in het blok.</string>
+    <string name="tutorial_blocks_2">Objecten die later verschijnen</string>
+    <string name="tutorial_blocks_2_text">Met deze blokken voeg je objecten toe terwijl het spel loopt, zoals vijanden. Het eerste blok toont een model uit de projectbestanden: schrijf de ID van het bestand erin.</string>
+    <string name="tutorial_blocks_3">Kies de plek op het oog</string>
+    <string name="tutorial_blocks_3_text">Je hoeft geen getallen te raden. Tik in een van deze blokken op x, y of z en kies ‘%1$s’. Zet het object waar je het wilt en bevestig rechtsboven. Het blok neemt de getallen over.</string>
+    <string name="tutorial_motion">Beweging en natuurkunde</string>
+    <string name="tutorial_motion_summary">Glijden, draaien, vallen, springen</string>
+    <string name="tutorial_motion_1">Dingen in beweging zetten</string>
+    <string name="tutorial_motion_1_text">Een lift of deur glijdt in een paar seconden naar een nieuwe plek. ‘%1$s’ gaat waarheen het object kijkt. Zet ‘%2$s’ in een lus en een munt draait rond.</string>
+    <string name="tutorial_motion_2">Vallen en springen</string>
+    <string name="tutorial_motion_2_text">De held heeft het gedrag ‘%1$s’ nodig, vloeren en kisten ‘%2$s’. De held springt alleen als die ergens op staat. Niets valt onder y 0.</string>
+    <string name="tutorial_joystick">Joystick</string>
+    <string name="tutorial_joystick_summary">Lopen en richten</string>
+    <string name="tutorial_joystick_1">Lopen</string>
+    <string name="tutorial_joystick_1_text">Eén blok is genoeg, één keer aan het begin en niet in een lus. De joystick verschijnt vanzelf. De held loopt waarheen je duwt en draait ook die kant op.</string>
+    <string name="tutorial_joystick_2">Richten met de andere joystick</string>
+    <string name="tutorial_joystick_2_text">Met een tweede joystick kan de held de ene kant op lopen en de andere kant op kijken. Zo werken schietspellen.</string>
+    <string name="tutorial_animation">Animaties</string>
+    <string name="tutorial_animation_summary">Lopen, staan, aanvallen</string>
+    <string name="tutorial_animation_1">Een animatie afspelen</string>
+    <string name="tutorial_animation_1_text">Animaties zitten bij het model. Tik in het blok op het veld voor de animatie: de app vindt alle animaties van het model en toont ze in een lijst.</string>
+    <string name="tutorial_animation_2">Is de lijst leeg?</string>
+    <string name="tutorial_animation_2_text">Dan heeft het model geen animaties. Exporteer het opnieuw met de animaties, het liefst als GLB, en vervang het bestand in ‘%1$s’.</string>
+    <string name="tutorial_camera">Camera</string>
+    <string name="tutorial_camera_summary">De held volgen, van boven kijken</string>
+    <string name="tutorial_camera_1">De held volgen</string>
+    <string name="tutorial_camera_1_text">Gebruik dit blok één keer aan het begin. De camera blijft achter de held, altijd aan dezelfde kant, of kijkt door de ogen van de held.</string>
+    <string name="tutorial_camera_2">Van boven</string>
+    <string name="tutorial_camera_2_text">Zo zien veel arenaspellen eruit. De helling bepaalt hoeveel je van opzij ziet.</string>
+    <string name="tutorial_camera_3">Laat de camera draaien</string>
+    <string name="tutorial_camera_3_text">In het spel draai je de camera met een vinger of een joystick.</string>
+    <string name="tutorial_beauty">Mooie graphics</string>
+    <string name="tutorial_beauty_summary">Licht, schaduwen en realisme</string>
+    <string name="tutorial_beauty_1">Licht en schaduwen</string>
+    <string name="tutorial_beauty_1_text">De helderheid en richting van het licht maken ochtend, middag of avond. Een passende lucht doet de rest.</string>
+    <string name="tutorial_beauty_2">Kies de stijl</string>
+    <string name="tutorial_beauty_2_text">‘%1$s’ is vrolijk en snel. ‘%2$s’ toont metaal, glans en spiegelingen. ‘%3$s’ is het mooist, maar heeft een sterke telefoon nodig.</string>
+    <string name="tutorial_touch">Verzamelen, raken, tikken</string>
+    <string name="tutorial_touch_summary">Wat er gebeurt als objecten elkaar raken</string>
+    <string name="tutorial_touch_1">Een munt verzamelen</string>
+    <string name="tutorial_touch_1_text">Open in de formule-editor ‘%1$s’. In de groep ‘%2$s’ vind je ‘%3$s’. Schrijf de twee ID\'s erin. De munt verdwijnt zodra de held hem aanraakt.</string>
+    <string name="tutorial_touch_2">Meer vragen aan de wereld</string>
+    <string name="tutorial_touch_2_text">‘%1$s’ zegt of een vijand dichtbij is. ‘%2$s’ maakt van een object een knop. ‘%3$s’ zegt of de held kan springen.</string>
+    <string name="tutorial_help">Werkt er iets niet?</string>
+    <string name="tutorial_help_summary">De meest voorkomende problemen</string>
+    <string name="tutorial_help_1">Geen model of geen kleuren</string>
+    <string name="tutorial_help_1_text">Zegt de app dat een bestand ontbreekt, voeg dan precies dat bestand toe aan ‘%1$s’. Is het model wit, dan ontbreken de afbeeldingen. Eén GLB-bestand is het makkelijkst.</string>
+    <string name="tutorial_help_2">De held loopt door muren</string>
+    <string name="tutorial_help_2_text">De muren hebben het gedrag ‘%1$s’ nodig en de held ‘%2$s’. Kijk ook of de ID in het blok precies zo geschreven is als in de editor.</string>
+    <string name="tutorial_help_3">Het spel is traag</string>
+    <string name="tutorial_help_3_text">Kies de graphics ‘%1$s’, zet de schaduwen uit en gebruik modellen met minder driehoeken. Verwijder objecten die niet meer nodig zijn.</string>
+    <string name="tutorial_game">Je eerste 3D-spel</string>
+    <string name="tutorial_game_summary">Een kant-en-klaar voorbeeld dat je kunt veranderen</string>
+    <string name="tutorial_game_1">Wat erin zit</string>
+    <string name="tutorial_game_1_text">Een held met joystick, kisten om op te springen, vijf munten en een score. De knop hieronder maakt het als nieuw project.</string>
+    <string name="tutorial_game_2">Maak het van jou</string>
+    <string name="tutorial_game_2_text">Speel het eerst. Open dan ‘%1$s’ en verplaats de kisten, voeg munten toe of vervang de held door je eigen model. Bekijk de blokken om te zien hoe het werkt.</string>
+</resources>

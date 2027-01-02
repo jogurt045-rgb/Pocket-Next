@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D pamokos</string>
+    <string name="tutorial_intro">Mokykis žingsnis po žingsnio kurti 3D žaidimus. Pradėk nuo pirmos pamokos arba atidaryk tą, kurios reikia.</string>
+    <string name="tutorial_progress">Baigta pamokų: %1$d iš %2$d</string>
+    <string name="tutorial_practice">Treniruotis 3D redaktoriuje</string>
+    <string name="tutorial_practice_summary">Viską darai savo rankomis, o programėlė rodo kitą žingsnį. Tavo projektai lieka tokie, kokie yra.</string>
+    <string name="tutorial_practice_title">Treniruotė</string>
+    <string name="tutorial_show_me">Parodyk, kaip</string>
+    <string name="tutorial_page">Žingsnis %1$d iš %2$d</string>
+    <string name="tutorial_done">Pamoka baigta</string>
+    <string name="tutorial_back">Atgal</string>
+    <string name="tutorial_create_game">Sukurti pavyzdinį žaidimą</string>
+    <string name="tutorial_game_error">Pavyzdinio žaidimo sukurti nepavyko.</string>
+    <string name="tutorial_close">Uždaryti patarimus</string>
+    <string name="tutorial_guide_add">Paliesk + ir pasirink „%1$s“.</string>
+    <string name="tutorial_guide_look">Apsidairyk: brauk vienu pirštu šalia kubo.</string>
+    <string name="tutorial_guide_zoom">Padėk ant ekrano du pirštus. Išskėsk juos, kad priartėtum, judink abu, kad pastumtum vaizdą.</string>
+    <string name="tutorial_guide_move">Vilk kubą grindimis arba trauk jo raudoną ar mėlyną rodyklę.</string>
+    <string name="tutorial_guide_raise">Dabar trauk žalią rodyklę: kubas kyla.</string>
+    <string name="tutorial_guide_turn">Paliesk „%1$s“ ir trauk vieną iš spalvotų žiedų.</string>
+    <string name="tutorial_guide_size">Paliesk „%1$s“ ir vilk kubą aukštyn arba žemyn.</string>
+    <string name="tutorial_guide_copy">Apačioje paliesk mygtuką „%1$s“. Atsiras antras kubas.</string>
+    <string name="tutorial_guide_exact">Apačioje paliesk pieštuką. Ties „%1$s“ pasirink „%2$s“ ir išsaugok.</string>
+    <string name="tutorial_guide_undo">Suklydai? Viršuje paliesk atšaukimo rodyklę.</string>
+    <string name="tutorial_guide_end">Puiku! Dabar gali statyti savo 3D pasaulį. Bandyk čia toliau arba grįžk.</string>
+    <string name="tutorial_legend_undo">Atšaukti ir grąžinti</string>
+    <string name="tutorial_legend_exact">Tikslios reikšmės</string>
+    <string name="tutorial_game_name">Mano pirmas 3D žaidimas</string>
+    <string name="tutorial_game_hero">Herojus</string>
+    <string name="tutorial_game_coins">Monetos</string>
+    <string name="tutorial_game_coin">moneta %1$d</string>
+    <string name="tutorial_game_box">dėžė %1$d</string>
+    <string name="tutorial_game_score">Taškai</string>
+    <string name="tutorial_game_note_start">Objektai sudėti 3D redaktoriuje. Šie blokai suteikia herojui gyvybės.</string>
+    <string name="tutorial_game_note_jump">Palietus šalia vairasvirtės, herojus pašoka.</string>
+    <string name="tutorial_game_note_coin">Laukia, kol herojus palies monetą, tada moneta dingsta.</string>
+    <string name="tutorial_world">Kas yra 3D pasaulis?</string>
+    <string name="tutorial_world_summary">Ašys, dydžiai ir kur kas yra</string>
+    <string name="tutorial_world_1">Trys skaičiai kiekvienai vietai</string>
+    <string name="tutorial_world_1_text">x eina į dešinę, y aukštyn, o z link tavęs. Grindys yra ten, kur y yra 0. Visame redaktoriuje x raudona, y žalia, o z mėlyna.</string>
+    <string name="tutorial_world_2">Kokio tai dydžio?</string>
+    <string formatted="false" name="tutorial_world_2_text">Vienas tinklelio langelis yra 1 vienetas. 100 % dydžio kubas yra 2 vienetų. Pritaikomi ir tavo modeliai: ilgiausia kraštinė tampa 2 vienetų, kad ir kas būtų faile.</string>
+    <string name="tutorial_world_3">Kur tai rasti</string>
+    <string name="tutorial_world_3_text">Atidaryk projektą ir viršuje paliesk tris taškus. Ten yra „%1$s“ ir „%2$s“. Blokai yra kategorijoje „%3$s“.</string>
+    <string name="tutorial_files">Modelių importas</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX ir OBJ projekto failuose</string>
+    <string name="tutorial_files_1">Kurie failai tinka?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX ir OBJ. Lengviausias yra GLB: forma, spalvos ir animacijos viename faile. Jį eksportuoja Blender ir daug kitų 3D programų.</string>
+    <string name="tutorial_files_2">Pridėk failą</string>
+    <string name="tutorial_files_2_text">Projekte paliesk tris taškus, tada „%1$s“, tada „%2$s“. Pasirink modelį telefone.</string>
+    <string name="tutorial_files_3">Modeliai iš kelių failų</string>
+    <string name="tutorial_files_3_text">GLTF ir OBJ modeliai dažnai turi daugiau failų, pavyzdžiui, .bin, .mtl ir paveikslėlių. Pasirink juos visus kartu: palaikyk pirmą, tada paliesk kitus. Be jų modelis neturi spalvų arba neatsidaro.</string>
+    <string name="tutorial_files_4">Kiekvienas failas turi ID</string>
+    <string name="tutorial_files_4_text">ID yra trumpas vardas, pagal kurį blokai randa failą, pavyzdžiui, „herojus“. Paliesk failą, kad pakeistum ar nukopijuotum jo ID.</string>
+    <string name="tutorial_files_5">Geresnė modelio versija</string>
+    <string name="tutorial_files_5_text">Paliesk failą ir pasirink „%1$s“. ID lieka tas pats, todėl naujas modelis atsiranda visur ir nė vieno bloko keisti nereikia.</string>
+    <string name="tutorial_editor">3D redaktorius</string>
+    <string name="tutorial_editor_summary">Atidaryti, pridėti objektų ir apsidairyti</string>
+    <string name="tutorial_editor_1">Atidaryk redaktorių</string>
+    <string name="tutorial_editor_1_text">Projekte paliesk tris taškus, tada „%1$s“. Kiekviena scena turi savo 3D pasaulį. Išsaugoti nereikia: tai įvyksta išeinant iš redaktoriaus.</string>
+    <string name="tutorial_editor_2">Pridėk objektą</string>
+    <string name="tutorial_editor_2_text">Paliesk +. Sąrašo viršuje yra tavo modeliai iš projekto failų, po jais paprastos figūros: „%1$s“, „%2$s“, „%3$s“, „%4$s“ ir „%5$s“.</string>
+    <string name="tutorial_editor_3">Apsidairyk</string>
+    <string name="tutorial_editor_3_text">Brauk vienu pirštu per tuščią vietą, kad pasuktum vaizdą.</string>
+    <string name="tutorial_editor_4">Arčiau ir toliau</string>
+    <string name="tutorial_editor_4_text">Išskėsk du pirštus, kad priartėtum, ir suglausk, kad nutoltum. Judink abu kartu, kad pastumtum vaizdą.</string>
+    <string name="tutorial_editor_5">Pasirink objektą</string>
+    <string name="tutorial_editor_5_text">Paliesk objektą ir jis gaus geltoną rėmelį. Jei jis paslėptas ar toli, paliesk vardą viršuje kairėje ir pasirink iš sąrašo. Vaizdas nukeliaus prie jo.</string>
+    <string name="tutorial_place">Dėliok objektus pirštais</string>
+    <string name="tutorial_place_summary">Judinti, sukti, keisti dydį, kopijuoti</string>
+    <string name="tutorial_place_1">Judinti</string>
+    <string name="tutorial_place_1_text">Vilk pasirinktą objektą ir jis slys grindimis. Rodyklė judina jį tik viena kryptimi. Žalia rodyklė jį pakelia.</string>
+    <string name="tutorial_place_2">Sukti</string>
+    <string name="tutorial_place_2_text">Paliesk „%1$s“ ir trauk žiedą. Arba vilk patį objektą į šoną ir jis suksis lyg ant lėkštės.</string>
+    <string name="tutorial_place_3">Keisti dydį</string>
+    <string name="tutorial_place_3_text">Paliesk „%1$s“ ir vilk objektą aukštyn, kad padidintum, arba žemyn, kad sumažintum.</string>
+    <string name="tutorial_place_4">Naudingi mygtukai</string>
+    <string name="tutorial_place_4_text">Šie mygtukai yra redaktoriaus apačioje, o atšaukimo rodyklės viršuje.</string>
+    <string name="tutorial_place_5">Statyk greitai</string>
+    <string name="tutorial_place_5_text">Padaryk vieną medį ar sienos gabalą ir nukopijuok. Įjungus tinklelį, dalys tiksliai susideda. Labai smulkiems judesiams tinklelį išjunk.</string>
+    <string name="tutorial_exact">Vardai, spalvos ir elgsena</string>
+    <string name="tutorial_exact_summary">Viskas, kas slypi po pieštuku</string>
+    <string name="tutorial_exact_1">Pieštukas</string>
+    <string name="tutorial_exact_1_text">Pasirink objektą ir paliesk pieštuką. Čia įvedi tikslią vietą, posūkį ir dydį ir pasirenki animaciją, kuri veikia nuo pradžių.</string>
+    <string name="tutorial_exact_2">Duok gerą vardą</string>
+    <string name="tutorial_exact_2_text">Objekto ID yra jo vardas blokams. „herojus“ arba „durys 1“ įsiminti lengviau nei „kubas 7“. Du objektai negali turėti to paties ID.</string>
+    <string name="tutorial_exact_3">Spalva</string>
+    <string name="tutorial_exact_3_text">Spalva nudažo visą objektą. Balta rodo modelį tokį, koks jis sukurtas.</string>
+    <string name="tutorial_exact_4">Elgsena</string>
+    <string name="tutorial_exact_4_text">„%1$s“: siena ar grindys, kurios sustabdo kitus. „%2$s“: herojus, kuris krinta ir kurį sustabdo kieti daiktai. „%3$s“: monetos ir puošmenos.</string>
+    <string name="tutorial_view">Pradinis vaizdas ir dangus</string>
+    <string name="tutorial_view_summary">Kas matoma pirmiausia</string>
+    <string name="tutorial_view_1">Kur pradeda kamera</string>
+    <string name="tutorial_view_1_text">Suk vaizdą, kol jis patiks. Tada redaktoriuje paliesk tris taškus ir „%1$s“. Žaidimas prasidės būtent taip. „%2$s“ grąžins tave prie jo.</string>
+    <string name="tutorial_view_2">Dangus</string>
+    <string name="tutorial_view_2_text">Tame pačiame meniu yra „%1$s“. Be dangaus už 3D objektų matyti scenos fonas, todėl gali nupiešti ir savo.</string>
+    <string name="tutorial_blocks">3D blokai ir ID</string>
+    <string name="tutorial_blocks_summary">Kaip blokai randa objektus</string>
+    <string name="tutorial_blocks_1">Redaktorius ir blokai veikia kartu</string>
+    <string name="tutorial_blocks_1_text">Viskas iš redaktoriaus yra vietoje, vos prasideda scena. Kad ką nors padarytum su objektu, įrašyk jo ID į bloką.</string>
+    <string name="tutorial_blocks_2">Objektai, kurie atsiranda vėliau</string>
+    <string name="tutorial_blocks_2_text">Šiais blokais pridedi objektų žaidimo metu, pavyzdžiui, priešų. Pirmas blokas rodo modelį iš projekto failų: įrašyk į jį failo ID.</string>
+    <string name="tutorial_blocks_3">Pasirink vietą akimis</string>
+    <string name="tutorial_blocks_3_text">Skaičių spėlioti nereikia. Viename iš šių blokų paliesk x, y arba z ir pasirink „%1$s“. Perkelk objektą, kur nori, ir patvirtink viršuje dešinėje. Blokas perima skaičius.</string>
+    <string name="tutorial_motion">Judėjimas ir fizika</string>
+    <string name="tutorial_motion_summary">Slysti, suktis, kristi, šokti</string>
+    <string name="tutorial_motion_1">Išjudink daiktus</string>
+    <string name="tutorial_motion_1_text">Liftas ar durys per kelias sekundes nuslysta į naują vietą. „%1$s“ eina ten, kur žiūri objektas. Įdėk „%2$s“ į ciklą ir moneta suksis.</string>
+    <string name="tutorial_motion_2">Kritimas ir šokinėjimas</string>
+    <string name="tutorial_motion_2_text">Herojui reikia elgsenos „%1$s“, o grindims ir dėžėms „%2$s“. Herojus šoka tik stovėdamas ant ko nors. Niekas nekrinta žemiau y 0.</string>
+    <string name="tutorial_joystick">Vairasvirtė</string>
+    <string name="tutorial_joystick_summary">Eiti ir taikytis</string>
+    <string name="tutorial_joystick_1">Eiti</string>
+    <string name="tutorial_joystick_1_text">Užtenka vieno bloko, tik kartą pradžioje, ne cikle. Vairasvirtė atsiranda savaime. Herojus eina ten, kur stumi, ir ten pat pasisuka.</string>
+    <string name="tutorial_joystick_2">Taikykis kita vairasvirte</string>
+    <string name="tutorial_joystick_2_text">Su antra vairasvirte herojus gali eiti į vieną pusę, o žiūrėti į kitą. Taip veikia šaudyklės.</string>
+    <string name="tutorial_animation">Animacijos</string>
+    <string name="tutorial_animation_summary">Ėjimas, stovėjimas, puolimas</string>
+    <string name="tutorial_animation_1">Paleisk animaciją</string>
+    <string name="tutorial_animation_1_text">Animacijos ateina su modeliu. Bloke paliesk animacijos lauką: programėlė randa visas modelio animacijas ir parodo jas sąraše.</string>
+    <string name="tutorial_animation_2">Sąrašas tuščias?</string>
+    <string name="tutorial_animation_2_text">Tada modelis neturi animacijų. Eksportuok jį iš naujo su animacijomis, geriausia kaip GLB, ir pakeisk failą „%1$s“.</string>
+    <string name="tutorial_camera">Kamera</string>
+    <string name="tutorial_camera_summary">Sekti herojų, žiūrėti iš viršaus</string>
+    <string name="tutorial_camera_1">Sek herojų</string>
+    <string name="tutorial_camera_1_text">Naudok šį bloką kartą pradžioje. Kamera lieka už herojaus, visada toje pačioje pusėje arba žiūri jo akimis.</string>
+    <string name="tutorial_camera_2">Iš viršaus</string>
+    <string name="tutorial_camera_2_text">Taip atrodo daug arenos žaidimų. Polinkis nulemia, kiek matyti iš šono.</string>
+    <string name="tutorial_camera_3">Leisk sukti kamerą</string>
+    <string name="tutorial_camera_3_text">Žaidime kamera sukama pirštu arba vairasvirte.</string>
+    <string name="tutorial_beauty">Graži grafika</string>
+    <string name="tutorial_beauty_summary">Šviesa, šešėliai ir tikroviškumas</string>
+    <string name="tutorial_beauty_1">Šviesa ir šešėliai</string>
+    <string name="tutorial_beauty_1_text">Šviesos ryškumas ir kryptis sukuria rytą, vidurdienį ar vakarą. Visa kita padaro tinkamas dangus.</string>
+    <string name="tutorial_beauty_2">Pasirink stilių</string>
+    <string name="tutorial_beauty_2_text">„%1$s“ yra ryškus ir greitas. „%2$s“ rodo metalą, blizgesį ir atspindžius. „%3$s“ atrodo geriausiai, bet reikia galingo telefono.</string>
+    <string name="tutorial_touch">Rinkti, pataikyti, paliesti</string>
+    <string name="tutorial_touch_summary">Kas vyksta, kai objektai susitinka</string>
+    <string name="tutorial_touch_1">Paimk monetą</string>
+    <string name="tutorial_touch_1_text">Formulių redaktoriuje atidaryk „%1$s“. Grupėje „%2$s“ yra „%3$s“. Įrašyk ten abu ID. Moneta dingsta, vos herojus ją paliečia.</string>
+    <string name="tutorial_touch_2">Daugiau klausimų pasauliui</string>
+    <string name="tutorial_touch_2_text">„%1$s“ pasako, ar priešas arti. „%2$s“ paverčia objektą mygtuku. „%3$s“ pasako, ar herojus gali šokti.</string>
+    <string name="tutorial_help">Kažkas neveikia?</string>
+    <string name="tutorial_help_summary">Dažniausios bėdos</string>
+    <string name="tutorial_help_1">Nėra modelio arba spalvų</string>
+    <string name="tutorial_help_1_text">Jei programėlė sako, kad trūksta failo, pridėk būtent tą failą į „%1$s“. Jei modelis baltas, trūksta jo paveikslėlių. Lengviausia naudoti vieną GLB failą.</string>
+    <string name="tutorial_help_2">Herojus eina kiaurai sienas</string>
+    <string name="tutorial_help_2_text">Sienoms reikia elgsenos „%1$s“, o herojui „%2$s“. Patikrink ir tai, ar ID bloke parašytas tiksliai kaip redaktoriuje.</string>
+    <string name="tutorial_help_3">Žaidimas lėtas</string>
+    <string name="tutorial_help_3_text">Pasirink grafiką „%1$s“, išjunk šešėlius ir naudok modelius, kuriuose mažiau trikampių. Pašalink objektus, kurių nebereikia.</string>
+    <string name="tutorial_game">Tavo pirmas 3D žaidimas</string>
+    <string name="tutorial_game_summary">Paruoštas pavyzdys, kurį gali keisti</string>
+    <string name="tutorial_game_1">Kas jame yra</string>
+    <string name="tutorial_game_1_text">Herojus su vairasvirte, dėžės šokinėti, penkios monetos ir taškai. Mygtukas apačioje sukurs jį kaip naują projektą.</string>
+    <string name="tutorial_game_2">Pritaikyk jį sau</string>
+    <string name="tutorial_game_2_text">Pirma pažaisk. Tada atidaryk „%1$s“ ir perkelk dėžes, pridėk monetų arba pakeisk herojų savo modeliu. Pažiūrėk į blokus, kad suprastum, kaip tai veikia.</string>
+</resources>

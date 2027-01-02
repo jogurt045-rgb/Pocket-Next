@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D vodnik</string>
+    <string name="tutorial_intro">Nauči se po korakih delati 3D igre. Začni s prvo lekcijo ali odpri tisto, ki jo potrebuješ.</string>
+    <string name="tutorial_progress">Končane lekcije: %1$d od %2$d</string>
+    <string name="tutorial_practice">Vadi v 3D urejevalniku</string>
+    <string name="tutorial_practice_summary">Vse narediš samostojno, aplikacija pa pokaže naslednji korak. Tvoji projekti ostanejo, kakršni so.</string>
+    <string name="tutorial_practice_title">Vaja</string>
+    <string name="tutorial_show_me">Pokaži mi, kako</string>
+    <string name="tutorial_page">Korak %1$d od %2$d</string>
+    <string name="tutorial_done">Lekcija je končana</string>
+    <string name="tutorial_back">Nazaj</string>
+    <string name="tutorial_create_game">Ustvari primer igre</string>
+    <string name="tutorial_game_error">Primera igre ni bilo mogoče ustvariti.</string>
+    <string name="tutorial_close">Zapri namige</string>
+    <string name="tutorial_guide_add">Tapni + in izberi »%1$s«.</string>
+    <string name="tutorial_guide_look">Razglej se: povleci s prstom ob kocki.</string>
+    <string name="tutorial_guide_zoom">Položi dva prsta na zaslon. Razširi ju, da se približaš, premakni oba, da premakneš pogled.</string>
+    <string name="tutorial_guide_move">Vleci kocko po tleh ali povleci njeno rdečo ali modro puščico.</string>
+    <string name="tutorial_guide_raise">Zdaj povleci zeleno puščico: kocka se dvigne.</string>
+    <string name="tutorial_guide_turn">Tapni »%1$s« in povleci enega od barvnih obročev.</string>
+    <string name="tutorial_guide_size">Tapni »%1$s« in vleci kocko gor ali dol.</string>
+    <string name="tutorial_guide_copy">Spodaj tapni gumb »%1$s«. Pojavi se druga kocka.</string>
+    <string name="tutorial_guide_exact">Spodaj tapni svinčnik. Pod »%1$s« izberi »%2$s« in shrani.</string>
+    <string name="tutorial_guide_undo">Napaka? Zgoraj tapni puščico za razveljavitev.</string>
+    <string name="tutorial_guide_end">Odlično! Zdaj lahko zgradiš svoj 3D svet. Preizkušaj naprej tukaj ali pojdi nazaj.</string>
+    <string name="tutorial_legend_undo">Razveljavi in uveljavi</string>
+    <string name="tutorial_legend_exact">Natančne vrednosti</string>
+    <string name="tutorial_game_name">Moja prva 3D igra</string>
+    <string name="tutorial_game_hero">Junak</string>
+    <string name="tutorial_game_coins">Kovanci</string>
+    <string name="tutorial_game_coin">kovanec %1$d</string>
+    <string name="tutorial_game_box">zaboj %1$d</string>
+    <string name="tutorial_game_score">Točke</string>
+    <string name="tutorial_game_note_start">Predmeti so bili postavljeni v 3D urejevalniku. Ti bloki oživijo junaka.</string>
+    <string name="tutorial_game_note_jump">Dotik ob igralni palici sproži junakov skok.</string>
+    <string name="tutorial_game_note_coin">Čaka, da se junak dotakne kovanca, nato kovanec izgine.</string>
+    <string name="tutorial_world">Kaj je 3D svet?</string>
+    <string name="tutorial_world_summary">Osi, velikosti in kje je kaj</string>
+    <string name="tutorial_world_1">Tri števila za vsako mesto</string>
+    <string name="tutorial_world_1_text">x gre v desno, y navzgor, z pa proti tebi. Tla so tam, kjer je y 0. Povsod v urejevalniku je x rdeč, y zelen in z moder.</string>
+    <string name="tutorial_world_2">Kako veliko je?</string>
+    <string formatted="false" name="tutorial_world_2_text">En kvadratek mreže je 1 enota. Kocka z velikostjo 100 % meri 2 enoti. Prilagodijo se tudi tvoji modeli: najdaljša stran meri 2 enoti, ne glede na datoteko.</string>
+    <string name="tutorial_world_3">Kje to najdeš</string>
+    <string name="tutorial_world_3_text">Odpri projekt in tapni tri pike zgoraj. Tam sta »%1$s« in »%2$s«. Bloki so v kategoriji »%3$s«.</string>
+    <string name="tutorial_files">Uvoz modelov</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX in OBJ v datotekah projekta</string>
+    <string name="tutorial_files_1">Katere datoteke delujejo?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX in OBJ. Najlažji je GLB: oblika, barve in animacije so v eni datoteki. Izvozijo ga Blender in številni drugi 3D programi.</string>
+    <string name="tutorial_files_2">Dodaj datoteko</string>
+    <string name="tutorial_files_2_text">V projektu tapni tri pike, nato »%1$s«, nato »%2$s«. Izberi model v telefonu.</string>
+    <string name="tutorial_files_3">Modeli iz več datotek</string>
+    <string name="tutorial_files_3_text">Modeli GLTF in OBJ imajo pogosto še druge datoteke, na primer .bin, .mtl in slike. Izberi vse skupaj: pridrži prvo, nato tapni druge. Brez njih model nima barv ali se ne odpre.</string>
+    <string name="tutorial_files_4">Vsaka datoteka ima ID</string>
+    <string name="tutorial_files_4_text">ID je kratko ime, po katerem bloki najdejo datoteko, na primer »junak«. Tapni datoteko, da spremeniš ali kopiraš njen ID.</string>
+    <string name="tutorial_files_5">Boljša različica modela</string>
+    <string name="tutorial_files_5_text">Tapni datoteko in izberi »%1$s«. ID ostane enak, zato se novi model pojavi povsod in nobenega bloka ni treba spreminjati.</string>
+    <string name="tutorial_editor">3D urejevalnik</string>
+    <string name="tutorial_editor_summary">Odpiranje, dodajanje predmetov in razgledovanje</string>
+    <string name="tutorial_editor_1">Odpri urejevalnik</string>
+    <string name="tutorial_editor_1_text">V projektu tapni tri pike, nato »%1$s«. Vsaka scena ima svoj 3D svet. Shranjevati ni treba: to se zgodi, ko zapustiš urejevalnik.</string>
+    <string name="tutorial_editor_2">Dodaj predmet</string>
+    <string name="tutorial_editor_2_text">Tapni +. Na vrhu seznama so tvoji modeli iz datotek projekta, pod njimi preproste oblike: »%1$s«, »%2$s«, »%3$s«, »%4$s« in »%5$s«.</string>
+    <string name="tutorial_editor_3">Razglej se</string>
+    <string name="tutorial_editor_3_text">Povleci s prstom po praznem mestu, da zavrtiš pogled.</string>
+    <string name="tutorial_editor_4">Bližje in dlje</string>
+    <string name="tutorial_editor_4_text">Razširi dva prsta, da se približaš, in ju stisni, da se oddaljiš. Premakni oba skupaj, da premakneš pogled.</string>
+    <string name="tutorial_editor_5">Izberi predmet</string>
+    <string name="tutorial_editor_5_text">Tapni predmet in dobi rumen okvir. Če je skrit ali daleč, tapni ime levo zgoraj in ga izberi s seznama. Pogled se premakne k njemu.</string>
+    <string name="tutorial_place">Postavljaj predmete s prsti</string>
+    <string name="tutorial_place_summary">Premikanje, vrtenje, velikost, kopiranje</string>
+    <string name="tutorial_place_1">Premikanje</string>
+    <string name="tutorial_place_1_text">Vleci izbrani predmet in drsel bo po tleh. Puščica ga premakne le v eno smer. Zelena puščica ga dvigne.</string>
+    <string name="tutorial_place_2">Vrtenje</string>
+    <string name="tutorial_place_2_text">Tapni »%1$s« in povleci obroč. Ali vleci sam predmet vstran in zavrtel se bo kot na krožniku.</string>
+    <string name="tutorial_place_3">Spreminjanje velikosti</string>
+    <string name="tutorial_place_3_text">Tapni »%1$s« in vleci predmet gor, da ga povečaš, ali dol, da ga pomanjšaš.</string>
+    <string name="tutorial_place_4">Uporabni gumbi</string>
+    <string name="tutorial_place_4_text">Ti gumbi so na dnu urejevalnika, puščici za razveljavitev pa na vrhu.</string>
+    <string name="tutorial_place_5">Gradi hitro</string>
+    <string name="tutorial_place_5_text">Naredi eno drevo ali kos zidu in ga kopiraj. Z vklopljeno mrežo se kosi natančno prilegajo. Za zelo drobne premike mrežo izklopi.</string>
+    <string name="tutorial_exact">Imena, barve in vedenje</string>
+    <string name="tutorial_exact_summary">Vse, kar se skriva za svinčnikom</string>
+    <string name="tutorial_exact_1">Svinčnik</string>
+    <string name="tutorial_exact_1_text">Izberi predmet in tapni svinčnik. Tu vneseš natančen položaj, zasuk in velikost ter izbereš animacijo, ki teče od začetka.</string>
+    <string name="tutorial_exact_2">Daj mu dobro ime</string>
+    <string name="tutorial_exact_2_text">ID predmeta je njegovo ime za bloke. »junak« ali »vrata 1« si je lažje zapomniti kot »kocka 7«. Dva predmeta ne moreta imeti enakega ID.</string>
+    <string name="tutorial_exact_3">Barva</string>
+    <string name="tutorial_exact_3_text">Barva obarva ves predmet. Bela pokaže model tak, kot je bil narejen.</string>
+    <string name="tutorial_exact_4">Vedenje</string>
+    <string name="tutorial_exact_4_text">»%1$s«: zid ali tla, ki ustavijo druge. »%2$s«: junak, ki pada in ga ustavijo trdne stvari. »%3$s«: kovanci in okraski.</string>
+    <string name="tutorial_view">Začetni pogled in nebo</string>
+    <string name="tutorial_view_summary">Kaj se vidi najprej</string>
+    <string name="tutorial_view_1">Kje začne kamera</string>
+    <string name="tutorial_view_1_text">Vrti pogled, dokler ti ni všeč. Nato tapni tri pike v urejevalniku in »%1$s«. Igra se začne natanko tako. »%2$s« te vrne na ta pogled.</string>
+    <string name="tutorial_view_2">Nebo</string>
+    <string name="tutorial_view_2_text">V istem meniju je »%1$s«. Brez neba se za 3D predmeti vidi ozadje scene, zato lahko narišeš tudi svoje.</string>
+    <string name="tutorial_blocks">3D bloki in ID</string>
+    <string name="tutorial_blocks_summary">Kako bloki najdejo predmete</string>
+    <string name="tutorial_blocks_1">Urejevalnik in bloki delujejo skupaj</string>
+    <string name="tutorial_blocks_1_text">Vse iz urejevalnika je tu, takoj ko se scena začne. Če želiš nekaj narediti s predmetom, v blok napiši njegov ID.</string>
+    <string name="tutorial_blocks_2">Predmeti, ki se pojavijo pozneje</string>
+    <string name="tutorial_blocks_2_text">S temi bloki dodaš predmete med igro, na primer sovražnike. Prvi blok pokaže model iz datotek projekta: vanj napiši ID datoteke.</string>
+    <string name="tutorial_blocks_3">Izberi mesto na oko</string>
+    <string name="tutorial_blocks_3_text">Števil ni treba ugibati. V enem od teh blokov tapni x, y ali z in izberi »%1$s«. Premakni predmet, kamor želiš, in potrdi desno zgoraj. Blok prevzame števila.</string>
+    <string name="tutorial_motion">Gibanje in fizika</string>
+    <string name="tutorial_motion_summary">Drsenje, vrtenje, padanje, skakanje</string>
+    <string name="tutorial_motion_1">Spravi stvari v gibanje</string>
+    <string name="tutorial_motion_1_text">Dvigalo ali vrata zdrsnejo na novo mesto v nekaj sekundah. »%1$s« gre tja, kamor gleda predmet. Daj »%2$s« v zanko in kovanec se vrti.</string>
+    <string name="tutorial_motion_2">Padanje in skakanje</string>
+    <string name="tutorial_motion_2_text">Junak potrebuje vedenje »%1$s«, tla in zaboji pa »%2$s«. Junak skoči le, ko na nečem stoji. Nič ne pade pod y 0.</string>
+    <string name="tutorial_joystick">Igralna palica</string>
+    <string name="tutorial_joystick_summary">Hoja in merjenje</string>
+    <string name="tutorial_joystick_1">Hoja</string>
+    <string name="tutorial_joystick_1_text">Dovolj je en blok, le enkrat na začetku, ne v zanki. Igralna palica se pojavi sama. Junak gre, kamor potisneš, in se tja tudi obrne.</string>
+    <string name="tutorial_joystick_2">Meri z drugo palico</string>
+    <string name="tutorial_joystick_2_text">Z drugo igralno palico lahko junak hodi na eno stran in gleda na drugo. Tako delujejo strelske igre.</string>
+    <string name="tutorial_animation">Animacije</string>
+    <string name="tutorial_animation_summary">Hoja, stanje, napad</string>
+    <string name="tutorial_animation_1">Predvajaj animacijo</string>
+    <string name="tutorial_animation_1_text">Animacije so del modela. V bloku tapni polje za animacijo: aplikacija najde vse animacije modela in jih pokaže na seznamu.</string>
+    <string name="tutorial_animation_2">Je seznam prazen?</string>
+    <string name="tutorial_animation_2_text">Potem model nima animacij. Izvozi ga znova skupaj z animacijami, najbolje kot GLB, in zamenjaj datoteko v »%1$s«.</string>
+    <string name="tutorial_camera">Kamera</string>
+    <string name="tutorial_camera_summary">Sledenje junaku, pogled od zgoraj</string>
+    <string name="tutorial_camera_1">Sledi junaku</string>
+    <string name="tutorial_camera_1_text">Ta blok uporabi enkrat na začetku. Kamera ostane za junakom, vedno na isti strani ali gleda z njegovimi očmi.</string>
+    <string name="tutorial_camera_2">Od zgoraj</string>
+    <string name="tutorial_camera_2_text">Tako je videti veliko arenskih iger. Nagib določa, koliko se vidi s strani.</string>
+    <string name="tutorial_camera_3">Naj se kamera vrti</string>
+    <string name="tutorial_camera_3_text">V igri se kamera vrti s prstom ali z igralno palico.</string>
+    <string name="tutorial_beauty">Lepa grafika</string>
+    <string name="tutorial_beauty_summary">Svetloba, sence in realizem</string>
+    <string name="tutorial_beauty_1">Svetloba in sence</string>
+    <string name="tutorial_beauty_1_text">Jakost in smer svetlobe ustvarita jutro, poldne ali večer. Ostalo naredi primerno nebo.</string>
+    <string name="tutorial_beauty_2">Izberi slog</string>
+    <string name="tutorial_beauty_2_text">»%1$s« je živahen in hiter. »%2$s« pokaže kovino, lesk in odseve. »%3$s« je najlepši, a potrebuje zmogljiv telefon.</string>
+    <string name="tutorial_touch">Zbiranje, zadetki, dotiki</string>
+    <string name="tutorial_touch_summary">Kaj se zgodi, ko se predmeti srečajo</string>
+    <string name="tutorial_touch_1">Poberi kovanec</string>
+    <string name="tutorial_touch_1_text">V urejevalniku formul odpri »%1$s«. V skupini »%2$s« je »%3$s«. Vanj napiši oba ID. Kovanec izgine, takoj ko se ga junak dotakne.</string>
+    <string name="tutorial_touch_2">Še več vprašanj svetu</string>
+    <string name="tutorial_touch_2_text">»%1$s« pove, ali je sovražnik blizu. »%2$s« iz predmeta naredi gumb. »%3$s« pove, ali lahko junak skoči.</string>
+    <string name="tutorial_help">Nekaj ne deluje?</string>
+    <string name="tutorial_help_summary">Najpogostejše težave</string>
+    <string name="tutorial_help_1">Ni modela ali barv</string>
+    <string name="tutorial_help_1_text">Če aplikacija pravi, da datoteka manjka, dodaj prav to datoteko v »%1$s«. Če je model bel, manjkajo njegove slike. Najlažja je ena sama datoteka GLB.</string>
+    <string name="tutorial_help_2">Junak hodi skozi zidove</string>
+    <string name="tutorial_help_2_text">Zidovi potrebujejo vedenje »%1$s«, junak pa »%2$s«. Preveri tudi, ali je ID v bloku zapisan natanko tako kot v urejevalniku.</string>
+    <string name="tutorial_help_3">Igra je počasna</string>
+    <string name="tutorial_help_3_text">Izberi grafiko »%1$s«, izklopi sence in uporabi modele z manj trikotniki. Odstrani predmete, ki niso več potrebni.</string>
+    <string name="tutorial_game">Tvoja prva 3D igra</string>
+    <string name="tutorial_game_summary">Končan primer, ki ga lahko spreminjaš</string>
+    <string name="tutorial_game_1">Kaj je v njej</string>
+    <string name="tutorial_game_1_text">Junak z igralno palico, zaboji za skakanje, pet kovancev in točke. Spodnji gumb jo ustvari kot nov projekt.</string>
+    <string name="tutorial_game_2">Naj bo tvoja</string>
+    <string name="tutorial_game_2_text">Najprej jo preizkusi. Nato odpri »%1$s« in premakni zaboje, dodaj kovance ali zamenjaj junaka s svojim modelom. Oglej si bloke, da vidiš, kako deluje.</string>
+</resources>

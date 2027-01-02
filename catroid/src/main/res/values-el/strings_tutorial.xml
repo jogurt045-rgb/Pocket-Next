@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">Οδηγός 3D</string>
+    <string name="tutorial_intro">Μάθε βήμα βήμα να φτιάχνεις παιχνίδια 3D. Ξεκίνα με το πρώτο μάθημα ή άνοιξε αυτό που χρειάζεσαι.</string>
+    <string name="tutorial_progress">Ολοκληρωμένα μαθήματα: %1$d από %2$d</string>
+    <string name="tutorial_practice">Εξάσκηση στον επεξεργαστή 3D</string>
+    <string name="tutorial_practice_summary">Τα κάνεις όλα εσύ και η εφαρμογή δείχνει το επόμενο βήμα. Τα έργα σου μένουν όπως είναι.</string>
+    <string name="tutorial_practice_title">Εξάσκηση</string>
+    <string name="tutorial_show_me">Δείξε μου πώς γίνεται</string>
+    <string name="tutorial_page">Βήμα %1$d από %2$d</string>
+    <string name="tutorial_done">Το μάθημα ολοκληρώθηκε</string>
+    <string name="tutorial_back">Πίσω</string>
+    <string name="tutorial_create_game">Δημιουργία του παραδείγματος</string>
+    <string name="tutorial_game_error">Το παιχνίδι-παράδειγμα δεν μπόρεσε να δημιουργηθεί.</string>
+    <string name="tutorial_close">Κλείσιμο συμβουλών</string>
+    <string name="tutorial_guide_add">Πάτησε + και διάλεξε «%1$s».</string>
+    <string name="tutorial_guide_look">Κοίτα γύρω: σύρε ένα δάχτυλο δίπλα στον κύβο.</string>
+    <string name="tutorial_guide_zoom">Βάλε δύο δάχτυλα στην οθόνη. Άνοιξέ τα για να πλησιάσεις, κούνα και τα δύο για να μετακινήσεις τη θέα.</string>
+    <string name="tutorial_guide_move">Σύρε τον κύβο στο πάτωμα ή τράβα το κόκκινο ή το μπλε βέλος του.</string>
+    <string name="tutorial_guide_raise">Τώρα τράβα το πράσινο βέλος: ο κύβος ανεβαίνει.</string>
+    <string name="tutorial_guide_turn">Πάτησε «%1$s» και σύρε έναν από τους χρωματιστούς δακτυλίους.</string>
+    <string name="tutorial_guide_size">Πάτησε «%1$s» και σύρε τον κύβο πάνω ή κάτω.</string>
+    <string name="tutorial_guide_copy">Πάτησε κάτω το κουμπί «%1$s». Εμφανίζεται δεύτερος κύβος.</string>
+    <string name="tutorial_guide_exact">Πάτησε κάτω το μολύβι. Στο «%1$s» διάλεξε «%2$s» και αποθήκευσε.</string>
+    <string name="tutorial_guide_undo">Έγινε λάθος; Πάτησε πάνω το βέλος αναίρεσης.</string>
+    <string name="tutorial_guide_end">Μπράβο! Τώρα μπορείς να χτίσεις τον δικό σου κόσμο 3D. Συνέχισε να δοκιμάζεις εδώ ή πήγαινε πίσω.</string>
+    <string name="tutorial_legend_undo">Αναίρεση και επανάληψη</string>
+    <string name="tutorial_legend_exact">Ακριβείς τιμές</string>
+    <string name="tutorial_game_name">Το πρώτο μου παιχνίδι 3D</string>
+    <string name="tutorial_game_hero">Ήρωας</string>
+    <string name="tutorial_game_coins">Νομίσματα</string>
+    <string name="tutorial_game_coin">νόμισμα %1$d</string>
+    <string name="tutorial_game_box">κουτί %1$d</string>
+    <string name="tutorial_game_score">Σκορ</string>
+    <string name="tutorial_game_note_start">Τα αντικείμενα τοποθετήθηκαν στον επεξεργαστή 3D. Αυτά τα τουβλάκια ζωντανεύουν τον ήρωα.</string>
+    <string name="tutorial_game_note_jump">Ένα πάτημα δίπλα στο χειριστήριο κάνει τον ήρωα να πηδήξει.</string>
+    <string name="tutorial_game_note_coin">Περιμένει ώσπου ο ήρωας να αγγίξει το νόμισμα και μετά το νόμισμα εξαφανίζεται.</string>
+    <string name="tutorial_world">Τι είναι ένας κόσμος 3D;</string>
+    <string name="tutorial_world_summary">Άξονες, μεγέθη και πού βρίσκεται το καθετί</string>
+    <string name="tutorial_world_1">Τρεις αριθμοί για κάθε θέση</string>
+    <string name="tutorial_world_1_text">Το x πάει δεξιά, το y πάνω και το z έρχεται προς εσένα. Το πάτωμα είναι εκεί όπου το y είναι 0. Παντού στον επεξεργαστή το x είναι κόκκινο, το y πράσινο και το z μπλε.</string>
+    <string name="tutorial_world_2">Πόσο μεγάλο είναι;</string>
+    <string formatted="false" name="tutorial_world_2_text">Ένα τετράγωνο του πλέγματος είναι 1 μονάδα. Ένας κύβος με μέγεθος 100 % είναι 2 μονάδες. Και τα μοντέλα σου προσαρμόζονται: η πιο μακριά πλευρά γίνεται 2 μονάδες, ό,τι κι αν λέει το αρχείο.</string>
+    <string name="tutorial_world_3">Πού θα το βρεις</string>
+    <string name="tutorial_world_3_text">Άνοιξε ένα έργο και πάτησε πάνω τις τρεις τελείες. Εκεί είναι τα «%1$s» και «%2$s». Τα τουβλάκια είναι στην κατηγορία «%3$s».</string>
+    <string name="tutorial_files">Εισαγωγή μοντέλων</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX και OBJ στα αρχεία του έργου</string>
+    <string name="tutorial_files_1">Ποια αρχεία κάνουν;</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX και OBJ. Το πιο εύκολο είναι το GLB: σχήμα, χρώματα και κινήσεις είναι σε ένα αρχείο. Το εξάγουν το Blender και πολλά άλλα προγράμματα 3D.</string>
+    <string name="tutorial_files_2">Πρόσθεσε ένα αρχείο</string>
+    <string name="tutorial_files_2_text">Στο έργο πάτησε τις τρεις τελείες, μετά «%1$s» και μετά «%2$s». Διάλεξε το μοντέλο στο τηλέφωνό σου.</string>
+    <string name="tutorial_files_3">Μοντέλα από πολλά αρχεία</string>
+    <string name="tutorial_files_3_text">Τα μοντέλα GLTF και OBJ έχουν συχνά κι άλλα αρχεία, για παράδειγμα .bin, .mtl και εικόνες. Διάλεξέ τα όλα μαζί: κράτα πατημένο το πρώτο και πάτησε τα άλλα. Χωρίς αυτά το μοντέλο δεν έχει χρώματα ή δεν ανοίγει.</string>
+    <string name="tutorial_files_4">Κάθε αρχείο έχει ένα ID</string>
+    <string name="tutorial_files_4_text">Το ID είναι το σύντομο όνομα με το οποίο τα τουβλάκια βρίσκουν το αρχείο, για παράδειγμα «ήρωας». Πάτησε ένα αρχείο για να αλλάξεις ή να αντιγράψεις το ID του.</string>
+    <string name="tutorial_files_5">Μια καλύτερη έκδοση του μοντέλου</string>
+    <string name="tutorial_files_5_text">Πάτησε το αρχείο και διάλεξε «%1$s». Το ID μένει ίδιο, οπότε το νέο μοντέλο εμφανίζεται παντού και κανένα τουβλάκι δεν αλλάζει.</string>
+    <string name="tutorial_editor">Ο επεξεργαστής 3D</string>
+    <string name="tutorial_editor_summary">Άνοιγμα, προσθήκη αντικειμένων και ματιά γύρω</string>
+    <string name="tutorial_editor_1">Άνοιξε τον επεξεργαστή</string>
+    <string name="tutorial_editor_1_text">Στο έργο πάτησε τις τρεις τελείες και μετά «%1$s». Κάθε σκηνή έχει τον δικό της κόσμο 3D. Δεν χρειάζεται αποθήκευση: γίνεται όταν βγαίνεις από τον επεξεργαστή.</string>
+    <string name="tutorial_editor_2">Πρόσθεσε ένα αντικείμενο</string>
+    <string name="tutorial_editor_2_text">Πάτησε +. Πάνω στη λίστα είναι τα μοντέλα σου από τα αρχεία του έργου και κάτω απλά σχήματα: «%1$s», «%2$s», «%3$s», «%4$s» και «%5$s».</string>
+    <string name="tutorial_editor_3">Κοίτα γύρω</string>
+    <string name="tutorial_editor_3_text">Σύρε ένα δάχτυλο σε άδειο σημείο για να γυρίσεις τη θέα.</string>
+    <string name="tutorial_editor_4">Πιο κοντά και πιο μακριά</string>
+    <string name="tutorial_editor_4_text">Άνοιξε δύο δάχτυλα για να πλησιάσεις και κλείσε τα για να απομακρυνθείς. Κούνα τα μαζί για να μετακινήσεις τη θέα.</string>
+    <string name="tutorial_editor_5">Διάλεξε ένα αντικείμενο</string>
+    <string name="tutorial_editor_5_text">Πάτησε ένα αντικείμενο και παίρνει κίτρινο πλαίσιο. Αν είναι κρυμμένο ή μακριά, πάτησε το όνομα πάνω αριστερά και διάλεξέ το από τη λίστα. Η θέα πηγαίνει σε αυτό.</string>
+    <string name="tutorial_place">Τοποθέτησε αντικείμενα με τα δάχτυλα</string>
+    <string name="tutorial_place_summary">Μετακίνηση, στροφή, μέγεθος, αντιγραφή</string>
+    <string name="tutorial_place_1">Μετακίνηση</string>
+    <string name="tutorial_place_1_text">Σύρε ένα επιλεγμένο αντικείμενο και γλιστρά στο πάτωμα. Ένα βέλος το μετακινεί μόνο προς μία κατεύθυνση. Το πράσινο βέλος το σηκώνει.</string>
+    <string name="tutorial_place_2">Στροφή</string>
+    <string name="tutorial_place_2_text">Πάτησε «%1$s» και σύρε έναν δακτύλιο. Ή σύρε το ίδιο το αντικείμενο στο πλάι και γυρίζει σαν σε πιάτο.</string>
+    <string name="tutorial_place_3">Αλλαγή μεγέθους</string>
+    <string name="tutorial_place_3_text">Πάτησε «%1$s» και σύρε το αντικείμενο πάνω για να μεγαλώσει και κάτω για να μικρύνει.</string>
+    <string name="tutorial_place_4">Χρήσιμα κουμπιά</string>
+    <string name="tutorial_place_4_text">Αυτά τα κουμπιά είναι κάτω στον επεξεργαστή, τα βέλη αναίρεσης είναι πάνω.</string>
+    <string name="tutorial_place_5">Χτίσε γρήγορα</string>
+    <string name="tutorial_place_5_text">Φτιάξε ένα δέντρο ή ένα κομμάτι τοίχου και αντίγραψέ το. Με ανοιχτό το πλέγμα τα κομμάτια ταιριάζουν ακριβώς. Κλείσε το πλέγμα για πολύ μικρές κινήσεις.</string>
+    <string name="tutorial_exact">Ονόματα, χρώματα και συμπεριφορά</string>
+    <string name="tutorial_exact_summary">Όλα όσα κρύβει το μολύβι</string>
+    <string name="tutorial_exact_1">Το μολύβι</string>
+    <string name="tutorial_exact_1_text">Διάλεξε ένα αντικείμενο και πάτησε το μολύβι. Εδώ γράφεις ακριβή θέση, στροφή και μέγεθος και διαλέγεις την κίνηση που παίζει από την αρχή.</string>
+    <string name="tutorial_exact_2">Δώσε καλό όνομα</string>
+    <string name="tutorial_exact_2_text">Το ID ενός αντικειμένου είναι το όνομά του για τα τουβλάκια. Το «ήρωας» ή «πόρτα 1» το θυμάσαι πιο εύκολα από το «κύβος 7». Δύο αντικείμενα δεν μπορούν να έχουν το ίδιο ID.</string>
+    <string name="tutorial_exact_3">Χρώμα</string>
+    <string name="tutorial_exact_3_text">Το χρώμα βάφει όλο το αντικείμενο. Το λευκό δείχνει το μοντέλο όπως φτιάχτηκε.</string>
+    <string name="tutorial_exact_4">Συμπεριφορά</string>
+    <string name="tutorial_exact_4_text">«%1$s»: τοίχος ή πάτωμα που σταματά τους άλλους. «%2$s»: ο ήρωας, που πέφτει και τον σταματούν τα στερεά πράγματα. «%3$s»: νομίσματα και στολίδια.</string>
+    <string name="tutorial_view">Αρχική θέα και ουρανός</string>
+    <string name="tutorial_view_summary">Τι φαίνεται πρώτο</string>
+    <string name="tutorial_view_1">Από πού ξεκινά η κάμερα</string>
+    <string name="tutorial_view_1_text">Γύρισε τη θέα ώσπου να σου αρέσει. Μετά πάτησε τις τρεις τελείες στον επεξεργαστή και «%1$s». Το παιχνίδι ξεκινά ακριβώς έτσι. Το «%2$s» σε γυρίζει εκεί.</string>
+    <string name="tutorial_view_2">Ο ουρανός</string>
+    <string name="tutorial_view_2_text">Στο ίδιο μενού είναι το «%1$s». Χωρίς ουρανό φαίνεται πίσω από τα αντικείμενα 3D το φόντο της σκηνής, οπότε μπορείς να ζωγραφίσεις και δικό σου.</string>
+    <string name="tutorial_blocks">Τουβλάκια 3D και ID</string>
+    <string name="tutorial_blocks_summary">Πώς βρίσκουν τα τουβλάκια τα αντικείμενα</string>
+    <string name="tutorial_blocks_1">Επεξεργαστής και τουβλάκια συνεργάζονται</string>
+    <string name="tutorial_blocks_1_text">Όλα από τον επεξεργαστή είναι εκεί μόλις αρχίσει η σκηνή. Για να κάνεις κάτι με ένα αντικείμενο, γράψε το ID του στο τουβλάκι.</string>
+    <string name="tutorial_blocks_2">Αντικείμενα που εμφανίζονται αργότερα</string>
+    <string name="tutorial_blocks_2_text">Με αυτά τα τουβλάκια προσθέτεις αντικείμενα όσο τρέχει το παιχνίδι, για παράδειγμα εχθρούς. Το πρώτο δείχνει ένα μοντέλο από τα αρχεία του έργου: γράψε σε αυτό το ID του αρχείου.</string>
+    <string name="tutorial_blocks_3">Διάλεξε τη θέση με το μάτι</string>
+    <string name="tutorial_blocks_3_text">Δεν χρειάζεται να μαντεύεις αριθμούς. Πάτησε x, y ή z σε ένα από αυτά τα τουβλάκια και διάλεξε «%1$s». Πήγαινε το αντικείμενο όπου θέλεις και επιβεβαίωσε πάνω δεξιά. Το τουβλάκι παίρνει τους αριθμούς.</string>
+    <string name="tutorial_motion">Κίνηση και φυσική</string>
+    <string name="tutorial_motion_summary">Γλίστρημα, στροφή, πτώση, άλμα</string>
+    <string name="tutorial_motion_1">Βάλε τα πράγματα σε κίνηση</string>
+    <string name="tutorial_motion_1_text">Ένα ασανσέρ ή μια πόρτα γλιστρά σε νέα θέση σε λίγα δευτερόλεπτα. Το «%1$s» πάει εκεί που κοιτά το αντικείμενο. Βάλε το «%2$s» σε βρόχο και ένα νόμισμα γυρίζει.</string>
+    <string name="tutorial_motion_2">Πτώση και άλμα</string>
+    <string name="tutorial_motion_2_text">Ο ήρωας χρειάζεται τη συμπεριφορά «%1$s», τα πατώματα και τα κουτιά τη «%2$s». Ο ήρωας πηδά μόνο όταν στέκεται πάνω σε κάτι. Τίποτα δεν πέφτει κάτω από y 0.</string>
+    <string name="tutorial_joystick">Χειριστήριο</string>
+    <string name="tutorial_joystick_summary">Περπάτημα και σημάδεμα</string>
+    <string name="tutorial_joystick_1">Περπάτημα</string>
+    <string name="tutorial_joystick_1_text">Φτάνει ένα τουβλάκι, μόνο μία φορά στην αρχή, όχι σε βρόχο. Το χειριστήριο εμφανίζεται μόνο του. Ο ήρωας πάει προς τα εκεί που σπρώχνεις και στρίβει κι αυτός εκεί.</string>
+    <string name="tutorial_joystick_2">Σημάδεψε με το άλλο χειριστήριο</string>
+    <string name="tutorial_joystick_2_text">Με δεύτερο χειριστήριο ο ήρωας μπορεί να περπατά προς μια μεριά και να κοιτά προς άλλη. Έτσι δουλεύουν τα παιχνίδια βολών.</string>
+    <string name="tutorial_animation">Κινήσεις</string>
+    <string name="tutorial_animation_summary">Περπάτημα, στάση, επίθεση</string>
+    <string name="tutorial_animation_1">Παίξε μια κίνηση</string>
+    <string name="tutorial_animation_1_text">Οι κινήσεις έρχονται με το μοντέλο. Πάτησε στο τουβλάκι το πεδίο της κίνησης: η εφαρμογή βρίσκει όλες τις κινήσεις του μοντέλου και τις δείχνει σε λίστα.</string>
+    <string name="tutorial_animation_2">Η λίστα είναι άδεια;</string>
+    <string name="tutorial_animation_2_text">Τότε το μοντέλο δεν έχει κινήσεις. Κάνε ξανά εξαγωγή μαζί με τις κινήσεις, καλύτερα ως GLB, και αντικατάστησε το αρχείο στο «%1$s».</string>
+    <string name="tutorial_camera">Κάμερα</string>
+    <string name="tutorial_camera_summary">Ακολούθησε τον ήρωα, κοίτα από ψηλά</string>
+    <string name="tutorial_camera_1">Ακολούθησε τον ήρωα</string>
+    <string name="tutorial_camera_1_text">Χρησιμοποίησε αυτό το τουβλάκι μία φορά στην αρχή. Η κάμερα μένει πίσω από τον ήρωα, πάντα στην ίδια πλευρά, ή βλέπει με τα μάτια του.</string>
+    <string name="tutorial_camera_2">Από ψηλά</string>
+    <string name="tutorial_camera_2_text">Έτσι φαίνονται πολλά παιχνίδια αρένας. Η κλίση ορίζει πόσο φαίνεται από το πλάι.</string>
+    <string name="tutorial_camera_3">Άφησε την κάμερα να γυρίζει</string>
+    <string name="tutorial_camera_3_text">Στο παιχνίδι η κάμερα γυρίζει με ένα δάχτυλο ή με χειριστήριο.</string>
+    <string name="tutorial_beauty">Όμορφα γραφικά</string>
+    <string name="tutorial_beauty_summary">Φως, σκιές και ρεαλισμός</string>
+    <string name="tutorial_beauty_1">Φως και σκιές</string>
+    <string name="tutorial_beauty_1_text">Η ένταση και η κατεύθυνση του φωτός φτιάχνουν πρωί, μεσημέρι ή βράδυ. Τα υπόλοιπα τα κάνει ένας ταιριαστός ουρανός.</string>
+    <string name="tutorial_beauty_2">Διάλεξε το στιλ</string>
+    <string name="tutorial_beauty_2_text">Το «%1$s» είναι ζωηρό και γρήγορο. Το «%2$s» δείχνει μέταλλο, γυαλάδα και αντανακλάσεις. Το «%3$s» είναι το πιο όμορφο, αλλά θέλει δυνατό τηλέφωνο.</string>
+    <string name="tutorial_touch">Μάζεψε, πέτυχε, πάτησε</string>
+    <string name="tutorial_touch_summary">Τι γίνεται όταν συναντιούνται αντικείμενα</string>
+    <string name="tutorial_touch_1">Μάζεψε ένα νόμισμα</string>
+    <string name="tutorial_touch_1_text">Στον επεξεργαστή τύπων άνοιξε «%1$s». Στην ομάδα «%2$s» είναι το «%3$s». Γράψε εκεί τα δύο ID. Το νόμισμα εξαφανίζεται μόλις το αγγίξει ο ήρωας.</string>
+    <string name="tutorial_touch_2">Κι άλλες ερωτήσεις στον κόσμο</string>
+    <string name="tutorial_touch_2_text">Το «%1$s» λέει αν είναι κοντά ένας εχθρός. Το «%2$s» κάνει ένα αντικείμενο κουμπί. Το «%3$s» λέει αν ο ήρωας μπορεί να πηδήξει.</string>
+    <string name="tutorial_help">Κάτι δεν δουλεύει;</string>
+    <string name="tutorial_help_summary">Τα πιο συχνά προβλήματα</string>
+    <string name="tutorial_help_1">Χωρίς μοντέλο ή χωρίς χρώματα</string>
+    <string name="tutorial_help_1_text">Αν η εφαρμογή λέει ότι λείπει ένα αρχείο, πρόσθεσε ακριβώς αυτό στο «%1$s». Αν το μοντέλο είναι λευκό, λείπουν οι εικόνες του. Το πιο εύκολο είναι ένα μόνο αρχείο GLB.</string>
+    <string name="tutorial_help_2">Ο ήρωας περνά μέσα από τοίχους</string>
+    <string name="tutorial_help_2_text">Οι τοίχοι χρειάζονται τη συμπεριφορά «%1$s» και ο ήρωας τη «%2$s». Έλεγξε και αν το ID στο τουβλάκι είναι γραμμένο ακριβώς όπως στον επεξεργαστή.</string>
+    <string name="tutorial_help_3">Το παιχνίδι είναι αργό</string>
+    <string name="tutorial_help_3_text">Διάλεξε γραφικά «%1$s», κλείσε τις σκιές και χρησιμοποίησε μοντέλα με λιγότερα τρίγωνα. Σβήσε αντικείμενα που δεν χρειάζονται πια.</string>
+    <string name="tutorial_game">Το πρώτο σου παιχνίδι 3D</string>
+    <string name="tutorial_game_summary">Ένα έτοιμο παράδειγμα που μπορείς να αλλάξεις</string>
+    <string name="tutorial_game_1">Τι έχει μέσα</string>
+    <string name="tutorial_game_1_text">Έναν ήρωα με χειριστήριο, κουτιά για άλματα, πέντε νομίσματα και σκορ. Το κουμπί παρακάτω το φτιάχνει ως νέο έργο.</string>
+    <string name="tutorial_game_2">Κάν\' το δικό σου</string>
+    <string name="tutorial_game_2_text">Παίξε το πρώτα. Μετά άνοιξε «%1$s» και μετακίνησε τα κουτιά, πρόσθεσε νομίσματα ή βάλε στη θέση του ήρωα το δικό σου μοντέλο. Δες τα τουβλάκια για να καταλάβεις πώς δουλεύει.</string>
+</resources>

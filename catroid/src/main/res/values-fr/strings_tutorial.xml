@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">Tutoriel 3D</string>
+    <string name="tutorial_intro">Apprends pas à pas à créer des jeux 3D. Commence par la première leçon ou ouvre celle dont tu as besoin.</string>
+    <string name="tutorial_progress">Leçons terminées : %1$d sur %2$d</string>
+    <string name="tutorial_practice">S\'entraîner dans l\'éditeur 3D</string>
+    <string name="tutorial_practice_summary">Tu fais tout toi-même et l\'application montre l\'étape suivante. Tes projets restent comme ils sont.</string>
+    <string name="tutorial_practice_title">Entraînement</string>
+    <string name="tutorial_show_me">Montre-moi comment faire</string>
+    <string name="tutorial_page">Étape %1$d sur %2$d</string>
+    <string name="tutorial_done">Leçon terminée</string>
+    <string name="tutorial_back">Retour</string>
+    <string name="tutorial_create_game">Créer le jeu d\'exemple</string>
+    <string name="tutorial_game_error">Impossible de créer le jeu d\'exemple.</string>
+    <string name="tutorial_close">Fermer les conseils</string>
+    <string name="tutorial_guide_add">Touche + et choisis « %1$s ».</string>
+    <string name="tutorial_guide_look">Regarde autour : fais glisser un doigt à côté du cube.</string>
+    <string name="tutorial_guide_zoom">Pose deux doigts sur l\'écran. Écarte-les pour te rapprocher, déplace les deux pour décaler la vue.</string>
+    <string name="tutorial_guide_move">Fais glisser le cube sur le sol ou tire sa flèche rouge ou bleue.</string>
+    <string name="tutorial_guide_raise">Tire maintenant la flèche verte : le cube monte.</string>
+    <string name="tutorial_guide_turn">Touche « %1$s » et fais glisser un des anneaux colorés.</string>
+    <string name="tutorial_guide_size">Touche « %1$s » et fais glisser le cube vers le haut ou le bas.</string>
+    <string name="tutorial_guide_copy">Touche le bouton « %1$s » en bas. Un deuxième cube apparaît.</string>
+    <string name="tutorial_guide_exact">Touche le crayon en bas. Sous « %1$s », choisis « %2$s » et enregistre.</string>
+    <string name="tutorial_guide_undo">Une erreur ? Touche la flèche d\'annulation en haut.</string>
+    <string name="tutorial_guide_end">Bravo ! Tu peux maintenant construire ton propre monde 3D. Continue d\'essayer ici ou reviens en arrière.</string>
+    <string name="tutorial_legend_undo">Annuler et rétablir</string>
+    <string name="tutorial_legend_exact">Valeurs exactes</string>
+    <string name="tutorial_game_name">Mon premier jeu 3D</string>
+    <string name="tutorial_game_hero">Héros</string>
+    <string name="tutorial_game_coins">Pièces</string>
+    <string name="tutorial_game_coin">pièce %1$d</string>
+    <string name="tutorial_game_box">caisse %1$d</string>
+    <string name="tutorial_game_score">Score</string>
+    <string name="tutorial_game_note_start">Les objets ont été placés dans l\'éditeur 3D. Ces blocs donnent vie au héros.</string>
+    <string name="tutorial_game_note_jump">Toucher à côté du joystick fait sauter le héros.</string>
+    <string name="tutorial_game_note_coin">Attend que le héros touche la pièce, puis la pièce disparaît.</string>
+    <string name="tutorial_world">Qu\'est-ce qu\'un monde 3D ?</string>
+    <string name="tutorial_world_summary">Les axes, les tailles et où tout se trouve</string>
+    <string name="tutorial_world_1">Trois nombres pour chaque endroit</string>
+    <string name="tutorial_world_1_text">x va vers la droite, y vers le haut et z vient vers toi. Le sol est là où y vaut 0. Partout dans l\'éditeur, x est rouge, y est vert et z est bleu.</string>
+    <string name="tutorial_world_2">Quelle taille ?</string>
+    <string formatted="false" name="tutorial_world_2_text">Un carreau de la grille fait 1 unité. Un cube de taille 100 % fait 2 unités. Tes modèles sont adaptés aussi : le plus long côté devient 2 unités, quoi que dise le fichier.</string>
+    <string name="tutorial_world_3">Où le trouver</string>
+    <string name="tutorial_world_3_text">Ouvre un projet et touche les trois points en haut. Tu y trouves « %1$s » et « %2$s ». Les blocs sont dans la catégorie « %3$s ».</string>
+    <string name="tutorial_files">Importer des modèles</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX et OBJ dans les fichiers du projet</string>
+    <string name="tutorial_files_1">Quels fichiers marchent ?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX et OBJ. GLB est le plus simple : forme, couleurs et animations sont dans un seul fichier. Blender et beaucoup d\'autres programmes 3D savent l\'exporter.</string>
+    <string name="tutorial_files_2">Ajouter un fichier</string>
+    <string name="tutorial_files_2_text">Dans le projet, touche les trois points, puis « %1$s », puis « %2$s ». Choisis le modèle sur ton téléphone.</string>
+    <string name="tutorial_files_3">Modèles en plusieurs fichiers</string>
+    <string name="tutorial_files_3_text">Les modèles GLTF et OBJ ont souvent d\'autres fichiers, par exemple .bin, .mtl et des images. Sélectionne-les tous ensemble : maintiens le premier, puis touche les autres. Sans eux, le modèle n\'a pas de couleurs ou ne s\'ouvre pas.</string>
+    <string name="tutorial_files_4">Chaque fichier a un ID</string>
+    <string name="tutorial_files_4_text">L\'ID est le nom court par lequel les blocs trouvent le fichier, par exemple « héros ». Touche un fichier pour changer ou copier son ID.</string>
+    <string name="tutorial_files_5">Une meilleure version du modèle</string>
+    <string name="tutorial_files_5_text">Touche le fichier et choisis « %1$s ». L\'ID reste le même : le nouveau modèle apparaît partout et aucun bloc n\'est à changer.</string>
+    <string name="tutorial_editor">L\'éditeur 3D</string>
+    <string name="tutorial_editor_summary">L\'ouvrir, ajouter des objets et regarder autour</string>
+    <string name="tutorial_editor_1">Ouvrir l\'éditeur</string>
+    <string name="tutorial_editor_1_text">Dans le projet, touche les trois points, puis « %1$s ». Chaque scène a son propre monde 3D. Pas besoin d\'enregistrer : cela se fait quand tu quittes l\'éditeur.</string>
+    <string name="tutorial_editor_2">Ajouter un objet</string>
+    <string name="tutorial_editor_2_text">Touche +. En haut de la liste se trouvent tes modèles des fichiers du projet, en dessous des formes simples : « %1$s », « %2$s », « %3$s », « %4$s » et « %5$s ».</string>
+    <string name="tutorial_editor_3">Regarder autour</string>
+    <string name="tutorial_editor_3_text">Fais glisser un doigt sur un endroit vide pour tourner la vue.</string>
+    <string name="tutorial_editor_4">Plus près et plus loin</string>
+    <string name="tutorial_editor_4_text">Écarte deux doigts pour te rapprocher et pince pour t\'éloigner. Déplace les deux ensemble pour décaler la vue.</string>
+    <string name="tutorial_editor_5">Sélectionner un objet</string>
+    <string name="tutorial_editor_5_text">Touche un objet : il reçoit un cadre jaune. S\'il est caché ou loin, touche le nom en haut à gauche et choisis-le dans la liste. La vue va alors vers lui.</string>
+    <string name="tutorial_place">Placer les objets avec les doigts</string>
+    <string name="tutorial_place_summary">Déplacer, tourner, redimensionner, copier</string>
+    <string name="tutorial_place_1">Déplacer</string>
+    <string name="tutorial_place_1_text">Fais glisser un objet sélectionné : il glisse sur le sol. Une flèche le déplace dans une seule direction. La flèche verte le soulève.</string>
+    <string name="tutorial_place_2">Tourner</string>
+    <string name="tutorial_place_2_text">Touche « %1$s » et fais glisser un anneau. Ou fais glisser l\'objet sur le côté : il tourne comme sur une assiette.</string>
+    <string name="tutorial_place_3">Redimensionner</string>
+    <string name="tutorial_place_3_text">Touche « %1$s » et fais glisser l\'objet vers le haut pour l\'agrandir ou vers le bas pour le réduire.</string>
+    <string name="tutorial_place_4">Boutons utiles</string>
+    <string name="tutorial_place_4_text">Ces boutons sont en bas de l\'éditeur, les flèches d\'annulation sont en haut.</string>
+    <string name="tutorial_place_5">Construire vite</string>
+    <string name="tutorial_place_5_text">Fais un arbre ou un morceau de mur et copie-le. Avec la grille activée, les morceaux s\'assemblent exactement. Désactive la grille pour des mouvements très fins.</string>
+    <string name="tutorial_exact">Noms, couleurs et comportement</string>
+    <string name="tutorial_exact_summary">Tout ce qui se cache derrière le crayon</string>
+    <string name="tutorial_exact_1">Le crayon</string>
+    <string name="tutorial_exact_1_text">Sélectionne un objet et touche le crayon. Tu y entres la position, la rotation et la taille exactes et tu choisis l\'animation qui joue dès le début.</string>
+    <string name="tutorial_exact_2">Donne-lui un bon nom</string>
+    <string name="tutorial_exact_2_text">L\'ID d\'un objet est son nom pour les blocs. « héros » ou « porte 1 » se retient mieux que « cube 7 ». Deux objets ne peuvent pas avoir le même ID.</string>
+    <string name="tutorial_exact_3">Couleur</string>
+    <string name="tutorial_exact_3_text">La couleur teinte tout l\'objet. Le blanc montre le modèle tel qu\'il a été fait.</string>
+    <string name="tutorial_exact_4">Comportement</string>
+    <string name="tutorial_exact_4_text">« %1$s » : un mur ou un sol qui arrête les autres. « %2$s » : le héros, qui tombe et que les objets solides arrêtent. « %3$s » : les pièces et la décoration.</string>
+    <string name="tutorial_view">Vue de départ et ciel</string>
+    <string name="tutorial_view_summary">Ce que l\'on voit en premier</string>
+    <string name="tutorial_view_1">Où commence la caméra</string>
+    <string name="tutorial_view_1_text">Tourne la vue jusqu\'à ce qu\'elle te plaise. Touche ensuite les trois points dans l\'éditeur et « %1$s ». Le jeu commence exactement ainsi. « %2$s » t\'y ramène.</string>
+    <string name="tutorial_view_2">Le ciel</string>
+    <string name="tutorial_view_2_text">Dans le même menu se trouve « %1$s ». Sans ciel, on voit le fond de la scène derrière les objets 3D : tu peux donc aussi dessiner le tien.</string>
+    <string name="tutorial_blocks">Blocs 3D et ID</string>
+    <string name="tutorial_blocks_summary">Comment les blocs trouvent les objets</string>
+    <string name="tutorial_blocks_1">L\'éditeur et les blocs travaillent ensemble</string>
+    <string name="tutorial_blocks_1_text">Tout ce qui vient de l\'éditeur est là dès que la scène commence. Pour agir sur un objet, écris son ID dans le bloc.</string>
+    <string name="tutorial_blocks_2">Objets qui apparaissent plus tard</string>
+    <string name="tutorial_blocks_2_text">Avec ces blocs, tu ajoutes des objets pendant le jeu, par exemple des ennemis. Le premier bloc montre un modèle des fichiers du projet : écris-y l\'ID du fichier.</string>
+    <string name="tutorial_blocks_3">Choisir l\'endroit visuellement</string>
+    <string name="tutorial_blocks_3_text">Pas besoin de deviner des nombres. Touche x, y ou z dans un de ces blocs et choisis « %1$s ». Déplace l\'objet où tu veux et confirme en haut à droite. Le bloc reprend les nombres.</string>
+    <string name="tutorial_motion">Mouvement et physique</string>
+    <string name="tutorial_motion_summary">Glisser, tourner, tomber, sauter</string>
+    <string name="tutorial_motion_1">Mettre les choses en mouvement</string>
+    <string name="tutorial_motion_1_text">Un ascenseur ou une porte glisse vers un nouvel endroit en quelques secondes. « %1$s » va là où l\'objet regarde. Mets « %2$s » dans une boucle et une pièce tourne.</string>
+    <string name="tutorial_motion_2">Tomber et sauter</string>
+    <string name="tutorial_motion_2_text">Le héros a besoin du comportement « %1$s », les sols et les caisses de « %2$s ». Le héros ne saute que s\'il est posé sur quelque chose. Rien ne tombe sous y 0.</string>
+    <string name="tutorial_joystick">Joystick</string>
+    <string name="tutorial_joystick_summary">Marcher et viser</string>
+    <string name="tutorial_joystick_1">Marcher</string>
+    <string name="tutorial_joystick_1_text">Un seul bloc suffit, une seule fois au début, pas dans une boucle. Le joystick apparaît tout seul. Le héros marche là où tu pousses et se tourne aussi dans cette direction.</string>
+    <string name="tutorial_joystick_2">Viser avec l\'autre joystick</string>
+    <string name="tutorial_joystick_2_text">Avec un deuxième joystick, le héros peut marcher d\'un côté et regarder de l\'autre. C\'est ainsi que marchent les jeux de tir.</string>
+    <string name="tutorial_animation">Animations</string>
+    <string name="tutorial_animation_summary">Marcher, rester debout, attaquer</string>
+    <string name="tutorial_animation_1">Jouer une animation</string>
+    <string name="tutorial_animation_1_text">Les animations viennent avec le modèle. Touche le champ de l\'animation dans le bloc : l\'application trouve toutes les animations du modèle et les affiche en liste.</string>
+    <string name="tutorial_animation_2">La liste est vide ?</string>
+    <string name="tutorial_animation_2_text">Alors le modèle n\'a pas d\'animations. Exporte-le à nouveau avec ses animations, de préférence en GLB, et remplace le fichier dans « %1$s ».</string>
+    <string name="tutorial_camera">Caméra</string>
+    <string name="tutorial_camera_summary">Suivre le héros, regarder d\'en haut</string>
+    <string name="tutorial_camera_1">Suivre le héros</string>
+    <string name="tutorial_camera_1_text">Utilise ce bloc une fois au début. La caméra reste derrière le héros, toujours du même côté, ou regarde par ses yeux.</string>
+    <string name="tutorial_camera_2">D\'en haut</string>
+    <string name="tutorial_camera_2_text">C\'est la vue de beaucoup de jeux d\'arène. L\'inclinaison décide combien on voit de côté.</string>
+    <string name="tutorial_camera_3">Laisse tourner la caméra</string>
+    <string name="tutorial_camera_3_text">Pendant le jeu, on tourne la caméra avec un doigt ou avec un joystick.</string>
+    <string name="tutorial_beauty">De beaux graphismes</string>
+    <string name="tutorial_beauty_summary">Lumière, ombres et réalisme</string>
+    <string name="tutorial_beauty_1">Lumière et ombres</string>
+    <string name="tutorial_beauty_1_text">La luminosité et la direction de la lumière font le matin, le midi ou le soir. Un ciel assorti fait le reste.</string>
+    <string name="tutorial_beauty_2">Choisir le style</string>
+    <string name="tutorial_beauty_2_text">« %1$s » est vif et rapide. « %2$s » montre le métal, la brillance et les reflets. « %3$s » est le plus beau, mais demande un téléphone puissant.</string>
+    <string name="tutorial_touch">Ramasser, frapper, toucher</string>
+    <string name="tutorial_touch_summary">Ce qui se passe quand des objets se rencontrent</string>
+    <string name="tutorial_touch_1">Ramasser une pièce</string>
+    <string name="tutorial_touch_1_text">Dans l\'éditeur de formules, ouvre « %1$s ». Dans le groupe « %2$s », tu trouves « %3$s ». Écris-y les deux ID. La pièce disparaît dès que le héros la touche.</string>
+    <string name="tutorial_touch_2">D\'autres questions au monde</string>
+    <string name="tutorial_touch_2_text">« %1$s » dit si un ennemi est proche. « %2$s » transforme un objet en bouton. « %3$s » dit si le héros peut sauter.</string>
+    <string name="tutorial_help">Quelque chose ne marche pas ?</string>
+    <string name="tutorial_help_summary">Les problèmes les plus courants</string>
+    <string name="tutorial_help_1">Pas de modèle ou pas de couleurs</string>
+    <string name="tutorial_help_1_text">Si l\'application dit qu\'un fichier manque, ajoute exactement ce fichier à « %1$s ». Si le modèle est blanc, ses images manquent. Le plus simple est un seul fichier GLB.</string>
+    <string name="tutorial_help_2">Le héros traverse les murs</string>
+    <string name="tutorial_help_2_text">Les murs ont besoin du comportement « %1$s » et le héros de « %2$s ». Vérifie aussi que l\'ID dans le bloc est écrit exactement comme dans l\'éditeur.</string>
+    <string name="tutorial_help_3">Le jeu est lent</string>
+    <string name="tutorial_help_3_text">Choisis les graphismes « %1$s », désactive les ombres et utilise des modèles avec moins de triangles. Supprime les objets devenus inutiles.</string>
+    <string name="tutorial_game">Ton premier jeu 3D</string>
+    <string name="tutorial_game_summary">Un exemple terminé que tu peux modifier</string>
+    <string name="tutorial_game_1">Ce qu\'il contient</string>
+    <string name="tutorial_game_1_text">Un héros avec un joystick, des caisses pour sauter, cinq pièces et un score. Le bouton ci-dessous le crée comme nouveau projet.</string>
+    <string name="tutorial_game_2">Fais-en le tien</string>
+    <string name="tutorial_game_2_text">Joue d\'abord. Ouvre ensuite « %1$s », déplace les caisses, ajoute des pièces ou remplace le héros par ton propre modèle. Regarde les blocs pour voir comment ça marche.</string>
+</resources>

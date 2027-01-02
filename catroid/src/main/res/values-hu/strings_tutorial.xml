@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D oktató</string>
+    <string name="tutorial_intro">Tanuld meg lépésről lépésre, hogyan készül egy 3D játék. Kezdd az első leckével, vagy nyisd meg azt, amelyikre szükséged van.</string>
+    <string name="tutorial_progress">Kész leckék: %1$d / %2$d</string>
+    <string name="tutorial_practice">Gyakorlás a 3D szerkesztőben</string>
+    <string name="tutorial_practice_summary">Mindent te csinálsz, az alkalmazás pedig mutatja a következő lépést. A projektjeid változatlanok maradnak.</string>
+    <string name="tutorial_practice_title">Gyakorlás</string>
+    <string name="tutorial_show_me">Mutasd meg, hogyan</string>
+    <string name="tutorial_page">%1$d. lépés, összesen %2$d</string>
+    <string name="tutorial_done">Kész a lecke</string>
+    <string name="tutorial_back">Vissza</string>
+    <string name="tutorial_create_game">Példajáték létrehozása</string>
+    <string name="tutorial_game_error">A példajátékot nem sikerült létrehozni.</string>
+    <string name="tutorial_close">Tippek bezárása</string>
+    <string name="tutorial_guide_add">Koppints a + gombra, és válaszd ezt: „%1$s”.</string>
+    <string name="tutorial_guide_look">Nézz körül: húzd az ujjad a kocka mellett.</string>
+    <string name="tutorial_guide_zoom">Tedd két ujjad a képernyőre. Húzd szét őket a közelítéshez, mozgasd mindkettőt a nézet eltolásához.</string>
+    <string name="tutorial_guide_move">Húzd a kockát a padlón, vagy húzd a piros vagy kék nyilát.</string>
+    <string name="tutorial_guide_raise">Most húzd a zöld nyilat: a kocka felemelkedik.</string>
+    <string name="tutorial_guide_turn">Koppints erre: „%1$s”, és húzd az egyik színes gyűrűt.</string>
+    <string name="tutorial_guide_size">Koppints erre: „%1$s”, és húzd a kockát fel vagy le.</string>
+    <string name="tutorial_guide_copy">Koppints lent a(z) „%1$s” gombra. Megjelenik egy második kocka.</string>
+    <string name="tutorial_guide_exact">Koppints lent a ceruzára. A(z) „%1$s” alatt válaszd ezt: „%2$s”, és mentsd el.</string>
+    <string name="tutorial_guide_undo">Hibáztál? Koppints fent a visszavonás nyilára.</string>
+    <string name="tutorial_guide_end">Remek! Most már felépítheted a saját 3D világodat. Próbálgasd tovább itt, vagy menj vissza.</string>
+    <string name="tutorial_legend_undo">Visszavonás és újra</string>
+    <string name="tutorial_legend_exact">Pontos értékek</string>
+    <string name="tutorial_game_name">Az első 3D játékom</string>
+    <string name="tutorial_game_hero">Hős</string>
+    <string name="tutorial_game_coins">Érmék</string>
+    <string name="tutorial_game_coin">érme %1$d</string>
+    <string name="tutorial_game_box">láda %1$d</string>
+    <string name="tutorial_game_score">Pontszám</string>
+    <string name="tutorial_game_note_start">Az objektumok a 3D szerkesztőben kerültek a helyükre. Ezek a blokkok keltik életre a hőst.</string>
+    <string name="tutorial_game_note_jump">A joystick melletti koppintásra a hős ugrik.</string>
+    <string name="tutorial_game_note_coin">Megvárja, míg a hős hozzáér az érméhez, aztán az érme eltűnik.</string>
+    <string name="tutorial_world">Mi az a 3D világ?</string>
+    <string name="tutorial_world_summary">Tengelyek, méretek, és hogy mi hol van</string>
+    <string name="tutorial_world_1">Három szám minden helyhez</string>
+    <string name="tutorial_world_1_text">Az x jobbra, az y felfelé, a z feléd mutat. A padló ott van, ahol az y értéke 0. A szerkesztőben mindenhol az x piros, az y zöld, a z kék.</string>
+    <string name="tutorial_world_2">Mekkora ez?</string>
+    <string formatted="false" name="tutorial_world_2_text">A rács egy négyzete 1 egység. A 100 % méretű kocka 2 egység nagy. A modelljeid is igazodnak: a leghosszabb oldal 2 egység lesz, bármi áll is a fájlban.</string>
+    <string name="tutorial_world_3">Hol találod</string>
+    <string name="tutorial_world_3_text">Nyiss meg egy projektet, és koppints fent a három pontra. Ott van: „%1$s” és „%2$s”. A blokkok a(z) „%3$s” kategóriában vannak.</string>
+    <string name="tutorial_files">Modellek importálása</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX és OBJ a projektfájlok között</string>
+    <string name="tutorial_files_1">Milyen fájlok jók?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX és OBJ. A GLB a legegyszerűbb: a forma, a színek és az animációk egy fájlban vannak. A Blender és sok más 3D program tudja exportálni.</string>
+    <string name="tutorial_files_2">Fájl hozzáadása</string>
+    <string name="tutorial_files_2_text">A projektben koppints a három pontra, aztán erre: „%1$s”, majd erre: „%2$s”. Válaszd ki a modellt a telefonodon.</string>
+    <string name="tutorial_files_3">Több fájlból álló modellek</string>
+    <string name="tutorial_files_3_text">A GLTF és OBJ modellekhez gyakran más fájlok is tartoznak, például .bin, .mtl és képek. Jelöld ki mindet együtt: tartsd nyomva az elsőt, aztán koppints a többire. Nélkülük a modellnek nincs színe, vagy nem nyílik meg.</string>
+    <string name="tutorial_files_4">Minden fájlnak van ID-je</string>
+    <string name="tutorial_files_4_text">Az ID az a rövid név, amelyről a blokkok megtalálják a fájlt, például „hős”. Koppints egy fájlra az ID módosításához vagy másolásához.</string>
+    <string name="tutorial_files_5">A modell jobb változata</string>
+    <string name="tutorial_files_5_text">Koppints a fájlra, és válaszd ezt: „%1$s”. Az ID ugyanaz marad, így az új modell mindenhol megjelenik, és egy blokkot sem kell módosítani.</string>
+    <string name="tutorial_editor">A 3D szerkesztő</string>
+    <string name="tutorial_editor_summary">Megnyitás, objektumok hozzáadása, körülnézés</string>
+    <string name="tutorial_editor_1">Nyisd meg a szerkesztőt</string>
+    <string name="tutorial_editor_1_text">A projektben koppints a három pontra, aztán erre: „%1$s”. Minden jelenetnek saját 3D világa van. Nem kell mentened: ez kilépéskor megtörténik.</string>
+    <string name="tutorial_editor_2">Adj hozzá objektumot</string>
+    <string name="tutorial_editor_2_text">Koppints a + gombra. A lista tetején a projektfájlok modelljei vannak, alattuk egyszerű formák: „%1$s”, „%2$s”, „%3$s”, „%4$s” és „%5$s”.</string>
+    <string name="tutorial_editor_3">Nézz körül</string>
+    <string name="tutorial_editor_3_text">Húzd az ujjad egy üres helyen a nézet forgatásához.</string>
+    <string name="tutorial_editor_4">Közelebb és távolabb</string>
+    <string name="tutorial_editor_4_text">Húzd szét két ujjad a közelítéshez, és csippentsd össze a távolításhoz. Mozgasd őket együtt a nézet eltolásához.</string>
+    <string name="tutorial_editor_5">Jelölj ki egy objektumot</string>
+    <string name="tutorial_editor_5_text">Koppints egy objektumra, és sárga keretet kap. Ha takarásban vagy messze van, koppints a névre bal felül, és válaszd ki a listából. A nézet odamegy.</string>
+    <string name="tutorial_place">Helyezd el az objektumokat ujjal</string>
+    <string name="tutorial_place_summary">Mozgatás, forgatás, méretezés, másolás</string>
+    <string name="tutorial_place_1">Mozgatás</string>
+    <string name="tutorial_place_1_text">Húzz egy kijelölt objektumot, és végigcsúszik a padlón. Egy nyíl csak egy irányba mozgatja. A zöld nyíl felemeli.</string>
+    <string name="tutorial_place_2">Forgatás</string>
+    <string name="tutorial_place_2_text">Koppints erre: „%1$s”, és húzz egy gyűrűt. Vagy húzd magát az objektumot oldalra, és úgy fordul, mint egy tányéron.</string>
+    <string name="tutorial_place_3">Méretezés</string>
+    <string name="tutorial_place_3_text">Koppints erre: „%1$s”, és húzd az objektumot felfelé a nagyításhoz, lefelé a kicsinyítéshez.</string>
+    <string name="tutorial_place_4">Hasznos gombok</string>
+    <string name="tutorial_place_4_text">Ezek a gombok a szerkesztő alján vannak, a visszavonás nyilai pedig felül.</string>
+    <string name="tutorial_place_5">Építs gyorsan</string>
+    <string name="tutorial_place_5_text">Készíts egy fát vagy egy faldarabot, és másold le. Bekapcsolt ráccsal a darabok pontosan illeszkednek. Nagyon finom mozgatáshoz kapcsold ki a rácsot.</string>
+    <string name="tutorial_exact">Nevek, színek és viselkedés</string>
+    <string name="tutorial_exact_summary">Minden, ami a ceruza mögött van</string>
+    <string name="tutorial_exact_1">A ceruza</string>
+    <string name="tutorial_exact_1_text">Jelölj ki egy objektumot, és koppints a ceruzára. Itt adhatod meg a pontos helyet, forgatást és méretet, és választhatod ki a kezdettől futó animációt.</string>
+    <string name="tutorial_exact_2">Adj neki jó nevet</string>
+    <string name="tutorial_exact_2_text">Az objektum ID-je a neve a blokkok számára. A „hős” vagy az „ajtó 1” könnyebben megjegyezhető, mint a „kocka 7”. Két objektumnak nem lehet ugyanaz az ID-je.</string>
+    <string name="tutorial_exact_3">Szín</string>
+    <string name="tutorial_exact_3_text">A szín az egész objektumot színezi. A fehér olyannak mutatja a modellt, amilyennek készült.</string>
+    <string name="tutorial_exact_4">Viselkedés</string>
+    <string name="tutorial_exact_4_text">„%1$s”: fal vagy padló, amely megállít másokat. „%2$s”: a hős, aki leesik, és akit a szilárd dolgok megállítanak. „%3$s”: érmék és díszek.</string>
+    <string name="tutorial_view">Kezdőnézet és égbolt</string>
+    <string name="tutorial_view_summary">Amit először látni</string>
+    <string name="tutorial_view_1">Honnan indul a kamera</string>
+    <string name="tutorial_view_1_text">Forgasd a nézetet, amíg meg nem tetszik. Aztán koppints a szerkesztőben a három pontra és erre: „%1$s”. A játék pontosan így kezdődik. A(z) „%2$s” visszavisz ide.</string>
+    <string name="tutorial_view_2">Az égbolt</string>
+    <string name="tutorial_view_2_text">Ugyanebben a menüben van: „%1$s”. Égbolt nélkül a 3D objektumok mögött a jelenet háttere látszik, így sajátot is rajzolhatsz.</string>
+    <string name="tutorial_blocks">3D blokkok és ID-k</string>
+    <string name="tutorial_blocks_summary">Hogyan találják meg a blokkok az objektumokat</string>
+    <string name="tutorial_blocks_1">A szerkesztő és a blokkok együttműködnek</string>
+    <string name="tutorial_blocks_1_text">A szerkesztőből minden ott van, amint a jelenet elindul. Ha tennél valamit egy objektummal, írd az ID-jét a blokkba.</string>
+    <string name="tutorial_blocks_2">Később megjelenő objektumok</string>
+    <string name="tutorial_blocks_2_text">Ezekkel a blokkokkal játék közben adhatsz hozzá objektumokat, például ellenségeket. Az első blokk a projektfájlok egyik modelljét mutatja: írd bele a fájl ID-jét.</string>
+    <string name="tutorial_blocks_3">Válassz helyet szemmel</string>
+    <string name="tutorial_blocks_3_text">Nem kell számokat találgatnod. Koppints az egyik ilyen blokkban az x, y vagy z mezőre, és válaszd ezt: „%1$s”. Vidd az objektumot a helyére, és hagyd jóvá jobb felül. A blokk átveszi a számokat.</string>
+    <string name="tutorial_motion">Mozgás és fizika</string>
+    <string name="tutorial_motion_summary">Siklás, forgás, esés, ugrás</string>
+    <string name="tutorial_motion_1">Hozd mozgásba a dolgokat</string>
+    <string name="tutorial_motion_1_text">Egy lift vagy ajtó néhány másodperc alatt új helyre siklik. A(z) „%1$s” arra megy, amerre az objektum néz. Tedd ezt egy ciklusba: „%2$s”, és az érme pörög.</string>
+    <string name="tutorial_motion_2">Esés és ugrás</string>
+    <string name="tutorial_motion_2_text">A hősnek ez a viselkedés kell: „%1$s”, a padlóknak és ládáknak pedig ez: „%2$s”. A hős csak akkor ugrik, ha áll valamin. Semmi sem esik y 0 alá.</string>
+    <string name="tutorial_joystick">Joystick</string>
+    <string name="tutorial_joystick_summary">Járás és célzás</string>
+    <string name="tutorial_joystick_1">Járás</string>
+    <string name="tutorial_joystick_1_text">Elég egy blokk, csak egyszer az elején, nem ciklusban. A joystick magától megjelenik. A hős arra megy, amerre tolod, és arra is fordul.</string>
+    <string name="tutorial_joystick_2">Célzás a másik joystickkal</string>
+    <string name="tutorial_joystick_2_text">Egy második joystickkal a hős mehet az egyik irányba, és nézhet a másikba. Így működnek a lövöldözős játékok.</string>
+    <string name="tutorial_animation">Animációk</string>
+    <string name="tutorial_animation_summary">Járás, állás, támadás</string>
+    <string name="tutorial_animation_1">Animáció lejátszása</string>
+    <string name="tutorial_animation_1_text">Az animációk a modellel érkeznek. Koppints a blokkban az animáció mezőjére: az alkalmazás megkeresi a modell összes animációját, és listában mutatja.</string>
+    <string name="tutorial_animation_2">Üres a lista?</string>
+    <string name="tutorial_animation_2_text">Akkor a modellnek nincsenek animációi. Exportáld újra az animációkkal együtt, legjobb GLB-ként, és cseréld le a fájlt itt: „%1$s”.</string>
+    <string name="tutorial_camera">Kamera</string>
+    <string name="tutorial_camera_summary">A hős követése, felülnézet</string>
+    <string name="tutorial_camera_1">Kövesd a hőst</string>
+    <string name="tutorial_camera_1_text">Használd ezt a blokkot egyszer az elején. A kamera a hős mögött marad, mindig ugyanazon az oldalon, vagy a hős szemével néz.</string>
+    <string name="tutorial_camera_2">Felülről</string>
+    <string name="tutorial_camera_2_text">Sok arénajáték így néz ki. A dőlés dönti el, mennyi látszik oldalról.</string>
+    <string name="tutorial_camera_3">Hagyd forgatni a kamerát</string>
+    <string name="tutorial_camera_3_text">Játék közben a kamera ujjal vagy joystickkal forgatható.</string>
+    <string name="tutorial_beauty">Szép grafika</string>
+    <string name="tutorial_beauty_summary">Fény, árnyékok és valósághűség</string>
+    <string name="tutorial_beauty_1">Fény és árnyékok</string>
+    <string name="tutorial_beauty_1_text">A fény ereje és iránya reggelt, delet vagy estét teremt. A többit egy hozzá illő égbolt teszi.</string>
+    <string name="tutorial_beauty_2">Válassz stílust</string>
+    <string name="tutorial_beauty_2_text">„%1$s”: élénk és gyors. „%2$s”: fémet, fényt és tükröződést mutat. „%3$s”: a legszebb, de erős telefon kell hozzá.</string>
+    <string name="tutorial_touch">Gyűjtés, találat, koppintás</string>
+    <string name="tutorial_touch_summary">Mi történik, ha objektumok találkoznak</string>
+    <string name="tutorial_touch_1">Érme felvétele</string>
+    <string name="tutorial_touch_1_text">A képletszerkesztőben nyisd meg ezt: „%1$s”. A(z) „%2$s” csoportban van: „%3$s”. Írd bele a két ID-t. Az érme eltűnik, amint a hős hozzáér.</string>
+    <string name="tutorial_touch_2">További kérdések a világhoz</string>
+    <string name="tutorial_touch_2_text">„%1$s”: megmondja, közel van-e egy ellenség. „%2$s”: gombot csinál egy objektumból. „%3$s”: megmondja, tud-e ugrani a hős.</string>
+    <string name="tutorial_help">Valami nem működik?</string>
+    <string name="tutorial_help_summary">A leggyakoribb gondok</string>
+    <string name="tutorial_help_1">Nincs modell vagy nincs szín</string>
+    <string name="tutorial_help_1_text">Ha az alkalmazás azt írja, hogy hiányzik egy fájl, pontosan azt a fájlt add hozzá itt: „%1$s”. Ha a modell fehér, hiányoznak a képei. A legegyszerűbb egyetlen GLB fájl.</string>
+    <string name="tutorial_help_2">A hős átmegy a falakon</string>
+    <string name="tutorial_help_2_text">A falaknak ez a viselkedés kell: „%1$s”, a hősnek pedig ez: „%2$s”. Nézd meg azt is, hogy a blokkban az ID pontosan úgy van-e írva, mint a szerkesztőben.</string>
+    <string name="tutorial_help_3">Lassú a játék</string>
+    <string name="tutorial_help_3_text">Válaszd ezt a grafikát: „%1$s”, kapcsold ki az árnyékokat, és használj kevesebb háromszögből álló modelleket. Töröld a már nem szükséges objektumokat.</string>
+    <string name="tutorial_game">Az első 3D játékod</string>
+    <string name="tutorial_game_summary">Kész példa, amelyet módosíthatsz</string>
+    <string name="tutorial_game_1">Mi van benne</string>
+    <string name="tutorial_game_1_text">Hős joystickkal, ládák az ugráláshoz, öt érme és pontszám. Az alábbi gomb új projektként hozza létre.</string>
+    <string name="tutorial_game_2">Alakítsd a magadévá</string>
+    <string name="tutorial_game_2_text">Előbb játssz vele. Aztán nyisd meg ezt: „%1$s”, tedd arrébb a ládákat, adj hozzá érméket, vagy cseréld le a hőst a saját modelledre. Nézd meg a blokkokat, hogy lásd, hogyan működik.</string>
+</resources>

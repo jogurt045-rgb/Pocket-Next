@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D darslik</string>
+    <string name="tutorial_intro">3D oʻyin yaratishni bosqichma-bosqich oʻrgan. Birinchi darsdan boshla yoki keraklisini och.</string>
+    <string name="tutorial_progress">Tugagan darslar: %1$d / %2$d</string>
+    <string name="tutorial_practice">3D muharrirda mashq qilish</string>
+    <string name="tutorial_practice_summary">Hammasini oʻzing qilasan, ilova esa keyingi qadamni koʻrsatadi. Loyihalaring oʻzgarmaydi.</string>
+    <string name="tutorial_practice_title">Mashq</string>
+    <string name="tutorial_show_me">Qanday qilishni koʻrsat</string>
+    <string name="tutorial_page">%1$d-qadam, jami %2$d</string>
+    <string name="tutorial_done">Dars tugadi</string>
+    <string name="tutorial_back">Orqaga</string>
+    <string name="tutorial_create_game">Namuna oʻyinni yaratish</string>
+    <string name="tutorial_game_error">Namuna oʻyinni yaratib boʻlmadi.</string>
+    <string name="tutorial_close">Maslahatlarni yopish</string>
+    <string name="tutorial_guide_add">+ ni bos va “%1$s” ni tanla.</string>
+    <string name="tutorial_guide_look">Atrofga qara: kub yonida bitta barmogʻingni sur.</string>
+    <string name="tutorial_guide_zoom">Ekranga ikki barmoq qoʻy. Yaqinlashish uchun ularni yoy, koʻrinishni surish uchun ikkalasini siljit.</string>
+    <string name="tutorial_guide_move">Kubni polda sur yoki uning qizil yoxud koʻk strelkasini tort.</string>
+    <string name="tutorial_guide_raise">Endi yashil strelkani tort: kub yuqoriga koʻtariladi.</string>
+    <string name="tutorial_guide_turn">“%1$s” ni bos va rangli halqalardan birini tort.</string>
+    <string name="tutorial_guide_size">“%1$s” ni bos va kubni yuqoriga yoki pastga tort.</string>
+    <string name="tutorial_guide_copy">Pastdagi “%1$s” tugmasini bos. Ikkinchi kub paydo boʻladi.</string>
+    <string name="tutorial_guide_exact">Pastdagi qalamni bos. “%1$s” ostida “%2$s” ni tanla va saqla.</string>
+    <string name="tutorial_guide_undo">Xato boʻldimi? Yuqoridagi bekor qilish strelkasini bos.</string>
+    <string name="tutorial_guide_end">Barakalla! Endi oʻz 3D dunyongni qura olasan. Shu yerda sinashda davom et yoki orqaga qayt.</string>
+    <string name="tutorial_legend_undo">Bekor qilish va qaytarish</string>
+    <string name="tutorial_legend_exact">Aniq qiymatlar</string>
+    <string name="tutorial_game_name">Birinchi 3D oʻyinim</string>
+    <string name="tutorial_game_hero">Qahramon</string>
+    <string name="tutorial_game_coins">Tangalar</string>
+    <string name="tutorial_game_coin">tanga %1$d</string>
+    <string name="tutorial_game_box">quti %1$d</string>
+    <string name="tutorial_game_score">Ochko</string>
+    <string name="tutorial_game_note_start">Obyektlar 3D muharrirda joylashtirilgan. Bu bloklar qahramonga jon kiritadi.</string>
+    <string name="tutorial_game_note_jump">Joystik yoniga bosilsa, qahramon sakraydi.</string>
+    <string name="tutorial_game_note_coin">Qahramon tangaga tekkuncha kutadi, keyin tanga yoʻqoladi.</string>
+    <string name="tutorial_world">3D dunyo nima?</string>
+    <string name="tutorial_world_summary">Oʻqlar, oʻlchamlar va nima qayerdaligi</string>
+    <string name="tutorial_world_1">Har bir joy uchun uchta son</string>
+    <string name="tutorial_world_1_text">x oʻngga, y yuqoriga, z esa senga qarab boradi. Pol y 0 boʻlgan joyda. Muharrirning hamma yerida x qizil, y yashil, z koʻk.</string>
+    <string name="tutorial_world_2">Bu qanchalik katta?</string>
+    <string formatted="false" name="tutorial_world_2_text">Toʻrning bir katagi 1 birlik. Oʻlchami 100 % boʻlgan kub 2 birlik. Modellaring ham moslanadi: faylda nima yozilgan boʻlmasin, eng uzun tomoni 2 birlik boʻladi.</string>
+    <string name="tutorial_world_3">Qayerdan topiladi</string>
+    <string name="tutorial_world_3_text">Loyihani och va yuqoridagi uch nuqtani bos. U yerda “%1$s” va “%2$s” bor. Bloklar “%3$s” turkumida.</string>
+    <string name="tutorial_files">Modellarni import qilish</string>
+    <string name="tutorial_files_summary">Loyiha fayllarida GLB, GLTF, FBX va OBJ</string>
+    <string name="tutorial_files_1">Qaysi fayllar mos keladi?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX va OBJ. Eng osoni GLB: shakl, ranglar va animatsiyalar bitta faylda. Blender va boshqa koʻp 3D dasturlar uni eksport qila oladi.</string>
+    <string name="tutorial_files_2">Fayl qoʻshish</string>
+    <string name="tutorial_files_2_text">Loyihada uch nuqtani, keyin “%1$s” ni, soʻng “%2$s” ni bos. Telefoningdagi modelni tanla.</string>
+    <string name="tutorial_files_3">Bir necha fayldan iborat modellar</string>
+    <string name="tutorial_files_3_text">GLTF va OBJ modellarining koʻpincha boshqa fayllari ham boʻladi, masalan .bin, .mtl va rasmlar. Hammasini birga tanla: birinchisini bosib tur, keyin qolganlarini bos. Ularsiz model rangsiz boʻladi yoki ochilmaydi.</string>
+    <string name="tutorial_files_4">Har bir faylning ID si bor</string>
+    <string name="tutorial_files_4_text">ID bloklar faylni topadigan qisqa nom, masalan “qahramon”. ID ni oʻzgartirish yoki nusxalash uchun faylni bos.</string>
+    <string name="tutorial_files_5">Modelning yaxshiroq varianti</string>
+    <string name="tutorial_files_5_text">Faylni bos va “%1$s” ni tanla. ID oʻzgarmaydi, shuning uchun yangi model hamma yerda paydo boʻladi va hech bir blokni oʻzgartirish kerak emas.</string>
+    <string name="tutorial_editor">3D muharrir</string>
+    <string name="tutorial_editor_summary">Ochish, obyekt qoʻshish va atrofga qarash</string>
+    <string name="tutorial_editor_1">Muharrirni och</string>
+    <string name="tutorial_editor_1_text">Loyihada uch nuqtani, keyin “%1$s” ni bos. Har bir sahnaning oʻz 3D dunyosi bor. Saqlash shart emas: muharrirdan chiqqanda saqlanadi.</string>
+    <string name="tutorial_editor_2">Obyekt qoʻsh</string>
+    <string name="tutorial_editor_2_text">+ ni bos. Roʻyxat boshida loyiha fayllaridagi modellaring, ostida oddiy shakllar: “%1$s”, “%2$s”, “%3$s”, “%4$s” va “%5$s”.</string>
+    <string name="tutorial_editor_3">Atrofga qara</string>
+    <string name="tutorial_editor_3_text">Koʻrinishni burish uchun boʻsh joyda bitta barmogʻingni sur.</string>
+    <string name="tutorial_editor_4">Yaqinroq va uzoqroq</string>
+    <string name="tutorial_editor_4_text">Yaqinlashish uchun ikki barmogʻingni yoy, uzoqlashish uchun birlashtir. Koʻrinishni surish uchun ikkalasini birga siljit.</string>
+    <string name="tutorial_editor_5">Obyektni tanla</string>
+    <string name="tutorial_editor_5_text">Obyektni bossang, sariq ramka oladi. U yashirin yoki uzoqda boʻlsa, chap yuqoridagi nomni bos va roʻyxatdan tanla. Koʻrinish unga boradi.</string>
+    <string name="tutorial_place">Obyektlarni barmoq bilan joylashtir</string>
+    <string name="tutorial_place_summary">Siljitish, burish, oʻlcham, nusxalash</string>
+    <string name="tutorial_place_1">Siljitish</string>
+    <string name="tutorial_place_1_text">Tanlangan obyektni sur, u pol boʻylab sirgʻaladi. Strelka uni faqat bir yoʻnalishda siljitadi. Yashil strelka uni koʻtaradi.</string>
+    <string name="tutorial_place_2">Burish</string>
+    <string name="tutorial_place_2_text">“%1$s” ni bos va halqani tort. Yoki obyektning oʻzini yonga tort, u likopdagidek aylanadi.</string>
+    <string name="tutorial_place_3">Oʻlchamni oʻzgartirish</string>
+    <string name="tutorial_place_3_text">“%1$s” ni bos, kattalashtirish uchun obyektni yuqoriga, kichraytirish uchun pastga tort.</string>
+    <string name="tutorial_place_4">Foydali tugmalar</string>
+    <string name="tutorial_place_4_text">Bu tugmalar muharrirning pastida, bekor qilish strelkalari esa yuqorisida.</string>
+    <string name="tutorial_place_5">Tez qur</string>
+    <string name="tutorial_place_5_text">Bitta daraxt yoki devor boʻlagini yasa va nusxala. Toʻr yoqilganda boʻlaklar aniq mos tushadi. Juda nozik harakatlar uchun toʻrni oʻchir.</string>
+    <string name="tutorial_exact">Nomlar, ranglar va xatti-harakat</string>
+    <string name="tutorial_exact_summary">Qalam ortidagi hamma narsa</string>
+    <string name="tutorial_exact_1">Qalam</string>
+    <string name="tutorial_exact_1_text">Obyektni tanla va qalamni bos. Bu yerda aniq joy, burilish va oʻlchamni kiritasan hamda boshidan ijro etiladigan animatsiyani tanlaysan.</string>
+    <string name="tutorial_exact_2">Yaxshi nom ber</string>
+    <string name="tutorial_exact_2_text">Obyektning ID si uning bloklar uchun nomi. “qahramon” yoki “eshik 1” ni “kub 7” dan eslab qolish oson. Ikki obyektning ID si bir xil boʻla olmaydi.</string>
+    <string name="tutorial_exact_3">Rang</string>
+    <string name="tutorial_exact_3_text">Rang butun obyektni boʻyaydi. Oq rang modelni yaratilganidek koʻrsatadi.</string>
+    <string name="tutorial_exact_4">Xatti-harakat</string>
+    <string name="tutorial_exact_4_text">“%1$s”: boshqalarni toʻxtatadigan devor yoki pol. “%2$s”: yiqiladigan va qattiq narsalar toʻxtatadigan qahramon. “%3$s”: tangalar va bezaklar.</string>
+    <string name="tutorial_view">Boshlangʻich koʻrinish va osmon</string>
+    <string name="tutorial_view_summary">Birinchi koʻrinadigan narsa</string>
+    <string name="tutorial_view_1">Kamera qayerdan boshlaydi</string>
+    <string name="tutorial_view_1_text">Koʻrinishni yoqquncha bur. Keyin muharrirda uch nuqtani va “%1$s” ni bos. Oʻyin aynan shunday boshlanadi. “%2$s” seni shu koʻrinishga qaytaradi.</string>
+    <string name="tutorial_view_2">Osmon</string>
+    <string name="tutorial_view_2_text">Shu menyuda “%1$s” bor. Osmonsiz 3D obyektlar ortida sahna foni koʻrinadi, demak oʻzingnikini ham chizishing mumkin.</string>
+    <string name="tutorial_blocks">3D bloklar va ID</string>
+    <string name="tutorial_blocks_summary">Bloklar obyektlarni qanday topadi</string>
+    <string name="tutorial_blocks_1">Muharrir va bloklar birga ishlaydi</string>
+    <string name="tutorial_blocks_1_text">Muharrirdagi hamma narsa sahna boshlanishi bilan joyida boʻladi. Obyekt bilan biror ish qilish uchun uning ID sini blokka yoz.</string>
+    <string name="tutorial_blocks_2">Keyinroq paydo boʻladigan obyektlar</string>
+    <string name="tutorial_blocks_2_text">Bu bloklar bilan oʻyin paytida obyekt qoʻshasan, masalan dushmanlar. Birinchi blok loyiha fayllaridagi modelni koʻrsatadi: unga faylning ID sini yoz.</string>
+    <string name="tutorial_blocks_3">Joyni koʻz bilan tanla</string>
+    <string name="tutorial_blocks_3_text">Sonlarni taxmin qilish shart emas. Shu bloklardan birida x, y yoki z ni bos va “%1$s” ni tanla. Obyektni kerakli joyga siljit va oʻng yuqorida tasdiqla. Blok sonlarni oladi.</string>
+    <string name="tutorial_motion">Harakat va fizika</string>
+    <string name="tutorial_motion_summary">Sirgʻalish, burilish, tushish, sakrash</string>
+    <string name="tutorial_motion_1">Narsalarni harakatga keltir</string>
+    <string name="tutorial_motion_1_text">Lift yoki eshik bir necha soniyada yangi joyga sirgʻaladi. “%1$s” obyekt qaragan tomonga boradi. “%2$s” ni siklga qoʻy va tanga aylanadi.</string>
+    <string name="tutorial_motion_2">Tushish va sakrash</string>
+    <string name="tutorial_motion_2_text">Qahramonga “%1$s” xatti-harakati, pol va qutilarga “%2$s” kerak. Qahramon faqat biror narsa ustida turganda sakraydi. Hech narsa y 0 dan pastga tushmaydi.</string>
+    <string name="tutorial_joystick">Joystik</string>
+    <string name="tutorial_joystick_summary">Yurish va nishonga olish</string>
+    <string name="tutorial_joystick_1">Yurish</string>
+    <string name="tutorial_joystick_1_text">Bitta blok yetarli, faqat boshida bir marta, siklda emas. Joystik oʻzi paydo boʻladi. Qahramon sen itargan tomonga yuradi va oʻsha yoqqa buriladi.</string>
+    <string name="tutorial_joystick_2">Boshqa joystik bilan nishonga ol</string>
+    <string name="tutorial_joystick_2_text">Ikkinchi joystik bilan qahramon bir tomonga yurib, boshqa tomonga qaray oladi. Otishma oʻyinlari shunday ishlaydi.</string>
+    <string name="tutorial_animation">Animatsiyalar</string>
+    <string name="tutorial_animation_summary">Yurish, turish, hujum</string>
+    <string name="tutorial_animation_1">Animatsiyani ijro et</string>
+    <string name="tutorial_animation_1_text">Animatsiyalar model bilan keladi. Blokdagi animatsiya maydonini bos: ilova modelning barcha animatsiyalarini topib, roʻyxat qilib koʻrsatadi.</string>
+    <string name="tutorial_animation_2">Roʻyxat boʻshmi?</string>
+    <string name="tutorial_animation_2_text">Demak, modelning animatsiyasi yoʻq. Uni animatsiyalari bilan, yaxshisi GLB qilib qayta eksport qil va “%1$s” dagi faylni almashtir.</string>
+    <string name="tutorial_camera">Kamera</string>
+    <string name="tutorial_camera_summary">Qahramonga ergashish, yuqoridan qarash</string>
+    <string name="tutorial_camera_1">Qahramonga ergash</string>
+    <string name="tutorial_camera_1_text">Bu blokni boshida bir marta ishlat. Kamera qahramon ortida qoladi, doim bir tomondan qaraydi yoki uning koʻzi bilan koʻradi.</string>
+    <string name="tutorial_camera_2">Yuqoridan</string>
+    <string name="tutorial_camera_2_text">Koʻp arena oʻyinlari shunday koʻrinadi. Qiyalik yondan qancha koʻrinishini belgilaydi.</string>
+    <string name="tutorial_camera_3">Kamerani burishga ruxsat ber</string>
+    <string name="tutorial_camera_3_text">Oʻyinda kamera barmoq yoki joystik bilan buriladi.</string>
+    <string name="tutorial_beauty">Chiroyli grafika</string>
+    <string name="tutorial_beauty_summary">Yorugʻlik, soyalar va haqqoniylik</string>
+    <string name="tutorial_beauty_1">Yorugʻlik va soyalar</string>
+    <string name="tutorial_beauty_1_text">Yorugʻlikning kuchi va yoʻnalishi tong, peshin yoki oqshomni yaratadi. Qolganini mos osmon bajaradi.</string>
+    <string name="tutorial_beauty_2">Uslubni tanla</string>
+    <string name="tutorial_beauty_2_text">“%1$s” yorqin va tez. “%2$s” metall, jilo va akslarni koʻrsatadi. “%3$s” eng chiroylisi, lekin kuchli telefon kerak.</string>
+    <string name="tutorial_touch">Yigʻish, tekkizish, bosish</string>
+    <string name="tutorial_touch_summary">Obyektlar uchrashganda nima boʻladi</string>
+    <string name="tutorial_touch_1">Tangani ol</string>
+    <string name="tutorial_touch_1_text">Formula muharririda “%1$s” ni och. “%2$s” guruhida “%3$s” bor. Unga ikkita ID ni yoz. Qahramon tegishi bilan tanga yoʻqoladi.</string>
+    <string name="tutorial_touch_2">Dunyoga yana savollar</string>
+    <string name="tutorial_touch_2_text">“%1$s” dushman yaqinmi-yoʻqligini aytadi. “%2$s” obyektni tugmaga aylantiradi. “%3$s” qahramon sakray olish-olmasligini aytadi.</string>
+    <string name="tutorial_help">Nimadir ishlamayaptimi?</string>
+    <string name="tutorial_help_summary">Eng koʻp uchraydigan muammolar</string>
+    <string name="tutorial_help_1">Model yoki ranglar yoʻq</string>
+    <string name="tutorial_help_1_text">Ilova fayl yetishmayapti desa, aynan oʻsha faylni “%1$s” ga qoʻsh. Model oq boʻlsa, rasmlari yetishmaydi. Eng osoni bitta GLB fayl.</string>
+    <string name="tutorial_help_2">Qahramon devordan oʻtib ketadi</string>
+    <string name="tutorial_help_2_text">Devorlarga “%1$s”, qahramonga “%2$s” xatti-harakati kerak. Blokdagi ID muharrirdagidek aniq yozilganini ham tekshir.</string>
+    <string name="tutorial_help_3">Oʻyin sekin</string>
+    <string name="tutorial_help_3_text">“%1$s” grafikasini tanla, soyalarni oʻchir va uchburchagi kamroq modellarni ishlat. Endi kerak boʻlmagan obyektlarni olib tashla.</string>
+    <string name="tutorial_game">Birinchi 3D oʻyining</string>
+    <string name="tutorial_game_summary">Oʻzgartirsa boʻladigan tayyor namuna</string>
+    <string name="tutorial_game_1">Unda nima bor</string>
+    <string name="tutorial_game_1_text">Joystikli qahramon, sakrash uchun qutilar, beshta tanga va ochko. Pastdagi tugma uni yangi loyiha qilib yaratadi.</string>
+    <string name="tutorial_game_2">Uni oʻzingniki qil</string>
+    <string name="tutorial_game_2_text">Avval oʻyna. Keyin “%1$s” ni och va qutilarni siljit, tanga qoʻsh yoki qahramonni oʻz modelingga almashtir. Qanday ishlashini koʻrish uchun bloklarga qara.</string>
+</resources>

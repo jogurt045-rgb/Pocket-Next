@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">บทเรียน 3D</string>
+    <string name="tutorial_intro">เรียนรู้การสร้างเกม 3D ทีละขั้น เริ่มจากบทแรกหรือเปิดบทที่คุณต้องการ</string>
+    <string name="tutorial_progress">บทที่เรียนจบ: %1$d จาก %2$d</string>
+    <string name="tutorial_practice">ฝึกในตัวแก้ไข 3D</string>
+    <string name="tutorial_practice_summary">คุณลงมือทำเองทั้งหมด แอปจะบอกขั้นต่อไป โปรเจกต์ของคุณจะไม่เปลี่ยน</string>
+    <string name="tutorial_practice_title">ฝึกหัด</string>
+    <string name="tutorial_show_me">แสดงวิธีทำ</string>
+    <string name="tutorial_page">ขั้นที่ %1$d จาก %2$d</string>
+    <string name="tutorial_done">จบบทเรียนแล้ว</string>
+    <string name="tutorial_back">ย้อนกลับ</string>
+    <string name="tutorial_create_game">สร้างเกมตัวอย่าง</string>
+    <string name="tutorial_game_error">สร้างเกมตัวอย่างไม่ได้</string>
+    <string name="tutorial_close">ปิดคำแนะนำ</string>
+    <string name="tutorial_guide_add">แตะ + แล้วเลือก “%1$s”</string>
+    <string name="tutorial_guide_look">มองไปรอบ ๆ: ลากหนึ่งนิ้วข้างลูกบาศก์</string>
+    <string name="tutorial_guide_zoom">วางสองนิ้วบนหน้าจอ กางนิ้วเพื่อเข้าใกล้ เลื่อนทั้งสองนิ้วเพื่อเลื่อนมุมมอง</string>
+    <string name="tutorial_guide_move">ลากลูกบาศก์ไปบนพื้น หรือดึงลูกศรสีแดงหรือสีน้ำเงิน</string>
+    <string name="tutorial_guide_raise">ทีนี้ดึงลูกศรสีเขียว ลูกบาศก์จะลอยขึ้น</string>
+    <string name="tutorial_guide_turn">แตะ “%1$s” แล้วลากวงแหวนสีวงใดวงหนึ่ง</string>
+    <string name="tutorial_guide_size">แตะ “%1$s” แล้วลากลูกบาศก์ขึ้นหรือลง</string>
+    <string name="tutorial_guide_copy">แตะปุ่ม “%1$s” ด้านล่าง ลูกบาศก์ลูกที่สองจะปรากฏ</string>
+    <string name="tutorial_guide_exact">แตะดินสอด้านล่าง ที่ “%1$s” เลือก “%2$s” แล้วบันทึก</string>
+    <string name="tutorial_guide_undo">ทำผิดหรือ? แตะลูกศรเลิกทำด้านบน</string>
+    <string name="tutorial_guide_end">เยี่ยมมาก! ตอนนี้คุณสร้างโลก 3D ของตัวเองได้แล้ว ลองต่อที่นี่หรือย้อนกลับ</string>
+    <string name="tutorial_legend_undo">เลิกทำและทำซ้ำ</string>
+    <string name="tutorial_legend_exact">ค่าที่แน่นอน</string>
+    <string name="tutorial_game_name">เกม 3D เกมแรกของฉัน</string>
+    <string name="tutorial_game_hero">ฮีโร่</string>
+    <string name="tutorial_game_coins">เหรียญ</string>
+    <string name="tutorial_game_coin">เหรียญ %1$d</string>
+    <string name="tutorial_game_box">กล่อง %1$d</string>
+    <string name="tutorial_game_score">คะแนน</string>
+    <string name="tutorial_game_note_start">วัตถุถูกวางไว้ในตัวแก้ไข 3D บล็อกเหล่านี้ทำให้ฮีโร่มีชีวิต</string>
+    <string name="tutorial_game_note_jump">แตะข้างจอยสติ๊กแล้วฮีโร่จะกระโดด</string>
+    <string name="tutorial_game_note_coin">รอจนฮีโร่แตะเหรียญ แล้วเหรียญจะหายไป</string>
+    <string name="tutorial_world">โลก 3D คืออะไร?</string>
+    <string name="tutorial_world_summary">แกน ขนาด และตำแหน่งของทุกสิ่ง</string>
+    <string name="tutorial_world_1">ตัวเลขสามตัวสำหรับทุกตำแหน่ง</string>
+    <string name="tutorial_world_1_text">x ไปทางขวา y ขึ้นบน และ z เข้าหาคุณ พื้นคือที่ที่ y เป็น 0 ในตัวแก้ไข x เป็นสีแดง y เป็นสีเขียว และ z เป็นสีน้ำเงินเสมอ</string>
+    <string name="tutorial_world_2">ใหญ่แค่ไหน?</string>
+    <string formatted="false" name="tutorial_world_2_text">หนึ่งช่องของตารางคือ 1 หน่วย ลูกบาศก์ขนาด 100 % ใหญ่ 2 หน่วย โมเดลของคุณก็ถูกปรับด้วย ด้านที่ยาวที่สุดจะเป็น 2 หน่วยไม่ว่าในไฟล์เป็นเท่าไร</string>
+    <string name="tutorial_world_3">หาได้ที่ไหน</string>
+    <string name="tutorial_world_3_text">เปิดโปรเจกต์แล้วแตะจุดสามจุดด้านบน จะพบ “%1$s” และ “%2$s” บล็อกอยู่ในหมวด “%3$s”</string>
+    <string name="tutorial_files">นำเข้าโมเดล</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX และ OBJ ในไฟล์โปรเจกต์</string>
+    <string name="tutorial_files_1">ไฟล์ไหนใช้ได้?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX และ OBJ แบบ GLB ง่ายที่สุด รูปทรง สี และแอนิเมชันอยู่ในไฟล์เดียว Blender และโปรแกรม 3D อื่น ๆ อีกมากส่งออกได้</string>
+    <string name="tutorial_files_2">เพิ่มไฟล์</string>
+    <string name="tutorial_files_2_text">ในโปรเจกต์แตะจุดสามจุด แล้ว “%1$s” แล้ว “%2$s” เลือกโมเดลในโทรศัพท์</string>
+    <string name="tutorial_files_3">โมเดลที่มีหลายไฟล์</string>
+    <string name="tutorial_files_3_text">โมเดล GLTF และ OBJ มักมีไฟล์อื่นด้วย เช่น .bin, .mtl และรูปภาพ เลือกทั้งหมดพร้อมกัน โดยกดไฟล์แรกค้างไว้แล้วแตะไฟล์อื่น ถ้าไม่มี โมเดลจะไม่มีสีหรือเปิดไม่ได้</string>
+    <string name="tutorial_files_4">ทุกไฟล์มี ID</string>
+    <string name="tutorial_files_4_text">ID คือชื่อสั้นที่บล็อกใช้หาไฟล์ เช่น “ฮีโร่” แตะไฟล์เพื่อเปลี่ยนหรือคัดลอก ID</string>
+    <string name="tutorial_files_5">โมเดลรุ่นที่ดีกว่า</string>
+    <string name="tutorial_files_5_text">แตะไฟล์แล้วเลือก “%1$s” ID ยังเหมือนเดิม โมเดลใหม่จึงปรากฏทุกที่และไม่ต้องแก้บล็อกใดเลย</string>
+    <string name="tutorial_editor">ตัวแก้ไข 3D</string>
+    <string name="tutorial_editor_summary">เปิด เพิ่มวัตถุ และมองไปรอบ ๆ</string>
+    <string name="tutorial_editor_1">เปิดตัวแก้ไข</string>
+    <string name="tutorial_editor_1_text">ในโปรเจกต์แตะจุดสามจุด แล้ว “%1$s” ทุกฉากมีโลก 3D ของตัวเอง ไม่ต้องบันทึก ระบบจะบันทึกเมื่อคุณออกจากตัวแก้ไข</string>
+    <string name="tutorial_editor_2">เพิ่มวัตถุ</string>
+    <string name="tutorial_editor_2_text">แตะ + ด้านบนของรายการคือโมเดลจากไฟล์โปรเจกต์ ด้านล่างคือรูปทรงง่าย ๆ: “%1$s”, “%2$s”, “%3$s”, “%4$s” และ “%5$s”</string>
+    <string name="tutorial_editor_3">มองไปรอบ ๆ</string>
+    <string name="tutorial_editor_3_text">ลากหนึ่งนิ้วบนที่ว่างเพื่อหมุนมุมมอง</string>
+    <string name="tutorial_editor_4">ใกล้ขึ้นและไกลขึ้น</string>
+    <string name="tutorial_editor_4_text">กางสองนิ้วเพื่อเข้าใกล้และหุบเพื่อถอยออก เลื่อนพร้อมกันเพื่อเลื่อนมุมมอง</string>
+    <string name="tutorial_editor_5">เลือกวัตถุ</string>
+    <string name="tutorial_editor_5_text">แตะวัตถุแล้วจะมีกรอบสีเหลือง ถ้าถูกบังหรืออยู่ไกล ให้แตะชื่อที่มุมซ้ายบนแล้วเลือกจากรายการ มุมมองจะไปหาวัตถุนั้น</string>
+    <string name="tutorial_place">วางวัตถุด้วยนิ้ว</string>
+    <string name="tutorial_place_summary">ย้าย หมุน ปรับขนาด คัดลอก</string>
+    <string name="tutorial_place_1">ย้าย</string>
+    <string name="tutorial_place_1_text">ลากวัตถุที่เลือก มันจะเลื่อนไปบนพื้น ลูกศรย้ายได้ทิศทางเดียว ลูกศรสีเขียวยกมันขึ้น</string>
+    <string name="tutorial_place_2">หมุน</string>
+    <string name="tutorial_place_2_text">แตะ “%1$s” แล้วลากวงแหวน หรือลากตัววัตถุไปด้านข้าง มันจะหมุนเหมือนอยู่บนจาน</string>
+    <string name="tutorial_place_3">ปรับขนาด</string>
+    <string name="tutorial_place_3_text">แตะ “%1$s” แล้วลากวัตถุขึ้นเพื่อให้ใหญ่ขึ้น ลากลงเพื่อให้เล็กลง</string>
+    <string name="tutorial_place_4">ปุ่มที่มีประโยชน์</string>
+    <string name="tutorial_place_4_text">ปุ่มเหล่านี้อยู่ด้านล่างของตัวแก้ไข ลูกศรเลิกทำอยู่ด้านบน</string>
+    <string name="tutorial_place_5">สร้างให้เร็ว</string>
+    <string name="tutorial_place_5_text">ทำต้นไม้หนึ่งต้นหรือกำแพงหนึ่งชิ้นแล้วคัดลอก เมื่อเปิดตาราง ชิ้นส่วนจะต่อกันพอดี ปิดตารางเพื่อขยับทีละนิด</string>
+    <string name="tutorial_exact">ชื่อ สี และพฤติกรรม</string>
+    <string name="tutorial_exact_summary">ทุกอย่างที่อยู่หลังดินสอ</string>
+    <string name="tutorial_exact_1">ดินสอ</string>
+    <string name="tutorial_exact_1_text">เลือกวัตถุแล้วแตะดินสอ ที่นี่ใส่ตำแหน่ง การหมุน และขนาดที่แน่นอน และเลือกแอนิเมชันที่เล่นตั้งแต่เริ่ม</string>
+    <string name="tutorial_exact_2">ตั้งชื่อดี ๆ</string>
+    <string name="tutorial_exact_2_text">ID ของวัตถุคือชื่อที่บล็อกใช้ “ฮีโร่” หรือ “ประตู 1” จำง่ายกว่า “ลูกบาศก์ 7” วัตถุสองชิ้นมี ID เดียวกันไม่ได้</string>
+    <string name="tutorial_exact_3">สี</string>
+    <string name="tutorial_exact_3_text">สีจะย้อมทั้งวัตถุ สีขาวแสดงโมเดลตามที่สร้างมา</string>
+    <string name="tutorial_exact_4">พฤติกรรม</string>
+    <string name="tutorial_exact_4_text">“%1$s”: กำแพงหรือพื้นที่กั้นผู้อื่น “%2$s”: ฮีโร่ที่ตกลงและถูกของแข็งกั้นไว้ “%3$s”: เหรียญและของตกแต่ง</string>
+    <string name="tutorial_view">มุมมองเริ่มต้นและท้องฟ้า</string>
+    <string name="tutorial_view_summary">สิ่งที่เห็นก่อน</string>
+    <string name="tutorial_view_1">กล้องเริ่มที่ไหน</string>
+    <string name="tutorial_view_1_text">หมุนมุมมองจนถูกใจ แล้วแตะจุดสามจุดในตัวแก้ไขและ “%1$s” เกมจะเริ่มแบบนั้นพอดี “%2$s” พาคุณกลับไปมุมนั้น</string>
+    <string name="tutorial_view_2">ท้องฟ้า</string>
+    <string name="tutorial_view_2_text">ในเมนูเดียวกันมี “%1$s” ถ้าไม่มีท้องฟ้า จะเห็นพื้นหลังของฉากหลังวัตถุ 3D คุณจึงวาดเองได้ด้วย</string>
+    <string name="tutorial_blocks">บล็อก 3D และ ID</string>
+    <string name="tutorial_blocks_summary">บล็อกหาวัตถุอย่างไร</string>
+    <string name="tutorial_blocks_1">ตัวแก้ไขกับบล็อกทำงานร่วมกัน</string>
+    <string name="tutorial_blocks_1_text">ทุกอย่างจากตัวแก้ไขจะอยู่ที่นั่นทันทีที่ฉากเริ่ม ถ้าจะทำอะไรกับวัตถุ ให้เขียน ID ของมันในบล็อก</string>
+    <string name="tutorial_blocks_2">วัตถุที่ปรากฏทีหลัง</string>
+    <string name="tutorial_blocks_2_text">บล็อกเหล่านี้ใช้เพิ่มวัตถุระหว่างเล่น เช่น ศัตรู บล็อกแรกแสดงโมเดลจากไฟล์โปรเจกต์ ให้เขียน ID ของไฟล์ลงไป</string>
+    <string name="tutorial_blocks_3">เลือกตำแหน่งด้วยตา</string>
+    <string name="tutorial_blocks_3_text">ไม่ต้องเดาตัวเลข แตะ x, y หรือ z ในบล็อกเหล่านี้แล้วเลือก “%1$s” ย้ายวัตถุไปที่ที่ต้องการแล้วยืนยันที่มุมขวาบน บล็อกจะรับตัวเลขไป</string>
+    <string name="tutorial_motion">การเคลื่อนที่และฟิสิกส์</string>
+    <string name="tutorial_motion_summary">เลื่อน หมุน ตก กระโดด</string>
+    <string name="tutorial_motion_1">ทำให้สิ่งต่าง ๆ เคลื่อนที่</string>
+    <string name="tutorial_motion_1_text">ลิฟต์หรือประตูเลื่อนไปที่ใหม่ในไม่กี่วินาที “%1$s” ไปทางที่วัตถุมอง ใส่ “%2$s” ในลูปแล้วเหรียญจะหมุน</string>
+    <string name="tutorial_motion_2">การตกและกระโดด</string>
+    <string name="tutorial_motion_2_text">ฮีโร่ต้องมีพฤติกรรม “%1$s” พื้นและกล่องต้องมี “%2$s” ฮีโร่กระโดดได้เมื่อยืนอยู่บนบางสิ่งเท่านั้น ไม่มีอะไรตกต่ำกว่า y 0</string>
+    <string name="tutorial_joystick">จอยสติ๊ก</string>
+    <string name="tutorial_joystick_summary">เดินและเล็ง</string>
+    <string name="tutorial_joystick_1">เดิน</string>
+    <string name="tutorial_joystick_1_text">บล็อกเดียวก็พอ ทำงานครั้งเดียวตอนเริ่ม ไม่ต้องอยู่ในลูป จอยสติ๊กจะปรากฏเอง ฮีโร่เดินไปทางที่คุณดันและหันไปทางนั้นด้วย</string>
+    <string name="tutorial_joystick_2">เล็งด้วยจอยสติ๊กอีกอัน</string>
+    <string name="tutorial_joystick_2_text">เมื่อมีจอยสติ๊กอันที่สอง ฮีโร่เดินไปทางหนึ่งและมองอีกทางได้ เกมยิงทำงานแบบนี้</string>
+    <string name="tutorial_animation">แอนิเมชัน</string>
+    <string name="tutorial_animation_summary">เดิน ยืน โจมตี</string>
+    <string name="tutorial_animation_1">เล่นแอนิเมชัน</string>
+    <string name="tutorial_animation_1_text">แอนิเมชันมากับโมเดล แตะช่องแอนิเมชันในบล็อก แอปจะหาแอนิเมชันทั้งหมดของโมเดลและแสดงเป็นรายการ</string>
+    <string name="tutorial_animation_2">รายการว่างหรือ?</string>
+    <string name="tutorial_animation_2_text">แปลว่าโมเดลไม่มีแอนิเมชัน ส่งออกอีกครั้งพร้อมแอนิเมชัน ดีที่สุดคือ GLB แล้วแทนที่ไฟล์ใน “%1$s”</string>
+    <string name="tutorial_camera">กล้อง</string>
+    <string name="tutorial_camera_summary">ตามฮีโร่ มองจากด้านบน</string>
+    <string name="tutorial_camera_1">ตามฮีโร่</string>
+    <string name="tutorial_camera_1_text">ใช้บล็อกนี้ครั้งเดียวตอนเริ่ม กล้องจะอยู่หลังฮีโร่ อยู่ด้านเดิมเสมอ หรือมองผ่านตาของฮีโร่</string>
+    <string name="tutorial_camera_2">จากด้านบน</string>
+    <string name="tutorial_camera_2_text">นี่คือมุมมองของเกมอารีนาหลายเกม ความเอียงกำหนดว่าเห็นจากด้านข้างแค่ไหน</string>
+    <string name="tutorial_camera_3">ให้หมุนกล้องได้</string>
+    <string name="tutorial_camera_3_text">ในเกมหมุนกล้องด้วยนิ้วหรือจอยสติ๊ก</string>
+    <string name="tutorial_beauty">กราฟิกสวยงาม</string>
+    <string name="tutorial_beauty_summary">แสง เงา และความสมจริง</string>
+    <string name="tutorial_beauty_1">แสงและเงา</string>
+    <string name="tutorial_beauty_1_text">ความสว่างและทิศทางของแสงสร้างเช้า เที่ยง หรือเย็น ที่เหลือให้ท้องฟ้าที่เข้ากันช่วย</string>
+    <string name="tutorial_beauty_2">เลือกสไตล์</string>
+    <string name="tutorial_beauty_2_text">“%1$s” สดใสและเร็ว “%2$s” แสดงโลหะ ความเงา และแสงสะท้อน “%3$s” สวยที่สุด แต่ต้องใช้โทรศัพท์แรง ๆ</string>
+    <string name="tutorial_touch">เก็บ โดน แตะ</string>
+    <string name="tutorial_touch_summary">เกิดอะไรขึ้นเมื่อวัตถุเจอกัน</string>
+    <string name="tutorial_touch_1">เก็บเหรียญ</string>
+    <string name="tutorial_touch_1_text">ในตัวแก้ไขสูตรเปิด “%1$s” ในกลุ่ม “%2$s” มี “%3$s” เขียน ID สองตัวลงไป เหรียญจะหายไปทันทีที่ฮีโร่แตะ</string>
+    <string name="tutorial_touch_2">คำถามอื่นถึงโลก</string>
+    <string name="tutorial_touch_2_text">“%1$s” บอกว่าศัตรูอยู่ใกล้ไหม “%2$s” ทำให้วัตถุเป็นปุ่ม “%3$s” บอกว่าฮีโร่กระโดดได้ไหม</string>
+    <string name="tutorial_help">มีอะไรไม่ทำงาน?</string>
+    <string name="tutorial_help_summary">ปัญหาที่พบบ่อยที่สุด</string>
+    <string name="tutorial_help_1">ไม่มีโมเดลหรือไม่มีสี</string>
+    <string name="tutorial_help_1_text">ถ้าแอปบอกว่าไฟล์หาย ให้เพิ่มไฟล์นั้นใน “%1$s” ถ้าโมเดลเป็นสีขาว แปลว่าขาดรูปภาพ ง่ายที่สุดคือใช้ไฟล์ GLB ไฟล์เดียว</string>
+    <string name="tutorial_help_2">ฮีโร่เดินทะลุกำแพง</string>
+    <string name="tutorial_help_2_text">กำแพงต้องมีพฤติกรรม “%1$s” และฮีโร่ต้องมี “%2$s” ตรวจดูด้วยว่า ID ในบล็อกเขียนเหมือนในตัวแก้ไขทุกตัวอักษร</string>
+    <string name="tutorial_help_3">เกมช้า</string>
+    <string name="tutorial_help_3_text">เลือกกราฟิก “%1$s” ปิดเงา และใช้โมเดลที่มีสามเหลี่ยมน้อยลง ลบวัตถุที่ไม่ต้องใช้แล้ว</string>
+    <string name="tutorial_game">เกม 3D เกมแรกของคุณ</string>
+    <string name="tutorial_game_summary">ตัวอย่างสำเร็จที่คุณแก้ไขได้</string>
+    <string name="tutorial_game_1">ข้างในมีอะไร</string>
+    <string name="tutorial_game_1_text">ฮีโร่พร้อมจอยสติ๊ก กล่องให้กระโดด ห้าเหรียญ และคะแนน ปุ่มด้านล่างจะสร้างเป็นโปรเจกต์ใหม่</string>
+    <string name="tutorial_game_2">ทำให้เป็นของคุณ</string>
+    <string name="tutorial_game_2_text">ลองเล่นก่อน แล้วเปิด “%1$s” ย้ายกล่อง เพิ่มเหรียญ หรือเปลี่ยนฮีโร่เป็นโมเดลของคุณ ดูบล็อกเพื่อเข้าใจว่าทำงานอย่างไร</string>
+</resources>

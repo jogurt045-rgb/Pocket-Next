@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D eğitimi</string>
+    <string name="tutorial_intro">Adım adım 3D oyun yapmayı öğren. İlk dersle başla ya da ihtiyacın olanı aç.</string>
+    <string name="tutorial_progress">Biten dersler: %1$d / %2$d</string>
+    <string name="tutorial_practice">3D düzenleyicide alıştırma yap</string>
+    <string name="tutorial_practice_summary">Her şeyi sen yaparsın, uygulama sıradaki adımı gösterir. Projelerin olduğu gibi kalır.</string>
+    <string name="tutorial_practice_title">Alıştırma</string>
+    <string name="tutorial_show_me">Nasıl yapılır, göster</string>
+    <string name="tutorial_page">Adım %1$d / %2$d</string>
+    <string name="tutorial_done">Ders bitti</string>
+    <string name="tutorial_back">Geri</string>
+    <string name="tutorial_create_game">Örnek oyunu oluştur</string>
+    <string name="tutorial_game_error">Örnek oyun oluşturulamadı.</string>
+    <string name="tutorial_close">İpuçlarını kapat</string>
+    <string name="tutorial_guide_add">+ düğmesine dokun ve “%1$s” seç.</string>
+    <string name="tutorial_guide_look">Etrafa bak: küpün yanında bir parmağını sürükle.</string>
+    <string name="tutorial_guide_zoom">Ekrana iki parmak koy. Yaklaşmak için aç, görünümü kaydırmak için ikisini birden oynat.</string>
+    <string name="tutorial_guide_move">Küpü zeminde sürükle ya da kırmızı veya mavi okunu çek.</string>
+    <string name="tutorial_guide_raise">Şimdi yeşil oku çek: küp yukarı çıkar.</string>
+    <string name="tutorial_guide_turn">“%1$s” seçeneğine dokun ve renkli halkalardan birini sürükle.</string>
+    <string name="tutorial_guide_size">“%1$s” seçeneğine dokun ve küpü yukarı ya da aşağı sürükle.</string>
+    <string name="tutorial_guide_copy">Aşağıdaki “%1$s” düğmesine dokun. İkinci bir küp belirir.</string>
+    <string name="tutorial_guide_exact">Aşağıdaki kaleme dokun. “%1$s” altında “%2$s” seç ve kaydet.</string>
+    <string name="tutorial_guide_undo">Yanlış mı oldu? Yukarıdaki geri al okuna dokun.</string>
+    <string name="tutorial_guide_end">Aferin! Artık kendi 3D dünyanı kurabilirsin. Burada denemeye devam et ya da geri dön.</string>
+    <string name="tutorial_legend_undo">Geri al ve yinele</string>
+    <string name="tutorial_legend_exact">Kesin değerler</string>
+    <string name="tutorial_game_name">İlk 3D oyunum</string>
+    <string name="tutorial_game_hero">Kahraman</string>
+    <string name="tutorial_game_coins">Paralar</string>
+    <string name="tutorial_game_coin">para %1$d</string>
+    <string name="tutorial_game_box">kutu %1$d</string>
+    <string name="tutorial_game_score">Puan</string>
+    <string name="tutorial_game_note_start">Nesneler 3D düzenleyicide yerleştirildi. Bu bloklar kahramana hayat verir.</string>
+    <string name="tutorial_game_note_jump">Oyun kolunun yanına dokununca kahraman zıplar.</string>
+    <string name="tutorial_game_note_coin">Kahraman paraya dokunana kadar bekler, sonra para kaybolur.</string>
+    <string name="tutorial_world">3D dünya nedir?</string>
+    <string name="tutorial_world_summary">Eksenler, boyutlar ve her şeyin yeri</string>
+    <string name="tutorial_world_1">Her yer için üç sayı</string>
+    <string name="tutorial_world_1_text">x sağa, y yukarı, z sana doğru gider. Zemin, y değerinin 0 olduğu yerdir. Düzenleyicinin her yerinde x kırmızı, y yeşil, z mavidir.</string>
+    <string name="tutorial_world_2">Ne kadar büyük?</string>
+    <string formatted="false" name="tutorial_world_2_text">Izgaranın bir karesi 1 birimdir. Boyutu 100 % olan bir küp 2 birimdir. Modellerin de uydurulur: dosyada ne yazarsa yazsın en uzun kenar 2 birim olur.</string>
+    <string name="tutorial_world_3">Nerede bulunur</string>
+    <string name="tutorial_world_3_text">Bir proje aç ve yukarıdaki üç noktaya dokun. Orada “%1$s” ve “%2$s” var. Bloklar “%3$s” kategorisindedir.</string>
+    <string name="tutorial_files">Model içe aktarma</string>
+    <string name="tutorial_files_summary">Proje dosyalarında GLB, GLTF, FBX ve OBJ</string>
+    <string name="tutorial_files_1">Hangi dosyalar çalışır?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX ve OBJ. En kolayı GLB: şekil, renkler ve animasyonlar tek dosyadadır. Blender ve birçok 3D program onu dışa aktarabilir.</string>
+    <string name="tutorial_files_2">Dosya ekle</string>
+    <string name="tutorial_files_2_text">Projede üç noktaya, sonra “%1$s”, sonra “%2$s” seçeneğine dokun. Telefonundaki modeli seç.</string>
+    <string name="tutorial_files_3">Birden çok dosyalı modeller</string>
+    <string name="tutorial_files_3_text">GLTF ve OBJ modellerinin çoğu zaman başka dosyaları da vardır, örneğin .bin, .mtl ve resimler. Hepsini birlikte seç: ilkini basılı tut, sonra diğerlerine dokun. Onlar olmadan modelin rengi olmaz ya da model açılmaz.</string>
+    <string name="tutorial_files_4">Her dosyanın bir ID\'si var</string>
+    <string name="tutorial_files_4_text">ID, blokların dosyayı bulduğu kısa addır, örneğin “kahraman”. ID\'yi değiştirmek ya da kopyalamak için dosyaya dokun.</string>
+    <string name="tutorial_files_5">Modelin daha iyi bir sürümü</string>
+    <string name="tutorial_files_5_text">Dosyaya dokun ve “%1$s” seç. ID aynı kalır, böylece yeni model her yerde görünür ve hiçbir bloğu değiştirmen gerekmez.</string>
+    <string name="tutorial_editor">3D düzenleyici</string>
+    <string name="tutorial_editor_summary">Aç, nesne ekle ve etrafa bak</string>
+    <string name="tutorial_editor_1">Düzenleyiciyi aç</string>
+    <string name="tutorial_editor_1_text">Projede üç noktaya, sonra “%1$s” seçeneğine dokun. Her sahnenin kendi 3D dünyası vardır. Kaydetmen gerekmez: düzenleyiciden çıkınca kaydedilir.</string>
+    <string name="tutorial_editor_2">Nesne ekle</string>
+    <string name="tutorial_editor_2_text">+ düğmesine dokun. Listenin başında proje dosyalarındaki modellerin, altında basit şekiller var: “%1$s”, “%2$s”, “%3$s”, “%4$s” ve “%5$s”.</string>
+    <string name="tutorial_editor_3">Etrafa bak</string>
+    <string name="tutorial_editor_3_text">Görünümü döndürmek için boş bir yerde bir parmağını sürükle.</string>
+    <string name="tutorial_editor_4">Daha yakın ve daha uzak</string>
+    <string name="tutorial_editor_4_text">Yaklaşmak için iki parmağını aç, uzaklaşmak için kapat. Görünümü kaydırmak için ikisini birlikte oynat.</string>
+    <string name="tutorial_editor_5">Nesne seç</string>
+    <string name="tutorial_editor_5_text">Bir nesneye dokununca sarı çerçeve alır. Gizli ya da uzaktaysa sol üstteki ada dokun ve listeden seç. Görünüm ona gider.</string>
+    <string name="tutorial_place">Nesneleri parmaklarınla yerleştir</string>
+    <string name="tutorial_place_summary">Taşı, döndür, boyutlandır, kopyala</string>
+    <string name="tutorial_place_1">Taşı</string>
+    <string name="tutorial_place_1_text">Seçili nesneyi sürükle, zeminde kayar. Bir ok onu yalnızca tek yönde taşır. Yeşil ok onu kaldırır.</string>
+    <string name="tutorial_place_2">Döndür</string>
+    <string name="tutorial_place_2_text">“%1$s” seçeneğine dokun ve bir halkayı sürükle. Ya da nesnenin kendisini yana sürükle, tabaktaymış gibi döner.</string>
+    <string name="tutorial_place_3">Boyutlandır</string>
+    <string name="tutorial_place_3_text">“%1$s” seçeneğine dokun, büyütmek için nesneyi yukarı, küçültmek için aşağı sürükle.</string>
+    <string name="tutorial_place_4">Yararlı düğmeler</string>
+    <string name="tutorial_place_4_text">Bu düğmeler düzenleyicinin altında, geri al okları ise üstündedir.</string>
+    <string name="tutorial_place_5">Hızlı kur</string>
+    <string name="tutorial_place_5_text">Bir ağaç ya da bir duvar parçası yap ve kopyala. Izgara açıkken parçalar tam oturur. Çok ince hareketler için ızgarayı kapat.</string>
+    <string name="tutorial_exact">Adlar, renkler ve davranış</string>
+    <string name="tutorial_exact_summary">Kalemin arkasındaki her şey</string>
+    <string name="tutorial_exact_1">Kalem</string>
+    <string name="tutorial_exact_1_text">Bir nesne seç ve kaleme dokun. Burada kesin konumu, dönüşü ve boyutu girer, baştan oynayan animasyonu seçersin.</string>
+    <string name="tutorial_exact_2">İyi bir ad ver</string>
+    <string name="tutorial_exact_2_text">Nesnenin ID\'si, bloklar için adıdır. “kahraman” ya da “kapı 1”, “küp 7”den daha kolay hatırlanır. İki nesne aynı ID\'yi alamaz.</string>
+    <string name="tutorial_exact_3">Renk</string>
+    <string name="tutorial_exact_3_text">Renk bütün nesneyi boyar. Beyaz, modeli yapıldığı gibi gösterir.</string>
+    <string name="tutorial_exact_4">Davranış</string>
+    <string name="tutorial_exact_4_text">“%1$s”: başkalarını durduran duvar ya da zemin. “%2$s”: düşen ve katı şeylerin durdurduğu kahraman. “%3$s”: paralar ve süsler.</string>
+    <string name="tutorial_view">Başlangıç görünümü ve gökyüzü</string>
+    <string name="tutorial_view_summary">İlk görünen şey</string>
+    <string name="tutorial_view_1">Kamera nereden başlar</string>
+    <string name="tutorial_view_1_text">Görünümü beğenene kadar döndür. Sonra düzenleyicide üç noktaya ve “%1$s” seçeneğine dokun. Oyun tam böyle başlar. “%2$s” seni oraya geri götürür.</string>
+    <string name="tutorial_view_2">Gökyüzü</string>
+    <string name="tutorial_view_2_text">Aynı menüde “%1$s” var. Gökyüzü yoksa 3D nesnelerin arkasında sahnenin arka planı görünür, yani kendin de çizebilirsin.</string>
+    <string name="tutorial_blocks">3D bloklar ve ID\'ler</string>
+    <string name="tutorial_blocks_summary">Bloklar nesneleri nasıl bulur</string>
+    <string name="tutorial_blocks_1">Düzenleyici ve bloklar birlikte çalışır</string>
+    <string name="tutorial_blocks_1_text">Düzenleyicideki her şey sahne başlar başlamaz oradadır. Bir nesneyle bir şey yapmak için ID\'sini bloğa yaz.</string>
+    <string name="tutorial_blocks_2">Sonradan beliren nesneler</string>
+    <string name="tutorial_blocks_2_text">Bu bloklarla oyun sırasında nesne eklersin, örneğin düşmanlar. İlk blok proje dosyalarından bir model gösterir: içine dosyanın ID\'sini yaz.</string>
+    <string name="tutorial_blocks_3">Yeri gözünle seç</string>
+    <string name="tutorial_blocks_3_text">Sayı tahmin etmen gerekmez. Bu bloklardan birinde x, y ya da z üzerine dokun ve “%1$s” seç. Nesneyi istediğin yere taşı ve sağ üstten onayla. Blok sayıları alır.</string>
+    <string name="tutorial_motion">Hareket ve fizik</string>
+    <string name="tutorial_motion_summary">Kay, dön, düş, zıpla</string>
+    <string name="tutorial_motion_1">Nesneleri harekete geçir</string>
+    <string name="tutorial_motion_1_text">Bir asansör ya da kapı birkaç saniyede yeni yerine kayar. “%1$s” nesnenin baktığı yöne gider. “%2$s” bloğunu döngüye koy, para döner.</string>
+    <string name="tutorial_motion_2">Düşme ve zıplama</string>
+    <string name="tutorial_motion_2_text">Kahramana “%1$s” davranışı, zeminlere ve kutulara “%2$s” gerekir. Kahraman yalnızca bir şeyin üstündeyken zıplar. Hiçbir şey y 0 altına düşmez.</string>
+    <string name="tutorial_joystick">Oyun kolu</string>
+    <string name="tutorial_joystick_summary">Yürü ve nişan al</string>
+    <string name="tutorial_joystick_1">Yürü</string>
+    <string name="tutorial_joystick_1_text">Tek blok yeter, yalnızca başta bir kez, döngüde değil. Oyun kolu kendiliğinden belirir. Kahraman ittiğin yöne yürür ve o yöne döner.</string>
+    <string name="tutorial_joystick_2">Diğer kolla nişan al</string>
+    <string name="tutorial_joystick_2_text">İkinci bir oyun koluyla kahraman bir yöne yürürken başka yöne bakabilir. Nişancı oyunları böyle çalışır.</string>
+    <string name="tutorial_animation">Animasyonlar</string>
+    <string name="tutorial_animation_summary">Yürüme, durma, saldırı</string>
+    <string name="tutorial_animation_1">Animasyon oynat</string>
+    <string name="tutorial_animation_1_text">Animasyonlar modelle gelir. Bloktaki animasyon alanına dokun: uygulama modelin bütün animasyonlarını bulur ve liste olarak gösterir.</string>
+    <string name="tutorial_animation_2">Liste boş mu?</string>
+    <string name="tutorial_animation_2_text">O zaman modelin animasyonu yok. Onu animasyonlarıyla birlikte, en iyisi GLB olarak yeniden dışa aktar ve “%1$s” içindeki dosyayı değiştir.</string>
+    <string name="tutorial_camera">Kamera</string>
+    <string name="tutorial_camera_summary">Kahramanı izle, yukarıdan bak</string>
+    <string name="tutorial_camera_1">Kahramanı izle</string>
+    <string name="tutorial_camera_1_text">Bu bloğu başta bir kez kullan. Kamera kahramanın arkasında kalır, hep aynı taraftan bakar ya da onun gözlerinden görür.</string>
+    <string name="tutorial_camera_2">Yukarıdan</string>
+    <string name="tutorial_camera_2_text">Birçok arena oyunu böyle görünür. Eğim, yandan ne kadar göründüğünü belirler.</string>
+    <string name="tutorial_camera_3">Kamera döndürülsün</string>
+    <string name="tutorial_camera_3_text">Oyunda kamera parmakla ya da oyun koluyla döndürülür.</string>
+    <string name="tutorial_beauty">Güzel grafikler</string>
+    <string name="tutorial_beauty_summary">Işık, gölgeler ve gerçekçilik</string>
+    <string name="tutorial_beauty_1">Işık ve gölgeler</string>
+    <string name="tutorial_beauty_1_text">Işığın parlaklığı ve yönü sabahı, öğleni ya da akşamı yapar. Gerisini uygun bir gökyüzü halleder.</string>
+    <string name="tutorial_beauty_2">Stili seç</string>
+    <string name="tutorial_beauty_2_text">“%1$s” canlı ve hızlıdır. “%2$s” metali, parlaklığı ve yansımaları gösterir. “%3$s” en güzelidir ama güçlü bir telefon ister.</string>
+    <string name="tutorial_touch">Topla, vur, dokun</string>
+    <string name="tutorial_touch_summary">Nesneler karşılaşınca ne olur</string>
+    <string name="tutorial_touch_1">Para topla</string>
+    <string name="tutorial_touch_1_text">Formül düzenleyicide “%1$s” bölümünü aç. “%2$s” grubunda “%3$s” var. İçine iki ID\'yi yaz. Kahraman dokunur dokunmaz para kaybolur.</string>
+    <string name="tutorial_touch_2">Dünyaya başka sorular</string>
+    <string name="tutorial_touch_2_text">“%1$s” bir düşmanın yakında olup olmadığını söyler. “%2$s” bir nesneyi düğme yapar. “%3$s” kahramanın zıplayıp zıplayamayacağını söyler.</string>
+    <string name="tutorial_help">Bir şey çalışmıyor mu?</string>
+    <string name="tutorial_help_summary">En sık görülen sorunlar</string>
+    <string name="tutorial_help_1">Model ya da renk yok</string>
+    <string name="tutorial_help_1_text">Uygulama bir dosyanın eksik olduğunu söylerse tam o dosyayı “%1$s” içine ekle. Model beyazsa resimleri eksiktir. En kolayı tek bir GLB dosyasıdır.</string>
+    <string name="tutorial_help_2">Kahraman duvarlardan geçiyor</string>
+    <string name="tutorial_help_2_text">Duvarlara “%1$s”, kahramana “%2$s” davranışı gerekir. Bloktaki ID\'nin düzenleyicideki gibi aynen yazıldığını da kontrol et.</string>
+    <string name="tutorial_help_3">Oyun yavaş</string>
+    <string name="tutorial_help_3_text">“%1$s” grafiğini seç, gölgeleri kapat ve daha az üçgenli modeller kullan. Artık gerekmeyen nesneleri kaldır.</string>
+    <string name="tutorial_game">İlk 3D oyunun</string>
+    <string name="tutorial_game_summary">Değiştirebileceğin hazır bir örnek</string>
+    <string name="tutorial_game_1">İçinde ne var</string>
+    <string name="tutorial_game_1_text">Oyun kollu bir kahraman, zıplanacak kutular, beş para ve puan. Aşağıdaki düğme onu yeni proje olarak oluşturur.</string>
+    <string name="tutorial_game_2">Onu kendine göre yap</string>
+    <string name="tutorial_game_2_text">Önce oyna. Sonra “%1$s” aç, kutuları taşı, para ekle ya da kahramanı kendi modelinle değiştir. Nasıl çalıştığını görmek için bloklara bak.</string>
+</resources>

@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">Tutorial 3D</string>
+    <string name="tutorial_intro">Belajar membuat permainan 3D langkah demi langkah. Mulakan dengan pelajaran pertama atau buka yang anda perlukan.</string>
+    <string name="tutorial_progress">Pelajaran selesai: %1$d daripada %2$d</string>
+    <string name="tutorial_practice">Berlatih dalam editor 3D</string>
+    <string name="tutorial_practice_summary">Anda buat semuanya sendiri, dan aplikasi menunjukkan langkah seterusnya. Projek anda kekal seperti sedia ada.</string>
+    <string name="tutorial_practice_title">Latihan</string>
+    <string name="tutorial_show_me">Tunjukkan caranya</string>
+    <string name="tutorial_page">Langkah %1$d daripada %2$d</string>
+    <string name="tutorial_done">Pelajaran selesai</string>
+    <string name="tutorial_back">Kembali</string>
+    <string name="tutorial_create_game">Cipta permainan contoh</string>
+    <string name="tutorial_game_error">Permainan contoh tidak dapat dicipta.</string>
+    <string name="tutorial_close">Tutup petua</string>
+    <string name="tutorial_guide_add">Ketik + dan pilih “%1$s”.</string>
+    <string name="tutorial_guide_look">Lihat sekeliling: seret satu jari di sebelah kubus.</string>
+    <string name="tutorial_guide_zoom">Letakkan dua jari pada skrin. Renggangkan untuk mendekat, gerakkan kedua-duanya untuk mengalih pandangan.</string>
+    <string name="tutorial_guide_move">Seret kubus di atas lantai, atau tarik anak panah merah atau birunya.</string>
+    <string name="tutorial_guide_raise">Sekarang tarik anak panah hijau: kubus naik.</string>
+    <string name="tutorial_guide_turn">Ketik “%1$s” dan seret salah satu gelang berwarna.</string>
+    <string name="tutorial_guide_size">Ketik “%1$s” dan seret kubus ke atas atau ke bawah.</string>
+    <string name="tutorial_guide_copy">Ketik butang “%1$s” di bawah. Kubus kedua muncul.</string>
+    <string name="tutorial_guide_exact">Ketik pensel di bawah. Di “%1$s” pilih “%2$s” dan simpan.</string>
+    <string name="tutorial_guide_undo">Tersilap? Ketik anak panah buat asal di atas.</string>
+    <string name="tutorial_guide_end">Syabas! Kini anda boleh membina dunia 3D sendiri. Teruskan mencuba di sini atau kembali.</string>
+    <string name="tutorial_legend_undo">Buat asal dan buat semula</string>
+    <string name="tutorial_legend_exact">Nilai tepat</string>
+    <string name="tutorial_game_name">Permainan 3D pertama saya</string>
+    <string name="tutorial_game_hero">Wira</string>
+    <string name="tutorial_game_coins">Syiling</string>
+    <string name="tutorial_game_coin">syiling %1$d</string>
+    <string name="tutorial_game_box">kotak %1$d</string>
+    <string name="tutorial_game_score">Skor</string>
+    <string name="tutorial_game_note_start">Objek diletakkan dalam editor 3D. Blok-blok ini menghidupkan wira.</string>
+    <string name="tutorial_game_note_jump">Ketikan di sebelah kayu bedik membuat wira melompat.</string>
+    <string name="tutorial_game_note_coin">Menunggu sehingga wira menyentuh syiling, kemudian syiling hilang.</string>
+    <string name="tutorial_world">Apakah dunia 3D?</string>
+    <string name="tutorial_world_summary">Paksi, saiz dan letak semuanya</string>
+    <string name="tutorial_world_1">Tiga nombor bagi setiap tempat</string>
+    <string name="tutorial_world_1_text">x ke kanan, y ke atas dan z ke arah anda. Lantai ialah tempat y bernilai 0. Di seluruh editor x merah, y hijau dan z biru.</string>
+    <string name="tutorial_world_2">Berapa besar?</string>
+    <string formatted="false" name="tutorial_world_2_text">Satu petak grid ialah 1 unit. Kubus bersaiz 100 % besarnya 2 unit. Model anda juga disesuaikan: sisi terpanjang menjadi 2 unit, walau apa pun dalam fail.</string>
+    <string name="tutorial_world_3">Di mana mencarinya</string>
+    <string name="tutorial_world_3_text">Buka projek dan ketik tiga titik di atas. Di situ ada “%1$s” dan “%2$s”. Blok berada dalam kategori “%3$s”.</string>
+    <string name="tutorial_files">Import model</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX dan OBJ dalam fail projek</string>
+    <string name="tutorial_files_1">Fail mana yang boleh?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX dan OBJ. GLB paling mudah: bentuk, warna dan animasi semuanya dalam satu fail. Blender dan banyak program 3D lain boleh mengeksportnya.</string>
+    <string name="tutorial_files_2">Tambah fail</string>
+    <string name="tutorial_files_2_text">Dalam projek ketik tiga titik, kemudian “%1$s”, kemudian “%2$s”. Pilih model pada telefon anda.</string>
+    <string name="tutorial_files_3">Model dengan banyak fail</string>
+    <string name="tutorial_files_3_text">Model GLTF dan OBJ sering ada fail lain, contohnya .bin, .mtl dan gambar. Pilih semuanya bersama: tahan yang pertama, kemudian ketik yang lain. Tanpanya model tiada warna atau tidak dapat dibuka.</string>
+    <string name="tutorial_files_4">Setiap fail ada ID</string>
+    <string name="tutorial_files_4_text">ID ialah nama pendek yang digunakan blok untuk mencari fail, contohnya “wira”. Ketik fail untuk menukar atau menyalin ID-nya.</string>
+    <string name="tutorial_files_5">Versi model yang lebih baik</string>
+    <string name="tutorial_files_5_text">Ketik fail dan pilih “%1$s”. ID kekal sama, jadi model baharu muncul di semua tempat dan tiada blok perlu diubah.</string>
+    <string name="tutorial_editor">Editor 3D</string>
+    <string name="tutorial_editor_summary">Buka, tambah objek dan lihat sekeliling</string>
+    <string name="tutorial_editor_1">Buka editor</string>
+    <string name="tutorial_editor_1_text">Dalam projek ketik tiga titik, kemudian “%1$s”. Setiap babak ada dunia 3D sendiri. Tidak perlu menyimpan: ia berlaku apabila anda keluar dari editor.</string>
+    <string name="tutorial_editor_2">Tambah objek</string>
+    <string name="tutorial_editor_2_text">Ketik +. Di atas senarai ialah model anda daripada fail projek, di bawahnya bentuk mudah: “%1$s”, “%2$s”, “%3$s”, “%4$s” dan “%5$s”.</string>
+    <string name="tutorial_editor_3">Lihat sekeliling</string>
+    <string name="tutorial_editor_3_text">Seret satu jari di tempat kosong untuk memusing pandangan.</string>
+    <string name="tutorial_editor_4">Lebih dekat dan lebih jauh</string>
+    <string name="tutorial_editor_4_text">Renggangkan dua jari untuk mendekat dan rapatkan untuk menjauh. Gerakkan kedua-duanya bersama untuk mengalih pandangan.</string>
+    <string name="tutorial_editor_5">Pilih objek</string>
+    <string name="tutorial_editor_5_text">Ketik objek dan ia mendapat bingkai kuning. Jika tersembunyi atau jauh, ketik nama di kiri atas dan pilih daripada senarai. Pandangan akan menuju ke situ.</string>
+    <string name="tutorial_place">Letakkan objek dengan jari</string>
+    <string name="tutorial_place_summary">Gerak, pusing, ubah saiz, salin</string>
+    <string name="tutorial_place_1">Gerak</string>
+    <string name="tutorial_place_1_text">Seret objek terpilih dan ia meluncur di lantai. Satu anak panah menggerakkannya dalam satu arah sahaja. Anak panah hijau mengangkatnya.</string>
+    <string name="tutorial_place_2">Pusing</string>
+    <string name="tutorial_place_2_text">Ketik “%1$s” dan seret gelang. Atau seret objek itu sendiri ke sisi, dan ia berpusing seperti di atas pinggan.</string>
+    <string name="tutorial_place_3">Ubah saiz</string>
+    <string name="tutorial_place_3_text">Ketik “%1$s” dan seret objek ke atas untuk membesarkan atau ke bawah untuk mengecilkan.</string>
+    <string name="tutorial_place_4">Butang berguna</string>
+    <string name="tutorial_place_4_text">Butang ini di bawah editor, anak panah buat asal di atas.</string>
+    <string name="tutorial_place_5">Bina dengan cepat</string>
+    <string name="tutorial_place_5_text">Buat sebatang pokok atau sekeping dinding dan salin. Dengan grid dihidupkan, kepingan padan dengan tepat. Matikan grid untuk gerakan sangat halus.</string>
+    <string name="tutorial_exact">Nama, warna dan kelakuan</string>
+    <string name="tutorial_exact_summary">Semua di sebalik pensel</string>
+    <string name="tutorial_exact_1">Pensel</string>
+    <string name="tutorial_exact_1_text">Pilih objek dan ketik pensel. Di sini anda masukkan kedudukan, pusingan dan saiz tepat serta pilih animasi yang berjalan dari mula.</string>
+    <string name="tutorial_exact_2">Beri nama yang baik</string>
+    <string name="tutorial_exact_2_text">ID objek ialah namanya bagi blok. “wira” atau “pintu 1” lebih mudah diingat daripada “kubus 7”. Dua objek tidak boleh ada ID yang sama.</string>
+    <string name="tutorial_exact_3">Warna</string>
+    <string name="tutorial_exact_3_text">Warna mewarnai seluruh objek. Putih menunjukkan model seperti asalnya.</string>
+    <string name="tutorial_exact_4">Kelakuan</string>
+    <string name="tutorial_exact_4_text">“%1$s”: dinding atau lantai yang menahan yang lain. “%2$s”: wira, yang jatuh dan ditahan benda pejal. “%3$s”: syiling dan hiasan.</string>
+    <string name="tutorial_view">Pandangan mula dan langit</string>
+    <string name="tutorial_view_summary">Yang dilihat dahulu</string>
+    <string name="tutorial_view_1">Tempat kamera bermula</string>
+    <string name="tutorial_view_1_text">Pusing pandangan sehingga anda suka. Kemudian ketik tiga titik dalam editor dan “%1$s”. Permainan bermula tepat begitu. “%2$s” membawa anda kembali ke situ.</string>
+    <string name="tutorial_view_2">Langit</string>
+    <string name="tutorial_view_2_text">Dalam menu yang sama ada “%1$s”. Tanpa langit, latar babak kelihatan di belakang objek 3D, jadi anda juga boleh melukis sendiri.</string>
+    <string name="tutorial_blocks">Blok 3D dan ID</string>
+    <string name="tutorial_blocks_summary">Cara blok mencari objek</string>
+    <string name="tutorial_blocks_1">Editor dan blok bekerjasama</string>
+    <string name="tutorial_blocks_1_text">Semuanya daripada editor ada sebaik sahaja babak bermula. Untuk melakukan sesuatu dengan objek, tulis ID-nya dalam blok.</string>
+    <string name="tutorial_blocks_2">Objek yang muncul kemudian</string>
+    <string name="tutorial_blocks_2_text">Dengan blok ini anda tambah objek semasa permainan berjalan, contohnya musuh. Blok pertama menunjukkan model daripada fail projek: tulis ID fail di dalamnya.</string>
+    <string name="tutorial_blocks_3">Pilih tempat secara visual</string>
+    <string name="tutorial_blocks_3_text">Tidak perlu meneka nombor. Ketik x, y atau z dalam salah satu blok ini dan pilih “%1$s”. Gerakkan objek ke tempat yang dimahukan dan sahkan di kanan atas. Blok mengambil nombornya.</string>
+    <string name="tutorial_motion">Gerakan dan fizik</string>
+    <string name="tutorial_motion_summary">Meluncur, berpusing, jatuh, melompat</string>
+    <string name="tutorial_motion_1">Gerakkan benda</string>
+    <string name="tutorial_motion_1_text">Lif atau pintu meluncur ke tempat baharu dalam beberapa saat. “%1$s” menuju arah pandangan objek. Letakkan “%2$s” dalam gelung dan syiling berputar.</string>
+    <string name="tutorial_motion_2">Jatuh dan melompat</string>
+    <string name="tutorial_motion_2_text">Wira perlukan kelakuan “%1$s”, lantai dan kotak perlukan “%2$s”. Wira hanya melompat apabila berdiri di atas sesuatu. Tiada apa jatuh di bawah y 0.</string>
+    <string name="tutorial_joystick">Kayu bedik</string>
+    <string name="tutorial_joystick_summary">Berjalan dan membidik</string>
+    <string name="tutorial_joystick_1">Berjalan</string>
+    <string name="tutorial_joystick_1_text">Satu blok sudah cukup, sekali sahaja pada mula, bukan dalam gelung. Kayu bedik muncul sendiri. Wira berjalan ke arah tolakan dan juga berpaling ke situ.</string>
+    <string name="tutorial_joystick_2">Bidik dengan kayu bedik lain</string>
+    <string name="tutorial_joystick_2_text">Dengan kayu bedik kedua wira boleh berjalan ke satu arah dan memandang ke arah lain. Begitulah permainan menembak.</string>
+    <string name="tutorial_animation">Animasi</string>
+    <string name="tutorial_animation_summary">Berjalan, berdiri, menyerang</string>
+    <string name="tutorial_animation_1">Mainkan animasi</string>
+    <string name="tutorial_animation_1_text">Animasi datang bersama model. Ketik medan animasi dalam blok: aplikasi mencari semua animasi model dan menunjukkannya sebagai senarai.</string>
+    <string name="tutorial_animation_2">Senarai kosong?</string>
+    <string name="tutorial_animation_2_text">Maknanya model tiada animasi. Eksport semula bersama animasinya, sebaiknya sebagai GLB, dan gantikan fail dalam “%1$s”.</string>
+    <string name="tutorial_camera">Kamera</string>
+    <string name="tutorial_camera_summary">Ikut wira, lihat dari atas</string>
+    <string name="tutorial_camera_1">Ikut wira</string>
+    <string name="tutorial_camera_1_text">Gunakan blok ini sekali pada mula. Kamera kekal di belakang wira, sentiasa di sisi yang sama, atau melihat melalui matanya.</string>
+    <string name="tutorial_camera_2">Dari atas</string>
+    <string name="tutorial_camera_2_text">Inilah pandangan banyak permainan arena. Kecondongan menentukan berapa banyak kelihatan dari sisi.</string>
+    <string name="tutorial_camera_3">Biarkan kamera dipusing</string>
+    <string name="tutorial_camera_3_text">Dalam permainan, kamera dipusing dengan jari atau kayu bedik.</string>
+    <string name="tutorial_beauty">Grafik cantik</string>
+    <string name="tutorial_beauty_summary">Cahaya, bayang dan realisme</string>
+    <string name="tutorial_beauty_1">Cahaya dan bayang</string>
+    <string name="tutorial_beauty_1_text">Kecerahan dan arah cahaya mencipta pagi, tengah hari atau petang. Selebihnya dibuat oleh langit yang sesuai.</string>
+    <string name="tutorial_beauty_2">Pilih gaya</string>
+    <string name="tutorial_beauty_2_text">“%1$s” cerah dan pantas. “%2$s” menunjukkan logam, kilat dan pantulan. “%3$s” paling cantik, tetapi perlukan telefon yang berkuasa.</string>
+    <string name="tutorial_touch">Kutip, kena, ketik</string>
+    <string name="tutorial_touch_summary">Apa berlaku apabila objek bertemu</string>
+    <string name="tutorial_touch_1">Kutip syiling</string>
+    <string name="tutorial_touch_1_text">Dalam editor formula buka “%1$s”. Dalam kumpulan “%2$s” ada “%3$s”. Tulis kedua-dua ID di dalamnya. Syiling hilang sebaik wira menyentuhnya.</string>
+    <string name="tutorial_touch_2">Soalan lain kepada dunia</string>
+    <string name="tutorial_touch_2_text">“%1$s” memberitahu sama ada musuh dekat. “%2$s” menjadikan objek sebuah butang. “%3$s” memberitahu sama ada wira boleh melompat.</string>
+    <string name="tutorial_help">Ada yang tidak berfungsi?</string>
+    <string name="tutorial_help_summary">Masalah paling biasa</string>
+    <string name="tutorial_help_1">Tiada model atau tiada warna</string>
+    <string name="tutorial_help_1_text">Jika aplikasi kata ada fail hilang, tambah tepat fail itu ke “%1$s”. Jika model putih, gambarnya tiada. Paling mudah ialah satu fail GLB.</string>
+    <string name="tutorial_help_2">Wira menembusi dinding</string>
+    <string name="tutorial_help_2_text">Dinding perlukan kelakuan “%1$s” dan wira perlukan “%2$s”. Semak juga ID dalam blok ditulis tepat seperti dalam editor.</string>
+    <string name="tutorial_help_3">Permainan perlahan</string>
+    <string name="tutorial_help_3_text">Pilih grafik “%1$s”, matikan bayang dan gunakan model dengan kurang segi tiga. Buang objek yang tidak diperlukan lagi.</string>
+    <string name="tutorial_game">Permainan 3D pertama anda</string>
+    <string name="tutorial_game_summary">Contoh siap yang boleh anda ubah</string>
+    <string name="tutorial_game_1">Apa di dalamnya</string>
+    <string name="tutorial_game_1_text">Wira dengan kayu bedik, kotak untuk dilompat, lima syiling dan skor. Butang di bawah menciptanya sebagai projek baharu.</string>
+    <string name="tutorial_game_2">Jadikan milik anda</string>
+    <string name="tutorial_game_2_text">Main dahulu. Kemudian buka “%1$s” dan alihkan kotak, tambah syiling atau gantikan wira dengan model anda sendiri. Lihat blok untuk tahu cara ia berfungsi.</string>
+</resources>

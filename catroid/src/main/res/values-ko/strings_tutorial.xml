@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D 튜토리얼</string>
+    <string name="tutorial_intro">3D 게임 만드는 법을 한 단계씩 배워 보세요. 첫 수업부터 시작하거나 필요한 수업을 여세요.</string>
+    <string name="tutorial_progress">완료한 수업: %1$d/%2$d</string>
+    <string name="tutorial_practice">3D 편집기에서 연습하기</string>
+    <string name="tutorial_practice_summary">모두 직접 해 보고, 앱이 다음에 할 일을 알려 줍니다. 프로젝트는 그대로 유지됩니다.</string>
+    <string name="tutorial_practice_title">연습</string>
+    <string name="tutorial_show_me">방법 보여 주기</string>
+    <string name="tutorial_page">단계 %1$d/%2$d</string>
+    <string name="tutorial_done">수업 완료</string>
+    <string name="tutorial_back">뒤로</string>
+    <string name="tutorial_create_game">예제 게임 만들기</string>
+    <string name="tutorial_game_error">예제 게임을 만들 수 없습니다.</string>
+    <string name="tutorial_close">도움말 닫기</string>
+    <string name="tutorial_guide_add">+를 누르고 “%1$s”을(를) 선택하세요.</string>
+    <string name="tutorial_guide_look">둘러보세요. 정육면체 옆을 한 손가락으로 끌어 보세요.</string>
+    <string name="tutorial_guide_zoom">화면에 두 손가락을 올리세요. 벌리면 가까워지고, 둘을 함께 움직이면 시점이 옮겨집니다.</string>
+    <string name="tutorial_guide_move">정육면체를 바닥 위에서 끌거나 빨간색 또는 파란색 화살표를 당기세요.</string>
+    <string name="tutorial_guide_raise">이제 초록색 화살표를 당기세요. 정육면체가 올라갑니다.</string>
+    <string name="tutorial_guide_turn">“%1$s”을(를) 누르고 색깔 고리 하나를 끄세요.</string>
+    <string name="tutorial_guide_size">“%1$s”을(를) 누르고 정육면체를 위나 아래로 끄세요.</string>
+    <string name="tutorial_guide_copy">아래의 “%1$s” 버튼을 누르세요. 두 번째 정육면체가 나타납니다.</string>
+    <string name="tutorial_guide_exact">아래의 연필을 누르세요. “%1$s”에서 “%2$s”을(를) 선택하고 저장하세요.</string>
+    <string name="tutorial_guide_undo">실수했나요? 위의 실행 취소 화살표를 누르세요.</string>
+    <string name="tutorial_guide_end">잘했어요! 이제 나만의 3D 세계를 만들 수 있습니다. 여기서 더 해 보거나 돌아가세요.</string>
+    <string name="tutorial_legend_undo">실행 취소와 다시 실행</string>
+    <string name="tutorial_legend_exact">정확한 값</string>
+    <string name="tutorial_game_name">나의 첫 3D 게임</string>
+    <string name="tutorial_game_hero">영웅</string>
+    <string name="tutorial_game_coins">동전</string>
+    <string name="tutorial_game_coin">동전 %1$d</string>
+    <string name="tutorial_game_box">상자 %1$d</string>
+    <string name="tutorial_game_score">점수</string>
+    <string name="tutorial_game_note_start">물체는 3D 편집기에서 배치했습니다. 이 블록들이 영웅을 움직이게 합니다.</string>
+    <string name="tutorial_game_note_jump">조이스틱 옆을 누르면 영웅이 점프합니다.</string>
+    <string name="tutorial_game_note_coin">영웅이 동전에 닿을 때까지 기다리면 동전이 사라집니다.</string>
+    <string name="tutorial_world">3D 세계란?</string>
+    <string name="tutorial_world_summary">축, 크기, 모든 것의 위치</string>
+    <string name="tutorial_world_1">모든 위치는 숫자 세 개로</string>
+    <string name="tutorial_world_1_text">x는 오른쪽, y는 위쪽, z는 나를 향합니다. y가 0인 곳이 바닥입니다. 편집기에서는 항상 x가 빨간색, y가 초록색, z가 파란색입니다.</string>
+    <string name="tutorial_world_2">얼마나 클까요?</string>
+    <string formatted="false" name="tutorial_world_2_text">격자 한 칸은 1단위입니다. 크기가 100 %인 정육면체는 2단위입니다. 모델도 맞춰집니다. 파일 내용과 상관없이 가장 긴 변이 2단위가 됩니다.</string>
+    <string name="tutorial_world_3">어디에 있나요?</string>
+    <string name="tutorial_world_3_text">프로젝트를 열고 위의 점 세 개를 누르세요. “%1$s”과(와) “%2$s”이(가) 있습니다. 블록은 “%3$s” 카테고리에 있습니다.</string>
+    <string name="tutorial_files">모델 가져오기</string>
+    <string name="tutorial_files_summary">프로젝트 파일의 GLB, GLTF, FBX, OBJ</string>
+    <string name="tutorial_files_1">어떤 파일이 되나요?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX, OBJ입니다. GLB가 가장 쉽습니다. 모양, 색, 애니메이션이 한 파일에 있습니다. Blender와 많은 3D 프로그램이 내보낼 수 있습니다.</string>
+    <string name="tutorial_files_2">파일 추가</string>
+    <string name="tutorial_files_2_text">프로젝트에서 점 세 개, “%1$s”, “%2$s”을(를) 차례로 누르세요. 휴대전화에서 모델을 선택하세요.</string>
+    <string name="tutorial_files_3">여러 파일로 된 모델</string>
+    <string name="tutorial_files_3_text">GLTF와 OBJ 모델에는 .bin, .mtl, 그림 같은 파일이 더 있는 경우가 많습니다. 첫 파일을 길게 누른 다음 나머지를 눌러 모두 함께 선택하세요. 없으면 색이 없거나 열리지 않습니다.</string>
+    <string name="tutorial_files_4">모든 파일에는 ID가 있어요</string>
+    <string name="tutorial_files_4_text">ID는 블록이 파일을 찾는 짧은 이름입니다. 예: “영웅”. 파일을 누르면 ID를 바꾸거나 복사할 수 있습니다.</string>
+    <string name="tutorial_files_5">더 나은 모델로 바꾸기</string>
+    <string name="tutorial_files_5_text">파일을 누르고 “%1$s”을(를) 선택하세요. ID가 그대로라서 새 모델이 모든 곳에 나타나고 블록을 바꿀 필요가 없습니다.</string>
+    <string name="tutorial_editor">3D 편집기</string>
+    <string name="tutorial_editor_summary">열기, 물체 추가, 둘러보기</string>
+    <string name="tutorial_editor_1">편집기 열기</string>
+    <string name="tutorial_editor_1_text">프로젝트에서 점 세 개를 누르고 “%1$s”을(를) 누르세요. 장면마다 자기 3D 세계가 있습니다. 저장할 필요가 없습니다. 편집기를 나갈 때 저장됩니다.</string>
+    <string name="tutorial_editor_2">물체 추가</string>
+    <string name="tutorial_editor_2_text">+를 누르세요. 목록 위에는 프로젝트 파일의 모델이, 아래에는 간단한 도형 “%1$s”, “%2$s”, “%3$s”, “%4$s”, “%5$s”이(가) 있습니다.</string>
+    <string name="tutorial_editor_3">둘러보기</string>
+    <string name="tutorial_editor_3_text">빈 곳을 한 손가락으로 끌면 시점이 돌아갑니다.</string>
+    <string name="tutorial_editor_4">가까이, 멀리</string>
+    <string name="tutorial_editor_4_text">두 손가락을 벌리면 가까워지고 오므리면 멀어집니다. 함께 움직이면 시점이 옮겨집니다.</string>
+    <string name="tutorial_editor_5">물체 선택</string>
+    <string name="tutorial_editor_5_text">물체를 누르면 노란 테두리가 생깁니다. 가려져 있거나 멀면 왼쪽 위의 이름을 누르고 목록에서 고르세요. 시점이 그곳으로 갑니다.</string>
+    <string name="tutorial_place">손가락으로 물체 배치</string>
+    <string name="tutorial_place_summary">이동, 회전, 크기, 복사</string>
+    <string name="tutorial_place_1">이동</string>
+    <string name="tutorial_place_1_text">선택한 물체를 끌면 바닥 위를 미끄러집니다. 화살표는 한 방향으로만 움직입니다. 초록색 화살표는 들어 올립니다.</string>
+    <string name="tutorial_place_2">회전</string>
+    <string name="tutorial_place_2_text">“%1$s”을(를) 누르고 고리를 끄세요. 또는 물체 자체를 옆으로 끌면 접시 위처럼 돌아갑니다.</string>
+    <string name="tutorial_place_3">크기 바꾸기</string>
+    <string name="tutorial_place_3_text">“%1$s”을(를) 누르고 물체를 위로 끌면 커지고 아래로 끌면 작아집니다.</string>
+    <string name="tutorial_place_4">유용한 버튼</string>
+    <string name="tutorial_place_4_text">이 버튼들은 편집기 아래에, 실행 취소 화살표는 위에 있습니다.</string>
+    <string name="tutorial_place_5">빠르게 만들기</string>
+    <string name="tutorial_place_5_text">나무나 벽 조각을 하나 만들어 복사하세요. 격자를 켜면 조각이 딱 맞습니다. 아주 세밀하게 움직이려면 격자를 끄세요.</string>
+    <string name="tutorial_exact">이름, 색, 동작 방식</string>
+    <string name="tutorial_exact_summary">연필 안에 있는 모든 것</string>
+    <string name="tutorial_exact_1">연필</string>
+    <string name="tutorial_exact_1_text">물체를 선택하고 연필을 누르세요. 여기서 정확한 위치, 회전, 크기를 입력하고 처음부터 재생할 애니메이션을 고릅니다.</string>
+    <string name="tutorial_exact_2">좋은 이름 붙이기</string>
+    <string name="tutorial_exact_2_text">물체의 ID는 블록에서 쓰는 이름입니다. “정육면체 7”보다 “영웅”이나 “문 1”이 기억하기 쉽습니다. 두 물체가 같은 ID를 가질 수 없습니다.</string>
+    <string name="tutorial_exact_3">색</string>
+    <string name="tutorial_exact_3_text">색은 물체 전체를 물들입니다. 흰색은 모델을 만든 그대로 보여 줍니다.</string>
+    <string name="tutorial_exact_4">동작 방식</string>
+    <string name="tutorial_exact_4_text">“%1$s”: 다른 것을 막는 벽이나 바닥. “%2$s”: 떨어지고 단단한 것에 막히는 영웅. “%3$s”: 동전과 장식.</string>
+    <string name="tutorial_view">시작 시점과 하늘</string>
+    <string name="tutorial_view_summary">처음 보이는 것</string>
+    <string name="tutorial_view_1">카메라가 시작하는 곳</string>
+    <string name="tutorial_view_1_text">마음에 들 때까지 시점을 돌리세요. 그다음 편집기의 점 세 개와 “%1$s”을(를) 누르세요. 게임이 바로 그렇게 시작합니다. “%2$s”은(는) 그 시점으로 되돌려 줍니다.</string>
+    <string name="tutorial_view_2">하늘</string>
+    <string name="tutorial_view_2_text">같은 메뉴에 “%1$s”이(가) 있습니다. 하늘이 없으면 3D 물체 뒤로 장면의 배경이 보이므로 직접 그릴 수도 있습니다.</string>
+    <string name="tutorial_blocks">3D 블록과 ID</string>
+    <string name="tutorial_blocks_summary">블록이 물체를 찾는 방법</string>
+    <string name="tutorial_blocks_1">편집기와 블록은 함께 일해요</string>
+    <string name="tutorial_blocks_1_text">장면이 시작되면 편집기에서 만든 모든 것이 있습니다. 물체로 무언가를 하려면 블록에 ID를 쓰세요.</string>
+    <string name="tutorial_blocks_2">나중에 나타나는 물체</string>
+    <string name="tutorial_blocks_2_text">이 블록들로 게임 중에 적 같은 물체를 추가합니다. 첫 블록은 프로젝트 파일의 모델을 보여 줍니다. 파일의 ID를 쓰세요.</string>
+    <string name="tutorial_blocks_3">눈으로 위치 고르기</string>
+    <string name="tutorial_blocks_3_text">숫자를 짐작할 필요가 없습니다. 이 블록 중 하나에서 x, y, z를 누르고 “%1$s”을(를) 선택하세요. 물체를 원하는 곳으로 옮기고 오른쪽 위에서 확인하면 블록에 숫자가 들어갑니다.</string>
+    <string name="tutorial_motion">움직임과 물리</string>
+    <string name="tutorial_motion_summary">미끄러지기, 돌기, 떨어지기, 점프</string>
+    <string name="tutorial_motion_1">움직이게 하기</string>
+    <string name="tutorial_motion_1_text">엘리베이터나 문이 몇 초 동안 새 위치로 미끄러집니다. “%1$s”은(는) 물체가 보는 쪽으로 갑니다. “%2$s”을(를) 반복 블록에 넣으면 동전이 돕니다.</string>
+    <string name="tutorial_motion_2">떨어지기와 점프</string>
+    <string name="tutorial_motion_2_text">영웅에게는 “%1$s”, 바닥과 상자에는 “%2$s” 동작 방식이 필요합니다. 영웅은 무언가 위에 서 있을 때만 점프합니다. y 0 아래로는 떨어지지 않습니다.</string>
+    <string name="tutorial_joystick">조이스틱</string>
+    <string name="tutorial_joystick_summary">걷기와 조준</string>
+    <string name="tutorial_joystick_1">걷기</string>
+    <string name="tutorial_joystick_1_text">블록 하나면 충분하고, 반복이 아니라 처음에 한 번만 실행합니다. 조이스틱은 저절로 나타납니다. 영웅은 미는 쪽으로 걷고 그쪽을 봅니다.</string>
+    <string name="tutorial_joystick_2">다른 조이스틱으로 조준</string>
+    <string name="tutorial_joystick_2_text">두 번째 조이스틱이 있으면 영웅이 한쪽으로 걸으면서 다른 쪽을 볼 수 있습니다. 슈팅 게임이 이렇게 움직입니다.</string>
+    <string name="tutorial_animation">애니메이션</string>
+    <string name="tutorial_animation_summary">걷기, 서기, 공격</string>
+    <string name="tutorial_animation_1">애니메이션 재생</string>
+    <string name="tutorial_animation_1_text">애니메이션은 모델에 들어 있습니다. 블록의 애니메이션 칸을 누르면 앱이 모델의 모든 애니메이션을 찾아 목록으로 보여 줍니다.</string>
+    <string name="tutorial_animation_2">목록이 비었나요?</string>
+    <string name="tutorial_animation_2_text">모델에 애니메이션이 없는 것입니다. 애니메이션과 함께, 되도록 GLB로 다시 내보내고 “%1$s”에서 파일을 바꾸세요.</string>
+    <string name="tutorial_camera">카메라</string>
+    <string name="tutorial_camera_summary">영웅 따라가기, 위에서 보기</string>
+    <string name="tutorial_camera_1">영웅 따라가기</string>
+    <string name="tutorial_camera_1_text">이 블록을 처음에 한 번 쓰세요. 카메라가 영웅 뒤, 항상 같은 쪽에 있거나 영웅의 눈으로 봅니다.</string>
+    <string name="tutorial_camera_2">위에서</string>
+    <string name="tutorial_camera_2_text">많은 아레나 게임의 시점입니다. 기울기가 옆에서 얼마나 보일지 정합니다.</string>
+    <string name="tutorial_camera_3">카메라를 돌리게 하기</string>
+    <string name="tutorial_camera_3_text">게임에서 손가락이나 조이스틱으로 카메라를 돌립니다.</string>
+    <string name="tutorial_beauty">아름다운 그래픽</string>
+    <string name="tutorial_beauty_summary">빛, 그림자, 사실감</string>
+    <string name="tutorial_beauty_1">빛과 그림자</string>
+    <string name="tutorial_beauty_1_text">빛의 밝기와 방향이 아침, 낮, 저녁을 만듭니다. 나머지는 어울리는 하늘이 해 줍니다.</string>
+    <string name="tutorial_beauty_2">스타일 고르기</string>
+    <string name="tutorial_beauty_2_text">“%1$s”은(는) 밝고 빠릅니다. “%2$s”은(는) 금속, 광택, 반사를 보여 줍니다. “%3$s”이(가) 가장 멋지지만 성능 좋은 휴대전화가 필요합니다.</string>
+    <string name="tutorial_touch">모으기, 맞히기, 누르기</string>
+    <string name="tutorial_touch_summary">물체가 만나면 생기는 일</string>
+    <string name="tutorial_touch_1">동전 모으기</string>
+    <string name="tutorial_touch_1_text">수식 편집기에서 “%1$s”을(를) 여세요. “%2$s” 그룹에 “%3$s”이(가) 있습니다. ID 두 개를 쓰세요. 영웅이 닿자마자 동전이 사라집니다.</string>
+    <string name="tutorial_touch_2">세계에 더 물어보기</string>
+    <string name="tutorial_touch_2_text">“%1$s”은(는) 적이 가까운지 알려 줍니다. “%2$s”은(는) 물체를 버튼으로 만듭니다. “%3$s”은(는) 영웅이 점프할 수 있는지 알려 줍니다.</string>
+    <string name="tutorial_help">잘 안 되나요?</string>
+    <string name="tutorial_help_summary">가장 흔한 문제</string>
+    <string name="tutorial_help_1">모델이나 색이 없어요</string>
+    <string name="tutorial_help_1_text">앱이 파일이 없다고 하면 바로 그 파일을 “%1$s”에 추가하세요. 모델이 하얗다면 그림이 없는 것입니다. GLB 파일 하나를 쓰는 것이 가장 쉽습니다.</string>
+    <string name="tutorial_help_2">영웅이 벽을 통과해요</string>
+    <string name="tutorial_help_2_text">벽에는 “%1$s”, 영웅에게는 “%2$s” 동작 방식이 필요합니다. 블록의 ID가 편집기와 똑같이 쓰였는지도 확인하세요.</string>
+    <string name="tutorial_help_3">게임이 느려요</string>
+    <string name="tutorial_help_3_text">“%1$s” 그래픽을 고르고, 그림자를 끄고, 삼각형이 적은 모델을 쓰세요. 더 필요 없는 물체는 지우세요.</string>
+    <string name="tutorial_game">당신의 첫 3D 게임</string>
+    <string name="tutorial_game_summary">바꿀 수 있는 완성된 예제</string>
+    <string name="tutorial_game_1">들어 있는 것</string>
+    <string name="tutorial_game_1_text">조이스틱이 있는 영웅, 뛰어오를 상자, 동전 다섯 개와 점수. 아래 버튼이 새 프로젝트로 만들어 줍니다.</string>
+    <string name="tutorial_game_2">내 것으로 만들기</string>
+    <string name="tutorial_game_2_text">먼저 해 보세요. 그다음 “%1$s”을(를) 열어 상자를 옮기고, 동전을 더하거나, 영웅을 내 모델로 바꾸세요. 블록을 보면 어떻게 작동하는지 알 수 있습니다.</string>
+</resources>

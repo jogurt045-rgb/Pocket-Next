@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">دليل ثلاثي الأبعاد 3D</string>
+    <string name="tutorial_intro">تعلّم خطوة بخطوة صنع ألعاب 3D. ابدأ بالدرس الأول أو افتح الدرس الذي تحتاجه.</string>
+    <string name="tutorial_progress">الدروس المكتملة: %1$d من %2$d</string>
+    <string name="tutorial_practice">التدرّب في محرر 3D</string>
+    <string name="tutorial_practice_summary">تقوم بكل شيء بنفسك والتطبيق يعرض الخطوة التالية. تبقى مشاريعك كما هي.</string>
+    <string name="tutorial_practice_title">تدريب</string>
+    <string name="tutorial_show_me">أرني كيف أفعل ذلك</string>
+    <string name="tutorial_page">الخطوة %1$d من %2$d</string>
+    <string name="tutorial_done">اكتمل الدرس</string>
+    <string name="tutorial_back">رجوع</string>
+    <string name="tutorial_create_game">إنشاء اللعبة النموذجية</string>
+    <string name="tutorial_game_error">تعذّر إنشاء اللعبة النموذجية.</string>
+    <string name="tutorial_close">إغلاق التلميحات</string>
+    <string name="tutorial_guide_add">اضغط + واختر «%1$s».</string>
+    <string name="tutorial_guide_look">انظر حولك: اسحب إصبعًا واحدًا بجانب المكعب.</string>
+    <string name="tutorial_guide_zoom">ضع إصبعين على الشاشة. باعد بينهما للاقتراب، وحرّكهما معًا لإزاحة المشهد.</string>
+    <string name="tutorial_guide_move">اسحب المكعب على الأرض، أو اسحب سهمه الأحمر أو الأزرق.</string>
+    <string name="tutorial_guide_raise">اسحب الآن السهم الأخضر: سيرتفع المكعب.</string>
+    <string name="tutorial_guide_turn">اضغط «%1$s» واسحب إحدى الحلقات الملوّنة.</string>
+    <string name="tutorial_guide_size">اضغط «%1$s» واسحب المكعب إلى الأعلى أو الأسفل.</string>
+    <string name="tutorial_guide_copy">اضغط الزر «%1$s» في الأسفل. سيظهر مكعب ثانٍ.</string>
+    <string name="tutorial_guide_exact">اضغط القلم في الأسفل. ضمن «%1$s» اختر «%2$s» واحفظ.</string>
+    <string name="tutorial_guide_undo">هل أخطأت؟ اضغط سهم التراجع في الأعلى.</string>
+    <string name="tutorial_guide_end">أحسنت! يمكنك الآن بناء عالم 3D خاص بك. واصل التجربة هنا أو ارجع.</string>
+    <string name="tutorial_legend_undo">تراجع وإعادة</string>
+    <string name="tutorial_legend_exact">قيم دقيقة</string>
+    <string name="tutorial_game_name">لعبتي الأولى 3D</string>
+    <string name="tutorial_game_hero">البطل</string>
+    <string name="tutorial_game_coins">العملات</string>
+    <string name="tutorial_game_coin">عملة %1$d</string>
+    <string name="tutorial_game_box">صندوق %1$d</string>
+    <string name="tutorial_game_score">النقاط</string>
+    <string name="tutorial_game_note_start">وُضعت الكائنات في محرر 3D. هذه اللبنات تبعث الحياة في البطل.</string>
+    <string name="tutorial_game_note_jump">الضغط بجانب عصا التحكم يجعل البطل يقفز.</string>
+    <string name="tutorial_game_note_coin">ينتظر حتى يلمس البطل العملة، ثم تختفي العملة.</string>
+    <string name="tutorial_world">ما هو عالم 3D؟</string>
+    <string name="tutorial_world_summary">المحاور والأحجام ومكان كل شيء</string>
+    <string name="tutorial_world_1">ثلاثة أرقام لكل مكان</string>
+    <string name="tutorial_world_1_text">x يتجه إلى اليمين وy إلى الأعلى وz نحوك. الأرض حيث تكون y تساوي 0. في كل المحرر x أحمر وy أخضر وz أزرق.</string>
+    <string name="tutorial_world_2">ما حجمه؟</string>
+    <string formatted="false" name="tutorial_world_2_text">مربع واحد من الشبكة يساوي وحدة واحدة. المكعب بحجم 100 % يساوي وحدتين. تُضبط نماذجك أيضًا: يصبح أطول ضلع وحدتين مهما كان في الملف.</string>
+    <string name="tutorial_world_3">أين تجده</string>
+    <string name="tutorial_world_3_text">افتح مشروعًا واضغط النقاط الثلاث في الأعلى. ستجد هناك «%1$s» و«%2$s». اللبنات في الفئة «%3$s».</string>
+    <string name="tutorial_files">استيراد النماذج</string>
+    <string name="tutorial_files_summary">GLB وGLTF وFBX وOBJ في ملفات المشروع</string>
+    <string name="tutorial_files_1">أي الملفات تعمل؟</string>
+    <string name="tutorial_files_1_text">GLB وGLTF وFBX وOBJ. أسهلها GLB: الشكل والألوان والحركات كلها في ملف واحد. يمكن لبرنامج Blender وبرامج 3D كثيرة أخرى تصديره.</string>
+    <string name="tutorial_files_2">أضف ملفًا</string>
+    <string name="tutorial_files_2_text">في المشروع اضغط النقاط الثلاث، ثم «%1$s»، ثم «%2$s». اختر النموذج من هاتفك.</string>
+    <string name="tutorial_files_3">نماذج من عدة ملفات</string>
+    <string name="tutorial_files_3_text">كثيرًا ما تأتي نماذج GLTF وOBJ مع ملفات أخرى، مثل .bin و.mtl والصور. اخترها كلها معًا: اضغط مطولًا على الأول ثم اضغط الباقي. من دونها يكون النموذج بلا ألوان أو لا يُفتح.</string>
+    <string name="tutorial_files_4">لكل ملف ID</string>
+    <string name="tutorial_files_4_text">ID هو الاسم القصير الذي تجد به اللبنات الملف، مثل «البطل». اضغط ملفًا لتغيير ID الخاص به أو نسخه.</string>
+    <string name="tutorial_files_5">نسخة أفضل من النموذج</string>
+    <string name="tutorial_files_5_text">اضغط الملف واختر «%1$s». يبقى ID كما هو، فيظهر النموذج الجديد في كل مكان ولا حاجة لتغيير أي لبنة.</string>
+    <string name="tutorial_editor">محرر 3D</string>
+    <string name="tutorial_editor_summary">فتحه وإضافة الكائنات والنظر حولك</string>
+    <string name="tutorial_editor_1">افتح المحرر</string>
+    <string name="tutorial_editor_1_text">في المشروع اضغط النقاط الثلاث، ثم «%1$s». لكل مشهد عالم 3D خاص به. لا حاجة للحفظ: يتم ذلك عند مغادرة المحرر.</string>
+    <string name="tutorial_editor_2">أضف كائنًا</string>
+    <string name="tutorial_editor_2_text">اضغط +. في أعلى القائمة نماذجك من ملفات المشروع، وتحتها أشكال بسيطة: «%1$s» و«%2$s» و«%3$s» و«%4$s» و«%5$s».</string>
+    <string name="tutorial_editor_3">انظر حولك</string>
+    <string name="tutorial_editor_3_text">اسحب إصبعًا واحدًا على مكان فارغ لتدوير المشهد.</string>
+    <string name="tutorial_editor_4">أقرب وأبعد</string>
+    <string name="tutorial_editor_4_text">باعد بين إصبعين للاقتراب وقرّبهما للابتعاد. حرّكهما معًا لإزاحة المشهد.</string>
+    <string name="tutorial_editor_5">اختر كائنًا</string>
+    <string name="tutorial_editor_5_text">اضغط كائنًا فيظهر حوله إطار أصفر. إن كان مخفيًا أو بعيدًا، فاضغط الاسم في أعلى اليسار واختره من القائمة. سينتقل المشهد إليه.</string>
+    <string name="tutorial_place">ضع الكائنات بأصابعك</string>
+    <string name="tutorial_place_summary">تحريك، تدوير، تغيير الحجم، نسخ</string>
+    <string name="tutorial_place_1">تحريك</string>
+    <string name="tutorial_place_1_text">اسحب كائنًا محددًا فينزلق على الأرض. السهم يحرّكه في اتجاه واحد فقط. السهم الأخضر يرفعه.</string>
+    <string name="tutorial_place_2">تدوير</string>
+    <string name="tutorial_place_2_text">اضغط «%1$s» واسحب حلقة. أو اسحب الكائن نفسه جانبًا فيدور كأنه على طبق.</string>
+    <string name="tutorial_place_3">تغيير الحجم</string>
+    <string name="tutorial_place_3_text">اضغط «%1$s» واسحب الكائن إلى الأعلى لتكبيره وإلى الأسفل لتصغيره.</string>
+    <string name="tutorial_place_4">أزرار مفيدة</string>
+    <string name="tutorial_place_4_text">هذه الأزرار أسفل المحرر، وأسهم التراجع في الأعلى.</string>
+    <string name="tutorial_place_5">ابنِ بسرعة</string>
+    <string name="tutorial_place_5_text">اصنع شجرة واحدة أو قطعة جدار وانسخها. عند تشغيل الشبكة تتطابق القطع تمامًا. أوقف الشبكة للحركات الدقيقة جدًا.</string>
+    <string name="tutorial_exact">الأسماء والألوان والسلوك</string>
+    <string name="tutorial_exact_summary">كل ما وراء القلم</string>
+    <string name="tutorial_exact_1">القلم</string>
+    <string name="tutorial_exact_1_text">اختر كائنًا واضغط القلم. هنا تُدخل الموضع والدوران والحجم بدقة، وتختار الحركة التي تعمل من البداية.</string>
+    <string name="tutorial_exact_2">أعطه اسمًا جيدًا</string>
+    <string name="tutorial_exact_2_text">ID الكائن هو اسمه لدى اللبنات. «البطل» أو «باب 1» أسهل تذكّرًا من «مكعب 7». لا يمكن أن يكون لكائنين ID نفسه.</string>
+    <string name="tutorial_exact_3">اللون</string>
+    <string name="tutorial_exact_3_text">يصبغ اللون الكائن كله. الأبيض يُظهر النموذج كما صُنع.</string>
+    <string name="tutorial_exact_4">السلوك</string>
+    <string name="tutorial_exact_4_text">«%1$s»: جدار أو أرض توقف الآخرين. «%2$s»: البطل الذي يسقط وتوقفه الأشياء الصلبة. «%3$s»: العملات والزينة.</string>
+    <string name="tutorial_view">مشهد البداية والسماء</string>
+    <string name="tutorial_view_summary">أول ما يُرى</string>
+    <string name="tutorial_view_1">من أين تبدأ الكاميرا</string>
+    <string name="tutorial_view_1_text">أدر المشهد حتى يعجبك. ثم اضغط النقاط الثلاث في المحرر و«%1$s». تبدأ اللعبة هكذا تمامًا. «%2$s» يعيدك إليه.</string>
+    <string name="tutorial_view_2">السماء</string>
+    <string name="tutorial_view_2_text">في القائمة نفسها «%1$s». من دون سماء تظهر خلفية المشهد وراء كائنات 3D، فيمكنك رسم خلفيتك أيضًا.</string>
+    <string name="tutorial_blocks">لبنات 3D ومعرّفات ID</string>
+    <string name="tutorial_blocks_summary">كيف تجد اللبنات الكائنات</string>
+    <string name="tutorial_blocks_1">المحرر واللبنات يعملان معًا</string>
+    <string name="tutorial_blocks_1_text">كل ما في المحرر موجود فور بدء المشهد. لتفعل شيئًا بكائن، اكتب ID الخاص به في اللبنة.</string>
+    <string name="tutorial_blocks_2">كائنات تظهر لاحقًا</string>
+    <string name="tutorial_blocks_2_text">بهذه اللبنات تضيف كائنات أثناء اللعب، مثل الأعداء. اللبنة الأولى تعرض نموذجًا من ملفات المشروع: اكتب فيها ID الملف.</string>
+    <string name="tutorial_blocks_3">اختر المكان بعينك</string>
+    <string name="tutorial_blocks_3_text">لا حاجة لتخمين الأرقام. اضغط x أو y أو z في إحدى هذه اللبنات واختر «%1$s». حرّك الكائن إلى حيث تريد وأكّد في أعلى اليمين. تأخذ اللبنة الأرقام.</string>
+    <string name="tutorial_motion">الحركة والفيزياء</string>
+    <string name="tutorial_motion_summary">انزلاق، دوران، سقوط، قفز</string>
+    <string name="tutorial_motion_1">حرّك الأشياء</string>
+    <string name="tutorial_motion_1_text">ينزلق مصعد أو باب إلى مكان جديد خلال بضع ثوانٍ. «%1$s» يمضي إلى حيث ينظر الكائن. ضع «%2$s» في حلقة تكرار فتدور العملة.</string>
+    <string name="tutorial_motion_2">السقوط والقفز</string>
+    <string name="tutorial_motion_2_text">يحتاج البطل إلى السلوك «%1$s»، وتحتاج الأرضيات والصناديق إلى «%2$s». لا يقفز البطل إلا وهو واقف على شيء. لا شيء يسقط تحت y 0.</string>
+    <string name="tutorial_joystick">عصا التحكم</string>
+    <string name="tutorial_joystick_summary">المشي والتصويب</string>
+    <string name="tutorial_joystick_1">المشي</string>
+    <string name="tutorial_joystick_1_text">لبنة واحدة تكفي، مرة واحدة في البداية وليس في حلقة تكرار. تظهر عصا التحكم وحدها. يمشي البطل حيث تدفع ويستدير إلى هناك.</string>
+    <string name="tutorial_joystick_2">صوّب بالعصا الأخرى</string>
+    <string name="tutorial_joystick_2_text">مع عصا تحكم ثانية يمكن للبطل أن يمشي إلى جهة وينظر إلى أخرى. هكذا تعمل ألعاب التصويب.</string>
+    <string name="tutorial_animation">الحركات</string>
+    <string name="tutorial_animation_summary">المشي والوقوف والهجوم</string>
+    <string name="tutorial_animation_1">شغّل حركة</string>
+    <string name="tutorial_animation_1_text">تأتي الحركات مع النموذج. اضغط خانة الحركة في اللبنة: يجد التطبيق كل حركات النموذج ويعرضها في قائمة.</string>
+    <string name="tutorial_animation_2">القائمة فارغة؟</string>
+    <string name="tutorial_animation_2_text">إذن ليس في النموذج حركات. صدّره مرة أخرى مع حركاته، والأفضل بصيغة GLB، واستبدل الملف في «%1$s».</string>
+    <string name="tutorial_camera">الكاميرا</string>
+    <string name="tutorial_camera_summary">اتبع البطل، انظر من فوق</string>
+    <string name="tutorial_camera_1">اتبع البطل</string>
+    <string name="tutorial_camera_1_text">استخدم هذه اللبنة مرة في البداية. تبقى الكاميرا خلف البطل، أو في الجهة نفسها دائمًا، أو تنظر بعينيه.</string>
+    <string name="tutorial_camera_2">من فوق</string>
+    <string name="tutorial_camera_2_text">هذا مشهد كثير من ألعاب الساحة. يحدد الميل مقدار ما يُرى من الجانب.</string>
+    <string name="tutorial_camera_3">اسمح بتدوير الكاميرا</string>
+    <string name="tutorial_camera_3_text">في اللعبة تُدار الكاميرا بإصبع أو بعصا تحكم.</string>
+    <string name="tutorial_beauty">رسومات جميلة</string>
+    <string name="tutorial_beauty_summary">الضوء والظلال والواقعية</string>
+    <string name="tutorial_beauty_1">الضوء والظلال</string>
+    <string name="tutorial_beauty_1_text">سطوع الضوء واتجاهه يصنعان الصباح أو الظهيرة أو المساء. والسماء المناسبة تكمل الباقي.</string>
+    <string name="tutorial_beauty_2">اختر الأسلوب</string>
+    <string name="tutorial_beauty_2_text">«%1$s» مشرق وسريع. «%2$s» يعرض المعدن واللمعان والانعكاسات. «%3$s» هو الأجمل، لكنه يحتاج إلى هاتف قوي.</string>
+    <string name="tutorial_touch">جمع، إصابة، ضغط</string>
+    <string name="tutorial_touch_summary">ماذا يحدث عندما تلتقي الكائنات</string>
+    <string name="tutorial_touch_1">اجمع عملة</string>
+    <string name="tutorial_touch_1_text">في محرر الصيغ افتح «%1$s». في المجموعة «%2$s» تجد «%3$s». اكتب فيها معرّفَي ID. تختفي العملة فور أن يلمسها البطل.</string>
+    <string name="tutorial_touch_2">أسئلة أخرى للعالم</string>
+    <string name="tutorial_touch_2_text">«%1$s» يخبر إن كان العدو قريبًا. «%2$s» يجعل الكائن زرًا. «%3$s» يخبر إن كان البطل يستطيع القفز.</string>
+    <string name="tutorial_help">شيء لا يعمل؟</string>
+    <string name="tutorial_help_summary">أكثر المشكلات شيوعًا</string>
+    <string name="tutorial_help_1">لا نموذج أو لا ألوان</string>
+    <string name="tutorial_help_1_text">إذا قال التطبيق إن ملفًا ناقص، فأضف هذا الملف بعينه إلى «%1$s». إذا كان النموذج أبيض فصوره ناقصة. الأسهل ملف GLB واحد.</string>
+    <string name="tutorial_help_2">البطل يخترق الجدران</string>
+    <string name="tutorial_help_2_text">تحتاج الجدران إلى السلوك «%1$s» والبطل إلى «%2$s». تحقق أيضًا من أن ID في اللبنة مكتوب تمامًا كما في المحرر.</string>
+    <string name="tutorial_help_3">اللعبة بطيئة</string>
+    <string name="tutorial_help_3_text">اختر رسومات «%1$s»، وأوقف الظلال، واستخدم نماذج بمثلثات أقل. احذف الكائنات التي لم تعد لازمة.</string>
+    <string name="tutorial_game">لعبتك الأولى 3D</string>
+    <string name="tutorial_game_summary">مثال جاهز يمكنك تغييره</string>
+    <string name="tutorial_game_1">ماذا فيها</string>
+    <string name="tutorial_game_1_text">بطل مع عصا تحكم، وصناديق للقفز عليها، وخمس عملات ونقاط. الزر أدناه ينشئها كمشروع جديد.</string>
+    <string name="tutorial_game_2">اجعلها لعبتك</string>
+    <string name="tutorial_game_2_text">العبها أولًا. ثم افتح «%1$s» وحرّك الصناديق أو أضف عملات أو استبدل البطل بنموذجك. انظر إلى اللبنات لترى كيف تعمل.</string>
+</resources>

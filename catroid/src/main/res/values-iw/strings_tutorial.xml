@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">מדריך 3D</string>
+    <string name="tutorial_intro">אפשר ללמוד צעד אחר צעד ליצור משחקי 3D. כדאי להתחיל בשיעור הראשון או לפתוח את השיעור הנחוץ.</string>
+    <string name="tutorial_progress">שיעורים שהושלמו: %1$d מתוך %2$d</string>
+    <string name="tutorial_practice">תרגול בעורך ה-3D</string>
+    <string name="tutorial_practice_summary">הכול נעשה בידיים שלך, והיישום מראה את הצעד הבא. הפרויקטים שלך נשארים כפי שהם.</string>
+    <string name="tutorial_practice_title">תרגול</string>
+    <string name="tutorial_show_me">איך עושים את זה</string>
+    <string name="tutorial_page">שלב %1$d מתוך %2$d</string>
+    <string name="tutorial_done">השיעור הושלם</string>
+    <string name="tutorial_back">חזרה</string>
+    <string name="tutorial_create_game">יצירת משחק לדוגמה</string>
+    <string name="tutorial_game_error">לא ניתן היה ליצור את המשחק לדוגמה.</string>
+    <string name="tutorial_close">סגירת הרמזים</string>
+    <string name="tutorial_guide_add">יש להקיש על + ולבחור „%1$s”.</string>
+    <string name="tutorial_guide_look">מבט מסביב: יש לגרור אצבע אחת ליד הקובייה.</string>
+    <string name="tutorial_guide_zoom">יש להניח שתי אצבעות על המסך. הרחקה ביניהן מקרבת, והזזת שתיהן מסיטה את המבט.</string>
+    <string name="tutorial_guide_move">יש לגרור את הקובייה על הרצפה, או למשוך את החץ האדום או הכחול שלה.</string>
+    <string name="tutorial_guide_raise">עכשיו יש למשוך את החץ הירוק: הקובייה עולה.</string>
+    <string name="tutorial_guide_turn">יש להקיש על „%1$s” ולגרור אחת מהטבעות הצבעוניות.</string>
+    <string name="tutorial_guide_size">יש להקיש על „%1$s” ולגרור את הקובייה למעלה או למטה.</string>
+    <string name="tutorial_guide_copy">יש להקיש למטה על הכפתור „%1$s”. קובייה שנייה מופיעה.</string>
+    <string name="tutorial_guide_exact">יש להקיש למטה על העיפרון. תחת „%1$s” יש לבחור „%2$s” ולשמור.</string>
+    <string name="tutorial_guide_undo">טעות? יש להקיש למעלה על חץ הביטול.</string>
+    <string name="tutorial_guide_end">כל הכבוד! עכשיו אפשר לבנות עולם 3D משלך. אפשר להמשיך לנסות כאן או לחזור.</string>
+    <string name="tutorial_legend_undo">ביטול וביצוע מחדש</string>
+    <string name="tutorial_legend_exact">ערכים מדויקים</string>
+    <string name="tutorial_game_name">משחק ה-3D הראשון שלי</string>
+    <string name="tutorial_game_hero">הגיבור</string>
+    <string name="tutorial_game_coins">מטבעות</string>
+    <string name="tutorial_game_coin">מטבע %1$d</string>
+    <string name="tutorial_game_box">ארגז %1$d</string>
+    <string name="tutorial_game_score">ניקוד</string>
+    <string name="tutorial_game_note_start">העצמים הוצבו בעורך ה-3D. הלבנים האלה מפיחות חיים בגיבור.</string>
+    <string name="tutorial_game_note_jump">הקשה ליד הג׳ויסטיק גורמת לגיבור לקפוץ.</string>
+    <string name="tutorial_game_note_coin">ממתין עד שהגיבור נוגע במטבע, ואז המטבע נעלם.</string>
+    <string name="tutorial_world">מהו עולם 3D?</string>
+    <string name="tutorial_world_summary">צירים, גדלים והמיקום של כל דבר</string>
+    <string name="tutorial_world_1">שלושה מספרים לכל מקום</string>
+    <string name="tutorial_world_1_text">x הולך ימינה, y למעלה ו-z לכיוונך. הרצפה היא המקום שבו y הוא 0. בכל העורך x אדום, y ירוק ו-z כחול.</string>
+    <string name="tutorial_world_2">מה הגודל?</string>
+    <string formatted="false" name="tutorial_world_2_text">משבצת אחת ברשת היא יחידה 1. קובייה בגודל 100 % היא 2 יחידות. גם הדגמים שלך מותאמים: הצלע הארוכה ביותר נעשית 2 יחידות, לא משנה מה כתוב בקובץ.</string>
+    <string name="tutorial_world_3">איפה מוצאים</string>
+    <string name="tutorial_world_3_text">יש לפתוח פרויקט ולהקיש למעלה על שלוש הנקודות. שם נמצאים „%1$s” ו-„%2$s”. הלבנים נמצאות בקטגוריה „%3$s”.</string>
+    <string name="tutorial_files">ייבוא דגמים</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX ו-OBJ בקובצי הפרויקט</string>
+    <string name="tutorial_files_1">אילו קבצים מתאימים?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX ו-OBJ. הקל ביותר הוא GLB: הצורה, הצבעים וההנפשות בקובץ אחד. Blender ותוכנות 3D רבות אחרות יודעות לייצא אותו.</string>
+    <string name="tutorial_files_2">הוספת קובץ</string>
+    <string name="tutorial_files_2_text">בפרויקט יש להקיש על שלוש הנקודות, אחר כך על „%1$s” ואז על „%2$s”. בוחרים את הדגם בטלפון.</string>
+    <string name="tutorial_files_3">דגמים מכמה קבצים</string>
+    <string name="tutorial_files_3_text">לדגמי GLTF ו-OBJ יש לעיתים קרובות קבצים נוספים, למשל .bin, .mtl ותמונות. יש לבחור את כולם יחד: לחיצה ארוכה על הראשון והקשה על השאר. בלעדיהם לדגם אין צבעים או שהוא לא נפתח.</string>
+    <string name="tutorial_files_4">לכל קובץ יש ID</string>
+    <string name="tutorial_files_4_text">ID הוא השם הקצר שלפיו הלבנים מוצאות את הקובץ, למשל „גיבור”. הקשה על קובץ מאפשרת לשנות או להעתיק את ה-ID שלו.</string>
+    <string name="tutorial_files_5">גרסה טובה יותר של הדגם</string>
+    <string name="tutorial_files_5_text">יש להקיש על הקובץ ולבחור „%1$s”. ה-ID נשאר זהה, ולכן הדגם החדש מופיע בכל מקום ואין צורך לשנות אף לבנה.</string>
+    <string name="tutorial_editor">עורך ה-3D</string>
+    <string name="tutorial_editor_summary">פתיחה, הוספת עצמים ומבט מסביב</string>
+    <string name="tutorial_editor_1">פתיחת העורך</string>
+    <string name="tutorial_editor_1_text">בפרויקט יש להקיש על שלוש הנקודות ואז על „%1$s”. לכל סצנה יש עולם 3D משלה. אין צורך לשמור: זה קורה ביציאה מהעורך.</string>
+    <string name="tutorial_editor_2">הוספת עצם</string>
+    <string name="tutorial_editor_2_text">יש להקיש על +. בראש הרשימה הדגמים שלך מקובצי הפרויקט, ומתחתם צורות פשוטות: „%1$s”, „%2$s”, „%3$s”, „%4$s” ו-„%5$s”.</string>
+    <string name="tutorial_editor_3">מבט מסביב</string>
+    <string name="tutorial_editor_3_text">גרירת אצבע אחת על מקום ריק מסובבת את המבט.</string>
+    <string name="tutorial_editor_4">קרוב יותר ורחוק יותר</string>
+    <string name="tutorial_editor_4_text">הרחקת שתי אצבעות מקרבת, וצביטה מרחיקה. הזזת שתיהן יחד מסיטה את המבט.</string>
+    <string name="tutorial_editor_5">בחירת עצם</string>
+    <string name="tutorial_editor_5_text">הקשה על עצם נותנת לו מסגרת צהובה. אם הוא מוסתר או רחוק, יש להקיש על השם למעלה משמאל ולבחור אותו מהרשימה. המבט עובר אליו.</string>
+    <string name="tutorial_place">הצבת עצמים באצבעות</string>
+    <string name="tutorial_place_summary">הזזה, סיבוב, שינוי גודל, העתקה</string>
+    <string name="tutorial_place_1">הזזה</string>
+    <string name="tutorial_place_1_text">גרירה של עצם נבחר מחליקה אותו על הרצפה. חץ מזיז אותו רק בכיוון אחד. החץ הירוק מרים אותו.</string>
+    <string name="tutorial_place_2">סיבוב</string>
+    <string name="tutorial_place_2_text">יש להקיש על „%1$s” ולגרור טבעת. או לגרור את העצם עצמו הצידה, והוא יסתובב כמו על צלחת.</string>
+    <string name="tutorial_place_3">שינוי גודל</string>
+    <string name="tutorial_place_3_text">יש להקיש על „%1$s” ולגרור את העצם למעלה כדי להגדיל ולמטה כדי להקטין.</string>
+    <string name="tutorial_place_4">כפתורים שימושיים</string>
+    <string name="tutorial_place_4_text">הכפתורים האלה נמצאים בתחתית העורך, וחיצי הביטול למעלה.</string>
+    <string name="tutorial_place_5">בנייה מהירה</string>
+    <string name="tutorial_place_5_text">יוצרים עץ אחד או קטע קיר ומעתיקים אותו. כשהרשת פועלת, החלקים מתחברים בדיוק. לתנועות עדינות מאוד מכבים את הרשת.</string>
+    <string name="tutorial_exact">שמות, צבעים והתנהגות</string>
+    <string name="tutorial_exact_summary">כל מה שמאחורי העיפרון</string>
+    <string name="tutorial_exact_1">העיפרון</string>
+    <string name="tutorial_exact_1_text">יש לבחור עצם ולהקיש על העיפרון. כאן מזינים מיקום, סיבוב וגודל מדויקים ובוחרים הנפשה שפועלת מההתחלה.</string>
+    <string name="tutorial_exact_2">שם טוב</string>
+    <string name="tutorial_exact_2_text">ה-ID של עצם הוא שמו עבור הלבנים. קל יותר לזכור „גיבור” או „דלת 1” מאשר „קובייה 7”. לשני עצמים לא יכול להיות אותו ID.</string>
+    <string name="tutorial_exact_3">צבע</string>
+    <string name="tutorial_exact_3_text">הצבע צובע את כל העצם. לבן מציג את הדגם כפי שנוצר.</string>
+    <string name="tutorial_exact_4">התנהגות</string>
+    <string name="tutorial_exact_4_text">„%1$s”: קיר או רצפה שעוצרים אחרים. „%2$s”: הגיבור, שנופל ונעצר על ידי דברים מוצקים. „%3$s”: מטבעות וקישוטים.</string>
+    <string name="tutorial_view">מבט פתיחה ושמיים</string>
+    <string name="tutorial_view_summary">מה רואים קודם</string>
+    <string name="tutorial_view_1">איפה המצלמה מתחילה</string>
+    <string name="tutorial_view_1_text">מסובבים את המבט עד שהוא מוצא חן. אחר כך מקישים על שלוש הנקודות בעורך ועל „%1$s”. המשחק מתחיל בדיוק כך. „%2$s” מחזיר לשם.</string>
+    <string name="tutorial_view_2">השמיים</string>
+    <string name="tutorial_view_2_text">באותו תפריט נמצא „%1$s”. בלי שמיים רואים את רקע הסצנה מאחורי עצמי ה-3D, ולכן אפשר גם לצייר רקע משלך.</string>
+    <string name="tutorial_blocks">לבני 3D ו-ID</string>
+    <string name="tutorial_blocks_summary">איך לבנים מוצאות עצמים</string>
+    <string name="tutorial_blocks_1">העורך והלבנים עובדים יחד</string>
+    <string name="tutorial_blocks_1_text">כל מה שבעורך נמצא שם ברגע שהסצנה מתחילה. כדי לעשות משהו עם עצם, כותבים את ה-ID שלו בלבנה.</string>
+    <string name="tutorial_blocks_2">עצמים שמופיעים אחר כך</string>
+    <string name="tutorial_blocks_2_text">בלבנים האלה מוסיפים עצמים תוך כדי המשחק, למשל אויבים. הלבנה הראשונה מציגה דגם מקובצי הפרויקט: כותבים בה את ה-ID של הקובץ.</string>
+    <string name="tutorial_blocks_3">בחירת המקום בעין</string>
+    <string name="tutorial_blocks_3_text">אין צורך לנחש מספרים. מקישים על x, y או z באחת הלבנים האלה ובוחרים „%1$s”. מזיזים את העצם למקום הרצוי ומאשרים למעלה מימין. הלבנה מקבלת את המספרים.</string>
+    <string name="tutorial_motion">תנועה ופיזיקה</string>
+    <string name="tutorial_motion_summary">החלקה, סיבוב, נפילה, קפיצה</string>
+    <string name="tutorial_motion_1">להניע דברים</string>
+    <string name="tutorial_motion_1_text">מעלית או דלת מחליקה למקום חדש תוך כמה שניות. „%1$s” הולך לאן שהעצם מביט. אם שמים „%2$s” בלולאה, המטבע מסתובב.</string>
+    <string name="tutorial_motion_2">נפילה וקפיצה</string>
+    <string name="tutorial_motion_2_text">הגיבור צריך את ההתנהגות „%1$s”, ורצפות וארגזים צריכים „%2$s”. הגיבור קופץ רק כשהוא עומד על משהו. דבר לא נופל מתחת ל-y 0.</string>
+    <string name="tutorial_joystick">ג׳ויסטיק</string>
+    <string name="tutorial_joystick_summary">הליכה וכיוון</string>
+    <string name="tutorial_joystick_1">הליכה</string>
+    <string name="tutorial_joystick_1_text">לבנה אחת מספיקה, פעם אחת בהתחלה ולא בלולאה. הג׳ויסטיק מופיע מעצמו. הגיבור הולך לכיוון הדחיפה וגם פונה לשם.</string>
+    <string name="tutorial_joystick_2">כיוון בג׳ויסטיק השני</string>
+    <string name="tutorial_joystick_2_text">עם ג׳ויסטיק שני הגיבור יכול ללכת לצד אחד ולהביט לצד אחר. כך פועלים משחקי ירי.</string>
+    <string name="tutorial_animation">הנפשות</string>
+    <string name="tutorial_animation_summary">הליכה, עמידה, התקפה</string>
+    <string name="tutorial_animation_1">הפעלת הנפשה</string>
+    <string name="tutorial_animation_1_text">ההנפשות מגיעות עם הדגם. מקישים בלבנה על שדה ההנפשה: היישום מוצא את כל ההנפשות של הדגם ומציג אותן ברשימה.</string>
+    <string name="tutorial_animation_2">הרשימה ריקה?</string>
+    <string name="tutorial_animation_2_text">אז לדגם אין הנפשות. יש לייצא אותו שוב עם ההנפשות, עדיף כ-GLB, ולהחליף את הקובץ ב-„%1$s”.</string>
+    <string name="tutorial_camera">מצלמה</string>
+    <string name="tutorial_camera_summary">מעקב אחרי הגיבור, מבט מלמעלה</string>
+    <string name="tutorial_camera_1">מעקב אחרי הגיבור</string>
+    <string name="tutorial_camera_1_text">משתמשים בלבנה הזו פעם אחת בהתחלה. המצלמה נשארת מאחורי הגיבור, תמיד באותו צד, או מביטה דרך עיניו.</string>
+    <string name="tutorial_camera_2">מלמעלה</string>
+    <string name="tutorial_camera_2_text">זה המבט של הרבה משחקי זירה. ההטיה קובעת כמה רואים מהצד.</string>
+    <string name="tutorial_camera_3">לאפשר לסובב את המצלמה</string>
+    <string name="tutorial_camera_3_text">במשחק מסובבים את המצלמה באצבע או בג׳ויסטיק.</string>
+    <string name="tutorial_beauty">גרפיקה יפה</string>
+    <string name="tutorial_beauty_summary">אור, צללים וריאליזם</string>
+    <string name="tutorial_beauty_1">אור וצללים</string>
+    <string name="tutorial_beauty_1_text">עוצמת האור וכיוונו יוצרים בוקר, צהריים או ערב. שמיים מתאימים עושים את השאר.</string>
+    <string name="tutorial_beauty_2">בחירת סגנון</string>
+    <string name="tutorial_beauty_2_text">„%1$s” בהיר ומהיר. „%2$s” מציג מתכת, ברק והשתקפויות. „%3$s” הכי יפה, אבל דורש טלפון חזק.</string>
+    <string name="tutorial_touch">איסוף, פגיעה, הקשה</string>
+    <string name="tutorial_touch_summary">מה קורה כשעצמים נפגשים</string>
+    <string name="tutorial_touch_1">איסוף מטבע</string>
+    <string name="tutorial_touch_1_text">בעורך הנוסחאות פותחים „%1$s”. בקבוצה „%2$s” נמצא „%3$s”. כותבים שם את שני ה-ID. המטבע נעלם ברגע שהגיבור נוגע בו.</string>
+    <string name="tutorial_touch_2">עוד שאלות לעולם</string>
+    <string name="tutorial_touch_2_text">„%1$s” אומר אם אויב קרוב. „%2$s” הופך עצם לכפתור. „%3$s” אומר אם הגיבור יכול לקפוץ.</string>
+    <string name="tutorial_help">משהו לא עובד?</string>
+    <string name="tutorial_help_summary">הבעיות הנפוצות ביותר</string>
+    <string name="tutorial_help_1">אין דגם או אין צבעים</string>
+    <string name="tutorial_help_1_text">אם היישום אומר שחסר קובץ, יש להוסיף בדיוק את הקובץ הזה ל-„%1$s”. אם הדגם לבן, חסרות התמונות שלו. הכי קל להשתמש בקובץ GLB אחד.</string>
+    <string name="tutorial_help_2">הגיבור עובר דרך קירות</string>
+    <string name="tutorial_help_2_text">הקירות צריכים את ההתנהגות „%1$s” והגיבור צריך „%2$s”. כדאי לבדוק גם שה-ID בלבנה כתוב בדיוק כמו בעורך.</string>
+    <string name="tutorial_help_3">המשחק איטי</string>
+    <string name="tutorial_help_3_text">יש לבחור גרפיקה „%1$s”, לכבות את הצללים ולהשתמש בדגמים עם פחות משולשים. כדאי להסיר עצמים שכבר לא נחוצים.</string>
+    <string name="tutorial_game">משחק ה-3D הראשון שלך</string>
+    <string name="tutorial_game_summary">דוגמה מוכנה שאפשר לשנות</string>
+    <string name="tutorial_game_1">מה יש בו</string>
+    <string name="tutorial_game_1_text">גיבור עם ג׳ויסטיק, ארגזים לקפוץ עליהם, חמישה מטבעות וניקוד. הכפתור למטה יוצר אותו כפרויקט חדש.</string>
+    <string name="tutorial_game_2">להפוך אותו לשלך</string>
+    <string name="tutorial_game_2_text">קודם משחקים. אחר כך פותחים „%1$s” ומזיזים את הארגזים, מוסיפים מטבעות או מחליפים את הגיבור בדגם משלך. הלבנים מראות איך זה עובד.</string>
+</resources>

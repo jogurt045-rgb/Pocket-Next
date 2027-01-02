@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Catroid: An on-device visual programming system for Android devices
+  ~ Copyright (C) 2010-2026 The Catrobat Team
+  ~ (<http://developer.catrobat.org/credits>)
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU Affero General Public License as
+  ~ published by the Free Software Foundation, either version 3 of the
+  ~ License, or (at your option) any later version.
+  ~
+  ~ An additional term exception under section 7 of the GNU Affero
+  ~ General Public License, version 3, is available at
+  ~ http://developer.catrobat.org/license_additional_term
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+  ~ GNU Affero General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU Affero General Public License
+  ~ along with this program.  If not, see <http://www.gnu.org/licenses/>.
+  -->
+<resources>
+    <string name="tutorial">3D урок</string>
+    <string name="tutorial_intro">Научи се стъпка по стъпка да правиш 3D игри. Започни от първия урок или отвори този, който ти трябва.</string>
+    <string name="tutorial_progress">Завършени уроци: %1$d от %2$d</string>
+    <string name="tutorial_practice">Упражнение в 3D редактора</string>
+    <string name="tutorial_practice_summary">Правиш всичко самостоятелно, а приложението показва следващата стъпка. Проектите ти не се променят.</string>
+    <string name="tutorial_practice_title">Упражнение</string>
+    <string name="tutorial_show_me">Покажи ми как</string>
+    <string name="tutorial_page">Стъпка %1$d от %2$d</string>
+    <string name="tutorial_done">Урокът е завършен</string>
+    <string name="tutorial_back">Назад</string>
+    <string name="tutorial_create_game">Създай примерната игра</string>
+    <string name="tutorial_game_error">Примерната игра не можа да се създаде.</string>
+    <string name="tutorial_close">Затвори подсказките</string>
+    <string name="tutorial_guide_add">Докосни + и избери „%1$s“.</string>
+    <string name="tutorial_guide_look">Огледай се: плъзни пръст до куба.</string>
+    <string name="tutorial_guide_zoom">Сложи два пръста на екрана. Раздалечи ги, за да се приближиш, движи и двата, за да изместиш изгледа.</string>
+    <string name="tutorial_guide_move">Влачи куба по пода или дръпни червената или синята му стрелка.</string>
+    <string name="tutorial_guide_raise">Сега дръпни зелената стрелка: кубът се издига.</string>
+    <string name="tutorial_guide_turn">Докосни „%1$s“ и дръпни един от цветните пръстени.</string>
+    <string name="tutorial_guide_size">Докосни „%1$s“ и влачи куба нагоре или надолу.</string>
+    <string name="tutorial_guide_copy">Докосни долу бутона „%1$s“. Появява се втори куб.</string>
+    <string name="tutorial_guide_exact">Докосни долу молива. При „%1$s“ избери „%2$s“ и запази.</string>
+    <string name="tutorial_guide_undo">Грешка? Докосни горе стрелката за отмяна.</string>
+    <string name="tutorial_guide_end">Браво! Вече можеш да построиш свой 3D свят. Пробвай още тук или се върни.</string>
+    <string name="tutorial_legend_undo">Отмяна и повтаряне</string>
+    <string name="tutorial_legend_exact">Точни стойности</string>
+    <string name="tutorial_game_name">Моята първа 3D игра</string>
+    <string name="tutorial_game_hero">Герой</string>
+    <string name="tutorial_game_coins">Монети</string>
+    <string name="tutorial_game_coin">монета %1$d</string>
+    <string name="tutorial_game_box">сандък %1$d</string>
+    <string name="tutorial_game_score">Точки</string>
+    <string name="tutorial_game_note_start">Обектите са поставени в 3D редактора. Тези блокове вдъхват живот на героя.</string>
+    <string name="tutorial_game_note_jump">Докосване до джойстика кара героя да скочи.</string>
+    <string name="tutorial_game_note_coin">Чака героят да докосне монетата, после монетата изчезва.</string>
+    <string name="tutorial_world">Какво е 3D свят?</string>
+    <string name="tutorial_world_summary">Оси, размери и кое къде е</string>
+    <string name="tutorial_world_1">Три числа за всяко място</string>
+    <string name="tutorial_world_1_text">x върви надясно, y нагоре, а z към теб. Подът е там, където y е 0. Навсякъде в редактора x е червено, y е зелено, а z е синьо.</string>
+    <string name="tutorial_world_2">Колко е голямо?</string>
+    <string formatted="false" name="tutorial_world_2_text">Едно квадратче от мрежата е 1 единица. Куб с размер 100 % е 2 единици. Моделите ти също се нагласяват: най-дългата страна става 2 единици, каквото и да пише във файла.</string>
+    <string name="tutorial_world_3">Къде е</string>
+    <string name="tutorial_world_3_text">Отвори проект и докосни трите точки горе. Там са „%1$s“ и „%2$s“. Блоковете са в категорията „%3$s“.</string>
+    <string name="tutorial_files">Внасяне на модели</string>
+    <string name="tutorial_files_summary">GLB, GLTF, FBX и OBJ във файловете на проекта</string>
+    <string name="tutorial_files_1">Кои файлове стават?</string>
+    <string name="tutorial_files_1_text">GLB, GLTF, FBX и OBJ. Най-лесен е GLB: форма, цветове и анимации са в един файл. Blender и много други 3D програми могат да го изнесат.</string>
+    <string name="tutorial_files_2">Добави файл</string>
+    <string name="tutorial_files_2_text">В проекта докосни трите точки, после „%1$s“, после „%2$s“. Избери модела от телефона си.</string>
+    <string name="tutorial_files_3">Модели от няколко файла</string>
+    <string name="tutorial_files_3_text">Моделите GLTF и OBJ често имат още файлове, например .bin, .mtl и картинки. Избери ги всички заедно: задръж първия, после докосни другите. Без тях моделът няма цветове или не се отваря.</string>
+    <string name="tutorial_files_4">Всеки файл има ID</string>
+    <string name="tutorial_files_4_text">ID е краткото име, по което блоковете намират файла, например „герой“. Докосни файл, за да смениш или копираш неговото ID.</string>
+    <string name="tutorial_files_5">По-добра версия на модела</string>
+    <string name="tutorial_files_5_text">Докосни файла и избери „%1$s“. ID остава същото, затова новият модел се появява навсякъде и никой блок не се променя.</string>
+    <string name="tutorial_editor">3D редакторът</string>
+    <string name="tutorial_editor_summary">Отваряне, добавяне на обекти и оглеждане</string>
+    <string name="tutorial_editor_1">Отвори редактора</string>
+    <string name="tutorial_editor_1_text">В проекта докосни трите точки, после „%1$s“. Всяка сцена има свой 3D свят. Не е нужно да запазваш: това става при излизане от редактора.</string>
+    <string name="tutorial_editor_2">Добави обект</string>
+    <string name="tutorial_editor_2_text">Докосни +. Горе в списъка са твоите модели от файловете на проекта, под тях прости форми: „%1$s“, „%2$s“, „%3$s“, „%4$s“ и „%5$s“.</string>
+    <string name="tutorial_editor_3">Огледай се</string>
+    <string name="tutorial_editor_3_text">Плъзни пръст по празно място, за да завъртиш изгледа.</string>
+    <string name="tutorial_editor_4">По-близо и по-далеч</string>
+    <string name="tutorial_editor_4_text">Раздалечи два пръста, за да се приближиш, и ги събери, за да се отдалечиш. Движи ги заедно, за да изместиш изгледа.</string>
+    <string name="tutorial_editor_5">Избери обект</string>
+    <string name="tutorial_editor_5_text">Докосни обект и той получава жълта рамка. Ако е скрит или далеч, докосни името горе вляво и го избери от списъка. Изгледът отива при него.</string>
+    <string name="tutorial_place">Поставяй обекти с пръсти</string>
+    <string name="tutorial_place_summary">Местене, въртене, размер, копиране</string>
+    <string name="tutorial_place_1">Местене</string>
+    <string name="tutorial_place_1_text">Влачи избран обект и той се плъзга по пода. Стрелка го мести само в една посока. Зелената стрелка го повдига.</string>
+    <string name="tutorial_place_2">Въртене</string>
+    <string name="tutorial_place_2_text">Докосни „%1$s“ и дръпни пръстен. Или влачи самия обект встрани и той се върти като в чиния.</string>
+    <string name="tutorial_place_3">Промяна на размера</string>
+    <string name="tutorial_place_3_text">Докосни „%1$s“ и влачи обекта нагоре, за да го увеличиш, и надолу, за да го намалиш.</string>
+    <string name="tutorial_place_4">Полезни бутони</string>
+    <string name="tutorial_place_4_text">Тези бутони са долу в редактора, а стрелките за отмяна са горе.</string>
+    <string name="tutorial_place_5">Строй бързо</string>
+    <string name="tutorial_place_5_text">Направи едно дърво или парче стена и го копирай. С включена мрежа частите пасват точно. Изключи мрежата за много фини движения.</string>
+    <string name="tutorial_exact">Имена, цветове и поведение</string>
+    <string name="tutorial_exact_summary">Всичко зад молива</string>
+    <string name="tutorial_exact_1">Моливът</string>
+    <string name="tutorial_exact_1_text">Избери обект и докосни молива. Тук въвеждаш точно място, завъртане и размер и избираш анимацията, която върви от началото.</string>
+    <string name="tutorial_exact_2">Дай му добро име</string>
+    <string name="tutorial_exact_2_text">ID на обект е името му за блоковете. „герой“ или „врата 1“ се помни по-лесно от „куб 7“. Два обекта не могат да имат едно и също ID.</string>
+    <string name="tutorial_exact_3">Цвят</string>
+    <string name="tutorial_exact_3_text">Цветът оцветява целия обект. Бялото показва модела така, както е направен.</string>
+    <string name="tutorial_exact_4">Поведение</string>
+    <string name="tutorial_exact_4_text">„%1$s“: стена или под, които спират другите. „%2$s“: героят, който пада и е спиран от твърдите неща. „%3$s“: монети и украса.</string>
+    <string name="tutorial_view">Начален изглед и небе</string>
+    <string name="tutorial_view_summary">Какво се вижда първо</string>
+    <string name="tutorial_view_1">Къде започва камерата</string>
+    <string name="tutorial_view_1_text">Върти изгледа, докато ти хареса. После докосни трите точки в редактора и „%1$s“. Играта започва точно така. „%2$s“ те връща там.</string>
+    <string name="tutorial_view_2">Небето</string>
+    <string name="tutorial_view_2_text">В същото меню е „%1$s“. Без небе зад 3D обектите се вижда фонът на сцената, така че можеш да нарисуваш и свой.</string>
+    <string name="tutorial_blocks">3D блокове и ID</string>
+    <string name="tutorial_blocks_summary">Как блоковете намират обекти</string>
+    <string name="tutorial_blocks_1">Редакторът и блоковете работят заедно</string>
+    <string name="tutorial_blocks_1_text">Всичко от редактора е на място щом сцената започне. За да направиш нещо с обект, напиши неговото ID в блока.</string>
+    <string name="tutorial_blocks_2">Обекти, които се появяват по-късно</string>
+    <string name="tutorial_blocks_2_text">С тези блокове добавяш обекти по време на играта, например врагове. Първият блок показва модел от файловете на проекта: напиши в него ID на файла.</string>
+    <string name="tutorial_blocks_3">Избери мястото на око</string>
+    <string name="tutorial_blocks_3_text">Не е нужно да гадаеш числа. Докосни x, y или z в един от тези блокове и избери „%1$s“. Премести обекта където искаш и потвърди горе вдясно. Блокът взема числата.</string>
+    <string name="tutorial_motion">Движение и физика</string>
+    <string name="tutorial_motion_summary">Плъзгане, въртене, падане, скачане</string>
+    <string name="tutorial_motion_1">Задвижи нещата</string>
+    <string name="tutorial_motion_1_text">Асансьор или врата се плъзга на ново място за няколко секунди. „%1$s“ отива натам, накъдето гледа обектът. Сложи „%2$s“ в цикъл и монетата се върти.</string>
+    <string name="tutorial_motion_2">Падане и скачане</string>
+    <string name="tutorial_motion_2_text">На героя му трябва поведението „%1$s“, а на подовете и сандъците „%2$s“. Героят скача само когато стои на нещо. Нищо не пада под y 0.</string>
+    <string name="tutorial_joystick">Джойстик</string>
+    <string name="tutorial_joystick_summary">Ходене и прицелване</string>
+    <string name="tutorial_joystick_1">Ходене</string>
+    <string name="tutorial_joystick_1_text">Стига един блок, само веднъж в началото, не в цикъл. Джойстикът се появява сам. Героят върви натам, накъдето буташ, и се обръща натам.</string>
+    <string name="tutorial_joystick_2">Прицелване с другия джойстик</string>
+    <string name="tutorial_joystick_2_text">С втори джойстик героят може да върви на една страна и да гледа на друга. Така работят стрелбите.</string>
+    <string name="tutorial_animation">Анимации</string>
+    <string name="tutorial_animation_summary">Ходене, стоене, атака</string>
+    <string name="tutorial_animation_1">Пусни анимация</string>
+    <string name="tutorial_animation_1_text">Анимациите идват с модела. Докосни полето за анимация в блока: приложението намира всички анимации на модела и ги показва в списък.</string>
+    <string name="tutorial_animation_2">Списъкът е празен?</string>
+    <string name="tutorial_animation_2_text">Тогава моделът няма анимации. Изнеси го отново с анимациите, най-добре като GLB, и замени файла в „%1$s“.</string>
+    <string name="tutorial_camera">Камера</string>
+    <string name="tutorial_camera_summary">Следване на героя, поглед отгоре</string>
+    <string name="tutorial_camera_1">Следвай героя</string>
+    <string name="tutorial_camera_1_text">Използвай този блок веднъж в началото. Камерата стои зад героя, винаги от една и съща страна или гледа през очите му.</string>
+    <string name="tutorial_camera_2">Отгоре</string>
+    <string name="tutorial_camera_2_text">Така изглеждат много игри на арена. Наклонът решава колко се вижда отстрани.</string>
+    <string name="tutorial_camera_3">Нека камерата се върти</string>
+    <string name="tutorial_camera_3_text">В играта камерата се върти с пръст или с джойстик.</string>
+    <string name="tutorial_beauty">Красива графика</string>
+    <string name="tutorial_beauty_summary">Светлина, сенки и реализъм</string>
+    <string name="tutorial_beauty_1">Светлина и сенки</string>
+    <string name="tutorial_beauty_1_text">Яркостта и посоката на светлината правят утро, обед или вечер. Подходящо небе върши останалото.</string>
+    <string name="tutorial_beauty_2">Избери стила</string>
+    <string name="tutorial_beauty_2_text">„%1$s“ е ярък и бърз. „%2$s“ показва метал, блясък и отражения. „%3$s“ изглежда най-добре, но иска силен телефон.</string>
+    <string name="tutorial_touch">Събиране, удряне, докосване</string>
+    <string name="tutorial_touch_summary">Какво става, когато обекти се срещнат</string>
+    <string name="tutorial_touch_1">Вземи монета</string>
+    <string name="tutorial_touch_1_text">В редактора на формули отвори „%1$s“. В групата „%2$s“ е „%3$s“. Напиши в него двете ID. Монетата изчезва щом героят я докосне.</string>
+    <string name="tutorial_touch_2">Още въпроси към света</string>
+    <string name="tutorial_touch_2_text">„%1$s“ казва дали враг е близо. „%2$s“ прави от обект бутон. „%3$s“ казва дали героят може да скочи.</string>
+    <string name="tutorial_help">Нещо не работи?</string>
+    <string name="tutorial_help_summary">Най-честите проблеми</string>
+    <string name="tutorial_help_1">Няма модел или цветове</string>
+    <string name="tutorial_help_1_text">Ако приложението казва, че липсва файл, добави точно този файл в „%1$s“. Ако моделът е бял, липсват картинките му. Най-лесно е с един файл GLB.</string>
+    <string name="tutorial_help_2">Героят минава през стени</string>
+    <string name="tutorial_help_2_text">На стените им трябва поведението „%1$s“, а на героя „%2$s“. Провери и дали ID в блока е написано точно като в редактора.</string>
+    <string name="tutorial_help_3">Играта е бавна</string>
+    <string name="tutorial_help_3_text">Избери графика „%1$s“, изключи сенките и ползвай модели с по-малко триъгълници. Махни обектите, които вече не трябват.</string>
+    <string name="tutorial_game">Твоята първа 3D игра</string>
+    <string name="tutorial_game_summary">Готов пример, който можеш да променяш</string>
+    <string name="tutorial_game_1">Какво има в нея</string>
+    <string name="tutorial_game_1_text">Герой с джойстик, сандъци за скачане, пет монети и точки. Бутонът долу я създава като нов проект.</string>
+    <string name="tutorial_game_2">Направи я своя</string>
+    <string name="tutorial_game_2_text">Първо поиграй. После отвори „%1$s“ и премести сандъците, добави монети или смени героя със свой модел. Погледни блоковете, за да видиш как работи.</string>
+</resources>
